@@ -14,3 +14,4 @@
 | 19. 11. 2026 | fc43de4 | Vydání č. 12: nové výklady Avalon: The Riven Veil, Bus, Nemesis: Retaliation, Root (hry z tabulky herní akce). Obrázky zatím chybí. |
 | 19. 11. 2026 | b6b4849 | Vydání č. 13: komiks k Busu, první obrázek nakreslený přes ChatGPT (WebP). |
 | 19. 11. 2026 | deb999f | Vydání č. 14: průběh kola k Busu, obrázek z ChatGPT (WebP). |
+| 19. 11. 2026 | 27fe157 | Vydání č. 15: Bus – opravené pořadí přípravy (nejdřív budovy, pak linky) ve výkladu i komiksu. |
