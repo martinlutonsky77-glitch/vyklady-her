@@ -137,19 +137,19 @@ Nauč se hru sólo za 3 hráče, s Complete Edition. Pravidla jsou stejná. Hraj
 
 ## Komiks
 
-[[obrázek bus-1: komiks · první tah, od linky přes výběr akcí po vyhodnocení]]
+[[obrázek bus-1: komiks · první tah, od budov a linky přes výběr akcí po vyhodnocení]]
 
-1. Panel 1, **First Bus Lines:** každý položí první Bus Line marker na libovolnou ulici (i zabranou).
-2. Panel 2: v opačném pořadí každý položí druhý marker u konce své linky na neobsazenou ulici, pokud jde.
-3. Panel 3, **First Buildings:** v pořadí každý postaví 2 budovy na staveniště s číslem 1, libovolného typu (House, Office, Pub).
+1. Panel 1, **First Buildings:** v pořadí každý postaví 2 budovy na staveniště s číslem 1, libovolného typu (House, Office, Pub).
+2. Panel 2, **First Bus Lines:** každý položí první Bus Line marker na libovolnou ulici (i zabranou).
+3. Panel 3: v opačném pořadí každý položí druhý marker u konce své linky na neobsazenou ulici, pokud jde.
 4. Panel 4, **Select Actions:** každý položí dva Action markers, třeba i na stejnou akci. Pak může přidat další, nebo odpadnout.
 5. Panel 5, **Resolve Actions:** akce shora dolů, u víceúčelových zleva doprava. Na začátku hry má každý 1 bus, takže M = 1: Line Expansion na A prodlouží linku o 1 ulici, na B má sílu 0 a neudělá nic.
 6. Panel 6: Clock posune ručičku, passengers vstoupí do budov. Vrrooomm! převeze passengery na budovy správného typu na tvé lince, +1 bod za každého.
 
 ## Kolo 1 krok za krokem
 
-1. **První linky:** po směru každý 1 Bus Line marker kamkoli. Pak v opačném pořadí druhý, který navazuje na konec toho prvního a musí jít na neobsazenou ulici, pokud existuje.
-2. **První budovy:** po směru každý 2 budovy na staveniště s nejnižším číslem (v tuto chvíli 1). Typ je volný.
+1. **První budovy:** po směru každý 2 budovy na staveniště s nejnižším číslem (v tuto chvíli 1). Typ je volný.
+2. **První linky:** po směru každý 1 Bus Line marker kamkoli. Pak v opačném pořadí druhý, který navazuje na konec toho prvního a musí jít na neobsazenou ulici, pokud existuje.
 3. **Select Actions:** každý položí nejméně 2 Action markers. Multi-use akce (písmena A–F) se plní od nejnižšího písmene. Buses, Clock, Starting Player mají jedno místo.
 4. **Další markery:** po povinných dvou po směru buď položit další marker, nebo odpadnout (kdo odpadne, v tomto kole už neklade). Fáze končí, až odpadnou všichni. Můžeš položit kolik chceš, ale použité markery se nevrací a když dojdou, ve hře už nehraješ.
 5. **Resolve Actions:** shora dolů, od Line Expansion po Starting Player. Víceúčelové zleva doprava. Akci vyhodnoť celou.
@@ -204,10 +204,10 @@ Vyhrává nejvíc bodů. Remíza: víc Time stones, pak ten, jehož Score disk j
 
 ### Blok 2 · Příprava města a kolo
 
-🗣️ „Než začneme, nejdřív si postavíme město. Každý položí dvě značky své linky, pak postavíme první budovy.“
+🗣️ „Než začneme, nejdřív si postavíme město. Každý postaví dvě budovy, pak položíme po dvou značkách své linky.“
 
-1. **First Bus Lines:** po směru každý položí 1 Bus Line marker na libovolnou ulici (i obsazenou). Pak v opačném pořadí druhý marker u konce své linky, na neobsazenou ulici, pokud je to možné. Výjimka: když tvá linka končí na stejné křižovatce jako cizí linka, ale přichází z jiného směru, smíš pokračovat o 1 ulici podél ní místo na neobsazenou ulici.
-2. **First Buildings:** po směru každý postaví 2 budovy (House, Office, nebo Pub) na staveniště s nejnižším číslem (zpočátku 1).
+1. **First Buildings:** po směru každý postaví 2 budovy (House, Office, nebo Pub) na staveniště s nejnižším číslem (zpočátku 1).
+2. **First Bus Lines:** po směru každý položí 1 Bus Line marker na libovolnou ulici (i obsazenou). Pak v opačném pořadí druhý marker u konce své linky, na neobsazenou ulici, pokud je to možné. Výjimka: když tvá linka končí na stejné křižovatce jako cizí linka, ale přichází z jiného směru, smíš pokračovat o 1 ulici podél ní místo na neobsazenou ulici.
 3. **Kolo:** dvě fáze: **Select Actions** a **Resolve Actions**.
 4. **Select Actions:** po směru každý položí Action marker na místo akce. Víceúčelové akce mají místa A–F, vždy zabíráš nejnižší volné písmeno. Buses, Clock a Starting Player mají jedno místo. Každý položí nejméně 2 markery, pak může dál po směru klást, nebo odpadnout. Kdo odpadne, v tomto kole už neklade. Fáze končí, až odpadnou všichni.
 5. **Resolve Actions:** shora dolů od Line Expansion po Starting Player. Víceúčelové akce zleva doprava. Akci musíš vyhodnotit celou.
