@@ -18,3 +18,4 @@
 | 26. 11. 2026 | 903ef5e | Vydání č. 16: nový výklad Quantum (základ + The Void). |
 | 26. 11. 2026 | 93392dd | Vydání č. 17: Quantum – komiks prvního tahu a průběh tahu, obrázky z ChatGPT (WebP). |
 | 26. 11. 2026 | 1786720 | Vydání č. 18: Star Trek: Captain's Chair – celý výklad (dřív jen pomocná karta) podle oficiálních pravidel, komiks a průběh tahu z ChatGPT. |
+| 26. 11. 2026 | 469aa7e | Vydání č. 19: celé výklady (dřív jen pomocné karty) Detektiv: Po stopách zločinu, Helionox: Chronicles (podle finálních pravidel), Ice and Idols, s obrázky z ChatGPT. |
