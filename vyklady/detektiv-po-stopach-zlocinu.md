@@ -1,42 +1,305 @@
-<!-- Převzato ze staré pomocné karty (19. 10. 2026); celý výklad zatím chybí -->
+# Záložka: Příprava
 
-# Záložka: Pomocná karta
+# Příprava
 
-## Česká pomocná karta
+**Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit podle české krabice
 
-**Detektiv · kooperace · cíl bodů v závěrečné zprávě**
+26\. 11. 2026
 
-**Den** – 8:00–16:00; po 16:00 každá hodina = 1 stres.
+## Vydání a zdroje
+
+- **Hra:** Detektiv: Po stopách zločinu (Detective: A Modern Crime Board Game; autor Ignacy Trzewiczek, příběh Przemysław Rymer a Jakub Łapot, Portal Games 2018). Kooperativní hra pro 1–5 hráčů od 16 let, jeden případ trvá asi 2 až 3 hodiny, podle pravidel i víc než 3 hodiny. Údaj 121–180 minut na stránce Tlama Games patří k jiné hře (Detective: Season One). ❓ [ověřit podle krabice] počet hráčů a délka na české krabici.
+- **České vydání:** REXhry (výrobce Rexport s.r.o.), prodává i Tlama Games. Na BGG je česká verze vedená s rokem 2018 (kód DET082018CZ). ❓ [ověřit podle krabice] přesný vydavatel a rok.
+- **Rozsah výkladu:** základní hra s 5 propojenými případy, hra ve více hráčích. Výklad **nikdy neprozrazuje obsah případů**, vysvětluje jen pravidla. Rozšíření (Dig Deeper, LA Crimes a další) ani samostatná hra Detective: Season One se sem nezahrnují.
+- **Čeština:** česká pravidla jsem online nenašel (hledal jsem na webu Tlama Games a REXhry, vyhledáváním „Detektiv Po stopách zločinu pravidla pdf“ a na hras.cz; PDF na hras.cz patří k jiné hře, Detective: City of Angels). Výklad je proto psaný z **oficiálních anglických pravidel Portal Games** a pojmy jsou z české pomocné karty, kterou jsi dřív používal(a) (karta pátrání, pátrat hlouběji, žeton dovedností, hlášení, vliv, stres, Ústředí, závěrečná zpráva). Ostatní české pojmy jsou **pracovní překlady** označené ❓ [ověřit podle české krabice]. Anglický název je jen ve slovníčku.
+- **Pozor, spoilery:** nikdy neotvírej Knihu případů dopředu, balíček dalšího případu ani karty „na zkoušku“. Karty se tahají jen na pokyn. Kvůli tomuto výklad ani neurčuje, kolik dní případ má: je v úvodu případu.
+- **BGG:** hra Detective: A Modern Crime Board Game. BGG vrací odmítnutí, takže odkaz neuvádím jako ověřený. ❓ [ověřit]
+- **NotebookLM:** sešit není ověřený. Návrh: nahrát anglická pravidla (odkaz níže) a tento výklad; nikdy nenahrávat karty případů.
+
+## Rozbor a styl
+
+- **Žánr:** kooperativní dedukce. Hrajete jako jeden tým vyšetřovatelů agentury Antares. Případ je balíček 36 karet (1 přebal a 35 karet pátrání), který nikdo neprochází a nemíchá.
+- **Cíl:** v **závěrečné zprávě** na webu antaresdatabase.com odpovědět na otázky k případu a získat dost bodů. Hlavní otázky mají nejvíc bodů, otázky k hlavní dějové lince nejméně, mezi nimi jsou shodné stopy (podpisy). Špatná odpověď −1, „nevím“ 0, každý žeton stresu −1.
+- **Těžiště:** žádná tahová struktura. Celý tým rozhoduje, co udělá dál. Skutečné omezení je **čas**: den má 8 hodin (8:00–16:00), každá akce stojí hodiny a zbývá jen omezený počet dní.
+- **Hlavní napětí:** víc stop, než se dá stihnout × omezené žetony dovedností × lákání přesčasu, který nese stres a odčítá body.
+- **Zvolený styl výkladu:** krátký výklad ve 4 blocích, zbytek naučí první případ. Pravidla jsou jednoduchá (všechno se platí hodinami), obtížnost je v dedukci, ne v pravidlech. **Bloky:** ano, čtyři krátké. **Mapa předem:** ne, deska má jen pět lokací a dvě dráhy (čas a den). **Důraz:** čas je měna celé hry.
+
+## Pozor na
+
+1. 🔴 **Vytaženou kartu musíš vyhodnotit.** Nesmíš ji vzít, zjistit čas a žeton a pak ji odložit. Zdroj: pravidla, Follow a Lead.
+2. 🔴 **Pátrat hlouběji se rozhoduje hned.** Můžeš to udělat, dokud nezačneš další stopu; potom už ne (výjimka: schopnost Chrise Stonea). Žetony dovedností se přes noc neobnovují, jsou zásoba na celý případ.
+3. 🔴 **Podpisy (signatures) se musejí zadat do Antaresu vždy**, je to povinné. Naopak čísla a jména z vyšetřování tam nezadávej, dokud to karta neřekne (symbol @).
+4. 🔴 **Hlášení jen jednou denně a ne v přesčasu.** Stojí 1 hodinu a dá 1 vliv (u Jacka Colemana 2).
+5. **Přesčas = stres.** Každá hodina po 16:00 přidá 1 žeton stresu do společné zásoby. Dosáhne-li zásoba limitu z úvodu případu, vyšetřování okamžitě končí a jde se rovnou do závěrečné zprávy.
+6. **Přesun týmu stojí hodinu.** Karta bez uvedené lokace se dá vyhodnotit odkudkoli. Na začátku každého dne je tým na Ústředí.
+7. **Internet a Antares nestojí čas.** Internet smíš používat jen u symbolu wifi, ostatní hledání je zakázané.
+8. **Žádná karta „výhra“ není.** Odpovědi se odvozují z mnoha karet, kartu po kartě „dotahat“ nejde. Raději nevím než střelba naslepo.
+
+❓ [ověřit] Vlákna z BGG jsem nečetl (BGG odmítlo přístup). Body výše jsou z oficiálních anglických pravidel.
+
+## Jádro hry
+
+1. **O čem:** jste tým vyšetřovatelů agentury Antares a v časovém limitu řešíte vraždu pomocí karet pátrání, databáze na webu a internetu.
+2. **Jak se vyhrává:** po posledním dni odpovíte v závěrečné zprávě na otázky a dosáhnete bodů potřebných pro daný případ. Body: hlavní otázky, shodné podpisy, doplňující otázky, mínus stres.
+3. **Kostra:** hra na dny. Den má 8 hodin, akce dělá celý tým společně, bez pořadí hráčů. Konec dne: den +1, čas 8:00, tým na Ústředí.
+4. **Co dělám:** následuji kartu pátrání, pátrám hlouběji, prohlížím databázi Antares, prohlížím internet, píšu hlášení, používám schopnost vyšetřovatele.
+5. **Dilema:** čas, žetony dovedností a vliv jsou omezené. Přesčas je rychlý, ale stojí stres a body.
+6. **Konec:** po posledním dni (v 16:00 nebo v přesčasu) pište závěrečnou zprávu. Po ní zjistíte, jestli případ vyhrajete.
+7. **Až přijde řada:** dějové karty, konzultanti, úrovně stresu při výsleších, schopnosti vyšetřovatelů, uložení hry mezi případy.
+
+## První hra a příprava
+
+- **Zkušebně sám:** přečti pravidla do konce (jsou krátká, asi 16 stran) a projdi si web antaresdatabase.com (menu, Personal Files, Signature, Final Report). **Nečti žádné karty ani Knihu případů dopředu.**
+- **Přečti dvakrát:** Tři základní pravidla (stopy, čas, lokace) a Akce.
+- **Vybavení:** velký list papíru nebo tabule na poznámky, tužky, telefon nebo notebook s internetem. Případ může trvat i víc než 3 hodiny, naplánuj ji na klidný večer. 💡 Doporučují se přestávky po každém dni.
+- **První případ:** hrajte první případ podle Knihy případů; pravidla se učí za pochodu.
+- 💡 **Koučuj:** často připomínej, že každá karta stojí čas, a že čas se platí i za přesun. Navrhni role (zapisovatel, vypravěč, technik, archivář, hlídač faktů) a dbej, ať nikdo nedominuje a mluví celý tým.
+
+## Zdroje
+
+- [Oficiální pravidla Detective: A Modern Crime Board Game, PDF (Portal Games)](https://portalgames.blob.core.windows.net/detective/Detective-Rulebook.pdf): z něj vychází celý výklad (16 stran, © 2018). Česká pravidla jsem nenašel.
+- [Portal Games: Detective: Season One](https://en.portalgames.pl/detective-season-one/): stránka s odkazy na pravidla.
+- [Tlama Games: Detective: Season One](https://tlamagames.com/en/board-games/detective--season-one): stránka samostatné hry Season One (3 případy), která je Po stopách zločinu jen inspirovaná. Pro tento výklad jen jako doplněk.
+- [REXhry: Detektiv](https://czechmovie.com/products/8594184129111): nabídka českého vydání (distribuce Rexport).
+- Antares Database: antaresdatabase.com (součást hry, ne zdroj pravidel).
+- Videa a diskuse na BGG jsem nečetl.
+
+---
+
+# Záložka: Pro hráče
+
+# Pro hráče
+
+## Pomocná karta
+
+**Detektiv: Po stopách zločinu · kooperace · cíl: body v závěrečné zprávě**
+
+**Den** – 8:00–16:00 (8 hodin). Po 16:00 stojí každá hodina 1 stres. Den můžeš ukončit kdykoli.
 
 **Co stojí čas**
 
 | Akce | Čas |
 | --- | --- |
 | Přesun týmu na jinou lokaci | 1 h |
-| Karta pátrání | hodiny na kartě |
-| Napsat hlášení (1× denně, ne v přesčasu) | 1 h → 1 vliv |
+| Karta pátrání | hodiny uvedené na kartě |
+| Napsat hlášení (1× denně, ne v přesčasu) | 1 h, dostaneš 1 vliv |
 | Antares, internet | zdarma |
 
-**Karta pátrání** – najít → přesunout → čas → přečíst nahlas → udělat → zadat stopy → pátrat hlouběji? → zapsat další stopy → odložit.
+**Karta pátrání** – najít → přesunout tým a čas → přečíst nahlas → udělat pokyny → zadat podpisy → pátrat hlouběji? → zapsat další stopy → odložit (vpravo, nebo vlevo, když jsi pátral hlouběji).
 
-**Pátrat hlouběji** – žeton dovednosti z karty → rub. Hned, nebo nikdy.
+**Pátrat hlouběji** – žeton dovedností z karty → přečti rub. Rozhodni, než začneš další stopu.
 
-**Žetony dovedností** se přes noc neobnovují.
+**Žetony dovedností** se přes noc neobnovují (jsou na celý případ).
 
-**Konec dne** – den +1, čas 8:00, tým na Ústředí, schopnosti znovu.
+**Konec dne** – den +1, čas 8:00, tým na Ústředí, schopnosti vyšetřovatelů se obnoví.
 
-**Zpráva** – hlavní otázky > stopy > doplňující; špatně −1, nevím 0, stres −1.
+**Zpráva** – hlavní otázky > shodné podpisy > doplňující otázky; špatně −1, nevím 0, každý žeton stresu −1.
+
+**Vyšetřovatelé (schopnost 1× denně)** ❓
+
+| Vyšetřovatel | Schopnost |
+| --- | --- |
+| Jack Coleman | Hlášení dá 2 vliv místo 1. |
+| Chris Stone | 1 vliv + odpovídající žeton: pátrat hlouběji na už vyřízené kartě. |
+| Ben Harris | 2 vliv: přidej 1 žeton do zásoby (druh žetonu je v pravidlech jen ikonou). |
+| Julia Jacobson | 1 vliv: změň 1 žeton dovedností v zásobě na jiný (cílový typ je v pravidlech jen ikonou). |
+| Mia Roberts | 1 vliv: sundej značku použité schopnosti jinému vyšetřovateli. |
 
 ## Připomenutí na 2 minuty
 
-1. 🗣️ „Den má 8 hodin, všechno kromě Antaresu stojí čas.“
+1. 🗣️ „Den má 8 hodin, všechno kromě Antaresu a internetu stojí čas.“
 2. 🗣️ „Vytaženou kartu musíme vyhodnotit.“
-3. 🗣️ „Pátrat hlouběji jen hned a za žeton dovednosti.“
-4. 🗣️ „Přesčas = stres = body dolů.“
-5. 🗣️ „Na konci zpráva v Antaresu – raději „nevím“ než střelba naslepo.“
+3. 🗣️ „Pátrat hlouběji jen hned a za žeton dovedností.“
+4. 🗣️ „Přesčas přináší stres a každý žeton stresu na konci ubere bod.“
+5. 🗣️ „Na konci zpráva v Antaresu, raději „nevím“ než střelba naslepo.“
 
 🔴 **Nejčastěji se zapomíná:**
 
-- Stopy (kódy) se zadávají do Antaresu hned.
+- Podpisy (kódy) se do Antaresu zadávají vždy, je to povinné.
 - Hlášení za vliv jen jednou denně a ne v přesčasu.
 - Do Antaresu zadávat jen to, co karta řekne.
+- Přesun na jinou lokaci stojí hodinu.
+- Žetony dovedností se neobnovují.
+
+## Slovníček
+
+| Česky (❓ = pracovní překlad) | Anglicky |
+| --- | --- |
+| karta pátrání | lead card |
+| pátrat hlouběji | Dig Deeper |
+| žeton dovedností | Skill token |
+| hlášení | Write a report |
+| vliv | Authority token |
+| stres | Stress token |
+| přesčas | Overtime |
+| Ústředí | Headquarters |
+| značka týmu ❓ | Investigation Team (IT) marker |
+| ukazatel času · ukazatel dne ❓ | Time marker · Day marker |
+| značka použité schopnosti ❓ | Used Ability token |
+| další stopy ❓ | Further Leads |
+| vyšetřovatel ❓ | investigator |
+| policejní oddělení Richmond ❓ | Richmond PD |
+| laboratoř ❓ | The Lab |
+| soudní budova ❓ | The Courthouse |
+| terén ❓ | Fieldwork |
+| závěrečná zpráva | Final Report |
+| podpis (stopy) ❓ | Signature |
+| dějová karta ❓ | Plot card |
+| konzultant ❓ | Consultant |
+| kniha případů ❓ | Casebook |
+| úroveň stresu (nízká · střední · vysoká) ❓ | Stress Level (LSL · MSL · HSL) |
+| Výzkum · Technika · Vnímání · Výslech · univerzální ❓ | Research · Technology · Perception · Questioning · Wild |
+
+---
+
+# Záložka: Učíme se hrát
+
+# Učíme se hrát
+
+**Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit podle české krabice
+
+## Než začneš
+
+Hru se nauč při prvním případu, pravidla vysvětli za 10 minut a zbytek se naučí hrou. Hráči spolu nesoutěží.
+
+- Polož desku, na Ústředí dej značku týmu, ukazatel času na 8:00, ukazatel dne na den 1.
+- Každý hráč si vybere vyšetřovatele a vezme žeton dovedností z rohu karty. Nepoužité vyšetřovatele otoč na stranu konzultanta a vezmi jejich žetony. Všechny žetony dej do společné zásoby.
+- Do zásoby dej počáteční vliv podle úvodu případu.
+- Otevři antaresdatabase.com, zvol kampaň a případ. Vezmi balíček případu, **neprohlížej ho a nemíchej.** Přečti úvod a zvláštní pravidla v Knize případů.
+- Připrav papír na poznámky a mapu spojitostí.
+- 🔧 Hlavní myšlenka: čas je peníze. Každý krok stojí hodiny a hodiny jsou ukazatel úspěchu.
+
+## Komiks
+
+[[obrázek detektiv-po-stopach-zlocinu-1: komiks · první ráno vyšetřování, jedna karta pátrání od začátku do konce]]
+
+Komiks ukazuje první ráno prvního případu bez jakéhokoli obsahu případu: jak se vyřídí jedna karta pátrání.
+
+Obsah obrázku, 6 panelů:
+
+1. **Ráno na Ústředí.** Je 8:00 prvního dne, tým stojí na Ústředí. Hráči čtou seznam karet pátrání z úvodu případu a domlouvají se, kterou stopu vyberou.
+2. **Hledání karty.** Hráč projde balíček a čte jen čísla v horní části karet. Najde kartu, kterou si tým vybral, a vytáhne ji. Rub nečte.
+3. **Přesun a čas.** Karta je v jiné lokaci. Tým přesune značku týmu na tu lokaci a posune ukazatel času o 1 hodinu.
+4. **Čtení a pokyny.** Hráč posune čas o hodiny uvedené na kartě, přečte kartu nahlas a splní pokyny. Karta může poslat tým do databáze Antares, kde se zadá jen to, co karta řekne.
+5. **Pátrat hlouběji?** Karta nabízí odkaz „pátrat hlouběji“ za žeton dovedností. Tým se rozhodne hned: zaplatí žeton a přečte rub, nebo nezaplatí.
+6. **Odložení a další stopy.** Tým zapíše další stopy, které karta nabídla, a odloží kartu na pravou stranu desky. Pokud pátral hlouběji, odloží ji vlevo. Pak se rozhodne, co dál.
+
+## Kolo 1 krok za krokem
+
+Kolem se tu myslí první den. Celý tým hraje společně.
+
+1. **Vyber stopu** ze seznamu v úvodu případu. Zvaž, kolik času asi stojí podle lokace: Ústředí 1–2 hodiny, Richmond PD a soudní budova 2–3 hodiny, laboratoř až 4 hodiny, terén aspoň 2 hodiny. ❓ lokace
+2. **Najdi kartu** a přesuň tým, pokud je v jiné lokaci (1 hodina).
+3. **Posuň čas** o hodiny na kartě a **přečti kartu nahlas**.
+4. **Splň pokyny** (čti další karty, zadej data do Antaresu, přidej vliv…).
+5. **Zadej podpis** do sekce Signature, pokud na něj narazíš. Je to povinné.
+6. **Pátrat hlouběji?** Když máš žeton, rozhodni hned. Šetři žetony, jsou na celý případ.
+7. **Zapiš další stopy** a odlož kartu.
+8. **Hlášení:** jednou denně a ne v přesčasu zaplať 1 hodinu a přidej 1 vliv.
+9. **Konec dne:** ve 16:00 ukonči den, nebo pracuj v přesčase za stres. Pak den +1, čas 8:00, tým na Ústředí, sundej značky použitých schopností. Proberte poznámky a sepište dostupné stopy.
+
+💡 Napovídej: „Kolik času stojí tahle stopa a stojí nám za to?“
+
+## Kolo 2 a 3
+
+- Zkus **schopnost vyšetřovatele**. Jednou denně, použiješ ji na jakékoli lokaci, vyžaduje vliv.
+- Zkus **internet** u symbolu wifi. Je zdarma a pomáhá s pochopením.
+- Sleduj **úrovně stresu při výsleších**: nízká úroveň je asi pravda, vysoká úroveň asi lež nebo emoce, střední je nejasná.
+- Hlídej **vliv** a **žetony dovedností**. Bez nich nepůjde pátrat hlouběji ani platit za stopy.
+- Zkus **přesčas** až ke konci, když přesně víš, co za něj získáš.
+
+⏸️ Pauza: projděte, co jste zjistili, a sepište stopy, které zbývají.
+
+## Co dál
+
+- Dohrajte případ do posledního dne a vyplňte závěrečnou zprávu.
+- Po případu si poznamenej, které získané karty máte z obou stran a které jen z líce, a ulož je do vyhrazeného místa v krabici. V dalších případech je smíte číst jako poznámky, ale nesmíte s nimi dělat žádné akce. Ostatní karty případu se už nepoužijí. Žetony se pro další případ připraví znovu podle přípravy.
+- Příští případ hrajte po pár dnech jen s poznámkami, proto si po skončení případu sepište hlavní fakta.
+- U stolu vysvětluj z taháku a dej spoluhráčům pomocnou kartu.
+
+---
+
+# Záložka: Výklad
+
+# Výklad: Detektiv: Po stopách zločinu
+
+26\. 11. 2026
+
+**Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit podle české krabice
+
+## Tahák na stůl
+
+**Vydání:** české, REXhry (prodává i Tlama Games). Základní hra s 5 propojenými případy, 1–5 hráčů. Pravidla jsou z oficiálních anglických pravidel Portal Games, pojmy z českého vydání jsou v záložce Pro hráče. ❓
+
+🔧 **Příprava stolu:** deska, značka týmu na Ústředí, ukazatel času na 8:00, ukazatel dne na den 1. Každý hráč si vybere vyšetřovatele a vezme žeton dovedností. Společná zásoba žetonů (dovedností, vlivu, stresu). Balíček případu **nerozdělovat, neprohlížet**. Kniha případů zavřená, otevřít jen úvod případu. Papír na poznámky a web antaresdatabase.com.
+
+### Blok 1 · O čem to je a jak se vyhrává
+
+🗣️ „Jste tým vyšetřovatelů nové agentury Antares. Řešíte vraždu a máte na to omezený počet dnů. Na konci odpovíte v závěrečné zprávě na otázky a podle počtu správných odpovědí vyhrajete, nebo prohrajete. Čas je největší nepřítel: den má jen 8 hodin.“
+
+- Hra je **kooperativní**: všechno rozhodujete společně, nejsou tahy.
+- Případ je balíček karet, který se **neprochází**: karty se berou jen na pokyn.
+- Žádná karta neřekne „vyhráli jste“. Odpovědi musíte odvodit.
+
+⏸️ Pauza na otázky.
+
+### Blok 2 · Den a čas
+
+🗣️ „Každý den má osm pracovních hodin, od osmi do čtyř. Všechno, co děláte, stojí hodiny, kromě databáze Antares a internetu.“
+
+- **Co stojí čas:** přesun týmu na jinou lokaci 1 h; karta pátrání podle hodin na kartě; hlášení 1 h.
+- **Konec dne:** kdykoli, nejpozději po 16:00. Pak den +1, čas na 8:00, tým zpět na Ústředí, schopnosti znovu.
+- **Přesčas:** po 16:00 můžete pracovat dál. Každá hodina přesčasu dá 1 žeton stresu.
+- **Limit stresu** z úvodu případu: když ho zásoba dosáhne, vyšetřování okamžitě končí a jde se do závěrečné zprávy.
+- Každý žeton stresu stojí na konci 1 bod.
+
+🔴 **Častá chyba:** zapomenout, že i přesun na jinou lokaci stojí hodinu.
+
+⏸️ Pauza na otázky.
+
+### Blok 3 · Stopy a karta pátrání
+
+- **Karta pátrání:** představuje místo činu, svědka, důkaz. Má číslo (#), lokaci a hodiny.
+- **Pět lokací:** Ústředí (rychlé, 1–2 h), policejní oddělení Richmond (2–3 h), laboratoř (až 4 h), soudní budova a terén (aspoň 2 h). ❓
+- **Postup:** najdi kartu podle čísla (čti jen číslo), přesuň tým a čas, přečti nahlas, splň pokyny, zadej podpisy, rozhodni o pátrání hlouběji, zapiš další stopy, odlož.
+- **Vytaženou kartu musíš vyhodnotit.**
+- **Pátrat hlouběji:** zaplať žeton dovedností z karty (místo něj smíš dát univerzální žeton) a přečti rub. Rozhodnout se můžeš, dokud nezačneš další stopu.
+- **Odložení karty:** vpravo, když máš jen líc; vlevo, když máš i rub.
+- **Další stopy:** seznam karet, na které se můžeš vydat později.
+
+🗣️ „Žetony dovedností se neobnovují. Máte je na celý případ, tak s nimi šetřete.“
+
+⏸️ Pauza na otázky.
+
+### Blok 4 · Databáze, internet a závěrečná zpráva
+
+- **Databáze Antares:** zadáváte jen to, co karta řekne (symbol @). Nestojí čas.
+- **Podpisy (signatures)**: vždy je zadejte do sekce Signature. Je to povinné. Web shody najde sám.
+- **Internet:** jen u symbolu wifi. Nestojí čas.
+- **Hlášení:** 1× denně, 1 hodina, ne v přesčasu, dá 1 vliv. Vliv se platí za schopnosti vyšetřovatelů a některé karty.
+- **Schopnost vyšetřovatele:** 1× denně, na jakékoli lokaci. Použitou schopnost označ značkou, která se sundává na konci dne.
+- **Závěrečná zpráva:** po posledním dni v Antaresu. Hlavní otázky nejvíc bodů, shodné podpisy méně, doplňující otázky nejméně. Špatná odpověď −1, „nevím“ 0, žeton stresu −1.
+
+🔴 **Častá chyba:** hledat „poslední kartu“, která vše vyřeší. Taková karta není.
+
+### Co vysvětlit až během hry
+
+- **Dějové karty** (❓): patří k příběhu kampaně, nečtou se, vloží se do pytlíku daného případu.
+- **Konzultanti** (❓): u menšího počtu hráčů přidají žetony dovedností.
+- **Úrovně stresu při výsleších** (nízká · střední · vysoká ❓): signál, jestli osoba lže nebo se rozčiluje.
+- **Konec případu a uložení:** získané karty ulož do krabice; v dalších případech slouží jen jako poznámky, ne k akcím. Balíček dalšího případu otevři až teď. Po skončení případu se už nesmí číst karty, které jste nevytáhli.
+- **Prohra:** případ můžete hrát znovu (balíček vraťte do původního pořadí), nebo pokračovat dalším případem.
+- Vliv nemůže mít v zásobě víc žetonů, než je v krabici.
+
+### Kolo v jednom obrázku
+
+[[obrázek detektiv-po-stopach-zlocinu-2: tah · jeden den vyšetřování od 8:00 do konce dne]]
+
+Obsah obrázku:
+
+1. **Ráno.** Je 8:00, tým je na Ústředí a vybírá stopu.
+2. **Karta pátrání.** Tým najde kartu, případně se přesune (1 h), posune čas o hodiny na kartě, přečte ji, splní pokyny a zadá podpisy do Antaresu.
+3. **Databáze a internet.** Antares a internet nestojí čas.
+4. **Pátrat hlouběji a odložení.** Za žeton dovedností tým přečte rub. Pak kartu odloží a zapíše další stopy.
+5. **Hlášení.** Jednou denně za 1 hodinu tým získá 1 vliv, v přesčasu ne.
+6. **Konec dne.** Ve 16:00 tým den ukončí, nebo pracuje v přesčase za stres. Den +1, čas 8:00, tým na Ústředí.
