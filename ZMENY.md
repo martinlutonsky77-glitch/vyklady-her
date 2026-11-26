@@ -15,3 +15,4 @@
 | 19. 11. 2026 | b6b4849 | Vydání č. 13: komiks k Busu, první obrázek nakreslený přes ChatGPT (WebP). |
 | 19. 11. 2026 | deb999f | Vydání č. 14: průběh kola k Busu, obrázek z ChatGPT (WebP). |
 | 19. 11. 2026 | 27fe157 | Vydání č. 15: Bus – opravené pořadí přípravy (nejdřív budovy, pak linky) ve výkladu i komiksu. |
+| 26. 11. 2026 | 903ef5e | Vydání č. 16: nový výklad Quantum (základ + The Void). |
