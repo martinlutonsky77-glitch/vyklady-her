@@ -11,16 +11,31 @@ const entity = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot
 export const proTisk = html => entity(html.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-// Tabulka v knihovna.md → řádky {hra, vydani, styl, slug, datum}.
+// Řádek „**Hráči:** 2–5 · ➕ s rozšířením X 1–6“ → krátce do seznamu: „2–5 hráčů (➕ 1–6)“.
+export function hraci(md) {
+  const t = (md.match(/^\*\*Hráči:\*\* (.+)$/m) || [])[1];
+  if (!t) return '';
+  const nebo = t.match(/^(\d+) nebo (\d+)/);
+  if (nebo) return `${nebo[1]} nebo ${nebo[2]} hráči`;
+  const casti = t.split(' · ').map(c => c.match(/(\d+)–(\d+)/) || c.match(/(\d+)/))
+    .filter(Boolean).map(m => [+m[1], +(m[2] || m[1])]);
+  if (!casti.length) return '';
+  const rozsah = r => [Math.min(...r.map(x => x[0])), Math.max(...r.map(x => x[1]))];
+  const [a, b] = rozsah(t.includes('➕') ? casti.slice(0, 1) : casti), [c, d] = rozsah(casti);
+  const txt = (x, y) => x === y ? `${x}` : `${x}–${y}`;
+  return `${txt(a, b)} ${b === 1 ? 'hráč' : b <= 4 ? 'hráči' : 'hráčů'}${c !== a || d !== b ? ` (➕ ${txt(c, d)})` : ''}`;
+}
+
+// Tabulka v knihovna.md → řádky {hra, vydani, styl, slug, datum, anotace}.
 export function rozeberKnihovnu(md) {
   const bunky = l => l.trim().slice(1, -1).split(/(?<!\\) \| /).map(s => s.trim().replace(/\\\|/g, '|'));
   return md.split('\n')
     .filter(l => l.startsWith('| ') && !l.startsWith('| Hra |') && !l.startsWith('| ---'))
     .map(l => {
-      const [hra, vydani, styl, odkaz, datum] = bunky(l);
+      const [hra, vydani, styl, odkaz, datum, anotace = ''] = bunky(l);
       const s = (odkaz.match(/\(vyklady\/([a-z0-9-]+)\.md\)/) || [])[1];
       if (!s) throw new Error(`Řádek „${hra}“ nemá odkaz na soubor ve vyklady/.`);
-      return { hra, vydani, styl, slug: s, datum };
+      return { hra, vydani, styl, slug: s, datum, anotace };
     });
 }
 
@@ -54,7 +69,7 @@ export function sestavHru(radek, md, obrazky) {
   const zalozky = rozdelNaZalozky(md).map(z => ({ nazev: z.nazev, html: naHtml(z.md, obrazky) }));
   if (!zalozky.length) throw new Error(`${radek.hra}: text nemá žádnou záložku („# Záložka: …“).`);
   const plny = !zalozky.some(z => z.nazev === 'Pomocná karta');
-  return { ...radek, plny, zalozky };
+  return { ...radek, plny, zalozky, hraci: hraci(md) };
 }
 
 // Porovná nové hry s tím, co je na webu; vrátí přidané, upravené (se seznamem záložek) a odebrané.

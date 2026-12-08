@@ -207,12 +207,12 @@ function render() {
   if (!items.length) { list.innerHTML = '<div class="none">Žádná hra neodpovídá hledání. Zkuste kratší slovo nebo filtr „Vše“.</div>'; return; }
   list.innerHTML = items.map(g => {
     const open = state.open.has(g.slug);
-    const tags = [isNew(g) ? '<span class="tag new">nové</span>' : '', g.plny ? '<span class="tag">celý výklad</span>' : '', isCz(g) ? '<span class="tag">CZ</span>' : '', isSolo(g) ? '<span class="tag solo">sólo</span>' : ''].join('');
+    const tags = [isNew(g) ? '<span class="tag new">nové</span>' : '', g.plny ? '<span class="tag">celý výklad</span>' : '', isCz(g) ? '<span class="tag">CZ</span>' : '', isSolo(g) ? '<span class="tag solo">sólo</span>' : '', g.hraci ? `<span class="tag">${esc(g.hraci)}</span>` : ''].join('');
     return `<section class="row" id="${g.slug}">
       <button class="row-head" aria-expanded="${open}" aria-controls="c-${g.slug}" data-slug="${g.slug}" title="${open ? 'Sbalit' : 'Rozbalit'}">
         <span class="name">${esc(g.hra)}</span><span class="date">${esc(g.datum)}</span>
         <span class="meta">${tags}<span>${esc(g.vydani)}</span></span>
-        <span class="style">${esc(g.styl)}</span>
+        <span class="style">${esc(g.anotace || g.styl)}</span>
       </button>
       ${open ? `<div class="card" id="c-${g.slug}">${karta(g)}</div>` : ''}
     </section>`;
@@ -270,7 +270,7 @@ window.addEventListener('hashchange', zHashe);
     const [k, n] = await Promise.all([fetch('data/katalog.json').then(r => r.json()), fetch('data/novinky.json').then(r => r.json())]);
     HRY = k; NOVINKY = n;
     POSLEDNI = NOVINKY.length ? NOVINKY[0].verze : 0;
-    HRY.forEach(g => { g.hay = fold([g.hra, g.vydani, g.styl, g.text].join(' ')); });
+    HRY.forEach(g => { g.hay = fold([g.hra, g.vydani, g.styl, g.anotace, g.text].join(' ')); });
     if (!HRY.some(isNew) && state.f === 'new') state.f = 'all';
     renderNews();
     render();

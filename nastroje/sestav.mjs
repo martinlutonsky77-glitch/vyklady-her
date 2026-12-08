@@ -35,7 +35,7 @@ function sestav(zapsat, popis) {
   const staryKatalog = cti(path.join(DATA, 'katalog.json'), []);
   const stareObsahy = Object.fromEntries(staryKatalog.map(s => [s.slug, cti(path.join(DATA, 'hry', s.slug + '.json'), null)]).filter(([, o]) => o));
   const { pridano, upraveno, odebrano } = porovnej(hry, stareObsahy, staryKatalog);
-  const udaje = hry.filter(g => { const s = staryKatalog.find(x => x.slug === g.slug); return s && (s.hra !== g.hra || s.vydani !== g.vydani || s.styl !== g.styl || s.datum !== g.datum); });
+  const udaje = hry.filter(g => { const s = staryKatalog.find(x => x.slug === g.slug); return s && (s.hra !== g.hra || s.vydani !== g.vydani || s.styl !== g.styl || s.datum !== g.datum || s.hraci !== g.hraci || s.anotace !== g.anotace); });
 
   console.log(`Her: ${hry.length}, z toho s celým výkladem ${hry.filter(g => g.plny).length}`);
   console.log(`Přibude ${pridano.length}: ${pridano.map(g => g.hra).join(', ') || '–'}`);
@@ -59,7 +59,7 @@ function sestav(zapsat, popis) {
   fs.writeFileSync(path.join(DATA, 'katalog.json'), JSON.stringify(hry.map(g => {
     const hlavni = g.zalozky.find(z => z.nazev === 'Pro hráče') || g.zalozky[0];
     const stara = staryKatalog.find(s => s.slug === g.slug);
-    return { slug: g.slug, hra: g.hra, vydani: g.vydani, styl: g.styl, datum: g.datum, plny: g.plny,
+    return { slug: g.slug, hra: g.hra, vydani: g.vydani, styl: g.styl, datum: g.datum, plny: g.plny, hraci: g.hraci, anotace: g.anotace,
       zalozky: g.zalozky.map(z => z.nazev), verze: zmenene.has(g.slug) ? verze : stara && stara.verze, text: proTisk(hlavni.html).slice(0, 3000) };
   })));
   fs.writeFileSync(path.join(DATA, 'novinky.json'), JSON.stringify(novinky));

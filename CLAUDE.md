@@ -8,7 +8,9 @@ odkaz „Převzato z Claude Docs“ na začátku souboru je jen historie.
 
 ## Kde co je
 
-- `knihovna.md`: seznam her (Hra | Vydání | Styl výkladu | Výklad | Připraveno), řazený podle abecedy.
+- `knihovna.md`: seznam her (Hra | Vydání | Styl výkladu | Výklad | Připraveno | O hře), řazený podle abecedy.
+  „O hře“ = anotace do seznamu na webu: `Žánr · Jedna věta.` (nejvýš 130 znaků, bez názvu, vydavatele a počtu hráčů).
+  Počet hráčů bere web z řádku `**Hráči:** …` na první stránce výkladu.
 - `vyklady/<slug>.md`: jeden výklad. Záložky začínají řádkem `# Záložka: <název>`. Pořadí na webu je
   Pro hráče · Výklad · Učíme se hrát · Příprava. Hra bez celého výkladu má jen záložku `Pomocná karta`.
 - `diagramy/<slug>-<n>.html`: hotový obrázek (`<figure class="schema">…</figure>`). V textu ho zastupuje řádek

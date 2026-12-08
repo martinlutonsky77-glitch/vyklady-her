@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { rozeberKnihovnu, rozdelNaZalozky, naHtml, sestavHru, porovnej, slug } from './prevod.mjs';
+import { rozeberKnihovnu, rozdelNaZalozky, naHtml, sestavHru, porovnej, slug, hraci } from './prevod.mjs';
 
 const TEXT = `<!-- Převzato z Claude Docs -->
 
@@ -35,7 +35,7 @@ test('knihovna: řádky se svislítkem v textu a odkazem na soubor', () => {
   const md = `| Hra | Vydání | Styl výkladu | Výklad | Připraveno |
 | --- | --- | --- | --- | --- |
 | Abyss | České \\| Tlama | Mapa | [abyss](vyklady/abyss.md) | 31. 10. 2026 |`;
-  assert.deepEqual(rozeberKnihovnu(md), [{ hra: 'Abyss', vydani: 'České | Tlama', styl: 'Mapa', slug: 'abyss', datum: '31. 10. 2026' }]);
+  assert.deepEqual(rozeberKnihovnu(md), [{ hra: 'Abyss', vydani: 'České | Tlama', styl: 'Mapa', slug: 'abyss', datum: '31. 10. 2026', anotace: '' }]);
 });
 
 test('knihovna: řádek bez odkazu je chyba', () => {
@@ -78,4 +78,19 @@ test('porovnání: přidaná, upravená a odebraná hra', () => {
   assert.deepEqual(r.pridano.map(g => g.slug), ['b']);
   assert.deepEqual(r.upraveno.map(u => [u.g.slug, u.co]), [['a', ['Výklad']]]);
   assert.deepEqual(r.odebrano, ['C']);
+});
+
+test('hráči: krátký zápis do seznamu, rozšíření v závorce', () => {
+  const h = t => hraci(`x\n**Hráči:** ${t}\n`);
+  assert.equal(h('2'), '2 hráči');
+  assert.equal(h('1'), '1 hráč');
+  assert.equal(h('2–4 ❓'), '2–4 hráči');
+  assert.equal(h('1–6'), '1–6 hráčů');
+  assert.equal(h('3–7 · ➕ s rozšířením Cities 3–8'), '3–7 hráčů (➕ 3–8)');
+  assert.equal(h('2–4 · ➕ se Sadou 2 2–6 ❓'), '2–4 hráči (➕ 2–6)');
+  assert.equal(h('Minions of Mordak 2–6 · Lludwik’s Labyrinth 1–6'), '1–6 hráčů');
+  assert.equal(h('1–4 (hraje se vždy se 4 hrdiny)'), '1–4 hráči');
+  assert.equal(h('1–4 (ve hře vždy 4) ❓ [ověřit 2–3 hráče]'), '1–4 hráči');
+  assert.equal(h('2 nebo 4'), '2 nebo 4 hráči');
+  assert.equal(hraci('bez řádku'), '');
 });
