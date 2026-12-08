@@ -45,8 +45,9 @@ export function rozdelNaZalozky(md) {
   const zalozky = [];
   for (let i = 1; i < casti.length; i += 2) {
     const nazev = casti[i].trim();
-    // Pod nadpisem záložky bývá stejný nadpis ještě jednou; na webu je to záložka sama.
-    const telo = casti[i + 1].replace(/^\s*(---\s*)?/, '').replace(new RegExp(`^# ${nazev.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`, 'm'), '').trim();
+    // Pod nadpisem záložky bývá nadpis ještě jednou (záložka sama nebo „Výklad: hra“) a řádek „Nov 1, 2026 · @Promens“ z dokumentů.
+    const telo = casti[i + 1].replace(/^\s*(---\s*)?/, '').replace(/^# .*\n?/, '')
+      .replace(/^(\w{3} \d{1,2}, \d{4}|\d{1,2}\. \d{1,2}\. \d{4}) · @\S+[ \t]*$/m, '').trim();
     zalozky.push({ nazev, md: telo.replace(/\n---\s*$/, '').trim() });
   }
   const pozice = n => { const i = PORADI_ZALOZEK.indexOf(n); return i < 0 ? 99 : i; };
@@ -57,7 +58,10 @@ export function rozdelNaZalozky(md) {
 export function naHtml(md, obrazky = {}) {
   const sObrazky = md.replace(/^\[\[obrázek ([a-z0-9-]+): (.*?)\]\]$/gm, (_, jmeno, popis) =>
     obrazky[jmeno] ? `\n${obrazky[jmeno].trim()}\n` : `\n<p class="note">Obrázek „${esc(popis)}“ zatím chybí.</p>\n`);
-  return marked.parse(sObrazky, { gfm: true })
+  const tridy = { '🗣': 'say', '🔧': 'me', '🔴': 'err', '⏸': 'pauza' };
+  // Samostatný tučný řádek („**3. Herní kolo**“) je nadpis bloku, aby šel do osnovy.
+  return marked.parse(sObrazky.replace(/^\*\*([^*\n]+)\*\*[ \t]*$/gm, '### $1'), { gfm: true })
+    .replace(/<p>(🗣|🔧|🔴|⏸)/gu, (_, z) => `<p class="${tridy[z]}">${z}`)
     .replace(/<(script|iframe|object|embed)\b.*?(<\/\1>|\/>)/gis, '')
     .replace(/\son[a-z]+="[^"]*"/gi, '')
     .replace(/href="([a-z0-9-]+)\.md"/g, 'href="#$1"')

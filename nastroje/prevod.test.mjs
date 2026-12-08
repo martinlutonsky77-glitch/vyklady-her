@@ -94,3 +94,16 @@ test('hráči: krátký zápis do seznamu, rozšíření v závorce', () => {
   assert.equal(h('2 nebo 4'), '2 nebo 4 hráči');
   assert.equal(hraci('bez řádku'), '');
 });
+
+test('úklid zbytků z dokumentů a značky odstavců', () => {
+  const md = rozdelNaZalozky('# Záložka: Výklad\n\n# Výklad: Hra X\n\nNov 1, 2026 · @Promens\n\n## A\n\ntext')[0].md;
+  assert.ok(!md.includes('@Promens') && !md.includes('# Výklad'), md);
+  assert.ok(md.startsWith('## A'));
+  assert.match(naHtml('🗣️ „Ahoj“'), /<p class="say">/);
+  assert.match(naHtml('🔧 **0. Příprava**'), /<p class="me">/);
+  assert.match(naHtml('🔴 **Častá chyba:** x'), /<p class="err">/);
+  assert.match(naHtml('⏸️ *Pauza na otázky.*'), /<p class="pauza">/);
+  assert.match(naHtml('**3. Herní kolo (blok 2)**'), /<h3>3\. Herní kolo \(blok 2\)<\/h3>/);
+  assert.doesNotMatch(naHtml('**Mapa:** text'), /<h3>/);
+  assert.doesNotMatch(naHtml('obyčejný text'), /class=/);
+});
