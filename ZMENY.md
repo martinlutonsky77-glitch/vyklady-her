@@ -22,3 +22,4 @@
 | 8. 12. 2026 | db486ae | Vydání č. 20: počet hráčů na první stránce 226 výkladů, rozšíření měnící počet hráčů označená ➕ (36 her), 14 her s ❓. Mystic Vale a Nanolith zatím bez řádku (rozpracované). |
 | 8. 12. 2026 | 27192f4 | Vydání č. 21: Helionox: Chronicles – oba obrázky (komiks, průběh éry) překreslené v Gemini místo ChatGPT. |
 | 8. 12. 2026 | 2adda8f | Vydání č. 22: seznam her ukazuje počet hráčů (z řádku Hráči ve výkladu, rozšíření v závorce) a krátkou anotaci místo stylu výkladu (nový sloupec „O hře“ v knihovně, 228 anotací). Celé výklady Middara, Mystic Vale, Nanolith (zkontrolované Opusem, obrázky zatím chybí). |
+| 8. 12. 2026 | 0ce7c84 | Vydání č. 23 (technické): každá hra na vlastní obrazovce s osnovou oddílů, bubliny 🗣️, šedé poznámky 🔧, časté chyby 🔴, přepínač tmavého vzhledu; z výkladů zmizel zdvojený nadpis a anglické datum. Hry se neoznačily jako nové (sestav.mjs --technicke). |
