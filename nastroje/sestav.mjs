@@ -1,7 +1,8 @@
 // Sestaví data webu (data/) z knihovna.md a textů ve vyklady/. Postup popisuje ../CLAUDE.md.
 //   node nastroje/sestav.mjs                 zkušební běh: vypíše, co se změní, nic nezapíše
 //   node nastroje/sestav.mjs --zapsat "popis" zapíše data/ a přidá vydání do novinek
-//   node nastroje/sestav.mjs nahled          spustí web na http://localhost:8123/
+//   ... --zapsat --technicke "popis"         totéž, ale změněný obsah her se v novinkách neoznačí (úprava vzhledu)
+//   node nastroje/sestav.mjs nahled         spustí web na http://localhost:8123/
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
@@ -30,11 +31,14 @@ function nactiHry() {
   return hry;
 }
 
-function sestav(zapsat, popis) {
+// technicke: změna jen ve vzhledu/převodu – vydání dostane číslo a popis, ale hry se neoznačí jako upravené.
+function sestav(zapsat, popis, technicke) {
   const hry = nactiHry();
   const staryKatalog = cti(path.join(DATA, 'katalog.json'), []);
   const stareObsahy = Object.fromEntries(staryKatalog.map(s => [s.slug, cti(path.join(DATA, 'hry', s.slug + '.json'), null)]).filter(([, o]) => o));
-  const { pridano, upraveno, odebrano } = porovnej(hry, stareObsahy, staryKatalog);
+  const { pridano, upraveno: zmeneno, odebrano } = porovnej(hry, stareObsahy, staryKatalog);
+  const upraveno = technicke ? [] : zmeneno;
+  if (technicke) console.log(`Technická úprava: změněný obsah ${zmeneno.length} her se v novinkách neoznačí.`);
   const udaje = hry.filter(g => { const s = staryKatalog.find(x => x.slug === g.slug); return s && (s.hra !== g.hra || s.vydani !== g.vydani || s.styl !== g.styl || s.datum !== g.datum || s.hraci !== g.hraci || s.anotace !== g.anotace); });
 
   console.log(`Her: ${hry.length}, z toho s celým výkladem ${hry.filter(g => g.plny).length}`);
@@ -42,7 +46,7 @@ function sestav(zapsat, popis) {
   console.log(`Změní se obsah ${upraveno.length}: ${upraveno.map(({ g, co }) => `${g.hra} [${co.join(', ')}]`).join('; ') || '–'}`);
   console.log(`Změní se jen údaje v seznamu ${udaje.length}: ${udaje.map(g => g.hra).join(', ') || '–'}`);
   console.log(`Odebere se ${odebrano.length}: ${odebrano.join(', ') || '–'}`);
-  const zmena = pridano.length || upraveno.length || odebrano.length;
+  const zmena = pridano.length || zmeneno.length || odebrano.length;
   if (!zapsat) return console.log('Zkušební běh, nic nezapsáno. Zápis: --zapsat "popis vydání"');
   if (!zmena && !udaje.length) return console.log('Není co zapsat.');
 
@@ -79,4 +83,4 @@ function nahled(port = 8123) {
 
 const arg = process.argv.slice(2);
 if (arg[0] === 'nahled') nahled(arg[1]);
-else sestav(arg.includes('--zapsat'), arg.filter(a => a !== '--zapsat')[0]);
+else sestav(arg.includes('--zapsat'), arg.filter(a => !a.startsWith('--'))[0], arg.includes('--technicke'));

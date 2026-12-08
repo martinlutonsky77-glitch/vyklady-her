@@ -29,6 +29,7 @@ odkaz „Převzato z Claude Docs“ na začátku souboru je jen historie.
 2. `cd nastroje && npm install` (jen poprvé), `npm test`.
 3. `node nastroje/sestav.mjs`: zkušební běh, vypíše, co přibude a co se změní.
 4. `node nastroje/sestav.mjs --zapsat "popis vydání"`: zapíše `data/` a přidá vydání do „Co je nového“.
+   Úprava jen vzhledu nebo převodu (mění HTML všech her): přidej `--technicke`, aby se hry neoznačily jako nové.
 5. `node nastroje/sestav.mjs nahled`: web na http://localhost:8123/, prohlédnout.
 6. Commit do vývojové větve, záznam do `ZMENY.md`. Push a PR dělá Martin.
 
