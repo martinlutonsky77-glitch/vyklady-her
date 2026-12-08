@@ -61,6 +61,8 @@ Komiks ukazuje jeden tah. Při jiné akci se mění jen obrázek 4, ostatní kro
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta (k tisku, A5)
 
 **Tvůj tah:** vyber 1 kartu akce. Číslo její pozice (1–5) je síla akce. Posuň kartu dolů, proveď akci, pak ji vyřaď z řady, karty vlevo od ní posuň o 1 doprava a použitou polož na pozici 1. Efekty V NÁVAZNOSTI až po konci akce.

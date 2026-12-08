@@ -136,6 +136,8 @@ Komiks ukazuje jedno kolo z pohledu jedné příšery. Obrázky 1 až 4 jsou tv�
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Česká pomocná karta
 
 K tisku na jednu stranu A5. Anglické názvy jsou tak, jak jsou na komponentách, česky se píše jen běžná slova.

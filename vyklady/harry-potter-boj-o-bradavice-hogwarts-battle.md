@@ -5,6 +5,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–4 · ➕ s rozšířením Lektvary a zaklínadla 2–5
 ## Česká pomocná karta
 
 | Co | Jak |

@@ -77,6 +77,8 @@ Prohlédni si ho před prvním kolem. Obrázky 3–5 jsou jeden test.
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 **Kolo:** 1 karta stezky → tahy (karta / akce s testem / odpočinek) → cesta (lze-li) → obnova (dober 1, energie, připravit).

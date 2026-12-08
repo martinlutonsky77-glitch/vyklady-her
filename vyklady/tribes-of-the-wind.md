@@ -133,6 +133,8 @@ Komiks ukazuje akci Play an Element Card (zahrát kartu živlu). Barvy karet a e
 
 # Pro hráče
 
+**Hráči:** 2–5
+
 ## Pomocná karta
 
 | Co | Jak |

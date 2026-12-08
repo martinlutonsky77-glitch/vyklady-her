@@ -133,6 +133,8 @@ Oddíl o obsahu krabice je v záložce Výklad, hned za režimy hry.
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 **Značky:** 🗣️ říkáš nahlas · ⏸️ pauza na otázky · 🔴 častá chyba · 💡 tip · ❓ k ověření
 
 ## Česká pomocná karta

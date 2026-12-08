@@ -72,6 +72,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–6
+
 ## Pomocná karta
 
 | Co | Jak |

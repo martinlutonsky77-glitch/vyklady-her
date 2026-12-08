@@ -157,6 +157,8 @@ Body jsou z pravidel Prime Runner Edition ([RulesPal](https://www.rulespal.com/s
 
 # Pro hráče
 
+**Hráči:** 1–4 · ➕ s rozšířením High Caliber Ops 1–6 ❓
+
 ## Česká pomocná karta
 
 **Kolo:** Mission leader (vedoucí mise) otočí kartu Crossfire (Křížová palba) → každý 1 tah po směru hodin.

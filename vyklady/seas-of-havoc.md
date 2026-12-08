@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Česká pomocná karta
 
 **Island (Ostrov):** po řadě 1 Skiff (člun), celkem 3. Jedno místo = jeden Skiff.

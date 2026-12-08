@@ -2,6 +2,8 @@
 
 # Záložka: Pomocná karta
 
+
+**Hráči:** 2–4 · ➕ s rozšířením Underwater 1–4 ❓
 ## Česká pomocná karta
 
 **Pustina · 6 kol · nejvíc bodů přežití**

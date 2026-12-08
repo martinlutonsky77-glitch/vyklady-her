@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 **Hra:** 3 kola = 3 plavby start → Záliv → Maracaibo. Kdo dopluje do Maracaiba: 6 VB + vylepšení lodi, všichni příjem, lodě na start.

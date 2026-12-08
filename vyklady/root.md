@@ -77,6 +77,8 @@ Body „pozor na“ jsou ze Zákona hry Root, často přímo z jeho upozornění
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením Rozšíření Říčního lidu 2–6 · ➕ s rozšířením Mechanické rozšíření 1–4
+
 ## Pomocná karta
 
 **Cíl:** 30 vítězných bodů (nebo dominance). 1 bod za každou soupeřovu odstraněnou stavbu nebo žeton. Za vyrobený předmět tolik bodů, kolik je na kartě.

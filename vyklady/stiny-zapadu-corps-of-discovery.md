@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 | Prostředí | Co dá |

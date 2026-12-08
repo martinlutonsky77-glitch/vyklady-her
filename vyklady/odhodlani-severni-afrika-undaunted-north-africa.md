@@ -146,6 +146,8 @@ Stránky Mindoku jsem otevřel v prohlížeči (automatické načítání vracel
 
 # Pro hráče
 
+**Hráči:** 2 · ➕ s rozšířením Odhodlaní: Posily 1–4
+
 ## Pomocná karta
 
 K tisku na jednu stranu A5. Platí pro základní hru.

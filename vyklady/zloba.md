@@ -84,6 +84,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ❓ **[ověřit podle české krabice]** České názvy jsou pracovní překlad z anglických pravidel.
 
 ## Pomocná karta

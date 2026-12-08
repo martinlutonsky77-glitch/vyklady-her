@@ -139,6 +139,8 @@ Komiks ukazuje jeden celý tah. Ve čtvrtém panelu je příklad obchodu přímo
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 Jedna strana A5 pro každého hráče: tah, platba za akce, body a konec hry.

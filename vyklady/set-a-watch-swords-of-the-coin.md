@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 **Kolo (9×):** hod kostkami → 1 dobrodruh do Campu (tábor) → Merchant (obchodník) → Watch (hlídka) → konec Watch → další Location (místo), Fire (oheň) ±.

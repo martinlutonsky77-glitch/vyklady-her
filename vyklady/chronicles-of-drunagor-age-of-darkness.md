@@ -71,6 +71,8 @@ Komiks ukazuje první kolo Vorna podle Start Here: příprava, pořadí na Initi
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Pomocná karta
 
 Pro každého hráče, po jedné straně A5. Přehled bez vysvětlování. Pojmy jsou anglicky tak, jak jsou na kartách a v pravidlech; v tabulce se poprvé objeví Anglicky (česky), pak už jen anglicky.

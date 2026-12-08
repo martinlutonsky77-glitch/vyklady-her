@@ -63,6 +63,8 @@ Phase 6 první Season: po Season 1 přidáš 1 Invader Card lícem dolů, proto�
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením Solo Mode 1–4
+
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
 ## Slovníček

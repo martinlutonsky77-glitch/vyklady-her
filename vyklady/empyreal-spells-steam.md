@@ -5,6 +5,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–6 · ➕ s rozšířením As Above, So Below 1–8
 ## Česká pomocná karta
 
 | Co | Jak |

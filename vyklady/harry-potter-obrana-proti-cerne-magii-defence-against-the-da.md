@@ -51,6 +51,8 @@ Kroky 1 až 4 jsou jeden tah. Kroky 5 a 6 nastanou, až když figurka dojde na p
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2
 ## Česká pomocná karta
 
 | Co | Jak |

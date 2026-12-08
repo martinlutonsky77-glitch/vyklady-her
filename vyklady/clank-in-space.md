@@ -169,6 +169,8 @@ Komiks ukazuje jeden obvyklý začáteční tah. Když nová karta v nabídce sy
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 ## Pomocná karta
 
 **Cíl:** hacknout 2 datové porty v různých modulech → přístupový kód → artefakt ve velitelském modulu → úniková kapsle v nákladovém prostoru. Nejvíc bodů vyhrává.

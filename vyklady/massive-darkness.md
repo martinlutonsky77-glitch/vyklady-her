@@ -107,6 +107,8 @@ Shadow (stín), Mob (banda), hod, protiútok, tah nepřátel a zkušenosti – c
 
 # Pro hráče
 
+**Hráči:** 1–6
+
 ## Česká pomocná karta
 
 | Co | Jak |

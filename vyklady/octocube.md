@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 Pomocná karta a připomenutí na 2 minuty.
 
 ## Pomocná karta (pro každého hráče)

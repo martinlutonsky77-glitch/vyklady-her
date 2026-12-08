@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 ## Pomocná karta
 
 Pro každého hráče, k tisku na jednu stranu A5. Pojmy jsou tak, jak jsou na komponentách.

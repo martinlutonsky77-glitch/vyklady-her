@@ -195,6 +195,8 @@ Každý tah patří kartě na Initiative. Sýr nepřátel plní Cheese Wheel, Su
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 | Co | Jak |

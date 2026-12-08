@@ -116,6 +116,8 @@ Každý balíček má 5 hrdinů, jejich dashboardy, 18 karet na hrdinu a miniatu
 
 # Pro hráče
 
+**Hráči:** 4–10 ❓
+
 ## Pomocná karta
 
 | Co | Jak |

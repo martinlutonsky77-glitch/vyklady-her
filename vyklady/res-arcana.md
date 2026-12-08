@@ -98,6 +98,8 @@ Osm karet, esence, artefakt, odhození, sklopení a pas.
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením Lux et Tenebrae 2–5
+
 ## Česká pomocná karta
 
 | Co | Jak |

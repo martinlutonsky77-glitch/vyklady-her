@@ -144,6 +144,8 @@ Kontrola po kole 3: kolik událostí zbývá? Tolik máte zhruba dvojic kol na c
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Česká pomocná karta
 
 | Fáze | Co se děje |

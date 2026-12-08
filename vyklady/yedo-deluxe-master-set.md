@@ -7,6 +7,8 @@
 
 # Pro hráče: Yedo
 
+**Hráči:** 1–5
+
 ## Pomocná karta (jedna strana A5, k tisku)
 
 První hra podle pravidel: 6 kol, bez modulů. Pojmy jsou anglicky jako na plánu a kartách, překlad je ve slovníčku níže.

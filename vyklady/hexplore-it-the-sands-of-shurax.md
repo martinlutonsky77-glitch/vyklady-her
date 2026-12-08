@@ -60,6 +60,8 @@ Začínáte na jednom ze dvou HOTtile Connectors, vedle skupiny leží první HO
 
 # Pro hráče
 
+**Hráči:** 1–6
+
 ## Česká pomocná karta
 
 Pro každého hráče, jedna strana A5. Názvy jsou anglicky jako na komponentách; poprvé s českým významem.

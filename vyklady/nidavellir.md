@@ -176,6 +176,8 @@ Pojmy jsou z českých pravidel. Anglické názvy jsem odvodil z anglického př
 
 # Pro hráče
 
+**Hráči:** 2–5
+
 ## Česká pomocná karta
 
 **Kolo** (4 kola v každém věku při 2–3 hráčích, 3 kola při 4–5 hráčích)

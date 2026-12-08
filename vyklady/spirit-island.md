@@ -5,6 +5,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 1–4 · ➕ s rozšířením Jagged Earth 1–6
 ## Česká pomocná karta
 
 | Co | Jak |

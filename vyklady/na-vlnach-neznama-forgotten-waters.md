@@ -113,6 +113,8 @@ Celé kolo: aplikace, plánování na čas, akce podle čísel, ověření, souh
 
 # Pro hráče
 
+**Hráči:** 3–7
+
 ## Česká pomocná karta
 
 | Co | Jak |

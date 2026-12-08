@@ -201,6 +201,8 @@ Každý kapitán má tři akce, souboje jsou jednou z nich; na konci kola se mě
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením Fifth Player expansion 2–5
+
 ## Česká pomocná karta
 
 | Co | Jak |

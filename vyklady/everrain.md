@@ -122,6 +122,8 @@ Komiks ukazuje celý první tah. První hráč táhne první dlaždici Actu 1, p
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 **Kolo:** Player Phase (každý hráč po směru hodin od first playera) → Enemy Phase → první hráč se předá dál.

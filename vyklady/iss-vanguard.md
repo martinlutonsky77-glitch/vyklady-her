@@ -209,6 +209,8 @@ Ostatní:
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta (k tisku, jedna strana A5)
 
 **Průběh kola (Planetary Exploration, průzkum planety):** Start token (žeton začínajícího) → každý Crewmember (člen posádky) po směru hodin: **Actions Step** (2 Actions, akce) → **End Turn Step** (otoč Turn token, žeton tahu, lízni Event, událost) → když odehráli všichni, Turn tokeny zpět a Start token předej komukoli.

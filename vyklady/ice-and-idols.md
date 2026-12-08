@@ -71,6 +71,8 @@ Body výše jsou ověřené podle oficiálních pravidel (PDF z BGG, s. 5–12).
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 ## Pomocná karta
 
 **Ice and Idols · 2–4 hráči · nejvíc bodů**

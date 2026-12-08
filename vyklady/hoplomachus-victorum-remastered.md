@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta: Victorum
 
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · ⏸️ pauza na otázky · ❓ ověřit v krabici

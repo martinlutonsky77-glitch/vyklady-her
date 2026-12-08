@@ -167,6 +167,8 @@ Komiks ukazuje první tah přes Les. U dalších lokací se služebníky platí 
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 **Značky:** 🔴 častá chyba · ❓ ověřit v krabici
 
 ## Česká pomocná karta

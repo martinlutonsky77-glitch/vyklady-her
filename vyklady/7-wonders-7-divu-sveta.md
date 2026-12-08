@@ -143,6 +143,8 @@ Panel 4 je rozcestí: každá karta v ruce je buď budova, nebo podklad pro etap
 
 # Pro hráče: 7 divů světa
 
+**Hráči:** 3–7 · ➕ s rozšířením Cities 3–8
+
 ## Česká pomocná karta
 
 K tisku, jedna strana A5. Pojmy jsou z českých pravidel 2. edice.

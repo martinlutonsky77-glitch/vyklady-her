@@ -59,6 +59,8 @@ Komiks podrobně ukazuje první výběr, další hody jen zkráceně a nakonec v
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 Jedna strana A5 k tisku, bez vysvětlování. Anglické názvy jsou stejné jako na Score sheet (hrací blok) a v pravidlech.

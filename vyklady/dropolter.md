@@ -5,6 +5,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–5
 ## Česká pomocná karta
 
 **DroPolter** · 2–5 hráčů · asi 15 minut · cíl: 5 zvonečků

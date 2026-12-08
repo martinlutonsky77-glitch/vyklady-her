@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1
+
 ## Česká pomocná karta
 
 **Výhra:** vrah bez zdraví i posledního žetonu. **Prohra:** ty totéž. Oba navzájem = výhra.

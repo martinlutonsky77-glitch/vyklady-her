@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením Leviatan 2–5
+
 Dvě stránky k tisku: pomocná karta pro každého hráče a připomenutí pro ty, kdo už hráli. ❓ České pojmy jsou pracovní překlad \[ověřit podle české krabice\].
 
 ## Česká pomocná karta

@@ -5,6 +5,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 1–6
 ## Pro hráče
 
 ### Česká pomocná karta (jedna strana A5, k tisku)

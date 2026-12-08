@@ -78,6 +78,8 @@ Seznam vychází z pravidel, ne z diskusí na BGG (nedostupné).
 
 # Pro hráče
 
+**Hráči:** 1–6
+
 ## Česká pomocná karta
 
 Jedna strana A5 pro každého hráče. Pojmy jsou anglicky, jak jsou na komponentách; český slovníček je pod kartou.

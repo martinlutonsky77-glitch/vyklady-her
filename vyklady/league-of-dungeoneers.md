@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 ❓ Podle Quick Reference Sheet 2.5; hodnoty označené ❓ jsou jen z neoficiálního shrnutí verze 1.

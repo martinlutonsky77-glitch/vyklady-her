@@ -70,6 +70,8 @@ V této hře není kolo rozdělené na fáze, každý hráč prostě hraje svůj
 
 # Pro hráče
 
+**Hráči:** 1–6
+
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · ⏸️ pauza na otázky · ❓ ověřit podle české krabice. Pojmy jsou pracovní překlady ❓ **\[ověřit podle české krabice\]**.
 
 ## Pomocná karta

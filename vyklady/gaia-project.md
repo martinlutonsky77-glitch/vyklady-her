@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 *K tisku, jedna strana. Pojmy jsou podle českých pravidel TLAMA games.*

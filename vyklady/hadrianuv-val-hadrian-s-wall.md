@@ -62,6 +62,8 @@ Komiks ukazuje jeden rok od karty osudu po útok Piktů. Kroky 3 a 4 opakuješ, 
 
 # Pro hráče
 
+**Hráči:** 1–6
+
 ## Česká pomocná karta
 
 | Co | Jak |

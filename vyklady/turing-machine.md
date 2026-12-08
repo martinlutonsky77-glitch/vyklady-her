@@ -66,6 +66,8 @@ Počítáme s příkladem z komiksu výše. Je vymyšlený, aby bylo vidět, jak
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 Přehled bez vysvětlování. Název a termíny viz slovníček níže.

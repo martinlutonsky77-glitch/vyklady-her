@@ -83,6 +83,8 @@
 
 # Pro hráče
 
+**Hráči:** 3–5 · ➕ s rozšířením Embers of a Forsaken Star 1–5
+
 ## Pomocná karta
 
 | Co | Jak |

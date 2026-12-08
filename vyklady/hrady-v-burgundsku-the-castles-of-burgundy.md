@@ -65,6 +65,8 @@ Body výše jsou ověřené podle oficiálních anglických pravidel edice 2019.
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 | Co | Jak |

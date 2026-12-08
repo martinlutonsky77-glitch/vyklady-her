@@ -166,6 +166,8 @@ Komiks ukazuje nejkratší cestu ke kartě kořisti podle příkladu z pravidel 
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 **Příšeří: Hrdinům vstup zakázán** · kooperace 1–4 · všichni proti hrdinům

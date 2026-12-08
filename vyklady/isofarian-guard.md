@@ -62,6 +62,8 @@ Komiks ukazuje první kolo boje Grigoryho s 1-hvězdičkovým Timber Wolf podle 
 
 # Pro hráče
 
+**Hráči:** 1–2
+
 ## Slovníček
 
 Hra používá anglické názvy. České významy jsou jen pomůcka při prvním setkání, dál v záložce i v Pomocné kartě píšeme jen anglicky.

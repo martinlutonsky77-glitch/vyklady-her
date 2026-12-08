@@ -73,6 +73,8 @@ Až zvládneš tréninkové kolo, zahraj si sólo s Rail Barons of the World na 
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–6 · ➕ s rozšířením Rail Barons of the World 1–6
 ## Česká pomocná karta
 
 | Co | Jak |

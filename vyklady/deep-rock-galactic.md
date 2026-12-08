@@ -84,6 +84,8 @@ Podrobné shrnutí je v záložce Výklad, oddíl Rozšíření. Pravidla jsou z
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 | Co | Jak |

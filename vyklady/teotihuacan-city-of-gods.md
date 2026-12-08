@@ -2,6 +2,8 @@
 
 # Záložka: Pomocná karta
 
+
+**Hráči:** 1–4
 ## Pomocná karta (k tisku, A5)
 
 **Tvůj tah:** posuň 1 odemčenou kostku o 1–3 desky po směru hodin a vyber jedno:

@@ -75,6 +75,8 @@ BoardGameGeek vrátil 403, proto jsem forum pravidel neotevřel ❓ **\[ověřit
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 K tisku na jednu stranu A5. Pojmy jsou anglicky tak, jak jsou na komponentách; český význam je ve slovníčku níže.

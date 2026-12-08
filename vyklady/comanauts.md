@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4 ❓
+
 ## Pomocná karta
 
 |  |  |

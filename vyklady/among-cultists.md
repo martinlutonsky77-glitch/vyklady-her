@@ -2,6 +2,8 @@
 
 # Záložka: Pomocná karta
 
+
+**Hráči:** 4–8
 ## Česká pomocná karta
 
 **Among Cultists · vyšetřovatelé proti kultistům · 10 kol**

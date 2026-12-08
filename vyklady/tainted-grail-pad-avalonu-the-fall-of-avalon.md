@@ -64,6 +64,8 @@ Komiks ukazuje jeden první den. Střetnutí se objeví jen tehdy, když ho vyvo
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 Pojmy jsou pracovní, z českých recenzí ❓ \[ověřit podle české krabice\]. Seznam je ve Slovníčku v Přípravě.
 
 ## Česká pomocná karta

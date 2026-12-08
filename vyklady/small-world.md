@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–5 · ➕ s rozšířením Sky Islands 3–6
+
 ## Pomocná karta
 
 **Cíl:** nejvíc Vítězných Mincí po posledním herním kole (8–10 podle mapy). Mince jsou skryté. Remíza: víc žetonů Rasy na mapě (aktivní + v Úpadku).

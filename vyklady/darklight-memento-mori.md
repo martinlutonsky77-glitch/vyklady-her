@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta pro hráče (jedna strana A5)
 
 Pojmy jsou anglicky tak, jak je najdete na kartách a v Rulebooku; český význam je ve slovníčku na konci karty. Ostatní slova jsou česky.

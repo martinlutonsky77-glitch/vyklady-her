@@ -105,6 +105,8 @@ Kroky 1 až 4 se dějí v jednom tahu (kroky 3 a 4 jsou dobrovolné).
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 1–4
 ## Česká pomocná karta
 
 | Co | Jak |

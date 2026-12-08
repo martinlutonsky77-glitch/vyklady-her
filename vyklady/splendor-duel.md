@@ -79,6 +79,8 @@ Pravidla jsou zdrojem pro všechny body níže. BoardGameGeek (fórum pravidel) 
 
 # Pro hráče
 
+**Hráči:** 2
+
 ## Česká pomocná karta
 
 Přehled bez vysvětlování, jedna strana A5. Pojmy jsou podle českého popisu krabice a recenzí. ❓ **\[ověřit podle české krabice\]**

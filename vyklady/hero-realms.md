@@ -148,6 +148,8 @@ Komiks ukazuje první tah se 3 kartami. Hráč B má v prvním tahu 5 karet, a p
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením Character Packs 2–6
+
 ## Pomocná karta
 
 **Cíl:** sraž soupeře na 0 Health (zdraví). Vyhrává poslední naživu. Start: 50 Health.

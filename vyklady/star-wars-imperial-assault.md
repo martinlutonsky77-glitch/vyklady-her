@@ -48,6 +48,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–5 · ➕ s aplikací Legends of the Alliance 1–4 ❓
 ## Česká pomocná karta
 
 | Co | Jak |

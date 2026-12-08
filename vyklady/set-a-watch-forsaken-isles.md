@@ -88,6 +88,8 @@ Body jsou z pravidel a jejich FAQ na [RulesPal](https://rulespal.com/set-a-watch
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 **Kolo (9×):** hod kostkami → 1 dobrodruh do Campu (tábor) → Camp → Merchant (obchodník) → Watch (hlídka) → další Location (lokace), Firewood (dříví) ±. Do Campu každý přesně 2× v kolech 1–8.

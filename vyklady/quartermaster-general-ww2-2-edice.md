@@ -104,6 +104,8 @@ Sólo hra nemá, ale všech 6 zemí si můžeš odehrát sám s otevřenými ruk
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–6
 ## Česká pomocná karta
 
 | Co | Jak |

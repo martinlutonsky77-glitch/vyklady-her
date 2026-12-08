@@ -82,6 +82,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 **Helionox: Chronicles · sólo · poraz Presence (přítomnost soupeře) a měj víc Influence (vlivu) než Opponent (soupeř) Infamy (hanby)**

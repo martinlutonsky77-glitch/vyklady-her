@@ -125,6 +125,8 @@ Komiks ukazuje první tahy: začínáš s prázdným prstencem, nabereš energii
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 ## Česká pomocná karta
 
 Jedna strana A5, k tisku. Názvy s ❓ jsou pracovní, ověřit podle české krabice.

@@ -139,6 +139,8 @@ Rok 1848 má pět kol. V každém kole se Barker posune o jedno místo a přijde
 
 # Pro hráče
 
+**Hráči:** 1–6
+
 ## Pomocná karta
 
 | Co | Přehled |

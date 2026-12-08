@@ -70,6 +70,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Pomocná karta
 
 **Detektiv: Po stopách zločinu · kooperace · cíl: body v závěrečné zprávě**

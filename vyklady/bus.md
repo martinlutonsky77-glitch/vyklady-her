@@ -71,6 +71,8 @@ Pravidlové vlákno BGG nebylo otevřeno (BGG nebylo zkoušeno, výklad je z ofi
 
 # Pro hráče
 
+**Hráči:** 3–5
+
 ## Pomocná karta
 
 | Co | Jak |

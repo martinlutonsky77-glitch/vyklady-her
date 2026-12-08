@@ -160,6 +160,8 @@ Body jsou z oficiálních pravidel a recenzí ([Beyond Solitaire](https://www.be
 
 # Pro hráče
 
+**Hráči:** 2–6
+
 ## Česká pomocná karta
 
 **Kolo:** karta Dragonfire (stará do odhozených = úroveň +1) → tah každého hrdiny od Party Leader (vůdce družiny).

@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Česká pomocná karta
 
 **Cíl:** kdo první získá 4 Trophies, vyhrává hned. Poslední Trophy musí přijít z Fight, Meditate hru neukončí.

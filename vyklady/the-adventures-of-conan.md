@@ -57,6 +57,8 @@ Kontrola po kole 3: máte oba body z Adventure nebo Fight? Jste v tempu.
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 | Symbol | Akce |

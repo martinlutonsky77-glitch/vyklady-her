@@ -170,6 +170,8 @@ Přípravu udělá vysvětlovač sám předem, nováček nic nevybírá.
 
 # Pro hráče
 
+**Hráči:** 2
+
 ## Česká pomocná karta
 
 **Výhra:** 2 vyhrané Struggles (boje). Struggle = žeton Struggle dorazí na tvůj žeton Momentum.

@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 ## Česká pomocná karta (A5 k tisku)
 
 **Vyhrává ten, kdo jako první splní svůj Objective (cíl). Hra končí okamžitě.**

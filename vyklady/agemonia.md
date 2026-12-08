@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 Karta k vytištění na jednu stranu A5 a připomenutí pro hráče, kteří už hráli. Názvy jsou anglicky jako na komponentech, při prvním uvedení s českým významem.
 
 ## Česká pomocná karta

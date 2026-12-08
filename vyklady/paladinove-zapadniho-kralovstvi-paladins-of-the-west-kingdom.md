@@ -5,6 +5,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 1–4
 ## Česká pomocná karta
 
 | Co | Jak |

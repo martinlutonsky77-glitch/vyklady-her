@@ -50,6 +50,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–4
 ## Česká pomocná karta
 
 | Co | Jak |

@@ -69,6 +69,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–6
+
 ## Pomocná karta
 
 | Co | Jak |

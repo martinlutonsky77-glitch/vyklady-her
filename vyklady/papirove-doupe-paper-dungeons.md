@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–8
+
 ## Česká pomocná karta
 
 K tisku na jednu stranu A5. Pojmy jsou z českých pravidel.

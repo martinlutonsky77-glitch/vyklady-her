@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Česká pomocná karta
 
 | Co | Jak |

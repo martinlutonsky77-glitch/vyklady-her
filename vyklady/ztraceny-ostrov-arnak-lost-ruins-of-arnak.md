@@ -61,6 +61,8 @@ Komiks ukazuje jeden obyčejný tah s hlavní akcí Prohledání lokality. Ostat
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta (A5, k tisku)
 
 Podle českých pravidel základní hry. Pro každého hráče jedna strana.

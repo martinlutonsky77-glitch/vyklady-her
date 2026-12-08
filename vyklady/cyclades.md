@@ -155,6 +155,8 @@ Až hráč skončí, dá Offering marker na poslední volné místo Turn tracku.
 
 # Pro hráče
 
+**Hráči:** 2–5 · ➕ s rozšířením Titans 2–6
+
 Dvě strany k tisku: pomocná karta pro každého hráče a připomenutí pro ty, kdo už hráli. Pojmy jsou anglicky, jak jsou na komponentách. U každého poprvé „anglicky (česky)“.
 
 ## Česká pomocná karta

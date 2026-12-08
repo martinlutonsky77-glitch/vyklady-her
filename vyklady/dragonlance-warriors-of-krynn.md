@@ -68,6 +68,8 @@ Všechny body níže jsou z přepisu pravidel (RulesPal), BoardGameGeek nebyl do
 
 # Pro hráče
 
+**Hráči:** 3–5
+
 ## Pomocná karta hráče
 
 K tisku na jednu stranu A5. Pojmy jsou anglicky, jak jsou na kartách (poprvé s českým vysvětlením).

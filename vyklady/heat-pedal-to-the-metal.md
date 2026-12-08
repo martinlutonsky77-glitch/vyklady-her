@@ -67,6 +67,8 @@ První tah hrajete u stolu společně a každý krok jednou nahlas zopakujete. A
 
 # Pro hráče
 
+**Hráči:** 1–6 · ➕ s rozšířením Hustý déšť 1–7 · ➕ s rozšířením Tunelové vidění 1–7 · ➕ s rozšířením Kamenité cesty 1–7 ❓
+
 ## Pomocná karta
 
 K vytištění pro každého hráče. Jen přehled, bez vysvětlování.

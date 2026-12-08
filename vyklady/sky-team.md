@@ -65,6 +65,8 @@ Hod pro nácvik: pilot (modré) 2, 4, 5, 6; kopilot (oranžové) 1, 3, 4, 6. Př
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2
 ## Česká pomocná karta
 
 | Co | Jak |

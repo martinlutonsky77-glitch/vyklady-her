@@ -68,6 +68,8 @@ Tady je jeden celý tah z pravidlového listu, jen jinými slovy. „Kolo“ je 
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ❓ **\[ověřit podle české krabice\]** České názvy jsou pracovní překlad, přepiš je podle karet z krabice.
 
 ## Česká pomocná karta

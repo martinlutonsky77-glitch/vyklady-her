@@ -57,6 +57,8 @@ Komiks ukazuje tah, který uděláš hned po přípravě: pohyb, koupě karty a 
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 Jedna strana k tisku. Anglické názvy jsou stejné jako na komponentách. Český význam je při prvním výskytu v závorce a ve Slovníčku dole.

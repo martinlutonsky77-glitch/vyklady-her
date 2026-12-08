@@ -124,6 +124,8 @@ Tento postup je pro to, aby ses Azul naučil sám nebo ve dvou, než ho budeš v
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 ## Česká pomocná karta
 
 **Průběh kola**

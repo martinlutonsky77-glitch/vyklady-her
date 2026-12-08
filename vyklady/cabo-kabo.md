@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 Pomocná karta je určená k tisku, jedna strana A5 pro každého hráče. Připomenutí na dvě minuty je pro ty, kdo už Kabo hráli.
 
 ## Česká pomocná karta

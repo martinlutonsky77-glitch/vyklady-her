@@ -82,6 +82,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–2
+
 ## Česká pomocná karta
 
 | Fáze | Co děláš |

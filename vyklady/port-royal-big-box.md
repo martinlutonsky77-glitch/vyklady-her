@@ -56,6 +56,8 @@ Panely 2 a 3 jsou dvě možnosti téže chvíle: bez šavlí tah končí, se ša
 
 # Pro hráče
 
+**Hráči:** 2–5 · ➕ s rozšířením Kontrakty 1–5 · ➕ s rozšířením Dobrodružství začíná… 1–5
+
 ## Pomocná karta
 
 | Co | Jak |

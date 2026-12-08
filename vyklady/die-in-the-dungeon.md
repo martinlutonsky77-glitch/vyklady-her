@@ -79,6 +79,8 @@ Body vycházejí z pravidel a recenze; vlákna z fóra pravidel na BGG zatím za
 
 # Pro hráče
 
+**Hráči:** 1–2
+
 ## Česká pomocná karta
 
 **DIE in the Dungeon! · sólo · splň cíl mapy**

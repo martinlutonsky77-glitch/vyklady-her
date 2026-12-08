@@ -126,6 +126,8 @@ V Tavern (hospoda) máš 4 figurky, třeba 3 rolníky a 1 Corruption (zkaženost
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–4 · ➕ s rozšířením The Four Towers and Solo Expansion 1–4
 ## Česká pomocná karta
 
 | Co | Jak |

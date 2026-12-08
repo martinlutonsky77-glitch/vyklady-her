@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–7 ❓
+
 ## Pomocná karta
 
 Jedna strana A5 pro každého hráče. Anglické názvy jsou jako v pravidlech, česky jen při prvním použití.

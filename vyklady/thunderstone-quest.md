@@ -55,6 +55,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením Barricades 1–6
+
 ## Česká pomocná karta
 
 | Co | Jak |

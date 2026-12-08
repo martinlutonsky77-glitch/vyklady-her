@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–6
+
 ## Česká pomocná karta
 
 **Cíl:** společně splníte všechny **Scenario Objectives** (cíle scénáře) dřív, než se naplní některá podmínka prohry. Vyhráváte a prohráváte všichni spolu a vyhrát může jen družina, kde přežili všichni.

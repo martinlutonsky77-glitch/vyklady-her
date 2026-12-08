@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4 · ➕ s rozšířením Zvonkobraní 1–6
+
 ## Pomocná karta
 
 Pro každého hráče, jedna strana A5. Pojmy jsou z českých pravidel.

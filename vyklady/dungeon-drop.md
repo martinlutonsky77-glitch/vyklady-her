@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4 · ➕ s rozšířením Wizards and Spells 1–5
+
 ## Pomocná karta
 
 Jedna strana A5 pro každého hráče (dokument jde exportovat do PDF a vytisknout). Herní pojmy jsou anglicky, jak jsou na kartách. U prvního výskytu je česky v závorce, souhrn je ve Slovníčku níže.

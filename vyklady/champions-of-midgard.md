@@ -127,6 +127,8 @@ Kontrola po kole 3: máš aspoň 2 poražené nepřátele a víš, co chce tvoje
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením The Dark Mountains 2–5
+
 ## Česká pomocná karta
 
 | Fáze | Co se děje |

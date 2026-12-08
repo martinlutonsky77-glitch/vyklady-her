@@ -68,6 +68,8 @@ Pravidla ukazují ruku s jedním z nejvyšších počtů bodů. Zkus si ji spoč
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–6
 ## Pro hráče
 
 ### Česká pomocná karta (A5, k tisku)

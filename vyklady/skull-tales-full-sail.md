@@ -2,6 +2,8 @@
 
 # Záložka: Pomocná karta
 
+
+**Hráči:** 1–5
 ## Česká pomocná karta
 
 **Skull Tales · Dobrodružství · splň cíle dřív, než dojde vlajka**

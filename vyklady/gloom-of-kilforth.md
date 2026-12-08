@@ -52,6 +52,8 @@ Sólo hraješ podle kooperativních pravidel s jedním hrdinou proti jednomu Pra
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 1–4
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
 ## Česká pomocná karta

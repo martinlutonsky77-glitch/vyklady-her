@@ -144,6 +144,8 @@ Obě rozšíření jsou podle webu Mindoku k 5. 11. 2026 vyprodaná a dotisk se 
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením Kořenářky 2–5
+
 Dva vytištěné listy pro každého hráče: pomocná karta a připomenutí pro ty, kdo už hráli.
 
 ## Česká pomocná karta

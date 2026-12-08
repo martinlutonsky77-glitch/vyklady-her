@@ -154,6 +154,8 @@ Komiks ukazuje tah jednoho hrdiny se dvěma akcemi (cestování a interakce) a p
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Pomocná karta
 
 | Co | Jak |

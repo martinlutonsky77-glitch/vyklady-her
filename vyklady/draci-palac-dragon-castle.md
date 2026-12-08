@@ -139,6 +139,8 @@ Komiks ukazuje jeden celý tah od výběru kamene po svatyni. Ve skutečné hře
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 **Tah: nejdřív 1 dostupný kámen z vrchního patra, pak jedna akce:**

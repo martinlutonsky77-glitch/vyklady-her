@@ -147,6 +147,8 @@ Komiks ukazuje tvůj první tah jako STO s akcí Ally. Jako STS bys na primitive
 
 # Pro hráče
 
+**Hráči:** 1–6
+
 ## Pomocná karta
 
 | Co | Jak |

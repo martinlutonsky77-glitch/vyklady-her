@@ -56,6 +56,8 @@ Den 1 = zvláštní Encounter 001.
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 | Co | Jak |

@@ -71,6 +71,8 @@ Podrobnější popis jednotlivých krabic je v záložce Výklad, oddíl Krabice
 
 # Pro hráče
 
+**Hráči:** 1–4 · ➕ s rozšířením Resistance 1–6 · ➕ s rozšířením Secret Weapons 1–6
+
 ## Pomocná karta pro hráče
 
 Jedna strana A5 k tisku. Názvy jsou anglicky, jak jsou na komponentách.

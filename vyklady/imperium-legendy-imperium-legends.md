@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ❓ České pojmy jsou pracovní překlad, \[ověřit podle české krabice\]. Anglické názvy jsou ve slovníčku v záložce Příprava.
 
 ## Pomocná karta

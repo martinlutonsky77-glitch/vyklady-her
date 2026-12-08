@@ -108,6 +108,8 @@ Karty, Sails (plachty), nová deska, Influence (vliv), bitva v Battle ship (vě�
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 | Co | Jak |

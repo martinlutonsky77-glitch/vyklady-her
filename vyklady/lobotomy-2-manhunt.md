@@ -91,6 +91,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Pomocná karta
 
 | Co | Jak |

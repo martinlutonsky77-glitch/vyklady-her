@@ -66,6 +66,8 @@ V druhém a třetím kole už znáš rytmus. Zaměř se na to, co je nově:
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 Tisknutelné přehledy pro hráče u stolu. Herní pojmy jsou podle českých pravidel Mindoku, anglické názvy jsou jen ve slovníčku.
 
 ## Česká pomocná karta

@@ -127,6 +127,8 @@ Komiks ukazuje obecný tah. V první kampani tvůj první tah přesně povede P�
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 | Krok | Co děláš |

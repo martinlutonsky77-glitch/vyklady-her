@@ -78,6 +78,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením The Fey 2–5
+
 ## Pomocná karta
 
 | Co | Jak |

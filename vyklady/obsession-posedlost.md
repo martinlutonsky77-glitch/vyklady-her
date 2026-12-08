@@ -154,6 +154,8 @@ Vlákna z BoardGameGeek jsem nenačítal (server často vrací chybu 403), proto
 
 # Pro hráče
 
+**Hráči:** 1–4 · ➕ s rozšířením Upstairs, Downstairs 1–6 · ➕ s rozšířením Wessex 1–5 ❓
+
 ## Pomocná karta
 
 Pro každého hráče, k tisku. České pojmy jsou pracovní ❓ \[ověřit podle české krabice\].

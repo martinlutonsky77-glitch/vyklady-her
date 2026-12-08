@@ -101,6 +101,8 @@ Planet X má sólo v aplikaci, takže se hru nejlépe naučíš sám.
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 1–4
 ## Česká pomocná karta
 
 | Co | Jak |

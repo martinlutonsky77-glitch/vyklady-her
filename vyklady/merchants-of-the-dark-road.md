@@ -127,6 +127,8 @@ Komiks ukazuje jeden zjednodušený tah. Hodnoty kostek jsou jen příklad, dist
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
 ## Pomocná karta

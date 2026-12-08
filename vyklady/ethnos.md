@@ -70,6 +70,8 @@ Oficiální FAQ ani vlákna z BGG jsem nenašel ani nečetl. Body vycházejí z 
 
 # Pro hráče
 
+**Hráči:** 2–6
+
 ## Pomocná karta
 
 | Co | Jak |

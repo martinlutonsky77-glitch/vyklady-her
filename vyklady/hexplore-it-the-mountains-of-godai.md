@@ -191,6 +191,8 @@ Otevřeno a přečteno 1. 11. 2026.
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 | Co | Jak |

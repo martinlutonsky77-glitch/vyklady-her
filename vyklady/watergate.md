@@ -87,6 +87,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2
 ## Česká pomocná karta
 
 | Co | Jak |

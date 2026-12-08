@@ -2,6 +2,8 @@
 
 # Záložka: Pomocná karta
 
+
+**Hráči:** 1–4
 ## Česká pomocná karta
 
 **Middara · 4 dobrodruzi · splň podmínky střetnutí**

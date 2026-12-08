@@ -201,6 +201,8 @@ Hraješ za fialového. Druhá barva táhne mezi tvými tahy, klidně jednoduše.
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 **Cíl:** nejvíc bodů ctnosti (BC) po 4 kolech. Shoda: víc splněných karet vidění, pak lepší pořadí tahů.

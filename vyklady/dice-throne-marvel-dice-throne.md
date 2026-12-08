@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ se Sadou 2 2–6 ❓
+
 Pomocná karta se hodí k tisku na jednu stranu A5 pro každého hráče, připomenutí je pro ty, kdo už hráli.
 
 ## Česká pomocná karta

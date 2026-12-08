@@ -59,6 +59,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–5
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
 ## Česká pomocná karta

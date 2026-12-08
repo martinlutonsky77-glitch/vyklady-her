@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 **Kolo:** hod kostkami → Camp (tábor; 1 Adventurer – dobrodruh) → Watch (hlídka; ostatní) → neporazíte = exhaust karet a Creature (nestvůra) do Horde (hordy) → další Location (místo; posun ohně).

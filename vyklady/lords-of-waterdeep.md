@@ -145,6 +145,8 @@ Komiks ukazuje ideální první tah s ukázkovým Questem (požadavky jsou jen p
 
 # Pro hráče
 
+**Hráči:** 2–5 · ➕ s rozšířením Scoundrels of Skullport 2–6
+
 ## Pomocná karta
 
 |  |  |

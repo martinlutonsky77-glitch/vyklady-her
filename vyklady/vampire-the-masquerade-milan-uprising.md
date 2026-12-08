@@ -96,6 +96,8 @@ Co dělá systém (podle webu Teburu a recenzí): deska rozpoznává miniatury a
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 | Co | Jak |

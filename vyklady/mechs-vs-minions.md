@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 🔧 Herní pojmy jsou anglicky jako na kartách. České názvy v závorkách jsou pracovní překlady ❓ \[ověřit podle lokalizace\]. Celý seznam je ve slovníčku v záložce Příprava.
 
 ## Česká pomocná karta

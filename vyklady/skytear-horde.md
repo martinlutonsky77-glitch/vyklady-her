@@ -138,6 +138,8 @@ Komiks ukazuje, jak vypadá první tah od přípravy po otáčení portálu. Č�
 
 # Pro hráče
 
+**Hráči:** 1–2
+
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
 ## Česká pomocná karta

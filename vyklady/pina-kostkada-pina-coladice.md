@@ -80,6 +80,8 @@ BGG fórum pravidel nebylo dostupné (BGG vrací 403), proto body vycházejí z 
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–4
 ## Česká pomocná karta
 
 | Co | Jak |

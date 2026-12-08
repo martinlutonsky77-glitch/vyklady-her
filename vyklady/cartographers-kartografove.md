@@ -69,6 +69,8 @@ Kolo 1 je jaro: časový limit na kartě jara je 8 a ve hře se bodují výnosy 
 
 # Pro hráče
 
+**Hráči:** 1–100
+
 ## Česká pomocná karta
 
 Karta se vejde na jednu stranu A5 a jde vytisknout samostatně. Platí pro Kartografy a Hrdiny.

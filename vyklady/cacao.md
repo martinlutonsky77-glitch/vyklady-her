@@ -61,6 +61,8 @@ Komiks ukazuje příklad tahu z pravidel. Drž se pořadí: chýše, prázdná m
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 ## Pomocná karta
 
 | Část | Co děláš |

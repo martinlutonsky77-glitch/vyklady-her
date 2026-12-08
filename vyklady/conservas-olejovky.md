@@ -95,6 +95,8 @@ Sáček, lov, trh, nová loď, údržba a rozmnožení.
 
 # Pro hráče
 
+**Hráči:** 1
+
 ## Česká pomocná karta
 
 | Co | Jak |

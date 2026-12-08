@@ -57,6 +57,8 @@ Komiks ukazuje jeden tah. V dalších kolech přibude čutora, fotka, vybavení 
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 Dvě stránky k tisku: pomocná karta pro každého hráče a připomenutí pro ty, kdo už hráli. České pojmy jsou pracovní ❓.
 
 ## Česká pomocná karta

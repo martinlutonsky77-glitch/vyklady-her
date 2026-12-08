@@ -121,6 +121,8 @@
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 1–4 · ➕ s rozšířením pro 5 a 6 hráčů 1–6
 ## Česká pomocná karta
 
 | Co | Jak |

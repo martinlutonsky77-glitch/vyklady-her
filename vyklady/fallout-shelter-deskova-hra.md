@@ -60,6 +60,8 @@ Komiks ukazuje, jak probíhá jedno umístění obyvatele. Kroky 4 a 5 nastanou 
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 Pojmy kromě místnosti, výtahu, předmětu, hrozby, obyvatele, spokojenosti a zdrojů jsou pracovní překlad ❓ \[ověřit podle české krabice\].
 
 ## Česká pomocná karta

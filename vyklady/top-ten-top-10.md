@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 4–9
+
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
 ## Česká pomocná karta

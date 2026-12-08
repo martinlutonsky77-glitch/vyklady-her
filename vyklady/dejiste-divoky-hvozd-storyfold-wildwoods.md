@@ -128,6 +128,8 @@ Kontrola po kole 3: ukazatel světla postupuje a duch není na konci stopy? Jsi 
 
 # Pro hráče
 
+**Hráči:** 1
+
 ## Česká pomocná karta
 
 | Akce | Cíl (úspěchy = ikony) | Za každý úspěch |

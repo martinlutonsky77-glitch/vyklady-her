@@ -151,6 +151,8 @@ Po správném tipu se hádající rozhodne, jestli hádá dál, nebo si vezme ž
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2
 ## Česká pomocná karta
 
 | Co | Jak |

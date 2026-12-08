@@ -78,6 +78,8 @@ Poznámka: výklad je psaný podle PDF pravidel ZM022 (oficiální soubor na ima
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 | Co | Jak |

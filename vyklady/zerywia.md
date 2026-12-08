@@ -82,6 +82,8 @@ Oficiální FAQ jsem nenašel a BGG jsem neotevíral. Níže jsou místa, na kte
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 🔧 **Slovníček** (poprvé anglicky s českým významem, dál už jen anglicky, jak je to na kartách a v pravidlech): **Cycle** (kolo), **Journey Phase** (fáze putování), **Camp Phase** (fáze tábora), **Nix's Phase** (fáze Nix), **Sventovit's Phase** (fáze Sventovita), **Action** (akce), **Explore** (průzkum), **Rest** (odpočinek), **Use the Harbour** (plavba přístavem), **Region Option** (možnost oblasti), **Challenge** (výzva), **Pierce** (průraz), **Rune** (runa), **Shield** (štít), **Banner** (praporec), **Nix dice** (kostky Nix), **Vigor** (síla), **Instinct** (instinkt), **Will** (vůle), **Prime** (prvotní síla), **Offering** (oběť), **Trophy** (trofej), **Taint** (poskvrna), **Dread** (temná podoba), **Injury** (zranění), **Murk** (černá mlha), **Threat** (hrozba), **Incursion** (vpád), **Herald** (posel Nix), **Blackstone** (černý kámen), **Dawnstone** (kámen úsvitu), **Saga** (sága), **Feat** (čin), **Thymor** (země kmene), Attribute (vlastnost), Region (oblast), Critical (kritický výsledek), Murkrift (trhlina), Epic Battle (epická bitva).
 
 ## Česká pomocná karta (A5, k tisku)

@@ -62,6 +62,8 @@ Takhle se Alchymisty naučíš sám podle pravidel, než je poprvé vysvětlíš
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 Karta k vytištění a rychlé připomenutí pro ty, kdo už hráli.
 
 ## Pomocná karta

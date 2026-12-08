@@ -101,6 +101,8 @@ Osud, kostka úsilí, pohyb, místo, test a finále.
 
 # Pro hráče
 
+**Hráči:** 1–3 · ➕ s rozšířením Bound by Fate 1–4
+
 ## Česká pomocná karta
 
 | Co | Jak |

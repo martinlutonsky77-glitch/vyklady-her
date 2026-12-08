@@ -120,6 +120,8 @@ Oficiální pravidla od Lookout Spiele (anglicky): [Rules](https://lookout-spiel
 
 # Pro hráče
 
+**Hráči:** 1–7
+
 Tato záložka je k vytištění: pomocná karta pro každého hráče, připomenutí pro ty, kdo už hráli, přehled kořisti a místností a slovníček. České pojmy jsou pracovní překlady ❓ \[ověřit podle české krabice\].
 
 ## Pomocná karta

@@ -2,6 +2,8 @@
 
 # Záložka: Pomocná karta
 
+
+**Hráči:** 1–4
 ## Česká pomocná karta
 
 **SETI · 5 kol · nejvíc bodů**

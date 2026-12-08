@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 2–4
+
 Pomocná karta pro každého hráče a připomenutí pro ty, kdo už hráli. Každý oddíl jde vytisknout samostatně na jednu stranu A5. České pojmy jsou pracovní ❓ \[ověřit podle české krabice\].
 
 ## Česká pomocná karta

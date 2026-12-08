@@ -78,6 +78,8 @@ Tutorial Clash je Exhibition Clash proti **Ironcast Dead**, hordě Mob. Postavy 
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 **Značky:** 🔴 častá chyba · ❓ ověřit v krabici
 
 ## Česká pomocná karta (A5)

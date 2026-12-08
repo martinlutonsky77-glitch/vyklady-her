@@ -7,6 +7,8 @@
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 Jedna strana A5 pro každého hráče. Názvy z karet zůstávají anglicky; slovníček je první.

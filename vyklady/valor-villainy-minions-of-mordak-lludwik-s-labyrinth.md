@@ -138,6 +138,8 @@ Stav k 1. 11. 2026.
 
 # Pro hráče: Valor & Villainy
 
+**Hráči:** Minions of Mordak 2–6 · Lludwik’s Labyrinth 1–6
+
 ## Česká pomocná karta
 
 Platí pro obě hry. Kde se hry liší, je to uvedeno značkami **MoM** (Minions of Mordak) a **LL** (Lludwik's Labyrinth).

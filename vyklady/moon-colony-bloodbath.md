@@ -70,6 +70,8 @@ Vlákna z BGG jsem nemohl číst (BGG blokuje automatický přístup). Podklad: 
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Pomocná karta
 
 | Co | Jak |

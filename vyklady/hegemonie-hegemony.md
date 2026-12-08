@@ -82,6 +82,8 @@ Kontrola 18. 11. 2026 dočetla česká pravidla (v. 1.2) i na str. 15–37 a cel
 
 # Pro hráče
 
+**Hráči:** 2–4 · ➕ s rozšířením Zkrocení krize 1–4
+
 ## Pomocná karta
 
 Průběh kola (5 kol): **1. Příprava** (od 2. kola) → **2. Akce** (každý 5 tahů: pracující → střední → kapitalisté → stát) → **3. Produkce** (stát → kapitalisté → střední → pracující: produkce zboží a služeb, pokrytí potřeb, kontrola MMF, placení daní) → **4. Hlasování** (doplnění sáčku, hlasování) → **5. Bodování**.

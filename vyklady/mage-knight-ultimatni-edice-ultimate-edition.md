@@ -150,6 +150,8 @@ Seznam vychází z toho, co pravidla zdůrazňují. Vlákna na BoardGameGeek jse
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Pomocná karta
 
 Přehled pro každého hráče, jedna strana. České pojmy jsou pracovní překlad ❓ \[ověřit podle české krabice\].

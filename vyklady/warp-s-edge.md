@@ -155,6 +155,8 @@ Komiks ukazuje jeden tah. Tokeny, které v obrázku 3 zůstaly pod nepřítelem,
 
 # Pro hráče
 
+**Hráči:** 1
+
 ## Pomocná karta
 
 |  |  |

@@ -51,6 +51,8 @@ Sólo má hra jen jako samostatný doplněk **Raiders Solo Variant** ❓ **\[ov�
 
 # Záložka: Pro hráče
 
+
+**Hráči:** 2–4 · ➕ s rozšířením Hall of Heroes 2–5
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
 ## Česká pomocná karta

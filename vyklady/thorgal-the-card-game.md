@@ -131,6 +131,8 @@ Hraj obě strany sám. Prvního destiny playera vyber náhodou, druhý hráč je
 
 # Pro hráče
 
+**Hráči:** 1–4 ❓
+
 ## Pomocná karta
 
 Pro každého hráče, 2 hráči. Dobré vytisknout samostatně (dokument jde exportovat do PDF). Fáze: Gods Fate (osud bohů), Dawn (úsvit), Journey (výprava), Dusk (soumrak). Role: destiny player (hráč v roli osudu) a bane player (hráč v roli zhouby). Další pojmy jsou ve slovníčku na konci záložky.

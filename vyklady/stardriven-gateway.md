@@ -86,6 +86,8 @@ Body jsou z pravidel, hlavně z rámečků „IMPORTANT“, ze stránky s vyjasn
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 **Tah:** 2 akce + volné akce → konec tahu: 1 zkušenost = Promote (povýšit) člena (na Station – stanici – s jeho dovedností) nebo najmout Freelancera (žoldnéře) → držitel žetonu táhne s Warbound.

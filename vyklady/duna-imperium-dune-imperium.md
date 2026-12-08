@@ -129,6 +129,8 @@ Podle oficiální české FAQ ([české FAQ](https://d19y2ttatozxjp.cloudfront.n
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta
 
 | Co | Přehled |

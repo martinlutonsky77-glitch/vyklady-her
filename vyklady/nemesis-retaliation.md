@@ -74,6 +74,8 @@ Body jsou z oficiálních pravidel (čísla stran jsou strany pravidel), ne z di
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Pomocná karta
 
 | Co | Jak |

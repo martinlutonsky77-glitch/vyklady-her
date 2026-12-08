@@ -75,6 +75,8 @@ BoardGameGeek: 403, nezkoušeno znovu.
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ❓ Karta je psaná z neoficiálních zdrojů; před tiskem ji porovnej s pravidly krabice.
 
 ## Pomocná karta (A5, k tisku)

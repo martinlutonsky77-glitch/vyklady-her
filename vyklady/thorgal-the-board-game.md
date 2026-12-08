@@ -124,6 +124,8 @@ Kontrola po kole 3: víte, kolik kol zbývá a co ještě chybí k cíli? Jste v
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 | Akce | Co dělá |

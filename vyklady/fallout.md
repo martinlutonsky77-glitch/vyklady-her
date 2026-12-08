@@ -105,6 +105,8 @@ Průzkum, pohyb, setkání, test, životy s radiací a konec kola.
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Česká pomocná karta
 
 | Co | Jak |

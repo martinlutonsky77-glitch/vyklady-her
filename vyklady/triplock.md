@@ -132,6 +132,8 @@ Seznam vychází z pravidel, ne z diskusí BGG (nedostupné).
 
 # Pro hráče
 
+**Hráči:** 1–2 ❓
+
 ## Pomocná karta
 
 | Část | Přehled |

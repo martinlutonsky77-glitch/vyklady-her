@@ -133,6 +133,8 @@ Komiks ukazuje jeden tah. Panely 3 a 5 jsou dvě ze tří cest, jak kartu použ�
 
 # Pro hráče
 
+**Hráči:** 2
+
 ## Pomocná karta
 
 Pro každého hráče, k tisku. České pojmy jsou pracovní ❓ \[ověřit podle české krabice\].

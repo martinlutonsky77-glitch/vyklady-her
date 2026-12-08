@@ -84,6 +84,8 @@ Strach z neznáma, Yog-Sothoth, Shub-Niggurath, Ithaqua a Godzilla. Popisy rozš
 
 # Pro hráče
 
+**Hráči:** 1–5
+
 ## Pomocná karta
 
 | Co | Jak |

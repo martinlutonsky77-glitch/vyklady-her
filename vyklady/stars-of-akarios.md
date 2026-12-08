@@ -136,6 +136,8 @@ BGG ani oficiální FAQ jsem neotevřel (BGG vrátil 403, FAQ 404), takže každ
 
 # Pro hráče
 
+**Hráči:** 1–4
+
 ## Pomocná karta (jedna strana A5)
 
 **Kolo Space combat** (vesmírného souboje), opakuje se do konce scénáře:
