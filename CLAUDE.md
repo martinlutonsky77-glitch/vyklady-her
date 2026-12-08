@@ -17,6 +17,10 @@ odkaz „Převzato z Claude Docs“ na začátku souboru je jen historie.
   `[[obrázek <slug>-<n>: popis]]`. Když soubor chybí, web napíše „Obrázek … zatím chybí“.
 - `nastroje/`: převod textů na data webu (`prevod.mjs` čisté funkce, `sestav.mjs` práce se soubory, testy).
 - `data/`, `index.html`: hotový web. `data/` se negeneruje ručně, jen přes `sestav.mjs`.
+  Adresa `#slug` otevře hru na vlastní obrazovce (osnova z nadpisů `##`/`###` vlevo, Zpět vrací seznam na stejné místo),
+  přepínač ☀️/🌙 se pamatuje v prohlížeči (`kv-theme`). Převod při tom zahodí nadpis zopakovaný hned pod záložkou
+  a řádek „Nov 1, 2026 · @Promens“; samostatný tučný řádek (`**3. Boj**`) se stane nadpisem v osnově; odstavec
+  začínající 🗣️ / 🔧 / 🔴 / ⏸️ dostane vlastní vzhled (bublina, šedá poznámka pro vykladače, chyba, pauza).
 
 ## Postup
 
