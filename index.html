@@ -132,6 +132,7 @@ header, .d-head { padding-right: 48px; }
 .back { font-size: 14px; color: var(--felt); text-underline-offset: 2px; }
 .d-head { display: grid; gap: 8px; margin-bottom: 18px; }
 .d-head h1 { font-size: clamp(1.7rem, 4.5vw, 2.5rem); }
+.d-head h1:focus { outline: none; }
 .d-head .meta { font-size: 14px; color: var(--muted); }
 .anot { margin: 0; max-width: 70ch; }
 .d-head .card-tools { margin: 6px 0 0; padding-top: 10px; border-top: 1px solid var(--line); }
@@ -229,7 +230,7 @@ const tagy = g => [isNew(g) ? '<span class="tag new">nové</span>' : '', g.plny 
 // Detail hry na vlastní obrazovce: hlavička, záložky, osnova oddílů vlevo, text vpravo.
 function detail(g) {
   const o = obsahy.get(g.slug);
-  const head = `<div class="d-head"><a class="back" href="#" data-back>← Zpět na seznam</a><h1>${esc(g.hra)}</h1>
+  const head = `<div class="d-head"><a class="back" href="#" data-back>← Zpět na seznam</a><h1 tabindex="-1">${esc(g.hra)}</h1>
     <div class="meta">${tagy(g)}<span>${esc(g.vydani)}</span></div>${g.anotace ? `<p class="anot">${esc(g.anotace)}</p>` : ''}`;
   if (!o) return head + '</div><div class="none">Načítám výklad…</div>';
   if (o.chyba) return head + '</div><div class="none">Výklad se nepodařilo načíst. Zkontrolujte připojení a otevřete hru znovu.</div>';
@@ -313,23 +314,30 @@ async function zHashe() {
   const seznam = document.getElementById('seznam'), det = document.getElementById('detail');
   if (!HRY.some(g => g.slug === s)) {
     if (!state.slug) return;
+    const byla = state.slug;
     state.slug = null; det.hidden = true; seznam.hidden = false;
     document.title = 'Knihovna výkladů her';
     render(); scrollTo(0, state.scroll);
+    const r = document.querySelector(`.row-head[data-slug="${byla}"]`); if (r) r.focus({ preventScroll: true });
     return;
   }
   if (!state.slug) state.scroll = scrollY;
   state.zeSeznamu = state.klik === s; state.klik = null;
   state.slug = s; seznam.hidden = true; det.hidden = false;
   renderDetail(); scrollTo(0, 0);
-  if (obsahy.has(s) && !obsahy.get(s).chyba) return;
-  try {
-    const r = await fetch('data/hry/' + s + '.json');
-    if (!r.ok) throw new Error(r.status);
-    obsahy.set(s, await r.json());
-  } catch (e) { obsahy.set(s, { chyba: true }); }
-  if (state.slug === s) renderDetail();
+  if (!obsahy.has(s) || obsahy.get(s).chyba) {
+    try {
+      const r = await fetch('data/hry/' + s + '.json');
+      if (!r.ok) throw new Error(r.status);
+      obsahy.set(s, await r.json());
+    } catch (e) { obsahy.set(s, { chyba: true }); }
+    if (state.slug !== s) return;
+    renderDetail();
+  }
+  document.querySelector('#detail h1').focus({ preventScroll: true });
 }
+// Odkaz na hru v „Co je nového“ se chová jako klik v seznamu (Zpět = krok zpět v prohlížeči).
+document.getElementById('news').addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a) state.klik = a.getAttribute('href').slice(1); });
 window.addEventListener('hashchange', zHashe);
 
 const tema = () => document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
