@@ -24,3 +24,4 @@
 | 8. 12. 2026 | 2adda8f | Vydání č. 22: seznam her ukazuje počet hráčů (z řádku Hráči ve výkladu, rozšíření v závorce) a krátkou anotaci místo stylu výkladu (nový sloupec „O hře“ v knihovně, 228 anotací). Celé výklady Middara, Mystic Vale, Nanolith (zkontrolované Opusem, obrázky zatím chybí). |
 | 8. 12. 2026 | 0ce7c84 | Vydání č. 23 (technické): každá hra na vlastní obrazovce s osnovou oddílů, bubliny 🗣️, šedé poznámky 🔧, časté chyby 🔴, přepínač tmavého vzhledu; z výkladů zmizel zdvojený nadpis a anglické datum. Hry se neoznačily jako nové (sestav.mjs --technicke). |
 | 8. 12. 2026 | 1c39dea | Vydání č. 24: obrázky z Gemini u HEXplore It: The Valley of the Dead King a The Forests of Adrimon (komiks prvního kola, průběh kola). |
+| 9. 12. 2026 | 4a8b105 | HEXplore It: opravené komiksy po kontrole Opusem (Vol. I panel Event jen dva hrdinové a místo bosse, Vol. II kolečko Fate Trackeru bez chybných čísel). Bez nového vydání. |
