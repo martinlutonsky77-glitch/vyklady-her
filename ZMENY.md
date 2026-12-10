@@ -25,3 +25,4 @@
 | 8. 12. 2026 | 0ce7c84 | Vydání č. 23 (technické): každá hra na vlastní obrazovce s osnovou oddílů, bubliny 🗣️, šedé poznámky 🔧, časté chyby 🔴, přepínač tmavého vzhledu; z výkladů zmizel zdvojený nadpis a anglické datum. Hry se neoznačily jako nové (sestav.mjs --technicke). |
 | 8. 12. 2026 | 1c39dea | Vydání č. 24: obrázky z Gemini u HEXplore It: The Valley of the Dead King a The Forests of Adrimon (komiks prvního kola, průběh kola). |
 | 9. 12. 2026 | 4a8b105 | HEXplore It: opravené komiksy po kontrole Opusem (Vol. I panel Event jen dva hrdinové a místo bosse, Vol. II kolečko Fate Trackeru bez chybných čísel). Bez nového vydání. |
+| 10. 12. 2026 | e63e3f9 | Vydání č. 25: obrázky z Gemini u Xia: Legends of a Drift System (komiks tahu obchodníka, schéma tahu); komiks po kontrole Opusem opravený (žeton na kartě Engine, správné nápisy M-22 Engine). |
