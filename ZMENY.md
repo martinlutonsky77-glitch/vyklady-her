@@ -27,3 +27,4 @@
 | 9. 12. 2026 | 4a8b105 | HEXplore It: opravené komiksy po kontrole Opusem (Vol. I panel Event jen dva hrdinové a místo bosse, Vol. II kolečko Fate Trackeru bez chybných čísel). Bez nového vydání. |
 | 10. 12. 2026 | e63e3f9 | Vydání č. 25: obrázky z Gemini u Xia: Legends of a Drift System (komiks tahu obchodníka, schéma tahu); komiks po kontrole Opusem opravený (žeton na kartě Engine, správné nápisy M-22 Engine). |
 | 10. 12. 2026 | 0105595 | Web si data her vždy ověří u serveru, takže nové vydání je vidět hned (dřív ho prohlížeč až 10 minut nezobrazil ani po Ctrl+F5). Bez nového vydání. |
+| 11. 12. 2026 | e055adb | Vydání č. 26: Xia – v Přípravě odkaz na sešit v Gemini Notebook a seznam jeho zdrojů. |
