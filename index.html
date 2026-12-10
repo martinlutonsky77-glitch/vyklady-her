@@ -327,7 +327,7 @@ async function zHashe() {
   renderDetail(); scrollTo(0, 0);
   if (!obsahy.has(s) || obsahy.get(s).chyba) {
     try {
-      const r = await fetch('data/hry/' + s + '.json');
+      const r = await fetch('data/hry/' + s + '.json', CERSTVE);
       if (!r.ok) throw new Error(r.status);
       obsahy.set(s, await r.json());
     } catch (e) { obsahy.set(s, { chyba: true }); }
@@ -340,6 +340,8 @@ async function zHashe() {
 document.getElementById('news').addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a) state.klik = a.getAttribute('href').slice(1); });
 window.addEventListener('hashchange', zHashe);
 
+// Data se vždy ověří u serveru (GitHub Pages je jinak 10 min drží v mezipaměti a nové vydání není vidět).
+const CERSTVE = { cache: 'no-cache' };
 const tema = () => document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 function ukazTema() {
   const b = document.getElementById('theme'), tmave = tema() === 'dark';
@@ -357,7 +359,7 @@ ukazTema();
 
 (async () => {
   try {
-    const [k, n] = await Promise.all([fetch('data/katalog.json').then(r => r.json()), fetch('data/novinky.json').then(r => r.json())]);
+    const [k, n] = await Promise.all([fetch('data/katalog.json', CERSTVE).then(r => r.json()), fetch('data/novinky.json', CERSTVE).then(r => r.json())]);
     HRY = k; NOVINKY = n;
     POSLEDNI = NOVINKY.length ? NOVINKY[0].verze : 0;
     HRY.forEach(g => { g.hay = fold([g.hra, g.vydani, g.styl, g.anotace, g.text].join(' ')); });
