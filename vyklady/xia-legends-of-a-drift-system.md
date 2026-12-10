@@ -13,7 +13,7 @@
 - **Missions and Powers:** 54 karet (21 nových ship powers – jedna pro každou hráčskou loď – a 32 misí po 8 kusech ve 4 typech, plus karta pravidel).
 - **Sellsword:** miniatura NPC/lodi, karta NPC/pravidel, u verze Mk II také Ship Mat, Ability Card a Outfit RK-5 Blaster, aby šlo loď použít i jako hráčskou (podle prodejců).
 - **BGG:** [Xia: Legends of a Drift System](https://boardgamegeek.com/boardgame/144485) (číslo hry z odkazů prodejců, BGG se nepodařilo otevřít).
-- **NotebookLM:** sešit není ověřený. Návrh, co do něj nahrát: PDF pravidel základní hry, sólo pravidla Embers (PDF), odkazy na RulesPal (Embers, FAQ), video návody z webu Far Off Games. První zpráva: „Odpovídej česky, jen z nahraných zdrojů, a u každého tvrzení uveď místo v pravidlech.“ Pak sada 12 otázek ze skillu.
+- **Gemini Notebook:** [Pravidla hry Xia: Legends of a Drift System](https://notebook.google.com/notebook/0ba59446-8fc8-47ab-95c0-c04895296a61) (soukromý sešit, založený 10. 12. 2026). Zdroje: PDF pravidel základní hry, sólo pravidla Embers (PDF), RulesPal (pravidla základní hry, FAQ, Embers, Missions and Powers), recenze Missions and Powers (Fuzzy Llama) a tento výklad. BGG se nenačetl. První zpráva: „Odpovídej česky, jen z nahraných zdrojů, a u každého tvrzení uveď místo v pravidlech.“
 
 ## Rozbor a styl
 
