@@ -29,3 +29,4 @@
 | 10. 12. 2026 | 0105595 | Web si data her vždy ověří u serveru, takže nové vydání je vidět hned (dřív ho prohlížeč až 10 minut nezobrazil ani po Ctrl+F5). Bez nového vydání. |
 | 11. 12. 2026 | e055adb | Vydání č. 26: Xia – v Přípravě odkaz na sešit v Gemini Notebook a seznam jeho zdrojů. |
 | 11. 12. 2026 | d0939b0 | Vydání č. 27: nový výklad The World of SMOG: Rise of Moloch (převzatý z relace na claude.ai, opravený po kontrole Opusem: bonus akce, Cover, oživení, Intermission), obrázky z Gemini (komiks prvního kola, schéma kola), odkaz na sešit v Gemini Notebook. |
+| 11. 12. 2026 | 2966561 | Vydání č. 28: Rise of Moloch upravený podle oficiálního FAQ a errat CMON (Escape damage za každé pole, Crown u Minions a Allies, společný útok Minions, startovní předměty, náhodné vybavení a další upřesnění). |
