@@ -26,7 +26,7 @@
 
 1. 🔴 **Utracený éter jde Nemesis**, ne do zásoby. To je jádro hry, kdo to zapomene, hraje jinou hru.
 2. 🔴 **Pořadí aktivací:** Nemesis pokládá všechny karty lícem dolů první, pak Gentlemen. Sloty nelze přeskakovat.
-3. 🔴 **Escape damage:** kdo opouští pole sousedící s nepřítelem, dostane 1 zranění (jen 1, i když sousedí s více nepřáteli). Ležící (knocked down) a vyřazení nepřátelé se nepočítají.
+3. 🔴 **Escape damage:** kdo opouští pole sousedící s nepřítelem, dostane 1 zranění za každé takové opuštěné pole (i když obchází stále téhož nepřítele; víc sousedních nepřátel ale neznamená víc zranění). Platí pro všechny figurky. Ležící (knocked down) a vyřazení nepřátelé se nepočítají.
 4. 🔴 **Minions a Allies mají jen 1 akci** a aktivují se všichni najednou jednou kartou.
 5. 🔴 **Crown** na kostce útoku: Gentleman se rozhodne (před hodem obránce), zda je to 1 úspěch, nebo 2 éter. U Nemesis je to vždy 1 úspěch.
 6. 🔴 **Vyřazený Gentleman** se sám oživí na začátku své příští aktivace, ale ta aktivace tím končí. Nemesis za každé vyřazení dostane 2 éter.
@@ -64,7 +64,8 @@
 - [CMON: stránka hry](https://www.cmon.com/products/rise-of-moloch/)
 - [CMON: The Gentlemen of Rise of Moloch, Sir Walther Cavendish](https://cmon-frontend.herokuapp.com/news/the-gentlemen-of-rise-of-moloch-sir-walther-cavendish)
 - [Board Game Authority: recenze (o pravidlech)](https://www.boardgameauthority.com/?p=3672)
-- [Scribd: neoficiální FAQ](https://www.scribd.com/document/668440096/SMOG-Rise-of-Moloch-Unofficial-FAQ)
+- [CMON: oficiální FAQ a errata (SMOG FAQ/ERRATA V1.1, PDF)](https://www.cmon.com/wp-content/uploads/2023/06/SMG_FAQ_v01.4.pdf), výklad je podle nich upravený
+- [Scribd: neoficiální FAQ](https://www.scribd.com/document/668440096/SMOG-Rise-of-Moloch-Unofficial-FAQ) (nepodařilo se otevřít)
 - BGG se nepodařilo otevřít a videa jsem neprohlížel. ❓ **[ověřit]** doporučené video si vyber sám.
 
 ---
@@ -83,12 +84,12 @@
 | Kolo | 1. Order: Nemesis položí všechny aktivační karty lícem dolů, pak Gentlemen (rozhoduje Leader). 2. Activation: otáčí se slot 1, 2, … 3. Wrap-Up: oheň, Round token, kontrola konce. |
 | Akce | Gentleman a Agent 2 akce (i stejná dvakrát) + bonus akce (každá jednou za aktivaci). Minions a Allies 1 akce, všichni naráz. |
 | Agility | Body = modrá hodnota Agility. Pohyb o 1 pole 1, otevřít sousední dveře 1, projít oknem 2, předat vybavení sousedovi 1. |
-| Escape damage | Opouštíš pole vedle nepřítele: 1 zranění (jen jednou). |
+| Escape damage | Za každé opuštěné pole vedle nepřítele 1 zranění (i když nepřátel je víc, pořád 1). Platí pro všechny figurky. |
 | Attack | Zbraň → případně 1 éter za éterový efekt → boosty → háž Punch (zblízka) / Trigger (na dálku) → obránce háže Agility → úspěchy minus Dodge a Cover = zranění. |
 | Recover | Odeber až 3 zranění a získej 2 éter. Jen Gentlemen. |
 | Revive | Oživ vyřazeného Gentlemana na sousedním poli. |
 | Special | Dar (Gift), vylepšení nebo schopnost, která stojí akci. |
-| Kostky | Hit = 1 úspěch. Hit+ = 1 úspěch a efekt zbraně. Crown = 1 úspěch, nebo 2 éter (jen Gentlemen). Dodge = v obraně ruší 1 úspěch. Cover = ruší 1 úspěch, jen když má obránce krytí (útok na dálku přes okno nebo figurku). |
+| Kostky | Hit = 1 úspěch. Hit+ = 1 úspěch a efekt zbraně. Crown = 1 úspěch, nebo 2 éter (jen Gentlemen; Nemesis, Minions i Allies vždy 1 úspěch). Dodge = v obraně ruší 1 úspěch. Cover = ruší 1 úspěch, jen když má obránce krytí (útok na dálku přes okno nebo figurku). |
 | Éter | Co Gentleman utratí, dostane Nemesis. Upkeep až na začátku jeho příští aktivace. |
 | Zranění | Zranění = číslo v levém políčku zdraví: lízni Torment. Zranění = celkové zdraví: vyřazen. Nemesis +2 éter. |
 | Oheň | Vstup nebo začátek tahu v ohni: 1 zranění. |
@@ -136,8 +137,8 @@
 Nauč se hru sám za obě strany na kapitole 1 jako One-Shot (Medium Power).
 
 - Rozlož Stage podle Campaign Booku, kapitola 1. Postav figurky, dveře, krabice a další žetony podle obrázku.
-- Nemesis: vezmi dashboardy Agents a Minions z kapitoly, 2 karty Basic Power a 2 navíc (Medium), 2 skryté Chaos karty a 8 Conspiracy Points. Agents berou éter podle svého dashboardu.
-- Gentlemen: vyber 4 (každé povolání nejvýš jednou), každý vezme éter podle čísla u ikony éteru. Rozdej Medium vybavení: 1 Upgrade každému, 2 Upgrady navíc dvěma různým, 3 Common Arsenal, 2 Expert Arsenal, 2 Artefact, 4 Gear.
+- Nemesis: vezmi dashboardy Agents a Minions z kapitoly, 2 karty Basic Power a 2 navíc (Medium), 2 náhodně tažené skryté Chaos karty a 8 Conspiracy Points. Agents berou éter podle svého dashboardu.
+- Gentlemen: vyber 4 (každé povolání nejvýš jednou), každý vezme éter podle čísla u ikony éteru. Každý dostane startovní předměty ze svého dashboardu. Medium vybavení: 1 Upgrade každému, 2 Upgrady navíc dvěma různým (Upgrady si vybírají), 3 Common Arsenal, 2 Expert Arsenal, 2 Artefact, 4 Gear (líže se náhodně a Gentlemen si ho rozdělí).
 - Zvol Leadera, ten rozdá ostatním karty Role.
 - 🔧 Hlavní myšlenka: každý éter, který Gentlemen utratí, přejde k Nemesis. Hlídej si, kolik éteru se přesouvá.
 
@@ -156,10 +157,10 @@ Komiks ukazuje dvě věci: pořadí se skládá naslepo a každý éter Gentleme
 
 ## Kolo 1 krok za krokem
 
-1. **Order:** Nemesis položí všechny své aktivační karty do spodní řady lícem dolů. Potom Gentlemen do horní řady; rozhoduje Leader. Sloty se nepřeskakují.
+1. **Order:** Nemesis položí všechny své aktivační karty do spodní řady lícem dolů. Potom Gentlemen do horní řady; rozhoduje Leader. Sloty se nepřeskakují, desku plníte zleva doprava bez mezer.
 2. **Activation:** otoč slot 1 (horní i spodní řady), pak 2 a tak dál. Figurka, která už není na Stage, se přeskočí (Nemesis ale v tom slotu smí použít Power).
 3. **Gentleman:** na začátku aktivace přejde éter z Upkeep k Nemesis. Pak 2 akce a bonus akce (každou jednou za aktivaci).
-4. **Pohyb (Agility):** body podle modré hodnoty Agility. Odchod od nepřítele = 1 zranění.
+4. **Pohyb (Agility):** body podle modré hodnoty Agility, i diagonálně. Za každé opuštěné pole vedle nepřítele 1 zranění.
 5. **Útok:** vyber zbraň, případně zaplať 1 éter za efekt, hoď Punch nebo Trigger, obránce hází Agility, rozdíl je zranění.
 6. **Nemesis:** Agent má 2 akce. Karta Minions aktivuje všechny Minions, každý 1 akce. Jednou za aktivaci smí Nemesis zaplatit éterem jednu Power. Chaos karty smí hrát kdykoli podle jejich načasování.
 7. **Wrap-Up:** oheň venku zmizí, oheň uvnitř se šíří. Posuň Round token, zkontroluj konec kapitoly. Vezměte si zpět aktivační karty figurek, které jsou na Stage.
@@ -171,7 +172,7 @@ Komiks ukazuje dvě věci: pořadí se skládá naslepo a každý éter Gentleme
 - Zkus **Recover**: odeber 3 zranění a vezmi 2 éter.
 - Zkus **Charge** (1 éter): přiběhni k nepříteli a zaútoč zblízka zdarma.
 - Zkus **Evasion** (1 éter): +3 kostky obrany.
-- Jako Nemesis zkus Chaos aktivaci: Agents a Minions nejednají, ale každá Power se smí použít jednou.
+- Jako Nemesis zkus Chaos aktivaci: Agents a Minions nejednají, ale každá Power se smí použít jednou (zaplacená éterem jako obvykle).
 - Nech jednoho Gentlemana vyřadit a sleduj: Nemesis dostane 2 éter, Gentleman se oživí na začátku své příští aktivace a ta tím skončí.
 
 ⏸️ Pauza: projdi si dashboardy všech čtyř Gentlemen, jejich Gift a Special Skills.
@@ -196,7 +197,7 @@ Komiks ukazuje dvě věci: pořadí se skládá naslepo a každý éter Gentleme
 
 **Vydání:** anglické, základní hra (CMON, 2018). 2 až 5 hráčů: 1 Nemesis, ostatní ovládají dohromady 4 Gentlemen. Rozšíření nejsou v tomto výkladu.
 
-🔧 **Příprava stolu:** Stage podle kapitoly z Campaign Booku. Activation Board vedle, Round token na začátek. Nemesis: dashboardy Agents a Minions z kapitoly (Agents s éterem podle dashboardu), 2 Basic Power, skryté 2 Chaos karty. Gentlemen: 4 dashboardy (každé povolání jednou), éter podle dashboardu, vybavení podle režimu (kampaň: 1 Upgrade každému; One-Shot: Light, Medium, nebo Heavy). Leader a karty Role. Damage, Ether a Torment balíček doprostřed.
+🔧 **Příprava stolu:** Stage podle kapitoly z Campaign Booku. Activation Board vedle, Round token na začátek. Nemesis: dashboardy Agents a Minions z kapitoly (Agents s éterem podle dashboardu), 2 Basic Power, 2 náhodně tažené skryté Chaos karty. Gentlemen: 4 dashboardy (každé povolání jednou), éter podle dashboardu, vybavení podle režimu (kampaň: 1 Upgrade každému; One-Shot: Light, Medium, nebo Heavy). Leader a karty Role. Damage, Ether a Torment balíček doprostřed.
 
 ### Mapa kola (ukaž předem)
 
@@ -222,9 +223,9 @@ Komiks ukazuje dvě věci: pořadí se skládá naslepo a každý éter Gentleme
 
 🗣️ „Každá figurka nebo skupina má aktivační kartu. Nemesis položí všechny své karty lícem dolů do spodní řady jako první. Potom my do horní řady. Pak se otáčí slot jedna, dva a tak dál a figurky jednají v tom pořadí.“
 
-- Sloty se nepřeskakují. Kdo už není na Stage, jeho karta se přeskočí; Nemesis v tom slotu smí dál použít Power.
+- Sloty se nepřeskakují, desku plníte zleva doprava bez mezer. Kdo už není na Stage, jeho karta se přeskočí; Nemesis v tom slotu smí dál použít Power a schopnosti „na začátku/konci aktivace“ přesto proběhnou.
 - **Gentleman** a **Agent** mají každý vlastní kartu. Jedna karta **Minions** aktivuje všechny Minions najednou, stejně jedna karta **Allies** všechny spojence.
-- Nemesis má navíc kartu **Chaos**: když se otočí, Agents ani Minions nejednají, ale Nemesis smí použít každou svou Power jednou.
+- Nemesis má navíc kartu **Chaos**: když se otočí, Agents ani Minions nejednají, ale Nemesis smí použít každou svou Power jednou (éterem se platí jako obvykle).
 - Ve **Wrap-Up** oheň venku zmizí a uvnitř budov se rozšíří o jedno pole od každého ohně. Round token se posune. Karty figurek, které jsou na Stage, se vrátí majitelům.
 
 🔴 **Častá chyba:** skládat karty současně. Nemesis vždy první, Gentlemen až po něm.
@@ -235,8 +236,8 @@ Komiks ukazuje dvě věci: pořadí se skládá naslepo a každý éter Gentleme
 
 🗣️ „Když na tebe přijde řada, máš dvě akce, klidně stejnou dvakrát. Bonus akce jsou navíc zdarma, každou smíš jednou za aktivaci.“
 
-- **Agility:** máš tolik bodů, kolik je modrá hodnota Agility. Pole stojí 1, otevřít sousední dveře 1, projít oknem 2, předat vybavení sousednímu Gentlemanovi 1. Otevřené dveře zmizí natrvalo.
-- 🔴 **Escape damage:** když opouštíš pole vedle nepřítele, dostaneš 1 zranění, i když je nepřátel víc.
+- **Agility:** máš tolik bodů, kolik je modrá hodnota Agility. Pole stojí 1, otevřít sousední dveře 1, projít oknem 2, předat vybavení sousednímu Gentlemanovi 1. Otevřené dveře zmizí natrvalo. Pohyb jde i diagonálně. Okny a otevřenými dveřmi smí procházet každá figurka.
+- 🔴 **Escape damage:** za každé opuštěné pole vedle nepřítele dostaneš 1 zranění, i když obcházíš stále téhož nepřítele (víc nepřátel vedle = pořád 1 za pole). Obejít nepřítele přede dveřmi smíš, ale zaplatíš to.
 - **Attack:** útok zblízka (vedlejší pole, i přes okno), nebo na dálku (potřebuješ zbraň s ikonou střelby a výhled; se značkou krátkého dostřelu nejvýš 4 pole). Stojí-li vedle tebe nepřítel, musíš střílet na něj.
 - **Recover:** odeber až 3 zranění a vezmi si 2 éter.
 - **Revive:** postav vyřazeného Gentlemana na sousedním poli, odeber mu zranění a Torment karty.
@@ -262,14 +263,14 @@ Komiks ukazuje dvě věci: pořadí se skládá naslepo a každý éter Gentleme
 | --- | --- | --- |
 | Hit | 1 úspěch | nic |
 | Hit+ | 1 úspěch a efekt zbraně | nic |
-| Crown | Gentleman: 1 úspěch, nebo 2 éter. Nemesis: 1 úspěch | nic |
+| Crown | Gentleman: 1 úspěch, nebo 2 éter. Nemesis, Minions a Allies: 1 úspěch | nic |
 | Dodge | nic | ruší 1 úspěch |
 | Cover | nic | ruší 1 úspěch, jen v krytí |
 
 - 🔴 Crown se rozhoduje dřív, než obránce hodí.
 - **Cover (krytí, jen útok na dálku):** vede-li výhled přes okno nebo jinou figurku, každý Cover obránce ruší úspěch. Zdi a červené čáry výhled blokují, Rubble ne.
 - **Efekty:** Knockdown (cíl padne, první akcí vstává) a Daze (cíl ztratí 1 éter za ikonu, co nemá, bere jako zranění) platí jen při aspoň 1 zranění. Fire (žeton ohně na pole cíle) při aspoň 1 úspěchu. Spread (další sousední cíl, nikdy nemá Cover), Re-roll (jednou za akci).
-- **Special Skills** (1 éter): **Charge** (doběhni k nepříteli ve výhledu a zaútoč zblízka zdarma; ne na toho, vedle kterého jsi aktivaci začal), **Evasion** (+3 kostky obrany, nestojí akci), **Counterattack** (po útoku jeden útok zpět; protiútok nevyvolá další).
+- **Special Skills** (1 éter): **Charge** (doběhni k nepříteli ve výhledu a zaútoč zblízka zdarma; pohyb nemusí být v přímce, ne na toho, vedle kterého jsi aktivaci začal), **Evasion** (+3 kostky obrany, nestojí akci), **Counterattack** (po útoku jeden útok zpět; protiútok nevyvolá další).
 
 🗣️ „A teď to hlavní. Každý éter, který utratíte, dostane Nemesis. Položí ho na své Powers nebo Agenty a obrátí ho proti vám. Éter u trvalých efektů, Upkeep, k němu přejde na začátku vaší příští aktivace.“
 
@@ -281,8 +282,9 @@ Komiks ukazuje dvě věci: pořadí se skládá naslepo a každý éter Gentleme
 
 **Nemesis**
 
-- **Agent** má 2 akce jako Gentleman, mívá víc zdraví a dary. Escape damage platí i pro něj.
-- **Minions** mají 1 zdraví a 1 akci; útočí-li jich víc na jeden cíl, hází společně: +2 kostky za každého dalšího.
+- **Agent** má 2 akce jako Gentleman, mívá víc zdraví a dary. Escape damage platí pro všechny figurky, i pro Agents, Minions a Allies.
+- **Minions** mají 1 zdraví a 1 akci; útočí-li jich víc na jeden cíl, musí útočit společně jedním útokem: +2 kostky za každého dalšího (u různých typů platí boosty jen zvoleného hlavního útočníka). Stejně Allies.
+- **Nové Minions:** Nemesis smí povolat jen typy uvedené v kapitole, klidně víc než na začátku, dokud má figurky.
 - **Nemesis Powers** leží lícem nahoru. Jednou za aktivaci Nemesis smí zaplatit éterem z jedné Power.
 - **Chaos karty** má Nemesis skryté. Zahrát jich smí kolik chce, vždy když to dovolí jejich text, a pak je odhodí.
 - **Reserve Ether** na Nemesis Board smí zaplatit jakoukoli Power nebo dar Agenta.
@@ -303,10 +305,11 @@ Komiks ukazuje dvě věci: pořadí se skládá naslepo a každý éter Gentleme
 ### Co vysvětlit až během hry
 
 - Okna: průchod stojí 2 body Agility, útok zblízka přes okno jde, na dálku dává Cover.
-- Knocked-down figurka nedělá nic, co stojí akci, nedává Cover a nezpůsobuje Escape damage.
+- Knocked-down figurka nedělá nic, co stojí akci, nedává Cover a nezpůsobuje Escape damage. Útočit na ni se smí; Counterattack nesmí, Evasion ano.
 - Bonusová políčka zdraví se plní před normálními.
 - Box tokeny: význam podle kapitoly, obvykle neprůchozí.
-- Zvláštní pravidla kapitoly (Curtain, Exit, London Fire Board) čti z Campaign Booku, až nastanou.
+- Zvláštní pravidla kapitoly (Curtain, Exit, London Fire Board) čti z Campaign Booku, až nastanou. Sporné texty kapitol a karet řeší oficiální CMON FAQ (viz Zdroje).
+- Boosty se stejným spouštěčem (např. Hit+) se sčítají, když přidávají efekt; nesčítají se, když výsledek nahrazují.
 
 ### Kolo v jednom obrázku
 
@@ -321,7 +324,7 @@ Krok 5: Splnila některá strana cíle? Konec kapitoly, jinak další kolo.
 ## Mezi kapitolami: Intermission
 
 1. Připrav Intermission Board: 2 náhodné Gear na každý ze 3 slotů Hardy's Bazaar, 3 Common Arsenal do Wilkinson's General Store, 3 Artefact do The Shadow Market, 3 náhodné Location karty doprostřed, balíčky Upgrade podle povolání do Club Unicorn.
-2. Gentlemen po směru od Leadera navštěvují místa: kupují vybavení, berou Upgrade (nejvýš 3; čtvrtý nahradí jeden), nebo využijí Location. Každý Gentleman položí figurku právě na jedno volné místo.
+2. Gentlemen po směru od Leadera navštěvují místa: kupují vybavení, si vybírají Upgrade (nelíže se; nejvýš 3, čtvrtý nahradí jeden), kupují náhodně tažený Arsenal a Gear, nebo využijí Location. Každý Gentleman položí figurku právě na jedno volné místo.
 3. Nemesis dostává Conspiracy Points z navštívených míst.
 4. Při přípravě další kapitoly Nemesis nejdřív získá 1 Power (nejvýš 6, jinak vymění), pak utratí Conspiracy Points za výhody (každou nejvýš dvakrát, jen „Gain 2 Reserve Ether“ bez omezení; jeden Agent každou nejvýš jednou). Body nejdou šetřit a výhody platí jen tu kapitolu.
 5. Gentlemen: pryč zranění a Torment, doplnit éter, smí si přerozdělit vybavení, znovu zvolit Leadera a rozdat Role. Povolání nasazené v kampani poprvé dostane 1 Upgrade.
@@ -334,4 +337,4 @@ Krok 5: Splnila některá strana cíle? Konec kapitoly, jinak další kolo.
 | Medium (doporučeno) | 1 Upgrade každý + 2 navíc dvěma různým, 3 Common Arsenal, 2 Expert Arsenal, 2 Artefact, 4 Gear | 8 Conspiracy Points, 2 Powers |
 | Heavy | 2 Upgrady každý, 5 Common Arsenal, 2 Expert Arsenal, 1 Royal Arsenal, 3 Artefact, 4 Gear | 10 Conspiracy Points, 4 Powers |
 
-Basic Power karty má Nemesis vždy navíc. Kampaň začíná takto: každý Gentleman 1 Upgrade, Nemesis 2 Basic Powers a 1 Power podle výběru.
+Vybavení se líže náhodně a Gentlemen si ho rozdělí, Upgrady si vybírají. Startovní předměty z dashboardu dostane Gentleman v One-Shotu vždy, v kampani jen při prvním nasazení. Basic Power karty má Nemesis vždy navíc. Kampaň začíná takto: každý Gentleman 1 Upgrade, Nemesis 2 Basic Powers a 1 Power podle výběru.
