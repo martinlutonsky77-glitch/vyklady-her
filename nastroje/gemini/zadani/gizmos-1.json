@@ -1,0 +1,14 @@
+{
+  "hra": "Gizmos",
+  "styl": "retro vynálezecká dílna, ozubená kolečka, mosaz a modrý technický papír, sytě barevné skleněné kuličky energie",
+  "rekvizity": "jeden vynálezce u stolu; kuličky energie ve čtyřech barvách (červená, modrá, černá, žlutá); vysoký průhledný zásobník kuliček a pod ním řada šesti kuliček; panel hráče s kruhovým prstencem pro kuličky a se sloupci karet pod panelem; nabídka karet vynálezů v trojúhelníku 4 + 3 + 2",
+  "alt": "Komiks Gizmos – první tahy: prázdný prstenec, vybírání energie, stavba prvního vynálezu, zařazení pod panel a spuštění vynálezu další akcí",
+  "komiks": [
+    { "nadpis": "Začátek", "videt": "Vynálezce se dívá na nabídku karet v trojúhelníku 4 + 3 + 2 a na svůj prázdný prstenec.", "veta": "Vynálezce začíná s prázdným prstencem a hledá v nabídce levný vynález." },
+    { "nadpis": "Cena", "videt": "Detail nejlevnější karty nejnižší řady, v rohu jedna červená kulička jako cena.", "veta": "Nejlevnější vynález chce jednu červenou kuličku." },
+    { "nadpis": "Vybrat energii", "videt": "Vynálezce bere jednu červenou kuličku z řady šesti kuliček pod zásobníkem a dává ji do prstence.", "veta": "Akcí Vybrat energii si vezme červenou kuličku z řady do prstence." },
+    { "nadpis": "Postavit", "videt": "Vynálezce vrací červenou kuličku do zásobníku a bere si kartu z nabídky.", "veta": "Akcí Postavit zaplatí kuličkou do zásobníku a vezme si kartu vynálezu." },
+    { "nadpis": "Pod panel", "videt": "Karta se zasouvá pod panel hráče do sloupce Vybrat; na prázdné místo v nabídce přijde nová karta.", "veta": "Kartu zasune pod panel do sloupce podle jejího druhu a nabídka se doplní." },
+    { "nadpis": "Řetěz", "videt": "V dalším tahu vynálezce znovu bere kuličku z řady a karta ve sloupci Vybrat se rozsvítí a dá mu další kuličku.", "veta": "Při další akci Vybrat se nový vynález spustí a dá mu bonus." }
+  ]
+}

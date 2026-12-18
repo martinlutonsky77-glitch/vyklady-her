@@ -1,0 +1,19 @@
+{
+  "hra": "Harmonies",
+  "styl": "klidná přírodní akvarelová paleta, pastelové barvy, dřevěný stůl, šestiúhelníková deska hráče s poli",
+  "rekvizity": "kulaté barevné žetony krajiny naskládané do sloupků (modrá voda, šedá hora, hnědý kmen, zelená koruna, žlutá pole, červená budova)",
+  "povolene": "čísla bodů uvedená v textech rámečků",
+  "alt": "Schéma Harmonies: jak se stavějí hora, strom, budova, pole a voda a kolik bodů dávají na konci hry",
+  "schema": {
+    "nadpis": "Stavby a body na konci hry",
+    "usporadani": "pět rámečků vedle sebe ve dvou řadách (3 nahoře, 2 dole), v každém nahoře malý boční pohled na sloupek žetonů",
+    "ramecky": [
+      { "nadpis": "Hora", "text": "Až 3 šedé žetony na sobě dají 1, 3 nebo 7 bodů, ale jen vedle jiné hory.", "videt": "dva sloupky šedých žetonů vedle sebe" },
+      { "nadpis": "Strom", "text": "Zelená koruna na 0 až 2 hnědých kmenech dá 1, 3 nebo 7 bodů.", "videt": "sloupek dvou hnědých žetonů se zeleným navrchu" },
+      { "nadpis": "Budova", "text": "Červený žeton na hnědém, šedém nebo červeném dá 5 bodů, když okolo leží aspoň 3 různé barvy.", "videt": "červený žeton na šedém, okolo tři žetony různých barev" },
+      { "nadpis": "Pole", "text": "Každá skupina aspoň 2 žlutých polí dá 5 bodů.", "videt": "dva žluté žetony vedle sebe" },
+      { "nadpis": "Voda", "text": "Body dává jen nejdelší řeka z modrých žetonů.", "videt": "řada pěti modrých žetonů" }
+    ],
+    "poznamka": "Častá chyba: osamocená hora nedá žádné body, ani když je vysoká."
+  }
+}

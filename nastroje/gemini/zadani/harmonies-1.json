@@ -1,0 +1,15 @@
+{
+  "hra": "Harmonies",
+  "styl": "klidná přírodní akvarelová paleta, pastelové barvy, dřevěný stůl, šestiúhelníková deska hráče s poli",
+  "rekvizity": "jedna hráčka u stolu; kulaté barevné žetony krajiny (modrá voda, šedá hora, hnědý kmen, zelená koruna, žlutá pole, červená budova), které se smí stohovat na sebe; karta zvířete s malým vzorem krajiny a řadou malých kostiček; malé barevné kostičky zvířat; šestiúhelníková deska hráče",
+  "povolene": "čísla bodů na kartě zvířete",
+  "alt": "Komiks Harmonies – jeden tah: trojice žetonů ze středu, položení na desku, voda vedle hory, výběr karty zvířete, kostka zvířete na splněný vzor a doplnění nabídky",
+  "komiks": [
+    { "nadpis": "Trojice žetonů", "videt": "Uprostřed stolu centrální deska s několika trojicemi žetonů, hráčka bere trojici: dva modré a jeden šedý žeton.", "veta": "Hráčka si vezme jednu trojici žetonů, dva modré a jeden šedý." },
+    { "nadpis": "Řeka", "videt": "Hráčka pokládá dva modré žetony vedle sebe na dvě sousední pole své šestiúhelníkové desky.", "veta": "Dva modré žetony položí vedle sebe jako začátek řeky." },
+    { "nadpis": "Hora", "videt": "Šedý žeton leží na poli hned vedle řeky, je to začátek hory.", "veta": "Šedý žeton dá vedle řeky jako základ budoucí hory." },
+    { "nadpis": "Karta zvířete", "videt": "Hráčka si bere z nabídky kartu zvířete, na které je vzor: modrý žeton vedle šedého žetonu.", "veta": "Vezme si kartu zvířete, jehož vzor voda vedle hory už skoro má." },
+    { "nadpis": "Kostka zvířete", "videt": "Vzor na desce sedí, hráčka bere z karty jednu malou kostičku a pokládá ji na šedý žeton; na kartě se pod ní odkryje číslo bodů.", "veta": "Vzor sedí, a tak položí kostku zvířete na žeton a na kartě se odkryjí body." },
+    { "nadpis": "Doplnění", "videt": "Ruka dosypává z látkového pytlíku tři nové žetony na prázdné místo centrální desky.", "veta": "Trojice se z pytlíku doplní a hraje další hráč." }
+  ]
+}

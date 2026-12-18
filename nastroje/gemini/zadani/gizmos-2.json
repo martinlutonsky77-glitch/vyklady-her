@@ -1,0 +1,19 @@
+{
+  "hra": "Gizmos",
+  "styl": "retro vynálezecká dílna, ozubená kolečka, mosaz a modrý technický papír, sytě barevné skleněné kuličky energie",
+  "rekvizity": "kuličky energie ve čtyřech barvách, karta vynálezu, archiv, prstenec, balíček karet, ozubená kolečka",
+  "alt": "Schéma tahu Gizmos: jedna ze čtyř akcí Uložit, Vybrat, Postavit nebo Zkoumat, pak kontrola sloupce a řetěz vynálezů",
+  "schema": {
+    "nadpis": "Jeden tah: akce a řetěz vynálezů",
+    "usporadani": "nahoře čtyři rámečky akcí vedle sebe, pod nimi jeden široký rámeček, do kterého vedou šipky ze všech čtyř akcí, a z něj šipka smyčkou zpět nahoru",
+    "ramecky": [
+      { "nadpis": "Uložit", "text": "Vezmi kartu z nabídky do archivu, na začátku se vejde jen 1.", "videt": "karta a krabička archivu" },
+      { "nadpis": "Vybrat", "text": "Vezmi 1 kuličku z řady šesti do prstence, na začátku pojme 5.", "videt": "kulička a prstenec" },
+      { "nadpis": "Postavit", "text": "Zaplať kuličkami z prstence a dej vynález pod panel.", "videt": "karta s ozubeným kolečkem" },
+      { "nadpis": "Zkoumat", "text": "Vezmi 3 karty z balíčku, jednu postav nebo ulož a zbytek vrať dospod.", "videt": "tři karty v ruce" },
+      { "nadpis": "Podívej se do sloupce", "text": "Po každé akci zkontroluj sloupec té akce pod panelem a spusť vynálezy, které v něm leží.", "videt": "sloupec karet pod panelem" }
+    ],
+    "sipky": "z rámečku 5 vede šipka smyčkou zpět k akcím s popiskem „Bonus může dát další akci a ta spustí svůj sloupec.“",
+    "poznamka": "Právě postavený vynález nespustí akce, kterou jsi ho postavil."
+  }
+}
