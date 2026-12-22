@@ -1,0 +1,20 @@
+{
+  "hra": "StarDriven: Gateway",
+  "styl": "vesmírné sci-fi, tmavě modrý vesmír s hvězdami, kovové panely lodi, neonově tyrkysové a oranžové akcenty",
+  "rekvizity": "barevné šestistěnné kostky, lodní deska se šesti stanicemi, karty členů posádky, žetony energie, malá vesmírná loď, základna (Outpost), planeta Rady",
+  "alt": "Schéma StarDriven: Gateway: kostka na Station, energie z Navigation, posádka a pohyb, zkušenost na konci tahu, mise s Outpostem a Reputation, na konci tahu Warbound",
+  "schema": {
+    "nadpis": "Kostka → Station → mise a Reputation",
+    "usporadani": "šest rámečků ve dvou řadách po třech, čtou se zleva doprava a shora dolů; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      { "nadpis": "Kostka", "text": "Kostku dáš na Station se stejnou barvou a zaplatíš 1 až 3 energie.", "videt": "barevná kostka nad políčkem stanice" },
+      { "nadpis": "Station", "text": "Na Station musí být člen posádky a číslo kostky určí sílu akce.", "videt": "karta člena posádky na stanici lodní desky" },
+      { "nadpis": "Energie", "text": "Navigation jako jediná energii dává, ostatní Stations ji stojí.", "videt": "žetony energie a malá loď při skoku" },
+      { "nadpis": "Posádka a pohyb", "text": "Crew Quarters dobere posádku a Helm poletí o tolik sektorů, kolik je na kostce.", "videt": "karty posádky v ruce a loď letící přes šestiúhelníkové sektory" },
+      { "nadpis": "Zkušenost", "text": "Na konci tahu za 1 zkušenost povýšíš člena posádky, nebo najmeš Freelancera.", "videt": "karta člena posádky se šipkou nahoru" },
+      { "nadpis": "Mise", "text": "Posádkou z ruky splníš misi, položíš Outpost a vezmeš Reputation na Council World.", "videt": "základna na planetě a planeta Rady" }
+    ],
+    "sipky": "šipky vedou od rámečku k rámečku v pořadí čtení; šipky jsou bez nápisů.",
+    "poznamka": "Na konci tahu táhne s Warbound ten, kdo má jejich žeton."
+  }
+}

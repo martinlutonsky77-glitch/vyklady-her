@@ -1,0 +1,20 @@
+{
+  "hra": "Seas of Havoc",
+  "styl": "pirátský svět, starý pergamen a mapa, tyrkysové moře, dřevěné plachetní lodě, mosaz a lana, teplé barvy",
+  "rekvizity": "malé dřevěné čluny (Skiff), plachetní pirátská loď na čtvercové mřížce moře, dělové koule, plachty, mince, karty lodi, skála, vír a poryv větru",
+  "alt": "Schéma Seas of Havoc: fáze Island se třemi Skiffy, fáze Sea s kartami, zásahy a Damage, Whirlpools a Gusts po každé kartě, konec hry, když dojde balíček Damage, a koncové body",
+  "schema": {
+    "nadpis": "Island → Sea → konec, když dojde Damage",
+    "usporadani": "šest rámečků ve dvou řadách po třech; nahoře Island, Sea a Moře samo, dole Zásah, Konec a Body; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      { "nadpis": "Island", "text": "Po řadě položíte 3 Skiffy na suroviny, vlajky a karty trhu. Karty platíte až na konci.", "videt": "ostrov se třemi malými dřevěnými čluny" },
+      { "nadpis": "Sea", "text": "Po řadě zahrajete po jedné kartě s pohybem a střelbou, nebo s ní pasujete.", "videt": "pirátská loď na mřížce moře a karta v ruce" },
+      { "nadpis": "Moře samo", "text": "Po každé zahrané kartě otočí loď Whirlpool a posune ji Gust.", "videt": "vír a poryv větru vedle lodi" },
+      { "nadpis": "Zásah", "text": "Broadside dá 2 Infamy, Raking shot 3 a zasažená loď bere kartu Damage.", "videt": "dělová koule letí z boku jedné lodi na druhou loď" },
+      { "nadpis": "Konec", "text": "Když dojde balíček Damage, dohraje se Sea a hra končí.", "videt": "prázdné místo po balíčku karet" },
+      { "nadpis": "Body", "text": "Přičte se Infamy z karet a vylepšení, za každou kartu Damage se odečte 1.", "videt": "lebka s hromádkou mincí" }
+    ],
+    "sipky": "šipka z Island do Sea, šipka ze Sea zpět do Island jako smyčka kola a šipka ze Sea dolů ke Konci; šipky jsou bez nápisů.",
+    "poznamka": "Častá chyba: kartu Damage nehraješ, ale vyřadíš ji ze hry."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hra": "Maximum Apocalypse",
+  "styl": "postapokalyptický komiks, rezavé, prašné a olivové barvy, rozpadlé město, napjatá ale ne krvavá nálada",
+  "rekvizity": "jeden přeživší v kožené bundě s batohem; čtvercové díly mapy (silnice, supermarket, ruiny); červené žetony monster; dvě šestistěnné kostky výskytu; karta zombie položená před přeživším jako přilepené monstrum; puška; malé kostičky munice; kostka hladu",
+  "povolene": "čísla na kostkách a na dílech mapy",
+  "alt": "Komiks Maximum Apocalypse – první tah: hod kostkami výskytu, líznutí a zahrání pušky s municí, výstřel na přilepené monstrum, pohyb na sousední díl, Scavenge, útok monster a Hunger",
+  "komiks": [
+    { "nadpis": "Spawn", "videt": "Přeživší hodí dvěma kostkami výskytu, padne 6 a 3, a na díl mapy s číslem 6 položí červený žeton monstra.", "veta": "Hodíš 2 kostkami výskytu a na díl s padlým číslem dáš žeton monstra." },
+    { "nadpis": "Akce 1", "videt": "Přeživší lízne kartu a vyloží pušku, na kterou položí tři kostičky munice.", "veta": "Lízneš kartu a první akcí zahraješ pušku, na kterou položíš Ammo." },
+    { "nadpis": "Akce 2", "videt": "Přeživší střílí z pušky na kartu zombie, která leží před ním; jedna kostička munice z pušky ubyde.", "veta": "Druhou akcí vystřelíš na přilepené monstrum a ubereš jednu Ammo." },
+    { "nadpis": "Akce 3", "videt": "Přeživší přejde na díl vedle (ne šikmo) a otáčí ho lícem nahoru, objeví se supermarket.", "veta": "Třetí akcí přejdeš na sousední díl a otočíš ho lícem nahoru." },
+    { "nadpis": "Akce 4", "videt": "Přeživší v supermarketu bere kartu z balíčku se zeleným rubem jídla.", "veta": "Čtvrtou akcí uděláš Scavenge a lízneš z balíčku, který díl ukazuje." },
+    { "nadpis": "Konec tahu", "videt": "Karta monstra před přeživším na něj zaútočí, kostka hladu se otočí z 1 na 2.", "veta": "Přilepená monstra zaútočí a Hunger stoupne o 1." }
+  ]
+}

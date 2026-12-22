@@ -1,0 +1,22 @@
+{
+  "hra": "Maximum Apocalypse",
+  "styl": "postapokalyptický komiks, rezavé, prašné a olivové barvy, rozpadlé město, napjatá ale ne krvavá nálada",
+  "rekvizity": "dvě šestistěnné kostky, červené žetony monster, karty, karta zombie, kostka hladu, konzerva jídla, zelená vlajka cíle, lebka",
+  "povolene": "čísla uvedená v textech rámečků",
+  "alt": "Schéma Maximum Apocalypse: tah v pěti krocích (Spawn, líznout, 4 akce, monstra, Hunger) a podmínky výhry a prohry",
+  "schema": {
+    "nadpis": "Tah v pěti krocích · výhra a prohra",
+    "usporadani": "nahoře pět očíslovaných rámečků vedle sebe v řadě (kroky tahu 1 až 5) spojených šipkami, dole dva větší rámečky vedle sebe: Výhra zeleně a Prohra červeně",
+    "ramecky": [
+      { "nadpis": "1 Spawn", "text": "Hoď 2 kostkami a na díly s tím číslem dej žeton monstra. Sedm je nic.", "videt": "dvě kostky a červený žeton" },
+      { "nadpis": "2 Líznout", "text": "Lízni 1 kartu. V ruce smíš mít nejvýš 10 karet.", "videt": "jedna karta" },
+      { "nadpis": "3 Čtyři akce", "text": "Přesně 4 akce: pohyb, líznutí, Scavenge, zahrání karty nebo akce karty.", "videt": "čtyři malé kroužky v řadě" },
+      { "nadpis": "4 Monstra", "text": "Přilepená monstra útočí zleva doprava.", "videt": "karta zombie" },
+      { "nadpis": "5 Hunger", "text": "Hunger stoupne o 1. Na 6 bereš každý tah zranění.", "videt": "kostka hladu a konzerva jídla" },
+      { "nadpis": "Výhra", "text": "Splníte všechny cíle mise. Kontroluje se na konci každého tahu.", "videt": "zelená vlajka cíle" },
+      { "nadpis": "Prohra", "text": "Vyřazení jsou všichni, nebo chybí žeton monstra, který se má položit.", "videt": "lebka a prázdné místo po žetonech" }
+    ],
+    "sipky": "šipky bez nápisů vedou od kroku 1 ke kroku 5 a od kroku 5 zpět ke kroku 1 jako smyčka dalšího tahu.",
+    "poznamka": "Vyřadí tě 0 životů, nebo prázdný balíček, když máš líznout."
+  }
+}
