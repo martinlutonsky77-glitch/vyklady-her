@@ -1,0 +1,38 @@
+{
+  "hra": "Shiver Me Timbers",
+  "styl": "slunný Karibik, malovaná mapa s ostrovy a mořskými trasami, zlaté mince, truhly, dobrodružná nálada, teplé barvy",
+  "rekvizity": "dva pirátští kapitáni (vždy stejní: kapitán v červeném kabátě a kapitánka v modrém); dvě figurky lodí; mapa Karibiku s ostrovy; zlaté mince; truhla; karty pokladu; žeton větru",
+  "alt": "Komiks Shiver Me Timbers – první kola: tajné Life Goals, plavba podle větru, obchod, hledání pokladu, přestřelka a duel při abordáži",
+  "komiks": [
+    {
+      "nadpis": "Life Goals",
+      "videt": "Oba kapitáni si tajně vybírají ze tří odkrytých karet cílů a schovávají značky do svých truhel.",
+      "veta": "Každý kapitán si tajně vybere 2 Life Goals a schová je do Chest."
+    },
+    {
+      "nadpis": "Plavba",
+      "videt": "Loď kapitána v červeném pluje po mořské trase, vedle žeton větru.",
+      "veta": "Loď popluje o Speed plus vítr a nevyužitý pohyb propadne."
+    },
+    {
+      "nadpis": "Obchod",
+      "videt": "Kapitán v červeném na ostrově platí dvě hromádky mincí za dva sudy zboží.",
+      "veta": "Na ostrově, který surovinu vyrábí, koupíš 2 jednotky po 100 zlatých."
+    },
+    {
+      "nadpis": "Poklad",
+      "videt": "Kapitánka v modrém drží tři karty pokladu, jednu si nechává a dvě odkládá; za ní mapa se stopou.",
+      "veta": "Při průzkumu si ze 3 karet pokladu jednu necháš a jdeš po stopě."
+    },
+    {
+      "nadpis": "Přestřelka",
+      "videt": "Rychlá loď kapitánky střílí z děl na pomalejší obchodní loď na stejném poli.",
+      "veta": "Na Merchanta zasáhneš vždy, na jinou loď střílíš, jen když jsi rychlejší."
+    },
+    {
+      "nadpis": "Duel",
+      "videt": "Oba kapitáni se šermují na palubě, každý drží v druhé ruce čtyři karty.",
+      "veta": "Při abordáži se oba kapitáni utkají na Duel zone se 4 kartami v ruce."
+    }
+  ]
+}

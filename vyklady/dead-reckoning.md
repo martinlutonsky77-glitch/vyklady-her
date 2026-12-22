@@ -234,6 +234,8 @@ Karty dávají symboly, Sails pohyb, na místě se ovládá, obchoduje a bojuje;
 
 ## Rozšíření
 
+[[obrázek dead-reckoning-3: Rozšíření · tři ságy popořadě a dva doplňky]]
+
 🔧 První hru hraj jen se základem. Rozšíření se dělí na **ne-ságové části** (přidat kdykoli) a **ságy** – kampaňové balíčky se skrytým obsahem v obálkách, které se otevírají v průběhu her. Ságy jdou popořadě: 1 → 2 → 3.
 
 **Sága 1: Deep Legends**

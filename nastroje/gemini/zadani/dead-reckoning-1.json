@@ -1,0 +1,38 @@
+{
+  "hra": "Dead Reckoning",
+  "styl": "pirátská námořní strategie, mapa z oceánských desek s ostrovy, tyrkysové moře, dřevo, mosaz a pergamen, sytě barevné kostky hráčů",
+  "rekvizity": "jedna pirátská kapitánka u stolu (vždy stejná); figurka lodi; karty námořníků v průhledných obálkách; čtvercové oceánské desky s ostrovy; barevné kostky hráče; dřevěná věž na kostky ve tvaru lodi",
+  "alt": "Komiks Dead Reckoning – první tah: karty se symboly, Sails a plavba, odkrytí nové desky, Influence na ostrově, bitva ve věži Battle ship a úklid",
+  "komiks": [
+    {
+      "nadpis": "Karty",
+      "videt": "Kapitánka vykládá z ruky tři karty v obálkách se symboly plachet a vlivu.",
+      "veta": "Zahraješ karty Sailors a sečteš jejich symboly Sails a Influence."
+    },
+    {
+      "nadpis": "Sails",
+      "videt": "Figurka lodi pluje rovně na sousední desku, ne šikmo; vedle ukazatel plachet.",
+      "veta": "Nastavíš Sails a pluješ jen kolmo, za každou desku jeden symbol Sails."
+    },
+    {
+      "nadpis": "Nová deska",
+      "videt": "Kapitánka otáčí jednu novou oceánskou desku s ostrovem lícem nahoru.",
+      "veta": "Za tah smíš odkrýt jen jednu novou oceánskou desku."
+    },
+    {
+      "nadpis": "Influence",
+      "videt": "Kapitánka pokládá své barevné kostky na políčka ostrova, u kterého stojí její loď.",
+      "veta": "Na ostrov, kde stojíš, položíš kostky Influence a soupeříš o jeho kontrolu."
+    },
+    {
+      "nadpis": "Battle ship",
+      "videt": "Dva hráči najednou vhazují hrsti kostek do dřevěné věže ve tvaru lodi, kostky padají na bitevní desku.",
+      "veta": "V bitvě oba vhodí kostky za Cannon najednou do věže Battle ship."
+    },
+    {
+      "nadpis": "Úklid",
+      "videt": "Kapitánka zasouvá novou kartu do obálky ke kartě námořníka a dobírá karty.",
+      "veta": "V úklidu zasuneš Advancement do obálky, odhodíš zahrané karty a dobereš."
+    }
+  ]
+}

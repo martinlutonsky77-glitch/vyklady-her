@@ -1,0 +1,40 @@
+{
+  "hra": "Dead Reckoning",
+  "styl": "pirátská námořní strategie, mapa z oceánských desek s ostrovy, tyrkysové moře, dřevo, mosaz a pergamen, sytě barevné kostky hráčů",
+  "rekvizity": "zapečetěné obálky ság, pirátské lodě, vlajky říší, truhla vzácného nákladu, karty námořníků v obálkách, bílé kostky výbušných děl, maják na ostrově",
+  "povolene": "čísla 1, 2 a 3 u ság",
+  "alt": "Schéma rozšíření Dead Reckoning: ságy Deep Legends, Salt & Thunder a Letters of Marque popořadě a doplňky Sea Dogs a Port of Call",
+  "schema": {
+    "nadpis": "Rozšíření: tři ságy a dva doplňky",
+    "usporadani": "nahoře tři rámečky ság vedle sebe spojené šipkami zleva doprava, dole dva rámečky doplňků vedle sebe, oddělené od ság tenkou čarou; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      {
+        "nadpis": "Sága 1: Deep Legends",
+        "text": "První sága otevírá kampaň a je základem pro další dvě.",
+        "videt": "zapečetěná obálka a stará mapa"
+      },
+      {
+        "nadpis": "Sága 2: Salt & Thunder",
+        "text": "Přidá další lodě a každý tah volíš jednu aktivní loď.",
+        "videt": "dvě pirátské lodě vedle sebe"
+      },
+      {
+        "nadpis": "Sága 3: Letters of Marque",
+        "text": "Přidá říše s přízní Favor, vzácný náklad Prime Cargo a kaperky.",
+        "videt": "dvě vlajky říší a truhla"
+      },
+      {
+        "nadpis": "Sea Dogs",
+        "text": "Po každé kampaňové hře si jednu novou kartu natrvalo zasuneš k Sailorovi.",
+        "videt": "karta zasouvaná do obálky"
+      },
+      {
+        "nadpis": "Port of Call",
+        "text": "Přinese nové Sailors, výbušná děla, nové ostrovy a žetony Achievements.",
+        "videt": "bílé kostky a maják na ostrově"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou od Ságy 1 k Sáze 2 a od Ságy 2 k Sáze 3; k doplňkům žádné šipky nevedou.",
+    "poznamka": "První hru hrajte jen se základem, ságy pak popořadě 1 → 2 → 3."
+  }
+}

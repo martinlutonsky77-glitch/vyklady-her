@@ -1,0 +1,40 @@
+{
+  "hra": "Dead Reckoning",
+  "styl": "pirátská námořní strategie, mapa z oceánských desek s ostrovy, tyrkysové moře, dřevo, mosaz a pergamen, sytě barevné kostky hráčů",
+  "rekvizity": "karty v obálkách, plachta, figurka lodi na mřížce desek, ostrov s kostkami, věž na kostky ve tvaru lodi, pirátská vlajka, značky úspěchů",
+  "povolene": "čísla uvedená v textech rámečků",
+  "alt": "Schéma Dead Reckoning: tah ve čtyřech krocích (karty, pohyb, akce na místě, úklid) a konec hry po 4 Achievements",
+  "schema": {
+    "nadpis": "Tah ve čtyřech krocích · konec hry",
+    "usporadani": "nahoře čtyři očíslované rámečky vedle sebe v řadě spojené šipkami, dole uprostřed jeden rámeček Konec hry; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      {
+        "nadpis": "1 Karty",
+        "text": "Zahraj karty z ruky a použij jejich symboly, každou schopnost jednou za tah.",
+        "videt": "vějíř karet v obálkách"
+      },
+      {
+        "nadpis": "2 Pohyb",
+        "text": "Nastav Sails nejvýš na 8, pluj kolmo a odkryj nejvýš jednu novou desku.",
+        "videt": "plachta a loď na mřížce desek"
+      },
+      {
+        "nadpis": "3 Na místě",
+        "text": "Ovládni ostrov kostkami Influence, produkuj, stav, bojuj a kup až 2 karty.",
+        "videt": "ostrov s barevnými kostkami a věž na kostky"
+      },
+      {
+        "nadpis": "4 Úklid",
+        "text": "Zvol režim Pirate nebo Mercantile, zasuň Advancements do obálek a dober.",
+        "videt": "pirátská vlajka a karta zasouvaná do obálky"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Kdo má v Harboru 4 Achievements, spustí konec a ostatní mají ještě jeden tah.",
+        "videt": "čtyři značky úspěchů v přístavu"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou od kroku 1 ke kroku 4, od kroku 4 zpět ke kroku 1 jako smyčka dalšího tahu a od kroku 4 dolů ke Konci hry.",
+    "poznamka": "Častá chyba: plné podpalubí ruší Sails toho trupu."
+  }
+}

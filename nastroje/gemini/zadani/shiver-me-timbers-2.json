@@ -1,0 +1,45 @@
+{
+  "hra": "Shiver Me Timbers",
+  "styl": "slunný Karibik, malovaná mapa s ostrovy a mořskými trasami, zlaté mince, truhly, dobrodružná nálada, teplé barvy",
+  "rekvizity": "kapitán u kormidla, lodě, žeton větru, obchodní loď, zkřížené šavle, karty cílů, pečeť z vosku, truhla se zlatem",
+  "povolene": "čísla uvedená v textech rámečků",
+  "alt": "Schéma Shiver Me Timbers: tři akce v tahu, konec kola s větrem, souboje, body za Life Goals a konec hry",
+  "schema": {
+    "nadpis": "Kolo · souboje · body a konec hry",
+    "usporadani": "šest rámečků ve dvou řadách po třech; nahoře Tři akce, Akce a Konec kola, dole Souboje, Body a Konec hry; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      {
+        "nadpis": "Tři akce",
+        "text": "Každý kapitán má v tahu 3 akce a smí je i opakovat.",
+        "videt": "kapitán u kormidla"
+      },
+      {
+        "nadpis": "Akce",
+        "text": "Plavba, vylepšení lodi, obchod, Crew, poklad, mise, útok nebo boj s monstrem.",
+        "videt": "loď, sud a truhla"
+      },
+      {
+        "nadpis": "Konec kola",
+        "text": "Doplní se Merchants, deaktivuje se mor a odhalí se nový vítr.",
+        "videt": "žeton větru"
+      },
+      {
+        "nadpis": "Souboje",
+        "text": "Přestřelka jen na pomalejší loď, abordáž a Fortress se řeší duelem.",
+        "videt": "zkřížené šavle"
+      },
+      {
+        "nadpis": "Body",
+        "text": "Life Goal dá prvnímu 10 bodů a dalším 5, tajný +5, k tomu Wax seals a zlato.",
+        "videt": "pečeť z vosku a karta cíle"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po předposledním Life Goal, nebo když dojde balíček větru, se kolo dohraje.",
+        "videt": "truhla se zlatem"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou od Tří akcí přes Akce ke Konci kola a z Konce kola zpět k Třem akcím jako smyčka dalšího kola.",
+    "poznamka": "Na konci dává každých 1000 zlata v Chest a na lodi 1 bod."
+  }
+}
