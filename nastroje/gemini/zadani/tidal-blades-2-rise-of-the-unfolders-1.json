@@ -1,0 +1,15 @@
+{
+  "hra": "Tidal Blades 2: Rise of the Unfolders",
+  "styl": "sci-fi fantasy o ostrovech Naviri, tyrkysové moře a oranžový západ slunce, kvantová energie, bojovníci Tidal Blades, sytý komiksový styl",
+  "rekvizity": "jedna hrdinka Tidal Blade (vždy stejná) u stolu; ruka karet; mřížka Nexus grid 3×3 s kartami a prázdnými políčky; stopa Initiative track s žetony; mušle Shells ve dvou zónách, Shield a Quantum Reservoir; kostky útoku",
+  "povolene": "názvy Initiative, Shield, Quantum Reservoir, Move, Attack",
+  "alt": "Komiks Tidal Blades 2 – tah hrdiny: tajná karta na Initiative, odkrytí, přesun Shells, zahrání karty do mřížky, aktivace řady s Move a Attack a dobrání do 4 karet",
+  "komiks": [
+    { "nadpis": "Initiative", "videt": "Hrdinka tajně pokládá jednu kartu z ruky lícem dolů na Initiative, ostatní karty drží v ruce.", "veta": "Tajně vybereš kartu z ruky a dáš ji na Initiative." },
+    { "nadpis": "Odkrytí", "videt": "Všichni odkrývají karty a žetony se posouvají po Initiative tracku, hrdinčin žeton je vlevo nahoře.", "veta": "Karty se odkryjí a tvůj žeton je první na tahu." },
+    { "nadpis": "Shells", "videt": "Hrdinka přesouvá mušle Shells z oblasti Shield do Quantum Reservoir.", "veta": "Na začátku tahu přesuneš Shells ze Shield do Quantum Reservoir." },
+    { "nadpis": "Mřížka", "videt": "Hrdinka pokládá právě tu kartu z Initiative lícem nahoru do prázdného rohu své mřížky 3×3.", "veta": "Tu samou kartu zahraješ do prázdného políčka mřížky." },
+    { "nadpis": "Řada", "videt": "Hrdinka prstem ukazuje svislou řadu přes položenou kartu a provádí Move a pak Attack s kostkami útoku.", "veta": "Vybereš řadu přes kartu a provedeš Move a Attack." },
+    { "nadpis": "Konec tahu", "videt": "Řada se třemi kartami je vyčištěná a odhozená, hrdinka dobírá z balíčku do čtyř karet v ruce.", "veta": "Plnou řadu vyčistíš a dobereš do 4 karet." }
+  ]
+}

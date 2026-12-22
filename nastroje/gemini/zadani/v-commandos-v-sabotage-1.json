@@ -1,0 +1,15 @@
+{
+  "hra": "V-Commandos",
+  "styl": "tajné komando za druhé světové války, noční nepřátelská základna, tlumená khaki a zelená, tmavé stíny, kartonová mapa z dlaždic a kartonové žetony, napětí ale ne krev",
+  "rekvizity": "jedno komando ve vojenské uniformě s kartou komanda (vždy stejné); tři žetony akčních bodů AP; kartonová mapa z dlaždic s padacím poklopem Trap door; německý voják-nepřítel; kompas; žeton Stealthy a žeton Visible",
+  "povolene": "čísla 1 a 3 u akčních bodů",
+  "alt": "Komiks V-Commandos – první tah komanda se 3 AP: vstup padacím poklopem, tichý pohyb k nepříteli a boj zblízka",
+  "komiks": [
+    { "nadpis": "3 AP", "videt": "Komando stojí u karty komanda, před sebou tři velké žetony akčních bodů v řadě.", "veta": "Komando má na tah 3 AP, nevyužité AP propadnou." },
+    { "nadpis": "Trap door", "videt": "Komando vstupuje padacím poklopem na malou dlaždici, položený žeton Stealthy.", "veta": "Komando vstoupí na malou dlaždici a je skryté." },
+    { "nadpis": "Pohyb", "videt": "Komando se plíží na sousední dlaždici, jedna ze tří AP se odkládá.", "veta": "Pohyb na sousední dlaždici stojí 1 AP." },
+    { "nadpis": "Stealth", "videt": "Komando se skrytě blíží k německému vojákovi na dlaždici; nepřítel ho nevidí.", "veta": "Skrytého nepřítel nevidí a nehoní ho." },
+    { "nadpis": "Boj zblízka", "videt": "Komando potichu zneškodní nepřítele zezadu, další žeton AP se odkládá.", "veta": "Close combat stojí 1 AP a skrytému komandu vždy uspěje." },
+    { "nadpis": "Konec tahu", "videt": "Komando zůstává skryté na dlaždici, žeton Stealthy leží u něj.", "veta": "Komando skončí tah skryté, aby nespustilo Alarm." }
+  ]
+}

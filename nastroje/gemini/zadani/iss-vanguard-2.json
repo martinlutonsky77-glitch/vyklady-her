@@ -1,0 +1,19 @@
+{
+  "hra": "ISS Vanguard",
+  "styl": "kooperativní sci-fi průzkum cizí planety, tmavý vesmírný kokpit a hangár, studené modré a oranžové kontrolky, technický ilustrovaný vzhled, kostky v červené, modré a zelené",
+  "rekvizity": "kostky sekce ve třech barvách (červená, modrá, zelená); Turn token otočný z jedné strany na druhou; karta Event; karta Section card; mapa planety se Sectory",
+  "povolene": "anglické názvy pěti Actions a deseti kroků Dice Check uvedené v rámečcích a čísla kroků",
+  "alt": "Schéma ISS Vanguard: tah se dvěma Actions a Eventem, pět druhů Actions a deset kroků Dice Check",
+  "schema": {
+    "nadpis": "Tah, pět Actions a Dice Check",
+    "usporadani": "nahoře dva rámečky vedle sebe spojené šipkou (Actions Step, End Turn Step), uprostřed jeden široký rámeček s pěti Actions v řadě, dole jeden široký rámeček s deseti malými očíslovanými kroky v řadě",
+    "ramecky": [
+      { "nadpis": "1 Actions Step", "text": "Člen posádky provede dvě Actions, stejnou smí zvolit dvakrát.", "videt": "dvě kostky vedle sebe" },
+      { "nadpis": "2 End Turn Step", "text": "Otočí Turn token a lízne kartu Event.", "videt": "Turn token a karta Event" },
+      { "nadpis": "Pět Actions", "text": "Travel, Rest, Prepare, Lift-Off a Special Action, ta jen jednou za tah.", "videt": "pět malých ikon vedle sebe s názvy Travel, Rest, Prepare, Lift-Off, Special Action" },
+      { "nadpis": "Deset kroků Dice Check", "text": "Kostky se vyberou, hodí, upraví a uplatní podle Outcome, použité jdou do Spent Pool.", "videt": "deset malých číslovaných kroužků v řadě s názvy: Choose dice, Add Injury & Danger dice, Roll, Modify, Check for Dice Combinations, Resolve Injury & Danger dice, Resolve Special Effects, Mark Outcomes, Spend dice, Resolve Outcomes" }
+    ],
+    "sipky": "šipka vede z Actions Step do End Turn Step; šipky bez nápisů spojují deset kroků Dice Check zleva doprava; tenká šipka vede z rámečku Pět Actions dolů do Dice Check.",
+    "poznamka": "Dice Check přichází při Prepare a u většiny Special Actions."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "hra": "V-Commandos",
+  "styl": "tajné komando za druhé světové války, noční nepřátelská základna, tlumená khaki a zelená, tmavé stíny, kartonová mapa z dlaždic a kartonové žetony, napětí ale ne krev",
+  "rekvizity": "karta události Event; komando s kartou komanda; německý voják; kompas; trojice kartonových žetonů nepřátel",
+  "povolene": "čísla uvedená v textech rámečků a názvy tří kroků Reinforcements, Movement, Shooting",
+  "alt": "Schéma V-Commandos: kolo se čtyřmi fázemi (Event Phase, Commando Phase, Enemy Phase, End of Turn Phase) a smyčka do nového kola nebo konec hry výhrou či prohrou",
+  "schema": {
+    "nadpis": "Kolo hry ve čtyřech fázích",
+    "usporadani": "čtyři očíslované rámečky v řadě spojené šipkami, rámeček Enemy Phase má pod sebou tři malé kroky Reinforcements, Movement, Shooting, dole uprostřed rámeček Konec hry",
+    "ramecky": [
+      { "nadpis": "1 Event Phase", "text": "Otočí se karta události, platí jen pro tuto úroveň a toto kolo.", "videt": "otočená karta události" },
+      { "nadpis": "2 Commando Phase", "text": "Každé commando má 3 AP a hráči volí pořadí komand sami.", "videt": "komando se třemi žetony AP" },
+      { "nadpis": "3 Enemy Phase", "text": "Nepřátelé dostanou posily, pohnou se a střílejí podle pravidel hry.", "videt": "nepřátelé u kompasu; tři malé kroky Reinforcements, Movement, Shooting" },
+      { "nadpis": "4 End of Turn Phase", "text": "Zkontroluje se výhra a prohra, jinak se karta události odhodí.", "videt": "karta událostí odhozená vedle balíčku" },
+      { "nadpis": "Konec hry", "text": "Výhra: splněné cíle a aspoň jedno komando venku poklopem; jinak prohra.", "videt": "poklop Trap door a přeškrtnutá vlajka" }
+    ],
+    "sipky": "šipky bez nápisů vedou od fáze 1 k fázi 4, od fáze 4 zpět k fázi 1 jako smyčka nového kola a od fáze 4 dolů ke Konci hry.",
+    "poznamka": "Hráči rozhodují jen v Commando Phase."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hra": "ISS Vanguard",
+  "styl": "kooperativní sci-fi průzkum cizí planety, tmavý vesmírný kokpit a hangár, studené modré a oranžové kontrolky, technický ilustrovaný vzhled, kostky v červené, modré a zelené",
+  "rekvizity": "člen posádky Amir Zaynab ve skafandru sekce Science (vždy stejný, s Start tokenem); mini figurka Amira na mapě planety; kostky sekce ve třech barvách (červená, modrá, zelená); deska člena posádky Crew board; karta POI s ikonou zákazu pohybu; Turn token otočný z jedné strany na druhou; kartonová stopa Roll Pool a Spent Pool; karta Outcome s červeným, žlutým a zeleným řádkem",
+  "povolene": "čísla Sectorů a Logů uvedená ve větách",
+  "alt": "Komiks ISS Vanguard – první tah Tutorialu: Amir se Start tokenem, zakázaný pohyb, Special Action s Dice Checkem, cesta kostek z ruky do Roll Pool a Spent Pool, Outcome a Travel do Sectoru 5",
+  "komiks": [
+    { "nadpis": "Start token", "videt": "Amir Zaynab drží Start token a stojí na planetě v Sectoru 1; vedle něj leží karta POI s ikonou zákazu pohybu.", "veta": "Amir má Start token a stojí v Sectoru 1, kde POI zakazuje pohyb." },
+    { "nadpis": "Special Action", "videt": "Amir ukazuje na zavřenou přepážku; z jeho desky bere kostky do ruky.", "veta": "Travel nejde, a tak Amir provede Special Action Force the Bulkhead Open." },
+    { "nadpis": "Do ruky", "videt": "Amir drží v ruce kostky a hází jimi na stůl; hozené kostky leží společně v Roll Pool.", "veta": "Kostky z desky vezme do ruky, hodí je a leží v Roll Pool." },
+    { "nadpis": "Spent Pool", "videt": "Amir přesouvá použité kostky z Roll Pool do Spent Pool; kostky tvoří dvě oddělené hromádky.", "veta": "Použité kostky z Roll Pool přejdou do Spent Pool." },
+    { "nadpis": "Outcome", "videt": "Karta s červeným Outcome, od kterého míří šipka na zelený Outcome; Amir na ni ukazuje.", "veta": "Červený Outcome má šipku na zelený, takže i neúspěch uplatní zelený." },
+    { "nadpis": "Travel", "videt": "Amir jde po cestě do Sectoru 5; otáčí svůj Turn token na druhou stranu a v ruce má Log 227.", "veta": "Druhá Action je Travel do Sectoru 5, kde Amir čte Log 227." }
+  ]
+}

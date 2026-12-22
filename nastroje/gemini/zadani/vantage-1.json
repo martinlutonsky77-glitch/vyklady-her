@@ -1,0 +1,15 @@
+{
+  "hra": "Vantage",
+  "styl": "kooperativní objevitelská hra o trosečnících na cizí planetě, sytá sci-fi paleta (tyrkys, oranžová, zeleň neznámé krajiny), ilustrované karty míst, dřevěné a barevné kostky",
+  "rekvizity": "jeden hráč-trosečník ve skafandru (vždy stejný) a jeho spoluhráčka; držák s tajnou kartou místa, kterou vidí jen hráč; kniha příběhů; malé kulaté žetony dovedností; barevné výzvové kostky; karty v mřížce 3×3 s postavou uprostřed a prázdnými sloty pro kostky; střed stolu se sekcí trestů",
+  "povolene": "číslo ceny v knize příběhů a čísla 3 a 2 u žetonů a kostek",
+  "alt": "Komiks Vantage – jeden tah: výběr akce, čtení ceny, snížení ceny žetonem, hod kostek, rozmístění na sloty a zaplacení za zbylé kostky",
+  "komiks": [
+    { "nadpis": "Akce", "videt": "Hráč drží kartu místa v držáku tak, že ji vidí jen on, spoluhráčka se dívá z druhé strany stolu. Hráč ukazuje prstem jednu akci a říká ji nahlas.", "veta": "Vybereš akci místa a kartu místa nikomu neukážeš." },
+    { "nadpis": "Cena", "videt": "Hráč čte v knize příběhů tučně vytištěnou cenu 3 a popis akce. Spodní část stránky s výsledkem zakrývá dlaní.", "veta": "Přečteš jen cenu a akci, výsledek ještě ne." },
+    { "nadpis": "Sleva", "videt": "Spoluhráčka pokládá jeden žeton dovednosti do zásoby, cena se tím sníží ze 3 na 2.", "veta": "Spoluhráčka zaplatí žeton dovednosti a cena klesne o 1." },
+    { "nadpis": "Hod", "videt": "Hráč hází dvěma výzvovými kostkami na stůl, kostky ukazují různé strany.", "veta": "Hodíš tolik výzvových kostek, kolik zbývá z ceny." },
+    { "nadpis": "Sloty", "videt": "Hráč pokládá jednu kostku na volný slot na kartě ve své mřížce 3×3.", "veta": "Kostku položíš na volný slot na kartě v mřížce." },
+    { "nadpis": "Platba", "videt": "Druhá kostka ukazuje symbol zdraví a leží ve středu stolu v sekci trestů; hráč posouvá ukazatel zdraví o jedno dolů.", "veta": "Za nerozmístěnou kostku zaplatíš zdraví, čas nebo morálku." }
+  ]
+}

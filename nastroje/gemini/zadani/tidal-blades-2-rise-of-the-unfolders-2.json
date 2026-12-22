@@ -1,0 +1,19 @@
+{
+  "hra": "Tidal Blades 2: Rise of the Unfolders",
+  "styl": "sci-fi fantasy o ostrovech Naviri, tyrkysové moře a oranžový západ slunce, kvantová energie, bojovníci Tidal Blades, sytý komiksový styl",
+  "rekvizity": "karty v ruce, stopa Initiative track se žetony, Round tracker, mřížka Nexus grid 3×3, mušle Shells",
+  "povolene": "čísla kroků 1 až 5 uvnitř třetího rámečku, 12",
+  "alt": "Schéma Tidal Blades 2: kolo se čtyřmi kroky (výběr karty, odkrytí, tahy, konec kola) a uvnitř tahu hrdiny pět kroků",
+  "schema": {
+    "nadpis": "Kolo hry a tvůj tah",
+    "usporadani": "čtyři velké rámečky kola za sebou zleva doprava se šipkami; třetí rámeček Tahy je největší a uvnitř má pět malých očíslovaných kroků pod sebou",
+    "ramecky": [
+      { "nadpis": "Card selection", "text": "Každý tajně vybere kartu z ruky na Initiative.", "videt": "karta lícem dolů na Initiative" },
+      { "nadpis": "Initiative Reveal", "text": "Karty se odkryjí a žetony se posunou po stopě.", "videt": "stopa Initiative track se žetony" },
+      { "nadpis": "Tahy", "text": "Hraje žeton vlevo nahoře, hrdina nebo nepřítel.", "videt": "uvnitř pět kroků: 1 Shells do Quantum Reservoir, 2 karta do mřížky, 3 vyber řadu, 4 aktivuj řadu, 5 vyčisti a dober do 4" },
+      { "nadpis": "Round end", "text": "Posuň Round tracker a zkontroluj úkoly scénáře.", "videt": "počítadlo kol Round tracker" }
+    ],
+    "sipky": "šipky mezi čtyřmi rámečky kola zleva doprava, uvnitř třetího rámečku šipky shora dolů mezi pěti kroky",
+    "poznamka": "Scénář vyhrajete, když do konce 12. kola splníte hlavní úkoly."
+  }
+}

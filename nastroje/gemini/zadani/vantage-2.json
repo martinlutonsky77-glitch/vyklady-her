@@ -1,0 +1,23 @@
+{
+  "hra": "Vantage",
+  "styl": "kooperativní objevitelská hra o trosečnících na cizí planetě, sytá sci-fi paleta (tyrkys, oranžová, zeleň neznámé krajiny), ilustrované karty míst, dřevěné a barevné kostky",
+  "rekvizity": "malé kulaté žetony dovedností, barevné výzvové kostky, kniha příběhů, karta místa, mřížka karet 3×3 se sloty pro kostky, sekce trestů ve středu stolu",
+  "povolene": "čísla kroků 1 až 8",
+  "alt": "Schéma Vantage: osm kroků tahu od výběru akce po konec tahu, šestý krok (platba za nerozmístěné kostky) je zvýrazněný",
+  "schema": {
+    "nadpis": "Tah hráče v osmi krocích",
+    "usporadani": "osm očíslovaných rámečků ve dvou řadách po čtyřech, čtení zleva doprava; rámeček číslo 6 je výrazně zvýrazněný (silnější rám, jasná barva)",
+    "ramecky": [
+      { "nadpis": "1 Akce", "text": "Vyber akci místa, karty, nebo odchodu.", "videt": "karta místa v držáku" },
+      { "nadpis": "2 Cena", "text": "Přečti cenu a akci, výsledek zatím ne.", "videt": "otevřená kniha příběhů" },
+      { "nadpis": "3 Sleva", "text": "Žeton dovednosti sníží cenu o 1.", "videt": "jeden žeton dovednosti" },
+      { "nadpis": "4 Hod", "text": "Hoď tolik výzvových kostek, kolik zbývá z ceny.", "videt": "několik výzvových kostek" },
+      { "nadpis": "5 Sloty", "text": "Kostky rozmísti na volné sloty karet.", "videt": "kostka položená na slot karty" },
+      { "nadpis": "6 Platba", "text": "Za nerozmístěné kostky zaplať čas, morálku nebo zdraví.", "videt": "kostky v sekci trestů a ukazatele" },
+      { "nadpis": "7 Výsledek", "text": "Až teď přečti výsledek v knize příběhů.", "videt": "kniha příběhů s odkrytým výsledkem" },
+      { "nadpis": "8 Konec", "text": "Skonči tah, nebo pokračuj, a hraje hráč vlevo.", "videt": "šipka doleva k dalšímu hráči" }
+    ],
+    "sipky": "šipky vedou zleva doprava po krocích 1 až 4 a 5 až 8, z čtvrtého rámečku šipka na začátek druhé řady",
+    "poznamka": "Akce vždy uspěje, kostky určují jen cenu."
+  }
+}
