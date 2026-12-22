@@ -1,0 +1,39 @@
+{
+  "hra": "Isofarian Guard",
+  "styl": "fantasy horská země Isofar, ručně kreslená mapa, teplé zemité a kamenné barvy, látkové sáčky a drahokamy, dobrodružná nálada",
+  "rekvizity": "Grigory, Guard (člen Gardy), stejný ve všech panelech; Timber Wolf, jednohvězdičkový vlk; látkový sáček Guard's Bag; velké žetony chips: single Sword a single Shield; karta Guard; karta Cross Slash; drahokam Speaking Stone Gem; Aggro Chip; všechny karty, sloty a sáček jsou úplně bez nápisů, jen s obrázky a symboly",
+  "povolene": "jen čísla HP a AP uvedená ve větách, žádná slova na kartách, slotech ani sáčku",
+  "alt": "Komiks Isofarian Guard – první kolo boje Grigoryho s Timber Wolf: tažení chips, karta Guard, Standard Attack, Cross Slash, tah vlka a Cleanup Phase",
+  "komiks": [
+    {
+      "nadpis": "Chips",
+      "videt": "Grigory vytahuje ze sáčku dva velké chips a pokládá je vedle sebe: single Sword a single Shield.",
+      "veta": "Grigory má 2 AP, a tak vytáhneš dva black chips: single Sword a single Shield."
+    },
+    {
+      "nadpis": "Guard",
+      "videt": "Single Shield Chip leží na kartě Guard a Grigory za ni platí 1 AP.",
+      "veta": "Single Shield dáš na kartu Guard, zaplatíš 1 AP a Grigory má DEF +1."
+    },
+    {
+      "nadpis": "Standard Attack",
+      "videt": "Single Sword leží na zbrani a Grigory útočí na vlka; vlk má 5 HP.",
+      "veta": "Single Sword dáš na zbraň a vlk klesne ze 7 na 5 HP."
+    },
+    {
+      "nadpis": "Cross Slash",
+      "videt": "Grigory přesouvá drahokam z ready slotu na kartu Cross Slash a vlk je zasažen; vlk má 2 HP.",
+      "veta": "Gem dáš na kartu Cross Slash a vlk klesne na 2 HP."
+    },
+    {
+      "nadpis": "Enemies' Turn",
+      "videt": "Vlk má v tlapě vrchní kartu Enemy AI a útočí na Grigoryho; Grigory má 18 HP.",
+      "veta": "Vlk vytáhne Enemy AI kartu, použije Bite a Grigory má 18 HP."
+    },
+    {
+      "nadpis": "Cleanup Phase",
+      "videt": "Chips z karty Guard a ze zbraně se odkládají do discard, gem leží v exhausted slotu a karta Guard je otočená.",
+      "veta": "V úklidu jdou chips do discard, gem do exhausted a karta Guard se otočí na Take Cover."
+    }
+  ]
+}

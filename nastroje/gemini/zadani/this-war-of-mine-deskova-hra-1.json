@@ -1,0 +1,14 @@
+{
+  "hra": "This War of Mine: Desková hra",
+  "styl": "vážný černobílý komiks s tlumenými šedohnědými tóny, zničený dům v obleženém městě, špinavé zdi, studené světlo, civilisté, bez krve a bez násilí v detailu",
+  "rekvizity": "tři obyčejní civilisté (dospělí) v obnošeném oblečení, stejní ve všech panelech; úkryt v rozbitém domě; karty; sklad; žetony vody a jídla; černá kostka; zbraň hlídky",
+  "alt": "Komiks This War of Mine – první den: ráno karta události, denní akce v úkrytu, soumrak s vodou a jídlem, večer s hlídkou, prohledávání lokace jako nejdůležitější rozhodnutí a noční nájezd s úsvitem",
+  "komiks": [
+    { "nadpis": "Ráno", "videt": "Jeden z civilistů otáčí vrchní kartu balíčku událostí na stole v rozbitém úkrytu.", "veta": "Ráno otočíš vrchní kartu událostí a vyhodnotíš ji." },
+    { "nadpis": "Denní akce", "videt": "Tři civilisté v úkrytu stavějí vybavení, prohlížejí sklad a hledají v nábytku.", "veta": "Přes den každá postava udělá v kole jednu akci a pohyb po úkrytu je zdarma." },
+    { "nadpis": "Soumrak", "videt": "Civilisté sedí u stolu, pijí vodu a jedí konzervu.", "veta": "Při soumraku každá postava vypije vodu a sní jídlo." },
+    { "nadpis": "Večer", "videt": "Jeden civilista spí v posteli, druhý na zemi a třetí stojí na hlídce u okna.", "veta": "Večer rozdělíte postavy a aspoň jedna musí hlídat." },
+    { "nadpis": "Prohledávání", "videt": "Zvýrazněný panel s tlustším rámečkem: dva civilisté opatrně prohledávají zřícenou budovu, na stole leží karty průzkumu a jedna se vrací do krabice.", "veta": "Prohledávání stojí čas a únavu a rozhoduje se v něm i o bezpečí postav." },
+    { "nadpis": "Noční nájezd a úsvit", "videt": "Hlídka se zbraní střeží vchod v noci, ráno se skupina vrací a táhne se karta osudu.", "veta": "Hlídka odrazí noční nájezd a při úsvitu se táhne karta osudu." }
+  ]
+}

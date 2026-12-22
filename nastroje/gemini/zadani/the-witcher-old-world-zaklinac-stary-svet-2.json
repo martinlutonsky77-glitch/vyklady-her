@@ -1,0 +1,20 @@
+{
+  "hra": "The Witcher: Old World",
+  "styl": "temná středověká fantasy, ilustrace jako z knihy, mapa Kontinentu, tlumené zemité barvy, vážná ale ne krvavá nálada",
+  "rekvizity": "Witcher (zaklínač) s mečem a medailonem, herní plán s místy, akční karty, zlaté mince, Monster, Trophy Track",
+  "povolene": "římská čísla I, II a III a číslo 4",
+  "alt": "Schéma The Witcher: Old World: tah má tři fáze, Fáze I Movement a akce, Fáze II Fight, Meditate nebo Explore, Fáze III dobírání karet; Trophy z Fight posune po Trophy Track a hru ukončí jen Trophy z Fight",
+  "schema": {
+    "nadpis": "Tah: tři fáze a cesta k Trophy",
+    "usporadani": "nahoře tři rámečky vedle sebe v řadě (Fáze I, II, III) spojené šipkami, dole dva rámečky vedle sebe: Trophy a Konec hry; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      { "nadpis": "Fáze I", "text": "Movement and Actions: zahraj kartu, posuň se a použij Location Action.", "videt": "miniatura Witchera na mapě a karta" },
+      { "nadpis": "Fáze II", "text": "Vyber právě jednu věc: Fight, Meditate, nebo Explore.", "videt": "tři cesty z rozcestí" },
+      { "nadpis": "Fáze III", "text": "Draw and Gain Cards: dober na tři karty a vezmi jednu z řady šesti.", "videt": "karty v ruce a řada šesti karet" },
+      { "nadpis": "Trophy", "text": "Trophy tě posune na Trophy Track a Fatigue ti navždy vyhodí karty.", "videt": "karta Trophy a karty padající do krabice" },
+      { "nadpis": "Konec hry", "text": "Kdo první získá 4 Trophies a dojde na vrchol Trophy Track, vyhrává.", "videt": "Witcher na vrcholu dráhy" }
+    ],
+    "sipky": "šipky bez nápisů vedou od Fáze I přes Fázi II k Fázi III, od Fáze II dolů k Trophy a od Trophy ke Konci hry.",
+    "poznamka": "Hru ukončí jen Trophy získaná ve Fight, Meditate ji nikdy neukončí."
+  }
+}

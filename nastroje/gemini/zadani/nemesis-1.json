@@ -1,0 +1,15 @@
+{
+  "hra": "Nemesis",
+  "styl": "sci-fi horor na vesmírné lodi, tmavé kovové chodby, tlumená zelenomodrá světla, tísnivá ale ne krvavá nálada",
+  "rekvizity": "jedna postava Průzkumnice (vždy stejná), Hibernatorium, akční karty v ruce Průzkumnice, destičky místností lícem dolů, žeton průzkumu, žeton poruchy, kostka hluku",
+  "povolene": "číslo 3 na destičce místnosti",
+  "alt": "Komiks Nemesis – první pohyb Průzkumnice: platba kartou, průzkum neznámé místnosti, žeton poruchy, vstup do místnosti a hod na hluk",
+  "komiks": [
+    { "nadpis": "Cíl", "videt": "Průzkumnice stojí v Hibernatoriu, v ruce má karty a vedle je neprozkoumaná místnost, destička ležící lícem dolů.", "veta": "Průzkumnice chce z Hibernatoria do sousední místnosti, kterou nikdo neprozkoumal." },
+    { "nadpis": "Platba", "videt": "Průzkumnice odhazuje jednu kartu z ruky a zahrává akci pohyb.", "veta": "Odhodí jednu kartu z ruky a zahraje akci pohyb." },
+    { "nadpis": "Průzkum", "videt": "Ruka otáčí destičku místnosti lícem nahoru a vedle ní žeton průzkumu.", "veta": "Místnost je neprozkoumaná, a tak otočí její destičku i žeton průzkumu." },
+    { "nadpis": "Porucha", "videt": "Na otočené destičce leží žeton poruchy a destička je pootočená tak, že ukazuje číslo 3.", "veta": "Žeton ukazuje poruchu a 3 předměty, tak dá žeton poruchy a destičku pootočí na 3." },
+    { "nadpis": "Vstup", "videt": "Průzkumnice přechází do otevřené místnosti, ve které nikdo další není.", "veta": "Průzkumnice vstoupí dovnitř a místnost je prázdná." },
+    { "nadpis": "Hluk", "videt": "Průzkumnice v prázdné místnosti hází kostkou hluku.", "veta": "Vstoupila do prázdné místnosti, a tak hodí kostkou na hluk." }
+  ]
+}

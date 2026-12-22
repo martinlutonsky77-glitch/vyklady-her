@@ -1,0 +1,14 @@
+{
+  "hra": "Oathsworn: Into the Deepwood",
+  "styl": "temná fantasy, hluboký les Deepwood, mlha, mechové zelené a hnědé tóny s teplým světlem ohně, napjatá ale ne krvavá nálada",
+  "rekvizity": "jeden hrdina z družiny Oathsworn (vždy stejný), velký boss s několika kostkami HP, hexová hrací deska, hráčská deska s kostičkami Animus, karty Ability Cards, karty Might, HP die",
+  "alt": "Komiks Oathsworn: Into the Deepwood – jeden tah hrdiny: obnova Animus, pohyb, zahrání Ability Card, útok kartami Might, ztráta HP bosse a uložení karty na cooldown",
+  "komiks": [
+    { "nadpis": "Animus", "videt": "Hrdina u své hráčské desky přesouvá kostičky Animus z rezervy vlevo do dostupné části vpravo.", "veta": "Animus se přesune podle Regen z rezervy do dostupné části." },
+    { "nadpis": "Pohyb", "videt": "Hrdina kráčí po hexové desce po jednom poli směrem k bossovi.", "veta": "Za každý Animus se posuneš o jedno pole blíž k bossovi." },
+    { "nadpis": "Ability Card", "videt": "Hrdina zahrává z ruky kartu Ability Card a platí její cenu kostičkami Animus.", "veta": "Zahraješ Ability Card s útokem a zaplatíš její cenu v Animus." },
+    { "nadpis": "Útok", "videt": "Hrdina odkrývá karty Might a ve vzduchu se rýsuje rána na bosse.", "veta": "Táhneš karty Might a jejich součet je damage." },
+    { "nadpis": "HP", "videt": "Boss ztrácí HP: kostka HP na jeho těle nejblíže hrdinovi se otáčí na nižší hodnotu.", "veta": "Damage vydělíš Defense a boss ztratí HP na nejbližší HP die." },
+    { "nadpis": "Cooldown", "videt": "Hrdina klade zahranou kartu na pozici cooldown kolem své hráčské desky a ostatní karty se posouvají o pozici níž.", "veta": "Kartu položíš na pozici cooldown a spustí se Battleflow." }
+  ]
+}

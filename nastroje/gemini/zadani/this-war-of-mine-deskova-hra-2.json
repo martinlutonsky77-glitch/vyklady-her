@@ -1,0 +1,21 @@
+{
+  "hra": "This War of Mine: Desková hra",
+  "styl": "vážný černobílý styl s tlumenými šedohnědými tóny, zničený dům v obleženém městě, špinavé zdi, studené světlo, bez krve a bez násilí",
+  "rekvizity": "civilisté v rozbitém úkrytu, karta události, žeton vody a jídla, postel, černá kostka, zbraň hlídky, karta osudu, karta Klid zbraní",
+  "alt": "Schéma This War of Mine: den má sedm fází (ráno, denní akce, soumrak, večer, prohledávání, noční nájezd, úsvit) a opakuje se, dokud se neobjeví karta Klid zbraní",
+  "schema": {
+    "nadpis": "Den: sedm fází a konec hry",
+    "usporadani": "sedm rámečků ve dvou řadách (čtyři nahoře a tři dole), čtou se zleva doprava a shora dolů; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      { "nadpis": "Ráno", "text": "Otoč vrchní kartu událostí a vyhodnoť ji.", "videt": "otočená karta události" },
+      { "nadpis": "Denní akce", "text": "Každá postava udělá v kole jednu akci a pohyb po úkrytu je zdarma.", "videt": "civilista u pracovního stolu" },
+      { "nadpis": "Soumrak", "text": "Každá postava vypije vodu a sní jídlo.", "videt": "sklenice vody a konzerva" },
+      { "nadpis": "Večer", "text": "Postavy spí v posteli, na zemi, hlídají, nebo jdou prohledávat.", "videt": "postel a hlídač u okna" },
+      { "nadpis": "Prohledávání", "text": "Skupina vybere lokaci a čas se platí vrácenými kartami průzkumu.", "videt": "zřícená budova a karty průzkumu" },
+      { "nadpis": "Noční nájezd", "text": "Hlídka vezme zbraně a karta nájezdu způsobí škody a zranění.", "videt": "hlídka u vchodu s puškou" },
+      { "nadpis": "Úsvit", "text": "Skupina se vrátí a táhne se karta osudu.", "videt": "karta osudu při svítání" }
+    ],
+    "sipky": "šipky bez nápisů vedou od rámečku k rámečku v pořadí čtení a šipka z Úsvitu vede zpět k Ránu jako smyčka dalšího dne.",
+    "poznamka": "Hra končí, když se objeví karta Klid zbraní: dokončí se den a čte se epilog."
+  }
+}

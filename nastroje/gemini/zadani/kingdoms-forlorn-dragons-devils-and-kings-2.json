@@ -1,0 +1,20 @@
+{
+  "hra": "Kingdoms Forlorn: Dragons, Devils and Kings",
+  "styl": "temná gotická fantasy, prokletá království za hlubokou mlhou Deep Fog, kamenné ruiny, šedozelené a rezavé tóny, tísnivá ale ne krvavá nálada",
+  "rekvizity": "čtvercové dlaždice království, Party marker, nestvůra na desce Clash Board, karty Loot, žetony Gold, rytíř s mečem",
+  "alt": "Schéma výpravy Kingdoms Forlorn: Vision Phase, Outpost Phase, Delve Phase, Clash Phase, Rest Phase a Spoils Phase; Delve a Clash proběhnou v každé výpravě dvakrát",
+  "schema": {
+    "nadpis": "Expedition: Delve a Clash se opakují",
+    "usporadani": "šest rámečků ve dvou řadách po třech; nahoře Vision Phase, Outpost Phase a Delve Phase, dole Clash Phase, Rest Phase a Spoils Phase; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      { "nadpis": "Vision Phase", "text": "Zvolíte cíl výpravy, Party Leadera a království.", "videt": "rytíř s mapou království" },
+      { "nadpis": "Outpost Phase", "text": "Na základně nakupujete, najímáte pomocníky a sestavíte si Loadout.", "videt": "základna a žeton Gold" },
+      { "nadpis": "Delve Phase", "text": "Po dlaždicích jdete Delve Round za Delve Round, každé kolo má čtyři kroky.", "videt": "dlaždice království a Party marker" },
+      { "nadpis": "Clash Phase", "text": "Hraje se Exhibition Clash a na konci Full Clash, kde se střídá Monster Round a Knight Round.", "videt": "nestvůra proti rytíři" },
+      { "nadpis": "Rest Phase", "text": "Po Exhibition Clash následuje Rest Phase a pak druhá Delve Phase.", "videt": "táborák" },
+      { "nadpis": "Spoils Phase", "text": "Karty Loot jdou na stůl a vymění se za Gold nebo Gear.", "videt": "hromádka karet Loot a žetony Gold" }
+    ],
+    "sipky": "šipky bez nápisů vedou po řadě od Vision Phase k Spoils Phase; z Rest Phase vede zakřivená šipka zpět k Delve Phase a druhá šipka z Delve Phase do Clash Phase, jako smyčka druhého průchodu.",
+    "poznamka": "Vision, Outpost, Rest a Spoils proběhnou v každé výpravě jednou."
+  }
+}

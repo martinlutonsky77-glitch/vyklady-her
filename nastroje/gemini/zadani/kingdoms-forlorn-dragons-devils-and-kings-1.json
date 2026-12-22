@@ -1,0 +1,15 @@
+{
+  "hra": "Kingdoms Forlorn: Dragons, Devils and Kings",
+  "styl": "temná gotická fantasy, prokletá království za hlubokou mlhou Deep Fog, kamenné ruiny, šedozelené a rezavé tóny, tísnivá ale ne krvavá nálada",
+  "rekvizity": "družina čtyř postav: rytíři Fleischritter a Kara a zbrojnoši Bianca a Ralof (vždy stejní), čtvercové dlaždice království s rubem a lícem, Party marker, kostky Time a Threat na Kingdom tracku, karta Ratwolves!",
+  "povolene": "název karty Ratwolves!",
+  "alt": "Komiks Kingdoms Forlorn – první Delve Round: Travel step, tři části Kingdom Tile step (rub dlaždice, líc s Party markerem, nové dlaždice), Exploration step s kartou Ratwolves! a Story step",
+  "komiks": [
+    { "nadpis": "Travel step", "videt": "Družina stojí na dlaždici a ukazuje na jednu ze tří cest vedoucích pryč, na sever; Party marker zůstává stát.", "veta": "Z dlaždice S13 zvolíš cestu na sever a Party marker zatím zůstane." },
+    { "nadpis": "Rub dlaždice", "videt": "Družina se dívá na dlaždici S9 položenou rubem nahoru; kostka Time se posouvá o 1 a kostka Threat zůstává na nule.", "veta": "Nejdřív vyhodnotíš rub dlaždice: Time stoupne o 1 a Threat zůstane na nule." },
+    { "nadpis": "Líc dlaždice", "videt": "Dlaždice je otočená lícem nahoru a družina přesouvá na ni Party marker.", "veta": "Dlaždici otočíš lícem nahoru a přesuneš na ni Party marker." },
+    { "nadpis": "Další dlaždice", "videt": "Vedle otočené dlaždice leží rubem nahoru dvě nové dlaždice.", "veta": "Vedle položíš rubem nahoru dvě další dlaždice." },
+    { "nadpis": "Exploration step", "videt": "Družina líže kartu Ratwolves! a pokládá ji vedle Kingdom Sheetu do Active Effect.", "veta": "Lízneš kartu Ratwolves! a položíš ji do Active Effect." },
+    { "nadpis": "Story step", "videt": "Družina se dívá do knihy příběhu, ale nic se nespouští; kniha zůstává zavřená.", "veta": "Nic se nespustí, a tak kolo končí." }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "hra": "Mage Knight Ultimate Edition",
+  "styl": "epická fantasy v atlantské říši, malovaná mapa s lesy, poli a vesnicemi, sytá zemitá paleta s kovově modrými a zlatými akcenty, mírně rytířská nálada",
+  "rekvizity": "balíček karet, karty Taktik, kostky many ve Zdroji, figurka rytíře-mága, dílek mapy s městem, zlatý štít Slávy",
+  "alt": "Schéma kola Mage Knight Ultimate Edition: příprava kola, výběr Taktik, tahy hráčů (běžný tah nebo odpočinek), konec kola a konec hry po odkrytí města",
+  "schema": {
+    "nadpis": "Kolo: Taktiky, tahy, konec kola",
+    "usporadani": "šest rámečků ve dvou řadách po třech; nahoře Příprava kola, Taktiky a Tah, dole Odpočinek, Konec kola a Konec hry; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      { "nadpis": "Příprava kola", "text": "Každý zamíchá svůj balíček a vezme do ruky 5 karet.", "videt": "balíček karet a pět karet vějířem" },
+      { "nadpis": "Taktiky", "text": "Každý si vybere Taktiku a její číslo určí pořadí hráčů v kole.", "videt": "řada tří karet Taktik" },
+      { "nadpis": "Tah", "text": "Nejdřív se můžeš pohnout a pak uděláš nejvýše jednu akci.", "videt": "figurka rytíře na dílku mapy" },
+      { "nadpis": "Odpočinek", "text": "Místo tahu můžeš odpočívat a zahodit kartu bez Zranění i libovolně mnoho Zranění.", "videt": "karty padající na odhazovací hromádku" },
+      { "nadpis": "Konec kola", "text": "Kdo má na začátku tahu prázdný balíček, může ohlásit konec kola; ostatní zahrají ještě jeden tah.", "videt": "prázdný balíček karet" },
+      { "nadpis": "Konec hry", "text": "Když někdo odkryje město, všichni zahrají ještě jeden tah a spočítá se Sláva.", "videt": "dílek mapy s městem a zlatý štít" }
+    ],
+    "sipky": "šipky bez nápisů vedou od Přípravy kola přes Taktiky a Tah ke Konci kola; z Tahu vede druhá šipka do Odpočinku a z Odpočinku zpět ke Konci kola; z Konce kola vede šipka zpět k Přípravě kola jako smyčka a druhá šipka dolů ke Konci hry.",
+    "poznamka": "Častá chyba: konec kola nejde ohlásit s plným balíčkem."
+  }
+}

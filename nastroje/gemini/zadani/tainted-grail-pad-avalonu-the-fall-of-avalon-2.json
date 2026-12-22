@@ -1,0 +1,19 @@
+{
+  "hra": "Tainted Grail: Pád Avalonu",
+  "styl": "temná keltská fantasy, mlhavá a pochmurná krajina, studené zelenošedé a hnědé barvy, starý kámen a pergamen, tísnivá ale ne krvavá nálada",
+  "rekvizity": "kamenný menhir s mincemi, figurka Strážce, karta události, hrdina v plášti, karty v ruce, ohniště s pokrmem, karty balíčku",
+  "povolene": "čísla uvedená v textech rámečků",
+  "alt": "Schéma dne v Tainted Grail: Pád Avalonu: začátek dne (mince menhiru, Strážci, událost), během dne akce hráčů, odpočinek na konci dne a zkušenosti s balíčky",
+  "schema": {
+    "nadpis": "Den: začátek, během, konec",
+    "usporadani": "čtyři rámečky vedle sebe v jedné řadě, čtou se zleva doprava; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      { "nadpis": "Začátek dne", "text": "Snížíš mince menhiru o 1, pohneš Strážci a odhalíš událost; první den se přeskočí.", "videt": "menhir s mincí, figurka Strážce a karta události" },
+      { "nadpis": "Během dne", "text": "Každý hráč udělá jednu akci a kola akcí se opakují, dokud nikdo nemá výdrž.", "videt": "hrdina u karty lokace" },
+      { "nadpis": "Odpočinek", "text": "Za 1 pokrm získáš 1 život, ztratíš 1 hrůzu a obnovíš výdrž.", "videt": "hrdina u ohně s pokrmem" },
+      { "nadpis": "Zkušenosti", "text": "Utratíš zkušenosti, doladíš balíčky na aspoň 15 karet a případně přijde sen.", "videt": "hromádka karet balíčku" }
+    ],
+    "sipky": "šipky vedou zleva doprava přes všechny čtyři rámečky a od posledního zpět k prvnímu jako smyčka dalšího dne; šipky jsou bez nápisů.",
+    "poznamka": "Ve verzi 1.x se nejdřív odhalí událost a až potom se pohnou Strážci."
+  }
+}

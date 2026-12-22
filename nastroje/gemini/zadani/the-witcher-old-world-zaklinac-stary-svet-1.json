@@ -1,0 +1,14 @@
+{
+  "hra": "The Witcher: Old World",
+  "styl": "temná středověká fantasy, ilustrace jako z knihy, mapa Kontinentu, lesy, hory a voda, tlumené zemité barvy, vážná ale ne krvavá nálada",
+  "rekvizity": "jeden Witcher (zaklínač) s mečem a medailonem; herní plán s propojenými místy (Location); akční karty s Terrain znakem vlevo dole; zlaté mince (Gold); jeden Monster; karty v ruce; Trophy Track",
+  "alt": "Komiks The Witcher: Old World – jeden tah: Movement kartou s Terrain, Location Action ve škole, volba Fight, Meditate nebo Explore, Fight s Monsterem, Trophy s Fatigue a Fáze III s dobíráním karet",
+  "komiks": [
+    { "nadpis": "Movement", "videt": "Witcher drží v ruce kartu s Terrain znakem vlevo dole a jeho miniatura se posouvá po mapě na sousední Location.", "veta": "Ve Fázi I zahraješ kartu s odpovídajícím Terrain a posuneš se na Connected Location." },
+    { "nadpis": "Location Action", "videt": "Witcher stojí na School Location a platí mince, aby zvýšil jeden Attribute o 1.", "veta": "Ve škole zaplatíš Gold rovný úrovni plus jedna a Attribute se zvýší o 1." },
+    { "nadpis": "Volba Fáze II", "videt": "Witcher stojí na rozcestí a před ním jsou tři cesty: Monster, meditace a průzkum města nebo divočiny.", "veta": "Ve Fázi II si vybereš právě jednu věc: Fight, Meditate, nebo Explore." },
+    { "nadpis": "Fight", "videt": "Witcher vykládá karty jako Combo proti Monsteru a Monster odhazuje karty ze svého Life Pool.", "veta": "Combo způsobí Damage a Monster za každé Damage odhodí jednu kartu z Life Pool." },
+    { "nadpis": "Trophy", "videt": "Poražený Monster leží na zemi, Witcher posouvá značku na Trophy Track a odhazuje karty do krabice.", "veta": "Za Trophy se posuneš na Trophy Track a Fatigue ti navždy vyhodí karty z balíčku." },
+    { "nadpis": "Fáze III", "videt": "Witcher odhazuje karty z ruky, dobírá na tři a bere jednu kartu z řady šesti na herním plánu.", "veta": "Ve Fázi III dobereš do ruky tři karty a vezmeš si jednu z řady šesti." }
+  ]
+}

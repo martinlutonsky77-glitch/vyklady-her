@@ -1,0 +1,21 @@
+{
+  "hra": "Isofarian Guard",
+  "styl": "fantasy horská země Isofar, ručně kreslená mapa, teplé zemité a kamenné barvy, látkové sáčky a drahokamy, dobrodružná nálada",
+  "rekvizity": "dva Guardi, látkový sáček Guard's Bag, velké žetony chips, karta Enemy AI, nepřítel, drahokam Speaking Stone Gem, lebka, truhla s odměnami",
+  "povolene": "čísla uvedená v textech rámečků",
+  "alt": "Schéma kola boje v Isofarian Guard: Guards' Turn, Enemies' Turn a Cleanup Phase a tři konce boje: Victory, Retreat a pád obou Guardů",
+  "schema": {
+    "nadpis": "Kolo boje: tři kroky a tři konce",
+    "usporadani": "šest rámečků ve dvou řadách po třech; nahoře tři kroky kola zleva doprava, dole tři konce boje: Victory zeleně, Retreat žlutě a pád obou Guardů červeně; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      { "nadpis": "Guards' Turn", "text": "Každý Guard táhne tolik black chips, kolik má AP, a zahraje karty nebo Standard Attack.", "videt": "Guard s látkovým sáčkem a chips" },
+      { "nadpis": "Enemies' Turn", "text": "Každý nepřítel vytáhne vrchní Enemy AI kartu a provede akce shora dolů.", "videt": "nepřítel a karta Enemy AI" },
+      { "nadpis": "Cleanup Phase", "text": "Black a purple chips jdou do discard, green a red do zásoby a gemy se posunou.", "videt": "chips a drahokam" },
+      { "nadpis": "Victory", "text": "Všichni nepřátelé mají 0 HP a z jejich karet seberete odměny.", "videt": "truhla s odměnami" },
+      { "nadpis": "Retreat", "text": "Oba Guardi místo akcí odejdou a boj skončí bez odměn.", "videt": "dva Guardi odcházejí" },
+      { "nadpis": "Pád obou Guardů", "text": "Žádné odměny, Sil klesne na 0 a Guardi se vrátí na poslední checkpoint.", "videt": "lebka" }
+    ],
+    "sipky": "šipky vedou zleva doprava přes tři kroky a od Cleanup Phase zpět ke Guards' Turn jako smyčka dalšího kola; dolů vedou tři šipky ke třem koncům; šipky jsou bez nápisů.",
+    "poznamka": "Retreat smíš udělat jen na začátku kola, ne při Ambush ani Narrative Event."
+  }
+}

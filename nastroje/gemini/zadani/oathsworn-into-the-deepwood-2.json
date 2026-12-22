@@ -1,0 +1,18 @@
+{
+  "hra": "Oathsworn: Into the Deepwood",
+  "styl": "temná fantasy, hluboký les Deepwood, mlha, mechové zelené a hnědé tóny s teplým světlem ohně, napjatá ale ne krvavá nálada",
+  "rekvizity": "kostičky Animus, hráčská deska, karty Ability Cards, hexová deska s bossem, Stage Card, hodiny nebo kruhová šipka",
+  "alt": "Schéma kola střetu v Oathsworn: Into the Deepwood: Refresh Phase, Oathsworn Phase, Encounter Phase a End of Round Phase, poté další kolo",
+  "schema": {
+    "nadpis": "Kolo střetu: 4 fáze dokola",
+    "usporadani": "čtyři velké rámečky v řadě vedle sebe zleva doprava; z posledního vede velká šipka zpět k prvnímu jako smyčka",
+    "ramecky": [
+      { "nadpis": "Refresh Phase", "text": "Vezmeš zpět karty z pozice cooldown 0 a přesuneš Animus podle Regen.", "videt": "kostičky Animus a karta vracející se do ruky" },
+      { "nadpis": "Oathsworn Phase", "text": "Hrdinové se střídají po směru hodinek, dokud nikdo nechce nebo nemá Animus.", "videt": "tři hrdinové kolem hrací desky" },
+      { "nadpis": "Encounter Phase", "text": "Odkryje se horní Stage Card a boss se pohne a zaútočí, potom se aktivují Minions.", "videt": "boss s kartou Stage Card" },
+      { "nadpis": "End of Round Phase", "text": "Skončí efekty platné do konce kola a začne další kolo.", "videt": "kruhová šipka" }
+    ],
+    "sipky": "šipky bez nápisů vedou zleva doprava mezi rámečky a z posledního rámečku zpět k prvnímu jako smyčka dalšího kola.",
+    "poznamka": "Střet končí, když boss přijde o poslední HP die nebo jsou všichni Oathsworn Unconscious."
+  }
+}

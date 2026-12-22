@@ -1,0 +1,15 @@
+{
+  "hra": "Slay the Spire: Desková hra",
+  "styl": "temná fantasy věž, kamenné stěny a pochodně, teplé ohnivé světlo, sytě barevné karetní ilustrace, napjatá ale ne krvavá nálada",
+  "rekvizity": "Železňák, hrdina v červeném, stejný ve všech panelech; Kultista jako nepřítel s kartou nepřítele a kostičkou životů; ruka karet; šestistěnná kostka; kostičky akcí; odkládací hromádka",
+  "povolene": "čísla uvedená ve větách",
+  "alt": "Komiks Slay the Spire: Desková hra – první kolo souboje: začátek tahu s energií 3 a 5 kartami, hod kostkou, hraní karet, konec tahu, tah nepřítele a konec souboje s odměnami",
+  "komiks": [
+    { "nadpis": "Začátek tahu", "videt": "Železňák u stolu dobírá 5 karet z balíčku, vedle něj je nastavená energie 3 a obrana 0.", "veta": "Máš energii 3, obranu 0 a dobereš 5 karet." },
+    { "nadpis": "Kostka", "videt": "Železňák hodí kostkou a prohlíží si kartu nepřítele Kultisty.", "veta": "Hodíš kostkou a podíváš se, co nepřítel udělá." },
+    { "nadpis": "Hraní karet", "videt": "Železňák zahrává kartu Útok na Kultistu a kartu Kryt před sebe; zahrané karty jdou na odkládací hromádku.", "veta": "Útok uštědří nepříteli zranění a Kryt zranění odvrátí." },
+    { "nadpis": "Konec tahu", "videt": "Železňák odhazuje zbylé karty z ruky na odkládací hromádku.", "veta": "Na konci tahu odhodíš zbylé karty z ruky." },
+    { "nadpis": "Tah nepřítele", "videt": "Kultista provádí svou akci a kostička akcí na jeho kartě se posouvá o políčko dál.", "veta": "Nepřítel provede akci a posune kostičku akcí o políčko." },
+    { "nadpis": "Konec souboje", "videt": "Karta Kultisty leží lícem dolů, Železňák bere odměny z jejího levého horního rohu.", "veta": "Když nepřítel zhyne, vezmeš odměny z rohu jeho karty." }
+  ]
+}

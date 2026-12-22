@@ -1,0 +1,50 @@
+{
+  "hra": "Nemesis",
+  "styl": "sci-fi horor na vesmírné lodi, tmavé kovové chodby, tlumená zelenomodrá světla, tísnivá ale ne krvavá nálada",
+  "rekvizity": "akční karty v ruce, žeton začínajícího hráče, ukazatel času, sáček na vetřelce, karta události, loď s hyperskokem, výbuch lodi",
+  "povolene": "čísla uvedená v textech rámečků",
+  "alt": "Schéma kola Nemesis: fáze hráčů (dobrání, tahy) a fáze událostí (čas, útok vetřelců, popálení, událost, evoluce, konec kola) v 9 krocích a dva možné výstupy, hyperskok a výbuch lodi",
+  "schema": {
+    "nadpis": "Kolo ve 2 fázích a 9 krocích",
+    "usporadani": "nahoře pět rámečků vedle sebe v řadě (první dva v barvě fáze hráčů, další tři v barvě fáze událostí), dole dva větší rámečky vedle sebe: Hyperskok a Výbuch lodi",
+    "ramecky": [
+      {
+        "nadpis": "1–2 Fáze hráčů",
+        "text": "Dobereš karty do pěti a předáš žeton začínajícího hráče doleva.",
+        "videt": "pět karet a žeton"
+      },
+      {
+        "nadpis": "3 Tahy",
+        "text": "Každý hráč provede 2 akce, nebo 1 akci a pasuje, nebo rovnou pasuje.",
+        "videt": "dva malé kroužky akcí"
+      },
+      {
+        "nadpis": "4–6 Fáze událostí",
+        "text": "Posune se čas, vetřelci v boji zaútočí a hořící vetřelci se popálí.",
+        "videt": "ukazatel času"
+      },
+      {
+        "nadpis": "7–8 Událost a evoluce",
+        "text": "Otočí se karta události a ze sáčku se vytáhne žeton vetřelce.",
+        "videt": "sáček a karta"
+      },
+      {
+        "nadpis": "9 Konec kola",
+        "text": "Kolo končí a hraje se další, dokud hra neskončí.",
+        "videt": "kruhová šipka"
+      },
+      {
+        "nadpis": "Hyperskok",
+        "text": "Čas dojde na poslední pole, loď skočí a kontrolují se motory, kurs, infekce a úkoly.",
+        "videt": "loď v záblesku hyperskoku"
+      },
+      {
+        "nadpis": "Výbuch lodi",
+        "text": "Loď exploduje při konci autodestrukce nebo po 9. žetonu požáru či poruchy.",
+        "videt": "exploze lodi"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou od kroku 1 ke kroku 9 a od kroku 9 zpět ke kroku 1 jako smyčka dalšího kola; z kroku 9 vedou dvě přerušované šipky dolů k oběma výstupům.",
+    "poznamka": "Hra může skončit i uprostřed kola, třeba výbuchem lodi."
+  }
+}

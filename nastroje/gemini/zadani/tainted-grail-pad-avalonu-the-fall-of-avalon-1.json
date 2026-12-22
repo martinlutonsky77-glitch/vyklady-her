@@ -1,0 +1,14 @@
+{
+  "hra": "Tainted Grail: Pád Avalonu",
+  "styl": "temná keltská fantasy, mlhavá a pochmurná krajina, studené zelenošedé a hnědé barvy, starý kámen a pergamen, tísnivá ale ne krvavá nálada",
+  "rekvizity": "jeden hrdina v plášti, který je ve všech panelech stejný; úvodní dopis a mapa; karta lokace; karty střetnutí; kamenný menhir; malý odznak výdrže",
+  "alt": "Komiks Tainted Grail: Pád Avalonu – první den hrdiny: prohlídka postavy, úvodní dopis a mapa, prozkoumání domácí lokace za 1 výdrž, volba další akce, střetnutí se 3 kartami a konec dne s odpočinkem",
+  "komiks": [
+    { "nadpis": "Postava", "videt": "Hrdina u stolu si prohlíží svou desku postavy a vlastní karty boje a diplomacie.", "veta": "Prohlédneš si postavu, její akci a vlastní karty boje a diplomacie." },
+    { "nadpis": "Dopis", "videt": "Hrdina čte úvodní dopis a rozkládá vedle sebe mapu.", "veta": "Přečteš úvodní dopis, vezmeš si mapu a v dopise najdeš číslo postavy." },
+    { "nadpis": "Domácí lokace", "videt": "Hrdina stojí u karty domácí lokace, otáčí ji a čte text na její zadní straně, vedle leží Deník výpravy.", "veta": "Prozkoumáš domácí lokaci za 1 výdrž a čteš dál v Deníku výpravy." },
+    { "nadpis": "Další akce", "videt": "Hrdina stojí na rozcestí u kamenného menhiru a vybírá si mezi cestou na sousední lokaci a prohlídkou menhiru.", "veta": "Pak cestuješ, uděláš akci lokace, nebo zdarma prohlédneš menhir." },
+    { "nadpis": "Střetnutí", "videt": "Hrdina drží tři karty v ruce a první z nich vykládá proti nepříteli na kartě střetnutí.", "veta": "Lízneš 3 karty, zahraješ první a další jen přes bleskový zámek." },
+    { "nadpis": "Konec dne", "videt": "Hrdina večer pasuje a odpočívá u ohně, obnovuje si výdrž.", "veta": "Pasuješ a na konci dne odpočineš za 1 pokrm a obnovíš výdrž." }
+  ]
+}

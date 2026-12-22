@@ -1,0 +1,14 @@
+{
+  "hra": "Mage Knight Ultimate Edition",
+  "styl": "epická fantasy v atlantské říši, malovaná mapa s lesy, poli a vesnicemi, sytá zemitá paleta s kovově modrými a zlatými akcenty, mírně rytířská nálada",
+  "rekvizity": "jeden rytíř-mág s figurkou (vždy stejný), portál na startovním dílku mapy, dílky mapy s krajinou, vesnice, karty v ruce rytíře, kostky many ve Zdroji, karta Jednotky",
+  "alt": "Komiks Mage Knight Ultimate Edition – první tah: figurka na portálu, karty Pohybu, odkrytí nového dílku mapy, akce ve vesnici, nákup Jednotky a konec tahu s vrácením kostky do Zdroje",
+  "komiks": [
+    { "nadpis": "Portál", "videt": "Rytíř-mág postaví figurku na portál na startovním dílku mapy, v ruce drží pět karet.", "veta": "Figurku postavíš na portál a v ruce držíš 5 karet." },
+    { "nadpis": "Pohyb", "videt": "Rytíř zahraje z ruky karty Pohybu a figurka kráčí na sousední pole mapy.", "veta": "Zahraješ karty s Pohybem a body utratíš za vstup na sousední pole." },
+    { "nadpis": "Nový dílek", "videt": "Rytíř stojí u prázdného místa na mapě a otáčí nový dílek mapy lícem nahoru.", "veta": "Za 2 body Pohybu odkryješ nový dílek a dostaneš 1 Slávu." },
+    { "nadpis": "Akce", "videt": "Rytíř stojí ve vesnici a zahrává karty Vlivu.", "veta": "Po pohybu uděláš jednu akci a ve vesnici zahraješ karty Vlivu." },
+    { "nadpis": "Jednotka", "videt": "Rytíř platí body Vlivu a bere si z nabídky kartu Jednotky.", "veta": "Za body Vlivu koupíš ve vesnici Jednotku nebo Léčení." },
+    { "nadpis": "Konec tahu", "videt": "Rytíř vrací použitou kostku many do Zdroje, přehazuje ji a dobírá karty do ruky.", "veta": "Vrátíš kostku do Zdroje, přehodíš ji a dobereš karty do limitu." }
+  ]
+}

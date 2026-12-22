@@ -1,0 +1,19 @@
+{
+  "hra": "Zombicide: Černý mor",
+  "styl": "temný středověký fantasy, pergamen a kámen, šedohnědé a zemité barvy, pochodně, napjatá ale ne krvavá nálada",
+  "rekvizity": "přeživší ve středověkém oblečení, zombík chodec, žeton hluku, žeton prvního hráče, karta zombíků, zóny na mapě",
+  "povolene": "čísla uvedená v textech rámečků",
+  "alt": "Schéma Zombicide: Černý mor: kolo má fázi hrdinů se třemi akcemi, fázi zombíků, závěrečnou fázi s úklidem hluku a předáním žetonu prvního hráče a pak se kolo opakuje",
+  "schema": {
+    "nadpis": "Kolo: hrdinové → zombíci → úklid",
+    "usporadani": "čtyři rámečky vedle sebe v jedné řadě a spojené šipkami; poslední šipka vede zpět k prvnímu rámečku jako smyčka dalšího kola; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      { "nadpis": "Fáze hrdinů", "text": "Každý hráč po řadě hraje své přeživší a každý z nich má tři akce.", "videt": "přeživší s mečem" },
+      { "nadpis": "Fáze zombíků", "text": "Zombíci útočí, pohybují se za hlukem a pak se táhnou karty zombíků.", "videt": "zombík chodec" },
+      { "nadpis": "Závěrečná fáze", "text": "Odstraň všechny žetony hluku a předej žeton prvního hráče doleva.", "videt": "žeton hluku a žeton prvního hráče" },
+      { "nadpis": "Další kolo", "text": "Kolo se opakuje, dokud nesplníte všechny cíle scénáře.", "videt": "kruhová šipka" }
+    ],
+    "sipky": "šipky bez nápisů vedou zleva doprava od prvního rámečku ke čtvrtému a od čtvrtého zpět k prvnímu jako smyčka.",
+    "poznamka": "Vyhrajete hned, jakmile splníte všechny cíle scénáře."
+  }
+}

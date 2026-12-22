@@ -1,0 +1,45 @@
+{
+  "hra": "Slay the Spire: Desková hra",
+  "styl": "temná fantasy věž, kamenné stěny a pochodně, teplé ohnivé světlo, sytě barevné karetní ilustrace, napjatá ale ne krvavá nálada",
+  "rekvizity": "hrdinové u stolu, ruka karet, šestistěnná kostka, karta nepřítele s kostičkou akcí, kostičky životů, odkládací hromádka, lebka",
+  "povolene": "čísla uvedená v textech rámečků",
+  "alt": "Schéma kola souboje ve Slay the Spire: Desková hra: tah hráčů ve třech částech, tah nepřátel a dva možné konce, výhra po smrti všech nepřátel a prohra po smrti kteréhokoli hrdiny",
+  "schema": {
+    "nadpis": "Kolo souboje: tah hráčů, tah nepřátel, dva konce",
+    "usporadani": "šest rámečků ve dvou řadách po třech; nahoře tři části tahu hráčů, dole zleva Tah nepřátel, Výhra zeleně a Prohra červeně; čtou se zleva doprava a shora dolů; v každém rámečku malá ikonka nahoře",
+    "ramecky": [
+      {
+        "nadpis": "Tah hráčů: začátek",
+        "text": "Energie 3, obrana 0: každý hráč dobere 5 karet a hodí kostkou.",
+        "videt": "ruka karet a kostka"
+      },
+      {
+        "nadpis": "Tah hráčů: karty",
+        "text": "Při hraní karty zaplatíš náklady, vybereš cíl a kartu po efektu odložíš.",
+        "videt": "karta zahrávaná na nepřítele"
+      },
+      {
+        "nadpis": "Tah hráčů: konec",
+        "text": "Vyhodnotí se efekty Na konci tahu a odhodíš karty z ruky.",
+        "videt": "odkládací hromádka"
+      },
+      {
+        "nadpis": "Tah nepřátel",
+        "text": "Nepřátelé odhodí obranu, provedou akce a posunou kostičky akcí.",
+        "videt": "karta nepřítele s kostičkou akcí"
+      },
+      {
+        "nadpis": "Výhra souboje",
+        "text": "Až zhynou všichni nepřátelé, souboj končí a bereš odměny.",
+        "videt": "hromádka odměn"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Zhyne-li kterýkoli hrdina, prohráli všichni a hra končí ihned.",
+        "videt": "lebka"
+      }
+    ],
+    "sipky": "šipky vedou přes tři části tahu hráčů do Tahu nepřátel a od Tahu nepřátel zpět na začátek jako smyčka dalšího kola; z Tahu nepřátel vedou dolů dvě samostatné šipky, zelená do Výhry a červená do Prohry; mezi Výhrou a Prohrou žádná šipka nevede; šipky jsou bez nápisů.",
+    "poznamka": "Kolo se opakuje, dokud nezhynou všichni nepřátelé."
+  }
+}

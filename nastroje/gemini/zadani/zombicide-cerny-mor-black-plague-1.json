@@ -1,0 +1,14 @@
+{
+  "hra": "Zombicide: Černý mor",
+  "styl": "temný středověký fantasy komiks, kamenná ulice a dřevěné budovy, šedohnědé a zemité barvy, pochodně, napjatá ale ne krvavá nálada",
+  "rekvizity": "jeden přeživší ve středověkém oblečení s mečem; zóny na ulici a v budově oddělené hranami; dveře; karta vybavení; kulaté žetony hluku; kostky; zombíci chodci; karta zombíka",
+  "alt": "Komiks Zombicide: Černý mor – první tah: pohyb do sousední zóny, průzkum budovy, žeton hluku, boj se zombíkem, zkušenosti a fáze zombíků",
+  "komiks": [
+    { "nadpis": "Pohyb", "videt": "Přeživší stojí na ulici a přechází po hraně do sousední zóny, ne po úhlopříčce. Na zóně dál je vidět cíl.", "veta": "Přeživší má tři akce a první použije na pohyb do sousední zóny po hraně." },
+    { "nadpis": "Průzkum", "videt": "Přeživší stojí v budově, kde nejsou žádní zombíci, a tahá kartu vybavení z balíčku.", "veta": "V budově bez zombíků udělá průzkum a vezme si kartu vybavení." },
+    { "nadpis": "Hluk", "videt": "Přeživší otevírá dveře a do jeho zóny padá žeton hluku.", "veta": "Hlučná akce položí do zóny žeton hluku a přeživší je pro zombíky hluk i bez žetonu." },
+    { "nadpis": "Boj", "videt": "Přeživší útočí zbraní na zombíka chodce ve své zóně, kostky padají na zem.", "veta": "V boji hodíš kostky podle zbraně a zásah je kostka aspoň jako přesnost." },
+    { "nadpis": "Zkušenosti", "videt": "Zabitý zombík leží na zemi, přeživší posouvá na svém ukazateli značku o jedno políčko dál.", "veta": "Za každého zabitého zombíka získá přeživší 1 zkušenost." },
+    { "nadpis": "Fáze zombíků", "videt": "Zombíci se šourají po ulici za přeživším a ze zóny oživení se táhne karta zombíků.", "veta": "Zombíci zaútočí nebo jdou za hlukem a pak se táhnou karty zombíků pro oživení." }
+  ]
+}
