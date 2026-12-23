@@ -24,7 +24,7 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | mars-teraformace-terraforming-mars | 9 → 0 | 23. 12. 2026 | sólo bez titulů a soutěží, startovní produkce, Hellas, pojmy podle MindOK |
 | wingspan-na-kridlech | 8 → 2 | 23. 12. 2026 | 4. rozšíření Klenoty Latinské Ameriky |
 | heat-pedal-to-the-metal | 16 → 11 | 23. 12. 2026 | body za 5. a 6. místo |
-| everrain | 20 → 10 | 23. 12. 2026 | Elder One budí jen žeton nepřítele, obsah rozšíření |
+| everrain | 20 → 11 | 23. 12. 2026 | Elder One budí jen žeton nepřítele, obsah rozšíření |
 | fallout-shelter-deskova-hra | 21 → 3 | 23. 12. 2026 | nalezena česká pravidla, pojmy podle nich |
 | fateforge-chronicles-of-kaan | 7 → 4 | 23. 12. 2026 | nalezena oficiální pravidla: hody za zástěnou, Focus, léčení, Battle Mode, sólo |
 | kaskadie-cascadia | 19 → 5 | 23. 12. 2026 | nalezena česká pravidla hry i Krajin, pojmy podle nich, liška F 4 body |
@@ -38,4 +38,7 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | mice-and-mystics | 5 → 2 | 23. 12. 2026 | Sorrow and Remembrance je kniha v základní hře, novinky rozšíření |
 | fallout | 7 → 5 | 23. 12. 2026 | New California: míchání karet a vlastní kooperativní pravidla; Atomic Bonds: cíle a prohra |
 | gaia-project | 14 → 9 | 23. 12. 2026 | druhý záznam „Oktopodi“ jsou Krytoni |
-| galactic-era | 10 → 6 | 23. 12. 2026 | éry 2–4–2 kola, errata Robotics |
+| galactic-era | 10 → 7 | 23. 12. 2026 | éry 2–4–2 kola, errata Robotics |
+| pan-prstenu-putovani-po-stredozemi-journeys-in-middle-earth | 31 → 20 | 23. 12. 2026 | nalezena česká pravidla hry, šest modifikátorů útoku, tlačítka aplikace |
+| priseri-hrdinum-vstup-zakazan-keep-the-heroes-out | 31 → 27 | 23. 12. 2026 | sólo s jedním klanem, Katakomby, obsah doplňků; zbytek hlavně pracovní překlady |
+| the-red-cathedral-katedrala | 8 → 5 | 23. 12. 2026 | Předáci podle oficiálních pravidel: nové cechy místo stálých částí, uzavírání měst, sólo |

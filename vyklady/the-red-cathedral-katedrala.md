@@ -1,6 +1,5 @@
 <!-- Celý výklad rozepsaný ze staré pomocné karty (22. 12. 2026); pomocná karta z 18. 10. 2026 ověřena a opravena podle českých pravidel BoardBros -->
 
-
 ---
 
 # Záložka: Výklad
@@ -124,11 +123,11 @@ Obsah obrázku:
 
 ## Rozšíření Předáci (Contractors)
 
-❓ [ověřit podle české krabice] Česká pravidla rozšíření jsem nenašel; níže je výklad podle anglických pravidel (přehled RulesPal) a pojmy jsou pracovní překlad. Od druhé hry.
+❓ [ověřit podle české krabice] Česká pravidla rozšíření jsem nenašel; níže je výklad podle oficiálních anglických pravidel Devir a pojmy jsou pracovní překlad. Od druhé hry.
 
-**Co přidá:** další město a další tah. Každý hráč dostane 6 předáků (pěšáků) na rozšíření desky dílen a 1 povolení (Permit). Přibude deska Moskevského velkoknížectví, černá kostka specialistů, 24 žetonů specialistů a 6 žetonů měst. K tomu 15 šperků, figurka mistra (Foreman), karty smluv a karta Ivana pro sólo.
+**Co přidá:** další města a další tah. Každý hráč dostane 6 předáků (pěšáků) na rozšíření desky dílen a 1 povolení (Permit). Přibude deska Moskevského velkoknížectví, černá kostka specialistů, 24 žetonů specialistů, 6 žetonů měst, 6 nových karet katedrály a karta Ivana pro sólo. Krabice má i 10 nových cechů (viz níže).
 
-**Změny v přípravě:** žeton zdroje za 1 bod uznání se nahradí žetonem za 1 povolení. Černá kostka se přidá k ostatním pěti a začíná na poli s povolením. Vedle tržiště se vyloží 5 specialistů lícem nahoru.
+**Změny v přípravě:** žeton zdroje za 1 bod uznání se nahradí žetonem za 1 povolení a dva dílky vylepšení se vymění za dílky s povolením a s černou kostkou. Černá kostka se přidá k ostatním pěti a začíná na poli s povolením. Na desku velkoknížectví se vyloží 5 specialistů lícem nahoru. Na vrchol každé věže se položí 1 žeton města; zbylá města se na desce zakryjí a jsou po celou hru nedostupná.
 
 **Čtvrtá akce, najímání (Hiring):**
 
@@ -141,13 +140,15 @@ Obsah obrázku:
 
 **Povolení:** jsou na rozšíření desky (nejvýš 6), ne v inventáři. Získáte je ze žetonu zdroje, nebo kdykoli za 1 bod prestiže na 1 povolení. Na konci se počítají spolu s rubly a materiálem (1 bod prestiže za 5).
 
-**Šperky:** při platbě za část nebo ozdobu nahradí libovolný materiál. Koupě: 1 za 1 rubl, 2 za 3 rubly; 3 libovolné materiály za 2 šperky; 2 povolení za 1 šperk.
+**Nové cechy:** místo karty cechu kněží se použije jeden z nových cechů, ostatní tři zůstanou ze základní hry. Některé fungují i bez předáků. Příklady (pracovní názvy):
 
-**Mistr (Foreman):** stojí u nejlevější věže a postupuje po věžích. Dokončení části ve věži, kde stojí, dá jeho majiteli 1 bod uznání navíc. Trest za dokončení nad nedokončenými částmi je pak 2 body uznání na kartu místo 1.
+- **Klenotníci:** 15 diamantů v inventáři; při placení za část nebo ozdobu nahradí libovolný materiál. Koupě: 1 za 1 rubl, 2 za 3 rubly, 2 za 3 libovolné materiály; 1 diamant lze dát za 2 povolení.
+- **Mistři:** figurka mistra začíná u nejlevější věže a akcí cechu se posouvá o 1 nebo 2 věže. Dokončení části ve věži, kde stojí, dá tomu, kdo ji dokončil, 1 bod uznání navíc. Trest za dokončení nad nedokončenými částmi je tam 2 body uznání na kartu místo 1.
+- **Archiváři:** za 2 rubly si dobereš 3 karty smluv a 1 si necháš (nejvýš 3 v ruce). Smlouvy se bodují před ostatním konečným bodováním.
 
-**Bodování měst:** když je věž dokončená, každý hráč s předáky v jejím městě dostane body uznání rovné počtu svých praporů ve věži krát počet svých předáků ve městě. Karty smluv se vyhodnotí před ostatním konečným bodováním.
+**Bodování měst:** když je věž dokončená, každý hráč s předáky v jejím městě dostane body uznání rovné počtu svých praporů ve věži krát počet svých předáků ve městě. Město se tím uzavře a další předáky tam poslat nelze. Města nedokončených věží se na konci nebodují.
 
-**Sólo s Ivanem:** hraje se jako dvouhra s rozšířením, Ivan začíná se 3 body prestiže a navíc najímá specialisty bez platby povolení. Podrobnosti ❓ [ověřit v pravidlech].
+**Sólo s Ivanem:** připraví se dvouhra s rozšířením a sólovou hrou. Ivan začíná se 3 body prestiže, ty začínáš se 3 rubly a 1 povolením. Ivan má o akci víc: pošle předáka do města podle žetonu věže, u které stojí jeho ukazatel (ten se přesouvá na věž vždy, když ty nebo on zamluvíte novou část). Povolení neplatí a vezme si oba tamní specialisty; jejich schopnosti nepoužívá, leda by tím získal body uznání zadarmo, a schová si je na bodování. Dva se stejným nástrojem vrátí do sáčku. Za předáka v Moskvě nebere specialisty, ale dostane 1 bod prestiže.
 
 ## Sólo (Jakovlev)
 
@@ -159,7 +160,6 @@ Obsah obrázku:
 - Tah Jakovleva: nejlevější karta s dílkem lícem nahoru, pohne kostkou podle dílku (bez zdrojů), dílek otočí a provede akci karty (Uznání +4, Inventář 4 materiály, Doručení, Zamluvení, Stavba).
 - Když jsou všechny jeho dílky lícem dolů, nejprve umístí ozdobu (dveře, klenba, klenba, kříž) a dostane 1 bod prestiže, pak se dílky zamíchají a vyloží znovu.
 - Kdo ukončí hru, nedostane 3 body prestiže, ale druhá strana má ještě jeden tah. Pravidla sóla jsou na str. 18 českých pravidel.
-
 
 ---
 
@@ -219,7 +219,6 @@ Obsah komiksu (6 panelů):
 - Další partie: pokročilá strana desky dílen, pak rozšíření Předáci.
 - Při výkladu u stolu používej Tahák na stůl a rozdej spoluhráčům pomocnou kartu.
 
-
 ---
 
 # Záložka: Pro hráče
@@ -246,7 +245,7 @@ Obsah komiksu (6 panelů):
 
 **Konec** – šestá dokončená část = 3 body prestiže a každý ještě jeden tah · počítadlo zpět na nejbližší nižší pole prestiže · 1 bod za každých 5 kusů materiálu a rublů · věže: 2 za dokončenou část + 1 za ozdobu, dělí se podle praporů a ozdob (1., ½, …; ve dvou 1., ⅓).
 
-**Předáci ❓** – akce Najímání: předák do města (platba povolením), specialista za 2 rubly · šperky nahradí materiál · konec: specialisté 1/2/4/7/11/16 podle různých nástrojů.
+**Předáci** (pracovní pojmy ❓) – akce Najímání: předák do města (platba povolením), specialista za 2 rubly · dokončená věž boduje a uzavře své město · konec: specialisté 1/2/4/7/11/16 za skupiny různých nástrojů.
 
 ## Připomenutí na 2 minuty
 
@@ -277,7 +276,6 @@ Obsah komiksu (6 panelů):
 | body uznání / prestiže | dva druhy bodů na společné stupnici |
 | cech řemeslníků / formanů / kupců, kněží | čtyři skupiny, které poskytují vliv |
 
-
 ---
 
 # Záložka: Příprava
@@ -290,8 +288,8 @@ Obsah komiksu (6 panelů):
 
 - **Hra:** Katedrála (The Red Cathedral), Sheila Santos a Israel Cendrero, původní vydavatel Devir, české vydání BoardBros (překlad David Navrátil, Marek Dvořák). 1–4 hráči, asi 80 minut.
 - **Rozšíření:** Předáci (The Red Cathedral: Contractors, Devir), 1–4 hráči. Česká pravidla jsem nenašel. ❓ [ověřit podle české krabice]
-- **Pravidla:** oficiální česká pravidla základní hry (PDF, ze stránky distributora hras.cz) jsem přečetl celé. Pro Předáky jsem měl jen anglický přehled RulesPal, ne oficiální PDF.
-- **Errata a FAQ:** oficiální errata jsem nenašel. RulesPal má FAQ k Contractors (24 otázek), ale odpovědi se nepodařilo načíst. ❓ [ověřit]
+- **Pravidla:** oficiální česká pravidla základní hry (PDF, ze stránky distributora hras.cz) a oficiální anglická pravidla Předáků od Devir (PDF na Yucata) jsem přečetl celé.
+- **Errata a FAQ:** oficiální errata jsem nenašel. RulesPal má neoficiální FAQ k Contractors, výklad se řídí oficiálními pravidly.
 - **NotebookLM:** sešit není ověřený. Návrh, co do něj nahrát: česká pravidla Katedrály (PDF hras.cz), pravidla Contractors z krabice, anglická pravidla Devir, odkazy na videa a vlákna z BGG.
 
 ## Rozbor a styl
@@ -336,5 +334,5 @@ Obsah komiksu (6 panelů):
 - [Katedrála na hras.cz](https://www.hras.cz/rodinne-stolni-hry/katedrala-eurohra) · [TLAMA games](https://tlamagames.com/en/board-games/katedrala)
 - [RulesPal: The Red Cathedral, pravidla](https://www.rulespal.com/the-red-cathedral/rulebook) · [FAQ](https://rulespal.com/the-red-cathedral/faq)
 - [RulesPal: Contractors](https://www.rulespal.com/the-red-cathedral-contractors/rulebook)
-- [Pravidla Contractors (Yucata)](https://www.yucata.de/Games/RedCathedral/images/rules/contractors-rules-en.pdf) ❓ [odkaz vrátil 404]
+- [Oficiální anglická pravidla Contractors od Devir (PDF na Yucata)](https://www.yucata.de/game-plugins/redcathedral/1.1.52/images/rules/contractors-rules-en.pdf)
 - Návrh do NotebookLM: viz výše.

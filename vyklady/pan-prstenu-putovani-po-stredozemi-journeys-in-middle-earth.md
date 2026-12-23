@@ -13,13 +13,13 @@
 
 Nauč se hru sólo se dvěma hrdiny: pravidla jsou stejná jako ve družině a aplikace hlídá skoro všechno ostatní.
 
-- V aplikaci zvol **Nová hra**, kampaň **Kosti Arnoru** a obtížnost **Dobrodružství** (ikona s Gandalfem). ❓ \[ověřit přesné názvy tlačítek v české aplikaci\]
+- V aplikaci zvol **Nová hra**, kampaň **Kosti Arnoru** a obtížnost **Dobrodružství** (ikona s Gandalfem).
 - Vyber dva hrdiny, třeba Aragorna a Gimliho, nebo Elenu a Gimliho. Vezmi jejich figurky, karty hrdinů a předměty, které aplikace jmenuje.
 - Zamíchej zvlášť balíčky zranění, strachu a slabostí. Žetony a karty výhod roztřiď vedle. Bojové mapy a žetony terénu vrať do krabice, první dobrodružství je nepotřebuje.
-- Zvol role: aplikace doporučí ke každému hrdinovi jednu (Aragorn – Kapitán, Gimli – Ochránce ❓, Elena – Hudebník).
+- Zvol role: aplikace doporučí ke každému hrdinovi jednu (Aragorn – Kapitán, Gimli – Ochránce, Elena – Hudebník).
 - Každý hrdina si složí balíček 15 karet: základní karty 1–6, karty hrdiny 1–5, karty role 1–3 a 1 slabost z vrchu balíčku slabostí.
 - Kartu role č. 1 polož lícem nahoru pod kartu hrdiny – je to tvoje první připravená karta. Zbylých 14 zamíchej lícem dolů.
-- Klepni na **Vyrazit** a vylož mapové díly a žetony podle aplikace. Nech kolem místo, mapa se bude rozšiřovat. ❓ \[ověřit název tlačítka\]
+- Spusť kampaň tlačítkem **Začít**, po úvodní scéně klepni na **Vstoupit** a vylož mapové díly a žetony podle aplikace. Nech kolem místo, mapa se bude rozšiřovat.
 - 🔧 Hlavní myšlenka: tvůj balíček jsou tvoje kostky. Co máš navrchu, rozhodne příští test – proto jsou výzvědy tak důležité.
 
 ## Komiks
@@ -70,7 +70,7 @@ Komiks ukazuje tah jednoho hrdiny se dvěma akcemi (cestování a interakce) a p
 - **Hra:** Pán prstenů: Putování po Středozemi (orig. The Lord of the Rings: Journeys in Middle-earth, FFG 2019, autorstvo Grace Holdinghaus a Nathan I. Hajek). Český název je „Putování **po** Středozemi“, ne „Putování Středozemí“.
 - **České vydání:** Blackfire (dnes Asmodee Czech Republic). V krabici jsou dva sešity: **Pravidla hry** (učebnice) a **Přehled pravidel** (referenční, má přednost). Aplikace je v češtině.
 - **BoardGameGeek:** [hra 269385](https://boardgamegeek.com/boardgame/269385/the-lord-of-the-rings-journeys-in-middle-earth). 1–5 hráčů, 14+, 60–120 min na dobrodružství.
-- **Česká pravidla** jsou na [Zatrolených hrách](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/k-stazeni/) (Pravidla hry, Přehled pravidel, přehled postav, karta rolí) – stahování chce přihlášení, takže je výklad nepoužíval přímo. České pojmy jsou z citací pravidel a aplikace v diskusích a recenzích tamtéž.
+- **Česká pravidla:** Pravidla hry (učební příručku) má volně [im9.cz (PDF)](https://im9.cz/product-docs/d9fp6m95gosqvvyf/N%C3%A1vod%20-%20ADC%20Blackfire%20P%C3%A1n%20prsten%C5%AF:%20Putov%C3%A1n%C3%AD%20po%20St%C5%99edozemi.pdf). Přehled pravidel, přehled postav a kartu rolí mají [Zatrolené hry](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/k-stazeni/) (stahování chce přihlášení, výklad je nepoužil). Další pojmy jsou z citací pravidel a aplikace v diskusích a recenzích tamtéž.
 - **NotebookLM:** nezjištěno. Do sešitu nahraj Pravidla hry, Přehled pravidel (obojí česky ze Zatrolených her) a vlákna z oddílu Otázky.
 
 ## Rozbor a styl
@@ -94,7 +94,7 @@ Komiks ukazuje tah jednoho hrdiny se dvěma akcemi (cestování a interakce) a p
 
 ❓ **\[ověřit\] Chyby českého překladu:** hráči hlásí špatné ikony vlastností na některých kartách (např. „Ta bralovská část“ má mít test důvtipu, ne moudrosti). Když ti karta nesedí, porovnej s anglickou verzí. ([vlákno Dotaz](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/otazky/dotaz-35369/))
 
-❓ **\[ověřit\] Inspirace na začátku:** podle diskuse hrdinové začínají dobrodružství bez inspirace; v Pravidlech hry to ověř v kroku přípravy.
+❓ **\[ověřit\] Inspirace na začátku:** podle diskuse hrdinové začínají dobrodružství bez inspirace; české Pravidla hry v přípravě žádnou inspiraci nerozdávají a podle Rules Reference se po dobrodružství odhazují všechny žetony, výslovně to ale o začátku neříkají.
 
 ## Jádro hry
 
@@ -116,7 +116,7 @@ Komiks ukazuje tah jednoho hrdiny se dvěma akcemi (cestování a interakce) a p
 
 ## První hra a příprava
 
-- **První hra:** kampaň Kosti Arnoru, obtížnost Dobrodružství, doporučené dvojice hrdina + role z aplikace: Aragorn – Kapitán, Beravor – Stopař, Bilbo – Lupič, Elena – Hudebník, Gimli – Ochránce ❓, Legolas – Lovec. ❓ \[ověřit české názvy rolí podle krabice; diskuse uvádí pro Guardian „Ochránce“ i „Obránce“\]
+- **První hra:** kampaň Kosti Arnoru, obtížnost Dobrodružství, doporučené dvojice hrdina + role z aplikace: Aragorn – Kapitán, Beravor – Stopař, Bilbo – Lupič, Elena – Hudebník, Gimli – Ochránce, Legolas – Lovec.
 - **Koučuj v prvních kolech:** prozkoumávat, inspiraci šetřit na klíčový test, při útoku sčítat řádky zbraně, ve fázi zotavení dávat úspěchy navrch a slabosti dospod.
 - **Zkušební kolo** není potřeba; první dobrodružství je učební a kampaň pokračuje i po prohrá.
 - **Příprava vysvětlovače:** přečti dvakrát Pravidla hry (učebnice) a v Přehledu pravidel kapitoly Poslední vzdor, Útok, Připravené karty a Kampaň. Odehraj sám první dobrodružství se dvěma hrdiny (záložka Učíme se hrát).
@@ -128,13 +128,15 @@ Komiks ukazuje tah jednoho hrdiny se dvěma akcemi (cestování a interakce) a p
 - **Krabice:** karty a díly rozšíření poznáš podle jeho ikony. Karty zamíchej do příslušných balíčků; Stínové cesty přidají do zásoby žetony zkaženosti a náročného terénu, Válečné tažení karty jezdeckých zvířat a strastí a žetony opevnění. Žetony terénu odlož k žetonům základní hry, dokud je scénář nepotřebuje.
 - **Co vysvětlit:** u Stínových cest zkaženost a náročný terén, u Válečného tažení strasti a uvěznění. Ostatní terén a Medděda až když se objeví (viz Výklad → Rozšíření).
 - **Balíčky figurek:** Nepřátelé Eriadoru a Bytosti z temnot nic nemění v pravidlech; zapni je spolu s kampaní, ke které patří.
-- **Pozor:** Bytosti z temnot jsou určené pro kampaně Stínové cesty a Haunting of Dale. ❓ \[ověřit, zda Haunting of Dale vyžaduje Stínové cesty\]
+- **Pozor:** Bytosti z temnot jsou určené pro kampaně Stínové cesty a Haunting of Dale. Haunting of Dale vyžaduje Stínové cesty.
 
 ## Zdroje
 
 - [Tlama Games – Pán prstenů: Putování po Středozemi](https://www.tlamagames.com/en/board-games/pan-prstenu--putovani-po-stredozemi/) (český název, obsah krabice)
 - [Zatrolené hry – stránka hry](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/), [Otázky](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/otazky/), [Recenze](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/recenze/), [Ke stažení](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/k-stazeni/)
 - Vlákna v oddílu Otázky: [Hraní stejné akce dvakrát](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/otazky/hrani-stejne-akce-dvakrat-behem-sveho-tahu-27065/), [Karty slabostí a připravení karet](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/otazky/karty-slabosti-a-pripraveni-karet-20499/), [Výhoda ukrytý](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/otazky/vyhoda-ukryty-38169/), [Opakování testů](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/otazky/opakovani-testu-30573/), [Nejasnosti při hraní](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/otazky/nejasnosti-pri-hrani-34290/) a vlákna uvedená v Pozor na
+- [Pravidla hry česky (PDF, im9.cz)](https://im9.cz/product-docs/d9fp6m95gosqvvyf/N%C3%A1vod%20-%20ADC%20Blackfire%20P%C3%A1n%20prsten%C5%AF:%20Putov%C3%A1n%C3%AD%20po%20St%C5%99edozemi.pdf) (příprava, tlačítka aplikace, role, modifikátory útoku)
+- [OnTableTop – Haunting of Dale](https://www.ontabletop.com/?p=1558547) (vyžaduje Stínové cesty)
 - [Shrnutí anglických pravidel – UltraBoardGames](https://ultraboardgames.com/lord-of-the-rings-journeys-in-middle-earth/game-rules.php) a [RulesPal – Learn to Play + Rules Reference](https://rulespal.com/journeys-in-middle-earth/rulebook) (struktura kola, čísla, sólo)
 - [FFG – oznámení Spreading War](https://www.fantasyflightgames.com/en/news/2021/7/8/spreading-war-announcement/), [Asmodee – Shadowed Paths](https://shop.asmodee.ca/en/ffgjme05) (obsah rozšíření)
 - [BoardGameGeek 269385](https://boardgamegeek.com/boardgame/269385/the-lord-of-the-rings-journeys-in-middle-earth) – stránka a fórum nebyly z této relace dostupné (403); časté dotazy jsou z českého fóra Zatrolených her.
@@ -218,10 +220,10 @@ Platí jen tam, kde máte dané rozšíření zapnuté v aplikaci. Názvy jsou p
 | zranění · strach · poslední vzdor · odvrácení | (damage · fear · Last Stand · negate) |
 | hrozba · temnota · protiútok · elitní · zbroj | (threat · darkness · counterattack · elite · armor) |
 | stráž · odpočinek · sprint · úder · úkryt | (Guard · Rest · Sprint · Strike · Hide) |
-| proražení · rozmach · smrtící · omráčení ❓ | (Pierce · Cleave · Lethal · Stun) |
+| probodnutí · průnik · proražení · rozmach · smrtící · omráčení | (Pierce · Smite · Sunder · Cleave · Lethal · Stun) |
 | karty dovedností · role · slabost · výhoda · titul | (skill · role · weakness · boon · title) |
-| předmět · tretka · spotřeba | (item · trinket · consume?) ❓ |
-| žeton průzkumu · žeton hrozby · žeton postavy · žeton temnoty | (exploration · threat · person · darkness token) |
+| předmět · tretka · žeton spotřeby | (item · trinket · depletion token) |
+| žeton průzkumu · žeton hledání · žeton hrozby · žeton postavy · žeton temnoty | (exploration · search · threat · person · darkness token) |
 | Pravidla hry · Přehled pravidel | (Learn to Play · Rules Reference) |
 
 | Rozšíření: česky (podle popisů na Zatrolených hrách, nebo pracovní ❓) | Pro dohledání |
@@ -239,7 +241,7 @@ Platí jen tam, kde máte dané rozšíření zapnuté v aplikaci. Názvy jsou p
 | sečtělý · průvodce · štítonoška · zásobovač · voják ❓ · šibal ❓ | (Lorekeeper · Guide · Shieldmaiden · Provisioner · Soldier · Trickster) |
 | Medděd · velký medvěd ❓ · uručtí válečníci ❓ · jezdci na vrrcích | (Beorn · The Great Bear · Uruk Warriors · Warg Riders) |
 
-❓ \[ověřit podle české krabice\] Modifikátor Pierce se v diskusích objevuje jako „proražení“ i „průnik“; název žetonu hledání (search) se nepodařilo ověřit.
+Šest modifikátorů útoku: probodnutí ignoruje zbroj, průnik ignoruje kouzla, proražení trvale sníží zbroj o 1.
 
 
 ---
@@ -254,7 +256,7 @@ Oct 29, 2026 · @Promens
 
 ## Tahák na stůl
 
-**Vydání:** české – Pán prstenů: Putování po Středozemi (Blackfire / Asmodee Czech Republic), základní hra, 1–5 hráčů, s bezplatnou aplikací. Kooperativní hra: všichni vyhrávají, nebo všichni prohrávají. Pojmy jsou podle citací z českých pravidel a aplikace (Zatrolené hry); co je označené ❓, ověř v krabici. Rozšíření (Stínové cesty, Válečné tažení, balíčky figurek) jsou v oddílu Rozšíření níže.
+**Vydání:** české – Pán prstenů: Putování po Středozemi (Blackfire / Asmodee Czech Republic), základní hra, 1–5 hráčů, s bezplatnou aplikací. Kooperativní hra: všichni vyhrávají, nebo všichni prohrávají. Pojmy jsou podle českých Pravidel hry a citací z pravidel a aplikace (Zatrolené hry); co je označené ❓, ověř v krabici. Rozšíření (Stínové cesty, Válečné tažení, balíčky figurek) jsou v oddílu Rozšíření níže.
 
 🔧 **Příprava stolu:** tablet s aplikací uprostřed, kampaň **Kosti Arnoru**, obtížnost **Dobrodružství** (v tištěných pravidlech není, viz Příprava → Pozor na). Každý hráč: karta hrdiny, figurka, předměty podle aplikace, karta role č. 1 lícem nahoru pod kartou hrdiny a zamíchaný balíček 14 karet dovedností. Stranou balíčky zranění, strachu a slabostí, žetony a karty výhod. Mapové díly a nepřátele nech v krabici – aplikace řekne, co vyložit.
 
@@ -332,7 +334,7 @@ Oct 29, 2026 · @Promens
 ### Co vysvětlit až během hry
 
 - **Elitní nepřátelé** smí provést protiútok, i když jsou vyčerpaní.
-- **Modifikátory útoku** (proražení, rozmach, smrtící, omráčení ❓ \[ověřit názvy podle české krabice\]) mají jen zbraně a karty, které je uvádějí; počítá je aplikace.
+- **Modifikátory útoku** mají jen zbraně a karty, které je uvádějí, a počítá je aplikace. Je jich šest: probodnutí (ignoruje zbroj), průnik (ignoruje kouzla), proražení (trvale sníží zbroj o 1, ještě před zásahy), rozmach (každý nepřítel ve skupině dostane všechny zásahy), smrtící (sníží-li útok aktuální zdraví aspoň o polovinu, nepřítel je poražen) a omráčení (vyčerpá skupinu, elitní navíc nesmí provést protiútok).
 - **Výhody** jako Ukrytý: kartu výhody si necháš a použiješ, až chceš.
 - **Tretky** mají omezený počet použití (symbol spotřeby). Na začátku každého dobrodružství se doplní.
 - **Slabosti** nemají žádný účinek, jen ředí balíček. Další získáš, jen když ti to hra přikáže.
@@ -358,7 +360,7 @@ Výklad je pro základní hru: tři fáze kola, dvě akce a testy kartami se roz
 | **Nepřátelé Eriadoru** (balíček figurek) | 3 figurky padouchů, 6 tretek a 3 tituly. Figurky patří do kampaní Kosti Arnoru a Hunt for the Ember Crown. Karty jsou podle Zatrolených her jen anglicky. | Kdykoli; mění hlavně vzhled a trochu výbavy, pravidla nemění. |
 | **Bytosti z temnot** (balíček figurek) | 3 figurky vůdců nepřátel, další kopii nože s vylepšeními, novou tretku a 3 tituly. Určeno pro Stínové cesty a Haunting of Dale. | Spolu se Stínovými cestami nebo Haunting of Dale. |
 | **Zhouba z pustin** (balíček figurek) | 3 figurky, nový předmět a karty nové role; určeno pro kampaně Jedovatý příslib a Válečné tažení. | Spolu s Válečným tažením. Česky vyšlo (Asmodee Czech Republic). |
-| Digitální kampaně v aplikaci (Hunt for the Ember Crown, Haunting of Dale a další) | Další příběhy bez nových komponent. Haunting of Dale souvisí se Stínovými cestami ❓ \[ověřit, zda je vyžaduje\]. | Po základní kampani. ❓ \[ověřit český překlad a cenu v aplikaci\] |
+| Digitální kampaně v aplikaci (Hunt for the Ember Crown, Haunting of Dale a další) | Další příběhy bez nových komponent. Haunting of Dale vyžaduje Stínové cesty. | Po základní kampani. ❓ \[ověřit český překlad a cenu v aplikaci\] |
 
 ### Stínové cesty: co se mění
 

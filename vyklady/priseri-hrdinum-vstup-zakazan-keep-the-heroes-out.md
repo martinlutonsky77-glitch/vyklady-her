@@ -11,7 +11,7 @@
 
 - **Vydání:** české, **Příšeří: Hrdinům vstup zakázán**, MINDOK 2023. Originál *Keep the Heroes Out!* (Luís Brüeh, Brueh Games, 2022). Český překlad Michal Stárek & MINDOK.
 - **Parametry podle MINDOK:** 1–4 hráči, od 10 let, asi 40 minut. 45 dřevěných figurek, 12 desek místností, 222 karet, 96 žetonů, Kniha podzemí a česká pravidla.
-- **Obsah hry:** 9 klanů příšer, 4 druhy hrdinů, scénáře v Knize podzemí. ❓ **\[ověřit podle české krabice\]** Počet scénářů: na BGG se mluví o 20 scénářích základní hry.
+- **Obsah hry:** 9 klanů příšer, 4 druhy hrdinů, scénáře v Knize podzemí. ❓ **\[ověřit podle české krabice\]** Počet scénářů: autorova anglická Kniha podzemí (verze 0.99) jich má 20 a o 20 se mluví i na BGG.
 - **Pravidla:** česká pravidla MINDOK jsou ke stažení na stránce hry. Pojmy v tomto výkladu jsou z nich.
 - **Vlastněná rozšíření:** The Great Dreamer a The Sparkling Guardian (anglicky, česky nevyšla, nebo jsem to nenašel). The Great Dreamer: popis ve Výkladu je z autorových karet pravidel verze 0.95. The Sparkling Guardian: pravidla jsem nenašel, popis je z krabice a od prodejců. Před hraním si přečti karty pravidel z krabiček. ❓ \[ověřit podle krabic\]
 - **NotebookLM:** ❓ \[ověřit, zda máš sešit\]. Když ne, nahraj do něj česká pravidla, ukázku Knihy podzemí a vlákno General compiled FAQ z BGG.
@@ -103,6 +103,8 @@
 - [TLAMA games – Keep the Heroes Out](https://www.tlamagames.com/en/board-games/keep-the-heroes-out/) (popis rozšíření)
 - [TLAMA games – sada rozšíření](https://www.tlamagames.com/en/board-games/keep-the-heroes-out-sada-5-rozsireni) a [Kallax – The Great Dreamer](https://kallax.io/boardgame/PMDZ4-Keep-the-Heroes-Out) (jen krátké popisy The Great Dreamer a The Sparkling Guardian, bez pravidel)
 - [Autorův Google Disk](https://drive.google.com/drive/folders/1rY1TEZs7kae6oM87M5O531L2jo5_0USG) ([odkaz z Hive](https://www.hiveinteractive.net/game/keep-the-heroes-out-40)): [Great Dreamer Rule-cards 0.95 (PDF)](https://drive.google.com/file/d/1QH0ib6S-N6rl8FcP6SRFoNNXIj41AYdr/view), [anglická pravidla 0.99](https://drive.google.com/file/d/1PmHXNrQF6ph86gx_BzsMPelL0fV_L6Om/view), [Kniha podzemí 0.99 (Chronicle Mode)](https://drive.google.com/file/d/1q1KbOsOqMGgB_E_EHhHmob-H6cEYTljk/view), [Holiday Special](https://drive.google.com/file/d/1Y4T9k4mrVqVaYW0nEpyn21MvuCgp8doV/view), [grafika krabice The Sparkling Guardian](https://drive.google.com/file/d/1YTtCiIBffSSqLb6vPqmvV4Z88jMv8OHs/view)
+- [RulesPal – pravidla Boss Battles](https://rulespal.com/keep-the-heroes-out-boss-battles/rulebook) a [dotaz na karty kořisti z Great Dreamer](https://rulespal.com/keep-the-heroes-out/faq/great-dreamer-loot-card-icons) (neoficiální přepis)
+- [Noble Knight – Playing With Fire](https://www.nobleknight.com/P/2148388141/Playing-with-Fire-Expansion) a [TLAMA games – Underground Market](https://www.tlamagames.com/en/accessories/keep-the-heroes-out--underground-market/)
 - [BGG Store – Dice Tower 2023 Promo Cards](https://boardgamegeekstore.com/products/keep-the-heroes-out-dice-tower-2023-promo-cards) (obsah promokaret, zmínka o The Sparkling Guardian)
 - Videa (anglicky, obsah neověřen): [How to Game with Becca Scott](https://www.youtube.com/watch?v=06f077oUuO0) · [Learn in a Turn (The Cardboard Stacker)](https://www.youtube.com/watch?v=FDSOr85GYD0) · [How to Play (A Bored Gamer)](https://www.youtube.com/watch?v=z5PO9MCnx0A)
 
@@ -367,7 +369,7 @@ Efekty truhlic: **kořist** (odhoďte 1 zdroj z místnosti), **kletba** (každý
 - **Laboratoř** a **Architektův ateliér** jsou jen v některých scénářích. Pravidla jsou na s. 8–9.
 - Odhozené karty nepřátel jsou veřejné. Tříděním podle druhu odhadnete, co přijde.
 - Zvláštní pravidla scénáře jsou v Knize podzemí.
-- ❓ **\[ověřit\]** Pravidla v kroku 4 povzbuzují všechny hrdiny v místnosti. Vývojový diagram v Knize podzemí dodává „vyjma Katakomb“.
+- **Katakomby v kroku 4:** vývojový diagram v Knize podzemí u povzbuzení dodává „vyjma Katakomb“. Sedí to s pravidly: válečníka, zlodějku i lučištnici nasazené do Katakomb unavíte už po kroku 3, takže nikoho nepovzbudí. Jen mág je při nasazení do Katakomb povzbudí všechny (pravidla s. 10).
 
 ## Sólo, více hráčů a rozšíření
 
@@ -376,7 +378,7 @@ Efekty truhlic: **kořist** (odhoďte 1 zdroj z místnosti), **kletba** (každý
 🗣️ (sobě) „Hraju úplně stejně jako skupina. Vpád hrdinů přijde po každém mém tahu.“
 
 - Česká pravidla sólo zvlášť nepopisují. Jen u obtížnosti **Výzva** píšou „pro sólohráče“.
-- ❓ **\[ověřit podle české krabice\]** Kolik klanů vede sólohráč: anglická pravidla (verze 0.98 na Tabletopii) říkají, že sólo se hraje s jedním klanem a libovolnou obtížností bez dalších změn.
+- **Kolik klanů vede sólohráč:** jeden, podle své volby, na libovolné obtížnosti a bez dalších změn (autorova anglická pravidla: Kniha podzemí verze 0.99 a pravidla 0.98 na Tabletopii).
 - Na učení hraj **Rodinný mód**, i když pravidla sólu doporučují Výzvu. Hráči na BGG opakovaně píšou, že hra je těžší, než vypadá.
 
 ### Více hráčů
@@ -391,12 +393,12 @@ Efekty truhlic: **kořist** (odhoďte 1 zdroj z místnosti), **kletba** (každý
 
 | Rozšíření | Co přidá | Kdy zapojit |
 | --- | --- | --- |
-| **The Great Dreamer** (2022) | Cthulhu jako nový hratelný klan s jedinou figurkou. Nemůže zemřít: když utrží zranění, položíš ho a spí. Spícího si hrdinové nevšímají a na jeho akčních kartách platí jen symboly šlofík a aktivace. Šlofík Cthulhua uspí, nebo probudí. Ve spánku může aktivací speciální schopnosti ovládnout kteréhokoli unaveného hrdinu v podzemí. Hrdina se buď přesune, nebo zaútočí na blízko na jiného hrdinu. Při přesunu nic nenese, nevšímá si truhlic a nepovzbuzuje, ale past na něj platí. Další nové akce: vyhnání odhodí vrchní kartu nepřátel bez vyhodnocení. Kofeinový lektvar: otočíš 3 vrchní akční karty, ty s příšerným dilematem si vezmeš do ruky a ostatní odhodíš. Duchovní procesí: ke každé příšeře ve zvolené místnosti přidáš další stejného druhu. Krabička podle popisu prodejce: figurka, 19 karet, 2 karty pravidel. Karty pravidel neříkají, jestli jsou mezi nimi i karty kořisti ❓ \[ověřit podle krabice\] | až po pár partiích se základní hrou ❓ \[doporučení\]. Cthulhu vždy začíná poslední, i když má nejméně početný klan. V režimu kroniky ❓ \[pracovní překlad\] se ve spánku neúčastní odemčených schopností. Při nošení příšer platí za stejně velkého jako drak: navzájem se nenosí, jiné příšery nosit může a sám nošen být nemůže. |
+| **The Great Dreamer** (2022) | Cthulhu jako nový hratelný klan s jedinou figurkou. Nemůže zemřít: když utrží zranění, položíš ho a spí. Spícího si hrdinové nevšímají a na jeho akčních kartách platí jen symboly šlofík a aktivace. Šlofík Cthulhua uspí, nebo probudí. Ve spánku může aktivací speciální schopnosti ovládnout kteréhokoli unaveného hrdinu v podzemí. Hrdina se buď přesune, nebo zaútočí na blízko na jiného hrdinu. Při přesunu nic nenese, nevšímá si truhlic a nepovzbuzuje, ale past na něj platí. Další nové akce: vyhnání odhodí vrchní kartu nepřátel bez vyhodnocení. Kofeinový lektvar: otočíš 3 vrchní akční karty, ty s příšerným dilematem si vezmeš do ruky a ostatní odhodíš. Duchovní procesí: ke každé příšeře ve zvolené místnosti přidáš další stejného druhu. Krabička podle popisu prodejce: figurka, 19 karet, 2 karty pravidel. Karty pravidel neříkají, jestli jsou mezi nimi i karty kořisti. Hráči na BGG popisují ikony na „kartách kořisti z Great Dreamer“ (bez potvrzení autora), takže tam kořist nejspíš je ❓ \[ověřit podle krabice\] | až po pár partiích se základní hrou ❓ \[doporučení\]. Cthulhu vždy začíná poslední, i když má nejméně početný klan. V režimu kroniky ❓ \[pracovní překlad\] se ve spánku neúčastní odemčených schopností. Při nošení příšer platí za stejně velkého jako drak: navzájem se nenosí, jiné příšery nosit může a sám nošen být nemůže. |
 | **Guild Master's Revenge** (2022) | režim jeden proti všem: jeden hráč vede Guild Mastera proti ostatním | až skupina zvládne základní hru ❓ \[ověřit, zda vlastníš\] |
-| **Boss Battles** (2024) | bossové – podle autora mohou povzbuzovat hrdiny, ale sami povzbuzení nejsou | až po základních scénářích ❓ \[ověřit obsah a zda vlastníš\] |
+| **Boss Battles** (2024) | bossové: každý má vlastní balíček karet a k výhře ho musíš porazit a přitom ubránit truhlici 4. Povzbuzují hrdiny, ale sami povzbuzení nejsou. Obsahuje 11 druhů příšer, 90 karet bossů a scénáře 21–30 plus 3 sváteční | až po základních scénářích ❓ \[ověřit, zda vlastníš\] |
 | **The Sparkling Guardian** (2024) | Jednorožci jako nový hratelný klan a promokarty Year of the Rabbit, které se podle krabice zamíchají a hrají ve všech scénářích. Krabička: 6 figurek, 5 žetonů, 17 karet. Podle prodejce rozpoutávají jednorožci po podzemí duhová překvapení a dávají svým příšerám kouzelné boty. Na obrázku krabice je 5 duhových žetonů a na kartě symbol boty. Jak to přesně funguje, nevím, karty pravidel jsem nenašel ❓ \[ověřit podle krabice\] Podle BGG Store jsou v krabičce i karty Dice Tower 2023: 1 akční karta a 4 karty kořisti. Jestli jde o tytéž promokarty, nevím ❓ \[ověřit\] | stejně jako Great Dreamer až po pár partiích se základní hrou ❓ \[doporučení\] |
-| **Underground Market** (2025) | prodejce Tlama ho vede jako sadu podložek ❓ \[ověřit\] | kdykoli, pokud nejde o pravidla ❓ \[ověřit, zda vlastníš\] |
-| **Playing With Fire** (2025) | malé rozšíření ❓ \[ověřit obsah\] | ❓ \[ověřit, zda vlastníš\] |
+| **Underground Market** (2025) | jen doplněk bez pravidel: 5 neoprenových podložek (4 doupata příšer a tržiště) v krabici s plastovou vložkou | kdykoli ❓ \[ověřit, zda vlastníš\] |
+| **Playing With Fire** (2025) | ohňoví tvorové Emberlings a oheň, který v místnostech zraňuje hrdiny i příšery a ničí zdroje. K tomu 3 promo balíčky (Quijote, Year of the Dragon, Very Jolly); prodejci uvádějí 25 karet a 8 dřevěných figurek | ❓ \[ověřit, zda vlastníš\] |
 
 💡 První partie hraj jen se základní hrou. Hra má víc scénářů a devět klanů, takže pestrosti je dost i bez rozšíření.
 
