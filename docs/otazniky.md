@@ -42,3 +42,6 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | pan-prstenu-putovani-po-stredozemi-journeys-in-middle-earth | 31 → 20 | 23. 12. 2026 | nalezena česká pravidla hry, šest modifikátorů útoku, tlačítka aplikace |
 | priseri-hrdinum-vstup-zakazan-keep-the-heroes-out | 31 → 27 | 23. 12. 2026 | sólo s jedním klanem, Katakomby, obsah doplňků; zbytek hlavně pracovní překlady |
 | the-red-cathedral-katedrala | 8 → 5 | 23. 12. 2026 | Předáci podle oficiálních pravidel: nové cechy místo stálých částí, uzavírání měst, sólo |
+| middara-unintentional-malum-act-1 | 8 → 4 | 23. 12. 2026 | nalezena pravidla 1.2: vyšší pozice +1, postihy se sčítají, varianta pro 2–3 hráče |
+| mystic-vale-essential-edition | 3 → 2 | 23. 12. 2026 | jazyk vydání |
+| nezastavitelni-unstoppable | 9 → 8 | 23. 12. 2026 | nalezena anglická pravidla: obnova spojenců v údržbě, Hrůza |

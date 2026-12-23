@@ -8,10 +8,10 @@
 
 ## Vydání a zdroje
 
-- **Hra:** Middara: Unintentional Malum – Act 1 (Succubus Publishing). Anglické vydání, česky nevyšlo. Pravidla v1.2 podle zadání. ❓ [ověřit na krabici a na middara.com, zda je v1.2 nejnovější; mluví se i o verzích „v1.2 březen 2022“ a „v1.2 červenec 2022“]
+- **Hra:** Middara: Unintentional Malum – Act 1 (Succubus Publishing). Anglické vydání, česky nevyšlo. Pravidla v1.2; [PDF pravidel](https://www.rulespal.com/rulebooks/middara.pdf) je datované květnem 2023. ❓ [ověřit verzi na krabici; novější než 1.2 jsem nenašel]
 - **Rozsah výkladu:** základní hra Act 1, režim **Crawl Mode** (souboj bez navazujícího příběhu) přes první Crawl scénář, **Adventure Mode** (příběh) a nákupy mezi střetnutími stručně. Rozšíření a Bounty packy tu nejsou.
-- **Obsah krabice (podle RulesPal):** Rulebook, Adventure Book, Crawl Book, Diagram Book, Bounty Book, 44 miniatur, 17 kostek, 40 standups, 36 oboustranných dílů mapy a asi 380 žetonů. ❓ [ověřit počty podle krabice]
-- **Počet hráčů:** krabice a obchody uvádějí 1–4 hráče. V pravidlech je napsáno, že hra začíná se 4 dobrodruhy a „obvykle“ se hraje ve 4. Pro 2 a 3 hráče pravidla odkazují na print-and-play varianty na middara.com a pátý hráč je jen nedoporučená varianta. Samostatná sólo pravidla jsem nenašel; sólo hráč zřejmě ovládá všechny 4 dobrodruhy. ❓ [ověřit sólo a hru ve 2–3 podle krabice a stránek vydavatele]
+- **Obsah krabice (podle [PDF pravidel 1.2](https://www.rulespal.com/rulebooks/middara.pdf)):** Rulebook, Adventure Book, Crawl Book, Diagram Book, Bounty Book, 44 miniatur, 17 kostek, 40 standups, 36 oboustranných dílů mapy a 380 žetonů.
+- **Počet hráčů:** krabice a obchody uvádějí 1–4 hráče. Pravidla v1.2 počítají se 4 dobrodruhy (obvyklý minimální počet). Pro 2 a 3 hráče odkazují na zvláštní variantu k vytištění na middara.com a pátý hráč je jen nedoporučená varianta. Samostatná sólo pravidla jsem nenašel; sólo hráč zřejmě ovládá všechny 4 dobrodruhy. ❓ [ověřit sólo podle stránek vydavatele]
 
 ## Rozbor a styl
 
@@ -27,7 +27,7 @@
 2. **První tah v Encounteru:** dobrodruzi mají na začátku SP nastavené na recovery value (obvykle 3), ale v Refresh Phase prvního tahu nic nedoberou.
 3. **Prohra v Crawl Mode** znamená ztrátu celého scénáře včetně Gold, Items, Disciplines a XP. Nejde o jedno střetnutí.
 4. **Černá kostka** u Empower i Dodge: Skull u útoku znamená minutí, u Spellu selhání a 3 IRREDUCIBLE DMG, Shield u Dodge přidává Defense.
-5. **Errata:** vydavatel vede na middara.com/pages/faq seznam oprav k pravidlům 1.1 (Critical např. Gigas Grip, Zanbatos, kumulativní odměny Abraxis). Nečetl jsem je celé. ❓ [projít errata před hrou]
+5. **Errata:** vydavatel vede na middara.com/pages/faq seznam s názvem „Middara 1.1 Errata Notes“, tedy k verzi 1.1. Seznam k verzi 1.2 jsem nenašel. Podle [komunitní odpovědi na RulesPal](https://www.rulespal.com/middara/faq/rulebook-1-2-supersedes-1-1-errata) pravidla 1.2 errata 1.1 nahrazují tam, kde se překrývají. ❓ [ověřit; odpověď je označená jako nepotvrzená]
 
 ## Jádro hry
 
@@ -49,12 +49,13 @@
 
 ## Zdroje
 
-- **Oficiální PDF pravidel Succubus Publishing jsem nenašel** na volně dostupné adrese. Na middara.com/pages/downloads je odkaz na sdílenou složku Dropbox, kterou se mi otevřít nepodařilo. Psáno z RulesPal (přepis pravidel Act 1), který odkazuje na oficiální pravidla, a z oficiálního webu middara.com. Výklad je tedy psán z neoficiálního přepisu. ❓ [ověřit podle PDF pravidel v1.2]
+- [Oficiální pravidla v1.2 (květen 2023), PDF na RulesPal](https://www.rulespal.com/rulebooks/middara.pdf): ověřeny podle nich sporné body (obsah, počty hráčů, Elevation, Hindering Terrain). Zbytek výkladu vznikl z přepisu na RulesPal a z oficiálního webu middara.com.
 - [RulesPal: Middara, pravidla Act 1](https://rulespal.com/middara/rulebook)
 - [Succubus Publishing: Errata a FAQ](https://middara.com/pages/faq)
 - [Succubus Publishing: Downloads](https://middara.com/pages/downloads)
 - [Miniature Market: Act 1 v1.2 (počet hráčů 1–4)](https://www.miniaturemarket.com/middara-unintentional-malum-act-1-version-12-sucmidcg001.html)
 - 🔧 Kontrola 8. 12. 2026: oficiální PDF jsem znovu nenašel (jen neoficiální kopie a v1.02 z roku 2019 na Scribdu); Urgency a Attack Action ověřeny podle přepisu RulesPal.
+- 🔧 Kontrola 23. 12. 2026: oficiální PDF v1.2 nalezeno (odkaz výše).
 
 
 ---
@@ -63,7 +64,7 @@
 
 # Pro hráče
 
-**Hráči:** 1–4 (podle krabice; ve hře jsou vždy 4 dobrodruzi, méně hráčů si je rozdělí) ❓ [ověřit sólo a 2–3 hráče podle pravidel]
+**Hráči:** 1–4 (podle krabice; pravidla počítají se 4 dobrodruhy, pro 2 a 3 hráče je zvláštní varianta na middara.com) ❓ [ověřit sólo hru]
 
 ## Pomocná karta
 
@@ -229,7 +230,7 @@ Obsah obrázku, 6 panelů:
 - **Empower (posílení)** 1 SP: přidá černou kostku. V útoku Skull znamená minutí. Ve Spellu Skull znamená selhání a 3 IRREDUCIBLE DMG.
 - **Counter (protiútok)** 2 SP (o 1 méně po úspěšném Dodge): spustí se, když útok mine nebo nezpůsobí Final Damage. Cíl zaútočí na útočníka a probíhající útok tím okamžitě končí.
 - **Spell Action (kouzlo):** cíl musí být v SOI (Sphere of Influence, dosah kouzla, základně 4). Sesilatel hodí Casting die (a případně Empower) a přičte X z kouzla, to je Force. Cíl hodí Conviction Check: když hodí aspoň Force, kouzlu odolá.
-- 🔴 Hindering Terrain v cestě dává −1 k hodu útoku, stejně jako spojenec, přes kterého útočíš. ❓ [ověřit, zda se tyto postihy sčítají] Elevation (výška) a nepřátelé blokují dohled. ❓ [ověřit, zda vyšší Elevation dává +1 k útoku; v přepisu pravidel jsem to nenašel]
+- 🔴 Hindering Terrain v cestě dává −1 k hodu útoku, stejně jako spojenec, přes kterého útočíš. Oba postihy se sčítají (dohromady −2), ale víc polí téhož terénu ani víc spojenců postih nezvyšuje. Rozdíl Elevation (výšky) a nepřátelé blokují dohled. Útočíš-li z vyšší Elevation, máš +1 k hodu útoku.
 
 ### Blok 5 · Nepřátelé a odměny, mezi střetnutími a příběh
 

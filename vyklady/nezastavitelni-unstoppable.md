@@ -14,7 +14,7 @@
 - **Krabice:** 4 portréty a 12 karet postav, 14 startovních základních a 26 startovních hrozeb, 39 hrozeb, 100 základních karet, 36 vylepšení, 46 karet bossů, 2 desky hráčů, 3 desky bossů, 121 obalů, 20 rozdělovačů, žetony kreditů, poškození, AB a úrovní, kniha příběhů (Storybook).
 - **Rozšíření:** Tyrančin pád (Tyrant's End) – 2 postavy, 36 základních karet, 10 vylepšení, klíčové slovo Vylepšeno (Upgraded).
 - **NotebookLM:** nemáš – návrh obsahu je v části První hra a příprava.
-- ❓ **Zdroj pravidel:** anglická pravidla (shrnutí na RulesPal), recenze. České názvy komponent a klíčových slov jsou překlad, porovnej je s českými pravidly **\[ověřit\]**.
+- ❓ **Zdroj pravidel:** [oficiální anglická pravidla (PDF Renegade)](https://renegadegamestudios.com/content/File%20Storage%20for%20site/Rulebooks/Unstoppable/Unstoppable_Rulebook_P4.pdf), recenze. České názvy komponent a klíčových slov jsou překlad, porovnej je s českými pravidly **\[ověřit\]**.
 
 ## Rozbor a styl
 
@@ -28,7 +28,7 @@
 
 ## Časté chyby a nejasnosti
 
-1. ❓ **Obnova spojenců:** pravidla ji uvádějí jednou v údržbě a jednou v úklidu. V praxi se vyčerpaný spojenec do dalšího tahu obnoví; přesné místo si ověř v českých pravidlech **\[ověřit\]** ([RulesPal](https://rulespal.com/unstoppable/rulebook)).
+1. **Obnova spojenců:** vyčerpané spojence obnovuješ v údržbě (je to její 2. krok). Text o vyčerpávání spojenců mluví o úklidu, ale mezi kroky úklidu obnova není ([oficiální pravidla](https://renegadegamestudios.com/content/File%20Storage%20for%20site/Rulebooks/Unstoppable/Unstoppable_Rulebook_P4.pdf)).
 2. **Více poškození z jedné ikony** jde celé do jedné hrozby. Dvě ikony smíš rozdělit ([RulesPal](https://rulespal.com/unstoppable/rulebook)).
 3. **Poškození bosse** způsobíš jen poražením zvláštních hrozeb bosse ve svém balíčku. Dvě jsou v balíčku od začátku, další přibývají při postupu na úroveň ([Co-op Gestalt](https://coopgestalt.com/2025/01/)).
 4. **Ikona útoku „při poražení“** na hrozbách bosse je bonus pro tebe, ne poškození tobě ([Co-op Gestalt](https://coopgestalt.com/2025/01/)).
@@ -67,6 +67,7 @@
 
 ## Zdroje
 
+- [Renegade: oficiální pravidla Unstoppable, PDF](https://renegadegamestudios.com/content/File%20Storage%20for%20site/Rulebooks/Unstoppable/Unstoppable_Rulebook_P4.pdf)
 - [RulesPal: Unstoppable – pravidla](https://rulespal.com/unstoppable/rulebook)
 - [Renegade Game Studios: Unstoppable](https://renegadegamestudios.com/unstoppable)
 - [GeekDad: Level Up, Save the World, Become Unstoppable](https://geekdad.com/2026/04/level-up-save-the-world-become-unstoppable/)
@@ -268,7 +269,7 @@ Výklad na 6–8 minut pro sólo hru. Styl: kolo v pěti fázích a jedna smyčk
   - **Provokace (Taunt):** poškození musí jít do ní.
   - **Rychlá (Fast):** nepočítá se do 3 aktivních hrozeb.
   - **Zuřivost (Rage):** ve fázi hrozeb odhoď 1 spojence za každou.
-  - **Hrůza (Terror):** každé poškození do ní stojí 1 AB.
+  - **Hrůza (Terror):** když na ni zacílíš poškození, ztratíš 1 AB. Nemáš-li žádný, poškození přesto platí.
   - **Šílená (Crazed X):** při odkrytí, máš-li zdraví X nebo méně, dá sama sobě 2 poškození.
 - Když stejný efekt stejné karty vyhodnotíš v jednom tahu počtvrté, kartu vyřaď.
 - Vyřazené karty jdou do krabice až do konce hry.
@@ -277,7 +278,7 @@ Výklad na 6–8 minut pro sólo hru. Styl: kolo v pěti fázích a jedna smyčk
 
 **Sólo**
 
-Hra je stavěná hlavně pro jednoho. Hraješ podle běžných pravidel s jednou postavou. ❓ Začni na obtížnost Normální se Zvěstovatelem, pak Triumvirát (Triumvirate) a nakonec Duomova hrozba (Duomo's Menace) **\[ověřit české názvy\]**.
+Hra je stavěná hlavně pro jednoho. Hraješ podle běžných pravidel s jednou postavou. ❓ Začni na obtížnost Normální se Zvěstovatelem (pravidla ho doporučují na první hru), pak Triumvirát (Triumvirate) a nakonec Duomova hrozba (Duomo's Menace) **\[ověřit české názvy\]**.
 
 **Malý slovníček:**
 
