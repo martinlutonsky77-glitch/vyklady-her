@@ -9,7 +9,7 @@
 
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
-**Pojmy:** místnost, výtah, předmět, hrozba, obyvatel, spokojenost a zdroje jsou z českého vydání. Ostatní jsou pracovní překlad ❓ \[ověřit podle české krabice\].
+**Pojmy:** jsou z českých pravidel vydání ADC Blackfire.
 
 ## Než začneš
 
@@ -22,28 +22,28 @@ Hra je jen pro 2–4 hráče. Naučíš se ji tak, že sama za sebe odehraješ 2
 
 ## Komiks
 
-[[obrázek fallout-shelter-deskova-hra-1: komiks · pole, cena, odměna, příjem, stavba, návrat]]
+[[obrázek fallout-shelter-deskova-hra-1: komiks · pole, náklady, odměna, příjem, stavba, odvolání]]
 
 Komiks ukazuje, jak probíhá jedno umístění obyvatele. Kroky 4 a 5 nastanou jen někdy: příjem jen v místnosti na cizím patře, stavba jen na poli s ikonou stavby.
 
 ## Kolo 1 krok za krokem
 
-1. **Výskyt hrozeb:** v 1. kole ho vynech.
+1. **Odhalení hrozeb:** v 1. kole ho vynech.
 2. **Modrý, 1. obyvatel:** postav ho na pole startovního patra, které dává zdroj, třeba jídlo. Kostku dáš do řádku jídla na ukazateli.
 3. **Žlutý, 1. obyvatel:** postav ho na jiné zdrojové pole. Pole, kde stojí modrý, je obsazené.
-4. **Modrý, 2. obyvatel:** najdi pole s ikonou stavby. Vyber místnost z nabídky a zaplať cenu v jejím pravém dolním rohu. Přilož ji k modrému výtahu a nabídku doplň.
+4. **Modrý, 2. obyvatel:** najdi pole s ikonou stavby. Vyber místnost z nabídky a zaplať náklady v jejím pravém dolním rohu. Přilož ji k modrému výtahu a nabídku doplň.
 5. **Žlutý, 2. obyvatel:** zkus pole s předmětem nebo s novým obyvatelem. Nového obyvatele postav rovnou na ikonu.
-6. **Návrat:** oba hráči si vezmou obyvatele zpět. Nový obyvatel žlutého se vrátí také a od příštího kola hraje.
+6. **Odvolání obyvatel:** oba hráči si vezmou obyvatele zpět. Nový obyvatel žlutého se vrátí také a od příštího kola hraje.
 
-💡 Napovídej: „Nejdřív platíš, pak bereš. Zdroj, který na poli dostaneš, nemůžeš použít na cenu téhož pole.“
+💡 Napovídej: „Nejdřív platíš, pak bereš. Zdroj, který na poli dostaneš, nemůžeš použít na náklady téhož pole.“
 
 ## Kolo 2 a 3
 
-- **Výskyt hrozeb:** na každém patře, od horního, hoď dvěma kostkami. Najdi sloupec podle čísel u horního patra a polož hrozbu na pole v tom sloupci. Při 7, prázdném sloupci nebo už ležící hrozbě nepřijde nic.
-- **Boj:** pošli modrého na hrozbu a hoď dvěma kostkami. Vyzkoušej oba konce: jednou vyhraj (odměna, hrozba zmizí při návratu), jednou prohraj (obyvatel na bok, hrozba zůstává).
+- **Odhalení hrozeb:** na každém patře, od horního, hoď dvěma kostkami. Najdi sloupec podle čísel u horního patra a polož hrozbu na pole v tom sloupci. Při 7, prázdném sloupci nebo už ležící hrozbě nepřijde nic.
+- **Boj:** pošli modrého na hrozbu a hoď dvěma kostkami. Vyzkoušej oba konce: jednou vyhraj (odměna, hrozba zmizí při odvolání), jednou prohraj (obyvatel na bok, hrozba zůstává).
 - **Zraněný obyvatel:** v dalším kole ho smíš dát jen na pole pro zraněné. Léčení ho postaví.
 - **Příjem:** pošli žlutého do místnosti, kterou postavil modrý. Modrý si vezme 1 zdroj podle výběru.
-- **Trénink:** dej jednoho obyvatele na pole s ikonou tréninku. Při návratu ho postav na písmeno S.P.E.C.I.A.L. na ukazateli. V dalším kole ho dej na pole se stejným písmenem a vezmi si odměnu dvakrát.
+- **Výcvik:** dej jednoho obyvatele na pole s ikonou výcviku. Při odvolání ho postav na písmeno S.P.E.C.I.A.L. na ukazateli. V dalším kole ho dej na pole se stejným písmenem a vezmi si odměnu dvakrát.
 
 ⏸️ Pauza: spočítej, kolik spokojenosti má každá barva a kolik hrozeb leží na jejím patře. To je celé bodování.
 
@@ -62,23 +62,23 @@ Komiks ukazuje, jak probíhá jedno umístění obyvatele. Kroky 4 a 5 nastanou 
 
 **Hráči:** 2–4
 
-Pojmy kromě místnosti, výtahu, předmětu, hrozby, obyvatele, spokojenosti a zdrojů jsou pracovní překlad ❓ \[ověřit podle české krabice\].
+Pojmy jsou z českých pravidel vydání ADC Blackfire.
 
 ## Česká pomocná karta
 
 | Co | Jak |
 | --- | --- |
 | Cíl | Nejvíc spokojenosti na konci hry. |
-| Kolo | Výskyt hrozeb (od 2. kola) → umísťování obyvatel → návrat obyvatel. |
-| Tah | 1 obyvatel na prázdné pole. Zaplatit červené, vzít zelené zleva doprava. Nebo pasovat. |
+| Kolo | Odhalení hrozeb (od 2. kola) → rozmístění obyvatel → odvolání obyvatel. |
+| Tah | 1 obyvatel na prázdné pole. Zaplatit červené, vzít zelené zleva doprava. Nebo vynechat. |
 | Zdroje | Energie, jídlo, voda. Nejvýš 6 na ukazatel. Otazník = zdroj podle výběru. |
 | Spokojenost | Není zdroj. Neplatí se jí. |
 | Příjem | Soused v místnosti na tvém patře: +1 zdroj podle výběru. Ne za hrozbu. |
-| Stavba | Místnost z nabídky, cena vpravo dole. K výtahu nebo ke své místnosti. Max 3 na stranu. |
+| Stavba | Místnost z nabídky, náklady vpravo dole. K výtahu nebo ke své místnosti. Max 3 na stranu. |
 | Výtah | Do svého výtahu smíš jen ty. |
 | Obyvatelé | Start 2, max 7. Nový jde rovnou na ikonu. |
-| Předmět | Z nabídky, nabídka se doplní. Vyčerpat = otočit, na konci kola narovnat. |
-| Trénink | Při návratu na písmeno S.P.E.C.I.A.L. Na poli se stejným písmenem odměna 2×. Jen příští umístění. |
+| Předmět | Z nabídky, nabídka se doplní. Vyčerpat = otočit, na konci kola připravit. |
+| Výcvik | Při odvolání na písmeno S.P.E.C.I.A.L. Na poli se stejným písmenem odměna 2×. Jen příští umístění. |
 | Hrozba | 2 kostky na každé patro, sloupec 2–12. Při 7, prázdném sloupci nebo obsazeném poli nic. |
 | Boj | 2 kostky ≥ číslo: odměna. Méně: zranění, hrozba zůstává. |
 | Zraněný | Jen na pole pro zraněné. Léčení ho postaví. |
@@ -88,7 +88,7 @@ Pojmy kromě místnosti, výtahu, předmětu, hrozby, obyvatele, spokojenosti a 
 
 ## Připomenutí na 2 minuty
 
-- „Jsme důstojníci Vaultu. Vyhraje ten, kdo má na konci nejvíc spokojenosti.“
+- „Jsme zástupci Správce Vaultu. Vyhraje ten, kdo má na konci nejvíc spokojenosti.“
 - „Kolo: hrozby, pak po jednom stavíme obyvatele, pak si je bereme zpět.“
 - „Na poli nejdřív platíte červené, pak berete zelené zleva doprava.“
 - „Své patro stavíte od výtahu, nejvýš 3 místnosti na každou stranu.“
@@ -99,8 +99,8 @@ Pojmy kromě místnosti, výtahu, předmětu, hrozby, obyvatele, spokojenosti a 
 🔴 **Nejčastěji se zapomíná:**
 
 - příjem pro majitele místnosti, když tam jde soused;
-- hrozba zmizí **až při návratu** a jen po výhře;
-- trénink platí **jen jednou**, při příštím umístění;
+- hrozba zmizí **až při odvolání** a jen po výhře;
+- výcvik platí **jen jednou**, při příštím umístění;
 - žeton prvního hráče **nepřechází sám**.
 
 
@@ -117,37 +117,36 @@ Pojmy kromě místnosti, výtahu, předmětu, hrozby, obyvatele, spokojenosti a 
 - **Hra:** Fallout Shelter: The Board Game (Andrew Fischer, Fantasy Flight Games, 2020). 2–4 hráči, 14+, 60–90 minut (FFG uvádí 30–60).
 - **České vydání:** *Fallout Shelter: Desková hra*, ADC Blackfire Entertainment (dnes Asmodee Czech Republic), 2020. Hra je vyprodaná.
 - **Obsah krabice (česky podle obchodů):** 30 karet místností, 5 karet výtahů, 31 karet předmětů, 18 karet hrozeb, 2 kostky, 4 ukazatele zdrojů, 72 kostek zdrojů, 28 figurek obyvatel, 42 žetonů spokojenosti, žeton prvního hráče.
-- **Česká pravidla:** jsou na Zatrolených hrách (Oficiální pravidla ze hry), ale jen po přihlášení. Nepodařilo se je přečíst. Výklad vychází z oficiálních anglických pravidel (11 stran).
-- **Ověřené české pojmy** (popis českého vydání): místnost, výtah, předmět, hrozba, kostka, ukazatel zdrojů, kostka zdrojů, obyvatel, spokojenost, žeton prvního hráče, Správce, Vault. Z popisu na Zatrolených hrách: energie, jídlo, voda, patro, trénovat.
-- **Pracovní pojmy** ❓ \[ověřit podle české krabice\]: viz slovníček níž.
+- **Česká pravidla:** [české pravidlo ADC Blackfire (PDF)](https://www.fyft.cz/user/related_files/fallout_shelter_pravidla_fyft.pdf) (12 stran, sken). Výklad vychází z nich a z oficiálních anglických pravidel (11 stran).
+- **České pojmy:** z českých pravidel vydání ADC Blackfire, viz slovníček níž.
 - **Rozšíření:** žádná. **Sólo:** podle zadání vynecháno.
-- **NotebookLM:** nezjištěno. Do sešitu nahraj česká pravidla ze Zatrolených her, anglická pravidla a video Dice Tower.
+- **NotebookLM:** nezjištěno. Do sešitu nahraj česká pravidla ADC Blackfire, anglická pravidla a video Dice Tower.
 
 ## Slovníček
 
 | Česky | Anglicky (pro dohledání) | Stav |
 | --- | --- | --- |
-| Vault, Správce | Vault, Overseer | české vydání |
-| obyvatel | dweller | české vydání |
-| místnost, výtah | room, elevator | české vydání |
-| předmět, hrozba | item, threat | české vydání |
-| spokojenost | happiness | české vydání |
-| zdroje, ukazatel zdrojů | resources, resource tracker | české vydání |
-| energie, jídlo, voda | power, food, water | Zatrolené hry |
-| patro | level | Zatrolené hry |
-| trénink, trénovat | training, train | Zatrolené hry |
-| výskyt hrozeb | Spawn Threats | ❓ pracovní |
-| umísťování obyvatel | Place Dwellers | ❓ pracovní |
-| návrat obyvatel | Recall Dwellers | ❓ pracovní |
-| pole, cena, odměna | space, cost, reward | ❓ pracovní |
-| pasovat | pass | ❓ pracovní |
-| nabídka předmětů / místností | item track / room track | ❓ pracovní |
-| obnovení nabídky | refresh | ❓ pracovní |
-| výměna | exchange | ❓ pracovní |
-| příjem | income | ❓ pracovní |
-| vyčerpat / narovnat | exhaust / ready | ❓ pracovní |
-| boj, zraněný, léčení | fighting, injured, healing | ❓ pracovní |
-| propojená pole | linked spaces | ❓ pracovní |
+| Vault, Správce | Vault, Overseer | české pravidlo |
+| obyvatel | dweller | české pravidlo |
+| místnost, výtah | room, elevator | české pravidlo |
+| předmět, hrozba | item, threat | české pravidlo |
+| spokojenost | happiness | české pravidlo |
+| zdroje, ukazatel zdrojů | resources, resource tracker | české pravidlo |
+| energie, jídlo, voda | power, food, water | české pravidlo |
+| patro | level | české pravidlo |
+| výcvik, vycvičit | training, train | české pravidlo |
+| odhalení hrozeb | Spawn Threats | české pravidlo |
+| rozmístění obyvatel | Place Dwellers | české pravidlo |
+| odvolání obyvatel | Recall Dwellers | české pravidlo |
+| pole, náklady, odměna | space, cost, reward | české pravidlo |
+| vynechání | passing | české pravidlo |
+| nabídka předmětů / místností | item track / room track | české pravidlo |
+| obměna nabídky | refresh | české pravidlo |
+| výměna | exchange | české pravidlo |
+| příjem | income | české pravidlo |
+| vyčerpat / připravit | exhaust / ready | české pravidlo |
+| boj, zraněný, léčení | fighting, injured, healing | české pravidlo |
+| propojená pole | linked spaces | české pravidlo |
 | S.P.E.C.I.A.L. | S.P.E.C.I.A.L. | stejné |
 
 ## Rozbor a styl výkladu
@@ -159,25 +158,25 @@ Pojmy kromě místnosti, výtahu, předmětu, hrozby, obyvatele, spokojenosti a 
 
 ## Pozor na
 
-Fórum pravidel na BGG se nepodařilo otevřít (přístup odepřen). Body vycházejí z pravidel a recenzí. ❓ \[ověřit na BGG\]
+Fórum pravidel na BGG se nepodařilo otevřít (přístup odepřen). Body vycházejí z českých a anglických pravidel, recenze jsou jen doplněk.
 
 1. **Žeton prvního hráče nepřechází sám.** Podle pravidel ho získáš jen na poli s jeho ikonou. Recenze Fuzzy Llama píše, že se předává každé kolo. To je chyba, platí pravidla.
-2. **Hrozba zmizí až při návratu obyvatel.** Jen když z ní odchází nezraněný obyvatel. Po prohře i bez obyvatele zůstává.
+2. **Hrozba zmizí až při odvolání obyvatel.** Jen když z ní odchází nezraněný obyvatel. Po prohře i bez obyvatele zůstává.
 3. **Příjem.** Majitel patra dostane 1 zdroj podle výběru, když soused jde do jeho místnosti. Na hrozbě na jeho patře ne. Snadno se zapomíná.
-4. **Zraněný obyvatel nemá povinné léčení.** Smí jen na pole pro zraněné a zdravý obyvatel tam nesmí. Recenze píšou, že musíš hned léčit. Podle pravidel ho smíš dát na jakékoli pole pro zraněné a léčení ho postaví zpátky ❓ \[ověřit na místnostech, která pole jsou pro zraněné\].
-5. **Trénink platí jen pro příští umístění.** Na každém písmeni smí být jen jeden obyvatel. Písmena na polích jinak nic nedělají.
+4. **Zraněný obyvatel nemá povinné léčení.** Po odvolání smí jen na pole s ikonou pro zraněné a zdravý obyvatel tam nesmí. Recenze píšou, že musíš hned léčit. Podle pravidel nemusíš: na nohy ho postaví až pole s ikonou léčení.
+5. **Výcvik platí jen pro příští umístění.** Na každém písmeni smí být jen jeden obyvatel. Písmena na polích jinak nic nedělají.
 6. **Limity.** Nejvýš 6 kostek na ukazatel, přebytek propadne. Nejvýš 7 obyvatel. Nejvýš 3 místnosti na každou stranu výtahu.
-7. **Konec.** Kolo se vždy dohraje. Když hrozby dojdou uprostřed výskytu, zamíchají se odhozené a výskyt se dokončí.
+7. **Konec.** Kolo se vždy dohraje. Když hrozby dojdou uprostřed odhalení, zamíchají se odhozené a odhalení se dokončí.
 
 ## Jádro hry
 
-1. **O čem to je:** důstojníci Vaultu po smrti Správce soupeří o přízeň obyvatel před volbami.
-2. **Jak se vyhrává:** nejvíc žetonů spokojenosti, minus 1 za každou hrozbu na vlastním patře. Spokojenost dávají pole s její ikonou a některé předměty. ❓ \[ověřit na kartách\]
-3. **Kostra:** kola o 3 krocích: výskyt hrozeb (od 2. kola), umísťování obyvatel po směru hodin, návrat obyvatel.
-4. **Můj tah:** postavit 1 obyvatele na prázdné pole (zaplatit červené, vzít zelené), nebo pasovat.
+1. **O čem to je:** zástupci Správce po jeho smrti soupeří o přízeň obyvatel před volbami.
+2. **Jak se vyhrává:** nejvíc žetonů spokojenosti, minus 1 za každou hrozbu na vlastním patře. Spokojenost dávají pole s její ikonou a některé předměty ❓ \[ověřit na kartách, pravidla o spokojenosti z předmětů nepíšou\].
+3. **Kostra:** kola o 3 krocích: odhalení hrozeb (od 2. kola), rozmístění obyvatel po směru hodin, odvolání obyvatel.
+4. **Můj tah:** postavit 1 obyvatele na prázdné pole (zaplatit červené, vzít zelené), nebo vynechat.
 5. **Dilema:** pole jsou jen jednou. Stavět rychle znamená příjem od sousedů, ale také bližší konec a víc místa pro hrozby na mém patře. Boj je hazard: zranění stojí umístění.
 6. **Konec:** po kole, kdy někdo postaví 6. místnost, nebo dojde balíček hrozeb. Odečtou se hrozby, při shodě rozhodují zdroje, obyvatelé, předměty.
-7. **Až přijde řada:** výměna, propojená pole, obnovení nabídky, narovnání předmětu, došlé balíčky.
+7. **Až přijde řada:** výměna, propojená pole, obměna nabídky, připravení předmětu, došlé balíčky.
 
 ## První hra a příprava
 
@@ -185,12 +184,13 @@ Fórum pravidel na BGG se nepodařilo otevřít (přístup odepřen). Body vych�
 2. 💡 V 1. kole každému ukaž, že pole na startovním patře jsou společná a nikomu nenesou příjem.
 3. 💡 Upozorňuj na příjem pokaždé, když někdo jde na cizí patro.
 4. 💡 Připomeň, že hrozby na vlastním patře berou spokojenost. Kdo má hodně místností, má víc sloupců pro hrozby.
-5. Recenze radí trénovat brzy a neriskovat boj bez potřeby, protože zranění stojí umístění.
+5. Recenze radí cvičit obyvatele brzy a neriskovat boj bez potřeby, protože zranění stojí umístění.
 
-🔧 Příprava vysvětlovače: přečti dvakrát strany o hrozbách, zranění a tréninku (s. 8–10 anglických pravidel). Pusť si video Dice Tower (Pit Stop, Ronan) a odehraj zkoušku ze záložky Učíme se hrát. Při prvním otevření krabice zkontroluj české názvy fází a ikon.
+🔧 Příprava vysvětlovače: přečti dvakrát strany o hrozbách, zranění a výcviku (s. 8–10 anglických pravidel). Pusť si video Dice Tower (Pit Stop, Ronan) a odehraj zkoušku ze záložky Učíme se hrát. Při prvním otevření krabice si projdi přehled ikon na zadní straně pravidel.
 
 ## Zdroje
 
+- [Oficiální česká pravidla ADC Blackfire (PDF)](https://www.fyft.cz/user/related_files/fallout_shelter_pravidla_fyft.pdf)
 - [Oficiální anglická pravidla (PDF, zx06 rulebook v2)](https://nastol.io/storage/games/files/fallout_shelter_the_board_game/663878/zx06_rulebook_v2.pdf)
 - [Pravidla na RulesPal](https://rulespal.com/fallout-shelter/rulebook)
 - [Zatrolené hry: Fallout Shelter: Desková hra](https://www.zatrolene-hry.cz/spolecenska-hra/fallout-shelter-deskova-hra-10483/) a [soubory ke stažení](https://www.zatrolene-hry.cz/spolecenska-hra/fallout-shelter-deskova-hra-10483/k-stazeni/)
@@ -217,7 +217,7 @@ Oct 29, 2026 · @Promens
 
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
-**Pojmy:** místnost, výtah, předmět, hrozba, obyvatel, spokojenost, zdroje, Správce a Vault jsou z českého vydání. Ostatní pojmy (pole, příjem, výměna, nabídka, zranění…) jsou pracovní překlad ❓ \[ověřit podle české krabice\].
+**Pojmy:** jsou z českých pravidel vydání ADC Blackfire.
 
 ## Tahák na stůl
 
@@ -234,55 +234,55 @@ Oct 29, 2026 · @Promens
 
 ### 1. O čem hra je (30 s)
 
-🗣️ „Správce Vaultu umřel. Jste důstojníci a za čas budou volby nového Správce. Vyhraje ten, kdo do konce hry nasbírá nejvíc spokojenosti obyvatel. Posíláte své obyvatele do místností, sbíráte energii, jídlo a vodu, stavíte nové místnosti na svém patře a bráníte Vault před hrozbami.“
+🗣️ „Správce Vaultu umřel. Jste zástupci Správce a za čas budou volby nového Správce. Vyhraje ten, kdo do konce hry nasbírá nejvíc spokojenosti obyvatel. Posíláte své obyvatele do místností, sbíráte energii, jídlo a vodu, stavíte nové místnosti na svém patře a bráníte Vault před hrozbami.“
 
 ### 2. Jak se vyhrává
 
-- 🗣️ „Body jsou žetony spokojenosti. Dostáváte je na polích s ikonou spokojenosti a za některé předměty.“ ❓ \[ověřit body z předmětů na kartách\]
+- 🗣️ „Body jsou žetony spokojenosti. Dostáváte je na polích s ikonou spokojenosti a za některé předměty.“ ❓ \[ověřit body z předmětů na kartách, pravidla je neuvádějí\]
 - 🗣️ „Na konci ztratíte 1 spokojenost za každou hrozbu, která zůstala na vašem patře.“
 - 🔴 Spokojenost není zdroj. Nedá se s ní platit ani měnit.
 
 ### 3. Kostra hry
 
-🗣️ „Hraje se na kola. Každé kolo má 3 kroky: objeví se hrozby, postupně umísťujete obyvatele a nakonec si je všichni vezmete zpět.“
+🗣️ „Hraje se na kola. Každé kolo má 3 kroky: objeví se hrozby, postupně rozmisťujete obyvatele a nakonec si je všichni vezmete zpět.“
 
 ### 4. Prohlídka plánu a ikon
 
-- 🗣️ „Nad každým polem je červeně cena a zeleně odměna. Nejdřív zaplatíte červené, pak si zleva doprava vezmete zelené.“
+- 🗣️ „Nad každým polem je červeně náklady a zeleně odměna. Nejdřív zaplatíte červené, pak si zleva doprava vezmete zelené.“
 - 🗣️ „Kostky zdrojů jsou energie, jídlo a voda. Otazník znamená zdroj podle vašeho výběru. Na každém ukazateli je místo pro nejvýš 6 kostek, co se nevejde, propadne.“
-- Ukaž ikony: zdroj, spokojenost, nový obyvatel, předmět, žeton prvního hráče, stavba místnosti, výměna, trénink. Na zadní straně pravidel je přehled všech ikon.
+- Ukaž ikony: zdroj, spokojenost, nový obyvatel, předmět, žeton prvního hráče, stavba místnosti, výměna, výcvik. Na zadní straně pravidel je přehled všech ikon.
 
 ### 5. Tah hráče
 
-🗣️ „Ve svém tahu postavíte jednoho obyvatele na volné pole. Hraje se po směru hodin, dokud nikdo nemá obyvatele nebo všichni nepasovali. Kdo pasuje, v tomto kole už nehraje.“
+🗣️ „Ve svém tahu postavíte jednoho obyvatele na volné pole. Hraje se po směru hodin, dokud nikdo nemá obyvatele nebo všichni nevynechali. Kdo vynechá, v tomto kole už nehraje.“
 
 1. **Pole:** smíte jen na prázdné pole. Pole místností v nabídce použít nesmíte.
 2. **Zaplatit a vzít:** zaplaťte červené, vezměte si zelené zleva doprava.
 3. **Příjem:** 🗣️ „Když jdete do místnosti na patře jiného hráče, ten si vezme 1 zdroj podle výběru.“ Neplatí to, když jdete na hrozbu.
-4. **Stavba místnosti:** vyberte si místnost z nabídky, zaplaťte cenu v jejím pravém dolním rohu a přiložte ji na své patro k výtahu nebo ke své místnosti. Z každé strany výtahu smíte mít nejvýš 3 místnosti. Nabídka se hned doplní.
+4. **Stavba místnosti:** vyberte si místnost z nabídky, zaplaťte náklady v jejím pravém dolním rohu a přiložte ji na své patro k výtahu nebo ke své místnosti. Z každé strany výtahu smíte mít nejvýš 3 místnosti. Nabídka se hned doplní.
 5. **Svůj výtah:** do výtahu vaší barvy smíte jen vy.
 6. **Nový obyvatel:** vezměte ho z krabice a postavte rovnou na ikonu. Od příštího kola ho máte k dispozici. Nejvýš 7 obyvatel.
-7. **Předmět:** vezměte si jeden z nabídky a nabídku doplňte. Většina předmětů se použije otočením karty na bok (vyčerpání). Na konci kola se karty zase narovnají.
+7. **Předmět:** vezměte si jeden z nabídky a nabídku doplňte. Většina předmětů se použije otočením karty na bok (vyčerpání). Na konci kola se karty zase připraví.
 
-💡 Ukázkový tah: postav obyvatele na pole, které dává jídlo, a ukaž, kam přijde kostka. Pak ukaž stavbu místnosti: karta z nabídky, cena vpravo dole, přiložit k výtahu.
+💡 Ukázkový tah: postav obyvatele na pole, které dává jídlo, a ukaž, kam přijde kostka. Pak ukaž stavbu místnosti: karta z nabídky, náklady vpravo dole, přiložit k výtahu.
 
 ⏸️ Pauza na otázky. Teď odehrajte 1. kolo.
 
 ### 6. Před 2. kolem: hrozby
 
 - 🗣️ „Od 2. kola se na začátku kola objevují hrozby. Na každém patře, od horního, hodíte dvěma kostkami. Součet určí sloupec. Čísla 2–12 jsou napsaná u horního patra.“
-- Hrozba se položí přes pole v tom sloupci a nahradí jeho cenu i odměnu.
+- Hrozba se položí přes pole v tom sloupci a nahradí jeho náklady i odměnu.
 - Žádná hrozba nepřijde, když padne 7, když v sloupci není místnost, nebo když tam už hrozba leží.
 - **Boj:** 🗣️ „Postavíte obyvatele na hrozbu a hodíte dvěma kostkami. Když hodíte aspoň číslo na kartě, vyhrajete a vezmete si odměnu. Když hodíte míň, nic nedostanete a obyvatel je zraněný – položíte ho na bok.“
-- 🔴 Hrozba zmizí až při návratu obyvatel, a jen když na ní stál nezraněný obyvatel. Jinak zůstává.
+- 🔴 Hrozba zmizí až při odvolání obyvatel, a jen když na ní stál nezraněný obyvatel. Jinak zůstává.
 - **Zranění:** zraněný obyvatel smí jen na pole s ikonou pro zraněné. Zdravý obyvatel tam nesmí. Léčení ho postaví zpátky.
 
-### 7. Návrat obyvatel a trénink
+### 7. Odvolání obyvatel a výcvik
 
-- 🗣️ „Když všichni dohrají, vezmete si obyvatele zpět. Předměty narovnáte.“
-- **Trénink:** obyvatel na poli s ikonou tréninku nic nedostane hned. Při návratu ho dáte na písmeno S.P.E.C.I.A.L. na svém ukazateli. Je-li v ikoně písmeno, musí jít na ně.
-- 🗣️ „Když trénovaného obyvatele postavíte na pole se stejným písmenem, dostanete odměnu dvakrát.“
-- 🔴 Trénink platí jen pro příští umístění. Na každém písmeni smí být jen jeden obyvatel.
+- 🗣️ „Když všichni dohrají, vezmete si obyvatele zpět. Předměty připravíte.“
+- **Výcvik:** obyvatel na poli s ikonou výcviku nic nedostane hned. Při odvolání ho dáte na písmeno S.P.E.C.I.A.L. na svém ukazateli. Je-li v ikoně písmeno, musí jít na ně.
+- 🗣️ „Když vycvičeného obyvatele postavíte na pole se stejným písmenem, dostanete odměnu dvakrát.“
+- 🔴 Výcvik platí jen pro příští umístění. Na každém písmeni smí být jen jeden obyvatel.
 
 ### 8. Konec hry
 
@@ -299,9 +299,9 @@ Oct 29, 2026 · @Promens
 
 - **Výměna:** na poli s ikonou výměny se zdroje neberou, ale smíte měnit jednu stranu za druhou, kolikrát chcete.
 - **Propojená pole:** dva spojené kroužky. Musíte tam v jednom tahu postavit dva své obyvatele.
-- **Obnovení nabídky:** odhoďte všechny 3 karty nabídky a otočte 3 nové.
+- **Obměna nabídky:** odhoďte všechny 3 karty nabídky a otočte 3 nové.
 - **Žeton prvního hráče:** nepřechází sám. Vezmete ho jen na poli s jeho ikonou a příští kolo začínáte.
-- **Došlé balíčky:** došlé předměty nebo místnosti zamíchejte z odhozených karet. Když dojdou hrozby uprostřed výskytu, zamíchejte odhozené hrozby a dokončete výskyt.
+- **Došlé balíčky:** došlé předměty nebo místnosti zamíchejte z odhozených karet. Když dojdou hrozby uprostřed odhalení, zamíchejte odhozené hrozby a dokončete odhalení.
 
 ## Tah/kolo v jednom obrázku
 

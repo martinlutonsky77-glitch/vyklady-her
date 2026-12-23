@@ -24,3 +24,6 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | mars-teraformace-terraforming-mars | 9 → 0 | 23. 12. 2026 | sólo bez titulů a soutěží, startovní produkce, Hellas, pojmy podle MindOK |
 | wingspan-na-kridlech | 8 → 2 | 23. 12. 2026 | 4. rozšíření Klenoty Latinské Ameriky |
 | heat-pedal-to-the-metal | 16 → 11 | 23. 12. 2026 | body za 5. a 6. místo |
+| everrain | 20 → 10 | 23. 12. 2026 | Elder One budí jen žeton nepřítele, obsah rozšíření |
+| fallout-shelter-deskova-hra | 21 → 3 | 23. 12. 2026 | nalezena česká pravidla, pojmy podle nich |
+| fateforge-chronicles-of-kaan | 7 → 4 | 23. 12. 2026 | nalezena oficiální pravidla: hody za zástěnou, Focus, léčení, Battle Mode, sólo |

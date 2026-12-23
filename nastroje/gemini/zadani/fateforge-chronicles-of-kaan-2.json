@@ -1,41 +1,36 @@
 {
   "hra": "Fateforge: Chronicles of Kaan",
   "styl": "temnější epické fantasy, kamenné město a kovárna, žhavá oranžová proti modrošedé, výrazné obrysy",
-  "rekvizity": "otevřená kniha, mapa města, zkřížené meče, tábořiště, kostky",
+  "rekvizity": "otevřená kniha s mapou města, zkřížené meče, tábořiště, kostky",
   "povolene": "čísla uvedená v textech",
-  "alt": "Schéma Fateforge – scény kampaně Story, průzkum, Combat a Rest a kolo bitvy",
+  "alt": "Schéma Fateforge – tři druhy scén kampaně Story, Combat a Rest a kolo bitvy",
   "schema": {
     "nadpis": "Scény kampaně a kolo bitvy",
-    "usporadani": "nahoře čtyři rámečky v řadě, pod nimi pás se třemi očíslovanými rámečky kola bitvy, dole široký rámeček Corruption",
+    "usporadani": "nahoře tři rámečky v řadě, pod nimi pás se třemi očíslovanými rámečky kola bitvy, dole široký rámeček Corruption",
     "ramecky": [
       {
-        "nadpis": "Story scene",
-        "text": "Čtete příběh a rozhodujete se.",
-        "videt": "otevřená kniha"
+        "nadpis": "Story Scene",
+        "text": "Čtete příběh, rozhodujete se a procházíte mapu.",
+        "videt": "otevřená kniha s mapou"
       },
       {
-        "nadpis": "Průzkum mapy",
-        "text": "Procházíte město podle nápověd.",
-        "videt": "mapa"
-      },
-      {
-        "nadpis": "Combat",
+        "nadpis": "Combat Scene",
         "text": "Splníte cíle bitvy za 4 až 5 kol.",
         "videt": "zkřížené meče"
       },
       {
-        "nadpis": "Rest",
+        "nadpis": "Rest Scene",
         "text": "Léčíte se, trénujete a navštívíte kováře.",
         "videt": "tábořiště"
       },
       {
         "nadpis": "1 Hod",
-        "text": "Všichni hodí najednou, nejvýš 4 kostkami.",
+        "text": "Všichni hodí 4 kostkami za zástěnou a určí pořadí.",
         "videt": "čtyři kostky"
       },
       {
         "nadpis": "2 Akce hrdinů",
-        "text": "Domluvíte pořadí a použijete symboly.",
+        "text": "Hit a Shot zraňují, Step posouvá, Focus otevírá.",
         "videt": "meč a bota"
       },
       {
@@ -49,7 +44,7 @@
         "videt": "fialový kouř"
       }
     ],
-    "sipky": "nahoře šipky bez nápisů Story scene → Průzkum mapy → Combat → Rest; od Combat jedna šipka dolů k pásu kola bitvy; v pásu 1 → 2 → 3 a od 3 zpět k 1.",
+    "sipky": "nahoře šipky bez nápisů Story Scene → Combat Scene → Rest Scene; od Combat Scene jedna šipka dolů k pásu kola bitvy; v pásu 1 → 2 → 3 a od 3 zpět k 1.",
     "poznamka": "Pořadí scén určuje aplikace."
   }
 }

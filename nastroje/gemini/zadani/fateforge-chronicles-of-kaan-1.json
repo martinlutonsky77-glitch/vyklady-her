@@ -2,7 +2,7 @@
   "hra": "Fateforge: Chronicles of Kaan",
   "styl": "temnější epické fantasy, kamenné město a kovárna, žhavá oranžová proti modrošedé, výrazné obrysy",
   "rekvizity": "válečnice v rudém plášti s mečem (vždy stejná) a její spoluhráč lučištník v zelené kápi (vždy stejný); tablet s mapou bez textu; přesně čtyři kostky u každého hrdiny; podlahové díly žaláře, truhla, skřetí nepřítel",
-  "alt": "Komiks Fateforge – první bitva: aplikace, cíle, společný hod, domluva, akce a Rest",
+  "alt": "Komiks Fateforge – první bitva: aplikace, cíle, společný hod, pořadí, akce a Rest",
   "komiks": [
     {
       "nadpis": "Aplikace",
@@ -16,23 +16,23 @@
     },
     {
       "nadpis": "Hod",
-      "videt": "Oba hrdinové hážou najednou, každému letí z ruky čtyři kostky.",
-      "veta": "Všichni hodí najednou, každý nejvýš 4 kostkami."
+      "videt": "Oba hrdinové hážou najednou, každému letí z ruky čtyři kostky za malou zástěnu.",
+      "veta": "Všichni najednou hodí za zástěnou, každý 4 kostkami."
     },
     {
-      "nadpis": "Domluva",
-      "videt": "Hrdinové se nad kostkami domlouvají, lučištník ukazuje na truhlu, válečnice na skřeta.",
-      "veta": "Domluvíte se, kdo půjde první a co udělá."
+      "nadpis": "Pořadí",
+      "videt": "Hrdinové se domlouvají, kostky mají schované za zástěnou, lučištník ukazuje na truhlu, válečnice na skřeta.",
+      "veta": "Určíte, kdo půjde první, ale hody si neukazujete."
     },
     {
       "nadpis": "Akce",
       "videt": "Válečnice útočí mečem na skřeta a lučištník otevírá truhlu.",
-      "veta": "Meč zraní nepřítele, pohyb tě dovede k truhle."
+      "veta": "Hit zraní nepřítele, Step tě posune a Focus otevře truhlu."
     },
     {
       "nadpis": "Rest",
       "videt": "Oba hrdinové odpočívají v kovárně, kovář opravuje meč a léčitelka obvazuje ruku.",
-      "veta": "Po bitvě přijde Rest: léčení, trénink a kovář."
+      "veta": "Při Rest se léčíte, trénujete a navštívíte kováře."
     }
   ]
 }

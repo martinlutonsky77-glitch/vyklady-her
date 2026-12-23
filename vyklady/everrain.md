@@ -10,7 +10,7 @@
 ## Vydání a zdroje
 
 - **Vydání:** anglické, Grimlord Games (2022). Retail, nebo Kickstarter? Neznámo ❓.
-- **Oficiální PDF pravidel:** nenalezeno ani při kontrole (grimlordgames.com znovu vrátil ECONNRESET, stránka Gamefound odkaz na pravidla nemá). Hledal jsem: web vydavatele grimlordgames.com (nenačetl se), vyhledávání „Everrain rules pdf“ a „rulebook download“, Gamefound, Kickstarter (stránka vrátila 403, dostupná je jen starší rozpracovaná verze pravidel v příspěvku kampaně), Order of Gamers. **Výklad je proto psaný z neoficiálních zdrojů** a před hrou ho porovnej s pravidly z krabice ❓.
+- **Oficiální PDF pravidel:** konečnou verzi jsem nenašel. Vydavatel ale v příspěvku kampaně z 16. 9. 2020 zveřejnil [téměř konečný návrh pravidel](https://www.kickstarter.com/projects/grimlordgames/the-everrain/posts/2956666) (PDF), který jsem použil k ověření. **Výklad vychází hlavně z neoficiálních zdrojů** a před hrou ho porovnej s pravidly z krabice ❓.
 - **NotebookLM:** žádný sešit neznám. Doporučuji nahrát pravidla z krabice, shrnutí EOG, referenční příručku z Lysatoru a opravy pravidel.
 
 ## Rozbor hry a zvolený styl výkladu
@@ -23,11 +23,11 @@
 ## Pozor na
 
 1. 🔴 **Pravidla jsou rozházená.** Recenzenti uvádějí, že je těžké je číst a malá pravidla se zapomínají ([Zatu](https://zatu.com/blogs/reviews/the-everrain-review), [Order of Gamers](https://orderofgamers.com/?p=25933)).
-2. 🔴 **Konec Discovery Track a Elder One.** Elder One token se posouvá směrem dolů (při konci Actu, když nepřítel vede, při pohybu nepřítele od hráčů a při potopení lodi). Konec tracku se tím nemění: je to pole, na které jste Elder One token položili při přípravě (8, 12 nebo 16), jak výslovně píše Lysator. ❓ Zdroje se liší v tom, kdo Elder One probudí: shrnutí EOG uvádí jen enemy discovery token, Lysator kterýkoli z obou žetonů \[ověřit v pravidlech z krabice\].
+2. 🔴 **Konec Discovery Track a Elder One.** Elder One token se posouvá směrem dolů (při konci Actu, když nepřítel vede, při pohybu nepřítele od hráčů a při potopení lodi). Konec tracku se tím nemění: je to pole, na které jste Elder One token položili při přípravě (8, 12 nebo 16), jak výslovně píše Lysator. Elder One se probudí, jen když se na jednom poli sejdou jeho žeton a enemy discovery token (návrh pravidel vydavatele, shrnutí EOG i stránka Elder One na Lysatoru).
 3. 🔴 **Opravené pravidlo End of Act a kontrola vydání.** Shrnutí EOG zmiňuje opravu poškození děl, upřesnění lízání karet a opravené pravidlo End of Act. Zkontroluj, zda máš aktuální pravidla ❓.
 4. 🔴 **Nejasný začátek Actu mimo Enemy Phase.** Když Act spustí něco jiného než posun v Enemy Phase (třeba University), příručka z Lysatoru uvádí, že pravidla neříkají, zda hned začne nové kolo, nebo zda rozehrané kolo pokračuje ❓. Dohodněte se před hrou.
-5. 🔴 **Testy se házejí na nízko.** Fate die: výsledek rovný hodnotě nebo nižší je úspěch. Kostka je zřejmě desetistěnná s hodnotami 0 až 9 ❓.
-6. 🔴 **Rozdíly mezi zdroji.** Lysator píše, že se s méně než čtyřmi hráči odebírají nepoužité startovní karty Improvement, EOG to nezmiňuje ❓.
+5. 🔴 **Testy se házejí na nízko.** Fate die: výsledek rovný hodnotě nebo nižší je úspěch. Fate die je desetistěnná s hodnotami 0 až 9.
+6. 🔴 **Nepoužité startovní karty.** Zbylé startovní karty Improvement a Artillery vrať do krabice (shrnutí EOG; Lysator to píše u Improvement, když hrajete v méně než čtyřech).
 7. 🔴 **Délka hry.** Obchodní popis uvádí 30 až 180 minut, recenze zhruba 3 hodiny pro jednoho a hodinu navíc za každého dalšího ❓.
 
 ## Jádro hry
@@ -37,14 +37,14 @@
 3. Kostra: Player Phase a Enemy Phase, do toho Acts při polích 4, 8, 12.
 4. Tah: orders (crew, navigation, artillery, fleeting), plavba, přístavy, ostrovy, boj.
 5. Dilema: omezené orders, Crew nemůže být na všech nodech, Strain a Trauma, nepřítel jede sám.
-6. Konec: Elder One se probudí, když se jeho žeton a nepřítelův sejdou (podle Lysatoru i s žetonem hráčů ❓). Hráči nikdy nevypadnou, potopená loď se vrací v přístavu s deckhandem a 20 coin.
+6. Konec: Elder One se probudí, když se jeho žeton a nepřítelův sejdou (žetonem hráčů ho neprobudíte). Hráči nikdy nevypadnou, potopená loď se vrací v přístavu s deckhandem a 20 coin.
 7. Výjimky: Passengers, Altars, Storms, Traits, Schematics, Wages.
 
 ## První hra a příprava
 
 - Hraj sám, krátká hra, bez rozšíření. První partie trvá déle (recenze).
 - Pravidla si přečti dvakrát a jedno kolo si zkus samostatně (komiks v záložce Učíme se hrát).
-- Video s výkladem jsem nenašel ❓.
+- Oficiální video s výkladem jsem nenašel. Hrubou představu o hře dá [záznam partie s hodnocením](https://www.youtube.com/watch?v=-OG77NWTO_g) (neoficiální, pravidla v něm berte s rezervou).
 - Časté chyby začátečníků: zapomenutý Strain, propadlé NP, málo clues pro University, zapomenuté Wages.
 
 ## Zdroje
@@ -53,10 +53,13 @@
 - [Hyperlinked Reference Manual, Lysator](https://www.lysator.liu.se/~leif/boardgames/the-everrain/setup.html) ([Discovery Track](https://www.lysator.liu.se/~leif/boardgames/the-everrain/discovery-track.html), [Act](https://www.lysator.liu.se/~leif/boardgames/the-everrain/act.html)), neoficiální
 - [RulesPal](https://rulespal.com/the-everrain/rulebook), neoficiální
 - [Rozpracovaná pravidla v příspěvku Kickstarteru](https://www.kickstarter.com/projects/grimlordgames/the-everrain/posts/2332630) (nepřečteno, stránka vrací 403)
+- [Téměř konečný návrh pravidel od vydavatele, Kickstarter update č. 70](https://www.kickstarter.com/projects/grimlordgames/the-everrain/posts/2956666), oficiální, ale ne konečná verze
+- [Odpovědi vydavatele a autora (FAQ a errata) na Lysatoru](https://www.lysator.liu.se/~leif/boardgames/the-everrain/faq.html)
 - [Gamefound](https://gamefound.com/en/projects/grimlord-games/everrain), [Kickstarter, článek Brückenkopf](https://www.brueckenkopf-online.com/2018/the-everrain-kickstarter-laeuft-2/)
 - Recenze: [Zatu](https://zatu.com/blogs/reviews/the-everrain-review), [Tabletop Gaming](https://tabletopgaming.co.uk/reviews/the-everain-review)
 - Obchody: [Board Game Bliss](https://www.boardgamebliss.com/products/the-everrain), [GameNerdz](https://www.gamenerdz.com/the-everrain), [Twilight Flood](https://shop.app/products/8835227910445/the-everrain-twilight-flood-expansion), [Undertow of Madness](https://totalcards.net/products/the-everrain-undertow-of-madness-expansion)
-- BoardGameGeek jsem nečetl ❓.
+- Rozšíření: [The Under God](https://www.boardgamebliss.com/products/the-everrain-the-under-god), [Abyssal Tides](https://www.boardgamebliss.com/products/the-everrain-abyssal-tides), [Torrent of Rebellion](https://www.boardgamebliss.com/products/the-everrain-torrent-of-rebellion), [Old One](https://totalcards.net/collections/miniatures/products/the-everrain-old-one-expansion), [Seafarer na BGG](https://boardgamegeek.com/boardgame/311718/the-everrain-seafarer) (obsah čten z výsledků vyhledávání)
+- Fórum BoardGameGeek jsem nečetl.
 
 
 ---
@@ -69,7 +72,7 @@
 
 ## Než začneš
 
-Nauč se hru sólo, s jednou lodí a na krátkou hru. Pravidla sólo hry se podle zdrojů od hry ve více lidech neliší, jen Agenda postupuje pomaleji ❓. Poprvé anglicky (česky), dál jen anglicky: Orders (příkazy), Crew (posádka), Fresh a Issued orders (čerstvé a vydané), Navigation points, zkratka NP (body plavby), Nodes (uzly lodi), Discovery Track (stopa objevování), Elder One (prastará bytost), Agenda (plán nepřítele), Strain (vyčerpání), Sea Event (námořní událost), Clue (stopa).
+Nauč se hru sólo, s jednou lodí a na krátkou hru. Zvláštní pravidla pro sólo hru nejsou, podle počtu hráčů se mění jen některá čísla (třeba Agenda postupuje pomaleji). Poprvé anglicky (česky), dál jen anglicky: Orders (příkazy), Crew (posádka), Fresh a Issued orders (čerstvé a vydané), Navigation points, zkratka NP (body plavby), Nodes (uzly lodi), Discovery Track (stopa objevování), Elder One (prastará bytost), Agenda (plán nepřítele), Strain (vyčerpání), Sea Event (námořní událost), Clue (stopa).
 
 - Rozlož game board a port board se žetony, gemy a kostkami. Player discovery token a enemy discovery token polož na první pole hnědé Discovery Track. Elder One discovery token polož na pole 8 (Short, krátká hra).
 - Enemy agenda token polož na první pole červené Agenda track. Náhodný Elder One board polož lícem dolů do jeho slotu a nedívej se na něj.
@@ -184,7 +187,7 @@ Nejčastěji se zapomíná:
 
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
-**Vydání:** anglické, Grimlord Games (2022, autor Adam Smith). ❓ Oficiální PDF pravidel jsem nenašel, výklad je psaný z neoficiálních zdrojů (shrnutí Esoteric Order of Gamers v1.3, referenční příručka na Lysatoru, RulesPal, recenze). Co jde jen z nich, je označené ❓. Seznam zdrojů je v Příprava → Zdroje.
+**Vydání:** anglické, Grimlord Games (2022, autor Adam Smith). ❓ Konečné oficiální PDF pravidel jsem nenašel. Výklad je psaný hlavně z neoficiálních zdrojů a částečně ověřený podle téměř konečného návrhu pravidel od vydavatele (shrnutí Esoteric Order of Gamers v1.3, referenční příručka na Lysatoru, RulesPal, recenze). Co jde jen z nich, je označené ❓. Seznam zdrojů je v Příprava → Zdroje.
 
 ## Styl výkladu
 
@@ -216,7 +219,7 @@ Nejčastěji se zapomíná:
 
 ## Režimy a délka hry
 
-Hra má jediný režim: **plně kooperativní** pro 1 až 4 hráče. Pravidla pro sólo nemají zvláštní úpravy, počet hráčů jen mění rychlost Agendy a hodnoty označené symbolem počtu hráčů. Žádný soutěžní ani kampaňový režim v základní hře jsem nenašel ❓ (rozšíření mohou přidat další, viz níže).
+Hra má jediný režim: **plně kooperativní** pro 1 až 4 hráče. Pravidla pro sólo nemají zvláštní úpravy, počet hráčů jen mění rychlost Agendy a hodnoty označené symbolem počtu hráčů. Návrh pravidel vydavatele popisuje jen plně kooperativní hru, soutěžní ani kampaňový režim v něm není (rozšíření mohou přidat další, viz níže).
 
 - **Délka partie:** Short (Elder One discovery token na poli 8), Medium (12), Long (16). RulesPal doporučuje první hru Short.
 - **Volitelná pokročilá pravidla:** Boarding Ships (nalodění, boj zblízka s nepřátelskou lodí) a Exhaustive Expeditions (vyčerpávající výpravy na ostrov). Zpomalují hru, hodí se spíš pro sólo nebo menší počet hráčů.
@@ -226,18 +229,23 @@ Hra má jediný režim: **plně kooperativní** pro 1 až 4 hráče. Pravidla pr
 
 ❓ Co přesně leží ve tvé krabici, jsem z dostupných zdrojů neověřil. Neznám ani, zda máš retail, nebo Kickstarter vydání.
 
-- **Základní hra (retail):** podle obchodního popisu asi 8 lodí, 12 deckhandů a 6 shellbacků, 15 nepřátelských miniatur, 20 mapových dlaždic, 334 karet, 16 kostek, 180 gemů a 283 žetonů ❓ \[ověřit vybalením\].
+- **Základní hra (retail):** podle obchodního popisu asi 8 lodí, 12 deckhandů a 6 shellbacků, 15 nepřátelských miniatur, 20 mapových dlaždic, 334 karet, 16 kostek, 180 gemů a 283 žetonů; návrh pravidel z roku 2020 uvádí místo toho 347 karet a 240 žetonů, lodě (4 hráčské a 4 nepřátelské), deckhandy, nepřátele, dlaždice, kostky a gemy stejně ❓ \[ověřit vybalením\].
 - **Kickstarter edice:** má podle prodejních inzerátů víc obsahu než retail: exkluzivní komponenty, stretch goals, rozšíření Undertow of Madness a Twilight Flood a neoprenové podložky ❓.
 - **Undertow of Madness:** přidá dva nové druhy speciální posádky (obchodníky a učence) a dva nové nepřátele, 25 karet. Zapoj, až ti základní posádka přestane stačit.
 - **Twilight Flood:** přidá speciální posádku Master Gunners, nepřátele Cultist Summoners a Abhorrents a nové Sea Event, Expedition a Denizen karty.
-- **Další rozšíření dostupná zvlášť:** Old One podle popisu obchodu přidá nového bosse s vlastními cíli (velkou figurku a 12 karet) ❓. Seafarer byl exkluzivní pro Kickstarter ❓. Abyssal Tides a Torrent of Rebellion obchody uvádějí v kolekci se základní hrou, obsah jsem z otevřených stránek neověřil ❓. Rozšíření „The Under God“ jsem v žádném zdroji nenašel ❓ \[ověřit, zda existuje\].
+- **Další rozšíření dostupná zvlášť** (obsah podle popisů obchodů a databází her):
+  - Old One: nový boss, figurka asi 14 cm a 12 karet.
+  - The Under God (2022): volitelný finální boss místo Avatara s vlastními Elder One boards.
+  - Abyssal Tides: speciální posádka Mercenaries a Quartermasters, nepřátelé Herald of Agony a Writhing Myriad, nové karty.
+  - Torrent of Rebellion: speciální posádka Boatswains a Occultists, nepřátelé Marauders (některé lze i najmout) a nové karty.
+  - Seafarer: exkluzivní pro Kickstarter, speciální posádka Cooks a nové Sea Event a Denizen karty.
 - **Jak je zapojit:** zamíchej karty rozšíření do příslušných balíčků. Shellbacků by nemělo být víc než deckhandů. První partii hraj bez rozšíření.
 
 ## V čem je zážitek jiný než u ISS Vanguard a Tainted Grail
 
 🔧 Srovnání vychází z výkladů ISS Vanguard a Tainted Grail v této knihovně.
 
-- **Tvar hry:** ISS Vanguard a Tainted Grail jsou kampaně, které se hrají na mnoho sezení a postava či svět se mezi nimi mění. Everrain je podle dostupných pravidel jedna uzavřená partie na delší večer, bez pokračování ❓.
+- **Tvar hry:** ISS Vanguard a Tainted Grail jsou kampaně, které se hrají na mnoho sezení a postava či svět se mezi nimi mění. Everrain je jedna uzavřená partie na delší večer: návrh pravidel vydavatele popisuje hru od přípravy po výhru nebo prohru a žádnou kampaň.
 - **Příběh:** u Tainted Grail čteš rozvětvený příběh a rozhoduješ. V Everrain jsou příběhové karty součástí plavby, příběh se skládá z náhodných karet a hlavní cíl je mechanický (závod značek).
 - **Rozhodování:** v Everrain stavíš engine: jak rozmístíš posádku a vylepšení na lodi a jak využiješ omezené orders. V ISS Vanguard rozhoduješ hlavně o tom, kolik kostek vložíš do Dice Check, a mezi planetami vede kampaň Ship Book. V Tainted Grail hlídáš výdrž a menhiry. Ani jedna z nich nemá body, stejně jako Everrain.
 - **Vztah k protivníkovi:** všechny tři hry jsou kooperativní. V Everrain je ale protivník závod: nepřítel jede po Discovery Track sám a vy ho ovládáte podle priorit a kostek. V ISS Vanguard hrozí hlavně selhání průzkumu a zranění posádky, v Tainted Grail zhasínající menhiry a smrt postav.

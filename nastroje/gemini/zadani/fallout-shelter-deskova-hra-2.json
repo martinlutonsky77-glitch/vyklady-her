@@ -9,23 +9,23 @@
     "usporadani": "nahoře tři očíslované rámečky v řadě, uprostřed tři menší rámečky, dole široký rámeček Konec hry",
     "ramecky": [
       {
-        "nadpis": "1 Výskyt hrozeb",
+        "nadpis": "1 Odhalení hrozeb",
         "text": "Kostky určí, kde se objeví hrozba. V 1. kole se vynechá.",
         "videt": "šváb a dvě kostky"
       },
       {
-        "nadpis": "2 Umísťování",
-        "text": "Střídáte se po jednom obyvateli, dokud všichni nepasují.",
+        "nadpis": "2 Rozmístění",
+        "text": "Střídáte se po jednom obyvateli, dokud všichni nevynechají.",
         "videt": "figurka"
       },
       {
-        "nadpis": "3 Návrat",
-        "text": "Obyvatelé se vrátí a dokončí se trénink.",
+        "nadpis": "3 Odvolání",
+        "text": "Obyvatelé se vrátí a dokončí se výcvik.",
         "videt": "výtah"
       },
       {
         "nadpis": "Zdroje",
-        "text": "Energií, jídlem a vodou platíš cenu polí a místností.",
+        "text": "Energií, jídlem a vodou platíš náklady polí a místností.",
         "videt": "tři kostky"
       },
       {
