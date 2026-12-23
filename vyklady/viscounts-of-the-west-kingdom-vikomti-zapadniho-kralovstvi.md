@@ -15,7 +15,7 @@
 - **Pravidla:** výklad je psaný podle oficiálního českého PDF pravidel od TLAMA games, které jsem přečetl celé (odkaz v oddílu Zdroje). Přepis anglických pravidel na RulesPal jsem použil jen pro anglické názvy ve slovníčku.
 - **Rozšíření:** viz oddíl Rozšíření v záložce Výklad.
 - **NotebookLM:** o sešitu k této hře nevím a nemám k němu přístup. Co do něj nahrát, je v oddílu První hra a příprava.
-- ❓ **\[ověřit podle české krabice\]** Česká pravidla (s. 2) i přepis anglických pravidel uvádějí 50 mincí, 40 je jen v obchodním popisu TLAMA games. Na hru to nemá vliv: zásoba mincí je neomezená a při nedostatku se použijí karty násobení (s. 5). Počet ověř v krabici, jen když kontroluješ její úplnost.
+- Česká (s. 2) i anglická pravidla uvádějí 50 mincí, 40 je jen v obchodním popisu TLAMA games. Na hru to nemá vliv: zásoba mincí je neomezená a při nedostatku se použijí karty násobení (s. 5). Počet ověř v krabici, jen když kontroluješ její úplnost.
 
 ## Rozbor a styl
 
@@ -73,6 +73,7 @@ Podle českých pravidel a podle toho, kde se pravidla opakují nebo zdůrazňuj
 - [Sběratelská krabice, TLAMA games](https://www.tlamagames.com/en/board-games/vikomti-zapadniho-kralovstvi--sberatelska-krabice/)
 - [Sběratelská krabice, Hras.cz](https://www.hras.cz/en/strategicke-hry/sberatelska-krabice--vikomti-zapadniho-kralovstvi/)
 - [Renegade Game Studios: dvě rozšíření a Collector's Box](https://retailers.renegadegamestudios.com/blog/viscounts-of-the-west-kingdom-two-expansions-and-a-collectors-box/)
+- [Oficiální anglická pravidla (PDF, Garphill Games)](https://cdn.shopify.com/s/files/1/1633/7907/files/viscounts-of-the-west-kingdom-rulebook.pdf?v=1609627580)
 - [Přepis anglických pravidel (RulesPal, neoficiální)](https://rulespal.com/viscounts-of-the-west-kingdom/rulebook)
 - [Recenze Meeple Mountain](https://www.meeplemountain.com/reviews/viscounts-of-the-west-kingdom/)
 - BoardGameGeek: nepodařilo se otevřít (HTTP 403), nepoužito.
@@ -176,29 +177,29 @@ Jedna strana A5 pro každého hráče: tah, platba za akce, body a konec hry.
 
 ## Slovníček
 
-Pojmy jsou z českých pravidel TLAMA games. Anglické názvy jsou jen pro orientaci při čtení zahraničních zdrojů. Beru je z obchodního popisu TLAMA games (✓) a z přepisu anglických pravidel na RulesPal (○, neoficiální). ❓ = ověřit podle anglických pravidel.
+Pojmy jsou z českých pravidel TLAMA games. Anglické názvy jsou jen pro orientaci při čtení zahraničních zdrojů. Beru je z oficiálních anglických pravidel (Garphill Games, odkaz ve Zdrojích) a z obchodního popisu TLAMA games (✓).
 
 | Česky | Anglicky | Poznámka |
 | --- | --- | --- |
 | vikomt | Viscount | ✓ |
 | měšťan | Townsfolk | ✓ (karty) |
-| poddaný | ❓ | v obchodním popisu zní Townsfolk, v pravidlech jde o figurky v hradu |
-| hrad, úroveň hradu | Castle, tier | ○ |
-| nádvoří | ❓ |  |
-| hradní pán | Castle Leader | ○ ❓ |
-| karta církevního bonusu | Cleric Bonus card | ○ |
-| karta chudoby / blahobytu | Poverty / Prosperity card | ○ |
-| Rozpolcené království | Divided Kingdom | ○ |
-| zkaženost / počestnost | Corruption / Honor | ✓ (žetony) |
-| střet | Collision | ○ |
-| dluh / smlouva | Debt / Deed | ○ |
+| poddaný | Worker | ✓ (figurky v hradu; Townsfolk jsou karty měšťanů) |
+| hrad, úroveň hradu | Castle, tier | ✓ |
+| nádvoří | Castle section | ✓ (anglická pravidla mu říkají jen „section“) |
+| hradní pán | Castle Leader | ✓ |
+| karta církevního bonusu | Cleric Bonus card | ✓ |
+| karta chudoby / blahobytu | Poverty / Prosperity card | ✓ |
+| Rozpolcené království | Divided Kingdom | ✓ |
+| zkaženost / počestnost | Corruption / Virtue | ✓ (žetony) |
+| střet | Collision | ✓ |
+| dluh / smlouva | Debt / Deed | ✓ |
 | rukopis | Manuscript | ✓ |
-| obchodní stanice / cechovní dům / dílna | Trading Post / Guild House / Workshop | ✓ |
-| obchodní / stavební / šlechtický / církevní / zločinecký symbol | Merchant / Builder / Noble / Cleric / Criminal | ○ |
-| kalamář, zlato, kámen | Inkwell, Gold, Stone | ✓ |
-| Obchod, Stavba budovy, Opis rukopisu | Trade, Construct a Building, Transcribe a Manuscript | ○ |
-| Umístění poddaných | ❓ | RulesPal uvádí Place Workers |
-| Správa karet, Pohyb, Hlavní akce, Najímání, Vyhodnocení střetu, Dobrání karet | Card Management, Movement, Primary Action, Recruit, Resolve Collision, Draw Cards | ○ |
+| obchodní stanice / cechovní dům / dílna | Trading Post / Guild Hall / Workshop | ✓ |
+| obchodní / stavební / šlechtický / církevní / zločinecký symbol | Merchant / Builder / Noble / Cleric / Criminal | ✓ |
+| kalamář, zlato, kámen | Ink Well, Gold, Stone | ✓ |
+| Obchod, Stavba budovy, Opis rukopisu | Trade, Construct a Building, Transcribe a Manuscript | ✓ |
+| Umístění poddaných | Place Workers | ✓ |
+| Správa karet, Pohyb, Hlavní akce, Najímání, Vyhodnocení střetu, Dobrání karet | Card Management, Movement, Primary Action, Recruit, Resolve Collision, Draw Cards | ✓ |
 | Královský klíčník / Brány bohatství / Sběratelská krabice | Keeper of Keys / Gates of Gold / Collector's Box | ✓ |
 | královský rozkaz / cizinec | King's Order / Outsider | ✓ |
 | veřejná budova / truhla | Public Building / Chest | ✓ |

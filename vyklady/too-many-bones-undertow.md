@@ -101,7 +101,7 @@ Den 1 = zvláštní Encounter 001. Čísla Encounterů v této záložce platí 
 - **Too Many Bones** (Chip Theory Games, 2017) a samostatná **Too Many Bones: Undertow** (2018). Anglicky, česky nevyšlo.
 - 1–4 hráči, 1–4 hodiny podle Tyranta (tyrana). Kooperativní „kostkové RPG“ (dice builder).
 - Rozšíření ve sbírce: 40 Days in Daelore (40 dní v Daeloru), Age of Tyranny (Věk tyranie), Splice & Dice, další Gearloci (gearlokové); vedle toho Unbreakable (samostatná hra) a Trove Chest (úložný box).
-- ❓ Konkrétní doplňkové Gearlocy a obsah Age of Tyranny dopiš podle krabic **\[ověřit\]**.
+- ❓ Konkrétní doplňkové Gearlocy dopiš podle krabic **\[ověřit\]**.
 - Pravidla: oficiální stránky Chip Theory Games a přepis na RulesPal (základ i Undertow).
 
 ## Rozbor a styl
@@ -144,6 +144,8 @@ Den 1 = zvláštní Encounter 001. Čísla Encounterů v této záložce platí 
 
 - [Too Many Bones – pravidla (RulesPal)](https://rulespal.com/too-many-bones/rulebook)
 - [Too Many Bones: Undertow – pravidla (RulesPal)](https://rulespal.com/too-many-bones-undertow/rulebook)
+- [Chip Theory Games – pravidla ke stažení](https://chiptheorygames.com/support/tmb-support/) (základ, Undertow, Unbreakable, Splice & Dice, přehledový list Age of Tyranny)
+- [Chip Theory Games – průvodce nákupem](https://chiptheorygames.com/blogs/buyers-guides/too-many-bones-buyers-guide)
 - [Chip Theory Games – Too Many Bones](https://chiptheorygames.com/products/too-many-bones)
 - [Splice & Dice – popis (Miniature Market)](https://www.miniaturemarket.com/too-many-bones-splice-dice-expansion-chptmb-add-022.html)
 - [40 Days in Daelore – popis (Miniature Market)](https://www.miniaturemarket.com/too-many-bones-40-days-daelore-expansion-chptmb-add-012.html)
@@ -260,7 +262,11 @@ Každý den jeden Encounter; s dostatkem Progress Points přijde místo něj Tyr
 
 **Age of Tyranny (Věk tyranie)**
 
-- ❓ Přidává nové Tyranty a jejich Encounters. Přesný obsah a případná pravidla navíc ověř v krabici **\[ověřit\]**.
+- Nepřidává nové Tyranty, ale **režim kampaně**: spojuje několik her za sebou s cílem porazit všech 7 Tyrantů.
+- Obsah: 25 karet Boon/Scar (výhody a jizvy), 21 karet Encounter pro dny 1–3, 10 karet kampaně, 7 karet epilogu, 20 žetonů a 3 kostky Scar, Snapshot Mat (podložka na uložení postupu) a krabičky.
+- Každá hra je jedno dobrodružství. Karta kampaně určí jeho zvláštní efekt, Scars, Tyranta, počet potřebných Progress Points a dní a co si smíte přenést dál (natrénované kostky a Loot).
+- Když Tyranta nestihnete porazit v limitu dní, kampaň končí prohrou. Po každém KO celé skupiny si líznete Boon.
+- Karty Encounter pro dny 1–3 jdou použít i mimo kampaň.
 
 **Splice & Dice**
 
@@ -277,7 +283,7 @@ Každý den jeden Encounter; s dostatkem Progress Points přijde místo něj Tyr
 
 **Unbreakable a Trove Chest**
 
-- **Unbreakable** je samostatná hra ze stejného světa (výprava z vězení); kombinuje se se základem i Undertow. ❓ Rozsah kombinace ověř v jejích pravidlech **\[ověřit\]**.
+- **Unbreakable** je samostatná hra ze stejného světa (výprava z vězení); kombinuje se se základem i Undertow. Její pravidla výslovně dovolují zařadit do kampaně Tyranta z Undertow nebo ze základu a vydavatel uvádí, že obsah jde míchat napříč řadou. ❓ Zda jdou bez omezení míchat i Baddies a Encounters, ověř **\[ověřit\]**.
 - **Trove Chest** je úložný box, pravidla nemění.
 
 ## Undertow
@@ -290,7 +296,7 @@ Samostatná hra (nepotřebuje základ) se stejnými pravidly a novým obsahem; d
 - **Kampaň:** 3 Tyranti za sebou v 18 dnech – Barnacle (5 Progress Points), náhodně Goblin Queen / Vol'Kesh / Kollossum (3), nakonec Nobulous (4). 7 kampaňových karet, 5 karet epilogu.
 - **Dangerous Darts (nebezpečné šipky):** kostkový duel u některých Encounters.
 - **Abominace:** hratelný hybrid hrdiny a Tyranta, odemkne ho jeden zvláštní Encounter.
-- 2 noví Gearloci a 1 společník. ❓ Jména ověř v krabici **\[ověřit\]**.
+- 2 noví Gearloci, Duster a Stanza, a 1 společník, vlk Nightshade.
 
 ## Sólo hra
 

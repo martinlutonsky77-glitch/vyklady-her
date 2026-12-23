@@ -12,7 +12,7 @@
 Nauč se hru jako **Head-to-Head** (souboj dvou hráčů) bez Character (postava) a zahraj si za oba hráče. Podle pravidel se Character v Head-to-Head nevyžaduje. Solo Episode (epizoda pro jednoho hráče) přibírá až potom, protože karty Room (místnost) mají vlastní podmínky.
 
 - Pravidla (Triplock Rulebook) mají 16 stran. Samotná pravidla hry jsou na stranách 4 až 13, Solo na str. 15 a 3-Player na str. 16.
-- Na stůl patří: Master Lock (podložka se zámkem) s Visible Lock Area (viditelná část zámku) a Hidden Lock Area (skrytá část zámku), 4 Mechanism (žluté žetony), 8 Failsafe (černé žetony), 2 Action dice (akční kostky), 2 Skill bead (korálek dovednosti), Points card (karta bodů) pro každého hráče a karty Diagram (karta úkolu). ❓ \[ověřit v krabici, z jakých karet se první hra skládá. Seznam obsahu je z RulesPal, ne z PDF.\]
+- Na stůl patří: Master Lock (podložka se zámkem) s Visible Lock Area (viditelná část zámku) a Hidden Lock Area (skrytá část zámku), 4 Mechanism (žluté žetony), 8 Failsafe (černé žetony), 2 Action dice (akční kostky), 2 Skill bead (korálek dovednosti), Points card (karta bodů) pro každého hráče a karty Diagram (karta úkolu). Balíček Diagram má 30 karet (24 Standard, 3 Trap, 3 Countermeasure) a každý hráč na začátku dostane 1. Obrázek obsahu krabice (pravidla, str. 3) ukazuje dál 6 karet Character, 6 karet s jejich příběhem, 3 Reference cards (přehledové karty), 2 Tracking Cards a 5 karet Solo The Station.
 - 💡 Pro první pokus vyřaď z balíčku karty Trap (past) a Countermeasure (protiopatření). Já to doporučuji jako zjednodušení, pravidla to nevyžadují. Smíš si před hrou pročíst jejich text a přidat je až později.
 - Své karty Diagram lícem dolů smíš kdykoli prohlížet, takže při hře za oba hráče drž karty druhé strany záměrně stranou a nekukej.
 - Vytiskni nebo otevři si záložku Pro hráče s Pomocnou kartou a Slovníčkem.
@@ -132,7 +132,7 @@ Seznam vychází z pravidel, ne z diskusí BGG (nedostupné).
 
 # Pro hráče
 
-**Hráči:** 1–2 ❓
+**Hráči:** 1–2 (tři jen se dvěma krabicemi, varianta 3-Player)
 
 ## Pomocná karta
 
@@ -240,7 +240,7 @@ Oct 31, 2026 · @Promens
 | **Expose** (odkrýt) | Podíváš se na Mechanism v Hidden Lock Area a na jeho horní Failsafe, ten sloupek obrátíš a pak provedeš Rotate (posun řady): každý ze čtyř sloupků se posune o jedno místo doleva a nejlevější přejde na opačný konec. Musíš udělat všechny tři kroky. |
 | **Diagram** (akce s kartami) | Vyber jedno: Reveal (ukázat), Conceal (skrýt) nebo Alter (přetočit) libovolný Diagram, i soupeřův. |
 
-💡 Z popisu Rotate plyne, že sloupek z Hidden Lock Area se po Expose vždy dostane do Visible Lock Area. Když máš Hidden Lock Area po pravé ruce, skryje se tvůj nejlevější sloupek. Když ji máš po levé ruce, skryje se sloupek, který s ní sousedí. ❓ \[ověřit podle obrázku v pravidlech, na které straně leží Hidden Lock Area při hře dvou hráčů. Text uvádí jen, že u Solo je vpravo.\]
+💡 Z popisu Rotate plyne, že sloupek z Hidden Lock Area se po Expose vždy dostane do Visible Lock Area. Když máš Hidden Lock Area po pravé ruce, skryje se tvůj nejlevější sloupek. Když ji máš po levé ruce, skryje se sloupek, který s ní sousedí. Obrázek přípravy v pravidlech (str. 5) má Hidden Lock Area po pravé ruce prvního hráče, soupeř naproti ji má tedy po levé.
 
 ### Krok 4 · Diagram
 

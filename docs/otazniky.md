@@ -62,3 +62,13 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | skull-tales-full-sail | 13 → 7 | 23. 12. 2026 | Destiny Point zahodí 1 Wound (ne kostku), obrana s jednoruční střelnou zbraní 1 kostka |
 | spici-bohove-sleeping-gods | 12 → 11 | 23. 12. 2026 | anglické názvy míst; zbytek je v Příručce z krabice |
 | stars-of-akarios | 18 → 13 | 23. 12. 2026 | složení Modifier decku, obtížnosti 1.5, Drones a Battles |
+| three-sisters | 12 → 6 | 23. 12. 2026 | 15 předmětů kůlny (ne 12), pořadí událostí, účinky počasí, Rock Garden |
+| thunderstone-quest | 4 → 1 | 23. 12. 2026 | postup kola a sólo v Barricades |
+| too-many-bones-undertow | 8 → 6 | 23. 12. 2026 | Age of Tyranny je kampaň, nepřidává Tyranty |
+| triplock | 14 → 11 | 23. 12. 2026 | obsah krabice, strana skryté části zámku |
+| turing-machine | 18 → 1 | 23. 12. 2026 | nalezena česká pravidla, pojmy podle nich (verifikátor, děrný štítek), věk 12+ |
+| valor-villainy-minions-of-mordak-lludwik-s-labyrinth | 8 → 7 | 23. 12. 2026 | videa; zbytek je v Campaign Book |
+| vampire-the-masquerade-milan-uprising | 22 → 12 | 23. 12. 2026 | nalezena oficiální pravidla: postavy vždy čtyři i v sólu, Masquerade ve dne sama neklesá, Secret Bar |
+| village-attacks | 7 → 5 | 23. 12. 2026 | léčí se symbolem Magic |
+| viscounts-of-the-west-kingdom-vikomti-zapadniho-kralovstvi | 11 → 5 | 23. 12. 2026 | anglické pojmy podle oficiálních pravidel |
+| viticulture-essential-edition | 6 → 2 | 23. 12. 2026 | nalezena česká pravidla Albi (Vinohrad), pojmy podle nich, Automa, Rhine Valley se nemíchá |

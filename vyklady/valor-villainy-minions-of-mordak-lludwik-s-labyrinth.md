@@ -69,7 +69,7 @@ Tento tah ukazuje tři věci: z dlaždice s nepřáteli se bez Evade neodejde, H
 
 - **Vydání:** anglické (Skybound Games). Dvě samostatné základní hry: Valor & Villainy: Minions of Mordak (MoM) a Valor & Villainy: Lludwik's Labyrinth (LL). Rozšíření žádné; Antagonist's Arsenal je jen zmíněn.
 - **Pravidla:** výklad je psaný podle oficiálních PDF pravidel vydavatele, MoM verze 1.02 a LL verze 1.0, a podle oficiálního FAQ. Přepis na RulesPal jsem použil jen pro rychlý přehled na začátku.
-- **Co jsem nečetl:** Campaign Book z LL (mise, tutoriál, režim Quest) a výukové video. V textu je to označeno ❓.
+- **Co jsem nečetl:** Campaign Book z LL (mise, tutoriál, režim Quest) a výuková videa. V textu je to označeno ❓.
 - **NotebookLM:** o sešitu k této hře nevím, nic jsem nezkoumal. Navrhuji nahrát oba PDF s pravidly, FAQ a PDF s Easy Mode Minion Decks.
 
 ## Rozbor hry a zvolený styl výkladu
@@ -115,7 +115,7 @@ BoardGameGeek vrátil při prvním pokusu chybu 403, proto zde nejsou vlákna z 
 - Při první hře hrajte první kolo a pak čtěte Level Up Step. Pravidla to tak sama doporučují.
 - Koučujte: nescoutujte, když kolo brzy končí nebo je mapa plná Minions. Defeat není tragédie, ale dává padouchovi sílu. Spells hrdinové neukazují tajně jeden druhému (MoM), jinak je musí ukázat i Mordakovi.
 - Příprava vysvětlovače: přečíst pravidla MoM dvakrát po stranu 11, udělat 2 až 3 zkušební kola sám za obě strany, projít Quick-Rules Aid cards.
-- Video: pravidla odkazují na návod na valorandvillainy.com/rulebook. Obsah videa jsem neotevřel ❓.
+- Video: oficiální stránka valorandvillainy.com/rulebook má k oběma hrám výukové video od kanálu Getting Games: [LL – Tutorial](https://youtu.be/1nch-G_tPvc) a [MoM – Tutorial Playthrough](https://youtu.be/hI7nOw4I4Y4). Videa jsem neviděl.
 
 ## Zdroje
 

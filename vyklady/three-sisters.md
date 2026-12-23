@@ -10,7 +10,7 @@
 ## Vydání a zdroje
 
 - **Hra:** Three Sisters (2022), roll & write o zahrádkáření, 1–4 hráči, 30–60 min, 14+. Autory jsou **Matt Riddle a Ben Pinchback** (ilustrace Beth Sobel), vydává Motor City Gameworks a 25th Century Games.
-- ❓ **\[ověřit\]** Zadání uvádí autora Ryana Hendricksona. Všechny nalezené zdroje uvádějí Riddla a Pinchbacka; zkontroluj autora na krabici.
+- Zadání uvádělo autora Ryana Hendricksona, oficiální pravidla ale jako autory hry uvádějí jen Bena Pinchbacka a Matta Riddla.
 - ❓ **\[ověřit podle české krabice\]** České vydání ani česká pravidla se nepodařilo najít. České obchody (HRAS, Tlama Games) prodávají jen anglickou verzi „Three Sisters (EN)“. Všechny české pojmy v tomto výkladu jsou proto pracovní překlad. Máš-li českou krabici, přepiš pojmy podle ní (slovníček níže).
 - **Obsah:** herní deska s rondelem (z druhé strany sólo), 6 kostek, figurka farmářky Edith, ukazatel kola, ukazatel začínajícího hráče, 2 bloky listů (zahrada a kůlna).
 - **Novější vydání:** Three Sisters: Harvest Edition (2025, autory doplněn Adam Hill) je samostatné vydání s kampaní o 12 kapitolách. ❓ **\[ověřit\]**, kterou krabici máš.
@@ -39,12 +39,12 @@ Fórum pravidel na BoardGameGeek se nepodařilo načíst (přístup odepřen). B
 ## Jádro hry
 
 1. **O čem to je:** každý pěstuje zahrádku za domem a zaškrtává si ji na dvou listech.
-2. **Jak se vyhrává:** body ze sklizené kukuřice (3) a fazole (1), z dokončených trvalek (tulipán 1 za sklizené ovoce, hyacint 10, hortenzie 7, krokus 6, kosatec 12, narcis 4), z včelína, ovoce a předmětů kůlny. ❓ **\[ověřit\]**, zda trvalka body dá jen zaplněná celá.
+2. **Jak se vyhrává:** body ze sklizené kukuřice (3) a fazole (1), z dokončených (celých zaplněných) trvalek (tulipán 1 za sklizené ovoce, hyacint 10, hortenzie 7, krokus 6, kosatec 12, narcis 4), z včelína, ovoce a předmětů kůlny.
 3. **Kostra:** 8 kol; každé: hod na rondel, výběr po řadě, společná nejnižší kostka, událost; pak se posune začínající hráč doleva.
 4. **Můj tah:** vyberu kostku a udělám akci v zahradě (zasadit 2 rostliny, nebo zalít záhon) a akci políčka rondelu.
 5. **Dilema:** číslo a políčko jsou svázané; záhony chtejí časté zalévání, ale bonusové řetězy vedou mimo zahradu.
 6. **Konec:** po 8. kole (poslední událost je déšť) se sečtou body; shoda = víc bodů ze zahrady, pak sdílené vítězství.
-7. **Až přijde řada:** přesné odměny trvalek, ovoce, včelína a 12 předmětů kůlny; trvalé bonusy tulipánu a kosatce (vyšší nahrazuje nižší); přesné pořadí událostí na stupnici kol.
+7. **Až přijde řada:** přesné odměny trvalek, ovoce, včelína a 15 předmětů kůlny; trvalé bonusy tulipánu a kosatce (vyšší nahrazuje nižší); přesné pořadí událostí na stupnici kol.
 
 ## Slovníček (pracovní překlad)
 
@@ -83,6 +83,8 @@ Fórum pravidel na BoardGameGeek se nepodařilo načíst (přístup odepřen). B
 
 ## Zdroje
 
+- [Oficiální pravidla Three Sisters (kopie PDF)](https://desktopgames.com.ua/games/7534/ThreeSistersRules.pdf) – základní hra, sólo, Počasí, upřesnění
+- [Game Nerdz: Rock Garden Expansion](https://www.gamenerdz.com/three-sisters-rock-garden-expansion)
 - [RulesPal: Three Sisters rulebook](https://rulespal.com/three-sisters/rulebook) – shrnutí pravidel, sólo, Počasí
 - [BoardGameGeek: Three Sisters](https://boardgamegeek.com/boardgame/291845/three-sisters) – pravidla a fórum (stránka se nepodařila načíst)
 - [Meeple Mountain: recenze](https://www.meeplemountain.com/reviews/three-sisters/)
@@ -106,7 +108,7 @@ Hru se naučíš nejlépe v sólu proti Edith: má stejné kolo jako hra ve víc
 
 - Otoč desku na sólo stranu, ukazatel kola dej na 1 a Edith na políčko se zlatým špendlíkem.
 - Vezmi si list zahrady, list kůlny, tužku a 4 kostky. Na začátku máš 1 kompost.
-- 🔧 Než hodíš, projdi oba listy a najdi: 6 záhonů, řadu trvalek pod nimi, dýně na okraji, stupnici zboží s hvězdičkami, kompost, včelín, ovoce a 12 předmětů kůlny.
+- 🔧 Než hodíš, projdi oba listy a najdi: 6 záhonů, řadu trvalek pod nimi, dýně na okraji, stupnici zboží s hvězdičkami, kompost, včelín, ovoce a 15 předmětů kůlny.
 - 🔧 Hlavní myšlenka: každá kostka dá dvě akce. Jednu určí číslo (záhon), druhou políčko rondelu, kde kostka ležela.
 
 ## Komiks
@@ -134,7 +136,7 @@ Komiks je příklad: čísla kostek i políčko pod trojkou jsou vymyšlená pro
 - Zkus sklidit dvě sousední dýně. Dostaneš akci trvalky, která je nakreslená mezi nimi.
 - Vyzkoušej včelín: nejdřív musíš zaplnit hlavní úl, teprve pak se otevře vosk, med a oddělek.
 
-⏸️ Pauza: přečti si na listu kůlny, co dělá každý z 12 předmětů, a vyber si 2–3, které se hodí k tvé zahradě.
+⏸️ Pauza: přečti si na listu kůlny, co dělá každý z 15 předmětů, a vyber si 2–3, které se hodí k tvé zahradě.
 
 ## Co dál
 
@@ -214,7 +216,7 @@ Políčka rondelu:
 
 **Zboží:** když na stupnici zboží zaškrtneš **hvězdičku**, hned máš **bonusovou akci**: trvalka, včelín, ovoce, nebo kůlna. 🔴 Bonusová akce nikdy nesmí do zahrady.
 
-**Událost kola** (je na stupnici kol, všichni naráz): **Kůlna** (akce kůlny), **Déšť** (zalij každý záhon 1–6), nebo **Farmářský trh**. V posledním kole prší. ❓ **\[ověřit\]** pořadí událostí v ostatních kolech na desce.
+**Událost kola** (je na stupnici kol, všichni naráz): **Kůlna** (akce kůlny), **Déšť** (zalij každý záhon 1–6), nebo **Farmářský trh**. Pořadí na desce: 1. Kůlna, 2. Déšť, 3. Farmářský trh, 4. Déšť, 5. Farmářský trh, 6. Kůlna, 7. Farmářský trh, 8. Déšť.
 
 Po události se ukazatel začínajícího hráče posune doleva a ukazatel kola o 1.
 
@@ -253,9 +255,9 @@ Po 8. kole sečtěte body: sklizená kukuřice a fazole, dokončené trvalky, v�
 
 | Rozšíření | Co přidá | Kdy zapojit |
 | --- | --- | --- |
-| **Počasí** (Weather Expansion) | 6 druhů počasí (mlha, bouřka, chladno, zataženo, horko, vítr). Počasí kola určuje nejvyšší zbylá kostka a mění pravidla kola. V sólu určuje počasí poslední vybraná kostka. ❓ **\[ověřit\]** účinky jednotlivých druhů. | Až po 2–3 hrách, když základní řetězy umíte naspaměť. |
-| **Skalní zahrada** (Rock Garden Expansion, 2022) | Obsah se nepodařilo dohledat. ❓ **\[ověřit\]** | Až po základní hře. |
-| **Karty nářadí** (Shiny New Tractor, Pumpkin Carving Kit, Seed Spreader) | Nový traktor: 18 bodů na konci. Sada na vyřezávání dýní: 1 bod za každou dýni v nejdelší řadě sklizených dýní. Rozsévač: při sázení až 3 rostliny místo 2, na konci 2 body. ❓ **\[ověřit\]** jak se karty získávají. | Až budete chtít víc variability. |
+| **Počasí** (Weather Expansion) | 6 druhů počasí (mlha, bouřka, chladno, zataženo, horko, vítr). Počasí kola určuje nejvyšší zbylá kostka a mění pravidla dalšího kola. V sólu určuje počasí poslední vybraná kostka. Účinky: 1 mlha – nic; 2 bouřka – nesmí se zalévat (déšť jako událost platí dál); 3 chladno – žádné akce včelína; 4 zataženo – na začátku kola akce trvalky zdarma; 5 horko – při sklizni ovoce 1 zboží navíc; 6 vítr – jednu z plodin zasadíš do záhonu vedle určeného. | Až po 2–3 hrách, když základní řetězy umíte naspaměť. |
+| **Skalní zahrada** (Rock Garden Expansion, 2022) | Přídavný blok listů (50 oboustranných, potřebuje základní hru). Když si vezmeš kostku, škrtneš na něm políčko s jejím číslem; za dokončený řádek nebo sloupec získáš sousední bonus na hlavních listech. | Až po základní hře. |
+| **Tři předměty kůlny navíc** (Shiny New Tractor, Pumpkin Carving Kit, Seed Spreader) | Nový traktor: 18 bodů na konci. Sada na vyřezávání dýní: 1 bod za každou dýni v nejdelší řadě sklizených dýní. Rozsévač: při sázení až 3 rostliny místo 2, na konci 2 body. Nezískávají se zvlášť: jsou vytištěné v poslední řadě listu kůlny a zaplňují se jako ostatní předměty. | Hrají se od první hry. |
 | **Harvest Edition** (2025) | Samostatné nové vydání hry s kampaní o 12 kapitolách. Není to rozšíření k základní krabici. | Jen pokud máš Harvest Edition. |
 
 ## Tah v jednom obrázku

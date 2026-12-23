@@ -11,7 +11,7 @@
 
 - **Vydání:** anglické, základní hra Village Attacks, vydavatel Grimlord Games (copyright 2017), autor Adam J. Smith. 1–5 hráčů, 14+, kooperativní. Rozšíření nemáš.
 - **Pravidla:** našel jsem oficiální anglický rulebook vydavatele (PDF o 37 číslovaných stranách, hostovaný na Tabletopii, odkaz ve Zdrojích) a přečetl jsem ho celý. Výklad je psaný podle něj. Rulebook je společný i s rozšířením Horrors of the Sands, které výklad vynechává.
-- ❓ **\[ověřit\]** Při převodu PDF na text se ztratily ikony kostek, takže některé symboly ve větách (například co přesně smíš utratit na léčení) se z textu nedaly přečíst. Zkontroluj je v krabici.
+- Při převodu PDF na text se ztrácejí ikony kostek. Věty o léčení jsem proto zkontroloval na obrázku stránek rulebooku: symbol je **Magic**.
 - **Kde jsem hledal oficiální PDF:** web Tlama Games (odkaz na pravidla tam není), vyhledávání „Village Attacks board game rules pdf“ (nalezeno Tabletopia a RulesPal). BoardGameGeek vrátil 403, takže diskuse k pravidlům jsem neověřil. Oficiální FAQ ani errata jsem nenašel.
 - **NotebookLM:** nevím, jestli máš sešit. ❓ **\[ověřit\]** Pokud ne, nahraj do nového sešitu rulebook ze Zdrojů a tenhle výklad ke kontrole.
 
@@ -283,7 +283,7 @@ Jak se vyhrává a prohrává:
 - **Reserve:** sem můžeš kostku schovat na později. Za každou kostku v Reserve hodíš příště o jednu méně.
 - **Abilities:** zaplatíš cenu u schopnosti. Každá jde použít jen 1× za kolo.
 - **Traps:** koupit v tvém tahu (viz Blok 7).
-- **Léčení:** jen v Castle Heart. 1 symbol odstraní 1 zranění nebo 1 stav z desky. Léčíš jen sebe. Podle legendy kostek slouží k léčení strana Magic („used for spells and healing“). ❓ **\[ověřit\]** Ikona ve větě o Castle Heart se při převodu PDF ztratila. Zkontroluj v krabici, že je to opravdu jen Magic.
+- **Léčení:** jen v Castle Heart. 1 symbol odstraní 1 zranění nebo 1 stav z desky. Léčíš jen sebe. Utrácíš symboly **Magic** (v rulebooku „used for spells and healing“).
 
 🔴 **Často se hraje špatně:** **Hindered.** Když opouštíš zónu s vesničany, tvé zbývající Health musí být vyšší než počet vesničanů v zóně (druh nehraje roli). Jinak zůstáváš. Schopnost „Unhindered“ omezení ruší.
 

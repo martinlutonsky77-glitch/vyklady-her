@@ -1,7 +1,7 @@
 {
   "hra": "Viticulture Essential Edition",
   "styl": "slunná toskánská vinice, teplá malovaná ilustrace, zelené vinohrady, terakotové střechy, vínově červená a zlatá",
-  "rekvizity": "kohout, kloboukatá figurka dělníka, keř révy, hrozen, láhev vína, svitek objednávky",
+  "rekvizity": "kohout, kloboukatá figurka pracovníka, keř révy, hrozen, láhev vína, svitek objednávky",
   "povolene": "čísla uvedená v textech",
   "alt": "Schéma Viticulture – čtyři období a konec roku, cesta hroznu k objednávce a konec hry",
   "schema": {
@@ -15,7 +15,7 @@
       },
       {
         "nadpis": "2 Léto",
-        "text": "Dělníci na žlutá pole: réva, sázení, stavby, prodej.",
+        "text": "Pracovníci na žlutá pole: réva, sázení, zařízení, prodej.",
         "videt": "slunce"
       },
       {
@@ -25,12 +25,12 @@
       },
       {
         "nadpis": "4 Zima",
-        "text": "Dělníci na modrá pole: sklizeň, víno, objednávka.",
+        "text": "Pracovníci na modrá pole: sklizeň, víno, objednávka.",
         "videt": "sněhová vločka"
       },
       {
         "nadpis": "Konec roku",
-        "text": "Hrozny a víno +1, dělníci zpět, renta, ruka nejvýš 7 karet.",
+        "text": "Hrozny a víno +1, pracovníci zpět, stálý příjem, ruka nejvýš 7 karet.",
         "videt": "kalendářní list bez textu"
       },
       {
@@ -40,8 +40,8 @@
       },
       {
         "nadpis": "Sklidit",
-        "text": "V zimě sklidíš pole a hrozny jdou na lis.",
-        "videt": "hrozen v lisu"
+        "text": "V zimě sklidíš pole a hrozny jdou do kádě.",
+        "videt": "hrozen v kádi"
       },
       {
         "nadpis": "Vyrobit víno",
@@ -50,7 +50,7 @@
       },
       {
         "nadpis": "Objednávka",
-        "text": "V zimě odevzdáš víno: body a vyšší renta.",
+        "text": "V zimě odevzdáš víno: body a vyšší stálý příjem.",
         "videt": "svitek a mince"
       },
       {

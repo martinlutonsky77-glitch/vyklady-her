@@ -45,6 +45,8 @@
 
 - [Thunderstone Quest – pravidla AEG (PDF)](https://alderac.com/wp-content/uploads/2025/03/TSQ_Rulebook.pdf)
 - [Kniha questů (PDF)](https://www.alderac.com/wp-content/uploads/2019/02/Questbook_-Retail.pdf)
+- [Barricades – pravidla AEG (PDF)](https://alderac.com/wp-content/uploads/2025/03/TSQ_Barricades_Rulebook.pdf)
+- [Ripples in Time – pravidla AEG (PDF)](https://alderac.com/wp-content/uploads/2024/05/Q05_RIPPLES-IN-TIME_Rulebook.pdf)
 - [Frozen in Time – pravidla AEG (PDF)](https://alderac.com/wp-content/uploads/2024/05/Q07_FROZEN-IN-TIME_Rulebook.pdf)
 - [Barricades – recenze (Co-op Gestalt)](https://coopgestalt.com/2019/06/09/review-of-thunderstone-quest-the-barricades-expansion-part-ia-the-unboxing-and-first-impressions/)
 
@@ -215,11 +217,11 @@ Každý tah jedna volba; po čtvrtém Guardian Key přijde Guardian a konec.
 - Zasáhne-li monstrum místo ve Village, dostane místo žeton zničení. **Prohra:** Village zničena.
 - **Výhra:** porazit Guardiana několikrát (např. 3×; podle počtu hráčů a Guardiana).
 - **Prestižní povolání:** deska vedle hráče; XP dej buď do povolání, nebo do hrdiny.
-- ❓ Podrobný postup kola ověř v brožuře Barricades **\[ověřit\]**.
+- **Postup kola:** všichni hrají současně. 1. Příprava: hod kostkami Guardiana, domluva a rozmístění figurek. 2. Kdo chce, odehraje fázi Village. 3. Kdo chce, odehraje fázi Dungeon (v jednom kole tedy smíš obojí). 4. Monstra útočí na Village, dohrají se efekty, odhodí se a líznou nové ruce, žeton hrozby postoupí o 1 a až teď se doplní monstra v Dungeonu.
 
 **Ripples in Time (Quest 5)**
 
-- Epilog příběhu z Knihy questů: noví hrdinové, předměty, kouzla, zbraně, monstra, Guardian, místnosti a 2 poklady. ❓ Nová klíčová slova ověř v brožuře **\[ověřit\]**.
+- Epilog příběhu z Knihy questů: noví hrdinové, předměty, kouzla, zbraně, monstra, Guardian, místnosti a 2 poklady. Z nových komponent brožura popisuje jen desky prestižních povolání, legendární hrdiny a Guardiana; žádné nové klíčové slovo v nich nezavádí.
 
 **Frozen in Time (Quest 7)**
 
@@ -235,4 +237,4 @@ Každý tah jedna volba; po čtvrtém Guardian Key přijde Guardian a konec.
 - Cíl: porazit Guardiana tolikrát, kolik určí pravidla (v recenzi sólo 3×), než padne Village.
 - 💡 Napovídej: XP nedávej jen do hrdinů – prestižní povolání v sólu hodně pomáhá.
 - 🔴 **Častá chyba:** zapomenout na Barricades – 10 zlata za Barricade se často vyplatí víc než další karta.
-- ❓ Konkrétní sólo úpravy ověř v brožuře Barricades **\[ověřit\]**.
+- **Sólo úpravy v přípravě:** ve Village jen 2 hromádky hrdinů a 4 hromádky trhu. Side Quests (vedlejší úkoly) se v Barricades nepoužívají, Guild Sponsorships (podpora cechu) jsou volitelné a hru usnadní.

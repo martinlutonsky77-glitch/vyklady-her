@@ -1,33 +1,33 @@
 {
   "hra": "Turing Machine",
   "styl": "retro počítací stroj padesátých let, matematický ústav, krémový papír, tmavě modrá, hořčicová a fialová, čisté geometrické tvary",
-  "rekvizity": "mladá kryptoložka s kulatými brýlemi a tmavým mikádem ve vínovém svetru (vždy stejná); tři děrné karty, modrá, žlutá a fialová, s mnoha kulatými otvory; karta ověření jako mřížka políček; malá deska stroje se čtyřmi ověřovači; záznamový list s tužkou",
-  "povolene": "čísla 3, 4 a 1 na děrných kartách a v záznamovém listu, písmena A, C, D u ověřovačů a značky ✓ a ✗",
-  "alt": "Komiks Turing Machine – první kolo: návrh, tři ověřovače, odvození a palec dolů",
+  "rekvizity": "mladá kryptoložka s kulatými brýlemi a tmavým mikádem ve vínovém svetru (vždy stejná); tři děrné štítky, modrý, žlutý a fialový, s mnoha kulatými otvory; výsledková karta jako mřížka políček; malá deska stroje se čtyřmi verifikátory; poznámkový list s tužkou",
+  "povolene": "čísla 3, 4 a 1 na děrných štítcích a v poznámkovém listu, písmena A, C, D u verifikátorů a značky ✓ a ✗",
+  "alt": "Komiks Turing Machine – první kolo: návrh, tři verifikátory, odvození a palec dolů",
   "komiks": [
     {
       "nadpis": "Návrh",
-      "videt": "Kryptoložka přikládá přes sebe modrou kartu s číslem 3, žlutou s číslem 4 a fialovou s číslem 1.",
+      "videt": "Kryptoložka přikládá přes sebe modrý štítek s číslem 3, žlutý s číslem 4 a fialový s číslem 1.",
       "veta": "Složíš návrh: modrá 3, žlutá 4 a fialová 1."
     },
     {
-      "nadpis": "Ověřovač A",
-      "videt": "Pod složenými děrnými kartami je karta ověření, v jediném otvoru svítí ✓. Vedle stojí písmeno A.",
-      "veta": "Ověřovač A dá ✓, takže modrá je větší než 1."
+      "nadpis": "Verifikátor A",
+      "videt": "Pod složenými děrnými štítky je výsledková karta, v jediném otvoru svítí ✓. Vedle stojí písmeno A.",
+      "veta": "Verifikátor A dá ✓, takže modrá je větší než 1."
     },
     {
-      "nadpis": "Ověřovač D",
-      "videt": "V otvoru složených karet je ✗, vedle stojí písmeno D.",
+      "nadpis": "Verifikátor D",
+      "videt": "V otvoru složených štítků je ✗, vedle stojí písmeno D.",
       "veta": "D dá ✗: fialová není nejmenší ze všech tří."
     },
     {
-      "nadpis": "Ověřovač C",
-      "videt": "V otvoru složených karet je ✗, vedle stojí písmeno C.",
+      "nadpis": "Verifikátor C",
+      "videt": "V otvoru složených štítků je ✗, vedle stojí písmeno C.",
       "veta": "C dá ✗: modrá je menší nebo stejná jako fialová."
     },
     {
       "nadpis": "Odvození",
-      "videt": "Kryptoložka na záznamovém listu škrtá tužkou dvě jedničky, jednu v modrém a jednu ve fialovém sloupci.",
+      "videt": "Kryptoložka na poznámkovém listu škrtá tužkou dvě jedničky, jednu v modrém a jednu ve fialovém sloupci.",
       "veta": "Modrá i fialová jsou aspoň 2, u obou tedy škrtneš 1."
     },
     {

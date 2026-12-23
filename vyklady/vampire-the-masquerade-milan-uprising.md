@@ -10,11 +10,11 @@
 ## Vydání a zdroje
 
 - **Hra:** Vampire: The Masquerade – Milan Uprising (Xplored, systém Teburu; v Německu a ve střední Evropě distribuuje Pegasus Spiele), anglické vydání, základní hra. Kooperativní příběhová kampaň pro 1–4 hráče, od 18 let. Hru vede aplikace (Storyteller, vypravěč).
-- **Rozšíření:** výklad pokrývá jen základní hru. Podle Pegasu a obchodů existují: **Allies & Ghouls** (noví spojenci a ghúlové), **Faction Control Miniatures** (miniatury 20 mm místo faction control tokens, jen vzhled) a **Playable Character Expansion Pack** (4 další postavy: Jamilah Ianni – Hecata, Domenica Amato – Lasombra, Aristide Demiana – The Ministry, Romeo De Carlo – Tzimisce). Podle webu Teburu navazují příběhová rozšíření na dohranou kampaň a přebírají její důsledky, například ovládané lokace. Seznam příběhových rozšíření jsem nenašel. ❓ [ověřit v obchodě Teburu]
+- **Rozšíření:** výklad pokrývá jen základní hru. Podle Pegasu a obchodů existují: **Allies & Ghouls** (noví spojenci a ghúlové), **Faction Control Miniatures** (miniatury 20 mm místo faction control tokens, jen vzhled) a **Playable Character Expansion Pack** (4 další postavy: Jamilah Ianni – Hecata, Domenica Amato – Lasombra, Aristide Demiana – The Ministry, Romeo De Carlo – Tzimisce). Podle webu Teburu navazují příběhová rozšíření na dohranou kampaň a přebírají její důsledky, například ovládané lokace. Příběhová rozšíření jsou **Mystical Milan**, **Prospero's Legacy** a **The Unending Dream** (kapitoly v oficiálním Game Manual).
 - **Obsah krabice** (podle nabídky Pegasus): 7 hlavních smart miniatur, 2 miniatury Ally (spojenec), 2 miniatury Ghoul (ghúl), 29 faction control tokens (žetonů kontroly frakce), 18 investigation tokens (žetonů vyšetřování), 1 Masquerade token, 30 kostek Anarch Influence, 20 Camarilla Influence, 15 St. Ambrose Influence, 1 dvouvrstvá herní deska (mapa Milána), 1 smart die (chytrá kostka, D10).
 - 🔴 **Teburu board v krabici není.** Pegasus píše, že ke hře je potřeba Teburu Board a aplikace; obchody prodávají Teburu Board zvlášť (s kabelem USB-C) nebo v balíčku se hrami. Mapa Milána je jen vrstva, která se klade na Teburu board. Jedna sada Teburu stačí pro celou skupinu.
 - **Postavy v základní hře (Anarch Coterie):** Simona Ferrari (Brujah), Rosa De Lorenzo (Gangrel), Arianna Zanni (Malkavian), Orlando Bianchi (Nosferatu), Latebra Uberto Ascheri (Toreador), Dante Brunieri (Tremere), Chao-Yang Marco Hu (Ventrue). Postavy klanů Hecata, Lasombra a The Ministry, které ukazuje web Teburu, jsou z Playable Character Expansion Pack.
-- **Délka:** kampaň má 20 nocí a přes 25 hodin hraní (web Teburu). Pegasus uvádí 40–60 minut, český obchod Tlama 90 minut; jde zřejmě o jedno sezení, tedy asi jednu noc. ❓ [ověřit, kolik nocí se stihne za večer]
+- **Délka:** kampaň má 20 nocí a přes 25 hodin hraní (web Teburu). Pegasus uvádí 40–60 minut, český obchod Tlama 90 minut; jde zřejmě o jedno sezení, tedy asi jednu noc. ❓ [ověřit, kolik nocí se stihne za večer; 25 a víc hodin na 20 nocí vychází zhruba na hodinu a čtvrt na noc, to je ale jen přepočet]
 - **BGG:** stránku hry jsem neotevíral. ❓ [doplnit odkaz]
 - **NotebookLM:** sešit není ověřený. Návrh, co do něj nahrát: Quick Start Guide Teburu, texty z RulesPal, zápis obrazovek Rulebooku z aplikace, odkazy na videa.
 
@@ -47,7 +47,7 @@ Co dělá systém (podle webu Teburu a recenzí): deska rozpoznává miniatury a
 - **Těžiště:** co dělá hráč v tahu (3 AP), jak se vyhodnocují Ability Checks a jak se hlídají tři ukazatele: Hunger, Suspicion a Masquerade.
 - **Co hlídá aplikace:** příběh, vyhodnocení Encounters, tahy City Phase a Day Phase, chování nepřátel a frakcí. **Co dělají hráči:** vybírají akce a Approaches, hází kostkami, pohybují miniaturami, pokládají kostky Influence, utrácejí Resources a XP.
 - **Zvolený styl výkladu:** nejdřív technická příprava a spárování (bez ní se nehraje), potom mapa noci (fáze), potom jeden tah krok za krokem, nakonec ukazatele a konec hry. Aplikace sama vede příběh, takže výklad nepopisuje obsah Encounters. **Mapa předem:** ano, noc má několik fází. **Bloky:** ano, 4 bloky s pauzou. První noc se hraje s aplikací v tutoriálu. Délka výkladu asi 15 minut.
-- ❓ Výklad vychází z neoficiálního shrnutí pravidel (RulesPal) a z Quick Start Guide. Podrobnosti, které vede jen aplikace (tutoriál, přesné texty obrazovek), jsou označeny.
+- Výklad vychází z oficiálního Game Manual (Teburu), Quick Start Guide a shrnutí na RulesPal. Podrobnosti, které vede jen aplikace (tutoriál, přesné texty obrazovek), jsou označeny.
 
 ## Pozor na
 
@@ -67,18 +67,20 @@ Co dělá systém (podle webu Teburu a recenzí): deska rozpoznává miniatury a
 3. **Kostra:** noc má tři Hours. Po Hours 1 a 2 přijde City Phase. Po třetí Hour Sunrise Phase, pak Day Phase a Sunset Phase. Noc po noci.
 4. **Tah:** 3 AP na Hour. Pohyb, Investigate, akce lokace a akce Haven, setkání.
 5. **Dilema:** zdrojů (AP, Resources, Willpower) je málo, Hunger a Suspicion se zvyšují. Použít Discipline je silné, ale hrozí Hunger.
-6. **Konec:** Masquerade klesne na 0, nebo Sabbat či Cult of Nephilim naplní svůj limit: konec hry a noc se nahraje znovu od začátku. Kampaň končí po 20 nocích, kdy se dohraje příběh (web Teburu). ❓ [ověřit, zda může kampaň skončit dřív]
+6. **Konec:** Masquerade klesne na 0, nebo v příběhových rozšířeních Sabbat či Cult of Nephilim naplní svůj limit: konec hry a noc se nahraje znovu od začátku. Kampaň končí po 20 nocích, kdy se dohraje příběh (web Teburu). ❓ [ověřit, zda může kampaň skončit dřív]
 7. **Až přijde řada:** Boons jsou tajné, XP se utrácí při Sunrise, Compromised haven zamkne postavy v Haven.
 
 ## První hra a příprava
 
-- **Video předem:** žádné jsem neověřil. ❓ [dohledat ukázku na YouTube]
-- **Před večerem:** nabít desku a kostky, nainstalovat aplikaci, projít tutoriál (zřejmě součást aplikace). ❓ [ověřit]
+- **Video předem:** na BGG je vedené video [Vampire: The Masquerade – Milan Uprising, News & Test & Setup & Tutorial](https://boardgamegeek.com/video/550027/vampire-the-masquerade-milan-uprising/teburu-vampire-the-masquerade-milan-uprising-news). Neviděl jsem ho a jazyk neznám.
+- **Před večerem:** nabít desku a kostky, nainstalovat aplikaci, projít tutoriál v aplikaci (zmiňuje ho [preview Wargamer](https://www.wargamer.com/vampire-the-masquerade-milan-uprising/preview)).
 - **Pro skupinu:** vyber postavy předem, ať se nezdržujete. Hlavní zařízení má ten, kdo vlastní Teburu. Ostatní se připojí telefonem.
 - 💡 Koučuj: kolik AP zbývá, kdo má Hunger vysoko, kdy je dobré použít Willpower navíc.
 
 ## Zdroje
 
+- [Teburu: Game Manual (oficiální pravidla, PDF)](https://teburu.net/downloads/VtM/VTM_MU_GameManual.pdf)
+- [Teburu Help: Introduction to VTM: Milan Uprising](https://teburu.zendesk.com/hc/en-us/articles/25458903969819-Introduction-to-VTM-Milan-Uprising)
 - [RulesPal: Milan Uprising rulebook (neoficiální shrnutí)](https://rulespal.com/vampire-the-masquerade-milan-uprising/rulebook)
 - [Teburu Quick Start Guide (EN, PDF)](https://www.teburu.com/uploads/media/documents/documentation/en_quick_start_guide.pdf)
 - [Teburu: stránka hry](https://www.teburu.com/game/Vampire:%20The%20Masquerade%20-%20Milan%20Uprising) · [Requirements](https://www.teburu.com/requirements) · [FAQ](https://www.teburu.com/faq) · [Game apps](https://www.teburu.com/game-apps)
@@ -117,7 +119,7 @@ Co dělá systém (podle webu Teburu a recenzí): deska rozpoznává miniatury a
 | Rouse Check | Při použití Discipline hoď 1 kostkou. Neúspěch: Hunger +1. |
 | Hunger 5 | Nelze Disciplines ani akce za Hunger. Nad 5 na konci Encounter: Suspicion +2, návrat do Haven, Hunger 0. |
 | Suspicion 4 | Vznikne Masquerade Encounter. Nesplněný do konce noci: Masquerade −1. |
-| Masquerade 0 | Konec hry, načte se začátek noci. Hand of St. Ambrose bere −1 každou noc. |
+| Masquerade 0 | Konec hry, načte se začátek noci. |
 | Influence | Nejvýš 3 kostky jedné Faction na Location. Anarch kostky = automatické úspěchy při Group Check o kontrolu. |
 | Sunrise | Návrat do Haven, místnost v Haven, XP na Attributes, Skills, Disciplines. |
 | Sunset | Rozmísti Allies a Ghouls, jeden na Location. |
@@ -132,7 +134,7 @@ Co dělá systém (podle webu Teburu a recenzí): deska rozpoznává miniatury a
 - Willpower přehodí jen **jednu černou** kostku, red dice ne;
 - při použití Discipline se hází **Rouse Check**;
 - při **Group Encounter** musí mít ostatní AP, nebo zaplatí Willpower;
-- na konci každé noci **Hand of St. Ambrose** sníží Masquerade o 1;
+- nesplněný **Masquerade Encounter** na konci noci sníží Masquerade o 1;
 - Hunger 5 blokuje Disciplines.
 
 ## Slovníček z karet
@@ -165,14 +167,14 @@ Co dělá systém (podle webu Teburu a recenzí): deska rozpoznává miniatury a
 
 ## Než začneš
 
-Nauč se hru sólo, s jednou postavou a jedním telefonem. Pravidla jsou stejná jako ve družině.
+Nauč se hru sólo, s jedním telefonem. Postavy jsou ve hře vždy čtyři, takže vedeš všechny čtyři. Pravidla jsou stejná jako ve družině.
 
 - Rozlož Teburu board, zapoj USB-C, nainstaluj aplikaci a řiď se jejími výzvami. Podrobnosti jsou v Příprava, Systém Teburu.
-- Vyber postavu a načti její miniaturu do kulatého otvoru na desce.
+- Vyber čtyři postavy a na výzvu aplikace načti jejich miniatury do kulatého otvoru na desce.
 - Spáruj chytrou kostku zatřesením, když o to aplikace požádá.
 - Polož mapu Milána na desku. Kostky Influence a žetony jsou po ruce.
 - 🔧 Hlavní myšlenka: aplikace vypráví příběh a hlídá nepřátele. Ty hlídáš, kolik AP ti zbývá a jak vysoko máš Hunger a Suspicion.
-- ❓ [ověřit] Přesná podoba tutoriálu v aplikaci: tato část výkladu popisuje jen pravidla z RulesPal.
+- ❓ [ověřit] Přesná podoba tutoriálu v aplikaci: tato část výkladu popisuje jen pravidla z Game Manual a RulesPal.
 
 ## Komiks
 
@@ -199,7 +201,7 @@ Komiks ukazuje jeden tah s Investigate. Když Encounter nechceš, můžeš použ
 8. **Discipline:** při použití hodíš Rouse Check. Neúspěch zvýší Hunger o 1. Automatické úspěchy z Discipline platí i tak.
 9. **Po Hour 1 a 2:** aplikace spustí City Phase. Camarilla, NPC a ostatní Factions se pohnou.
 10. **Sunrise Phase:** postavy se vrátí do Haven, umístí se do místnosti a utratí XP.
-11. **Day Phase:** zásah Hand of St. Ambrose, Masquerade −1.
+11. **Day Phase:** jedná Hand of St. Ambrose.
 12. **Sunset Phase:** rozmísti Allies a Ghouls, jednoho na Location.
 
 💡 Napovídej (sobě): „Kolik mám AP? Jaký mám Hunger? Co by mi pomohlo před hodem, Resource, nebo Discipline?“
@@ -233,7 +235,7 @@ Komiks ukazuje jeden tah s Investigate. Když Encounter nechceš, můžeš použ
 
 ## Tahák na stůl
 
-**Vydání:** anglické, základní hra (Xplored, systém Teburu). Kooperativní příběhová kampaň pro 1–4 hráče. Hru vede aplikace. Výklad je podle neoficiálního shrnutí pravidel (RulesPal) a oficiálního Quick Start Guide Teburu. ❓
+**Vydání:** anglické, základní hra (Xplored, systém Teburu). Kooperativní příběhová kampaň pro 1–4 hráče. Hru vede aplikace. Výklad je podle oficiálního Game Manual a Quick Start Guide Teburu a shrnutí pravidel na RulesPal.
 
 🔧 **Příprava stolu:** rozlož Teburu board, zapoj USB-C, spusť aplikaci a řiď se jejími výzvami. Načti miniatury do kulatého otvoru (round slot), spáruj chytrou kostku zatřesením a polož mapu Milána. Ostatní hráči si na telefonu otevřou aplikaci a připojí se k hlavnímu zařízení. Podrobnosti jsou v Příprava.
 
@@ -273,7 +275,7 @@ Komiks ukazuje jeden tah s Investigate. Když Encounter nechceš, můžeš použ
 - **Skill** (dovednost) dává automatické úspěchy.
 - Úspěchy musí dosáhnout **Difficulty** (obtížnosti).
 - Před hodem: 1 **Resource** (zdroj) = +1 automatický úspěch. Aktivace **Discipline** přidá automatické úspěchy podle teček.
-- **Red dice** (červené kostky): jejich počet odpovídá současnému **Hunger** (hladu) a nahrazují černé, nepřidávají se navíc. Willpower je nepřehazuje. ❓ Že se nepřidávají navíc, vyplývá z [RulesPal](https://rulespal.com/vampire-the-masquerade-milan-uprising/rulebook) (Hunger určuje, kolik kostek nejde přehodit), výslovně to tam není; aplikace ti počet ukáže **\[ověřit\]**.
+- **Red dice** (červené kostky): jejich počet odpovídá současnému **Hunger** (hladu) a nahrazují černé, nepřidávají se navíc. Willpower je nepřehazuje. ❓ Že se nepřidávají navíc, vyplývá z Game Manual (Attribute určuje, kolik kostek házíš, Hunger, kolik z nich je červených a nejde přehodit), slovy „místo černých“ to tam není; aplikace ti počet ukáže **\[ověřit\]**.
 - **Bestial Failure:** neúspěšná červená kostka se symbolem zvýší Hunger o 1.
 - **Messy Critical:** úspěšná zkouška, ve které je dvojice s aspoň jednou red die, zvýší Suspicion o 1.
 - **Critical Success:** úspěchů o 2 a víc nad Difficulty. Lepší odměna.
@@ -285,7 +287,7 @@ Komiks ukazuje jeden tah s Investigate. Když Encounter nechceš, můžeš použ
 - **Suspicion** (podezření): při 4 vznikne Masquerade Encounter. Pokud ho do konce noci nesplníte, **Masquerade** klesne o 1.
 - **Masquerade** (utajení): při 0 hra končí a načte se začátek aktuální noci.
 
-🗣️ „Na konci každé noci sníží **Hand of St. Ambrose** (lovci upírů) Masquerade o 1.“
+🗣️ „Když Masquerade Encounter nevyřešíme do konce noci, Masquerade klesne o 1. Ve dne jedná **Hand of St. Ambrose** (lovci upírů).“
 
 ⏸️ Pauza na otázky.
 
@@ -295,14 +297,14 @@ Komiks ukazuje jeden tah s Investigate. Když Encounter nechceš, můžeš použ
 
 - **Převzetí kontroly:** vyřešit Uprising Encounter dané Location, nebo použít Control Action na už vyřešené (spustí Group Check, kostky Anarch Influence dávají automatické úspěchy).
 - **Compromised haven:** pokud nepřátelská frakce kontroluje Location s vaším Haven a má tam aspoň 1 kostku, postavy nemohou odejít, dokud kostky neodstraní.
-- **Bonusy Locations:** Herd (Hunger −2, jednou za noc), Income (+2 Resources), Media Office (výměna Resources za nižší Suspicion nebo vyšší Masquerade), Possible Haven (5 Resources za přestěhování), Secret Bar (koupě Blood za 2, prodej za 4), Underground (přesun kamkoli).
+- **Bonusy Locations:** Herd (Hunger −2, ale ne na 0, jednou za noc), Income (+2 Resources), Media Office (výměna Resources za nižší Suspicion nebo vyšší Masquerade), Possible Haven (5 Resources za přestěhování), Secret Bar (koupě St. Ambrose Advantage za 2 Resources, nebo prodej Camarilla Advantage za 4 Resources, jednou za noc), Underground (přesun kamkoli).
 
 **Fáze noci:**
 
 1. **Hours 1, 2, 3:** každá postava jednou.
 2. **City Phase** po Hour 1 a 2: Camarilla, NPC a další Factions jednají.
 3. **Sunrise Phase:** postavy se vracejí do Haven, jsou umístěny do místnosti a utrácejí XP za zlepšení Attributes, Skills nebo Disciplines.
-4. **Day Phase:** zásah Hand of St. Ambrose.
+4. **Day Phase:** jedná Hand of St. Ambrose.
 5. **Sunset Phase:** umístíte Allies a Ghouls na mapu, jeden na Location. Allies jsou zdarma, ale mají cooldown. Ghouls stojí Hunger, bez cooldownu.
 6. **Nová noc:** přidělí se **Nightly Compulsions**. Splněná dá 2 Willpower a 2 XP.
 
@@ -313,9 +315,8 @@ Komiks ukazuje jeden tah s Investigate. Když Encounter nechceš, můžeš použ
 - **Reputation** odemyká Uprising Encounters v Locations kontrolovaných organizacemi.
 - **Boons:** z Organization Requests, množství je tajné a ovlivní konec Chronicle.
 - **Camarilla Advantage** a **St. Ambrose Advantage:** každý nejvýš 1, použijí se při jednání s těmito skupinami.
-- **Frakce a konce:** Sabbat (Prospero's Legacy) přidává Suspicion a 7. miniatura ukončí hru. Cult of Nephilim (The Unending Dream) pokládá kostky, 11. ukončí hru. ❓ [ověřit podle příběhu]
-- **Amulet:** každá postava má akci pro hledání části kodexu.
-- **Military Helicopter NPC:** vstup do Location spustí St. Ambrose Encounter. St. Ambrose Advantage se mu vyhne.
+- **Frakce a konce (jen v příběhových rozšířeních):** Sabbat (Prospero's Legacy) na konci noci přidá 1 Suspicion za každé 2 své control miniatures a potřeba položit 7. ukončí hru. Cult of Nephilim (The Unending Dream) pokládá kostky, potřeba položit 11. ukončí hru.
+- **Jen v rozšíření Mystical Milan:** každá postava má akci **Amulet** pro hledání části kodexu. Vstup do Location s **Military Helicopter NPC** spustí St. Ambrose Encounter (vyhneš se mu díky St. Ambrose Advantage). Hand of St. Ambrose tam na konci každé noci sníží Masquerade o 1.
 - **Max Willpower:** polovina součtu Attributes dolů.
 
 ### Tah/kolo v jednom obrázku
@@ -329,7 +330,7 @@ Komiks ukazuje jeden tah s Investigate. Když Encounter nechceš, můžeš použ
 5. City Phase: znovu jednají Camarilla, NPC a Factions.
 6. Hour 3: poslední tah noci.
 7. Sunrise Phase: postavy se vrátí do Haven a utratí XP.
-8. Day Phase: zasáhne Hand of St. Ambrose a Masquerade klesne o 1.
+8. Day Phase: jedná Hand of St. Ambrose.
 9. Sunset Phase: rozmístíte Allies a Ghouls a následuje další noc.
 
 Hunger, Suspicion a Masquerade se mění během celé noci. Masquerade 0 ukončí hru.
@@ -341,20 +342,20 @@ Tento výklad je jen pro základní hru. Co existuje (Pegasus, obchody):
 - **Allies & Ghouls:** přidá nové spojence a ghúly. Zapoj, až budete Allies a Ghouls znát ze základní hry.
 - **Playable Character Expansion Pack:** 4 další postavy (Hecata, Lasombra, The Ministry, Tzimisce). Hodí se kdykoli, jen k výběru postav.
 - **Faction Control Miniatures:** miniatury místo faction control tokens, pravidla nemění.
-- **Příběhová rozšíření:** podle webu Teburu navazují na dohranou kampaň a přebírají její důsledky. Zapoj až po dohrání základní kampaně. ❓ [ověřit názvy]
+- **Příběhová rozšíření** (Mystical Milan, Prospero's Legacy, The Unending Dream): navazují na dohranou kampaň, přebírají její důsledky a jdou hrát v libovolném pořadí, každé na 5 a více hodin. Zapoj až po dohrání základní kampaně.
 
 ## Sólo a více hráčů
 
 ### Sólo
 
-🗣️ (sobě) „Hraju jednu postavu s jedním telefonem a jednou deskou. Pravidla jsou stejná jako ve družině.“
+🗣️ (sobě) „Vedu všechny čtyři postavy s jedním telefonem a jednou deskou. Pravidla jsou stejná jako ve družině.“
 
-- Hra je oficiálně pro 1–4 hráče (Pegasus), sólo je tedy podporované. Hlavní zařízení je jediné a všechny akce děláš ty. ❓ [ověřit, zda sólový hráč vede jednu, nebo více postav]
-- Group Encounter má menší dopad, pokud nikdo další není. ❓ [ověřit, jak aplikace řeší]
+- Hra je oficiálně pro 1–4 hráče a vždy se 4 postavami (Teburu Help). Sólový hráč tedy vede všechny čtyři. Hlavní zařízení je jediné a všechny akce děláš ty.
+- Group Encounter funguje i v sólu: přidat se mohou ostatní tvé postavy s dost AP.
 
 ### Více hráčů
 
 - Jedna sada Teburu pro celou skupinu. Hráč s deskou obsluhuje fyzické části.
 - Ostatní se připojují z vlastních telefonů nebo tabletů přes aplikaci. Různé systémy jsou povoleny.
-- Každý hráč hraje svou postavu a v Group Encounter se ostatní připojují.
-- 🔴 Při pádech aplikace se připojte znovu, funkce Undo může pomoci. ❓ [ověřit]
+- Postavy jsou vždy čtyři: ve čtyřech má každý jednu, v menším počtu si je rozdělíte. V Group Encounter se ostatní postavy připojují.
+- 🔴 Po pádu aplikaci spusťte znovu a načtěte uloženou hru. Hra se ukládá sama (FAQ Teburu).

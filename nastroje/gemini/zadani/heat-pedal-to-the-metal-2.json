@@ -56,10 +56,10 @@
       {
         "nadpis": "Oběh karet Heat",
         "text": "Z motoru jdou na odhazovací hromádku, pak do balíčku a do ruky. Zpět na motor je vrátí ochlazení.",
-        "videt": "motor, hromádka, balíček a ruka v kruhu se šipkami"
+        "videt": "čtyři obrázky v jedné řadě zleva doprava: motor, rozházená hromádka karet, srovnaný balíček karet, ruka s kartami"
       }
     ],
-    "sipky": "mezi kroky nejsou žádné šipky, pořadí ukazují čísla; jen v rámečku Oběh karet Heat jsou čtyři šipky v kruhu.",
+    "sipky": "mezi kroky nejsou žádné šipky, pořadí ukazují čísla; jen v rámečku Oběh karet Heat jsou tři krátké šipky doprava: motor → hromádka → balíček → ruka, a jedna dlouhá zahnutá šipka pod nimi od ruky zpět k motoru.",
     "poznamka": "Žluté kroky jsou povinné, ostatní přijdou jen někdy."
   }
 }

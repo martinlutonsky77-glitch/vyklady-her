@@ -1,7 +1,7 @@
 {
   "hra": "Turing Machine",
   "styl": "retro počítací stroj padesátých let, matematický ústav, krémový papír, tmavě modrá, hořčicová a fialová, čisté geometrické tvary",
-  "rekvizity": "tři barevné děrné karty, karta ověření, záznamový list, ruka s palcem",
+  "rekvizity": "tři barevné děrné štítky, výsledková karta, poznámkový list, ruka s palcem",
   "povolene": "čísla uvedená v textech a značka ✓",
   "alt": "Schéma Turing Machine – čtyři kroky kola, rozhodnutí palcem a ověření kódu",
   "schema": {
@@ -10,18 +10,18 @@
     "ramecky": [
       {
         "nadpis": "1 Návrh",
-        "text": "Přiložíš tři děrné karty různých barev a návrh zapíšeš.",
-        "videt": "tři karty přes sebe"
+        "text": "Přiložíš tři děrné štítky různých barev a návrh zapíšeš.",
+        "videt": "tři štítky přes sebe"
       },
       {
         "nadpis": "2 Otázky",
-        "text": "Zeptáš se nejvýš 3 ověřovačů, návrh se v kole nemění.",
-        "videt": "karta ověření se značkou ✓"
+        "text": "Zeptáš se nejvýš 3 verifikátorů, návrh se v kole nemění.",
+        "videt": "výsledková karta se značkou ✓"
       },
       {
         "nadpis": "3 Odvození",
         "text": "Zapíšeš, co víš, a škrtneš nemožné číslice.",
-        "videt": "záznamový list a tužka"
+        "videt": "poznámkový list a tužka"
       },
       {
         "nadpis": "4 Konec kola",
@@ -45,6 +45,6 @@
       }
     ],
     "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → Palec nahoru?; od Palec nahoru? jedna šipka zpět k 1 a druhá k Ověření kódu; od Ověření kódu k Vítězi; jiné šipky nejsou.",
-    "poznamka": "Odpověď ✓ říká jen, že návrh splnil pravidlo ověřovače."
+    "poznamka": "Odpověď ✓ říká jen, že návrh splnil pravidlo verifikátoru."
   }
 }

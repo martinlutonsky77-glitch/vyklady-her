@@ -1,29 +1,29 @@
 {
   "hra": "Viticulture Essential Edition",
   "styl": "slunná toskánská vinice, teplá malovaná ilustrace, zelené vinohrady, terakotové střechy, vínově červená a zlatá",
-  "rekvizity": "vinařka ve slaměném klobouku a modré zástěře (vždy stejná); karta révy s hroznem bez textu; pole vinice; dřevěný lis s fialovou skleněnou kuličkou jako hroznem; kamenný sklep se sudy; láhev červeného vína",
+  "rekvizity": "vinařka ve slaměném klobouku a modré zástěře (vždy stejná); karta révy s hroznem bez textu; pole vinice; dřevěná káď s fialovou skleněnou kuličkou jako hroznem; kamenný sklep se sudy; láhev červeného vína",
   "povolene": "čísla 2 a 3 na hroznu a na víně",
   "alt": "Komiks Viticulture – cesta od révy přes sazení, sklizeň, výrobu a zrání vína k objednávce",
   "komiks": [
     {
       "nadpis": "Réva",
       "videt": "Vinařka v létě přebírá od obchodníka jednu kartu révy.",
-      "veta": "V létě si dělníkem vezmeš kartu révy."
+      "veta": "V létě si pracovníkem vezmeš kartu révy."
     },
     {
       "nadpis": "Sázení",
       "videt": "Vinařka sází na pole keř révy, svítí letní slunce.",
-      "veta": "Dalším letním dělníkem révu zasadíš na pole."
+      "veta": "Dalším letním pracovníkem révu zasadíš na pole."
     },
     {
       "nadpis": "Sklizeň",
-      "videt": "V zimě vinařka sklízí pole; do lisu jde jeden fialový hrozen s číslem 2.",
-      "veta": "V zimě pole sklidíš a hrozen o hodnotě 2 jde na lis."
+      "videt": "V zimě vinařka sklízí pole; do kádě jde jeden fialový hrozen s číslem 2.",
+      "veta": "V zimě pole sklidíš a hrozen o hodnotě 2 jde do kádě."
     },
     {
       "nadpis": "Víno",
-      "videt": "Vinařka u lisu plní jednu láhev červeného vína s číslem 2.",
-      "veta": "Jiný dělník z hroznu vyrobí červené víno."
+      "videt": "Vinařka u kádě plní jednu láhev červeného vína s číslem 2.",
+      "veta": "Jiný pracovník z hroznu vyrobí červené víno."
     },
     {
       "nadpis": "Zrání",
@@ -33,7 +33,7 @@
     {
       "nadpis": "Objednávka",
       "videt": "Vinařka předává láhev zákazníkovi a přebírá malý pohár se zlatými mincemi.",
-      "veta": "Splněná objednávka ti dá body a zvýší rentu."
+      "veta": "Splněná objednávka ti dá body a zvýší stálý příjem."
     }
   ]
 }
