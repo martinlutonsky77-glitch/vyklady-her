@@ -104,7 +104,7 @@ K vytištění pro každého hráče. Jen přehled, bez vysvětlování.
 
 ## Slovníček pojmů
 
-Pojmy jsou z českých pravidel v1.1 (základní i pokročilé). Anglický název vychází z anglických pravidel Days of Wonder; u pojmů, které jsem v angličtině nenašel, je ❓.
+Pojmy jsou z českých pravidel v1.1 (základní i pokročilé). Anglický název vychází z anglických pravidel Days of Wonder; u rozšíření z anglických pravidel daného rozšíření.
 
 | Česky | Anglicky | Co to je |
 | --- | --- | --- |
@@ -135,9 +135,9 @@ Pojmy jsou z českých pravidel v1.1 (základní i pokročilé). Anglický náze
 | modul Počasí & stav dráhy | Weather & Road Conditions Module | Žetony počasí a stavu dráhy |
 | šampionát, sponzorské karty, tiskový kout | Championship, Sponsorship cards, Press Corner | Sezóna z více závodů |
 | Draft | Draft | V českých pravidlech ponechán anglicky (Legendy, Tunelové vidění) |
-| Hvězda, Rivalové, Plný plyn, Bránění, Hbitost, Bezohlednost | ❓ | Moduly a schopnosti z rozšíření Legendy, anglické názvy neověřeny |
+| Hvězda, Rivalové, Plný plyn, Bránění, Hbitost, Bezohlednost | Star Module, Rivals Module, Full Throttle, Impeding, Nimble, Reckless | Moduly a schopnosti z rozšíření Legendy |
 | Hustý déšť, Tunelové vidění, Kamenité cesty, Legendy | Heavy Rain, Tunnel Vision, Rocky Roads, Legends | Rozšíření vydaná česky |
-| zaplavené místo, šikana, agresivní legendy, super chlazení, tunel, štěrk, přídavný větrný pytel | ❓ | Pojmy z českých pravidel rozšíření, anglické názvy neověřeny |
+| zaplavené místo, šikana, agresivní legendy, super chlazení, tunel, štěrk, přídavný větrný pytel | Flooded Space, Chicane, Aggressive Legends, Super Cool, Tunnel, Gravel, Extra Slipstream | Pojmy z rozšíření Hustý déšť, Tunelové vidění a Kamenité cesty |
 
 
 ---
@@ -151,11 +151,12 @@ Pojmy jsou z českých pravidel v1.1 (základní i pokročilé). Anglický náze
 ## Vydání a zdroje
 
 - **Vydání:** české, vydavatel Asmodee Czech Republic, původně Days of Wonder (2022). Autoři Asger Harding Granerud a Daniel Skjold Pedersen, ilustrace Vincent Dutrait. Pravidla jsou ve verzi 1.1. Hra je pro 1–6 hráčů, od 10 let, asi 60 minut.
-- **Český název:** v pravidlech jen HEAT. Zatrolené hry uvádějí podtitul „Pedál až na podlahu“, Asmodee.cz u rozšíření „Pedál na podlahu“. V závěru českých pravidel Hustého deště stojí „Pedál až na podlahu!“ a Tunelového vidění „Pedál až na zem!“, jako podtitul to ale neuvádějí. ❓ \[ověřit podle české krabice\]
+- **Český název:** v pravidlech jen HEAT. Zatrolené hry uvádějí podtitul „Pedál až na podlahu“, Asmodee.cz u rozšíření „Pedál na podlahu“. V závěru českých pravidel Hustého deště stojí „Pedál až na podlahu!“ a Tunelového vidění „Pedál až na zem!“, jako podtitul to ale neuvádějí. Board Game Arena česky píše „HEAT: Pedál až na podlahu!“. ❓ \[ověřit podle české krabice\]
 - **Oficiální pravidla jsem našel a přečetl celá:** česká základní příručka v1.1 (7 stran) a česká Pokročilá hra a pravidla šampionátu v1.1, obě ze stránky Days of Wonder. K nim jsem přečetl česká pravidla rozšíření Kamenité cesty a Legendy z webu Asmodee.cz a česká pravidla Hustého deště a Tunelového vidění ze stránek Days of Wonder. Anglické verze základní a pokročilé příručky sloužily k ověření anglických názvů a symbolů.
 - **Co jsem neotevřel:** Zatrolené hry mají soubory ke hře (pravidla, přehled pravidel, opravené karty událostí), ale stahování vyžaduje přihlášení, takže jsem je neotevřel.
 - **BoardGameGeek:** server vrátil 403, další pokusy jsem nedělal. Diskuse k pravidlům tedy nejsou zohledněné.
-- **Výukové video a sešit v NotebookLM** jsem nehledal. ❓ \[zjistit, zda sešit existuje\]
+- **Výukové video:** česky [Heat – sólo gameplay a pravidla základní hry](https://www.youtube.com/watch?v=8t8AYIMHSzc) od kanálu Připravit, pozor, hrajem! (odkaz ze Zatrolených her). Video jsem neviděl.
+- **Sešit v NotebookLM** jsem nehledal. ❓ \[zjistit, zda sešit existuje\]
 
 ## Rozbor a styl
 
@@ -199,7 +200,7 @@ BoardGameGeek byl nedostupný (403), takže tento seznam vychází z textu česk
 - **Podoba první hry:** trať USA a závod na jedno kolo, jak doporučují pravidla. Hrají-li spolu zkušení hráči a nováčci, mohou zkušení odebrat ze svého auta 1 nebo 2 karty Heat, aby se šance na dráze vyrovnaly.
 - **Co koučovat v prvních tazích:** po každém tahu se zeptej, kolik karet Heat má kdo na motoru. Hlídej, aby nováčci nezapomínali na krok 7, když přejedou linii zatáčky, a aby nepletli boost s větrným pytlem.
 - **Zkušební kolo nepotřebujete:** první závod je sám zkušební. Otevřené karty nejsou potřeba, rozhodnutí v tahu jsou jednoduchá.
-- **Příprava vysvětlovače:** přečti česká pravidla v1.1 (sedm stran) dvakrát, vytiskni pomocnou kartu ze záložky Pro hráče a zahraj si sám dva až tři tahy. Výuková videa jsem nenašel ani neotevřel, takže žádné nedoporučuji. ❓
+- **Příprava vysvětlovače:** přečti česká pravidla v1.1 (sedm stran) dvakrát, vytiskni pomocnou kartu ze záložky Pro hráče a zahraj si sám dva až tři tahy. České video s pravidly je v části Vydání a zdroje; neviděl jsem ho, takže ho zatím nedoporučuji.
 - **NotebookLM:** nevím, zda sešit existuje. Pokud ne, nahraj do něj česká základní a pokročilá pravidla (odkazy v části Zdroje), pravidla všech čtyř rozšíření a stránky Zatrolených her.
 - **Kontrola:** poté, co sešit vznikne, polož mu otázku „Je v tomto výkladu něco v rozporu s pravidly nebo chybí něco podstatného?“.
 
@@ -216,6 +217,9 @@ Otevřel a přečetl jsem:
 - Stránky rozšíření na daysofwonder.com: [Heavy Rain](https://www.daysofwonder.com/game/heat-heavy-rain/), [Tunnel Vision](https://www.daysofwonder.com/game/heat-tunnel-vision/), [Rocky Roads](https://www.daysofwonder.com/game/heat-rocky-roads/), [Legends](https://www.daysofwonder.com/game/heat-legends/)
 - Stránky Asmodee.cz: [Heat](https://www.asmodee.cz/heat), [Hustý déšť](https://www.asmodee.cz/product/heat-husty-dest/), [Tunelové vidění](https://www.asmodee.cz/product/heat-tunelove-videni/), [Kamenité cesty](https://www.asmodee.cz/product/heat-kamenite-cesty/), [Legendy](https://www.asmodee.cz/product/heat-legendy/)
 - Zatrolené hry: [Heat](https://www.zatrolene-hry.cz/spolecenska-hra/heat-13497/), [soubory ke stažení](https://www.zatrolene-hry.cz/spolecenska-hra/heat-13497/k-stazeni/), [Hustý déšť](https://www.zatrolene-hry.cz/spolecenska-hra/heat-husty-dest-15824/), [Tunelové vidění](https://www.zatrolene-hry.cz/spolecenska-hra/heat-tunelove-videni-17506/)
+- Anglická pravidla rozšíření (Days of Wonder): [Heavy Rain](https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2025/03/HTEX1-Rules-EN-FC.pdf), [Tunnel Vision](https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2025/02/9103-HTEX2_EN_RULES_20240924_compressed.pdf), [Rocky Roads](https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2026/01/HTEX3_EN_HEAT_Rocky_Road_RULES.pdf), [Legends](https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2026/03/910051-HTSE1_EN_HEAT_Legends_RULES_20251218.pdf)
+- [Board Game Arena: HEAT (česky)](https://cs.boardgamearena.com/news?id=718)
+- [Miniature Market: Heat](https://www.miniaturemarket.com/dow9101.html) (obchod, údaj o počtu hráčů)
 - [Bohemian Games: Tunelové vidění](https://www.bohemiangames.cz/heat--tunelove-videni/)
 - Anglická pravidla rozšíření (pomocný zdroj, přepis): [RulesPal Tunnel Vision](https://rulespal.com/heat-tunnel-vision/rulebook) a [RulesPal Heavy Rain](https://rulespal.com/heat-heavy-rain/rulebook)
 
@@ -337,7 +341,7 @@ Hra má základní režim a pět pokročilých módů z druhé příručky (Pokr
 - Sezóny 1961 (3 závody), 1962 (3) a 1963 (4), nebo vlastní sezóna se 4 závody z namíchaných karet tratí a událostí. Doporučený start je sezóna 1961. Používají se moduly Garáž a Počasí & stav dráhy a přibude sponzorství, tiskový kout a událost z karty.
 - Na startovním roštu se po prvním závodě řadí podle mistrovských bodů. Auto se vylepšuje průběžně, před každým závodem se přidá jedna karta vylepšení z tržiště.
 - Sponzorské karty jsou jednorázová vylepšení. Získáš je u tiskového koutu: buď přejedeš jeho zatáčku s pomocí větrného pytle, nebo překročíš jeho rychlostní limit o 2 a více. Vylétneš-li, sponzorskou kartu nedostaneš.
-- Po závodě se do bodovací tabulky zapíší mistrovské body podle pořadí v síni slávy. Body jsou natištěné u síně slávy na plánu. Podle obrázků v příručkách dostane 1. místo 9 bodů, 2. místo 6, 3. místo 4 a 4. místo 3; potvrzuje to i příklad bodovací tabulky v pokročilé příručce na s. 9. Páté a šesté místo vypadá na 2 a 1 bod, ale na obrázku je to hůř čitelné ❓ \[ověřit podle plánu\]. Vítěz šampionátu má nejvíc bodů, při shodě rozhoduje lepší umístění v posledním závodě.
+- Po závodě se do bodovací tabulky zapíší mistrovské body podle pořadí v síni slávy. Body jsou natištěné u síně slávy na plánu. Podle obrázků plánu v příručkách (pokročilá s. 9, základní s. 3) dostane 1. místo 9 bodů, 2. místo 6, 3. místo 4, 4. místo 3, 5. místo 2 a 6. místo 1 bod. Vítěz šampionátu má nejvíc bodů, při shodě rozhoduje lepší umístění v posledním závodě.
 
 ### Turnajový mód
 
@@ -345,7 +349,7 @@ Hra má základní režim a pět pokročilých módů z druhé příručky (Pokr
 
 ### Počet hráčů
 
-Základní hra je pro 1–6 hráčů. Hustý déšť, Tunelové vidění a Kamenité cesty mají na titulní straně českých pravidel „+1“ a každé přináší sadu pro dalšího hráče; Days of Wonder u každého z nich uvádí 1–7 hráčů. Pravidla neříkají, zda lze sady z více rozšíření sčítat, proto počítej se 7 hráči. Asmodee.cz u Tunelového vidění uvádí 1–8, což žádné pravidlo nepotvrzuje ❓ \[ověřit\]. Rozšíření Legendy je pro 1–5 hráčů a s jeho kartami může závodit až 12 aut.
+Základní hra je pro 1–6 hráčů. Hustý déšť, Tunelové vidění a Kamenité cesty mají na titulní straně českých pravidel „+1“ a každé přináší sadu pro dalšího hráče; Days of Wonder u každého z nich uvádí 1–7 hráčů. Pravidla neříkají, zda lze sady z více rozšíření sčítat, proto počítej se 7 hráči. Obchody se rozcházejí a žádné pravidlo jejich údaje nepotvrzuje: Asmodee.cz uvádí u Tunelového vidění 1–8, Miniature Market až 9 hráčů se všemi třemi rozšířeními ❓ \[ověřit\]. Rozšíření Legendy je pro 1–5 hráčů a s jeho kartami může závodit až 12 aut.
 
 ## Rozšíření vydaná česky
 
@@ -367,7 +371,7 @@ Základní hra je pro 1–6 hráčů. Hustý déšť, Tunelové vidění a Kamen
 
 ### Co česky doložené není
 
-- ❓ **Počet hráčů při kombinaci rozšíření.** Česká pravidla ani Days of Wonder neříkají, zda lze sady pro dalšího hráče z více rozšíření sčítat. Hodnotu 1–8 u Tunelového vidění uvádí jen Asmodee.cz.
+- ❓ **Počet hráčů při kombinaci rozšíření.** Česká pravidla ani Days of Wonder neříkají, zda lze sady pro dalšího hráče z více rozšíření sčítat. Asmodee.cz uvádí u Tunelového vidění 1–8, Miniature Market až 9 se všemi třemi rozšířeními.
 - ❓ **Texty na kartách.** Česká pravidla všech čtyř rozšíření jsou doložená z PDF, karty samotné jsem v ruce neměl. Názvy vylepšení a sponzorů mimo pravidla proto neuvádím.
 - Obchody se rozcházejí, zda je Tunelové vidění první, nebo druhé rozšíření (Bohemian Games uvádí obojí). Podle roku vydání a Zatrolených her je druhé po Hustém dešti.
 - Další doplňky (promo karty, drobné balíčky) česky v žádném zdroji nejsou. Nevylučuji, že existují jen v angličtině.

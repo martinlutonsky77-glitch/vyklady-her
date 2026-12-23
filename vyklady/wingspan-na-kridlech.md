@@ -91,10 +91,10 @@ Po akci využij VE SVÉM TAHU efekty karet v téže řadě zprava doleva. Výjim
 3. 🔴 **Skladovaná potrava a zasunuté karty** nejsou v zásobě; nelze s nimi platit. Pravidla s. 7 a 9.
 4. 🔴 **Efekt je nepovinný, ale když ho využiješ, náklad musíš zaplatit.** Podle oficiálního FAQ Stonemaier (anglicky) lze výhodu odmítnout, náklad nikdy.
 5. **Kostky z krmítka** se podle FAQ Stonemaier vybírají po jedné, takže se mezi výběry dá přehazovat, když pravidla přehození dovolí (jediná kostka, nebo všechny stejné). Pravidla s. 7.
-6. **Opravy prvního vydání:** na webu Mindoku jsou ke stažení opravené karty z 1. vydání na přelepky. ❓ \[ověřit podle české krabice, které karty se týkají\]
+6. **Opravy prvního vydání:** na webu Mindoku jsou ke stažení opravené karty z 1. vydání na přelepky. Jde o kartu úkolu III · Kartografie a ptáky Bobolink kanadský, Orel bělohlavý a Nesyt americký.
 7. **Efekt V CIZÍM TAHU** si označ (třeba otočením karty), jinak ho při dlouhém čekání zapomeneš vyhodnotit, nebo ho použiješ dvakrát. Pravidla s. 5.
 
-❓ **\[ověřit\]** Vlákna z BGG jsem neotevřel (BGG blokuje automatický přístup), body 4–6 vycházejí z oficiálního FAQ Stonemaier a z pravidel.
+Body 4 a 5 potvrzuje oficiální FAQ Stonemaier, bod 6 soubor s opravenými kartami od Mindoku. Vlákna z BGG jsem neotevřel.
 
 ## Jádro hry
 
@@ -108,7 +108,7 @@ Po akci využij VE SVÉM TAHU efekty karet v téže řadě zprava doleva. Výjim
 
 ## První hra a příprava
 
-- **Video předem:** na stránce Stonemaier je odkaz na výklad Watch It Played. ❓ \[ověřit\] Video jsem neviděl.
+- **Video předem:** stránka s pravidly u Stonemaier odkazuje na [výklad Watch It Played](https://youtu.be/lgDgcLI2B0U) (anglicky). Video jsem neviděl.
 - **Přečti dvakrát:** česká pravidla s. 6–11 a přílohu (popis efektů a úkolů).
 - **Zkušebně sám:** 2–3 kola podle záložky Učíme se hrát.
 - **Pro skupinu:** první hra jen základ, zelená strana desky, otevřené karty ptáků pro nováčky, nebo Střemhlavý start.
@@ -122,6 +122,8 @@ Po akci využij VE SVÉM TAHU efekty karet v téže řadě zprava doleva. Výjim
 - Pravidla rozšíření (PDF): [Evropa](https://d2nh83hfsroc1i.cloudfront.net/wp-content/uploads/2020/03/05093453/ws-exe-rulebook-cz-mini-v2.pdf) · [Oceánie](https://d2nh83hfsroc1i.cloudfront.net/wp-content/uploads/2020/09/05093311/oceanie-pravidla-web-1.pdf) · [Asie](https://d2nh83hfsroc1i.cloudfront.net/wp-content/uploads/2022/10/05092527/na-kridlech-asie-pravidla-web.pdf) · [Asie, sólová hra](https://d2nh83hfsroc1i.cloudfront.net/wp-content/uploads/2022/10/05092526/na-kridlech-asie-solova-hra-pravidla-web.pdf)
 - [TLAMA games: Na křídlech](https://tlamagames.com/en/board-games/na-kridlech) · [Ptáci Britských ostrovů](https://www.tlamagames.com/en/board-games/na-kridlech--ptaci-britskych-ostrovu---fanouskovsky-balicek/)
 - [Stonemaier: Rules & FAQ](https://stonemaiergames.com/games/wingspan/rules/) · [Stonemaier: Wingspan](https://stonemaiergames.com/games/wingspan/)
+- [Pravidla sólové hry, česky (PDF u obchodu HRAS)](https://www.hras.cz/user/documents/upload/soubory/p1did1fvsbnol1bbthch1vgo1901b.pdf)
+- [Mindok: Klenoty Latinské Ameriky](https://mindok.cz/hra/na-kridlech-klenoty-latinske-ameriky-4-rozsireni/) · [Stonemaier: Americas Expansion](https://stonemaiergames.com/games/wingspan/wingspan-americas-expansion/) · [Stonemaier: Wingspan Pocket](https://stonemaiergames.com/games/wingspan/wingspan-pocket/)
 - [Compiled official rulings (BGG)](https://boardgamegeek.com/thread/2341967/compiled-official-rulings-reference-sheet-and-crow) – neotevřeno.
 
 
@@ -138,7 +140,7 @@ Po akci využij VE SVÉM TAHU efekty karet v téže řadě zprava doleva. Výjim
 Nauč se hru sám ze základní krabice. Rozlož ji podle taháku a první kola si zahraj za jednoho hráče bez soupeře, abys poznal tah. Sólovou hru proti virtuálnímu hráči si přidej, až základní tah ovládáš.
 
 - Rozlož stůl podle oddílu Příprava stolu na první záložce.
-- Podle českých pravidel Asie obsahuje základní hra listy Střemhlavý start a 10 karet ptáků se šedými rohy. Pokud je máš v krabici, použij je: provedou tě prvními tahy. ❓ \[ověřit podle české krabice\]
+- Podle českých pravidel Asie obsahuje základní hra listy Střemhlavý start a 10 karet ptáků se šedými rohy. Pokud je máš v krabici, použij je: provedou tě prvními tahy. ❓ \[ověřit podle české krabice; anglický vydavatel uvádí Swift-Start ve všech současných tiscích\]
 - 🔧 Hlavní myšlenka: každý pták, kterého vyložíš, přidá do řady jeden efekt a zlepší tím tu akci. Proto se vyplatí vykládat ptáky brzy.
 
 ## Komiks
@@ -311,7 +313,7 @@ Podle českých pravidel základní hry a rozšíření od Mindoku. Pravidla re�
 | Sólová hra s Oceánií / s Asií | 1 | sešity sólových pravidel | Virtuální hráč podle sešitu daného rozšíření. |
 | Střemhlavý start | 1–5 | listy a karty se šedými rohy | Výuková sada pro první tahy nováčků (podle pravidel Asie je součástí základní hry). Asie má pro Duet obdobné listy Rozlet ranního ptáčete. |
 
-❓ \[ověřit\] Samostatný sešit sólových pravidel základní hry jsem nemohl otevřít (web Mindoku blokuje automatické čtení). Popis sólové hry je ze sešitu pro Asii, který podle svého úvodu obsahuje i plná pravidla sólové hry ze základní hry.
+Popis sólové hry odpovídá českému sešitu sólových pravidel základní hry (autor David J. Stubley). Plná pravidla jsou i v sešitu pro Asii.
 
 ## Rozšíření a doplňky
 
@@ -322,7 +324,8 @@ Tady je to, co česky doložitelně vyšlo. „Doloženo“ znamená, že titul 
 | Perutě Evropy (1. rozšíření) | Wingspan: European Expansion | Ano, Mindok (2020), pravidla česky přečtena | 81 karet ptáků, 5 karet osobních úkolů, 5 destiček veřejných úkolů, efekt NA KONCI KOLA, karty vykládané naležato na dvě pole, efekty zvyšující interakci, 15 fialových vajec, krabička na všechny karty, nový zápisník | Po několika partiích základu. Karty zamíchej do balíčku. Doporučuje se zelená strana desky úkolů. |
 | Opeřená Oceánie (2. rozšíření) | Wingspan: Oceania Expansion | Ano, Mindok (2020), pravidla česky přečtena | 95 karet ptáků (číslo s písmenem O), nový žolíkový zdroj nektar, 5 nových voliér, efekt NA KONCI HRY, nelétaví ptáci s hvězdičkou jako žolíci pro osobní úkoly, nové úkoly, sešit sólových pravidel | Až budeš chtít změnit hru. Nektar nespotřebovaný do konce kola propadá, spotřebovaný se odkládá na pole voliéry a na konci hry se boduje. Jde zamíchat do základu i s Evropou. |
 | Hnízdem v Asii (3. rozšíření) | Wingspan Asia | Ano, Mindok (2022), česká pravidla a sólová pravidla přečtena | 90 karet ptáků, 14 karet osobních úkolů, 6 destiček pro Duet, mapa, 30 označovacích žetonů, 2 oboustranné voliéry | Jako rozšíření základu pro 6–7 hráčů (Hejno), nebo samostatně pro 1–2 hráče (sólo, Duet). Stránka Mindoku si odporuje (nahoře píše, že je nutná základní hra), pravidla říkají, že pro 1–2 hráče samostatná je. |
+| Klenoty Latinské Ameriky (4. rozšíření) | Wingspan: Americas Expansion | Ano, Mindok (2026), čtena jen stránka hry | 111 karet ptáků, 40 malých karet kolibříků a modul kolibříků, nektar jako žolíková potrava, nové úkoly, varianta zkrácené hry. Je potřeba základní hra. | Až budeš chtít novou mechaniku. Jde kombinovat s Evropou i Oceánií. |
 | Fanouškovské balíčky, sada A | Fan-Designed Bird Promo Packs | Ano, Mindok (2026, display se 6 balíčky), čtena jen stránka e-shopu | 6 × 25 nových ptáků: Další ptactvo Asie, Ptáci Kanady, Ptactvo pevninské Evropy, Ptáci Nového Zélandu, Ptáci Spojených Států, Ptáci Britských ostrovů | Do základní hry, kdykoli chceš víc ptáků. Samostatně se nehrají. |
-| Na křídlech: Do kapsy | (kapesní verze) | Ano, Mindok (2026), čten jen popis | Samostatná cestovní karetní hra, není rozšíření | Samostatně. ❓ \[ověřit\] |
+| Na křídlech: Do kapsy | (kapesní verze) | Ano, Mindok (2026), čten jen popis | Samostatná cestovní karetní hra pro 1–5 hráčů, není rozšíření | Samostatně. |
 
-❓ \[ověřit\] **Nedoloženo česky:** rozšíření Americas (FAQ Stonemaier ho uvádí mezi rozšířeními) a další anglické doplňky jsem na stránkách Mindoku nenašel. Mindok uvádí i hry *Na křídlech draků* a *Na ploutvích*, ale jsou to jiné hry, ne rozšíření.
+Mindok uvádí i hry *Na křídlech draků* a *Na ploutvích*, ale jsou to jiné hry, ne rozšíření.

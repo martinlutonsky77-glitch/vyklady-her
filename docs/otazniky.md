@@ -19,3 +19,8 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 
 ## Stav
 
+| Hra | Otazníky před → po | Datum | Důležité opravy |
+| --- | --- | --- | --- |
+| mars-teraformace-terraforming-mars | 9 → 0 | 23. 12. 2026 | sólo bez titulů a soutěží, startovní produkce, Hellas, pojmy podle MindOK |
+| wingspan-na-kridlech | 8 → 2 | 23. 12. 2026 | 4. rozšíření Klenoty Latinské Ameriky |
+| heat-pedal-to-the-metal | 16 → 11 | 23. 12. 2026 | body za 5. a 6. místo |
