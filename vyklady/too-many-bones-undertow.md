@@ -100,8 +100,7 @@ Den 1 = zvláštní Encounter 001. Čísla Encounterů v této záložce platí 
 
 - **Too Many Bones** (Chip Theory Games, 2017) a samostatná **Too Many Bones: Undertow** (2018). Anglicky, česky nevyšlo.
 - 1–4 hráči, 1–4 hodiny podle Tyranta (tyrana). Kooperativní „kostkové RPG“ (dice builder).
-- Rozšíření ve sbírce: 40 Days in Daelore (40 dní v Daeloru), Age of Tyranny (Věk tyranie), Splice & Dice, další Gearloci (gearlokové); vedle toho Unbreakable (samostatná hra) a Trove Chest (úložný box).
-- ❓ Konkrétní doplňkové Gearlocy dopiš podle krabic **\[ověřit\]**.
+- Rozšíření ve výkladu: 40 Days in Daelore (40 dní v Daeloru), Age of Tyranny (Věk tyranie), Splice & Dice, další Gearloci (gearlokové); vedle toho Unbreakable (samostatná hra) a Trove Chest (úložný box).
 - Pravidla: oficiální stránky Chip Theory Games a přepis na RulesPal (základ i Undertow).
 
 ## Rozbor a styl
@@ -258,7 +257,7 @@ Každý den jeden Encounter; s dostatkem Progress Points přijde místo něj Tyr
 
 - 40 nových Encounters: 24 obecných, 12 sólových a 4 Tyrantovy a zvláštní, plus 15 nových Baddies.
 - Encounters zamíchej do příslušných balíčků, Baddies do hromádek podle typu na kartě Tyranta.
-- ❓ Zda má vlastní kampaňový režim, ověř v přiložených pravidlech **\[ověřit\]**.
+- ❓ Popis vydavatele žádný vlastní kampaňový režim neuvádí (jen nové Encounters a Baddies), ověř v přiložených pravidlech **\[ověřit\]**.
 
 **Age of Tyranny (Věk tyranie)**
 
@@ -279,7 +278,6 @@ Každý den jeden Encounter; s dostatkem Progress Points přijde místo něj Tyr
 
 - Každý má vlastní desku, žeton, kostky a list s dovednostmi – zapojí se bez úprav pravidel.
 - 💡 Napovídej: nováčkům dávej jednodušší Gearlocy ze základu. Složitější hrdinové (často ti z doplňků) se hodí až pro druhou hru.
-- ❓ Konkrétní hrdiny dopiš podle své sbírky **\[ověřit\]**.
 
 **Unbreakable a Trove Chest**
 

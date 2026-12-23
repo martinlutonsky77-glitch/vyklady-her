@@ -11,8 +11,8 @@
 
 - České vydání: Válka v Říši divů (Tlama Games), 2–5 hráčů.
 - Rozšíření Úlomky šílenství: 24 obyvatel, 12 karet Čaj a sušenky, 10 úkolů, odměna za první bitvu, zkažená kovárna, žetony „10×“.
-- Pojmy a pravidla základní hry jsou ověřené podle českých pravidel TLAMA games (viz Zdroje); rozšíření je popsané podle obchodů a přehledů.
-- Další existující rozšíření: Caterpillar & White Queen; ve sbírce není.
+- Pojmy a pravidla základní hry jsou ověřené podle českých pravidel TLAMA games (viz Zdroje); rozšíření Úlomky šílenství podle oficiálních českých pravidel od TLAMA games.
+- Další existující rozšíření: Caterpillar & White Queen; výklad je nepopisuje.
 
 ## Rozbor a styl
 
@@ -54,6 +54,7 @@
 - [Tlama Games: Válka v Říši divů + Úlomky šílenství](https://www.tlamagames.com/en/board-games/valka-v-risi-divu-ulomky-silenstvi-2/)
 - [Hras.cz: Úlomky šílenství](https://www.hras.cz/fantasy-hry/valka-v-rsi-divu-ulomky-silenstvi)
 - [Miniature Market: Shards of Madness](https://www.miniaturemarket.com/wonderlands-war-shards-madness-expansion-dcgww01002.html)
+- [Zatrolené hry: Úlomky šílenství, oficiální česká pravidla od TLAMA games](https://www.zatrolene-hry.cz/spolecenska-hra/valka-v-risi-divu-ulomky-silenstvi-14511/k-stazeni/oficialni-cz-pravidla-tlama-games-17797/)
 
 
 ---
@@ -216,13 +217,14 @@ Přívrženci sílu nepřidávají, ale chrání před přestřelením: čím v�
 | Co přidává | Jak to hraje |
 | --- | --- |
 | 24 nových obyvatel Říše divů | silné efekty ve fázi války kolem získávání, rozdávání a odhazování úlomků, za cenu šílenství |
-| 10 úkolů | nové typy: skutek velitele a dvojitý skutek |
-| Odměna za první bitvu | oboustranná karta pro vítěze první bitvy |
+| 10 úkolů | dva nové typy: skutek velitele (splníte ho v kterékoli oblasti, kde je na konci bitvy váš velitel) a úkol s dvojitým skutkem (dva skutky bez cílů, v libovolném pořadí; každý za 3 VB a za oba ještě 3 VB) |
+| Odměna za první bitvu | oboustranná karta: vítěz první bitvy v každém kole získá odměnu z horní strany; při remíze ani když všichni přestřelí ji nedostane nikdo |
 | Modul **Čaj a sušenky** (12 karet) | asymetrický začátek: každý začíná s jiným obyvatelem a bonusem |
-| Zkažená kovárna (Corrupted Forge) | alternativní karta kovárny ❓ **\[ověřit\]** |
-| Žetony úlomků „10×“ | hodnota 10 pro velké hromady úlomků |
+| Zkažená kovárna (Corrupted Forge) | nahradí kartu kovárny: při kování můžete získat 1 úlomek a ukovat vyčerpaný žeton místo aktivního (platí pro žetony kovárny i pro pole kovárny na bojové stupnici) |
+| 8 žetonů úlomků s hodnotou 10 | pro velké hromady úlomků |
 
-- Přesná pravidla nových karet jsou v příručce rozšíření ❓ **\[ověřit\]** v krabici.
+- **Příprava:** nové karty obyvatel nahradí všechny původní (ve dvou odeberte Jednorožce a Hodinky Bílého králíka), 10 nových úkolů se zamíchá do balíčku úkolů, karta kovárny se vymění za zkaženou a karta odměny za první bitvu začíná stranou „Odolej šílenství“. Stranu pro další kolo pak volí nový začínající hráč.
+- Části rozšíření lze kombinovat libovolně; karty čaje a sušenek jdou použít i se samotnou základní hrou.
 - Do první hry rozšíření nepřidávejte. Od druhé hry začněte modulem Čaj a sušenky, je nejjednodušší.
 
 💡 Napovídej: „S tímto rozšířením jde úlomky i rozdávat soupeřům. Hlídejte, kdo má na konci dýchánku nejvíc.“

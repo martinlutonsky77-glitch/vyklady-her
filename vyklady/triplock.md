@@ -63,12 +63,11 @@ Komiks ukazuje jeden tah od tajné volby Sequence až po odměnu. Use a Skill (p
 
 ## Vydání a zdroje
 
-- **Vydání:** anglické, Chip Theory Games. Rozšíření: The Factory, The Royal HQ a The Estates Solo Pack (sólové balíčky), tedy Episodes (epizody) 2–4. Uživatel vlastní všechny tři. Autoři: Adam Carlson a Josh Carlson, psal Josh Wielgus.
+- **Vydání:** anglické, Chip Theory Games. Rozšíření: The Factory, The Royal HQ a The Estates Solo Pack (sólové balíčky), tedy Episodes (epizody) 2–4. Autoři: Adam Carlson a Josh Carlson, psal Josh Wielgus.
 - **Pravidla:** výklad je psaný podle oficiálního PDF Triplock Rulebook (16 stran) z podpory vydavatele. Přečten celý. RulesPal jsem použil jen jako doplněk (seznam obsahu krabice). Pravidla Episodes 2–4 jsou na kartách Room (místnost) a Character (postava). PDF jsou ke stažení u vydavatele a přečetl jsem je všechna. Samostatný rulebook k Solo Packs jsem na stránce podpory nenašel.
 - **FAQ a errata:** na stránce podpory vydavatele pro Triplock nejsou, jen odkazy na pravidla a karty Episodes. Obecná podpora FAQ k Triplocku neobsahuje.
-- **BoardGameGeek:** fórum pravidel jsem nemohl otevřít (403), takže diskuse z BGG výklad nezohledňuje.
-- **Výuka na videu:** žádné výukové video jsem nenašel.
-- **NotebookLM:** o sešitu ke hře nevím. Evidence sbírky Herní Kallax nebyla dostupná. ❓ \[doplň odkaz, máš-li sešit.\]
+- **BoardGameGeek:** z fóra pravidel jsem prošel vlákna k nejasným místům; odpověď autora se týká přehledových karet.
+- **Výuka na videu:** vydavatel na BGG doporučuje videa autorů a kanálu Rolling Solo, obsah jsem neověřil.
 
 ## Rozbor a styl
 
@@ -77,11 +76,11 @@ Komiks ukazuje jeden tah od tajné volby Sequence až po odměnu. Use a Skill (p
 - **Bodování:** dvě cesty ke konci hry, 10 Points nebo 5 Diagrams. Points dávají Diagrams a dráha PTS.
 - **Styl výkladu: celý výklad najednou, pak hrát.** Tah má jen tři části a málo výjimek. Složité je to, že víš jen část informací a že orientace karet Diagram rozhoduje. Proto je nejlepší ukázat jeden celý tah na komponentách (viz Komiks v záložce Učíme se hrát).
 - **Mapa předem a bloky:** nepoužívám. Tah se vejde do jednoho obrázku.
-- **Odhad délky:** výklad zhruba 5–8 minut, první hra Head-to-Head přibližně 30 minut. ❓ \[ověřit, 30 minut je udáváno u prodejců, ne v pravidlech.\]
+- **Odhad délky:** výklad zhruba 5–8 minut, první hra Head-to-Head přibližně 30 minut (odhad; 30 minut udávají prodejci, ne pravidla).
 
 ## Pozor na
 
-Seznam vychází z pravidel, ne z diskusí BGG (nedostupné).
+Seznam vychází z pravidel, u bodu 9 z vyjádření autora na BoardGameGeek.
 
 1. **Orientace karty Diagram** rozhoduje, která Sequence (varianta úkolu) platí. Pravidla ji nazývají „very important“ (str. 4).
 2. **Chybný pokus o Diagram** ho zahodí a ukončí tah (str. 7).
@@ -91,12 +90,13 @@ Seznam vychází z pravidel, ne z diskusí BGG (nedostupné).
 6. **Skill: dráha PTS a ACT**: jedno místo za tah, předčasné sundání korálku ztratí postup. Reset přesune i soupeřův korálek (str. 11–12).
 7. **Solo a Co-op**: Hidden Lock Area je vpravo a Trap a Countermeasure se nepoužívají, pokud to Room nezmíní (str. 15).
 8. **Episodes 2–4:** karta Room může přebit základní pravidla (v Factory Room 1 nejde Disarm Failsafe) a předepisuje přípravu i pořadí tahů. Před každou Room přečti celou kartu (viz Rozšíření v záložce Výklad).
+9. **Reference cards z druhého tisku** mají u Expose chybně Visible Lock Area místo Hidden Lock Area (autor na BoardGameGeek).
 
-❓ \[ověřit\] Dotazy z BGG a případné oficiální výklady nejasností (např. co přesně spouští Trap a Countermeasure, zda se po Reset obnoví postup na dráze PTS a ACT) jsem neověřil.
+❓ \[ověřit\] Na fóru pravidel BoardGameGeek jsem nenašel odpověď, co obecně spouští Trap a Countermeasure (záleží na textu karty) a zda se po Reset obnoví postup na dráze PTS a ACT.
 
 ❓ \[ověřit\] Kolik Points a jaké odměny dávají jednotlivé Diagrams, v textu pravidel není. Je to jen na kartách.
 
-❓ \[ověřit\] Můj překlad pojmů do češtiny ve slovníčku je pracovní. Na komponentách je vše anglicky.
+Český překlad pojmů ve slovníčku je pracovní, na komponentách je vše anglicky.
 
 ## Jádro hry
 
@@ -123,7 +123,7 @@ Seznam vychází z pravidel, ne z diskusí BGG (nedostupné).
 - [Podpora Triplock, Chip Theory Games](https://chiptheorygames.com/pages/support/triplock): odkazy na pravidla a karty Episodes. FAQ ani errata tam nejsou.
 - [RulesPal, Triplock rulebook](https://rulespal.com/triplock/rulebook): přepis pravidel, použit jen jako doplněk (seznam obsahu krabice).
 - Karty Episodes 2–4 (ke stažení u vydavatele, použity pro oddíl Rozšíření, příběhový text nepřebírám): [The Factory, příběhové karty](https://www.dropbox.com/s/0torbovdgzm11as/Triplock_E2_FactoryStoryCards.pdf?dl=0), [The Factory, karty Room](https://www.dropbox.com/s/qd1uw68u2kryjti/Triplock_E2_FactoryCards.pdf?dl=0), [The Royal HQ, příběhové karty](https://www.dropbox.com/s/d2lengv692bjzu0/Triplock_E3_RoyalHQStoryCards.pdf?dl=0), [The Royal HQ, karty Room](https://www.dropbox.com/s/o8t4y7v7z9jifsv/Triplock_E3_RoyalHQCards.pdf?dl=0), [The Estates, příběhové karty](https://www.dropbox.com/s/o9fi537ifayfbad/Triplock_E4_EstatesStoryCards.pdf?dl=0), [The Estates, karty Room](https://www.dropbox.com/s/8djvjoesmnf0x8e/Triplock_E4_EstatesCards.pdf?dl=0).
-- BoardGameGeek: fórum pravidel jsem otevřít nemohl (403), další stránky jsem už nezkoušel. Výuková videa: nenalezena.
+- [BoardGameGeek, fórum Rules](https://boardgamegeek.com/boardgame/229791/triplock/forums/66): vybraná vlákna, hlavně [chyba na Reference cards](https://boardgamegeek.com/thread/1906705) (odpověď autora). Výuková videa: podle příspěvku vydavatele na BGG existují od autorů i kanálu Rolling Solo, neprohlédl jsem je.
 
 
 ---
@@ -240,6 +240,8 @@ Oct 31, 2026 · @Promens
 | **Expose** (odkrýt) | Podíváš se na Mechanism v Hidden Lock Area a na jeho horní Failsafe, ten sloupek obrátíš a pak provedeš Rotate (posun řady): každý ze čtyř sloupků se posune o jedno místo doleva a nejlevější přejde na opačný konec. Musíš udělat všechny tři kroky. |
 | **Diagram** (akce s kartami) | Vyber jedno: Reveal (ukázat), Conceal (skrýt) nebo Alter (přetočit) libovolný Diagram, i soupeřův. |
 
+🔴 **Chyba na přehledové kartě:** ve druhém tisku mají obě Reference cards u Expose napsáno Visible Lock Area, správně je Hidden Lock Area (skrytá část zámku), jak říkají pravidla. Potvrdil to autor Josh Carlson na BoardGameGeek. Deluxe playmaty jsou v pořádku.
+
 💡 Z popisu Rotate plyne, že sloupek z Hidden Lock Area se po Expose vždy dostane do Visible Lock Area. Když máš Hidden Lock Area po pravé ruce, skryje se tvůj nejlevější sloupek. Když ji máš po levé ruce, skryje se sloupek, který s ní sousedí. Obrázek přípravy v pravidlech (str. 5) má Hidden Lock Area po pravé ruce prvního hráče, soupeř naproti ji má tedy po levé.
 
 ### Krok 4 · Diagram
@@ -273,7 +275,7 @@ Sequence může být tří druhů:
 
 🗣️ „Hra končí, jakmile někdo má 10 Points nebo 5 dokončených Diagrams.“
 
-Points se sledují na Points card, kterou položíš k Character card. Ukazatelem je symbol klíče na Character card. Po každém zisku Points z Diagramu nebo z dráhy PTS ji hned přenastav. ❓ \[ověřit: bez Character pravidla neříkají, čím Points card ukazovat. Zapisuj si Points, jak ti vyhovuje.\] ❓ \[ověřit podle karet: kolik Points a jaké odměny dávají jednotlivé Diagrams, v textu pravidel není.\]
+Points se sledují na Points card, kterou položíš k Character card. Ukazatelem je symbol klíče na Character card. Po každém zisku Points z Diagramu nebo z dráhy PTS ji hned přenastav. Bez Character pravidla neříkají, čím na Points card ukazovat, takže si Points zapisuj, jak ti vyhovuje. ❓ \[ověřit podle karet: kolik Points a jaké odměny dávají jednotlivé Diagrams, v textu pravidel není.\]
 
 🗣️ (shrnutí, 20 s) „Zámek je skrytý a znají ho jen ti, kdo se na něj podívali. V tahu hoď kostkami, přeházej sloupky, zkus dokončit svůj Diagram a přidej Skill. Kdo první dokončí pět Diagrams nebo získá deset Points, vyhrál.“
 

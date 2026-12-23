@@ -39,7 +39,7 @@ Podle českých pravidel a podle toho, kde se pravidla opakují nebo zdůrazňuj
 7. **Konec hry:** dohrává se kolo a ještě jedno, aby měli všichni stejně tahů. Odhalení obou karet je Rozpolcené království (s. 23).
 8. **Průběžné body:** na plánu žádná stupnice není, nikdo nevidí, kdo vede (recenze Meeple Mountain, odkaz ve Zdrojích).
 
-❓ **\[ověřit\]** Vlákna na BoardGameGeek (Rules) jsem nemohl otevřít, BGG vrací chybu 403. Seznam proto vychází z textu pravidel, nikoli z diskuse hráčů. Oficiální FAQ ani errata jsem nenašel (renegadegamestudios.com, tlamagames.com, vyhledávání).
+Seznam vychází z textu pravidel. Fórum Rules na BoardGameGeek jsem prošel jen po názvech vláken a ověřil z něj [konec hry a bodování ve dvou](https://boardgamegeek.com/thread/3621496). Oficiální FAQ ani errata jsem nenašel (renegadegamestudios.com, tlamagames.com, vyhledávání).
 
 **Odhalení karty chudoby nebo blahobytu:** česká ani anglická pravidla neříkají jednou větou, že se karta odhalí vyčerpáním hromádky na ní. Plyne to ale ze s. 8–9: na kartu se položí daný počet karet, zbytek pod ni, karty se berou svrchu a tenčící se balíček podle pravidel odhalení uspišuje. Je to tedy výklad, ale pevně opřený o text.
 
@@ -58,7 +58,7 @@ Podle českých pravidel a podle toho, kde se pravidla opakují nebo zdůrazňuj
 - **Podoba první hry:** doporučuji první hru sólo proti virtuálnímu hráči, nebo hru ve dvou s Pomocnou kartou u každého. Bez rozšíření. (Toto je moje doporučení, ne pravidlo.)
 - **Co koučovat v prvních kolech:** při výběru karty ať si hráč řekne, kam chce dojít. U každé akce ať si spočítá symboly a doplatek. Na zločince ať si dá pozor od prvního zamíchání. (Také moje doporučení.)
 - **Příprava vysvětlovače:** přečti česká pravidla dvakrát, zvlášť Tah hráče (fáze 3 a hrad), Dluhy a smlouvy a Závěrečné bodování. Odehraj 2–3 kola sólo s komiksem po ruce.
-- **Video:** ověřené video k této hře jsem nenašel. ❓ \[ověřit\] Najdi si anglické ukázkové video a porovnej s českými pravidly, pojmy neber z něj.
+- **Video:** ověřené video k této hře jsem nenašel. Najdi si anglické ukázkové video a porovnej s českými pravidly, pojmy neber z něj.
 - **NotebookLM:** nahrát české PDF pravidel, tuto příručku a PDF pravidel rozšíření (odkazy ve Zdrojích).
 
 ## Zdroje
@@ -375,7 +375,7 @@ Pravidla popisují jeden základní režim pro 2 až 4 hráče a sólo hru proti
 | Rozšíření | Co přidává | Česky? | Kdy zapojit |
 | --- | --- | --- | --- |
 | **Královský klíčník** | Podle pravidel: 3 veřejné budovy (postavíš je na místo své stojící budovy stejného druhu, každá jde postavit jen jednou, dávají trvalou schopnost a body). 18 truhel pod poli desky (bonus podle karty nad truhlou, na konci 2, 5 nebo 9 VB za 1, 2 nebo 3 truhly). Řada 3 významných měšťanů, které lze efektem získat zdarma. Dále 4 nové desky hráčů, 12 počátečních měšťanů (nahrazují tovaryše, ručitelku a obchodníka), 20 neutrálních a 10 významných měšťanů, 5 karet hráčů, 5 rukopisů a materiál pro sólo hru. | Ano, TLAMA games 2022, pravidla česky. Vyprodáno. | Po několika hrách základu. Mění začátek (noví počáteční měšťani) i dění na plánu. |
-| **Brány bohatství** | Podle pravidel: deska rukopisů pro každého (opsané rukopisy přikládáš do sloupků podle stuhy a odemykáš schopnosti). 24 královských rozkazů a 24 cizinců (rozkaz vyložený na desku po odchodu přivítá cizince do balíčku a ten na konci dává VB; rozkaz zničený z ruky cizince vyžene a dá 3 mince). Karty stavitelských bonusů pro prvního se 3 různými a prvního se 3 stejnými budovami. Dále 6 karet hradního pána místo původní, 28 neutrálních a 5 významných měšťanů, 5 rukopisů a karta pro sólo hru. | Ano, TLAMA games 2022, pravidla česky. Vyprodáno. | Po několika hrách základu. Jedna recenze ho považuje za o něco složitější na zapojení než Královský klíčník (❓ není ověřeno). |
+| **Brány bohatství** | Podle pravidel: deska rukopisů pro každého (opsané rukopisy přikládáš do sloupků podle stuhy a odemykáš schopnosti). 24 královských rozkazů a 24 cizinců (rozkaz vyložený na desku po odchodu přivítá cizince do balíčku a ten na konci dává VB; rozkaz zničený z ruky cizince vyžene a dá 3 mince). Karty stavitelských bonusů pro prvního se 3 různými a prvního se 3 stejnými budovami. Dále 6 karet hradního pána místo původní, 28 neutrálních a 5 významných měšťanů, 5 rukopisů a karta pro sólo hru. | Ano, TLAMA games 2022, pravidla česky. Vyprodáno. | Po několika hrách základu. Jedna recenze ho považuje za o něco složitější na zapojení než Královský klíčník (názor jedné recenze). |
 | **Sběratelská krabice** | Podle stránky TLAMA games (pravidla nejsou online): krabice s insertem na základ i oba doplňky, který počítá i s obalenými kartami, a 12 promo položek: 4 významní měšťané, 4 cizinci a 4 truhly. Promo položky fungují jen s oběma doplňky. | Ano, TLAMA games 2022, podle stránky skladem. Obchod Hras.cz ji popisuje jen jako úložný box. | Až máš oba doplňky. |
 
 ❓ **\[ověřit\]** O společné hře s oběma doplňky a o použití promo položek jsem v PDF nic nenašel, ověř to v krabici. PDF jsem četl jako text, takže ikony na truhlách a kartách ber z obrázků v pravidlech. Doporučení „kdy zapojit“ je můj názor, ne pravidlo.

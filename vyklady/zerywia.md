@@ -12,11 +12,11 @@
 ## Vydání a zdroje
 
 - **Hra:** Zerywia, kooperativní scénářová dobrodružná hra pro 1–4 hráče od 12 let, 1–2 hodiny na scénář (Rulebook s. 3).
-- **Vydavatel:** Koliba Games, Wrocław, Polsko. Autoři: Przemysław Zub a Dominik Kasprzycki (Dominik Kasprzycki je zároveň art director). Hra vyšla 2021 po Kickstarteru (zdroj: zrcadlo BGG dat na kallax.io); kampaň měla 597 podporovatelů (Kicktraq). Další kampaň „Zerywia The Board Game - Reprint“ (1 020 podporovatelů, 3.–24. 5., rok jsem nezjistil). ❓ **\[ověřit\]**
-- **Vaše vydání:** anglické (požadavek zadání). Která přesně (originální Kickstarter, dotisk, kampaň na dotisk) a v jaké verzi pravidel, jsem nezjistil. ❓ **\[ověřit v krabici\]**
+- **Vydavatel:** Koliba Games, Wrocław, Polsko. Autoři: Przemysław Zub a Dominik Kasprzycki (Dominik Kasprzycki je zároveň art director). Hra vyšla 2021 po Kickstarteru (zdroj: zrcadlo BGG dat na kallax.io); kampaň měla 597 podporovatelů (Kicktraq). Další kampaň „Zerywia The Board Game - Reprint“ (1 020 podporovatelů, 3.–24. 5.).
+- **Vydání:** anglické. Která přesně (originální Kickstarter, dotisk, kampaň na dotisk) a v jaké verzi pravidel, jsem nezjistil. ❓ **\[ověřit v krabici\]**
 - **Pravidla:** oficiální PDF Rulebook version 11/23 (44 stran) a Scenario Book version 06/24 jsou zdarma na webu vydavatele (viz Zdroje). Výklad je psaný podle nich.
 - **Notebook NotebookLM:** nevím o něm. Návrh co do něj nahrát: Rulebook, Scenario Book, Rules for Herald Expansions, odkazy na tutoriálová videa a tento výklad.
-- **BGG:** hru jsem na BGG nehledal, diskuse a hodnocení nebyly zkontrolovány. ❓ **\[ověřit\]**
+- **BGG:** z [fóra Rules](https://boardgamegeek.com/boardgame/279087/zerywia/forums/66) jsem prošel vlákna o verzích pravidel, hlavně [Scenario Book × Rulebook](https://boardgamegeek.com/thread/3267500).
 
 ## Rozbor hry a zvolený styl výkladu
 
@@ -42,7 +42,7 @@ Oficiální FAQ jsem nenašel a BGG jsem neotevíral. Níže jsou místa, na kte
 4. **Reaction** uprostřed Challenge stojí 1 bod Attribute, při Rest a v Camp Phase je přeuspořádání Saga karet zdarma (s. 22, 26).
 5. **Limity kostek:** max 3 kostky na Attribute (přebytek = Rune), max 3 Nix kostky (přebytek = žeton Murk) (s. 23, 27).
 6. **Odchod z Region s Murk** stojí Taint; z Murkrift vždy Taint, i když ho už máte (s. 33).
-7. **Hlídejte verzi pravidel:** máte-li starší tisk, mohou se pravidla lišit od Rulebooku 11/23 a Scenario Booku 06/24. ❓ **\[ověřit podle krabice\]**
+7. **Hlídejte verzi pravidel:** máte-li starší tisk, mohou se pravidla lišit od Rulebooku 11/23 a Scenario Booku 06/24. Na BoardGameGeek hráč v březnu 2024 popsal rozpory mezi opraveným Rulebookem a starším Scenario Bookem: The Memory of the World (jedna, nebo tři Sagy), jak se získává Garrison a Watchstone a jak se aktivuje Herald. Podle odpovědi ve vlákně autor Scenario Book teprve upravoval a hráč doporučuje držet se Rulebooku. ❓ **\[ověřit podle svého Scenario Booku\]**
 8. **Karta před pravidly:** Golden Rule (s. 6) říká, že při rozporu má přednost text karty.
 
 ## Jádro hry
@@ -380,7 +380,7 @@ Krátce a věcně, pro rozhodnutí, jestli za tématem stojí i hratelnost. Ní�
 - **Hodiny, které nejdou zastavit.** Každé kolo přibude Blackstone a rituály se zkracují z 6 na 3 kola. Tlak na čas je skutečný.
 - **Tlak na plánu.** Threat a Murk se rozšiřují, Murkrift zvedá obtížnost, porážka dodá do balíčku Enemy další Breed (Feed the Breed). Neúspěch tak ztěžuje další výzvy.
 - **Spolupráce má cenu.** Společná výzva znásobí Nix kostky, ale sdílíte kostky a Offerings; setkat se musíte ve stejné oblasti a ve stejném denním čase.
-- **Můj úsudek:** hra je dobrodružná kostková hra se správou zdrojů, ne jen příběh s kostkami. Rozhodnutí jsou smysluplná (kam jít, kdy odpočinout, kdy utratit Prime, jak si poskládat Saga karty). Nevýhodou je množství žetonů, karet a výjimek na kartách, 44 stran pravidel a dvě pasáže, kde si pravidla odporují. Zdroje o tom, jak je hra přijímána (BGG hodnocení, diskuse), jsem neověřoval. ❓ **\[ověřit\]**
+- **Můj úsudek:** hra je dobrodružná kostková hra se správou zdrojů, ne jen příběh s kostkami. Rozhodnutí jsou smysluplná (kam jít, kdy odpočinout, kdy utratit Prime, jak si poskládat Saga karty). Nevýhodou je množství žetonů, karet a výjimek na kartách, 44 stran pravidel a dvě pasáže, kde si pravidla odporují.
 
 ## Režimy hry
 

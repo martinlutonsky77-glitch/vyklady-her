@@ -162,7 +162,7 @@ Pozor: u karet jako „modrá je menší než 3“ platí, že ostatní barvy mo
 - **Vydání:** české, MINDOK. Originál vydává Le Scorpion Masqué, autoři Yoann Levet a Fabien Gridel (podle pravidel). Jen základní hra, žádná rozšíření.
 - **Obsah krabice** (podle popisu českého prodejce): deska verifikátorů se stojanem na děrné štítky, 45 děrných štítků, 48 karet kritérií, 95 výsledkových karet, 50 poznámkových listů, 4 zástěny a stírací fix.
 - **Pravidla:** oficiální pravidla jsou k dispozici česky i anglicky (příručka s 20 zadáními). České pojmy jsou z oficiálních českých pravidel MINDOK (8 stran).
-- **Diskuse na BoardGameGeek:** web vrátil 403, proto „Pozor na“ níže vychází jen z pravidel ❓ \[ověřit na BGG\].
+- **Diskuse na BoardGameGeek:** [fórum Rules](https://boardgamegeek.com/boardgame/356123/turing-machine/forums/66), vybraná vlákna. Hráči tam potvrzují, že se [na verifikátory ptáš po jednom](https://boardgamegeek.com/thread/3578734) a další si vybereš až po odpovědi.
 
 ## Rozbor hry a zvolený styl výkladu
 
@@ -174,10 +174,10 @@ Pozor: u karet jako „modrá je menší než 3“ platí, že ostatní barvy mo
 
 ## Pozor na
 
-Vychází z oficiálních pravidel, kde jsou tyto body zdůrazněné (BGG nebylo dostupné, viz výše).
+Vychází z oficiálních pravidel, kde jsou tyto body zdůrazněné (z BGG je jen postupné kladení otázek v bodě 2).
 
 1. ✓ neznamená, že číslice je přesně ta z návrhu. Pravidla na to upozorňují u více karet. → Tahák, Blok 3.
-2. Návrh se během kola nemění a ptát se smíš nejvýše tří verifikátorů. → Tahák, Blok 2.
+2. Návrh se během kola nemění a ptát se smíš nejvýše tří verifikátorů, a to po jednom. → Tahák, Blok 2.
 3. Odpověď každé otázky se zapisuje povinně (V nebo X). Počet otázek rozhoduje, když kód najde víc hráčů. → Tahák, Blok 2.
 4. Výsledkovou kartu vraťte ihned před správný verifikátor. Pomáhá zaškrtnutí písmene na rubu karty.
 5. U karet na opakování čísel (20 a 21) verifikátor neví, která barva se opakuje ani jaké je to číslo.
@@ -242,7 +242,7 @@ Nov 6, 2026 · @Promens
 🗣️ „Každé kolo je stejné a hrajeme ho všichni současně.“
 
 1. **Složíš návrh.** Vezmeš tři děrné štítky různých barev, modrý, žlutý a fialový, a přiložíš je přes sebe. Tím máš návrh kódu, třeba modrá 3, žlutá 4, fialová 1. Návrh zapíšeš na poznámkový list.
-2. **Ptáš se.** Za kolo se smíš zeptat nejvýše tří verifikátorů a celé kolo máš stejný návrh. Výsledkovou kartu verifikátoru vložíš pod děrné štítky a zarovnáš ji podle značek v rozích. Děrné štítky se přes sebe překryjí tak, že zbude jediný otvor, a v něm vidíš odpověď: ✓ (návrh pravidlo splnil), nebo ✗ (nesplnil). Odpověď hned zapíšeš na list (V nebo X) a výsledkovou kartu vrátíš před správný verifikátor.
+2. **Ptáš se.** Za kolo se smíš zeptat nejvýše tří verifikátorů, po jednom (další si vybereš až po odpovědi), a celé kolo máš stejný návrh. Výsledkovou kartu verifikátoru vložíš pod děrné štítky a zarovnáš ji podle značek v rozích. Děrné štítky se přes sebe překryjí tak, že zbude jediný otvor, a v něm vidíš odpověď: ✓ (návrh pravidlo splnil), nebo ✗ (nesplnil). Odpověď hned zapíšeš na list (V nebo X) a výsledkovou kartu vrátíš před správný verifikátor.
 3. **Odvozuješ.** Děrné štítky vrátíš do stojanu, projdeš odpovědi a zapíšeš si, co už víš. Škrtáš číslice, které nemohou být v kódu, a zkoušíš, jestli už kód znáš.
 4. **Konec kola.** Až všichni dokončí otázky i úvahy, každý natáhne zavřenou pěst a společně počítáte do tří. Na tři ukážete palec: nahoru, když si myslíte, že kód znáte, jinak dolů. Nikdo nahoru? Začne další kolo. Někdo nahoru? Jde se na ověření kódu.
 

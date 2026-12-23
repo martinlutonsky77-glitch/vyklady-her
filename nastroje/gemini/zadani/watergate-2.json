@@ -1,16 +1,16 @@
 {
   "hra": "Watergate",
   "styl": "americký novinový a kancelářský svět sedmdesátých let, retro tisk, tlumená hnědá, hořčicová a petrolejová, papírové složky a psací stroje",
-  "rekvizity": "dlouhá stopa, žeton iniciativy, černý žeton hybnosti, barevný žeton důkazu, karta, nástěnka se špendlíky",
+  "rekvizity": "dlouhá stupnice, žeton iniciativy, černý žeton vlivu, barevný žeton důkazu, karta, nástěnka se špendlíky",
   "povolene": "čísla uvedená v textech",
-  "alt": "Schéma Watergate – pátrací stopa, hodnota karty, pole 5, konec kola a výhry obou stran",
+  "alt": "Schéma Watergate – stupnice vývoje, hodnota karty, pole 5, konec kola a výhry obou stran",
   "schema": {
-    "nadpis": "Přetahování na pátrací stopě",
+    "nadpis": "Přetahování na stupnici vývoje",
     "usporadani": "nahoře široký rámeček se stopou: uprostřed pole 0, vlevo pět polí k redaktorovi, vpravo pět polí k Nixonovi; pod ním rámečky Karta, Pole 5 a Konec kola v řadě; dole vlevo Výhra redaktora a dole vpravo Výhra Nixona",
     "ramecky": [
       {
-        "nadpis": "Pátrací stopa",
-        "text": "Na poli 0 začíná iniciativa, hybnost a skryté důkazy.",
+        "nadpis": "Stupnice vývoje",
+        "text": "Na poli 0 začíná iniciativa, vliv a skryté důkazy.",
         "videt": "stopa s jedenácti poli a žetony uprostřed"
       },
       {
@@ -25,8 +25,8 @@
       },
       {
         "nadpis": "Konec kola",
-        "text": "Bereš žetony na své straně; důkazy z pole 0 jdou do pytlíku.",
-        "videt": "pytlík a špendlík"
+        "text": "Bereš žetony na své straně; důkazy z pole 0 jdou do sáčku.",
+        "videt": "sáček a špendlík"
       },
       {
         "nadpis": "Výhra redaktora",
@@ -35,7 +35,7 @@
       },
       {
         "nadpis": "Výhra Nixona",
-        "text": "Pět žetonů hybnosti na kartě hybnosti.",
+        "text": "Pět žetonů vlivu na kartě vlivu.",
         "videt": "pět černých žetonů v řadě"
       }
     ],

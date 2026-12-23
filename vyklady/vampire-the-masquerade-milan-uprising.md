@@ -14,8 +14,8 @@
 - **Obsah krabice** (podle nabídky Pegasus): 7 hlavních smart miniatur, 2 miniatury Ally (spojenec), 2 miniatury Ghoul (ghúl), 29 faction control tokens (žetonů kontroly frakce), 18 investigation tokens (žetonů vyšetřování), 1 Masquerade token, 30 kostek Anarch Influence, 20 Camarilla Influence, 15 St. Ambrose Influence, 1 dvouvrstvá herní deska (mapa Milána), 1 smart die (chytrá kostka, D10).
 - 🔴 **Teburu board v krabici není.** Pegasus píše, že ke hře je potřeba Teburu Board a aplikace; obchody prodávají Teburu Board zvlášť (s kabelem USB-C) nebo v balíčku se hrami. Mapa Milána je jen vrstva, která se klade na Teburu board. Jedna sada Teburu stačí pro celou skupinu.
 - **Postavy v základní hře (Anarch Coterie):** Simona Ferrari (Brujah), Rosa De Lorenzo (Gangrel), Arianna Zanni (Malkavian), Orlando Bianchi (Nosferatu), Latebra Uberto Ascheri (Toreador), Dante Brunieri (Tremere), Chao-Yang Marco Hu (Ventrue). Postavy klanů Hecata, Lasombra a The Ministry, které ukazuje web Teburu, jsou z Playable Character Expansion Pack.
-- **Délka:** kampaň má 20 nocí a přes 25 hodin hraní (web Teburu). Pegasus uvádí 40–60 minut, český obchod Tlama 90 minut; jde zřejmě o jedno sezení, tedy asi jednu noc. ❓ [ověřit, kolik nocí se stihne za večer; 25 a víc hodin na 20 nocí vychází zhruba na hodinu a čtvrt na noc, to je ale jen přepočet]
-- **BGG:** stránku hry jsem neotevíral. ❓ [doplnit odkaz]
+- **Délka:** kampaň má 20 nocí a přes 25 hodin hraní (web Teburu). Pegasus uvádí 40–60 minut, český obchod Tlama 90 minut; jde zřejmě o jedno sezení, tedy asi jednu noc. Na jednu noc to vychází zhruba na hodinu a čtvrt (přepočet 25 hodin na 20 nocí, tedy odhad).
+- **BGG:** [stránka hry a fórum Rules](https://boardgamegeek.com/boardgame/375751/vampire-the-masquerade-milan-uprising/forums/66). Hráči tam potvrzují, že [v krabici nebývá tištěný rulebook](https://boardgamegeek.com/thread/3473995), pravidla a nápověda jsou v aplikaci po spuštění hry a hraje se vždy se čtyřmi postavami.
 - **NotebookLM:** sešit není ověřený. Návrh, co do něj nahrát: Quick Start Guide Teburu, texty z RulesPal, zápis obrazovek Rulebooku z aplikace, odkazy na videa.
 
 ## Systém Teburu
@@ -39,7 +39,7 @@ Co dělá systém (podle webu Teburu a recenzí): deska rozpoznává miniatury a
 - Aplikace funguje jen s fyzickou hrou; má kolem 1,4 GB (iOS).
 - Odkazy ke stažení: [iOS](https://xplo.red/VtM-iOS-Store) · [Android](https://xplo.red/VtM-Android-Store) · [Windows](https://xplo.red/VtM-Win-Download).
 
-🔴 **Známé potíže** (recenze, hodnocení aplikace 3,0 z 5): pády aplikace při lokálním multiplayeru nebo po uspání telefonu, chyby připojení více zařízení, kostky, které se nezaregistrují nebo skončí „nakřivo“, slabé nabití kostek. Před večerem proto zkontroluj nabití desky a kostek a aktualizuj aplikaci. V aplikaci je funkce Undo (zpět) a digitální hod kostkou (od verze 1.0.5) jako záloha. ❓ [ověřit podle verze aplikace]
+🔴 **Známé potíže** (recenze, hodnocení aplikace 3,0 z 5): pády aplikace při lokálním multiplayeru nebo po uspání telefonu, chyby připojení více zařízení, kostky, které se nezaregistrují nebo skončí „nakřivo“, slabé nabití kostek. Před večerem proto zkontroluj nabití desky a kostek a aktualizuj aplikaci. V aplikaci je funkce Undo (zpět) a digitální hod kostkou (od verze 1.0.5) jako záloha. Chování se může lišit podle verze aplikace.
 
 ## Rozbor a styl
 
@@ -58,7 +58,7 @@ Co dělá systém (podle webu Teburu a recenzí): deska rozpoznává miniatury a
 5. **Group Encounter:** ostatní postavy musí mít dost AP, nebo za chybějící AP zaplatí 1 Willpower.
 6. **Zařízení:** pády při multiplayeru a uspání telefonu (viz Systém Teburu). Vypni uspávání obrazovky.
 
-❓ [ověřit] Vlákna z BGG jsem neotevíral, rozuzlení nejasností vychází z RulesPal.
+Rozuzlení nejasností vychází z RulesPal; fórum Rules na BoardGameGeek má jen několik vláken a k těmto bodům nic nedodává.
 
 ## Jádro hry
 

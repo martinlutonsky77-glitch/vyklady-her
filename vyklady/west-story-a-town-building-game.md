@@ -7,6 +7,8 @@
 
 # Výklad: West Story: A Town Building Game
 
+🔴 **Pozor, tento výklad neodpovídá vydané hře.** Vychází z přepisu RulesPal (Production, gold pan, žádný pevný počet kol). [FAQ autora](https://boardgamegeek.com/thread/3696259) z roku 2026 ale popisuje kolo s fázemi Hometown Phase, Cowboy Phase a Restoring Order Phase a [hráči na BoardGameGeek](https://boardgamegeek.com/thread/3640998) hrají 8 kol. Než podle něj budeš učit, ověř postup v [oficiálních pravidlech](https://boardgamegeek.com/filepage/309394/west-story-rulebook-en); výklad je potřeba podle nich přepsat.
+
 **Hráči:** 2–4 (základní hra) · ➕ 1–4 s rozšířením Pioneers (sólo a hra proti automatickému soupeři Tom)
 
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
@@ -85,7 +87,7 @@ Po Production hrajete postupně od prvního hráče:
 
 ### Rozšíření Pioneers
 
-➕ Vyžaduje základní hru. Přidává nové budovy (včetně budovy **Sheriff**), nové zvíře (**Raccoon**), karty se symbolem **Gold** (provedou se hned po koupi), **starting cards** (položí se na desky před hrou) a **Automa cards** pro sólo hru nebo hru proti automatickému soupeři Tom. ❓ [ověřit podrobná pravidla v krabici; podle přepisu RulesPal má 13 automa cards už základní hra (pro sólo a hru 2–3 hráčů) a sólo pravidla jsou tam „work in progress“]
+➕ Vyžaduje základní hru. Přidává nové budovy (včetně budovy **Sheriff**), nové zvíře (**Raccoon**), karty se symbolem **Gold** (provedou se hned po koupi), **starting cards** (položí se na desky před hrou) a **Automa cards** pro sólo hru nebo hru proti automatickému soupeři Tom. ❓ [ověřit podrobná pravidla v krabici; FAQ autora spojuje soupeře Tom s rozšířením Pioneers a přidává, že Gold Symbol karty z modulu Gold Rush se před zamícháním přidají do svých balíčků]
 
 **Kdy zapojit:** až když znáte základní hru (první 1–2 partie). Starting cards dávají hráčům různé startovní podmínky, takže hra je méně vyrovnaná na první pohled.
 
@@ -106,7 +108,7 @@ Obsah obrázku:
 - **Města a villains:** jdeš po stezce za body; město dá obchod, villain nutný boj, ale i body.
 - **Combo motor:** karty s páry symbolů dělají combo častější.
 
-❓ [ověřit] Strategické rady jsem odvodil z pravidel, ne z diskusí hráčů (BGG se nedalo otevřít).
+Strategické rady jsem odvodil z pravidel, ne z diskusí hráčů.
 
 
 ---
@@ -115,11 +117,13 @@ Obsah obrázku:
 
 # Učíme se hrát
 
+🔴 **Pozor, tento výklad neodpovídá vydané hře.** Vychází z přepisu RulesPal (Production, gold pan, žádný pevný počet kol). [FAQ autora](https://boardgamegeek.com/thread/3696259) z roku 2026 ale popisuje kolo s fázemi Hometown Phase, Cowboy Phase a Restoring Order Phase a [hráči na BoardGameGeek](https://boardgamegeek.com/thread/3640998) hrají 8 kol. Než podle něj budeš učit, ověř postup v [oficiálních pravidlech](https://boardgamegeek.com/filepage/309394/west-story-rulebook-en); výklad je potřeba podle nich přepsat.
+
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
 ## Než začneš
 
-Nauč se hru sám za 2 hráče (druhého soupeře odehraj za sebe, nebo použij automa karty ze základní hry ❓). Rozšíření Pioneers nech v krabici.
+Nauč se hru sám za 2 hráče (druhého soupeře odehraj za sebe; automatický soupeř Tom patří podle FAQ autora k rozšíření Pioneers). Rozšíření Pioneers nech v krabici.
 
 - Rozlož hlavní desku: do gold pan 12 mincí; šest villains lícem dolů s mincí na každém; 4 certificates ve dvou stozích.
 - Zamíchej production (32), scoring (27) a building deck (30: 5 typů po 6 kopiích, aspoň dvě budovy za 4+ coins a dvě za 4+ hats). Otevři po 4 kartách do market.
@@ -272,7 +276,7 @@ Obsah komiksu (6 panelů prvního kola):
 
 ❓ [ověřit] Nepodařilo se mi otevřít oficiální PDF pravidel (BGG vyžaduje stažení souboru). Výklad vychází z přepisu RulesPal a popisů vydavatele. Přesné ceny town trades a villains, symboly na deskách, strategické rady a pravidla Pioneers jsou nedoložené.
 
-❓ [ověřit] Errata a FAQ jsem nenašel (vydavatel nabízí „repair stickers“, patrně oprava komponent).
+FAQ autora (verze 20. 5. 2026) je na [BoardGameGeek](https://boardgamegeek.com/thread/3696259); do výkladu zapracované není, viz upozornění na začátku. Errata jsem nenašel (vydavatel nabízí „repair stickers“, patrně oprava komponent).
 
 ## Jádro hry
 

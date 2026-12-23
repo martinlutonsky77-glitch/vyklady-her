@@ -175,7 +175,7 @@ Prohlédni si ho před prvním kolem. Zelené kolečko značí východ, v pravid
 ## Krok 0: Příprava
 
 - Videokazeta **Krvavý Hezký stezky**: vrah Řezník Hans, Tábor Hezký stezky. Normální strana desky hráče (ne Ještě krvavější).
-- ❓ Poslední holka: **Laurie**, nebo Reiko **\[ověřit, která je jednodušší\]**.
+- Poslední holka: **Laurie**, nebo Reiko. Že by jedna z nich byla pro první hru znatelně jednodušší, jsem v žádném zdroji nenašel, vyber si podle chuti.
 - Karta přípravy hry (rozmístění figurek): první v balíčku. Finále, temná schopnost a žetony posledního zdraví náhodně a bez dívání.
 - Zbytek přípravy přesně podle taháku, bod 0.
 - **Pravidlo nejasností:** pro první hru „nejvtipnější výsledek“ (pravidlo nekonečné absurdity). Neztrácej čas hledáním v pravidlech.

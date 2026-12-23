@@ -10,7 +10,7 @@
 ## Vydání a zdroje
 
 - **Thunderstone Quest** (AEG), anglicky. Základ 2–4 hráči (s Barricades (Barikády) 1–6, kooperace a sólo).
-- Rozšíření ve sbírce: Barricades, Ripples in Time (Quest 5), Frozen in Time (Quest 7).
+- Rozšíření ve výkladu: Barricades, Ripples in Time (Quest 5), Frozen in Time (Quest 7).
 - Pravidla: oficiální brožura AEG (PDF), Kniha questů s dobrodružstvími.
 
 ## Rozbor a styl

@@ -13,7 +13,7 @@
 - **Pravidla:** našel jsem oficiální anglický rulebook vydavatele (PDF o 37 číslovaných stranách, hostovaný na Tabletopii, odkaz ve Zdrojích) a přečetl jsem ho celý. Výklad je psaný podle něj. Rulebook je společný i s rozšířením Horrors of the Sands, které výklad vynechává.
 - Při převodu PDF na text se ztrácejí ikony kostek. Věty o léčení jsem proto zkontroloval na obrázku stránek rulebooku: symbol je **Magic**.
 - **Kde jsem hledal oficiální PDF:** web Tlama Games (odkaz na pravidla tam není), vyhledávání „Village Attacks board game rules pdf“ (nalezeno Tabletopia a RulesPal). BoardGameGeek vrátil 403, takže diskuse k pravidlům jsem neověřil. Oficiální FAQ ani errata jsem nenašel.
-- **NotebookLM:** nevím, jestli máš sešit. ❓ **\[ověřit\]** Pokud ne, nahraj do nového sešitu rulebook ze Zdrojů a tenhle výklad ke kontrole.
+- **NotebookLM:** nahraj do nového sešitu rulebook ze Zdrojů a tenhle výklad ke kontrole.
 
 ## Rozbor hry a zvolený styl výkladu
 
@@ -60,7 +60,7 @@ Nesrovnalosti v pravidlech:
 - **Časté chyby začátečníků** (z pravidel, BGG nebylo dostupné): zapomenout, že vesničané nejdřív útočí a pak se hýbou; neutratit Defence a Retaliate před Villager phase; opustit zónu, ze které odejít nejde (Hindered); ignorovat typ Hunterů.
 - **Co koučovat v prvních kolech:** kdo je nejblíž ke Castle Heart, a že Defence je proti jednomu útoku.
 - **Zkušební kolo:** hrajte Mission 1 hned a zahrajte první kolo s otevřenými kostkami.
-- **Příprava vysvětlovače:** přečti Dice, Monster dashboards a Phases of Play dvakrát, pak zahraj 2–3 kola Mission 1 sám. Video s ukázkou kola jsem nenašel (❓ ověřit), najdi ho sám (YouTube, „Village Attacks how to play“).
+- **Příprava vysvětlovače:** přečti Dice, Monster dashboards a Phases of Play dvakrát, pak zahraj 2–3 kola Mission 1 sám. Video s ukázkou kola jsem nenašel, najdi ho sám (YouTube, „Village Attacks how to play“).
 - **Kontrola:** je-li sešit v NotebookLM, zeptej se: „Je v tomto výkladu něco v rozporu s pravidly nebo chybí něco podstatného?“
 
 ## Zdroje
@@ -85,7 +85,7 @@ Nesrovnalosti v pravidlech:
 
 Nauč se hru na **Mission 1, Lessons of the Past**. Trvá podle pravidel 15 minut a nemá vůbec Traps, Village Events ani Town Heroes, takže se naučíš jen jádro: **Monster phase** (fáze příšer), **Villager phase** (fáze vesničanů) a **Clean Up phase** (úklid). Ostatní přidává každá další mise po jedné nové věci.
 
-- Mise jsou stavěné pro 3 příšery. Chceš-li se hru naučit sám, vezmi si 2 nebo 3 příšery a hraj za všechny (❓ **\[ověřit\]** neoficiální postup, pravidla sólo režim nemají). Při 2 příšerách platí −1 spawn na Tier 1 a −2 na Tier 2 a 3.
+- Mise jsou stavěné pro 3 příšery. Chceš-li se hru naučit sám, vezmi si 2 nebo 3 příšery a hraj za všechny (neoficiální postup, pravidla sólo režim nemají). Při 2 příšerách platí −1 spawn na Tier 1 a −2 na Tier 2 a 3.
 - Poskládej mapu z dlaždic CH-1, G-1, CY-1, EH-1, BH-1 a A-1 podle plánku v pravidlech. Dvířka musí na sebe navazovat.
 - Nastav **Castle Heart** (srdce hradu) na 5. Vyber příšery (maximálně 1 Guardian a 1 Decimator, ostatní Supports) a postav je do Castle Heart.
 - Do sáčku dej type tokens vybraných příšer. Na každý Villager Spawn point otoč jednu kartu Villager Spawn (v Mission 1 vždy Tier 2) a postav tam odpovídající figurky. Hunters získají typ tahem žetonu ze sáčku.
@@ -374,7 +374,7 @@ Pravidla nabízejí sedm způsobů, jak hru nastavit. Základní hra je vždy mi
 | **The Troll** | Volitelná událost: 4 karty TROLL! se při přípravě vyřadí. Kdo je chce použít, 1 náhodně odstraní, 3 zamíchá do balíčku Village Events, přičemž jedna z nich je schovaná mezi prvními třemi kartami. Troll nejde zranit ani zabít a není přítelem ani příšerám, ani vesničanům. | Pro nepředvídatelnost. |
 | **Počet hráčů** | Mise jsou stavěné pro 3 příšery. 2 příšery: −1 spawn na Tier 1 a −2 na Tier 2 a 3. 4 příšery: +1 spawn. 5 příšer: +2 spawn a při oživení příšery +1 zranění Castle Heart. | Podle počtu lidí u stolu. |
 
-**Sólo:** pravidla nemají zvláštní sólo režim. Krabice uvádí 1–5 hráčů, ale úpravy obtížnosti začínají u dvou příšer. Neoficiální návrh, který v pravidlech není: hraj sám za dvě nebo tři příšery a použij úpravu pro jejich počet. ❓ **\[ověřit\]** Jestli vydavatel pro jednoho hráče doporučuje něco jiného (FAQ, BGG).
+**Sólo:** pravidla nemají zvláštní sólo režim. Krabice uvádí 1–5 hráčů, ale úpravy obtížnosti začínají u dvou příšer. Neoficiální návrh, který v pravidlech není: hraj sám za dvě nebo tři příšery a použij úpravu pro jejich počet. ❓ **\[ověřit\]** Jestli vydavatel pro jednoho hráče doporučuje něco jiného (FAQ; na první straně fóra Rules na BoardGameGeek jsem k sólu nic nenašel).
 
 ## Rozšíření
 
@@ -396,7 +396,7 @@ Village Attacks je obrácený dungeon crawler. Nehraješ hrdinu, který prozkoum
 
 **Můj závěr (nehráno, jen podle pravidel a recenzí):** zážitek je odlišný natolik, že si hra zaslouží vlastní místo ve sbírce vedle crawlerů, ne místo nich. Společné mají miniatury, mise s příběhem, kooperaci a postup schopností. Rozdíl je v tom, co děláš u stolu: místo zkoumání a lootu řešíš každé kolo hlavolam, jak z šesti kostek ubránit hrad, kam postavit Trap a koho necháš zablokovat cestu. Pokud ve sbírce chceš průzkum, výběr vybavení a vyprávění, tahle hra to nenahradí.
 
-❓ **\[ověřit\]** Jak dlouho hra při opakování misí baví, z pravidel ani z přečtených recenzí nevyplývá. Nabízí 10 základních misí, kampaň a nepovinný režim Day & Night.
+Jak dlouho hra při opakování misí baví, z pravidel ani z přečtených recenzí nevyplývá. Nabízí 10 základních misí, kampaň a nepovinný režim Day & Night.
 
 ## Kolo v jednom obrázku
 

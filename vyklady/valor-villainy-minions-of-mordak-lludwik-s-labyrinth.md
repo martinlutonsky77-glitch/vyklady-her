@@ -69,7 +69,7 @@ Tento tah ukazuje tři věci: z dlaždice s nepřáteli se bez Evade neodejde, H
 
 - **Vydání:** anglické (Skybound Games). Dvě samostatné základní hry: Valor & Villainy: Minions of Mordak (MoM) a Valor & Villainy: Lludwik's Labyrinth (LL). Rozšíření žádné; Antagonist's Arsenal je jen zmíněn.
 - **Pravidla:** výklad je psaný podle oficiálních PDF pravidel vydavatele, MoM verze 1.02 a LL verze 1.0, a podle oficiálního FAQ. Přepis na RulesPal jsem použil jen pro rychlý přehled na začátku.
-- **Co jsem nečetl:** Campaign Book z LL (mise, tutoriál, režim Quest) a výuková videa. V textu je to označeno ❓.
+- **Co jsem nečetl:** Campaign Book z LL (mise, tutoriál, režim Quest) a výuková videa. Místa, která na něm závisí, jsou v textu označená.
 - **NotebookLM:** o sešitu k této hře nevím, nic jsem nezkoumal. Navrhuji nahrát oba PDF s pravidly, FAQ a PDF s Easy Mode Minion Decks.
 
 ## Rozbor hry a zvolený styl výkladu
@@ -97,7 +97,7 @@ BoardGameGeek vrátil při prvním pokusu chybu 403, proto zde nejsou vlákna z 
 6. **Gust a přivolané Minions:** v MoM smějí Scout, v LL ne (FAQ v pravidlech LL).
 7. **Chyby v materiálech:** Marinara Monstrosity (LL) má na kartě 1 Bounty, má mít 3 (FAQ). Hvězdičkové Power Actions na Minions nemají v MoM žádný efekt (FAQ).
 
-❓ \[ověřit\] Nejčastější dotazy z BGG nejsou zjištěné. Doporučuji projít fórum pravidel ručně.
+Fórum pravidel MoM na BoardGameGeek je malé a k Campaign Booku ani ke kombinování obou krabic jsem na jeho první straně žádné vlákno nenašel.
 
 ## Jádro hry
 
@@ -127,7 +127,7 @@ BoardGameGeek vrátil při prvním pokusu chybu 403, proto zde nejsou vlákna z 
 - [Easy Mode Minion Decks (PDF k tisku)](https://www.valorandvillainy.com/wp-content/themes/minionsofmordak/assets/images/VnV_EasyModeMinionDecks.pdf)
 - [RulesPal: přepis pravidel MoM (neoficiální doplněk)](https://rulespal.com/valor-and-villainy-minions-of-mordak/rulebook)
 - [Co-op Gestalt: recenze LL, uvádí 1 až 6 hráčů](https://coopgestalt.com/2023/05/11/a-review-of-valor-and-villainy-lludwicks-labyrinth-our-next-campaign-part-i-unboxing-solo-play-and-first-impressions/)
-- [BoardGameGeek fórum MoM](https://boardgamegeek.com/forums/thing/228602/valor-villainy-minions-mordak) (neotevřeno, chyba 403)
+- [BoardGameGeek: fórum pravidel MoM](https://boardgamegeek.com/boardgame/228602/valor-and-villainy-minions-of-mordak/forums/66)
 
 Stav k 1. 11. 2026.
 

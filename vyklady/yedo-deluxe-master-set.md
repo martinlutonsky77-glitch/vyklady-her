@@ -153,7 +153,7 @@ Od druhého kola se hraje vždy všech sedm fází. Nově přibude Preparation a
 - **Pravidla, podle kterých je výklad napsaný:** anglická pravidla 2nd print, přečtená celá z PDF (viz Zdroje). PDF leží na třetí straně (nastol.io), ne na webu vydavatele. Název souboru odpovídá aktualizovaným pravidlům z BackerKitu, ale shodu bajt po bajtu jsem nemohl ověřit. ❓ \[ověřit, že jde o oficiální 2nd print\]
 - **Hledání oficiálního PDF:** web vydavatele (boardanddice.com) se nepodařilo otevřít (chyba certifikátu), dvakrát jsem hledal „Yedo Deluxe Master Set rules pdf“ a cesty typu wp-content/uploads; nalezeno jen PDF na nastol.io a odkaz na Dropbox v aktualizaci na BackerKitu.
 - **Tisk:** first print má errata sheet a sedm aktualizovaných karet (BackerKit, prosinec 2020). Sheet se mi stáhnout nepodařilo (Dropbox vrátil webovou stránku), a proto jeho obsah neznám. ❓ \[ověřit podle errata sheetu\]
-- **BoardGameGeek:** stránka hry vrátila chybu 403, další pokusy jsem nedělal. Seznam „Pozor na“ proto vychází jen z pravidel, ne z diskusí.
+- **BoardGameGeek:** na první straně [fóra Rules](https://boardgamegeek.com/boardgame/281466/yedo-deluxe-master-set/forums/66) jsem vlákno s erraty nenašel. Seznam „Pozor na“ vychází jen z pravidel, ne z diskusí.
 - **NotebookLM:** sešit k Yedo neznám. Návrh, co do něj nahrát, je v sekci První hra níže.
 - **Videa:** existuje výukový playthrough od JonGetsGames (Yedo: Deluxe, viz Zdroje). Nepřehrál jsem ho, výklad je psán z pravidel.
 - **Rozšíření:** všechny moduly z pravidel (Teahouse, Specialists, Jesuits Bidding, Clan Powers, Shogun Must Die) jsou popsány v záložce Výklad. Balíček (Un)Pleasant Surprise není součástí tohoto výkladu.
@@ -172,7 +172,7 @@ Od druhého kola se hraje vždy všech sedm fází. Nově přibude Preparation a
 
 ## Pozor na
 
-Seznam vychází z pravidel (2nd print). Diskuse z BoardGameGeek se nepodařilo otevřít (403), proto není podloženo vlákny.
+Seznam vychází z pravidel (2nd print). Diskusemi z BoardGameGeek podložen není.
 
 1. **Mission nebo akce District, ne obojí.** Pravidla: „A Disciple which is used to complete a Mission will not be performing any action associated with that District, and vice versa.“ (Actions, Additional rules).
 2. **Bower spouští všechna tři pole najednou.** Kdo na poli Bower aktivuje Disciple a neplní Mission, spustí to za všechny. Disciple, který tu čeká na Mission, se vrátí do Clan House. Pro Mission v Castle District jsou bezpečnější pole Shogun a Bakufu (pravidla to uvádějí přímo).
@@ -201,7 +201,7 @@ Seznam vychází z pravidel (2nd print). Diskuse z BoardGameGeek se nepodařilo 
 - V prvním kole koučuj hlavně Bidding a Assign Disciples: každá Mission má District, který určuje, kam položit Disciple.
 - Každý začíná se 4 Missions (3 Green a 1 Red). Doporuč, aby si vybrali jednu snadnou Green Mission a plánovali k ní.
 - 💡 První kolo si předvedte otevřeně: po každé fázi krátká pauza (viz bloky ve Výkladu).
-- ❓ Zkušební kolo: pravidla ho nezavádějí. Jestli ho chcete, domluvte se před hrou.
+- Zkušební kolo: pravidla ho nezavádějí. Jestli ho chcete, domluvte se před hrou.
 
 **Příprava vysvětlovače:**
 
@@ -232,6 +232,7 @@ Základní slovníček je na kartě Pro hráče. Tady zbytek:
 Otevřeno a přečteno:
 
 - [Yedo Deluxe Master Set, rules EN 2nd print (PDF, nastol.io)](https://nastol.io/storage/games/files/yedo_deluxe_master_set/664727/Yedo_rules_EN_2nd-print.pdf) – přečteno celé, hlavní zdroj výkladu.
+- [Zatrolené hry: Yedo Deluxe Master Set, pravidla česky (PDF)](https://www.zatrolene-hry.cz/spolecenska-hra/yedo-deluxe-master-set-11964/k-stazeni/pravidla-cz-14595/) – nahlédnuto do stran k obnově nabídky v Teahouse.
 - [Boardgame Stories: Yedo Deluxe Playthrough (video JonGetsGames s tutorialem)](https://boardgamestories.com/playthrough/yedo-deluxe-playthrough/)
 - [BackerKit: project updates (Updated rulebooks and cards plus Errata sheets, 14. 12. 2020)](https://yedo.backerkit.com/hosted_preorders/project_updates) – odkazy na errata sheet a nové karty.
 
@@ -409,7 +410,7 @@ Všechny moduly leží v krabici a pravidla je popisují na konci. Pro první hr
 
 **Co přidá:** 15 Character Cards (karty postav). Characters tvoří společnou nabídku, ze které si hráči najmou pro další kolo jednorázovou schopnost. Při přípravě se pět Characters spáruje s kartami Favor of the Shogun (Shogun, Geisha Natsuko, Beggar, Eminent Advisor to the Shogun, Shopkeeper), zbytek vytvoří balíček. V Teahouse leží vždy o jeden Character víc než hráčů (nejméně 4).
 
-- V Event Phase se nabídka obnoví (v kole 1 ne). ❓ \[ověřit: str. 15 pravidel uvádí obnovu i v Preparation, str. 18 a 26 ji dávají do Event; výklad se drží popisu modulu.\] V Actions je nová možnost: místo Mission nebo akce Districtu si aktivovaným Disciple vezmeš Character z Teahouse, položíš ho lícem dolů a aktivní bude příští kolo.
+- V Event Phase se nabídka obnoví (v kole 1 ne). ❓ \[ověřit: str. 15 pravidel uvádí obnovu i v Preparation, str. 18 a 26 ji dávají do Event; stejný rozpor má i český překlad pravidel; výklad se drží popisu modulu.\] V Actions je nová možnost: místo Mission nebo akce Districtu si aktivovaným Disciple vezmeš Character z Teahouse, položíš ho lícem dolů a aktivní bude příští kolo.
 - Použitý Character se hned odhodí. Nepoužitý aktivní Character v Preparation odhodíš a vezmeš si 1 Bonus Card. Character nelze použít v kole, ve kterém jsi ho najal. Aktivní máš nejvýše jeden.
 - Na konci hry dá každý Character, kterého máš, body podle karty. Ronin Disciple se nepočítá do limitu Disciples.
 

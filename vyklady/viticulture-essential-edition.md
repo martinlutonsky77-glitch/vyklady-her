@@ -8,7 +8,7 @@
 ## Vydání a zdroje
 
 - **Viticulture Essential Edition** (Stonemaier Games), české vydání **Vinohrad** (Albi). 1–6 hráčů, umísťování pracovníků, sólo s Automou.
-- Rozšíření: **Vinohrad: Toskánsko** (Tuscany Essential Edition), **Vinohrad: Bordeaux** a **Visit from the Rhine Valley**. ❓ České vydání návštěvníků z Porýní (Rhine Valley) se mi nepodařilo dohledat, název ověř na krabici **\[ověřit\]**.
+- Rozšíření: **Vinohrad: Toskánsko** (Tuscany Essential Edition), **Vinohrad: Bordeaux** a **Visit from the Rhine Valley**. České vydání návštěvníků z Porýní (Rhine Valley) [seznam verzí na BoardGameGeek](https://boardgamegeek.com/boardgameexpansion/248929/viticulture-visit-from-the-rhine-valley/versions) neuvádí, proto nechávám anglický název.
 - Pravidla: oficiální česká pravidla Albi (hra, Toskánsko, Bordeaux), pojmy jsou podle nich.
 
 ## Rozbor a styl
@@ -194,7 +194,7 @@ Léto je na révu a stavby, zima na sklizeň, víno a objednávky; zasadit v lé
 
 ## Rozšíření
 
-🔧 Všechno máš česky. První hru hraj bez rozšíření.
+🔧 První hru hraj bez rozšíření.
 
 **Vinohrad: Bordeaux**
 
@@ -202,7 +202,6 @@ Léto je na révu a stavby, zima na sklizeň, víno a objednávky; zasadit v lé
 - **Expertní akce** natrvalo vylepší akci tomu, kdo ji vezme; upravené akce, **trh pro výměnu**, odkryté karty révy a objednávek k výběru.
 - Na konci hry se hrozny, víno a peníze převádějí na body. Vlastní sólo pravidla s Automou.
 - Herní plán Bordeaux je **alternativní**: kompatibilní se všemi ostatními rozšířeními kromě Kolem světa. Z Toskánska s ním můžeš hrát karty zařízení (získáš je efektem „libovolná karta“).
-- ❓ Napsal jsi „Burgundy“ – dohledat se podařilo rozšíření **Vinohrad: Bordeaux**; ověř název na krabici **\[ověřit\]**.
 
 **Vinohrad: Toskánsko (Tuscany Essential Edition)**
 
