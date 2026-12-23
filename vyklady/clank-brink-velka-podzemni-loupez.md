@@ -7,7 +7,7 @@
 
 # Pro hráče
 
-**Hráči:** 2–4
+**Hráči:** 2–4 · ➕ s rozšířením Družina dobrodruhů 2–6
 
 ## Pomocná karta
 
@@ -194,13 +194,44 @@ Bloky 1–4 popisují jen základní hru. Rozšíření zapoj až po 2–3 parti
 
 | Rozšíření | Co přidá | Kdy zapojit |
 | --- | --- | --- |
-| **Břink! Družina dobrodruhů** (REXhry) ❓ \[ověřit, zda vlastníš\] | Hra až pro 6 hráčů, 6 postav s vlastním základním balíčkem a schopnostmi, přídavná deska, další artefakty a zboží (plášť neviditelnosti), boss hydra Hexavultus. | Když je vás 5–6. Postavy jdou i ve 2–4 hráčích pro pestřejší začátek. |
+| **Břink! Družina dobrodruhů** (REXhry) | Hra pro 5–6 hráčů, 6 postav s vlastním základním balíčkem, přídavná deska, 5 artefaktů, plášť neviditelnosti, 35 karet do balíčku podzemí. Podrobnosti níže. | Když je vás 5–6. Postavy jdou po 2–3 partiích i ve 2–4 hráčích. |
 | **Břink! Potopené poklady** | Oboustranný herní plán, který je částečně zatopený, 35 karet do balíčku podzemí, Zlatá rybka, nové poklady a nové zboží VODNIK. Podrobnosti níže. | Jako první rozšíření, až znáte obě strany základního plánu. |
 | Clank! Expeditions: Gold and Silk (anglicky) ❓ \[český název ani české vydání jsem nedohledal, ověřit podle krabice\] | Dva herní plány na jedné desce: Dwarven Mine (zlatý důl s těžbou) a Spider Queen's Lair (pavoučí doupě se sítěmi). Každý má vlastní pravidla. Podrobnosti níže. | Až zvládáte základ i Potopené poklady. Na jednu partii vždy jen jeden plán. |
 | Clank! Expeditions: Temple of the Ape Lords; The Mummy's Curse ❓ \[vlastnictví a české vydání neověřeno\] | Každé přináší nový plán a vlastní pravidla (např. kletba mumie, opičí modly). | Až po několika partiích základu. |
-| Břink! V katakombách (REXhry, 2024) | Samostatná hra se skládacím plánem z dílků, ne rozšíření. | Jen pro informaci. |
+| Břink! V katakombách (REXhry, 2024) | Samostatná hra se skládacím plánem z dílků, ne rozšíření. | Má [vlastní výklad](clank-brink-v-katakombach.md). |
 
-❓ **\[ověřit\]** Popis Družiny dobrodruhů, Temple of the Ape Lords a The Mummy's Curse je jen z katalogu Zatrolených her, pravidla jsem nečetl.
+❓ **\[ověřit\]** Popis Temple of the Ape Lords a The Mummy's Curse je jen z katalogu Zatrolených her, pravidla jsem nečetl.
+
+### Družina dobrodruhů
+
+Oficiální česká pravidla REXhry (PDF, © 2025). Jde kombinovat se všemi herními plány této hry. Ve 2–4 hráčích z nich smíš použít postavy, 35 karet podzemí, zlaťáky a dva pláště neviditelnosti, ostatní nové komponenty ne.
+
+🔧 **Příprava pro 5–6 hráčů:**
+
+- K 7 artefaktům přidej 5 stříbrných. V 5 hráčích 2 náhodné artefakty vyřaď. Stejné hodnoty leží na stejném políčku, původní zlatý navrchu.
+- Přídavnou desku (ukazatel hněvu a zdraví 5. a 6. hráče) přilož ke spodnímu okraji plánu a draka postav na její první políčko.
+- Do zálohy 4 Žoldáky, 4 Průzkumy a 4 Tajemné knihy navíc, do balíčku podzemí 35 karet.
+- Na desku krámku přidej batoh, korunu, univerzální klíč a pláště neviditelnosti. Přidej žetony mistra lupiče a zlaťáky.
+- Malé poklady nerozmisťuj na plán, dej je lícem dolů do zásoby.
+- 5. a 6. hráč nedávají na pole BŘINK! nic. 5. si vezme 1 zlaťák, 6. dva.
+
+**Co se mění v 5–6 hráčích:**
+
+- Z místnosti se dvěma artefakty si první vezme zlatý a druhý stříbrný. Při shodě bodů vyhrává zlatý. Ani s batohem nevezmeš oba.
+- V místnosti s malým pokladem vytáhneš náhodný žeton ze zásoby, z jednoho pole jen jeden za tah.
+- **Plášť neviditelnosti:** při pohybu ignoruješ nestvůry v chodbách, 5 bodů na konci. Ve 2–4 hráčích ho můžeš přidat taky, ale jen dva kusy.
+- **Lektvar nenápadnosti** (nový malý poklad): ty −1 Břink!, každý soupeř +1 Břink!.
+
+**Nové efekty na kartách:**
+
+- **REAKCE:** když se v cizím tahu splní podmínka, smíš kartu vyložit a hned si dobrat. Zdroje a text z ní vyhodnotíš až ve svém tahu.
+- **ROZHODNUTÍ PŘI PŘÍCHODU:** každý hráč si vybere, počínaje tím, kdo je na tahu nebo ho začíná.
+
+**Postavy** (i ve 2–4 hráčích, ale nehraj je proti běžným balíčkům): Agnet (branci, spojenci navrch balíčku), D'allan (sbírá nálezy), Garignar (odměny za poražené nepřátele), Lenara (mana a kouzla), Roboop Prima (zraněním od draka odemyká zdroje), Fousek (žetony chování; když dojdou, vyvolá útok draka).
+
+💡 Napovídej: „Měj karty s REAKCÍ na paměti i v cizím tahu.“
+
+Promokarta k české Družině: Bleskové reflexy ❓ [ověřit na kartě].
 
 ### Potopené poklady
 
@@ -336,7 +367,7 @@ Komiks ukazuje jeden obvyklý začáteční tah. Když nová karta v nabídce sy
 
 - **Český název:** Břink! Velká podzemní loupež. **Vydavatel:** REXhry (Brno), české vydání © 2018, překlad Jan Bězina. Originál Clank! A Deck-Building Adventure (Paul Dennen, Dire Wolf Digital / Renegade Game Studios, 2016).
 - **Pravidla:** česká pravidla jsou ke stažení na stránce produktu REXhry (PDF). Výklad používá jejich pojmy. Anglická pravidla jsem použil jen ke kontrole.
-- **Rozšíření (vlastníš):** Břink! Potopené poklady (REXhry, česká pravidla © 2019, přečtena celá) a Clank! Expeditions: Gold and Silk (anglicky). Popis je ve Výkladu v části Rozšíření.
+- **Rozšíření (vlastníš):** Břink! Potopené poklady (REXhry, česká pravidla © 2019, přečtena celá), Břink! Družina dobrodruhů (REXhry, česká pravidla © 2025, přečtena celá) a Clank! Expeditions: Gold and Silk (anglicky). Popis je ve Výkladu v části Rozšíření.
 - ❓ **\[ověřit\]** Oficiální PDF pravidel Gold and Silk jsem nenašel (hledáno: stránky vydavatelů Renegade a Dire Wolf, vyhledávání „Gold and Silk rules pdf“). Výklad je z přepisu na RulesPal a z recenze, takže si ho zkontroluj podle pravidel v krabici. Český název ani české vydání nejsou doloženy.
 - ❓ **\[ověřit\]** Jestli jdou karty a poklady z Potopených pokladů zapojit i při hře na plánech z Gold and Silk, česká pravidla Potopených pokladů ani přepis Gold and Silk neříkají. VODNIK a Zlatá rybka patří podle českých pravidel jen k plánu Potopených pokladů. Proto doporučuji zapojovat vždy jedno rozšíření.
 - **Sólo:** česká ani anglická pravidla základní hry sólo nemají. Oficiální sólo je v bezplatné aplikaci Dire Wolf (dnes Dire Wolf Game Room), anglicky.
