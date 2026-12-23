@@ -1,38 +1,38 @@
 {
   "hra": "Kaskádie",
   "styl": "klidná malovaná příroda severozápadu Ameriky, hory, jehličnaté lesy, zlaté prérie, modré řeky, dřevěné kulaté žetony zvířat",
-  "rekvizity": "jeden hráč v kostkované košili (vždy stejný); šestiúhelníkové dílky krajiny; kulaté dřevěné žetony s obrázkem zvířete (medvěd, jelen, losos, káně, liška); plátěný sáček; malé šišky",
-  "alt": "Komiks Kaskádie – první tah: nabídka čtyř dvojic, výběr dvojice, přiložení dílku, položení zvířete, šiška a doplnění nabídky",
+  "rekvizity": "jeden hráč v kostkované košili (vždy stejný); šestiúhelníkové destičky krajiny; kulaté dřevěné žetony s obrázkem zvířete (medvěd, jelen, losos, káně, liška); plátěný sáček; malé šišky",
+  "alt": "Komiks Kaskádie – první tah: nabídka čtyř dvojic, výběr dvojice, přiložení destičky, položení zvířete, šiška a doplnění nabídky",
   "komiks": [
     {
       "nadpis": "Nabídka",
-      "videt": "Uprostřed stolu leží v řadě čtyři šestiúhelníkové dílky a pod každým jeden kulatý žeton zvířete: medvěd, liška, losos, jelen.",
-      "veta": "V nabídce leží čtyři dvojice: dílek krajiny a žeton zvířete."
+      "videt": "Uprostřed stolu leží v řadě čtyři šestiúhelníkové destičky a pod každou jeden kulatý žeton zvířete: medvěd, liška, losos, jelen.",
+      "veta": "V nabídce leží čtyři dvojice: destička krajiny a žeton zvířete."
     },
     {
       "nadpis": "Výběr",
-      "videt": "Hráč bere jeden lesní dílek a s ním žeton lišky, který leží pod ním.",
-      "veta": "Vezmeš si jednu dvojici, dílek i zvíře spolu."
+      "videt": "Hráč bere jednu lesní destičku a s ní žeton lišky, který leží pod ní.",
+      "veta": "Vezmeš si jednu dvojici, destičku i zvíře spolu."
     },
     {
-      "nadpis": "Dílek",
-      "videt": "Hráč přikládá lesní dílek ke své malé krajině tak, že se les dotýká lesa celou hranou.",
-      "veta": "Dílek přiložíš ke své krajině, nejlépe les k lesu."
+      "nadpis": "Destička",
+      "videt": "Hráč přikládá lesní destičku ke své malé krajině tak, že se les dotýká lesa celou hranou.",
+      "veta": "Destičku přiložíš ke své krajině, nejlépe les k lesu."
     },
     {
       "nadpis": "Zvíře",
-      "videt": "Hráč pokládá žeton lišky na jiný, starší dílek své krajiny, na kterém je malý symbol lišky.",
-      "veta": "Lišku položíš na kterýkoli volný dílek se symbolem lišky."
+      "videt": "Hráč pokládá žeton lišky na jinou, starší destičku své krajiny, na které je malý symbol lišky.",
+      "veta": "Lišku položíš na kteroukoli volnou destičku se symbolem lišky."
     },
     {
       "nadpis": "Šiška",
-      "videt": "Detail jednoho šestiúhelníkového dílku, který je celý jen hustý zelený les bez jakékoli jiné krajiny, a na něm leží žeton lišky; ruka hráče si bere jednu šišku.",
-      "veta": "Má dílek jen jeden symbol zvířete? Dostaneš šišku."
+      "videt": "Detail jedné šestiúhelníkové destičky, která je celá jen hustý zelený les bez jakékoli jiné krajiny, a na ní leží žeton lišky; ruka hráče si bere jednu šišku.",
+      "veta": "Má destička jen jeden symbol zvířete? Dostaneš šišku."
     },
     {
       "nadpis": "Doplnění",
-      "videt": "Hráč tahá žeton z plátěného sáčku a do nabídky vrací jeden nový dílek, v nabídce jsou opět čtyři dvojice.",
-      "veta": "Doplníš nový dílek a nové zvíře a hraje další hráč."
+      "videt": "Hráč tahá žeton z plátěného sáčku a do nabídky vrací jednu novou destičku, v nabídce jsou opět čtyři dvojice.",
+      "veta": "Doplníš novou destičku a nové zvíře a hraje další hráč."
     }
   ]
 }

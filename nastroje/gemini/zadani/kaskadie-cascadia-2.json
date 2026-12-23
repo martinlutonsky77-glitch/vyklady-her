@@ -1,7 +1,7 @@
 {
   "hra": "Kaskádie",
   "styl": "klidná malovaná příroda severozápadu Ameriky, hory, jehličnaté lesy, zlaté prérie, modré řeky, dřevěné kulaté žetony zvířat",
-  "rekvizity": "šestiúhelníkový dílek krajiny, žeton lišky, šiška, plátěný sáček",
+  "rekvizity": "šestiúhelníková destička krajiny, žeton lišky, šiška, plátěný sáček",
   "povolene": "čísla uvedená v textech",
   "alt": "Schéma Kaskádie – tah v pěti krocích, využití šišky a konec hry",
   "schema": {
@@ -15,36 +15,36 @@
       },
       {
         "nadpis": "2 Výběr",
-        "text": "Vezmeš jednu dvojici, dílek i zvíře.",
-        "videt": "dílek a žeton"
+        "text": "Vezmeš jednu dvojici, destičku i zvíře.",
+        "videt": "destička a žeton"
       },
       {
-        "nadpis": "3 Dílek",
-        "text": "Přiložíš ho ke své krajině.",
-        "videt": "dva dílky u sebe"
+        "nadpis": "3 Destička",
+        "text": "Přiložíš ji ke své krajině.",
+        "videt": "dvě destičky u sebe"
       },
       {
         "nadpis": "4 Zvíře",
-        "text": "Položíš ho na kterýkoli volný dílek s jeho symbolem.",
-        "videt": "žeton lišky na dílku"
+        "text": "Položíš ho na kteroukoli volnou destičku s jeho symbolem.",
+        "videt": "žeton lišky na destičce"
       },
       {
         "nadpis": "5 Doplnění",
-        "text": "Doplníš dílek z hromádky a zvíře ze sáčku.",
+        "text": "Doplníš destičku z hromádky a zvíře ze sáčku.",
         "videt": "plátěný sáček"
       },
       {
         "nadpis": "Šiška",
-        "text": "Zaplatíš jí za volný výběr dílku i zvířete nebo za výměnu žetonů. Nevyužitá je 1 bod.",
+        "text": "Zaplatíš jí za volný výběr destičky i zvířete nebo za výměnu žetonů. Nevyužitá je 1 bod.",
         "videt": "šiška"
       },
       {
         "nadpis": "Konec hry",
         "text": "Každý odehraje 20 tahů a sečte zvířata, největší oblasti a šišky.",
-        "videt": "bodovací bloček"
+        "videt": "bodovací zápisník bez nápisu"
       }
     ],
     "sipky": "šipky bez nápisů vedou mezi kroky 1 → 2 → 3 → 4 → 5; ze šišky vede šipka ke kroku 2.",
-    "poznamka": "Zvíře nemusíš dát na dílek, který jsi právě vzal."
+    "poznamka": "Zvíře nemusíš dát na destičku, kterou jsi právě vzal."
   }
 }

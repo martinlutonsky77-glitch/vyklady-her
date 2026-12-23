@@ -61,7 +61,7 @@ Kontrola po kole 3: víte, kolik kol zbývá a co ještě chybí k cíli? Jste v
 - **Krabice:** Atlas of Adventure (Atlas dobrodružství), Book of Tales (Kniha příběhů), 4 listy dobrodružství, Action cards (karty akcí), karty terénu, nepřátel, událostí, předmětů a objevů, 12 kostek, 111 dílků polyomina, Goods (zboží) a žetony, 4 postavy. 7 samostatných dobrodružství.
 - **Rozšíření:** Character Set (sada postav), Promo Box, Companion Cards (karty společníků).
 - **NotebookLM:** nemáš – návrh obsahu je v části První hra a příprava.
-- **Zdroj pravidel:** RulesPal a recenze. ❓ Promo Box a Companion Cards nejsou popsané; české názvy jsou překlad **\[ověřit\]**.
+- **Zdroj pravidel:** výklad vznikl z RulesPal a recenzí. Oficiální anglická pravidla a FAQ s erraty od Portal Games jsou ve Zdrojích; celý výklad podle nich prošlý není. České názvy v závorkách jsou náš překlad, vydání je anglické.
 
 ## Rozbor a styl
 
@@ -83,6 +83,7 @@ Kontrola po kole 3: víte, kolik kol zbývá a co ještě chybí k cíli? Jste v
 6. **Vylepšení Obrovského nepřítele** dá všem postavám 1 Wound; zhoršení Malého nemá účinek ([RulesPal](https://rulespal.com/thorgal-the-board-game/rulebook)).
 7. **Dojde-li balíček terénu** a poslední sloupec je obsazený, Journey už nejde ([RulesPal](https://rulespal.com/thorgal-the-board-game/rulebook)).
 8. **Mapa** je hustá a červená/zelená se špatně rozlišuje – projděte ji před hrou ([Board Game Quest](https://www.boardgamequest.com/thorgal-the-board-game-review/)).
+9. **Errata: Torkan's Temple má 9 kol.** Text prohry, který mluví o konci 8. kola, je chybně; platí list dobrodružství ([FAQ a errata](https://portalgames.blob.core.windows.net/thorgal/thorgal_faq-errata_EN.pdf)).
 
 ## Jádro hry
 
@@ -108,7 +109,7 @@ Kontrola po kole 3: víte, kolik kol zbývá a co ještě chybí k cíli? Jste v
 
 - Přečti pravidla: kolo, bonusy, akce, Wounds; pak úvod a pravidla prvního dobrodružství.
 - Projdi mapu prvního dobrodružství v Atlas of Adventure.
-- ❓ Video: „how to play“ Thorgal: The Board Game (Portal Games) **\[ověřit\]**.
+- Video: [Thorgal – how to play? na webu Portal Games](https://shop.portalgames.pl/thorgal_how_to_play), mimo jiné „Gamefound How To Play“ od Before You Play.
 - Návrh sešitu NotebookLM: pravidla, Book of Tales (úvodní stránky), listy rozšíření.
 
 ## Zdroje
@@ -116,6 +117,10 @@ Kontrola po kole 3: víte, kolik kol zbývá a co ještě chybí k cíli? Jste v
 - [RulesPal: Thorgal: The Board Game – pravidla](https://rulespal.com/thorgal-the-board-game/rulebook)
 - [Board Game Quest: recenze](https://www.boardgamequest.com/thorgal-the-board-game-review/)
 - [Wayland Games: Character Set](https://www.waylandgames.co.uk/thorgal-the-board-game-character-set-expansion-pogthcs83201)
+- [Portal Games: anglická pravidla (PDF)](https://portalgames.blob.core.windows.net/thorgal/thorgal_rulebook_EN-compressed-compressed.pdf)
+- [Portal Games: FAQ a errata (PDF)](https://portalgames.blob.core.windows.net/thorgal/thorgal_faq-errata_EN.pdf)
+- [Portal Games: Promo Box](https://shop.portalgames.pl/thorgal-promo-box) · [Miniature Market: obsah Promo Boxu](https://www.miniaturemarket.com/thorgal-board-game-promo-box-pg66128.html)
+- [Portal Games: Companion Cards](https://shop.portalgames.pl/thorgal-companion-cards-en) · [popis pravidel v Update #25](https://en.portalgames.pl/?p=20342)
 
 
 ---
@@ -285,5 +290,6 @@ Journey a Collect dávají Goods, Assign je mění na postup k cíli. Combat a S
 
 **Promo Box a Companion Cards (karty společníků)**
 
-- ❓ Obsah Promo Boxu a pravidla Companion Cards nejsou ve veřejně dostupném shrnutí. Projdi listy v krabičkách a doplň, jak se zapojují do přípravy a tahu **\[ověřit\]**.
+- **Promo Box:** 2 další figurky mazlíčků (Muff a Avrenim) s kartami, vylepšené žetony nepřátel a matné kostky. Jak se karty mazlíčků používají, jsem nenašel ❓ **\[ověřit na kartách z krabičky\]**.
+- **Companion Cards** (8 karet): před hrou vylosuj 3 a polož je k Item cards (karty předmětů). Při akci Craft si smíš místo Item card vzít 1 Companion card. Použiješ ji ve svém tahu, neodhazuje se, vrátí se na své místo v nabídce a v dalších kolech si ji může vzít kdokoli. Popis je z kampaně vydavatele (duben 2023) ❓ **\[ověřit na listu v krabičce, jestli finální verze platí stejně\]**.
 - 🗣️ „Dnes máme navíc společníka – jeho karta říká, kdy a jak pomůže.“

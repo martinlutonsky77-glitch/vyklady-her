@@ -57,3 +57,4 @@ Hotová hra = obrázky v `diagramy/`; co chybí, ukáže `node nastroje/obrazky.
 53. yedo-deluxe-master-set (2)
 54. zerywia (2)
 55. clank-brink-v-katakombach (2)
+56. kaskadie-cascadia-2 – překreslit (česká krabice má „destička“, v obrázku je „dílek“)

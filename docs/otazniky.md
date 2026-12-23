@@ -27,3 +27,6 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | everrain | 20 → 10 | 23. 12. 2026 | Elder One budí jen žeton nepřítele, obsah rozšíření |
 | fallout-shelter-deskova-hra | 21 → 3 | 23. 12. 2026 | nalezena česká pravidla, pojmy podle nich |
 | fateforge-chronicles-of-kaan | 7 → 4 | 23. 12. 2026 | nalezena oficiální pravidla: hody za zástěnou, Focus, léčení, Battle Mode, sólo |
+| kaskadie-cascadia | 19 → 5 | 23. 12. 2026 | nalezena česká pravidla hry i Krajin, pojmy podle nich, liška F 4 body |
+| thorgal-the-board-game | 3 → 2 | 23. 12. 2026 | oficiální pravidla a errata (Torkan's Temple 9 kol), Promo Box, Companion Cards |
+| the-elder-scrolls-zrada-v-druhem-veku | 9 → 6 | 23. 12. 2026 | názvy linií Iluze a Vykrádání, obsah krabice podle pravidel |
