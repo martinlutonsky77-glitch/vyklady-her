@@ -11,6 +11,8 @@ odkaz „Převzato z Claude Docs“ na začátku souboru je jen historie.
 - `knihovna.md`: seznam her (Hra | Vydání | Styl výkladu | Výklad | Připraveno | O hře), řazený podle abecedy.
   „O hře“ = anotace do seznamu na webu: `Žánr · Jedna věta.` (nejvýš 130 znaků, bez názvu, vydavatele a počtu hráčů).
   Počet hráčů bere web z řádku `**Hráči:** …` na první stránce výkladu.
+- `typy.txt`: typy každé hry (`slug: koop, kostky`, 1 až 4). Z nich je na webu výběr „Na co máte chuť?“ a „Podobné hry“.
+  Seznam typů, popisky a výpočet podobnosti jsou v `nastroje/typy.mjs`. Výběr je v adrese (`#hraci=4&typ=koop`).
 - `vyklady/<slug>.md`: jeden výklad. Záložky začínají řádkem `# Záložka: <název>`. Pořadí na webu je
   Pro hráče · Výklad · Učíme se hrát · Příprava. Hra bez celého výkladu má jen záložku `Pomocná karta`.
 - `diagramy/<slug>-<n>.html`: hotový obrázek (`<figure class="schema">…</figure>`). V textu ho zastupuje řádek
@@ -25,7 +27,7 @@ odkaz „Převzato z Claude Docs“ na začátku souboru je jen historie.
 ## Postup
 
 1. Nová hra: soubor `vyklady/<slug>.md` (slug = název bez diakritiky, malými písmeny, pomlčky) a řádek
-   v `knihovna.md` na místě podle abecedy. Odkaz mezi výklady: `[Abyss](abyss.md)`.
+   v `knihovna.md` na místě podle abecedy a řádek v `typy.txt` (bez něj se web nesestaví). Odkaz mezi výklady: `[Abyss](abyss.md)`.
 2. `cd nastroje && npm install` (jen poprvé), `npm test`.
 3. `node nastroje/sestav.mjs`: zkušební běh, vypíše, co přibude a co se změní.
 4. `node nastroje/sestav.mjs --zapsat "popis vydání"`: zapíše `data/` a přidá vydání do „Co je nového“.

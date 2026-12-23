@@ -17,7 +17,7 @@ export function hraci(md) {
   if (!t) return '';
   const nebo = t.match(/^(\d+) nebo (\d+)/);
   if (nebo) return `${nebo[1]} nebo ${nebo[2]} hráči`;
-  const casti = t.split(' · ').map(c => c.match(/(\d+)–(\d+)/) || c.match(/(\d+)/))
+  const casti = t.split(' · ').filter(c => !/minut/.test(c)).map(c => c.match(/(\d+)–(\d+)/) || c.match(/(\d+)/))
     .filter(Boolean).map(m => [+m[1], +(m[2] || m[1])]);
   if (!casti.length) return '';
   const rozsah = r => [Math.min(...r.map(x => x[0])), Math.max(...r.map(x => x[1]))];

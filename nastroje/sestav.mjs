@@ -8,6 +8,7 @@ import path from 'node:path';
 import http from 'node:http';
 import { fileURLToPath } from 'node:url';
 import { rozeberKnihovnu, sestavHru, porovnej, proTisk } from './prevod.mjs';
+import { TYPY, rozeberTypy, pocty, podobne } from './typy.mjs';
 
 const KOREN = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(KOREN, 'data');
@@ -28,6 +29,9 @@ function nactiHry() {
   });
   const navic = fs.readdirSync(path.join(KOREN, 'vyklady')).map(f => f.replace(/\.md$/, '')).filter(s => !videne.has(s));
   if (navic.length) console.log(`Pozor, soubory bez řádku v knihovně (na web nejdou): ${navic.join(', ')}`);
+  const typy = rozeberTypy(fs.readFileSync(path.join(KOREN, 'typy.txt'), 'utf8'), hry.map(g => g.slug));
+  for (const g of hry) Object.assign(g, { typy: typy[g.slug], pro: pocty(g.hraci) });
+  for (const g of hry) g.podobne = podobne(g, hry);
   return hry;
 }
 
@@ -39,7 +43,8 @@ function sestav(zapsat, popis, technicke) {
   const { pridano, upraveno: zmeneno, odebrano } = porovnej(hry, stareObsahy, staryKatalog);
   const upraveno = technicke ? [] : zmeneno;
   if (technicke) console.log(`Technická úprava: změněný obsah ${zmeneno.length} her se v novinkách neoznačí.`);
-  const udaje = hry.filter(g => { const s = staryKatalog.find(x => x.slug === g.slug); return s && (s.hra !== g.hra || s.vydani !== g.vydani || s.styl !== g.styl || s.datum !== g.datum || s.hraci !== g.hraci || s.anotace !== g.anotace); });
+  const udaje = hry.filter(g => { const s = staryKatalog.find(x => x.slug === g.slug); return s && (s.hra !== g.hra || s.vydani !== g.vydani || s.styl !== g.styl || s.datum !== g.datum || s.hraci !== g.hraci || s.anotace !== g.anotace
+    || ['typy', 'pro', 'podobne'].some(k => JSON.stringify(s[k]) !== JSON.stringify(g[k]))); });
 
   console.log(`Her: ${hry.length}, z toho s celým výkladem ${hry.filter(g => g.plny).length}`);
   console.log(`Přibude ${pridano.length}: ${pridano.map(g => g.hra).join(', ') || '–'}`);
@@ -48,6 +53,7 @@ function sestav(zapsat, popis, technicke) {
   console.log(`Odebere se ${odebrano.length}: ${odebrano.join(', ') || '–'}`);
   const zmena = pridano.length || zmeneno.length || odebrano.length;
   if (!zapsat) return console.log('Zkušební běh, nic nezapsáno. Zápis: --zapsat "popis vydání"');
+  fs.writeFileSync(path.join(DATA, 'typy.json'), JSON.stringify(TYPY));
   if (!zmena && !udaje.length) return console.log('Není co zapsat.');
 
   const novinky = cti(path.join(DATA, 'novinky.json'), []);
@@ -63,7 +69,7 @@ function sestav(zapsat, popis, technicke) {
   fs.writeFileSync(path.join(DATA, 'katalog.json'), JSON.stringify(hry.map(g => {
     const hlavni = g.zalozky.find(z => z.nazev === 'Pro hráče') || g.zalozky[0];
     const stara = staryKatalog.find(s => s.slug === g.slug);
-    return { slug: g.slug, hra: g.hra, vydani: g.vydani, styl: g.styl, datum: g.datum, plny: g.plny, hraci: g.hraci, anotace: g.anotace,
+    return { slug: g.slug, hra: g.hra, vydani: g.vydani, styl: g.styl, datum: g.datum, plny: g.plny, hraci: g.hraci, anotace: g.anotace, typy: g.typy, pro: g.pro, podobne: g.podobne,
       zalozky: g.zalozky.map(z => z.nazev), verze: zmenene.has(g.slug) ? verze : stara && stara.verze, text: proTisk(hlavni.html).slice(0, 3000) };
   })));
   fs.writeFileSync(path.join(DATA, 'novinky.json'), JSON.stringify(novinky));

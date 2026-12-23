@@ -1,0 +1,243 @@
+# Typy her pro výběr „Na co máte chuť?“ a pro „Podobné hry“ na webu. Každá hra z knihovny tu má jeden řádek:
+#   slug: typ, typ, …     (1 až 4 typy; názvy typů a jejich popisky jsou v nastroje/typy.mjs)
+7-wonders-7-divu-sveta: karty, euro, rodinne
+7-wonders-duel-7-divu-sveta-duel: karty, euro
+abyss: karty, rodinne
+adventure-tactics-domianne-s-tower: koop, pribeh, hrdinove
+after-the-empire: euro, delnici
+agemonia: koop, pribeh, hrdinove
+alchymiste-alchemists: euro, delnici, dedukce
+altar-quest: koop, hrdinove, karty
+among-cultists: tajne, rodinne
+archa-nova-ark-nova: euro, karty
+architects-of-the-west-kingdom: euro, delnici
+avalon-the-riven-veil: uzemi
+azul: dlazdice, rodinne
+beyond-the-sun: euro, delnici
+bitoku: euro, delnici, kostky
+block-and-key: dlazdice, rodinne
+bomb-busters: koop, dedukce, rodinne
+bus: euro, delnici
+cabo-kabo: karty, rodinne
+cacao: dlazdice, rodinne
+call-to-adventure: karty, pribeh, rodinne
+cartographers-kartografove: dlazdice, rodinne
+castle-combo-hradni-devatero: karty, rodinne
+caverna: euro, delnici, dlazdice
+champions-of-midgard: euro, delnici, kostky
+chronicles-of-drunagor-age-of-darkness: koop, pribeh, hrdinove
+cirkus-scout: karty, rodinne
+clank-brink-v-katakombach: balicek, dlazdice, rodinne
+clank-brink-velka-podzemni-loupez: balicek, rodinne
+clank-in-space: balicek, rodinne
+clash-of-cultures-monumental-edition: uzemi
+cloudspire: uzemi, hrdinove
+coloma: euro
+comanauts: koop, pribeh, hrdinove
+concordia-venus: euro, balicek
+conservas-olejovky: euro
+cosmic-cow-collectors: karty, dedukce, rodinne
+cryo: euro, delnici
+cthulhu-i-smrt-muze-zemrit: koop, hrdinove, kostky
+cthulhu-temne-casy: tajne, rodinne
+cyclades: uzemi
+carodejnice: karty
+darklight-memento-mori: koop, pribeh, hrdinove
+dead-reckoning: uzemi, balicek
+deckers: koop, karty
+deep-rock-galactic: koop, hrdinove, kostky
+dejiste-divoky-hvozd-storyfold-wildwoods: pribeh, hrdinove, karty
+descent-vypravy-do-temnot-2-edice: hrdinove, pribeh, kostky
+destinies: pribeh
+detektiv-po-stopach-zlocinu: koop, pribeh, dedukce
+dice-forge: kostky, rodinne
+dice-throne-marvel-dice-throne: kostky, karty, rodinne
+die-in-the-dungeon: kostky, hrdinove
+dobrodruzstvi-robina-hooda-the-adventures-of-robin-hood: koop, pribeh, rodinne
+draci-palac-dragon-castle: dlazdice, rodinne
+dragon-eclipse: pribeh, hrdinove, balicek
+dragonfire: koop, hrdinove, balicek
+dragonlance-warriors-of-krynn: koop, pribeh, hrdinove, uzemi
+dropolter: rodinne
+duna-imperium-dune-imperium: euro, delnici, balicek
+dungeon-drop: kostky, rodinne
+dwellings-of-eldervale: euro, delnici, uzemi, kostky
+empyreal-spells-steam: euro
+eternal-decks: koop, karty
+ethnos: karty, uzemi, rodinne
+everdell-divukraj: euro, delnici, karty
+everrain: koop, pribeh, hrdinove
+fallout: pribeh, hrdinove, tajne
+fallout-shelter-deskova-hra: delnici, rodinne
+fateforge-chronicles-of-kaan: koop, pribeh, hrdinove, kostky
+gaia-project: euro
+gizmos: euro, karty, rodinne
+gloom-of-kilforth: koop, hrdinove, karty
+galactic-era: uzemi
+guards-of-atlantis-ii: uzemi, hrdinove
+hadrianuv-val-hadrian-s-wall: euro
+harmonies: dlazdice, rodinne
+harry-potter-boj-o-bradavice-hogwarts-battle: koop, balicek, rodinne
+harry-potter-obrana-proti-cerne-magii-defence-against-the-da: balicek, rodinne
+heat-pedal-to-the-metal: karty, rodinne
+hegemonie-hegemony: euro, karty
+helionox-chronicles: pribeh, kostky, balicek
+hero-realms: balicek, rodinne
+hexplore-it-the-domain-of-mirza-noctis: koop, hrdinove, kostky
+hexplore-it-the-forests-of-adrimon: koop, hrdinove, kostky
+hexplore-it-the-mountains-of-godai: koop, hrdinove, kostky
+hexplore-it-the-sands-of-shurax: koop, hrdinove, kostky
+hexplore-it-the-valley-of-the-dead-king: koop, hrdinove, kostky
+hledani-eldorada-the-quest-for-el-dorado: balicek, rodinne
+hledani-ztraceneho-druhu-the-search-for-lost-species: dedukce
+hoplomachus-victorum-remastered: uzemi, hrdinove, pribeh
+hostage-negotiator-crime-wave: karty, kostky
+hrady-v-burgundsku-the-castles-of-burgundy: euro, kostky, dlazdice
+ice-and-idols: dlazdice, rodinne
+imperium-legendy-imperium-legends: balicek, karty
+imperium-obzory-imperium-horizons: balicek, karty
+isofarian-guard: koop, pribeh, hrdinove
+iss-vanguard: koop, pribeh, kostky
+kaskadie-cascadia: dlazdice, rodinne
+key-enigma-kalinasu-adventure: koop, pribeh, dedukce
+kingdoms-forlorn-dragons-devils-and-kings: koop, pribeh, hrdinove
+kralovstvi-valerie: euro, karty, kostky, rodinne
+kryci-jmena-duet-codenames-duet: koop, dedukce, rodinne
+kvedlalove-z-kvedlinburku-the-quacks-of-quedlinburg: rodinne
+league-of-dungeoneers: koop, pribeh, hrdinove, kostky
+lobotomy-2-manhunt: koop, hrdinove, kostky
+lords-of-waterdeep: euro, delnici, rodinne
+mage-knight-ultimatni-edice-ultimate-edition: hrdinove, balicek
+mars-teraformace-terraforming-mars: euro, karty
+marvel-champions-the-card-game: koop, hrdinove, karty
+massive-darkness: koop, hrdinove, kostky
+massive-darkness-2-hellscape: koop, hrdinove, kostky
+maximum-apocalypse: koop, hrdinove, karty
+mechs-vs-minions: koop, pribeh, karty, rodinne
+meeples-monsters: euro, hrdinove
+merchants-of-the-dark-road: euro, kostky
+merchants-of-magick-a-set-a-watch-tale: euro, kostky, rodinne
+mice-and-mystics: koop, pribeh, hrdinove, rodinne
+middara-unintentional-malum-act-1: koop, pribeh, hrdinove
+ministry-of-lost-things-case-2-finders-keypers: koop, pribeh, dedukce
+monkey-palace: dlazdice, rodinne
+moon-colony-bloodbath: karty, rodinne
+mystic-vale-essential-edition: balicek, rodinne
+na-vlnach-neznama-forgotten-waters: koop, pribeh, tajne, rodinne
+nanolith: koop, pribeh, hrdinove
+nekojima: rodinne
+nemesis: hrdinove, tajne
+nemesis-retaliation: hrdinove, tajne
+nezastavitelni-unstoppable: balicek, hrdinove
+nidavellir: karty, rodinne
+oathsworn-into-the-deepwood: koop, pribeh, hrdinove
+obludarium-carnival-of-monsters: karty, rodinne
+obsession-posedlost: euro, delnici, karty
+octocube: dlazdice, rodinne
+odhodlani-severni-afrika-undaunted-north-africa: uzemi, balicek
+oltree: koop, pribeh, hrdinove, rodinne
+osmero: karty, rodinne
+paint-the-roses: koop, dedukce, rodinne
+paladinove-zapadniho-kralovstvi-paladins-of-the-west-kingdom: euro, delnici
+pan-prstenu-putovani-po-stredozemi-journeys-in-middle-earth: koop, pribeh, hrdinove
+papirove-doupe-paper-dungeons: kostky, hrdinove, rodinne
+parky-parks: euro, rodinne
+pina-kostkada-pina-coladice: kostky, rodinne
+pirati-z-maracaiba: euro, karty
+posledni-holka-final-girl: hrdinove, karty, kostky
+port-royal-big-box: karty, rodinne
+priseri-hrdinum-vstup-zakazan-keep-the-heroes-out: koop, balicek, hrdinove
+project-elite: koop, hrdinove, kostky
+pustina-outlive: euro, delnici
+quantum: uzemi, kostky
+quartermaster-general-ww2-2-edice: uzemi, karty
+raiders-of-the-north-sea: euro, delnici
+railways-of-the-world: euro
+rebirth-obrozeni: dlazdice, uzemi, rodinne
+regicide: koop, karty, rodinne
+reichbusters-reloaded: koop, hrdinove, kostky
+renature: dlazdice, uzemi, rodinne
+res-arcana: karty, euro
+robot-quest-arena: balicek, uzemi, rodinne
+root: uzemi
+rumble-in-the-dungeon: tajne, rodinne
+sagrada: kostky, dlazdice, rodinne
+seas-of-havoc: uzemi, balicek
+secrets-of-the-lost-station: koop, pribeh, hrdinove
+set-a-watch: koop, hrdinove, kostky
+set-a-watch-forsaken-isles: koop, hrdinove, kostky
+set-a-watch-swords-of-the-coin: koop, hrdinove, kostky
+seti-patrani-po-mimozemske-inteligenci: euro, karty
+shadow-kingdoms-of-valeria: euro, kostky
+shadowrun-crossfire: koop, balicek
+shiver-me-timbers: pribeh, tajne
+skull-tales-full-sail: koop, pribeh, hrdinove, kostky
+sky-team: koop, kostky, rodinne
+skytear-horde: koop, hrdinove, karty
+slay-the-spire-deskova-hra: koop, hrdinove, balicek
+small-world: uzemi, rodinne
+spici-bohove-sleeping-gods: koop, pribeh
+spirit-island: koop, uzemi, karty
+splendor-duel: karty, rodinne
+star-trek-captain-s-chair: balicek, karty
+star-wars-imperial-assault: pribeh, hrdinove, kostky
+star-wars-outer-rim: pribeh, hrdinove, kostky
+star-wars-shatterpoint: uzemi, kostky
+star-wars-villainous-power-of-the-dark-side: karty
+stardriven-gateway: euro, kostky
+stars-of-akarios: koop, pribeh, hrdinove
+stiny-zapadu-corps-of-discovery: koop, dedukce
+stonespine-architects-architekti-skalisteho-hrbetu: karty, dlazdice, rodinne
+strazci-nove-zeme-earthborne-rangers: koop, pribeh, karty
+its-a-wonderful-world-svet-divu: karty, euro
+sword-sorcery: koop, pribeh, hrdinove, kostky
+tainted-grail-pad-avalonu-the-fall-of-avalon: koop, pribeh, hrdinove, karty
+tajuplne-rise-fantasy-realms: karty, rodinne
+teotihuacan-city-of-gods: euro, delnici, kostky
+the-adventures-of-conan: hrdinove, kostky
+the-bad-karmas-and-the-curse-of-the-zodiac: koop, pribeh, hrdinove
+the-elder-scrolls-zrada-v-druhem-veku: koop, pribeh, hrdinove, kostky
+the-guild-of-merchant-explorers: dlazdice, rodinne
+the-initiative-iniciativa: koop, pribeh, dedukce, rodinne
+the-light-in-the-mist: pribeh, dedukce
+the-red-cathedral-katedrala: euro, kostky
+the-search-for-planet-x: dedukce
+the-witcher-old-world-zaklinac-stary-svet: hrdinove, balicek
+the-world-of-smog-rise-of-moloch: pribeh, hrdinove, kostky
+this-war-of-mine-deskova-hra: koop, pribeh
+thorgal-the-board-game: koop, pribeh, hrdinove
+thorgal-the-card-game: karty
+three-sisters: kostky, euro
+thunderstone-quest: balicek, hrdinove
+tidal-blades-2-rise-of-the-unfolders: koop, pribeh, hrdinove
+too-many-bones-undertow: koop, hrdinove, kostky
+top-ten-top-10: koop, rodinne
+tribes-of-the-wind: euro, karty
+triplock: dedukce, rodinne
+turing-machine: dedukce
+twice-as-clever: kostky, rodinne
+twilight-imperium-4-edice: uzemi, tajne
+tyrants-of-the-underdark: balicek, uzemi
+unlock-unikova-dobrodruzstvi-escape-adventures: koop, dedukce, rodinne
+v-commandos-v-sabotage: koop, uzemi
+valka-o-prsten-war-of-the-ring-2-edice: uzemi, kostky, karty
+valor-villainy-minions-of-mordak-lludwik-s-labyrinth: koop, hrdinove, kostky
+vampire-the-masquerade-milan-uprising: pribeh, uzemi
+vantage: koop, pribeh, kostky
+village-attacks: koop, hrdinove, kostky
+viscounts-of-the-west-kingdom-vikomti-zapadniho-kralovstvi: euro, balicek
+viticulture-essential-edition: euro, delnici
+war-chest: uzemi
+warp-s-edge: koop, hrdinove
+watergate: karty, uzemi
+west-story-a-town-building-game: euro, kostky, rodinne
+wildlands: uzemi, hrdinove, karty
+wingspan-na-kridlech: karty, euro, rodinne
+wonderland-s-war-valka-v-risi-divu: uzemi, karty
+xia-legends-of-a-drift-system: hrdinove, kostky
+yedo-deluxe-master-set: euro, delnici
+zerywia: koop, pribeh, hrdinove
+zkaza-na-orbite-stationfall: tajne
+zloba: uzemi, kostky
+zombicide-cerny-mor-black-plague: koop, hrdinove, kostky
+ztraceny-ostrov-arnak-lost-ruins-of-arnak: euro, delnici, balicek

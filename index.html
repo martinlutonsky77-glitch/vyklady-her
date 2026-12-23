@@ -79,6 +79,18 @@ h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { font: inherit; font-size: 14px; padding: 7px 12px; border-radius: 999px; cursor: pointer; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
 .chip[aria-pressed="true"] { background: var(--felt); border-color: var(--felt); color: var(--bg); }
+.chip:disabled { opacity: .45; cursor: default; }
+.chip small { font-size: 12px; opacity: .75; font-variant-numeric: tabular-nums; }
+a.chip { text-decoration: none; }
+.vyber { flex: 1 1 100%; min-width: 0; }
+.vyber > summary, .vyber > .otazka { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+.vyber > summary { cursor: pointer; width: fit-content; }
+.podobne { margin-top: 24px; scroll-margin-top: 12px; }
+.podobne h2 { font-family: var(--font-display); font-size: 1.25rem; margin: 0 0 8px; }
+.podobne a { display: block; padding: 10px 4px; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
+.podobne a:hover strong { color: var(--accent); }
+.podobne span { display: block; font-size: 14px; color: var(--muted); }
+.podobne a:focus-visible, a.chip:focus-visible, .vyber > summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .count { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
 
 .list { display: grid; border-top: 1px solid var(--line); }
@@ -167,7 +179,7 @@ footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
   <header>
     <div class="eyebrow">Herní večery · výklady a pomocné karty</div>
     <h1>Knihovna výkladů her</h1>
-    <p class="lede">Ke každé hře je tu česká pomocná karta pro hráče a postupně přibývají celé výklady. Kliknutím na hru ji otevřete.</p>
+    <p class="lede">Ke každé hře je tu česká pomocná karta pro hráče a celý výklad. Nevíte, co hrát? Vyberte, kolik vás je a na co máte chuť.</p>
     <div class="legend" aria-label="Značky">
       <span>🗣️ říká se nahlas</span><span>🔴 častá chyba</span><span>💡 nápověda</span><span>❓ ověřit v krabici</span>
     </div>
@@ -180,11 +192,12 @@ footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
     <div class="chips" role="group" aria-label="Filtr">
       <button class="chip" id="f-all" title="Zobrazit všechny hry" data-f="all" aria-pressed="true">Vše</button>
       <button class="chip" id="f-new" title="Hry přidané nebo upravené v posledním vydání" data-f="new" aria-pressed="false">Nové</button>
-      <button class="chip" id="f-full" title="Hry s celým výkladem, nejen pomocnou kartou" data-f="full" aria-pressed="false">Celý výklad</button>
       <button class="chip" id="f-cz" title="Hry v českém vydání" data-f="cz" aria-pressed="false">České vydání</button>
-      <button class="chip" id="f-solo" title="Hry, které jdou hrát i sólo" data-f="solo" aria-pressed="false">Sólo</button>
     </div>
+    <div class="vyber"><div class="otazka" id="o-hraci">Kolik vás je?</div><div class="chips" id="v-hraci" role="group" aria-labelledby="o-hraci"></div></div>
+    <details class="vyber" id="v-typy-box"><summary>Na co máte chuť?</summary><div class="chips" id="v-typy" role="group" aria-label="Na co máte chuť?"></div></details>
     <span class="count" id="count" aria-live="polite"></span>
+    <button class="copy" id="zrusit" type="button" hidden>Zrušit výběr</button>
   </div>
 
   <div class="list" id="list"><div class="none">Načítám seznam her…</div></div>
@@ -194,17 +207,17 @@ footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
 </div>
 
 <script>
-let HRY = [], NOVINKY = [], POSLEDNI = 0;
+let HRY = [], NOVINKY = [], TYPY = {}, POSLEDNI = 0;
 const obsahy = new Map();
-const state = { q: '', f: 'all', tab: new Map(), slug: null, scroll: 0, klik: null, zeSeznamu: false };
+const state = { q: '', f: 'all', hraci: 0, typy: [], tab: new Map(), slug: null, scroll: 0, klik: null, zeSeznamu: false };
 
 const fold = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const esc = s => (s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const isCz = g => /(^|\b)(česk|cesk)/i.test(g.vydani || '');
-const isSolo = g => /sólo|solo/i.test((g.vydani || '') + ' ' + (g.styl || '')) && !/bez sóla|jen trénink/i.test((g.vydani || '') + ' ' + (g.styl || ''));
+const isSolo = g => g.pro.includes(1);
 const isNew = g => POSLEDNI > 0 && g.verze === POSLEDNI;
 
-try { const s = JSON.parse(localStorage.getItem('kv-filter') || 'null'); if (s && s.f) state.f = s.f; } catch (e) {}
+try { const s = JSON.parse(localStorage.getItem('kv-filter') || 'null'); if (s && ['new', 'cz'].includes(s.f)) state.f = s.f; } catch (e) {}
 
 const seznam = (polozky, f) => polozky.map(f).join(', ');
 const odkazHry = p => `<a href="#${p.slug}">${esc(p.hra)}</a>`;
@@ -225,13 +238,26 @@ function renderNews() {
   el.hidden = false;
 }
 
-const tagy = g => [isNew(g) ? '<span class="tag new">nové</span>' : '', g.plny ? '<span class="tag">celý výklad</span>' : '', isCz(g) ? '<span class="tag">CZ</span>' : '', isSolo(g) ? '<span class="tag solo">sólo</span>' : '', g.hraci ? `<span class="tag">${esc(g.hraci)}</span>` : ''].join('');
+const tagy = g => [isNew(g) ? '<span class="tag new">nové</span>' : '', g.plny ? '' : '<span class="tag">jen pomocná karta</span>', isCz(g) ? '<span class="tag">CZ</span>' : '', isSolo(g) ? '<span class="tag solo">sólo</span>' : '', g.hraci ? `<span class="tag">${esc(g.hraci)}</span>` : ''].join('');
+
+// „Podobné hry“ pod výkladem; u každé důvod: společné typy a počet hráčů.
+const podobneHry = g => `<section class="podobne" id="podobne"><h2>Podobné hry</h2>${g.podobne.map(s => HRY.find(x => x.slug === s)).map(p =>
+  `<a href="#${p.slug}"><strong>${esc(p.hra)}</strong> <small>${esc(p.hraci)}</small><span>Také: ${esc(p.typy.filter(t => g.typy.includes(t)).map(t => TYPY[t]).join(', '))}</span><span>${esc(p.anotace)}</span></a>`).join('')}</section>`;
+
+// Výběr v adrese (#hraci=4&typ=koop,kostky), aby šel poslat odkazem.
+const adresaVyberu = () => [state.hraci && `hraci=${state.hraci}`, state.typy.length && `typ=${state.typy.join(',')}`].filter(Boolean).join('&');
+function vyberZAdresy(h) {
+  const p = new URLSearchParams(h), n = Number(p.get('hraci'));
+  state.hraci = [1, 2, 3, 4, 5, 6].includes(n) ? n : 0;
+  state.typy = (p.get('typ') || '').split(',').filter(t => Object.hasOwn(TYPY, t));
+}
 
 // Detail hry na vlastní obrazovce: hlavička, záložky, osnova oddílů vlevo, text vpravo.
 function detail(g) {
   const o = obsahy.get(g.slug);
   const head = `<div class="d-head"><a class="back" href="#" data-back>← Zpět na seznam</a><h1 tabindex="-1">${esc(g.hra)}</h1>
-    <div class="meta">${tagy(g)}<span>${esc(g.vydani)}</span></div>${g.anotace ? `<p class="anot">${esc(g.anotace)}</p>` : ''}`;
+    <div class="meta">${tagy(g)}<span>${esc(g.vydani)}</span></div>${g.anotace ? `<p class="anot">${esc(g.anotace)}</p>` : ''}
+    <div class="chips">${g.typy.map(t => `<a class="chip" href="#typ=${t}" title="Ukázat všechny hry tohoto typu">${esc(TYPY[t])}</a>`).join('')}<a class="chip" href="#" data-podobne>Podobné hry ↓</a></div>`;
   if (!o) return head + '</div><div class="none">Načítám výklad…</div>';
   if (o.chyba) return head + '</div><div class="none">Výklad se nepodařilo načíst. Zkontrolujte připojení a otevřete hru znovu.</div>';
   const vybrana = state.tab.get(g.slug) || 0;
@@ -239,7 +265,7 @@ function detail(g) {
   const tabs = o.zalozky.length > 1 ? `<div class="tabs" role="tablist">${o.zalozky.map((t, i) => `<button class="tab" role="tab" aria-selected="${i === vybrana}" data-tab="${i}">${esc(t.nazev)}</button>`).join('')}</div>` : '<div></div>';
   const pozn = o.jenKarta ? `<p class="note">Zatím je tu jen pomocná karta ve stavu k ${esc(g.datum)}. Celý výklad přibude.</p>` : '';
   return head + `<div class="card-tools">${tabs}<button class="copy" data-copy="${g.slug}" title="Zkopíruje odkaz, který otevře přímo tuto hru">Kopírovat odkaz na hru</button></div></div>
-    <div class="d-body"><details class="toc" id="toc"><summary>Obsah záložky</summary></details><div class="md">${pozn}${z.html}</div></div>`;
+    <div class="d-body"><details class="toc" id="toc"><summary>Obsah záložky</summary></details><div class="md">${pozn}${z.html}</div></div>${podobneHry(g)}`;
 }
 
 function renderDetail() {
@@ -268,10 +294,17 @@ addEventListener('scroll', oznac, { passive: true });
 
 function render() {
   const q = fold(state.q.trim());
-  const items = HRY.filter(g => (!q || g.hay.includes(q)) && (state.f === 'all' || (state.f === 'new' && isNew(g)) || (state.f === 'full' && g.plny) || (state.f === 'cz' && isCz(g)) || (state.f === 'solo' && isSolo(g))));
+  const zaklad = HRY.filter(g => (!q || g.hay.includes(q)) && (state.f === 'all' || (state.f === 'new' && isNew(g)) || (state.f === 'cz' && isCz(g))));
+  const sedi = (hraci, typy) => zaklad.filter(g => (!hraci || g.pro.includes(hraci)) && typy.every(t => g.typy.includes(t)));
+  const items = sedi(state.hraci, state.typy);
+  // U každé volby je počet her, které po kliknutí zbudou; volba bez her nejde zvolit.
+  const volba = (data, text, zapnuto, n) => `<button class="chip" type="button" ${data} aria-pressed="${zapnuto}"${n || zapnuto ? '' : ' disabled'}>${esc(text)} <small>(${n})</small></button>`;
+  document.getElementById('v-hraci').innerHTML = [1, 2, 3, 4, 5, 6].map(n => volba(`data-hraci="${n}"`, n === 6 ? '6 a víc' : String(n), state.hraci === n, sedi(n, state.typy).length)).join('');
+  document.getElementById('v-typy').innerHTML = Object.entries(TYPY).map(([t, nazev]) => volba(`data-typ="${t}"`, nazev, state.typy.includes(t), sedi(state.hraci, [...new Set([...state.typy, t])]).length)).join('');
   document.getElementById('count').textContent = items.length + ' z ' + HRY.length + ' her';
+  document.getElementById('zrusit').hidden = !state.hraci && !state.typy.length;
   const list = document.getElementById('list');
-  if (!items.length) { list.innerHTML = '<div class="none">Žádná hra neodpovídá hledání. Zkuste kratší slovo nebo filtr „Vše“.</div>'; return; }
+  if (!items.length) { list.innerHTML = '<div class="none">Žádná hra neodpovídá hledání. Zkuste kratší slovo, filtr „Vše“ nebo zrušte výběr.</div>'; return; }
   list.innerHTML = items.map(g => `<section class="row">
       <button class="row-head" data-slug="${g.slug}" title="Otevřít výklad">
         <span class="name">${esc(g.hra)}</span><span class="date">${esc(g.datum)}</span>
@@ -295,29 +328,45 @@ document.getElementById('detail').addEventListener('click', e => {
   }
   const t = e.target.closest('.tab');
   if (t) { state.tab.set(state.slug, Number(t.dataset.tab)); renderDetail(); scrollTo(0, 0); return; }
+  if (e.target.closest('[data-podobne]')) { e.preventDefault(); const p = document.getElementById('podobne'); if (p) p.scrollIntoView({ block: 'start' }); return; }
   const a = e.target.closest('.toc a');
   if (a) { e.preventDefault(); document.getElementById('o-' + a.dataset.o).scrollIntoView({ block: 'start' }); return; }
-  if (e.target.closest('[data-back]')) { e.preventDefault(); if (state.zeSeznamu) history.back(); else location.hash = ''; }
+  if (e.target.closest('[data-back]')) { e.preventDefault(); if (state.zeSeznamu) history.back(); else location.hash = adresaVyberu(); }
 });
 document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; render(); });
-document.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
+function zmenVyber(e) {
+  const b = e.target.closest('button'); if (!b) return;
+  const { hraci, typ } = b.dataset;
+  if (hraci) state.hraci = state.hraci === Number(hraci) ? 0 : Number(hraci);
+  else if (typ) state.typy = state.typy.includes(typ) ? state.typy.filter(t => t !== typ) : [...state.typy, typ];
+  else { state.hraci = 0; state.typy = []; }
+  history.replaceState(null, '', '#' + adresaVyberu());
+  render();
+  const znovu = document.querySelector(hraci ? `[data-hraci="${hraci}"]` : typ ? `[data-typ="${typ}"]` : '[data-hraci]'); if (znovu) znovu.focus({ preventScroll: true });
+}
+['v-hraci', 'v-typy', 'zrusit'].forEach(id => document.getElementById(id).addEventListener('click', zmenVyber));
+document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => {
   state.f = b.dataset.f;
-  document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
   try { localStorage.setItem('kv-filter', JSON.stringify({ f: state.f })); } catch (e) {}
   render();
 }));
-document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.f === state.f)));
+document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.f === state.f)));
 
 // Adresa #slug = detail hry, jinak seznam (vrátí se na místo, kde byl).
 async function zHashe() {
   const s = decodeURIComponent(location.hash.slice(1));
   const seznam = document.getElementById('seznam'), det = document.getElementById('detail');
   if (!HRY.some(g => g.slug === s)) {
-    if (!state.slug) return;
+    const pred = adresaVyberu();
+    vyberZAdresy(s);
+    if (state.typy.length) document.getElementById('v-typy-box').open = true;
+    const jiny = pred !== adresaVyberu();
+    if (!state.slug) { if (jiny) render(); return; }
     const byla = state.slug;
     state.slug = null; det.hidden = true; seznam.hidden = false;
     document.title = 'Knihovna výkladů her';
-    render(); scrollTo(0, state.scroll);
+    render(); scrollTo(0, jiny ? 0 : state.scroll);
     const r = document.querySelector(`.row-head[data-slug="${byla}"]`); if (r) r.focus({ preventScroll: true });
     return;
   }
@@ -359,8 +408,9 @@ ukazTema();
 
 (async () => {
   try {
-    const [k, n] = await Promise.all([fetch('data/katalog.json', CERSTVE).then(r => r.json()), fetch('data/novinky.json', CERSTVE).then(r => r.json())]);
-    HRY = k; NOVINKY = n;
+    const [k, n, t] = await Promise.all([fetch('data/katalog.json', CERSTVE).then(r => r.json()), fetch('data/novinky.json', CERSTVE).then(r => r.json()), fetch('data/typy.json', CERSTVE).then(r => r.json())]);
+    HRY = k; NOVINKY = n; TYPY = t;
+    document.getElementById('v-typy-box').open = !matchMedia('(max-width: 760px)').matches;
     POSLEDNI = NOVINKY.length ? NOVINKY[0].verze : 0;
     HRY.forEach(g => { g.hay = fold([g.hra, g.vydani, g.styl, g.anotace, g.text].join(' ')); });
     if (!HRY.some(isNew) && state.f === 'new') state.f = 'all';
