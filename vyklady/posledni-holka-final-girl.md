@@ -137,7 +137,7 @@ Body jsou z pravidel a z přehledů nejčastějších chyb ([Redesign Insert](ht
 ## Zdroje
 
 - [Pravidla Poslední holka: Přehrávač (CZ, PDF, Fox in the Box)](https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_FinalGirl_Rules.pdf)
-- [Oficiální errata 1. a 2. série v1.2 česky (Zatrolené hry)](https://www.zatrolene-hry.cz/spolecenska-hra/posledni-holka-prehravac-12803/k-stazeni/oficialni-errata-1-a-2-serie-v1-2-20040/): týkají se kazet Krvavý Hezký stezky, Prokletá pouť, Do prázdna a Panika na stanici 2891. ❓ Do výkladu zatím nejsou zapracovaná, přečti si je před hraním **\[ověřit\]**.
+- [Oficiální errata 1. a 2. série v1.2 česky (Zatrolené hry)](https://www.zatrolene-hry.cz/spolecenska-hra/posledni-holka-prehravac-12803/k-stazeni/oficialni-errata-1-a-2-serie-v1-2-20040/): opravy karet a pravidel u pěti kazet, shrnuté v oddílu Opravy karet (verze z 1. 11. 2026).
 - [Pravidla Přehrávače (EN, PDF, Van Ryder Games)](https://cdn.shopify.com/s/files/1/0593/6984/8897/files/FinalGirl_Rules_ff324b01-6f74-43e0-90e2-1685594703d5.pdf?v=1717621644)
 - [Pravidla Bedny rekvizit (EN, PDF)](https://cdn.shopify.com/s/files/1/0593/6984/8897/files/FG_S2_BoxOfPropsRules.pdf?v=1776103462)
 - [České produktové stránky videokazet (TLAMA games)](https://www.tlamagames.com/deskove-hry/posledni-holka--prehravac/)
@@ -367,7 +367,22 @@ Krátký film nemá vlastní místo: prostředí si půjčíš z kterékoli vide
 
 ### Opravy karet
 
-Kromě českých errat (odkaz v Přípravě) uvádí neoficiální [FAQ Meeple Shelter](https://meepleshelter.net/final-girl-rule-faq-and-clarifications-unofficial/):
+Oficiální česká errata (v1.2 z 1. 11. 2026, odkaz v Přípravě). Tyhle karty a příručky čti takto:
+
+- **Krvavý Hezký stezky:** žeton rachejtlí položíš na své nebo sousední pole, ale nikdy na Jezero.
+- **Prokletá pouť:**
+  - Událost „Ty jsi šel za mnou?“: 4 nové oběti přijdou do Hlavního šapitó.
+  - Událost „Všude samí klauni“: v údržbě zpanikaří oběti v Hlavním šapitó.
+  - Karta hrůzy „Jak se ten tygr dostal ven?“: jde o pole Klecí se zvířaty.
+- **Do prázdna:** schopnost Evomorfa Ostrý ocas ho přesune na pole s nejvíce oběťmi bez žetonu ✗ a zabije tam všechny oběti. Potom odstraníš všechny žetony ✗.
+- **Panika na stanici 2891:**
+  - Místo „odhalená oběť“ čti všude „nechráněná oběť“.
+  - V pravidlech Organismu na str. 2 a 3 patří k poli symbol V, ne K.
+  - K výhře musíš testováním nechráněných obětí zjistit, které jsou napodobené, a zničit všechny Zmutované organismy.
+  - Hlavní budova jsou všechna vnitřní pole kromě Velitelské boudy a Kůlny s nářadím.
+- **Někdo je za dveřmi:** s koloběžkou se jednou za fázi akcí pohneš až o 2 pole, můžeš tedy i o 1.
+
+Další upřesnění uvádí neoficiální [FAQ Meeple Shelter](https://meepleshelter.net/final-girl-rule-faq-and-clarifications-unofficial/):
 
 - **Masakr:** ve scénáři „An Unforgivable Betrayal“ nepatří obřadní dýka do balíčku předmětů v garáži; na startovní pole Inkanyamby polož jen žeton dýky.
 - **Prokletá pouť:** na události „Run! I'll Hold them off“ platí „nepřítel“, ne „vrah“.
