@@ -2,7 +2,7 @@
   "hra": "Res Arcana",
   "styl": "alchymistická fantasy, mágova pracovna se svíčkami a starými svitky, noční modrá, zlatá a fialová, detailní malovaná ilustrace",
   "rekvizity": "mladá mágyně s bílým copem v tmavě modrém plášti (vždy stejná); karty artefaktů bez textu; kulaté žetony esencí v pěti různých barvách; dřevěný žeton prvního hráče",
-  "alt": "Komiks Res Arcana – první kolo: osm karet, sběr esencí, zahrání artefaktu, odhození karty, sklopení a pas",
+  "alt": "Komiks Res Arcana – první kolo: osm karet, sběr esencí, zahrání artefaktu, odhození karty, otočení karty a vynechání tahu",
   "komiks": [
     {
       "nadpis": "Osm karet",
@@ -21,18 +21,18 @@
     },
     {
       "nadpis": "Odhození",
-      "videt": "Mágyně odkládá jednu kartu z ruky na hromádku a bere si dva barevné žetony.",
-      "veta": "Odhozená karta ti dá 2 esence nebo 1 zlato."
+      "videt": "Mágyně odkládá jednu kartu z ruky na hromádku a bere si dva barevné žetony, žádný není zlatý.",
+      "veta": "Odhozená karta ti dá 1 zlato, nebo 2 jiné esence."
     },
     {
-      "nadpis": "Sklopení",
+      "nadpis": "Otočení",
       "videt": "Mágyně otáčí jednu vyloženou kartu o čtvrt otáčky na bok, z karty vychází záře.",
-      "veta": "Sklopením použiješ schopnost, karta pak v tom kole už nic neumí."
+      "veta": "Otočením použiješ schopnost. V tomhle kole už ji znovu nepoužiješ."
     },
     {
-      "nadpis": "Pas",
+      "nadpis": "Vynechání tahu",
       "videt": "Mágyně vrací jeden magický předmět, bere jiný, lízne kartu a vedle ní leží žeton prvního hráče.",
-      "veta": "Pas: vyměníš předmět a lízneš kartu. Kdo pasuje první, má 1 bod."
+      "veta": "Vyměníš předmět a lízneš kartu. Kdo vynechá první, má 1 bod."
     }
   ]
 }

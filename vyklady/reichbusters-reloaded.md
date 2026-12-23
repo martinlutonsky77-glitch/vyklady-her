@@ -10,7 +10,7 @@
 
 Dvě stránky k tisku: pomocná karta pro každého hráče a připomenutí pro ty, kdo už hráli. Herní pojmy jsou anglicky, jak jsou na kartách a v pravidlech. Česky je vysvětluje slovníček dole.
 
-❓ Psáno z neoficiálního přepisu pravidel (RulesPal), oficiální PDF se nenašlo. Ověř podle pravidel z krabice.
+❓ Psáno z neoficiálních zdrojů (přepis RulesPal, souhrn Order of Gamers) a z oficiálních errat, oficiální PDF pravidel se nenašlo. Ověř podle pravidel z krabice.
 
 ## Pomocná karta
 
@@ -81,7 +81,7 @@ Dvě stránky k tisku: pomocná karta pro každého hráče a připomenutí pro 
 
 **Vydání:** anglické **Reichbusters: Reloaded** (Monolith, 2026), kooperativní hra na mise pro 1–4 hráče. Výklad se týká pravidel Reloaded. Rozdíly proti původní hře Projekt Vril jsou jen v pár bodech níže.
 
-❓ **Psáno z neoficiálních zdrojů.** Oficiální PDF pravidel se nepodařilo najít. Výklad vychází z webového přepisu pravidel (RulesPal). Před první hrou ho porovnej s pravidly z krabice.
+❓ **Psáno z neoficiálních zdrojů.** Oficiální PDF pravidel se nepodařilo najít. Výklad vychází z webového přepisu pravidel (RulesPal), zčásti porovnaného se souhrnem pravidel Order of Gamers v1.1, a z oficiálních errat v1.0. Před první hrou ho porovnej s pravidly z krabice.
 
 🔧 **Příprava stolu:** vyber Mission (mise) a postav desku z jejích Tiles (dílců). Polož Mission Tracker (ukazatel mise), Discretion token (žeton diskrétnosti) a Endgame token (žeton konce) na pole podle Mission card. Vedle desku sestav Enemy cards a miniatury (Enemy Reserve), balíčky Reinforcement, Wound a Loot, Doors a Locks. Area Accessories a Enemy tokeny dej lícem dolů. Heroes začínají na Entrance Tile. Každý Hero dostane Dashboard, 2 Weapon tokeny (Functioning stranou nahoru), 2 Basic Action tokeny, 2 Feat cards a zamíchaný balíček 10 Action cards. Líznou si 2 karty.
 
@@ -191,11 +191,11 @@ Obrázek ukazuje tři kroky kola za sebou a u každého, co se v něm děje.
 
 - Alarm se podle recenze dá lépe předvídat: hluk posouvá Discretion token po Mission Tracker.
 - Každá mise má tři Objectives (Cadet, Veteran, Legend).
-- Recenze zmiňuje zjednodušení komponent (žetony místo některých karet) a přehlednější přehledové listy. ❓ [ověřit]
+- Podle recenze zmizely drobné žetony, nahradily je karty předmětů a přehledné listy postav.
 
 ## Sólo, ve více hráčích a rozšíření
 
-- **Sólo a víc hráčů:** pravidla jsou stejná. Vždy hrají čtyři Heroes, jeden hráč jich ovládá víc, nebo se o ně dělí. Samostatné sólo pravidlo jsem v přepisu pravidel nenašel. ❓ [ověřit v krabici]
+- **Sólo a víc hráčů:** pravidla jsou stejná. Vždy hrají čtyři Heroes, jeden hráč jich ovládá víc, nebo se o ně dělí. Samostatné sólo pravidlo jsem v přepisu pravidel ani v souhrnu Order of Gamers nenašel. ❓ [ověřit v krabici]
 - **Rozšíření:** pro Reloaded jsem žádné neověřil. Vydavatel oznámil upgrade kit pro majitele původní hry. Kampaně (3 kampaně, 20 misí) jsou v krabici ve složkách. ❓ [ověřit] jestli existuje ➕ rozšíření měnící počet hráčů.
 
 ---
@@ -270,12 +270,11 @@ Komiks ukazuje první tah jednoho Hero a odpověď Enemies.
 ## Vydání a zdroje
 
 - **Hra:** Reichbusters: Reloaded, Monolith (2026), anglické vydání. Hra vznikla z Reichbusters: Projekt Vril (Mythic Games, 2018). Monolith vlastnictví koupil od Mythic.
-- **Obsah:** 3 kampaně s 20 misemi ve složkách, pravidla, 4 týmy Heroes. Podrobnosti ke kampaním jsou ve složkách, aby se nespoilerovaly.
-- ❓ **[ověřit]** Přesný obsah krabice a počet kusů komponent jsem neověřoval.
+- **Obsah:** 3 kampaně s 20 misemi ve složkách, pravidla, 4 týmy Heroes. Balení Reloaded Pledge má podle [stránky Monolith](https://monolithedition.com/en/product/rbr-reloaded-pledge-eng/) 2 úložné krabice, 20 misí, 198 miniatur, 68 dílků, 439 karet, 154 žetonů, 20 kostek, 18 Hero Dashboards, 1 pravidla a 4 přehledové karty. Podrobnosti ke kampaním jsou ve složkách, aby se nespoilerovaly.
 - **Oficiální PDF pravidel:** nenašlo se ani při kontrole 22. 12. 2026 (vyhledávač vrací jen RulesPal, Tabletopia s pravidly původního Projekt Vril a Order of Gamers). Hledal jsem na webu Monolith (stránka hry, stránka s QR kódy, ta vrátila jen odkazy na videa ukázek a FAQ označené „Work in progress“), v prohlížeči a ve vyhledávači (rulebook pdf, FAQ, errata). Výklad je psaný z RulesPal, což je webový přepis pravidel. Pokud se podaří získat PDF z krabice, ověř podle něj zejména Upkeep a Alarm.
-- **FAQ a errata:** oficiální FAQ Monolith je na QR stránce označené jako rozpracované. Errata jsem nenašel. ❓ [ověřit] až bude FAQ hotové.
+- **FAQ a errata:** oficiální [errata v1.0](https://monolithedition.com/download/rbr_errata-en-v1-0/) (29. 6. 2026) opravují: Björnova pistole Colt má „Double Impact“ místo „Precise“; helmy (Loot cards) přidávají k Defense Test 1 Defense die (ne 3 Successes); Mission card č. 2 dovoluje vybrat Hanse a Taneho, i když jsou jejich jména šedá; karta „Experiment XX“ se jmenuje „Experiment 6XX“; v pravidlech jsou opravené obrázek Reinforcements (s. 43) a příklad Burst (s. 54). Oficiální FAQ Monolith je na QR stránce pořád označené jako rozpracované. ❓ [ověřit] až bude FAQ hotové.
 - **Rozšíření:** žádné pro Reloaded jsem neověřil. Upgrade kit pro majitele původní hry byl oznámen.
-- **BGG:** ❓ [ověřit] nedohledal jsem.
+- **BGG:** [Reichbusters Reloaded](https://boardgamegeek.com/boardgame/440395/reichbusters-reloaded).
 - **NotebookLM:** sešit není ověřený. Návrh, co nahrát: PDF pravidel z krabice, FAQ z webu Monolith, RulesPal rulebook, odkazy na videa z QR stránky.
 
 ## Rozbor a styl
@@ -293,9 +292,9 @@ Komiks ukazuje první tah jednoho Hero a odpověď Enemies.
 4. 🔴 **Ranged Attack** jde jen z Area bez Enemies.
 5. 🔴 **Alarm má čtyři spouštěče**, ne tři: Explosion, Discretion token na Mission Tracker nebo za ním, Surveillance, Mission Tracker dopadne při Upkeep na Discretion token.
 6. **Cíle Enemies:** nejbližší Hero, při shodě nejvíc Wound cards pod Dashboard, potom nejméně karet v ruce, potom rozhodnou hráči.
-7. **Line of Sight** jen přes sousední Areas, nikdy úhlopříčně. Blokují ji i Enemies a Smoke tokeny.
+7. **Line of Sight** vede jen rovně vodorovně nebo svisle (sousední Areas ho mají vždy), nikdy úhlopříčně. Blokují ho černé zdi, Closed Doors, miniatury protistrany a Smoke tokeny.
 
-❓ **[ověřit]** BGG a oficiální FAQ jsem neotevřel. Body 1–6 jsem při kontrole porovnal s přepisem pravidel na RulesPal a sedí, s oficiálním PDF ne.
+❓ **[ověřit]** Fórum BGG jsem neotevřel a oficiální FAQ ještě není hotové. Body 1–6 jsem porovnal s přepisem pravidel na RulesPal, body 1–7 se souhrnem [Order of Gamers](https://www.orderofgamers.com/games/reichbusters-reloaded/); s oficiálním PDF ne.
 
 ## Jádro hry
 
@@ -319,6 +318,9 @@ Komiks ukazuje první tah jednoho Hero a odpověď Enemies.
 
 - [RulesPal: Reichbusters Reloaded rulebook (přepis pravidel)](https://rulespal.com/reichbusters-reloaded/rulebook)
 - [Monolith: stránka hry](https://monolithedition.com/en/portfolio/reichbusters-reloaded/)
+- [Monolith: errata v1.0 (PDF)](https://monolithedition.com/download/rbr_errata-en-v1-0/)
+- [Monolith: obsah balení Reloaded Pledge](https://monolithedition.com/en/product/rbr-reloaded-pledge-eng/)
+- [BoardGameGeek: Reichbusters Reloaded](https://boardgamegeek.com/boardgame/440395/reichbusters-reloaded)
 - [Monolith: QR kódy a FAQ (rozpracované)](https://monolithedition.com/en/reichbusters-reloaded-qrcodes/)
 - [Order of Gamers: Reichbusters Reloaded Rules and Reference](https://www.orderofgamers.com/games/reichbusters-reloaded/) · [recenze Universal Head](https://www.orderofgamers.com/reichbusters-reloaded-v1/)
 - [Beasts of War: Monolith oznamuje Reloaded](https://beastsofwar.com/?p=1906299)

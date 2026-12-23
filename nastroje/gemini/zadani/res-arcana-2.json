@@ -6,7 +6,7 @@
   "alt": "Schéma Res Arcana – sběr, akce, kontrola vítězství a konec hry",
   "schema": {
     "nadpis": "Kolo ve třech fázích",
-    "usporadani": "nahoře tři očíslované rámečky fází v řadě, pod rámečkem 2 rámeček Akce po jedné a rámeček Pas, dole široký rámeček Konec hry",
+    "usporadani": "nahoře tři očíslované rámečky fází v řadě, pod rámečkem 2 rámeček Akce po jedné a rámeček Vynechání tahu, dole široký rámeček Konec hry",
     "ramecky": [
       {
         "nadpis": "1 Sběr",
@@ -15,7 +15,7 @@
       },
       {
         "nadpis": "2 Akce",
-        "text": "Po směru hodin vždy jedna akce, dokud všichni nepasují.",
+        "text": "Po směru hodin vždy jedna akce, dokud všichni nevynechají tah.",
         "videt": "karty kolem stolu"
       },
       {
@@ -25,12 +25,12 @@
       },
       {
         "nadpis": "Akce po jedné",
-        "text": "Artefakt, monument nebo místo moci, odhození karty, schopnost, nebo pas.",
+        "text": "Artefakt, monument nebo místo moci, odhození karty, schopnost, nebo vynechání tahu.",
         "videt": "pět ikonek bez popisků"
       },
       {
-        "nadpis": "Pas",
-        "text": "Vyměníš magický předmět a lízneš kartu. První pas dá 1 bod.",
+        "nadpis": "Vynechání tahu",
+        "text": "Vyměníš magický předmět a lízneš kartu. Kdo vynechá první, má 1 bod.",
         "videt": "zvednutá dlaň"
       },
       {
@@ -39,6 +39,6 @@
         "videt": "mág na vrcholu věže"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; od 2 dolů k Akcím po jedné; od 3 dolů ke Konci hry. K rámečku Pas žádná šipka nevede."
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; od 2 dolů k Akcím po jedné; od 3 dolů ke Konci hry. K rámečku Vynechání tahu žádná šipka nevede."
   }
 }

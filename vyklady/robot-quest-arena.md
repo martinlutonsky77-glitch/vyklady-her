@@ -12,6 +12,7 @@
 Sólo režim hra nemá, takže si zahraj 3 kola za 2 roboty: třeba Strider (střelec) proti Crate (těžko se na něj dělá Push – strčení).
 
 - Připrav arénu podle rozložení pro první hru, bez packů.
+- Ve skutečné hře 2 hráčů řídí každý 2 roboty se společným balíčkem (viz Výklad). Tahle zkouška je zjednodušená.
 - Každý robot: 1 modrá + 4 červené kostky Health (zdraví), balíček 8 karet Battery (baterie) + Hammer (kladivo) + Jump Jets (tryskové boty).
 - Druhý hráč začíná s 1 VB.
 - 🔧 Hlavní myšlenka: Health soupeře je tvoje banka bodů. Karty Battery jsou způsob, jak se k ní dostat.
@@ -63,8 +64,9 @@ Tah robota Crate: stejně, jen se mu vyplatí jít blíž ke Striderovi.
 ## Vydání a zdroje
 
 - **Hra:** Robot Quest Arena, vydavatel Wise Wizard Games. Anglické vydání, 2–4 hráči, týmová hra 2 na 2.
+- **2 hráči:** každý dostane 2 desky robotů a řídí oba z jednoho balíčku. Energy i Move mají roboti společné. Zahraná karta platí jen pro jednoho z nich (dosah útoku se měří od něj).
 - **Robot packy:** Jaws, Kettle, Dozer. ❓ **\[ověřit\]** které z nich máš v krabici (odpověď „Jaws / Kettle / Dozer“ beru jako všechny tři).
-- ❓ **\[ověřit\]** délku hry na krabici; délka se ladí počtem modrých kostek v rezervě.
+- ❓ **\[ověřit\]** délku hry na krabici (obchody uvádějí různě, nejčastěji 30–60 minut); délka se ladí počtem modrých kostek v rezervě.
 - Oficiální FAQ a doplňky pravidel jsou na webu Wise Wizard Games (viz Zdroje).
 
 ## Rozbor a styl
@@ -111,7 +113,7 @@ Tah robota Crate: stejně, jen se mu vyplatí jít blíž ke Striderovi.
 
 1. Herní deska, na ni Supply: po 12 Advanced Battery, Heavy Hammer, Rivet Gun.
 2. Zamíchejte balíček Shopu (karty s číslem vpravo nahoře) a vyložte 6 karet.
-3. Každý: deska robota a miniatura, Health = 1 modrá + červené na zbylá políčka (většinou 4).
+3. Každý: deska robota a miniatura (ve 2 hráčích 2 desky a 2 miniatury), Health = 1 modrá + červené na zbylá políčka (většinou 4).
 4. Startovní balíček 8 + 1 + 1, zamíchat, doberte 5.
 5. Body na start: první hráč 0, druhý 1, třetí 2, čtvrtý 3 červené kostky.
 6. Rezerva: 6 / 7 / 8 modrých kostek pro 2 / 3 / 4 hráče, všechny červené a drahokamy.
@@ -122,7 +124,9 @@ Tah robota Crate: stejně, jen se mu vyplatí jít blíž ke Striderovi.
 
 ## Zdroje
 
+- [Wise Wizard Games: oficiální pravidla (PDF)](https://www.wisewizardgames.com/documents/rules/RQBAS_Rulebook_EN_Web.pdf)
 - [RulesPal: Robot Quest Arena rulebook](https://rulespal.com/robot-quest-arena/rulebook)
+- [RulesPal: Dozer Robot Pack](https://rulespal.com/robot-quest-arena-dozer-robot-pack/rulebook)
 - [Wise Wizard Games: FAQ a doplňky pravidel](https://www.wisewizardgames.com/rqa-faq/)
 - [Wise Wizard Games: Jaws Robot Pack](https://www.wisewizardgames.com/rqa-jaws/)
 - [Wise Wizard Games: Kettle Robot Pack](https://www.wisewizardgames.com/rqa-kettle/)
@@ -140,6 +144,7 @@ Tah robota Crate: stejně, jen se mu vyplatí jít blíž ke Striderovi.
 | Co | Jak |
 | --- | --- |
 | Cíl | Nejvíc VB, až dojdou modré kostky v rezervě. |
+| 2 hráči | Každý řídí 2 roboty z jednoho balíčku, Energy a Move jsou společné. Karta platí jen pro jednoho z nich. |
 | Tah | Začátek → Respawn (návrat do hry) → hlavní fáze → konec → úklid (doberte 5). |
 | Energy (energie) | Z karet Battery (baterie). Kupuje karty, 1 Energy = 1 Move (pohyb). Propadá. |
 | Move | Jen rovně, ne šikmo. Ne přes zdi a roboty. |
@@ -182,6 +187,8 @@ Oct 28, 2026 · @Promens
 ### 1. O čem hra je (30 s)
 
 🗣️ „Každý řídí jednoho robota v aréně 7 × 7. Máte balíček karet: Battery (baterie) dávají Energy (energii), za ní kupujete lepší karty a Move (pohyb). Útočíte na ostatní roboty a kostky Health (zdraví), které jim ubijete, si berete jako body. Kdo má na konci nejvíc bodů, vyhrává.“
+
+🗣️ Jen ve 2 hráčích: „Každý dostane dva roboty, ale jen jeden balíček. Energy a Move mají vaši roboti společné. Když zahrajete kartu, vyberete, za kterého robota ji hrajete, a dosah útoku měříte od něj.“
 
 ### 2. Pojmy na stole
 
@@ -236,8 +243,9 @@ Každý pack přidá nového robota (desku a miniaturu), karty do Shopu a dlažd
 
 - 🔴 **Častá chyba:** Upgrade z packu Jaws nejde do odhazovacího balíčku, ale hned před vás do hry.
 - Knocked Out jinak než zásahem (např. Trash Compactor) sebere i kostky z karet Defense od Kettle.
-- ❓ **\[ověřit\]** Schopnosti robotů Kettle a Dozer: čtěte z jejich desek.
+- **Dozer:** když v tahu poprvé provede Push na nepřátelského robota, ten dostane o 1 zásah navíc ([přepis pravidel Dozer packu](https://rulespal.com/robot-quest-arena-dozer-robot-pack/rulebook)).
+- ❓ **\[ověřit\]** Schopnost robota Kettle: přečtěte ji z její desky.
 
 ### Sólo
 
-❓ **\[ověřit\]** Oficiální sólo režim se v pravidlech základu ani v packech nenašel. Hra je pro 2–4; na učení si zahraj 2 roboty za sebe (záložka Učíme se hrát).
+Pravidla základu ani oficiální FAQ sólo režim neobsahují. Hra je pro 2–4; na učení si zahraj 2 roboty za sebe (záložka Učíme se hrát).

@@ -92,7 +92,7 @@
 4. **Area token (žeton oblasti) bere ten, kdo uzavřel.** I bez jediné rostliny v Area. Body z rubu jsou tajné.
 5. **Plná deska clouds.** Na začátku máš všech 6 políček plných. Cloud z Area, na který nemáš místo, propadne, pokud nejdřív clouds neutratíš. Pravidla a [Yucata](https://www.yucata.de/en/Rules/Renature).
 6. **Neutrální rostliny jsou další hráč.** Body nedostanou, ale při většině obsazují místo a můžou vytvořit remízu. Vrátit smíš jakoukoliv neutrální, i soupeřovu.
-7. ❓ **Ve 2 hráčích má každý dvě barvy.** Pravidla výslovně neříkají, jestli se v Area sčítají. Podle znění („nejvyšší barva hráče“) se počítají zvlášť **\[ověřit\]**.
+7. **Ve 2 hráčích hraje každý jednou barvou se dvěma deskami.** Jeden bere obě desky s bílým paraglidem, druhý obě s černým a položí je vedle sebe. V Area se tedy sčítá jedna barva na hráče. Podle pravidel ([PDF](https://cdn.1j1ju.com/medias/45/48/f6-renature-rulebook.pdf)).
 
 ## Jádro hry
 
@@ -107,7 +107,7 @@
 4. **Tvůj tah:** Položíš domino tak, aby seděla všechna zvířata, nebo jedno zahodíš. Pak můžeš zasadit rostlinu vedle něj. Kdykoliv můžeš utratit clouds: změna Jokera (2), tah navíc (3), vrácení rostliny (podle hodnoty).
 5. **Dilema:** Kam rostlinu dát, určuje domino, a domino určují zvířata na plánu a tři kusy v ruce. Velká rostlina dá hodně bodů hned a většinu, ale máš jich málo. Remízy se škrtají, takže se dobře načasovanou rostlinou (i neutrální) dá soupeři oblast vzít. Clouds je málo a každý na konci dá bod.
 6. **Konec:** Když nikdo nemá domina. Neuzavřené Areas se obodují stejně jako během hry, ale jejich area tokens jdou do krabice. Pak clouds, zbylé rostliny a ruby area tokens. O remíze rozhoduje počet area tokens.
-7. **Až přijde řada:** hráč bez domin vynechává; jediná barva v Area bere main i minor points; neutrální na prvním místě = nikdo nedostane main points; ikonová políčka ve 4 hráčích; cloud z Area na plnou desku propadne; ve 2 hráčích dvě barvy na hráče.
+7. **Až přijde řada:** hráč bez domin vynechává; jediná barva v Area bere main i minor points; neutrální na prvním místě = nikdo nedostane main points; ikonová políčka ve 4 hráčích; cloud z Area na plnou desku propadne; ve 2 hráčích má každý dvě desky jedné barvy.
 
 ## První hra a příprava
 
@@ -133,6 +133,7 @@
 
 - [Pravidla Renature (EN, PDF)](https://cdn.1j1ju.com/medias/45/48/f6-renature-rulebook.pdf)
 - [Pravidla na Yucata](https://www.yucata.de/en/Rules/Renature)
+- [Rozšíření Valley: přepis pravidel na RulesPal](https://rulespal.com/renature-valley/rulebook)
 - [Pravidla na UltraBoardGames](https://www.ultraboardgames.com/renature/game-rules.php)
 - [Renature na BoardGameGeek](https://boardgamegeek.com/boardgame/300001/renature)
 - [Recenze: Opinionated Gamers](https://opinionatedgamers.com/2021/02/26/renature-game-review-by-brandon-kempf/)
@@ -159,7 +160,7 @@ Výklad trvá asi 10 minut. Bodování vysvětli hned po cíli, protože řídí
 - Plán doprostřed. Na každou Area (oblast) area token (žeton oblasti), který odpovídá její velikosti; 3 zbylé žetony do krabice, nedívat se na rub.
 - Na 4 označené Areas dejte cloud tokens (mráčky) podle plánu.
 - Každý: deska hráče balonem nahoru, všechny rostliny na své políčko, 6 clouds na desku. Ve 4 hráčích nechte políčka s ikonou prázdná.
-- Ve 2 hráčích má každý dvě desky (dvě barvy) vedle sebe.
+- Ve 2 hráčích má každý obě desky se stejným paraglidem (bílým, nebo černým), paraglidem nahoru, vedle sebe. Hraje jednou barvou.
 - Joker (žolík) na motýla. Domina: 13 / 18 / 26 na hráče podle počtu (4 / 3 / 2). Lícem dolů jako zásoba, 3 do ruky.
 - Začíná ten, kdo byl naposledy v přírodě; skóre 4, 3, 2, 1 po směru hodin.
 
@@ -216,13 +217,13 @@ Výklad trvá asi 10 minut. Bodování vysvětli hned po cíli, protože řídí
 - Hráč bez domin vynechává tahy.
 - Jedna barva sama v Area bere main i minor points.
 - Ve 4 hráčích nejsou políčka s ikonou volná ani pro vracení rostlin.
-- ❓ Ve 2 hráčích hrajete každý dvěma barvami. Počítají se v Area zvlášť jako dvě barvy **\[ověřit\]**.
+- Ve 2 hráčích hraje každý jednou barvou (bílou nebo černou) se dvěma deskami.
 
 **Malý slovníček:** brook = potok · area = oblast · area token = žeton oblasti · main / minor points = hlavní / vedlejší body · cloud = mráček · joker = žolík · reserve = zásoba.
 
 ## Rozšíření Valley (Údolí)
 
-Hraj ho až po první hře se základem. Výklad je stejný, jen na konci řekni, co se mění. ❓ Pravidla jsou z přehledu na Yucata, porovnej je s krabicí **\[ověřit\]**.
+Hraj ho až po první hře se základem. Výklad je stejný, jen na konci řekni, co se mění. Pravidla rozšíření jsou z přehledu na [Yucata](https://www.yucata.de/en/Rules/Renature) a z přepisu na [RulesPal](https://rulespal.com/renature-valley/rulebook).
 
 🔧 **Příprava navíc**
 
@@ -235,7 +236,7 @@ Hraj ho až po první hře se základem. Výklad je stejný, jen na konci řekni
 - 🗣️ „Když dominem zakryjete tree stump (pařez), dostanete mushroom. Je jich 8.“
 - 🗣️ „Mushroom položíte vedle políčka Area. Stane se políčkem Area, dá se na ni sázet a může spojit dvě Areas v jednu, i soupeřovu.“
 - 🗣️ „Zakryjete políčko meadow s cloud? Cloud je váš, když na něj máte místo.“
-- **❓ 🔴 Častá chyba:** „Během hry se Areas nebodují. Body za rostliny při sázení zůstávají.“ **\[ověřit\]**
+- **🔴 Častá chyba:** „Během hry se Areas nebodují. Body za rostliny při sázení zůstávají.“
 - 🗣️ „Na konci se oboduje každá Area. Nejvyšší součet barvy dostane 1 bod za každé políčko Area, druhý polovinu (dolů). Jediná barva bere obě části, neutrální nebere nic.“
 - 🗣️ „Clouds a zbylé rostliny na konci jako v základu. O remíze rozhoduje většina v největší Area.“
 

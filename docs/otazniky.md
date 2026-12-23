@@ -49,3 +49,7 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | secrets-of-the-lost-station | 23 → 14 | 23. 12. 2026 | tabulka Investigate, zamčené komponenty, chyba v pravidlech na s. 19 |
 | set-a-watch | 4 → 3 | 23. 12. 2026 | míchání Outriders |
 | shadow-kingdoms-of-valeria | 4 → 1 | 23. 12. 2026 | drahokamy 6/7/8/9 (přepis RulesPal má chybu), kostky při přípravě, sólo doplňování |
+| reichbusters-reloaded | 12 → 9 | 23. 12. 2026 | Line of Sight rovně na dálku, oficiální errata 1.0, obsah balení; pravidla v PDF nejsou veřejná |
+| renature | 5 → 1 | 23. 12. 2026 | ve 2 hráčích má každý jednu barvu a dvě desky |
+| res-arcana | 6 → 1 | 23. 12. 2026 | nalezena česká pravidla, pojmy podle nich (elán, otočit, vynechání tahu), odhození karty, Duo |
+| robot-quest-arena | 4 → 3 | 23. 12. 2026 | ve 2 hráčích řídí každý dva roboty z jednoho balíčku |
