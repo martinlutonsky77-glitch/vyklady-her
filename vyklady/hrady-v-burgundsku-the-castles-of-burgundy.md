@@ -45,7 +45,7 @@ Body výše jsou ověřené podle oficiálních anglických pravidel edice 2019.
 ## První hra a příprava
 
 - **Příprava:** přečti si brožurku (zejména část o dílcích) a vyzkoušej 1 fázi sám za dva hráče.
-- **Video předem:** ❓ [ověřit] hledej „Castles of Burgundy how to play“ (Watch It Played, Rahdo); videa jsem neviděl.
+- **Video předem (anglicky):** [The Castles Of Burgundy – How To Play (Watch It Played)](https://www.youtube.com/watch?v=UVa31MPbm6g); video jsem neviděl.
 - **Pro skupinu:** první hra jen základ, bez rozšíření, 2–3 hráči jsou nejpohodlnější; v krabici přepni plán na zadní stranu.
 - 💡 Koučuj: připomínej, že dílek jde jen na pole stejné barvy a čísla, a ukaž, jak dělník změní kostku o 1.
 - **Doporučení rozšíření po první hře:** viz Výklad, oddíl Rozšíření.
@@ -56,6 +56,7 @@ Body výše jsou ověřené podle oficiálních anglických pravidel edice 2019.
 - [RulesPal: pravidla The Castles of Burgundy (přepis, vydání s moduly)](https://rulespal.com/the-castles-of-burgundy/rulebook) · [FAQ](https://rulespal.com/the-castles-of-burgundy/faq)
 - [Oficiální anglická pravidla edice 2019, Ravensburger 26925 (PDF)](https://product-files.ravensburger.cloud/manuals/664462.pdf) · [stránka hry na Ravensburger US](https://www.ravensburger.us/en-US/pdp/26925)
 - České recenze (pojmy): [Zatrolené hry](https://www.zatrolene-hry.cz/spolecenska-hra/hrady-v-burgundsku-10065/recenze/13703/) · [Deskolog](https://www.deskolog.cz/l/recenze-hrady-v-burgundsku/) · [Hrajeme.cz](https://www.hrajeme.cz/recenze-hry-hrady-v-burgundsku/) · [Říše her](https://www.riseher.cz/hrady-v-burgundsku/)
+- [Video: How To Play (Watch It Played)](https://www.youtube.com/watch?v=UVa31MPbm6g)
 - [Tlama Games: Hrady v Burgundsku](https://www.tlamagames.com/en/board-games/hrady-v-burgundsku/)
 
 

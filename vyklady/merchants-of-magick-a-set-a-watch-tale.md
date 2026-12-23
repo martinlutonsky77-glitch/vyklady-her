@@ -36,7 +36,7 @@
 - **Collectors (sběratelé):** Orders na dva stejné Items se stejným Enchantment. Pro bonusy z Charms se počítají jako oba typy Items.
 - **Creatures (nestvůry):** skoro každý vyrobený Item s Enchantment tvého Sponsored Adventurer zvýší jeho Combat Skill (bojovou sílu). Jakmile dosáhne health (životů) Creature, smíš ji kdykoli porazit. Poražená Unhallowed (nesvatá) se na konci kola otočí na Minion (přisluhovač).
 - **Action Selection Phase (výběr akce):** po hodu každý zahraje lícem dolů jednu Action Card (akční kartu): Brew (vaření), Advertise (reklama), Recipe (recept), Tinker (kutění) nebo Entice (lákání). Ve hře jsou jen karty zapojených modulů. Akce se provádějí podle Guild Priority (pořadí cechů).
-- **Advertising (reklama):** Advanced Orders (pokročilé zakázky, 2 Items nebo 2 Enchantments) se rezervují z Central Market (centrálního trhu) akcí Advertise. Reserve (rezervace) vyžaduje volný Guild Token (žeton cechu). 🔴 Nesplněná Reserved Order stojí na konci −2 Coins.
+- **Advertising (reklama):** Advanced Orders (pokročilé zakázky, 2 Items nebo 2 Enchantments) se rezervují z Central Market (centrálního trhu) akcí Advertise za Potions (cena je nad kartou). Reserve (rezervace) vyžaduje volný Guild Token (žeton cechu). 🔴 Nesplněná Reserved Order stojí na konci −2 Coins.
 - **Potion Recipes (recepty na lektvary):** Potions se táhnou z Potion Bag (pytlíku). Recipe aktivuješ Potions přesných barev, nebo libovolných, když máš hotový odpovídající Enchantment. Držet smíš jen 1 Recipe.
 - **Traveling Merchant (cestující obchodník, sólo):** soupeř bere Orders podle hozených čísel. Obtížnost určují Starting Coins (počáteční mince), od Intro po Insane.
 - ❓ \[ověřit podle krabice\] Přesné efekty Brew, Tinker, Entice a 8 Potion Recipes jsou na kartách.
@@ -102,7 +102,7 @@ Komiks ukazuje jen jedno kolo. Hodnoty koleček jsou příklad, na tvém listu b
 - Dokonči první Item nebo Enchantment, které chce víc Orders. Hotový řádek se nespotřebuje, platí pro všechny další zakázky.
 - Pozoruj, jaké Orders přicházejí zprava, a plánuj na ně dopředu.
 
-⏸️ Pauza: projdi si na listu Charms a zjisti, které dají Potions hned a které Coins na konci. ❓ \[ověřit na listu\]
+⏸️ Pauza: projdi si na listu Charms a všimni si, že Glamour Potion Supplier dává víc Potions hned (za svůj řádek), kdežto Renowned Accessories, Weapon Prestige a Armor Guard dávají Coins na konci za splněné Orders na doplňky, zbraně a zbroj (podle obrázku listu v pravidlech; přesné částky jsou na listu).
 
 ## Co dál
 
@@ -124,7 +124,7 @@ Komiks ukazuje jen jedno kolo. Hodnoty koleček jsou příklad, na tvém listu b
 
 - **Vydání:** anglické, Rock Manor Games (2021), autor Clarence Simpson. 1–8 hráčů, 45–60 minut. Základní hra a rozšíření Dangerous Business a Draught of the Dragons.
 - **Pravidla:** oficiální PDF z webu vydavatele, 8 stran. Verze z 2021 a 2022 se liší jen uvedeným věkem (10+ / 14+) a dvěma slovy. V krabici je 100 listů, 56 Orders (zakázek), 8 Sponsored Adventurer (sponzorovaných dobrodruhů), 6 karet Mastery, 30 žetonů Potions (lektvarů) a 4 kostky.
-- **Pravidla rozšíření:** oficiální PDF vydavatele, každé 4 strany (odkazy ve Zdrojích). Dangerous Business má moduly Creatures (nestvůry) a Traveling Merchant (cestující obchodník, sólo), Draught of the Dragons moduly Collectors (sběratelé), Advertising (reklama), Potion Recipes (recepty na lektvary) a variantu Potion Mastery. Sólo s Draught of the Dragons popisují pravidla Dangerous Business. Výklad rozšíření je podle nich. ❓ \[ověřit podle krabice\] Efekty Brew (vaření), Tinker (kutění), Entice (lákání) a 8 Potion Recipes pravidla neuvádějí, jsou na kartách. Neuvádějí ani cenu Advanced Orders (pokročilých zakázek). Počet Solo Action Tokens (sólo akčních žetonů): pravidla říkají 12, obsah 10. Starting Coins (počáteční mince): pravidla uvádějí $20 u Normal i Hard.
+- **Pravidla rozšíření:** oficiální PDF vydavatele, každé 4 strany (odkazy ve Zdrojích). Dangerous Business má moduly Creatures (nestvůry) a Traveling Merchant (cestující obchodník, sólo), Draught of the Dragons moduly Collectors (sběratelé), Advertising (reklama), Potion Recipes (recepty na lektvary) a variantu Potion Mastery. Sólo s Draught of the Dragons popisují pravidla Dangerous Business. Výklad rozšíření je podle nich. ❓ \[ověřit podle krabice\] Efekty Brew (vaření), Tinker (kutění), Entice (lákání) a 8 Potion Recipes pravidla neuvádějí, jsou na kartách. Cenu Advanced Orders (pokročilých zakázek) určuje karta Advertise: platíš v Potions tolik, kolik je uvedeno nad kartou na Central Market (text karty je na obrázku v pravidlech Draught of the Dragons, str. 3). Počet Solo Action Tokens (sólo akčních žetonů): pravidla říkají 12, obsah 10. Starting Coins (počáteční mince): pravidla uvádějí $20 u Normal i Hard.
 - **NotebookLM:** nevím, jestli k hře sešit máš. ❓ \[ověřit\]
 - **Fórum BGG:** stránky BoardGameGeek se nepodařilo načíst (přístup odepřen). Seznam „pozor na“ je proto z pravidel a recenzí, ne z vláken BGG. ❓ \[ověřit na fóru Rules\]
 
@@ -139,12 +139,12 @@ Komiks ukazuje jen jedno kolo. Hodnoty koleček jsou příklad, na tvém listu b
 ## Pozor na
 
 1. **Opačný směr:** Crafting chce číslo stejné nebo vyšší, Research stejné nebo nižší. Obě recenze to zdůrazňují ([Zatu](https://zatu.com/en-us/blogs/reviews/merchants-of-magick-review), [The Start Player](https://www.thestartplayer.com/review-merchants-of-magick/)).
-2. **Legenda kostek:** kostka smí jen do sloupců z legendy. Pravidla dávají příklad: 6 je víc než 3, a přesto nesmí do kolečka Wood 3, protože ta kostka do Wood nepatří. Podle recenzí smí do Steel jen d6 a do Wild jen d12. ❓ \[ověřit na listu\]
+2. **Legenda kostek:** kostka smí jen do sloupců z legendy. Pravidla dávají příklad: 6 je víc než 3, a přesto nesmí do kolečka Wood 3, protože ta kostka do Wood nepatří. Legenda na listu (obrázek v pravidlech, str. 4): d6 smí do Steel, Wood a Leather; d8 do Wood, Leather a Elemental; d10 do Leather, Elemental a Arcane; d12 do Elemental, Arcane a Wild.
 3. **Nic se nespotřebuje:** hotový Item i Enchantment platí pro všechny další Orders i pro Sponsored Adventurer (pravidla, str. 3 a 4).
 4. **Karta lícem dolů:** náhradní Order přijde lícem dolů a otočí se až v Customer Phase. Do té doby se splnit nedá (pravidla, str. 5 a 7).
 5. **Mastery:** plnou cenu dostanou všichni, kdo ji splnili ve stejné Mastery Phase. Karta se otočí až na konci fáze a každý ji získá jen jednou (pravidla, str. 7). Podle recenze pravidla nevysvětlují, jak číst kartu Mastery ([The Start Player](https://www.thestartplayer.com/review-merchants-of-magick/)).
 6. **Konec:** po Mastery Phase 10. kola. Customer Phase v posledním kole není (pravidla, str. 7 a 8).
-7. **Ceny Extra Dice:** pravidla říkají jen „další 3 stojí Potions“. Recenze uvádí 2, 3 a 4 Potions ([The Family Gamers](https://www.thefamilygamers.com/merchants-of-magick/)). ❓ \[ověřit na listu\]
+7. **Ceny Extra Dice:** text pravidel říká jen „další 3 stojí Potions“. Na listu (obrázek v pravidlech, str. 4) stojí 2, 3 a 4 Potions, totéž uvádí recenze [The Family Gamers](https://www.thefamilygamers.com/merchants-of-magick/).
 
 ## Jádro hry
 
@@ -161,7 +161,7 @@ Komiks ukazuje jen jedno kolo. Hodnoty koleček jsou příklad, na tvém listu b
 1. **Chyby začátečníků:** splést si směr ≥ a ≤, dát kostku do špatného sloupce a zapomenout hotový řádek ohlásit a vzít si Potion.
 2. **Koučuj v prvních kolech:** „Které Item nebo Enchantment chce víc vašich Orders?“ a „Která zakázka vám příště odejde?“
 3. **První kolo:** hrajte nahlas a každý řekne, kam dává svá čísla.
-4. **Video:** oficiální playlist vydavatele (Mike Gnade) na YouTube, odkaz ve Zdrojích. ❓ \[ověřit, které video z playlistu je výukové\]
+4. **Video:** výukové je [Merchants of Magick Demo: How to Play and Gameplay Runthrough](https://www.youtube.com/watch?v=LCYh0ljCNK8) od Rock Manor Games z playlistu vydavatele (odkaz i ve Zdrojích).
 5. **Přečíst dvakrát:** pravidla str. 3–6 (Crafting, Spell Research, Orders, Potions, Sponsored Adventurers, Extra Dice). Pak si zahraj 2–3 sólo kola podle záložky Učíme se hrát.
 
 🔧 Do sešitu v NotebookLM nahraj: pravidla (PDF z webu vydavatele), pravidla rozšíření, recenze ze Zdrojů a playlist vydavatele. Pak se zeptej: „Je v tomto výkladu něco v rozporu s pravidly nebo chybí něco podstatného?“
@@ -195,6 +195,7 @@ Komiks ukazuje jen jedno kolo. Hodnoty koleček jsou příklad, na tvém listu b
 
 - [Pravidla Merchants of Magick (PDF, Google Drive)](https://drive.google.com/file/d/1fVFG57RqQVK_vhjVRMFoP9hkqe3dEL_b/view?usp=sharing), [stránka hry u vydavatele](https://rockmanorgames.com/portfolio/merchants-of-magick/), [přehled pravidel vydavatele](https://rockmanorgames.com/rulebooks/)
 - [Pravidla Dangerous Business (PDF)](https://drive.google.com/open?id=1HfJR2C10G9hNY30uMfGjrPFZ35PKgv7Q&usp=drive_fs), [Pravidla Draught of the Dragons (PDF)](https://drive.google.com/open?id=1wM2SGTLsqzInLL8GLlcHjcXQT5ycgCM2&usp=drive_fs)
+- [Výukové video vydavatele: Demo, How to Play (YouTube)](https://www.youtube.com/watch?v=LCYh0ljCNK8)
 - [Videa vydavatele (YouTube playlist)](https://youtube.com/playlist?list=PLriykBHgifXwIEYo-ouPoy4XLq_f76ySh)
 - [BoardGameGeek: Merchants of Magick](https://boardgamegeek.com/boardgame/321641/merchants-magick-set-watch-tale) (fórum Rules se nepodařilo načíst)
 - Recenze: [The Start Player](https://www.thestartplayer.com/review-merchants-of-magick/), [Zatu](https://zatu.com/en-us/blogs/reviews/merchants-of-magick-review), [The Family Gamers](https://www.thefamilygamers.com/merchants-of-magick/), [Casual Game Revolution](https://casualgamerevolution.com/node/2692)
@@ -242,7 +243,7 @@ Oct 29, 2026 · @Promens
 
 🗣️ „Nahoře vlevo jsou sloupečky, kam si zapisujete hody. Uprostřed nahoře je legenda: ukazuje, kterou kostku smíte dát do kterého sloupce. Levá půlka je Crafting (výroba) se sloupci Leather, Wood a Steel. Každý řádek je jeden Item (předmět), třeba Ring nebo Greaves. Pravá půlka je Research (výzkum) se sloupci Elemental, Arcane a Wild. Tam jsou Enchantments a Charms. Nahoře vpravo je šest koleček Extra Dice a dole je počítání bodů.“
 
-🔧 Podle recenzí smí do Steel jen d6 a do Wild jen d12, do Elemental d8, d10 i d12. ❓ \[ověřit podle legendy na listu\] Přesné přiřazení všech kostek ukazuje legenda.
+🔧 Do Steel smí jen d6 a do Wild jen d12, do Elemental d8, d10 i d12. Přiřazení všech kostek: d6 Steel, Wood, Leather; d8 Wood, Leather, Elemental; d10 Leather, Elemental, Arcane; d12 Elemental, Arcane, Wild.
 
 ⏸️ Pauza na otázky k listu.
 
@@ -259,7 +260,7 @@ Oct 29, 2026 · @Promens
 - 🔴 Jedno číslo vybarví jen **jedno** kolečko. Kolečka v řádku smíš plnit v libovolném pořadí.
 - **Hotový řádek:** ohlas ho nahlas, zakroužkuj jeho Coins a vezmi si 1 Potion. Hotový Item nebo Enchantment platí do konce hry pro všechny zakázky, nic se nespotřebuje.
 - **Potion:** kdykoli ji odhoď a změň jedno své číslo o +1 nebo −1. Platí jen pro tvůj list, kostky se nemění. Novou Potion smíš použít hned.
-- **Extra Dice:** normálně použiješ 2 čísla za kolo. Vybarvením kolečka Extra Dice použiješ další číslo. První 3 kolečka jsou zdarma, další 3 stojí Potions (podle recenze 2, 3 a 4 ❓ \[ověřit na listu\]).
+- **Extra Dice:** normálně použiješ 2 čísla za kolo. Vybarvením kolečka Extra Dice použiješ další číslo. První 3 kolečka jsou zdarma, další 3 stojí 2, 3 a 4 Potions.
 - **Order:** když máš hotový Item i všechna jeho Enchantments a Order leží lícem nahoru nad tvým listem, hned si ho vezmi k listu. Na jeho místo dej novou kartu **lícem dolů**. Za kolo smíš splnit i víc Orders.
 - **Sponsored Adventurer:** chce 1 Accessory, 1 Weapon a 1 Armor se stejným Enchantment. Jeho zakázky nikdy neodejdou. Za první dostaneš 3 Potions, za druhou 1 kolečko zdarma, za třetí 1 kolečko zdarma a Coins z karty.
 
@@ -287,7 +288,7 @@ Oct 29, 2026 · @Promens
 
 ### 11. Až během hry
 
-- Jak fungují jednotlivé Charms (bonus Potions hned, nebo Coins na konci za Orders určitého typu předmětu). ❓ \[ověřit na listu\]
+- Jak fungují jednotlivé Charms (Glamour Potion Supplier dává víc Potions hned; Renowned Accessories, Weapon Prestige a Armor Guard dávají na konci Coins za splněné Orders na doplňky, zbraně a zbroj). Přesné částky jsou na listu.
 - Když dojde balíček Orders, nic se nedoplňuje a hráč hraje s menším počtem zakázek.
 - Když dojdou Potions, použijte jiné žetony. U velkých skupin můžou barvy Potions mít různou hodnotu (např. červená 1, zelená 3, fialová 5).
 
@@ -332,7 +333,7 @@ Výklad výše je jen pro základní hru. Obě rozšíření, Dangerous Business
   - V Mastery Phase přesuň Guild Token prvního hráče na konec stopy Guild Priority.
 - **Modul Advertising:** Orders rozděl na normální (1 Item a 1 Enchantment) a Advanced Orders (pokročilé zakázky, 2 Items nebo 2 Enchantments).
   - Příprava: každému rozdej jednu Advanced Order jako pravou krajní kartu, zbytek z normálního balíčku. Balíček Advanced Orders polož na Central Market a vedle něj vylož Advanced Order na každé místo.
-  - Po splnění Order se nová bere z normálního balíčku. Další Advanced Orders získáš jen tak, že je akcí Advertise rezervuješ z Central Market. ❓ \[ověřit podle krabice\] Pravidla zmiňují, že na Order můžeš nemít, ale cenu neuvádějí.
+  - Po splnění Order se nová bere z normálního balíčku. Další Advanced Orders získáš jen tak, že je akcí Advertise rezervuješ z Central Market. Karta Advertise říká: zaplať Potions tolik, kolik je uvedeno nad kartou na Central Market.
   - Reserving Orders (rezervace): položíš na Order jeden volný Guild Token a odložíš ji vedle listu. Bez volného Guild Token rezervovat nesmíš. Rezervovanou Order smíš splnit kdykoli a nepočítá se do tvého Shoppe. 🔴 Nesplněná Reserved Order stojí na konci −2 Coins.
   - Zahraješ Advertise a nemáš na Order z Central Market? Jako nouzovou možnost smíš rezervovat Order ze svého Shoppe a na její místo dát novou normální.
   - V Mastery Phase: karty ponechané na místech 0 na Central Market dej pod balíček Advanced Orders, ostatní posuň a doplň prázdná místa.

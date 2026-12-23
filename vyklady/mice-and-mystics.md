@@ -10,7 +10,7 @@
 ## Vydání a zdroje
 
 - **Mice and Mystics** (Plaid Hat Games / Z-Man), anglicky. 1–4 hráči, 60–90 minut na kapitolu. Kooperativní příběhová hra s kapitolami.
-- Rozšíření: Heart of Glorm, Downwood Tales, Lost Tales; ❓ „Sorrowful Fortune“ upřesnit (nejspíš Sorrow and Remembrance).
+- Rozšíření: Heart of Glorm, Downwood Tales, Lost Tales; ❓ „Sorrowful Fortune“ upřesnit: produkt tohoto jména se dohledat nepodařilo. Sorrow and Remembrance je příběhová kniha, která je součástí základní hry (pravidla, PDF str. 3).
 - Pravidla: RulesPal, oficiální PDF Plaid Hat Games.
 
 ## Rozbor a styl
@@ -46,6 +46,7 @@
 - [Mice and Mystics – pravidla (RulesPal)](https://rulespal.com/mice-and-mystics/rulebook)
 - [Mice and Mystics – pravidla Plaid Hat (PDF)](https://media.plaidhatgames.com/old_images/games/mice-and-mystics/mmrulebook.pdf)
 - [Sorrow and Remembrance – Z-Man Games](https://www.zmangames.com/en/products/mice-and-mystics-sorrow-and-remembrance/)
+- [Heart of Glorm – pravidla (RulesPal)](https://rulespal.com/mice-and-mystics-heart-of-glorm/rulebook) · [Downwood Tales – pravidla (RulesPal)](https://rulespal.com/mice-and-mystics-downwood-tales/rulebook)
 
 
 ---
@@ -169,20 +170,20 @@ Každý tah patří kartě na Initiative. Sýr nepřátel plní Cheese Wheel, Su
 
 **Heart of Glorm**
 
-- Pokračování příběhu: nové kapitoly, myši, nepřátelé, díly a karty. ❓ Pravidla navíc ověř v kapitolách **\[ověřit\]**.
+- Pokračování příběhu: nové kapitoly, myši, nepřátelé, díly a karty. Podle přepisu pravidel (RulesPal) přidává hlavně stav On Fire (v ohni), Pets (mazlíčky, které ovládají hráči), Clockwork Mortar (hodinový minomet) a novou myš Neré.
 
 **Downwood Tales**
 
-- Kampaň mimo hrad v lese: nové díly, myši a nepřátelé (i velcí tvorové). ❓ Nová pravidla ověř v brožuře **\[ověřit\]**.
+- Kampaň mimo hrad v lese: nové díly, myši a nepřátelé (i velcí tvorové). Podle přepisu pravidel (RulesPal) přidává hlavně stavy On Fire (v ohni) a Cursed (prokletí), Pets a Allies (mazlíčky a spojence), gekona Jakobe jako hrdinu, venkovní prostředí se stromy a vodou, noc a déšť.
 
 **Další kapitoly**
 
 - **Lost Tales / Lost Chapters:** samostatné kapitoly ke stažení od vydavatele.
-- ❓ „Sorrowful Fortune“ se nepodařilo dohledat – nejspíš jde o **Sorrow and Remembrance** (Z-Man), což je samostatné vydání hry pro 1–4 hráče. Ověř na krabici **\[ověřit\]**.
+- ❓ „Sorrowful Fortune“ se nepodařilo dohledat. **Sorrow and Remembrance** je příběhová kniha (Story Book) přibalená k základní hře, ne rozšíření. Ověř na krabici, co doma máš **\[ověřit\]**.
 
 ## Sólo hra
 
-- Hra je pro **1–4 hráče**; myši určené kapitolou si hráči rozdělí. **Sólo = ovládáš všechny myši kapitoly** (obvykle 4). ❓ Minimální počet myší ověř v pravidlech **\[ověřit\]**.
+- Hra je pro **1–4 hráče**; myši určené kapitolou si hráči rozdělí. **Sólo = ovládáš všechny myši kapitoly** (obvykle 4). Počet myší určuje kapitola, ne počet hráčů: když je hráčů méně, někteří vedou víc myší (pravidla, PDF str. 8).
 - Pravidla jsou stejná; jen všechno rozhoduješ ty.
 - 💡 Napovídej: drž myši pohromadě – opustit pole s nepřáteli jde jen při převaze myší.
 - 🔴 **Častá chyba:** v sólu zapomenout na sýr nepřátel – každý sýr, který hodí, jde na Cheese Wheel a přibližuje Surge.

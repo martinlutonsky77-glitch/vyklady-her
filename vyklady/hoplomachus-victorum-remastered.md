@@ -97,7 +97,7 @@
 
 Nauč se hrát sám: **Victorum** (sólová kampaň) jde zvládnout bez vysvětlovače. Stačí ti dvě až tři hodiny s knihou v ruce a jedna rozehraná hra, kterou po prvním boji můžeš klidně odložit. Do **Remastered** se pust až pak, společný základ boje už budeš znát.
 
-- **Přečti si** v pravidlech Victorum (v1.1): Overview (s. 6), Preparing to Play (s. 8–11), The Structure of Play s Travel Phase a Event Phase (s. 13–18) a The Flow of Combat (s. 20–28). Key Terms (s. 35–37) a Quick Reference na zadní straně mají ležet vedle tebe. ❓ ověřit čísla stran u své krabice.
+- **Přečti si** v pravidlech Victorum (v1.1): Overview (s. 6), Preparing to Play (s. 8–11), The Structure of Play s Travel Phase a Event Phase (s. 13–18) a The Flow of Combat (s. 20–28). Key Terms (s. 35–37) a Quick Reference na zadní straně mají ležet vedle tebe. Čísla stran platí pro oficiální PDF verze 1.1.
 - **Na stole nech:** Unit Skills reference (plastový list), referenční kartu arény domácího regionu a Hero Tracking Pad. Začátečník si skills z chipů zjisťuje na Unit Skills reference, ne z hlavy.
 - **Nastavení první hry** (kniha ho sama navrhuje): Hero (hrdina) Krakenlance, obtížnost Chosen, Scion (potomek) Taotie, Primus (soupeř na konci dějství) Bingqing, Decimus a The Parthian, Prowess (hrdinské dovednosti) Follow My Lead, Master Tactician a Grand Entrance. K útoku přidej kostku, aby měl Krakenlance dvě modré a jednu žlutou.
 - 🔧 **Cíl první hry není dohrát kampaň.** Stačí pochopit jedno kolo cesty a jeden boj. Kampaň lze po každém primusovi uložit do krabice (Saving the Game), takže nic nespěchá.
@@ -149,7 +149,7 @@ Komiks ukazuje, že v prvním tahu boje obvykle nikdo neútočí: obě strany je
 4. Immortal ztratí HP jen tehdy, když porazíš jednotku arény, nebo když na začátku tvého tahu stojí tvoje jednotky na kamenných polích. Průběžně posouvej jednotky na stone hexes a útoky směřuj na jednotky arény.
 5. Při první hře hraj klidně jen jednu vlnu (jednoho immortala).
 
-❓ \[ověřit\] u každého immortala si před bojem přečti jeho řádek na kartě Immortals reference: každá barva kostky tam spouští jiný efekt a pravidla tyto efekty nevypisují.
+🔧 U každého immortala si před bojem přečti jeho část na kartě [Immortals reference (PDF)](https://www.dropbox.com/scl/fi/jq3w0i9pqr13t0dbksu2o/HR_Immortals-Card.pdf?rlkey=eumprrd7dubtlwkgokuvg17xq&dl=0): barvy kostek tam spouštějí různé efekty a pravidla tyto efekty nevypisují.
 
 
 ---
@@ -162,9 +162,9 @@ Komiks ukazuje, že v prvním tahu boje obvykle nikdo neútočí: obě strany je
 
 ## Vydání a zdroje
 
-- **Vydání:** anglické, Chip Theory Games. Pravidla Victorum i Remastered ve verzi 1.1. České vydání jsem nenašel (hledal jsem na webu výrobce, obecným vyhledáváním a mezi prodejci). ❓ ověřit u českých distributorů.
+- **Vydání:** anglické, Chip Theory Games. Pravidla Victorum i Remastered ve verzi 1.1. České vydání jsem nenašel (hledal jsem na webu výrobce, obecným vyhledáváním a mezi prodejci). TLAMA games prodává anglickou verzi. ❓ ověřit, jestli český distributor neexistuje.
 - **Oficiální PDF pravidel jsem našel** na podpůrné stránce výrobce a přečetl celé: Victorum, Remastered, Pandora's Ruin, Pandora's Wake, Pandora's Might (Hero Reference Guide), Mercury's Boots a Integration Rules. Nepřečtené zůstaly Aprilis & the Fool a The Forge. Videa a diskuse na BoardGameGeek jsem nepoužil: BGG vrátil 403 a video návod jsem nenašel.
-- **Reprint:** výrobce vedl errata prvního tisku (Victorum: Kalliope Scion, Act IV modifikátor HP nebo Health, zvířata v Pluto's Refugees; Remastered: Depthcharger, Scheherazade) a Reprint Change Log. ❓ ověřit, jestli máš první tisk nebo reprint.
+- **Reprint:** výrobce vedl errata prvního tisku (Victorum: Kalliope Scion, Act IV modifikátor HP nebo Health, zvířata v Pluto's Refugees; Remastered: Depthcharger, Scheherazade) a Reprint Change Log. Znění errat: Kalliope ztratí při zranění nejvýš tolik HP, kolik má spojenců; v Act IV se přidává +2 HP (ne Health); Depthcharger má skill Tactical (ne Tactician); v prvním tisku dej při prvním nasazení Scheherazade dílu Ifreet's Head 3 HP místo 4, protože chybí jeden health chip. Poznáš to podle karty arény Pluto's Refugees: původní má kód 1004, opravená 2004 ([errata](https://support.chiptheorygames.com/support/solutions/33000133541), [Reprint Change Log](https://www.dropbox.com/scl/fi/9g8k3q1626tsaw0wdhbb7/Hoplo-Reprint_Change_Log.pdf?rlkey=7zd3rrn58bez0h55629b10rq9&dl=0)). ❓ ověřit, jestli máš první tisk nebo reprint.
 - **NotebookLM:** nepoužit, sešit nemám. Stálo by za to do něj nahrát oba PDF pravidel, Integration Rules, errata a otázky z podpory.
 
 ## Rozbor a styl
@@ -199,7 +199,7 @@ Komiks ukazuje, že v prvním tahu boje obvykle nikdo neútočí: obě strany je
 
 - **Příprava:** přečti dvakrát kapitoly Overview, Preparing to Play a Flow of Combat ve Victorum. Pak odehraj dvě až tři kola s knihou v ruce.
 - **Často chybí začátečníkům:** pohyb soupeřů podle priorit, Taunt a tribun. Procházej seznam priorit nahlas, i když hraješ sám.
-- **Video:** žádné jsem nenašel. ❓ dohledat na YouTube „Hoplomachus Victorum how to play“.
+- **Video (anglicky):** [How to Play Hoplomachus: Victorum](https://www.youtube.com/watch?v=oY6gPoHQJ1Q) (oficiální kanál Chip Theory Games; neviděl jsem ho).
 - **Kontrola v NotebookLM:** není k dispozici.
 
 ## Zdroje
@@ -213,6 +213,10 @@ Komiks ukazuje, že v prvním tahu boje obvykle nikdo neútočí: obě strany je
 - [Mercury's Boots Rules (PDF)](https://www.dropbox.com/scl/fi/xthklnoh0vp9cyomh3gx3/Mercurys-Boots-Rulesheet.pdf?rlkey=mg0cod2rm3juanmht3f4infnb&st=w92cjtvp&dl=0)
 - [Victorum & Remastered Integration Rules (PDF)](https://www.dropbox.com/scl/fi/hvpo7pgazjwmydr428yiw/Hoplo-Integration-Rules.pdf?rlkey=fl2dhr2mzqhsl3r4wywdqfqrv&e=1&dl=0)
 - [Errata a otázky výrobce (FAQ)](https://support.chiptheorygames.com/support/solutions/33000133541)
+- [Immortals reference (PDF)](https://www.dropbox.com/scl/fi/jq3w0i9pqr13t0dbksu2o/HR_Immortals-Card.pdf?rlkey=eumprrd7dubtlwkgokuvg17xq&dl=0)
+- [Reprint Change Log (PDF)](https://www.dropbox.com/scl/fi/9g8k3q1626tsaw0wdhbb7/Hoplo-Reprint_Change_Log.pdf?rlkey=7zd3rrn58bez0h55629b10rq9&dl=0)
+- [RulesPal FAQ: týden 12](https://www.rulespal.com/hoplomachus-victorum/faq/not-at-capital-by-week-12)
+- [Video: How to Play Hoplomachus: Victorum](https://www.youtube.com/watch?v=oY6gPoHQJ1Q)
 - [Katalog Hoplomachus u výrobce](https://chiptheorygames.com/collections/hoplomachus)
 - [RulesPal: Remastered, online pravidla (neoficiální doplněk)](https://rulespal.com/hoplomachus-remastered/rulebook)
 
@@ -288,7 +292,7 @@ Nov 4, 2026 · @Promens
 
 - **Výhra:** porazíš tři **Primus** (primusy) a pak jednoho **Scion** (potomka). Kampaň má čtyři **Acts** (dějství), každé trvá nejvýš 12 **weeks** (týdnů). Dějství I–III končí bojem s primusem, dějství IV bojem se scionem. Nevyužité týdny se nepřenášejí.
 - **Prohra:** poražený hrdina. Zachrání tě jen **Blessing** (požehnání) „Survive“, který hrdinu plně vyléčí.
-- ❓ **\[ověřit\]** co se stane, když do týdne 12 nedojdeš k souboji s primusem. Pravidla říkají jen, že dějství nikdy netrvá déle než 12 týdnů a boj s primusem musí přijít nejpozději v týdnu 12; důsledek nepopisují. V praxi k tomu nemusí dojít: spectate týden neškrtá, takže do hlavního města se dostaneš vždy, jen za cenu Scion Influence (tak to ukazuje i příklad v pravidlech na s. 15).
+- **Co když do týdne 12 nedojdeš k primusovi?** Boj s primusem musí přijít nejpozději v týdnu 12. Kvůli špatnému plánu můžeš být nucený spectate, abys do hlavního města došel včas: spectate týden neškrtá, ale stojí Scion Influence a může přinést banes (pravidla s. 15; shodně [RulesPal FAQ](https://www.rulespal.com/hoplomachus-victorum/faq/not-at-capital-by-week-12)).
 
 ### Příprava (zkráceně)
 
@@ -388,11 +392,11 @@ Nov 4, 2026 · @Promens
 
 🔴 **Častá chyba:** v Onslaught neplánuj zabít immortala přímými útoky. Immortala zraniš jen nepřímo, ale přízeň davu za zranění dostaneš i tak.
 
-❓ **\[ověřit\]** Remastered má errata prvního tisku u Depthcharger (skill Tactician) a u Scheherazade (HP chips). Zjisti, jestli máš reprint, a pak je ve Zdrojích dohledej.
+🔧 Errata prvního tisku v Remastered: Depthcharger má skill Tactical (ne Tactician) a u Scheherazade dej při prvním nasazení dílu Ifreet's Head 3 HP místo 4 ([errata](https://support.chiptheorygames.com/support/solutions/33000133541)). V reprintu už je to opravené (Scheherazade tam má Health 8 místo 9).
 
 ## Rozšíření
 
-🔧 Vše níže vydává Chip Theory Games; nic z toho není potřeba k první hře. České vydání rozšíření jsem nenašel. Pravidla Ruin, Wake, Might a Mercury's Boots jsem přečetl v oficiálních PDF; The Forge a Aprilis & the Fool jen z popisů obchodů a výrobce (❓ ověřit v krabici).
+🔧 Vše níže vydává Chip Theory Games; nic z toho není potřeba k první hře. České vydání rozšíření jsem nenašel. Pravidla Ruin, Wake, Might a Mercury's Boots jsem přečetl v oficiálních PDF; The Forge a Aprilis & the Fool vycházejí z popisů výrobce a obchodů.
 
 | Rozšíření | Pro | Co přidá |
 | --- | --- | --- |
@@ -422,8 +426,8 @@ Nov 4, 2026 · @Promens
 
 ### Aprilis & the Fool a The Forge (Victorum)
 
-- **Aprilis & the Fool:** nový hrdina Aprilis (se Steed chipem), scion Coalemus, 11 Prowess cards a Reference sheet. Dvě části lze hrát odděleně. ❓ \[ověřit\] z popisu výrobce, pravidla jsem neotevřel.
-- **The Forge:** dvě Opportunity cards (Foul Nemesis, Forge of the Lion), Opportunity chips Farouk the Smith a Damascus Steel (tactic) a bane Fishback. ❓ \[ověřit\] z popisu obchodů; erratum u ikony Damascus Steel existuje.
+- **Aprilis & the Fool:** nový hrdina Aprilis (se Steed chipem), scion Coalemus, 11 Prowess cards a Reference sheet. Dvě části lze hrát odděleně. Výrobce potvrzuje nového hrdinu a nového sciona; ❓ \[ověřit\] přesný obsah a dělení na dvě části v krabici. Erratum: na Prowess kartě 1003 (Brawn Over Brains) má stát, že nesmíš získat Brains Over Brawn.
+- **The Forge:** dvě Opportunity cards (Foul Nemesis, Forge of the Lion), Opportunity chips Farouk the Smith a Damascus Steel (tactic) a bane Fishback. Výrobce potvrzuje dvě Opportunity cards, dva Opportunity chips a jeden bane chip ([popis](https://chiptheorygames.com/collections/hoplomachus)). Erratum: chip Damascus Steel nemá mít ikonu Defender.
 
 ### Pandora's Wake (Remastered)
 

@@ -1,31 +1,31 @@
 {
   "hra": "Hledání ztraceného druhu",
   "styl": "tropický ostrov, deníkové přírodovědné ilustrace, svěží zelená a tyrkysová, béžový papír terénního zápisníku",
-  "rekvizity": "figurka vědce, budova města, loďka, turistické boty, fotopast, exotický pták",
+  "rekvizity": "figurka vědce, domky městečka, člun, turistické boty, fotopast, exotický pták",
   "povolene": "čísla uvedená v textech",
-  "alt": "Schéma Hledání ztraceného druhu – ceny akcí v čase, vedoucí výpravy a body za pozorování",
+  "alt": "Schéma Hledání ztraceného druhu – ceny akcí v čase, vedoucí expedice a body za pozorování",
   "schema": {
     "nadpis": "Platíš časem",
     "usporadani": "nahoře široký rámeček Kdo je na tahu, uprostřed pět rámečků akcí v řadě seřazených podle ceny, dole dva rámečky vedle sebe",
     "ramecky": [
       {
         "nadpis": "Kdo je na tahu",
-        "text": "Hraje poslední na časové stopě. Po akci se posune dopředu o její cenu.",
+        "text": "Hraje poslední na počítadle času. Po akci se posune dopředu o její cenu.",
         "videt": "figurky na stopě"
       },
       {
         "nadpis": "Čas 1",
-        "text": "Navštiv město: karta a soukromé pravidlo.",
-        "videt": "budova města"
+        "text": "Návštěva městečka: karta výpomoci a soukromé pravidlo.",
+        "videt": "domky městečka"
       },
       {
         "nadpis": "Čas 2",
-        "text": "Průzkum lodí: 4 až 6 pobřežních území.",
-        "videt": "loďka"
+        "text": "Průzkum na člunu: 4 až 6 kroků po pobřeží.",
+        "videt": "člun"
       },
       {
         "nadpis": "Čas 3",
-        "text": "Průzkum pěšky: 1 až 3 území.",
+        "text": "Pěší průzkum: 1 až 3 kroky.",
         "videt": "boty"
       },
       {
@@ -39,13 +39,13 @@
         "videt": "exotický pták"
       },
       {
-        "nadpis": "Vedoucí výpravy",
+        "nadpis": "Vedoucí expedice",
         "text": "Když je poslední, vyhodnotí se jeho pole, třeba pozorování nebo konference.",
         "videt": "stan s vlajkou"
       },
       {
         "nadpis": "Body",
-        "text": "Lori 2, kuskus 3, ropucha 4, krajta 5 a ztracený druh 12.",
+        "text": "Lori 2, vačnatec 3, ropucha 4, krajta 5 a ztracený druh 12.",
         "videt": "hvězda"
       }
     ],

@@ -30,3 +30,9 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | kaskadie-cascadia | 19 → 5 | 23. 12. 2026 | nalezena česká pravidla hry i Krajin, pojmy podle nich, liška F 4 body |
 | thorgal-the-board-game | 3 → 2 | 23. 12. 2026 | oficiální pravidla a errata (Torkan's Temple 9 kol), Promo Box, Companion Cards |
 | the-elder-scrolls-zrada-v-druhem-veku | 9 → 6 | 23. 12. 2026 | názvy linií Iluze a Vykrádání, obsah krabice podle pravidel |
+| hledani-ztraceneho-druhu-the-search-for-lost-species | 5 → 0 | 23. 12. 2026 | nalezena česká pravidla, pojmy podle nich, body za pozdní nalezení, sólo s Tini |
+| hoplomachus-victorum-remastered | 10 → 3 | 23. 12. 2026 | errata prvního tisku, týden 12, karta Immortals |
+| hrady-v-burgundsku-the-castles-of-burgundy | 8 → 7 | 23. 12. 2026 | jen video; česká pravidla nenalezena |
+| kralovstvi-valerie | 14 → 11 | 23. 12. 2026 | bodování bez vévodů |
+| merchants-of-magick-a-set-a-watch-tale | 16 → 8 | 23. 12. 2026 | sloupce kostek, ceny Extra Dice a Advanced Orders, Charms |
+| mice-and-mystics | 5 → 2 | 23. 12. 2026 | Sorrow and Remembrance je kniha v základní hře, novinky rozšíření |

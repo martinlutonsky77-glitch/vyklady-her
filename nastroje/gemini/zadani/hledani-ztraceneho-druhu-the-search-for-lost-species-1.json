@@ -3,12 +3,12 @@
   "styl": "tropický ostrov, deníkové přírodovědné ilustrace, svěží zelená a tyrkysová, béžový papír terénního zápisníku",
   "rekvizity": "bioložka v khaki vestě a slaměném klobouku (vždy stejná); mapa ostrova rozdělená na území; zápisník s kresbami zvířat bez textu; telefon s aplikací bez čitelného textu; fotopast připevněná na stromě; malé dřevěné figurky vědců na kruhové stopě",
   "povolene": "číslo 2 na displeji telefonu",
-  "alt": "Komiks Hledání ztraceného druhu – časová stopa, průzkum, dedukce, fotopast, pozorování a nalezení ztraceného druhu",
+  "alt": "Komiks Hledání ztraceného druhu – počítadlo času, průzkum, dedukce, fotopast, pozorování a nalezení ztraceného druhu",
   "komiks": [
     {
-      "nadpis": "Časová stopa",
+      "nadpis": "Počítadlo času",
       "videt": "Dřevěné figurky vědců stojí na stopě kolem ostrova, poslední z nich drží v prstech bioložka.",
-      "veta": "Hraje ten, kdo je na časové stopě nejvíc vzadu."
+      "veta": "Hraje ten, kdo je na počítadle času nejvíc vzadu."
     },
     {
       "nadpis": "Průzkum",
