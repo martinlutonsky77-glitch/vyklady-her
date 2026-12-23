@@ -41,7 +41,7 @@
 
 1. **O čem to je:** stavíš si balíček z oboustranných karet – na líci schopnost, na rubu hrozba. Silou karet roste i síla hrozeb.
 2. **Jak se vyhrává a prohrává:** výhra = poražený boss; prohra = zdraví 0 nebo maximum nebezpečí.
-3. **Kostra:** údržba, výběr, hlavní fáze, hrozby, úklid. Prázdný balíček = postup na úroveň.
+3. **Kostra:** údržba, výběr, hlavní fáze, hrozby, úklid. Dojde balíček a není aktivní hrozba (nebo ji máš v úklidu doplnit) = postup na úroveň.
 4. **Tvůj tah:** vybereš 1 novou kartu, za AB hraješ karty na hrozby, za kredity vylepšuješ.
 5. **Dilema:** porazit hrozbu hned kvůli kartě do ruky, nebo šetřit AB? A vylepšit kartu, i když tím posilíš její hrozbu?
 6. **Konec:** boss poražen, nebo prohra. Nepovinné body za obtížnost, zbývající kola a úspěchy.
@@ -96,7 +96,7 @@
 
 - **Hrozba:** zdraví = útok + obrana; poškození zůstává; poražená → do ruky + povinný bonus.
 - **Taktika:** jednorázová, odhodíš v úklidu. **Spojenec:** ve hře do postupu na úroveň, vyčerpaný = otočený.
-- **Postup na úroveň:** prázdný balíček → disky +1, odhoď taktiky a spojence, ruka 3, vyřaď 1, efekt bosse, zamíchej.
+- **Postup na úroveň:** prázdný balíček a žádná aktivní hrozba (v úklidu: prázdný balíček a máš doplnit hrozbu) → disky +1, odhoď taktiky a spojence, ruka 3, vyřaď 1, efekt bosse, zamíchej.
 - **Maxima:** zdraví 10, brnění 10, AB 6.
 - **Výhra:** boss poražen (jen poškozením bosse). **Prohra:** zdraví 0 nebo maximum nebezpečí.
 - **🔴 Častá chyba:** více poškození z jedné ikony jde do jedné hrozby; 4. opakování efektu v tahu = vyřadit kartu.
@@ -107,7 +107,7 @@
 2. Kolo: údržba, výběr, hlavní fáze, hrozby, úklid.
 3. Hrozbu porazíš, když na ní leží tolik poškození, kolik je útok + obrana.
 4. Vylepšení posílí kartu, ale změní i hrozbu na jejím rubu.
-5. Prázdný balíček znamená postup na úroveň a lepší karty ve výběru.
+5. Když dojde balíček i aktivní hrozby, postupuješ na úroveň a ve výběru máš lepší karty.
 6. Bosse zraníš jen poškozením bosse z jeho zvláštních hrozeb.
 
 🔴 **Nejčastěji se zapomíná:**
@@ -162,7 +162,7 @@ Kontrola po kole 1: máš v ruce aspoň jednu poraženou hrozbu? Pokud ne, pří
 
 **Kolo 3 – balíček se tenká**
 
-- Hlídej balíček: když dojde a bojiště je prázdné, nebo máš v úklidu doplnit hrozbu, **postupuješ na úroveň** (postup máš v záložce Výklad, blok 4).
+- Hlídej balíček: když dojde a na bojišti není žádná hrozba, nebo když dojde a v úklidu máš doplnit hrozbu, **postupuješ na úroveň** (postup máš v záložce Výklad, blok 4).
 - Při postupu vyřaď jeden slabý Úder – balíček bude silnější.
 - Podívej se na desku bosse: co se stane při postupu na úroveň a kolik hrozeb bosse máš v balíčku.
 
@@ -237,7 +237,7 @@ Výklad na 6–8 minut pro sólo hru. Styl: kolo v pěti fázích a jedna smyčk
 
 **5. Úroveň a boss (blok 4)**
 
-- Když dojde balíček a nemáš aktivní hrozby (v hlavní fázi), nebo máš doplnit hrozbu (v úklidu), **postoupíš na úroveň**:
+- Když je balíček prázdný a nemáš aktivní hrozby (v hlavní fázi), nebo je prázdný a máš doplnit hrozbu (v úklidu), **postoupíš na úroveň**:
   1. posuň oba disky úrovně,
   2. odhoď taktiky a spojence ve hře, ruku sniž na 3 karty,
   3. smíš vyřadit 1 kartu z ruky nebo odhazovacího balíčku,
@@ -260,7 +260,7 @@ Výklad na 6–8 minut pro sólo hru. Styl: kolo v pěti fázích a jedna smyčk
 
 **Shrnutí (20 s)**
 
-🗣️ „Hrozby porážíš poškozením, poražené ti jdou do ruky. Pět fází: údržba, výběr, hlavní, hrozby, úklid. Prázdný balíček znamená postup na úroveň. Bosse zraníš jen poškozením bosse. Nezapomeň: v úklidu propadají AB a brnění jde na nulu, bonus poražené hrozby je povinný a vylepšení posílí i hrozbu na rubu. Otázky?“
+🗣️ „Hrozby porážíš poškozením, poražené ti jdou do ruky. Pět fází: údržba, výběr, hlavní, hrozby, úklid. Když dojde balíček i hrozby na bojišti, postupuješ na úroveň. Bosse zraníš jen poškozením bosse. Nezapomeň: v úklidu propadají AB a brnění jde na nulu, bonus poražené hrozby je povinný a vylepšení posílí i hrozbu na rubu. Otázky?“
 
 **Až během hry**
 

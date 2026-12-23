@@ -2,11 +2,11 @@
   "hra": "The Adventures of Conan",
   "styl": "drsná fantasy z pradávného věku, malovaný dobrodružný komiks, pouštní okr, bronz, tmavě rudá a noční modř, chrámy a skalnaté hory",
   "rekvizity": "barbar, kostka se symbolem, karta události, zlatá mince, meč, chrám, koruna",
-  "povolene": "čísla uvedená v textech",
+  "povolene": "čísla a označení 3a a 3b uvedená v textech",
   "alt": "Schéma The Adventures of Conan – čtyři fáze kola, konec kola, symboly kostek a konec hry",
   "schema": {
     "nadpis": "Kolo ve čtyřech fázích",
-    "usporadani": "nahoře čtyři očíslované rámečky v řadě a za nimi menší rámeček Konec kola, uprostřed dva široké rámečky se symboly kostek, dole široký rámeček Konec hry",
+    "usporadani": "nahoře pět rámečků v řadě, rámečky 3a a 3b těsně u sebe, uprostřed dva široké rámečky se symboly kostek, dole široký rámeček Konec hry",
     "ramecky": [
       {
         "nadpis": "1 Zdroje",
@@ -19,17 +19,17 @@
         "videt": "kostka v ruce"
       },
       {
-        "nadpis": "3 Encounter",
+        "nadpis": "3a Encounter",
         "text": "Hraje se, když je odemčený a sedí s Kingdom, kde stojí Conan.",
         "videt": "karta střetnutí"
       },
       {
-        "nadpis": "4 Adventure",
+        "nadpis": "3b Adventure",
         "text": "Sedí-li s Conanovým Kingdom, Conan jedno vybere a všichni hází.",
         "videt": "chrám"
       },
       {
-        "nadpis": "Konec kola",
+        "nadpis": "4 Konec kola",
         "text": "Vrátíte koupené kostky a uplatníte odměny.",
         "videt": "zapadající slunce"
       },
@@ -49,7 +49,7 @@
         "videt": "koruna"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → Konec kola a od Konce kola zpět k 1; k rámečkům se symboly a ke Konci hry žádná šipka nevede.",
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3a → 3b → 4 a od 4 zpět k 1; k rámečkům se symboly a ke Konci hry žádná šipka nevede.",
     "poznamka": "Body přicházejí z Fight, Encounter, Adventure a Plot."
   }
 }

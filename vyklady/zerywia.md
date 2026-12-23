@@ -36,7 +36,7 @@
 
 Oficiální FAQ jsem nenašel a BGG jsem neotevíral. Níže jsou místa, na která se v Rulebooku snadno zapomene nebo která vypadají rozporně.
 
-1. **Čtvrtý Blackstone na soše** ukončí hru. Strana 13 říká „okamžitě“, s. 23 „na konci Nix's Phase“; rozpor je jen zdánlivý, protože Blackstone se na sochu pokládá v posledním kroku Nix's Phase (krok 5, s. 23).
+1. **Čtvrtý Blackstone na soše** ukončí hlavní scénář (tutoriál končí pátým Blackstonem). Strana 13 říká „okamžitě“, s. 23 „na konci Nix's Phase“; rozpor je jen zdánlivý, protože Blackstone se na sochu pokládá v posledním kroku Nix's Phase (krok 5, s. 23).
 2. **Porážka v Challenge z Action** ukončí tah: bez Region Option a bez Journey tokenu (s. 21, 29).
 3. **Threat brání Rest,** i když se žeton objeví mezi tahy (s. 21). Z oblasti se musí uniknout, nebo Threat odstranit.
 4. **Reaction** uprostřed Challenge stojí 1 bod Attribute, při Rest a v Camp Phase je přeuspořádání Saga karet zdarma (s. 22, 26).

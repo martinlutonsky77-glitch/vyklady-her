@@ -108,7 +108,7 @@ Co dělá systém (podle webu Teburu a recenzí): deska rozpoznává miniatury a
 | Pohyb | 1 AP za sousední Location. |
 | Investigate | Odhalí až 3 Encounters. Po vyřešení tah končí. |
 | Akce lokace | Na Controller, každá má cenu v AP. Akce Haven na fyzické mapě. |
-| Ability Check | Attribute = počet kostek. Skill = automatické úspěchy. Úspěchy musí dosáhnout Difficulty. |
+| Ability Check | Attribute = počet kostek celkem, z toho tolik červených, kolik máš Hunger. Skill = automatické úspěchy. Úspěchy musí dosáhnout Difficulty. |
 | Před hodem | 1 Resource = +1 automatický úspěch. Discipline = automatické úspěchy podle teček. |
 | Po hodu | 1 Willpower = přehoď jednu černou kostku. Red dice (= Hunger) se nepřehazují. |
 | Bestial Failure | Neúspěšná red die se symbolem: Hunger +1. |
@@ -182,7 +182,7 @@ Nauč se hru sólo, s jednou postavou a jedním telefonem. Pravidla jsou stejná
 2. Panel 2: hráč posune miniaturu na sousední Location (1 AP). Zbývají 2 AP.
 3. Panel 3: hráč zvolí Investigate. Aplikace odhalí Encounters v Location a hráč vybere jedno.
 4. Panel 4: aplikace nabídne Approaches. Hráč vybere takovou, která sedí k jeho Attribute.
-5. Panel 5: hráč sebere kostky podle Attribute, přidá červené podle Hunger a hodí chytrou kostkou. Skill přidá automatické úspěchy.
+5. Panel 5: hráč sebere tolik kostek, kolik má Attribute, z toho červené podle Hunger, a hodí chytrou kostkou. Skill přidá automatické úspěchy.
 6. Panel 6: aplikace vyhodnotí úspěchy proti Difficulty a vypráví výsledek. Tah končí.
 
 Komiks ukazuje jeden tah s Investigate. Když Encounter nechceš, můžeš použít AP na pohyb nebo akci lokace.
@@ -195,7 +195,7 @@ Komiks ukazuje jeden tah s Investigate. Když Encounter nechceš, můžeš použ
 4. **Pohyb:** 1 AP za sousední Location. Dál musíš po krocích.
 5. **Investigate:** odhalí až 3 Encounters v Location. Po vyřešení tah končí.
 6. **Approach:** aplikace nabídne přístupy. Ty s ikonou skupiny spustí Group Check a přizve ostatní postavy.
-7. **Ability Check:** Attribute určí počet černých kostek, Hunger počet červených. Skill a Resource přidají automatické úspěchy. Úspěchů musí být alespoň Difficulty.
+7. **Ability Check:** Attribute určí, kolik kostek hodíš celkem, Hunger, kolik z nich je červených (zbytek je černý). Skill a Resource přidají automatické úspěchy. Úspěchů musí být alespoň Difficulty.
 8. **Discipline:** při použití hodíš Rouse Check. Neúspěch zvýší Hunger o 1. Automatické úspěchy z Discipline platí i tak.
 9. **Po Hour 1 a 2:** aplikace spustí City Phase. Camarilla, NPC a ostatní Factions se pohnou.
 10. **Sunrise Phase:** postavy se vrátí do Haven, umístí se do místnosti a utratí XP.
@@ -269,11 +269,11 @@ Komiks ukazuje jeden tah s Investigate. Když Encounter nechceš, můžeš použ
 
 **Ability Check** (zkouška schopnosti):
 
-- **Attribute** (vlastnost) určuje počet kostek. Například 3 tečky ve Social znamenají 3 kostky.
+- **Attribute** (vlastnost) určuje počet kostek celkem. Například 3 tečky ve Social znamenají 3 kostky, a když máš Hunger 1, je jedna z nich červená.
 - **Skill** (dovednost) dává automatické úspěchy.
 - Úspěchy musí dosáhnout **Difficulty** (obtížnosti).
 - Před hodem: 1 **Resource** (zdroj) = +1 automatický úspěch. Aktivace **Discipline** přidá automatické úspěchy podle teček.
-- **Red dice** (červené kostky): jejich počet odpovídá současnému **Hunger** (hladu). Willpower je nepřehazuje.
+- **Red dice** (červené kostky): jejich počet odpovídá současnému **Hunger** (hladu) a nahrazují černé, nepřidávají se navíc. Willpower je nepřehazuje. ❓ Že se nepřidávají navíc, vyplývá z [RulesPal](https://rulespal.com/vampire-the-masquerade-milan-uprising/rulebook) (Hunger určuje, kolik kostek nejde přehodit), výslovně to tam není; aplikace ti počet ukáže **\[ověřit\]**.
 - **Bestial Failure:** neúspěšná červená kostka se symbolem zvýší Hunger o 1.
 - **Messy Critical:** úspěšná zkouška, ve které je dvojice s aspoň jednou red die, zvýší Suspicion o 1.
 - **Critical Success:** úspěchů o 2 a víc nad Difficulty. Lepší odměna.

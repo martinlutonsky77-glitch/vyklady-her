@@ -131,7 +131,7 @@ Pravidla se nečtou předem. Rovnou rozehraješ film a každé kolo přidá jen 
 
 [[obrázek posledni-holka-final-girl-1: jedno kolo: hod, pohyb, záchrana, plánování, vrah, karta hrůzy]]
 
-Prohlédni si ho před prvním kolem. Modré tečky jsou oběti, červený čtvereček vrah, zelené kolečko východ.
+Prohlédni si ho před prvním kolem. Zelené kolečko značí východ.
 
 ## Krok 0: Příprava
 

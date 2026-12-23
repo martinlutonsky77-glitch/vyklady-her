@@ -21,7 +21,7 @@ Encounter (setkání), síla souboje, iniciativa, Dex (obratnost), Backup Plan (
 
 ## Kolo 1 krok za krokem
 
-Den 1 = zvláštní Encounter 001.
+Den 1 = zvláštní Encounter 001. Čísla Encounterů v této záložce platí pro základní hru. V samotném Undertow lízneš 1. den jeden z 001–004, 2. den jeden z 005–008 a 3. den běžný Encounter.
 
 1. **Nový den:** v 1. dni se Day Counter (počítadlo dní) neposouvá.
 2. **Encounter:** lizni vrchní kartu (001), přečti a vyber možnost. Pokud je to souboj, pokračuj.
@@ -167,7 +167,7 @@ Výklad na 15–20 minut. Styl: cíl a hodiny (dny proti Tyrantovi – tyranovi)
 
 - Battle Mat (bojová podložka) doprostřed. Vyber **Tyranta**: karta, žeton a kostka vlevo od Battle Mat. První hra: Tyrant s nejmenším počtem dní.
 - **Day Counter (počítadlo dní)** pod Tyranta, žeton na Den 1.
-- **Balíček Encounter (setkání):** obecné Encounters pro 2+ hrdiny, sólové pro 1. Lizni tolik karet, kolik má Tyrant dní **mínus 3**, přidej 1–3 Encounters tohoto Tyranta a zamíchej. Navrch zvláštní Encounters 001, 002, 003 (v tomto pořadí).
+- **Balíček Encounter (setkání):** obecné Encounters pro 2+ hrdiny, sólové pro 1. Lizni tolik karet, kolik má Tyrant dní **mínus 3**, přidej 1–3 Encounters tohoto Tyranta a zamíchej. Navrch zvláštní Encounters 001, 002, 003 (v tomto pořadí). Tohle platí pro základní hru, Undertow má vlastní přípravu (viz Undertow níže).
 - **Loot (kořist)** a **Trove Loot (truhly)** zamíchej zvlášť vpravo, vedle 4 kostky zámků.
 - **Baddies (záporáci):** podle karty Tyranta tři hromádky lícem dolů – za 1, 5 a 20 bodů.
 - Každý hráč: deska Gearloc (hrdina), žeton hrdiny se žetony životů pod ním, kostka iniciativy, kostky vlastností. Zakroužkované dovednosti na listu jsou aktivní od začátku. Zvol **vedoucího výpravy** (rozhoduje remízy).
@@ -286,7 +286,7 @@ Samostatná hra (nepotřebuje základ) se stejnými pravidly a novým obsahem; d
 
 - **Noví Baddies:** Krellnové (za 3 body, jen ve vodních soubojích) a Mechové (za 3 body, jen na souši). Oba jsou imunní vůči jedu, oslabení, zastrašení, omráčení, krvácení i Fatigue.
 - **Vodní souboje na voru:** Krellnové útočí na pozice voru a vytvářejí **Wreckage (trosky)**. 🔴 **Častá chyba:** zapomenout, že **pátý žeton Wreckage** končí souboj neúspěchem.
-- **Příprava Encounters:** karet tolik, kolik má Tyrant dní **mínus 2** (ne mínus 3), navrch zvláštní Encounters 001–004 (1. den) a 005–008 (2. den).
+- **Příprava Encounters:** karet tolik, kolik má Tyrant dní **mínus 2** (ne mínus 3), navrch jen dva zvláštní Encounters: náhodný z 001–004 pro 1. den a pod něj náhodný z 005–008 pro 2. den. Od 3. dne lízáš z běžného balíčku.
 - **Kampaň:** 3 Tyranti za sebou v 18 dnech – Barnacle (5 Progress Points), náhodně Goblin Queen / Vol'Kesh / Kollossum (3), nakonec Nobulous (4). 7 kampaňových karet, 5 karet epilogu.
 - **Dangerous Darts (nebezpečné šipky):** kostkový duel u některých Encounters.
 - **Abominace:** hratelný hybrid hrdiny a Tyranta, odemkne ho jeden zvláštní Encounter.

@@ -89,7 +89,7 @@ Komiks ukazuje jen jedno kolo. Hodnoty koleček jsou příklad, na tvém listu b
 3. **Crafting and Research Phase:** vyber dvě čísla. U každého zkontroluj legendu kostek a směr pravidla. V Crafting musí být číslo stejné nebo vyšší než kolečko, v Research stejné nebo nižší. Čísla škrtni a vybarvi dvě kolečka.
 4. **Hotový řádek?** Když ano, zakroužkuj Coins a vezmi si Potion. Možná pak smíš splnit Order.
 5. **Mastery Phase:** zkontroluj, jestli máš v jednom sloupci tolik koleček, kolik chce karta. Pokud ano, zapiš si Coins ze strany Apprentice.
-6. **Posun Orders:** v sólu se všechny Orders posunou o jedno místo doleva. Krajní levá odejde a vpravo přibude nová.
+6. **Posun Orders:** ve více hráčích jdou Orders po směru hodin k sousedovi vlevo, v sólu se všechny Orders posunou o jedno místo doleva. Krajní levá odejde a vpravo přibude nová.
 
 💡 Napovídej: „Krajní levá zakázka ti příště odejde. Zvládneš ji do konce dalšího kola?“
 

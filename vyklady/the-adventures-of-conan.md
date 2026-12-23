@@ -73,7 +73,7 @@ Kontrola po kole 3: máte oba body z Adventure nebo Fight? Jste v tempu.
 | Sorcery (čarodějnictví) | položit Challenge / vyměnit Encounter (střetnutí) |
 | Trade (obchod) | vyměnit Fate / Adventure (dobrodružství; Conan) |
 
-- **Kolo:** zdroje (Event (událost), God tokens (božské žetony), Plot) → hlavní fáze → Encounter → Adventure → konec kola.
+- **Kolo:** zdroje (Event (událost), God tokens (božské žetony), Plot) → hlavní fáze → spouštěná fáze (Encounter, pak Adventure) → konec kola.
 - **Kostky:** dělený = jeden ze dvou, dvojitý = 2, hvězda = cokoli (ne na Challenge).
 - **Konec:** 42 / 38 / 34 bodů (2/3/4 hráči), 3 ukazatele na Králi Conanovi, nebo konec Plot.
 - 🔴 **Častá chyba:** symbol postavy v hodu na Plot = neúspěch; 3 = konec pokusu.
@@ -134,7 +134,7 @@ Kontrola po kole 3: máte oba body z Adventure nebo Fight? Jste v tempu.
 
 1. **O čem to je:** asymetrická kostková hra v Hyborském věku; Conan, jeho Ally a Foes.
 2. **Jak se vyhrává:** první na cílových bodech, tři ukazatele na Králi Conanovi, nebo konec Plot.
-3. **Kostra:** zdroje, hlavní fáze, Encounter, Adventure, konec kola.
+3. **Kostra:** zdroje, hlavní fáze, spouštěná fáze (Encounter a Adventure), konec kola.
 4. **Tvůj tah:** utratíš jednu kostku za akci podle symbolu.
 5. **Dilema:** pomoct Conanovi k Adventure, nebo si brat body sám? Jako Foe škodit, nebo sbírat?
 6. **Konec:** dohrané kolo, bonusy za Achievement.
@@ -194,7 +194,7 @@ Výklad na 12–15 minut pro hru ve více hráčích. Styl: role a cíl, pak kol
 
 - Každý hraje sám za sebe a sbírá **body**. Conan a Ally spolupracují, ale vyhrát může jen jeden.
 - **Konec hry** spustí: body 42 (2 hráči) / 38 (3) / 34 (4), nebo tři ukazatele na Králi Conanovi, nebo poslední pole Plot. Kolo se dohraje.
-- Kolo: **Zdroje → Hlavní fáze → (Encounter) → (Adventure) → Konec kola.**
+- Kolo: čtyři fáze **1 Zdroje → 2 Hlavní fáze → 3 Spouštěná fáze (Encounter, pak Adventure) → 4 Konec kola.** Třetí se hraje, jen když jsou splněné její podmínky.
 - Remíza: dál na Plot, pak víc zlata, pak víc Fate.
 
 ⏸️ *Pauza na otázky.*

@@ -101,7 +101,7 @@ Nejrychleji se hru naučíš sám jako sólo hru proti virtuálnímu hráči, pr
 
 [[obrázek viscounts-of-the-west-kingdom-vikomti-zapadniho-kralovstvi-1: komiks · šest kroků prvního tahu]]
 
-Komiks ukazuje jeden celý tah. Ve čtvrtém panelu je příklad obchodu přímo z pravidel, ostatní akce se platí stejně, jen jinými symboly.
+Komiks ukazuje jeden celý tah. Ve čtvrtém panelu je příklad obchodu: za 2 obchodní symboly dostaneš 1 surovinu. Ostatní akce se platí stejně, jen jinými symboly.
 
 ## Kolo 1 krok za krokem
 
