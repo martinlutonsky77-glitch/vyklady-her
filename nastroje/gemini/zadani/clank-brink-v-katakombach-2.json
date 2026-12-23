@@ -1,0 +1,50 @@
+{
+  "hra": "Břink! V katakombách",
+  "styl": "humorná dobrodružná fantasy, temné kamenné katakomby s kostmi, pochodněmi a zlatem, kreslený styl, tyrkysová, fialová a zlatá",
+  "rekvizity": "karty bez textu, boty, meč, zlaté mince, dílek podzemí, kostičky, plátěný pytlík, kostěný drak",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Břink! V katakombách – zahraj 5 karet, utrať zdroje, odlož a dober, doplň nabídku a případný útok draka",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi vpravo rozhodovací kosočtverec Symbol draka?, vlevo od něj rámeček Útok draka a dole široký rámeček Další hráč",
+    "ramecky": [
+      {
+        "nadpis": "1 Zahraj karty",
+        "text": "Zahraj všech 5 karet z ruky.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "2 Utrať zdroje",
+        "text": "Zručnost za karty, boj za nestvůry, pohyb za chodby a nové dílky.",
+        "videt": "boty, meč a mince"
+      },
+      {
+        "nadpis": "3 Odlož a dober",
+        "text": "Zahrané karty odlož a dober 5.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "4 Doplň nabídku",
+        "text": "Nabídka má 6 karet. Nové karty s PŘÍCHODEM vyhodnoť hned.",
+        "videt": "řada karet"
+      },
+      {
+        "nadpis": "Symbol draka?",
+        "text": "Má ho některá nová karta?",
+        "videt": "dračí hlava"
+      },
+      {
+        "nadpis": "Útok draka",
+        "text": "Kostičky z desky Břink! do pytlíku a táhni podle draka, +1 za každou HROZBU.",
+        "videt": "pytlík a kostěný drak"
+      },
+      {
+        "nadpis": "Další hráč",
+        "text": "Na řadě je další hráč.",
+        "videt": "zloděj s lucernou"
+      }
+    ],
+    "sipky": "šipky vedou 1 → 2 → 3 → 4 → Symbol draka?; od kosočtverce jedna šipka s nápisem Ano k Útoku draka a jedna s nápisem Ne k Dalšímu hráči; od Útoku draka šipka k Dalšímu hráči; jiné šipky nejsou",
+    "poznamka": "Každá tvoje vytažená kostička je tvoje zranění."
+  }
+}

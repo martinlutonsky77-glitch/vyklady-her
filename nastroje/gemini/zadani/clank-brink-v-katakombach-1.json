@@ -1,0 +1,38 @@
+{
+  "hra": "Břink! V katakombách",
+  "styl": "humorná dobrodružná fantasy, temné kamenné katakomby s kostmi, pochodněmi a zlatem, kreslený styl, tyrkysová, fialová a zlatá",
+  "rekvizity": "mladá zlodějka s krátkými zrzavými vlasy v zelené kápi a s koženou brašnou (vždy stejná); karty s obrázky bez textu; malé zelené dřevěné kostičky; velký kostěný drak; čtvercové dílky podzemí s chodbami",
+  "alt": "Komiks Břink! V katakombách – první tah: ruka pěti karet, hluk, chodba, nákup karty, doplnění nabídky a útok draka",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Zlodějka stojí v kryptě a drží vějíř přesně pěti karet.",
+      "veta": "Na začátku tahu máš v ruce 5 karet a všechny je zahraješ."
+    },
+    {
+      "nadpis": "Hluk",
+      "videt": "Zlodějka klopýtla o lebku, kolem jsou zvukové vlny, jedna zelená kostička dopadá na kamennou desku.",
+      "veta": "Za Klopýtnutí dáš svou kostičku na desku Břink!."
+    },
+    {
+      "nadpis": "Chodba",
+      "videt": "Zlodějka jde chodbou, na jejím konci se ze tmy vynořuje nový čtvercový dílek podzemí.",
+      "veta": "Za 1 pohyb projdeš chodbou. Vede-li za okraj, přibude nový dílek."
+    },
+    {
+      "nadpis": "Nákup",
+      "videt": "Zlodějka si bere jednu kartu z řady šesti vyložených karet.",
+      "veta": "Za zručnost získáš novou kartu a dáš ji na odkládací balíček."
+    },
+    {
+      "nadpis": "Doplnění",
+      "videt": "Zlodějka odkládá zahrané karty, z balíčku bere nové a do řady karet přibývá jedna nová karta.",
+      "veta": "Zahrané karty odložíš, dobereš 5 a doplníš nabídku na 6 karet."
+    },
+    {
+      "nadpis": "Útok draka",
+      "videt": "Kostěný drak se probouzí, z plátěného pytlíku se sypou tři kostičky, jedna z nich je zelená, zlodějka se kryje.",
+      "veta": "Symbol draka: z pytlíku táhneš kostičky, každá tvoje tě zraní."
+    }
+  ]
+}
