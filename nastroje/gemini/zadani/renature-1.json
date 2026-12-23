@@ -1,0 +1,49 @@
+{
+  "hra": "Renature",
+  "styl": "klidná obnova přírody, potok v údolí, akvarelová krajina, svěží zelená, modrá a zemitá hnědá, dřevěné herní figurky",
+  "rekvizity": "dlouhé dřevěné domino se dvěma drobnými lesními zvířaty; dřevěné rostliny čtyř výšek: tráva, keř, borovice a dub; malé bílé mráčky; potok z čtvercových políček; žetony oblasti",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Renature – čtyři kroky tahu, uzavření oblasti, clouds a konec hry",
+  "schema": {
+    "nadpis": "Tah hráče ve čtyřech krocích",
+    "usporadani": "nahoře čtyři očíslované rámečky kroků v řadě, pod rámečkem 3 rámeček Uzavření Area, vedle něj rámeček Clouds, úplně dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Domino",
+        "text": "Na 2 volná políčka brook, zvířata musí sedět. Nebo 1 domino zahoď do krabice.",
+        "videt": "domino na potoce"
+      },
+      {
+        "nadpis": "2 Rostlina",
+        "text": "Nemusíš: zasaď ji vedle nového domina. Cloud odtud dej na desku.",
+        "videt": "ruka s borovicí"
+      },
+      {
+        "nadpis": "3 Body",
+        "text": "1 bod a další za každou stejně vysokou nebo nižší rostlinu v Area.",
+        "videt": "několik rostlin různé výšky"
+      },
+      {
+        "nadpis": "4 Dobrat",
+        "text": "Vezmi si 1 domino z reserve.",
+        "videt": "domino v ruce"
+      },
+      {
+        "nadpis": "Uzavření Area",
+        "text": "Sečtou se barvy, remízy se škrtají. 1. místo main points, 2. místo minor points.",
+        "videt": "žeton oblasti"
+      },
+      {
+        "nadpis": "Clouds",
+        "text": "Kdykoli v tahu plať: 2 přesun Joker, 3 tah navíc, hodnota rostliny její návrat.",
+        "videt": "bílé mráčky"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Nikdo nemá domina: zbylé Areas, +1 za cloud, minus rostliny, plus ruby area tokens.",
+        "videt": "rozkvetlé údolí"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 3 dolů k Uzavření Area. K rámečkům Clouds a Konec hry žádná šipka nevede."
+  }
+}

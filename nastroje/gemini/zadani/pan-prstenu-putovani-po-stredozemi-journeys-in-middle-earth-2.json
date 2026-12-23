@@ -1,0 +1,45 @@
+{
+  "hra": "Pán prstenů: Putování po Středozemi",
+  "styl": "epická knižní fantasy, mlhavé kopce, staré kamenné ruiny a lesy, tlumená zelená, okrová a šedomodrá, olejomalba",
+  "rekvizity": "šestiúhelníky mapy, přesýpací hodiny, karty, ukazatel hrozby jako stoupající plamen, táborový oheň, hora v dálce",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Pán prstenů: Putování po Středozemi – tři fáze kola, výhra, prohra a tábor",
+  "schema": {
+    "nadpis": "Kolo ve třech fázích",
+    "usporadani": "nahoře tři velké očíslované rámečky v řadě, pod nimi vedle sebe rámečky Výhra, Prohra a Tábor",
+    "ramecky": [
+      {
+        "nadpis": "1 Fáze akcí",
+        "text": "Každý hrdina udělá 2 akce: cestování, útok nebo interakci.",
+        "videt": "hrdinové na mapě"
+      },
+      {
+        "nadpis": "2 Fáze stínu",
+        "text": "Nepřátelé útočí, někdy přijde temnota a roste hrozba.",
+        "videt": "přesýpací hodiny a stín"
+      },
+      {
+        "nadpis": "3 Fáze zotavení",
+        "text": "Zamíchej odhozené, výzvědy 2 a nejvýš 1 kartu připrav.",
+        "videt": "karty u ohně"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Splníte poslední úkol dřív, než se naplní ukazatel hrozby.",
+        "videt": "východ slunce nad horou"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Plná hrozba, nebo včas nesplněný úkol po pádu hrdiny.",
+        "videt": "padlý meč"
+      },
+      {
+        "nadpis": "Tábor",
+        "text": "Po dobrodružství: zkušenosti, nové karty role a vylepšení předmětů.",
+        "videt": "táborový oheň a stan"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 obloukem zpět k 1; od rámečku Výhra i Prohra vede šipka k Táboru. Od fází k Výhře a Prohře žádná šipka nevede.",
+    "poznamka": "Průzkum ubírá neprozkoumané díly, a tím zpomaluje růst hrozby."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "hra": "Viticulture Essential Edition",
+  "styl": "slunná toskánská vinice, teplá malovaná ilustrace, zelené vinohrady, terakotové střechy, vínově červená a zlatá",
+  "rekvizity": "kohout, kloboukatá figurka dělníka, keř révy, hrozen, láhev vína, svitek objednávky",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Viticulture – čtyři období a konec roku, cesta hroznu k objednávce a konec hry",
+  "schema": {
+    "nadpis": "Rok na vinici",
+    "usporadani": "nahoře pět rámečků v řadě: čtyři očíslovaná období a konec roku; uprostřed pás čtyř rámečků cesty hroznu; dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Jaro",
+        "text": "Polož kohouta: dřív hraješ dřív, později máš lepší bonus.",
+        "videt": "kohout"
+      },
+      {
+        "nadpis": "2 Léto",
+        "text": "Dělníci na žlutá pole: réva, sázení, stavby, prodej.",
+        "videt": "slunce"
+      },
+      {
+        "nadpis": "3 Podzim",
+        "text": "Lízni letního nebo zimního návštěvníka.",
+        "videt": "spadané listí"
+      },
+      {
+        "nadpis": "4 Zima",
+        "text": "Dělníci na modrá pole: sklizeň, víno, objednávka.",
+        "videt": "sněhová vločka"
+      },
+      {
+        "nadpis": "Konec roku",
+        "text": "Hrozny a víno +1, dělníci zpět, renta, ruka nejvýš 7 karet.",
+        "videt": "kalendářní list bez textu"
+      },
+      {
+        "nadpis": "Zasadit",
+        "text": "V létě zasaď kartu révy na pole.",
+        "videt": "keř révy"
+      },
+      {
+        "nadpis": "Sklidit",
+        "text": "V zimě sklidíš pole a hrozny jdou na lis.",
+        "videt": "hrozen v lisu"
+      },
+      {
+        "nadpis": "Vyrobit víno",
+        "text": "V zimě z hroznů uděláš víno.",
+        "videt": "láhev"
+      },
+      {
+        "nadpis": "Objednávka",
+        "text": "V zimě odevzdáš víno: body a vyšší renta.",
+        "videt": "svitek a mince"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Kdo má 20 bodů, spustí konec: rok se dohraje, vyhrává nejvíc bodů.",
+        "videt": "pohár vítěze"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → Konec roku a od Konce roku obloukem zpět k 1; v pásu Zasadit → Sklidit → Vyrobit víno → Objednávka. Mezi pásy a k rámečku Konec hry žádné šipky nevedou.",
+    "poznamka": "Silnější víno potřebuje střední nebo velký sklep."
+  }
+}

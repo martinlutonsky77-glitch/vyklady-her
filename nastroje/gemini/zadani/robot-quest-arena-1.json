@@ -1,0 +1,38 @@
+{
+  "hra": "Robot Quest Arena",
+  "styl": "veselá robotí aréna, kreslený vzhled jako ze sobotního animáku, reflektory, čtvercová podlaha, sytá oranžová, tyrkysová a fialová",
+  "rekvizity": "vysoký štíhlý modrý robot na dlouhých nohách s jedním okem (vždy stejný); soupeř jako hranatý žlutý robot podobný bedně; čtvercová aréna 7 × 7; oranžové karty s ikonou baterie; červené a modré kostičky zdraví",
+  "alt": "Komiks Robot Quest Arena – od karet Battery přes nákup, pohyb a útok k bodům za ubité kostky",
+  "komiks": [
+    {
+      "nadpis": "Baterie",
+      "videt": "Modrý robot vykládá čtyři oranžové karty s baterií, nad nimi srší čtyři blesky.",
+      "veta": "Zahraješ 4 karty Battery a máš 4 Energy."
+    },
+    {
+      "nadpis": "Nákup",
+      "videt": "Robot vybírá jednu kartu z řady šesti karet v obchodě a ukládá ji na odhazovací hromádku.",
+      "veta": "Za Energy koupíš kartu a ta jde do odhazovacího balíčku."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Robot popojde o jedno pole rovně po čtvercové podlaze směrem k soupeři.",
+      "veta": "Zbylá Energy je pohyb: 1 Energy tě posune o 1 pole rovně."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Modrý robot vystřelí paprsek rovně na žlutého robota stojícího o dvě pole dál.",
+      "veta": "Strider za 2 Energy zasáhne soupeře na dosah 2."
+    },
+    {
+      "nadpis": "Body",
+      "videt": "Ze žlutého robota odskakuje jedna červená kostička a modrý robot ji chytá.",
+      "veta": "Ubitá červená kostka soupeře je tvůj 1 VB."
+    },
+    {
+      "nadpis": "Vyřazení",
+      "videt": "Žlutý robot bez kostiček se rozpadá a odlétá z arény, modrý drží jednu modrou kostičku.",
+      "veta": "Poslední je modrá kostka za 2 VB a soupeř je Knocked Out."
+    }
+  ]
+}

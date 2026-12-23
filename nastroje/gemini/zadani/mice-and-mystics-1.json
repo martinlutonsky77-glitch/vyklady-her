@@ -1,0 +1,38 @@
+{
+  "hra": "Mice and Mystics",
+  "styl": "pohádkový hrad z pohledu myší, kamenné chodby, svíčky a obří předměty, teplé hnědé a medové světlo, měkká knižní ilustrace",
+  "rekvizity": "statečný myší princ v modré tunice s malým mečem (vždy stejný); myší čarodějka v zeleném plášti s holí; hnědé krysy jako nepřátelé; bílé hrací kostky se symboly meče, štítu a sýra; kousky žlutého sýra; kulaté sýrové kolo rozdělené na výseče",
+  "alt": "Komiks Mice and Mystics – první kolo: pohyb, souboj, sýr, tah krys, další myš a průzkum",
+  "komiks": [
+    {
+      "nadpis": "Pohyb",
+      "videt": "Myší princ hodí kostku a vyráží po dlaždicích chodby ke kryse.",
+      "veta": "K pohybu myši přičteš hod 1 kostkou, tedy 1 až 3."
+    },
+    {
+      "nadpis": "Souboj",
+      "videt": "Princ seká mečem, na kostkách padl meč, krysa zvedá malý štít.",
+      "veta": "Hodíš na útok a nezablokované zásahy zraní nepřítele."
+    },
+    {
+      "nadpis": "Sýr",
+      "videt": "Princ si spokojeně bere kousek sýra, který padl na kostce.",
+      "veta": "Sýr, který hodíš, si tvoje myš vezme."
+    },
+    {
+      "nadpis": "Nepřátelé",
+      "videt": "Dvě krysy útočí na nejbližší myš a kousek sýra putuje na sýrové kolo.",
+      "veta": "Nepřátelé útočí a jejich sýr jde na Cheese Wheel."
+    },
+    {
+      "nadpis": "Další myš",
+      "videt": "Do akce vbíhá myší čarodějka s holí, princ ustupuje.",
+      "veta": "Pak hrají další myši podle pořadí na Initiative."
+    },
+    {
+      "nadpis": "Explore",
+      "videt": "Krysy jsou pryč, obě myši nakukují dveřmi do další tmavé místnosti.",
+      "veta": "Na čistém dílu smíš udělat akci Explore a jít dál."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "hra": "Hrady v Burgundsku",
+  "styl": "slunná pozdně středověká Burgundie, ilustrované kopcovité vévodství s vinicemi, teplé okrové, vínové a zelené barvy, dřevěné šestiúhelníkové dílky",
+  "rekvizity": "hrací kostky, bílá kostka, šestiúhelníkový dílek, dílek zboží, kamenný most s figurkami, stříbrná mince",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Hrady v Burgundsku – hod, zboží, dvě akce, další hráč, konec fáze a konec hry",
+  "schema": {
+    "nadpis": "Kolo a fáze",
+    "usporadani": "šest očíslovaných rámečků ve dvou řadách po třech, čtou se zleva doprava",
+    "ramecky": [
+      {
+        "nadpis": "1 Hod",
+        "text": "Všichni hodí kostkami, začínající hráč i bílou.",
+        "videt": "kostky"
+      },
+      {
+        "nadpis": "2 Zboží",
+        "text": "Začínající dá zboží z kola do skladiště podle bílé kostky.",
+        "videt": "dílek zboží"
+      },
+      {
+        "nadpis": "3 Dvě akce",
+        "text": "Za každou kostku: vzít dílek, položit dílek, prodat zboží, nebo vzít 2 dělníky.",
+        "videt": "dvě kostky"
+      },
+      {
+        "nadpis": "4 Další hráč",
+        "text": "Pořadí tahů určuje Most.",
+        "videt": "most s figurkami"
+      },
+      {
+        "nadpis": "5 Konec fáze",
+        "text": "Po 5 kolech dostaneš stříbrňák za každý důl a doplní se skladiště.",
+        "videt": "stříbrná mince"
+      },
+      {
+        "nadpis": "6 Konec hry",
+        "text": "Po 5 fázích přijdou závěrečné body a vyhrává nejvíc bodů.",
+        "videt": "koruna"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 → 6. Žádné další ani zpětné šipky.",
+    "poznamka": "Dělník změní kostku o 1. Jednou za tah smíš koupit dílek z černého skladiště za 2 stříbrňáky."
+  }
+}

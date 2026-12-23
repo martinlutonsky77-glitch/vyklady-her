@@ -1,0 +1,60 @@
+{
+  "hra": "Village Attacks",
+  "styl": "temná humorná fantasy, noční hrad z šedého kamene, měsíční modrá a teplé světlo pochodní, roztomile strašidelné příšery, boj bez krve",
+  "rekvizity": "šestihranná kostka, fialová příšera, vidle, pochodeň, kulatá mince, kamenné srdce hradu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Village Attacks – tři fáze kola, čtyři kroky Villager phase, výhra a prohra",
+  "schema": {
+    "nadpis": "Kolo ve třech fázích",
+    "usporadani": "nahoře tři velké očíslované rámečky fází v řadě, pod prostředním pás čtyř menších rámečků a, b, c, d, dole vlevo zelený rámeček Výhra a dole vpravo červený rámeček Prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Monster phase",
+        "text": "Příšery se střídají: hod šesti kostkami a jejich utracení.",
+        "videt": "fialová příšera s kostkami"
+      },
+      {
+        "nadpis": "2 Villager phase",
+        "text": "Vesničané jednají sami podle pevných pravidel.",
+        "videt": "vidle a pochodeň"
+      },
+      {
+        "nadpis": "3 Clean Up",
+        "text": "Odhoď kostky mimo Reserve, vylož Trap a předej First Player Coin.",
+        "videt": "kulatá mince"
+      },
+      {
+        "nadpis": "a Village Event",
+        "text": "Posuň Village Event dial a případně vyhodnoť kartu.",
+        "videt": "kruhový ukazatel"
+      },
+      {
+        "nadpis": "b Útok a pohyb",
+        "text": "Vesničané nejdřív útočí, potom míří ke Castle Heart.",
+        "videt": "kráčející vesničan"
+      },
+      {
+        "nadpis": "c Traps",
+        "text": "Spustí se Traps v zónách, kde někdo stojí.",
+        "videt": "sklapovací past"
+      },
+      {
+        "nadpis": "d Spawn",
+        "text": "Na spawn pointech přibudou noví vesničané.",
+        "videt": "noví vesničané u brány"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Splníte cíl mise.",
+        "videt": "zelený rámeček, příšery se radují"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Castle Heart klesne na 0 Health, nebo nastane prohra daná misí.",
+        "videt": "červený rámeček, prasklé kamenné srdce"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 obloukem zpět k 1; od rámečku 2 dolů k a; v pásu a → b → c → d. K rámečkům Výhra a Prohra žádné šipky nevedou.",
+    "poznamka": "Výhra i prohra mohou nastat kdykoli během kola."
+  }
+}

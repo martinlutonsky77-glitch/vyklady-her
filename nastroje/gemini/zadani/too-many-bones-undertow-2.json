@@ -1,0 +1,55 @@
+{
+  "hra": "Too Many Bones: Undertow",
+  "styl": "fantasy kostková výprava na mořském pobřeží, vory a trosky, tyrkysová voda, rezavá a písková, malí hrdinové s velkými kostkami",
+  "rekvizity": "karta setkání, počítadlo dní, kostky, bedna s kořistí, stan, obrovský tyran s korunou z korálů",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Too Many Bones – čtyři fáze dne, souboj a vyzvání Tyranta",
+  "schema": {
+    "nadpis": "Den ve čtyřech fázích",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod rámečkem 2 dva rámečky souboje pod sebou, dole vpravo rámečky Tyrant a Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Nový den",
+        "text": "Počítadlo dní +1. V prvním dni se neposouvá.",
+        "videt": "počítadlo dní"
+      },
+      {
+        "nadpis": "2 Encounter",
+        "text": "Přečtete kartu a vyberete možnost: mírovou, nebo souboj.",
+        "videt": "karta setkání"
+      },
+      {
+        "nadpis": "3 Odměny",
+        "text": "Jen při úspěchu: Loot, Training Points, Progress Points.",
+        "videt": "bedna s kořistí"
+      },
+      {
+        "nadpis": "4 Recovery",
+        "text": "Výměna Loot, pokus o zámek a každý: odpočinek, hledání nebo průzkum.",
+        "videt": "stan"
+      },
+      {
+        "nadpis": "Souboj",
+        "text": "Den × hrdinové = body Baddies, na podložce nejvýš 4. Hraje se dle iniciativy.",
+        "videt": "podložka se záporáky"
+      },
+      {
+        "nadpis": "Tah hrdiny",
+        "text": "Pohyb, cíl a hod zbytkem Dex. Od 6. kola ubírá Fatigue život.",
+        "videt": "kostky"
+      },
+      {
+        "nadpis": "Tyrant",
+        "text": "S dost Progress Points ho smíte v dalším dni vyzvat místo Encounteru.",
+        "videt": "obrovský tyran"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Výhra: Tyrant padne. Prohra: dny dojdou a Tyrant stojí.",
+        "videt": "pohár a přesýpací hodiny"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 zpět k 1; od 2 dolů k Souboji a od Souboje k Tahu hrdiny; od Tyranta ke Konci hry; jiné šipky nejsou.",
+    "poznamka": "Když Encounter neuspěje, odměny nejsou a jde se rovnou na Recovery."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "hra": "Nezastavitelní",
+  "styl": "dynamická komiksová fantasy bitva, výrazné obrysy, oranžová, tmavě modrá a fialová, energické pohyby",
+  "rekvizity": "válečnice s bílým copem v tmavě modré zbroji s obouručním mečem (vždy stejná); oboustranná karta v průhledném obalu, na líci úder mečem a na rubu netvor; netvor s rohy a fialovou kůží; tři oranžové žetony akčních bodů; červené žetony poškození; štít brnění",
+  "povolene": "čísla uvedená ve větách",
+  "alt": "Komiks Nezastavitelní – jedno kolo: karta, výběr, útok, hrozba do ruky, útok hrozeb a úklid",
+  "komiks": [
+    {
+      "nadpis": "Karta",
+      "videt": "Válečnice drží jednu kartu a otáčí ji: na jedné straně meč, na druhé netvor. Před ní leží tři oranžové žetony.",
+      "veta": "Karta má dvě strany, tvou schopnost a hrozbu; dostaneš 3 AB."
+    },
+    {
+      "nadpis": "Výběr",
+      "videt": "Válečnice vybírá jednu ze tří karet, zbylé dvě vrací pod balíček.",
+      "veta": "Ze 3 karet si 1 necháš a do jejího obalu dáš hrozbu."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Válečnice zahraje kartu a sekne po netvorovi, na něm přibývají červené žetony.",
+      "veta": "Za AB hraješ karty a dáváš poškození na hrozbu."
+    },
+    {
+      "nadpis": "Do ruky",
+      "videt": "Poražený netvor se otáčí v kartu, kterou si válečnice bere do ruky.",
+      "veta": "Poraženou hrozbu otočíš, vezmeš do ruky a získáš bonus."
+    },
+    {
+      "nadpis": "Útok hrozeb",
+      "videt": "Dva zbývající netvoři útočí, válečnici chrání štít, který praská.",
+      "veta": "Zbylé hrozby udeří nejdřív do brnění a pak do zdraví."
+    },
+    {
+      "nadpis": "Úklid",
+      "videt": "Válečnice odkládá použité žetony, na bojiště přichází třetí netvor, ručička nebezpečí se posune.",
+      "veta": "AB i brnění propadnou, doplníš hrozby a nebezpečí stoupne."
+    }
+  ]
+}

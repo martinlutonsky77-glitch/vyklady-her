@@ -1,0 +1,50 @@
+{
+  "hra": "Reichbusters: Reloaded",
+  "styl": "dobrodružná válečná sci-fi ve stylu starých sešitových komiksů čtyřicátých let, tajná podzemní základna, ocelové dveře, petrolejová, okrová a oranžová, žádné vlajky ani politické symboly",
+  "rekvizity": "členka komanda, strážný v šedé uniformě, kulaté žetony, siréna, lišta mise s ukazatelem",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Reichbusters – tři části kola, hluk a poplach, výhra a prohra",
+  "schema": {
+    "nadpis": "Jedno kolo mise má tři části",
+    "usporadani": "nahoře tři velké očíslované rámečky v řadě, pod nimi dva rámečky Noise a Alarm, dole dva rámečky Výhra a Prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Heroes’ Turn",
+        "text": "Heroes jednají v libovolném pořadí, používají Basic Action tokeny a karty.",
+        "videt": "členka komanda"
+      },
+      {
+        "nadpis": "2 Enemies’ Turn",
+        "text": "Surveillance (jen před Alarm), Move a Attack. Po Alarm i Reinforcements.",
+        "videt": "strážný"
+      },
+      {
+        "nadpis": "3 Upkeep Turn",
+        "text": "Lízání karet, vrácení tokenů, Pick Up a Mission Tracker o 1 pole.",
+        "videt": "ukazatel na liště"
+      },
+      {
+        "nadpis": "Noise",
+        "text": "Posouvá Discretion token blíž k Mission Tracker.",
+        "videt": "zvukové vlny a žeton"
+      },
+      {
+        "nadpis": "Alarm",
+        "text": "Spustí se, když se Mission Tracker a Discretion token potkají.",
+        "videt": "červená siréna"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Objectives jsou splněné dřív, než Mission Tracker přejde Endgame token.",
+        "videt": "komando utíká ze základny"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Mission Tracker přejde Endgame token, nebo jsou všichni Heroes Down.",
+        "videt": "zavřená ocelová vrata"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; od Noise vede šipka k Alarm. K Výhře a Prohře žádná šipka nevede a mezi horní řadou a Noise také ne.",
+    "poznamka": "Alarm spustí také Explosion nebo Enemies, kteří tě uvidí při Surveillance."
+  }
+}

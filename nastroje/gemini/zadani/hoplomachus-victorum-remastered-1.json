@@ -1,0 +1,38 @@
+{
+  "hra": "Hoplomachus: Victorum",
+  "styl": "antická aréna s mýtickým nádechem, písek, bronz a mramor, syté vínové, zlaté a tyrkysové barvy, figurky jako ploché kovové žetony na šestiúhelnících",
+  "rekvizity": "gladiátorský hrdina s bronzovou přilbou, trojzubcem a tyrkysovým pláštěm (vždy stejný); mapa světa s místy spojenými cestami; žeton tábora ve tvaru malého stanu; karta události bez textu; šestiúhelníková písková aréna; kulaté kovové žetony jednotek a červené žetony zdraví",
+  "alt": "Komiks Hoplomachus: Victorum – první kolo: cesta, událost, příprava soupeře, nasazení soupeře a tvé nasazení",
+  "komiks": [
+    {
+      "nadpis": "Travel Phase",
+      "videt": "Hrdina nad mapou světa posouvá žeton malého stanu po cestě na sousední místo.",
+      "veta": "V Travel Phase posuneš encampment na sousední místo."
+    },
+    {
+      "nadpis": "Event Phase",
+      "videt": "Hrdina otáčí jednu kartu z balíčku a zamyšleně si ji čte.",
+      "veta": "Přečteš kartu místa a boj přijmeš, nebo zvolíš spectate."
+    },
+    {
+      "nadpis": "Příprava",
+      "videt": "Na straně soupeře u arény se do řady skládají tři soupeřovy kovové žetony podle karty, která leží vedle.",
+      "veta": "Podle karty události seskládáš soupeřovu sestavu neboli lineup."
+    },
+    {
+      "nadpis": "Soupeř první",
+      "videt": "Na kraji arény na straně soupeře se objevuje jeden tmavý žeton jednotky s hvězdičkami omráčení, nikdo neútočí.",
+      "veta": "Soupeř jde první a v prvním tahu jednotku jen nasadí."
+    },
+    {
+      "nadpis": "Tvoje nasazení",
+      "videt": "Hrdina pokládá jeden svůj tyrkysový žeton jednotky na protější kraj arény a pod něj červené žetony zdraví.",
+      "veta": "Ty nasadíš jednotku z tábora a smíš zahrát jednu tactic."
+    },
+    {
+      "nadpis": "Omráčení",
+      "videt": "Dva žetony stojí na opačných koncích arény daleko od sebe, nad oběma krouží hvězdičky, mezi nimi prázdný písek.",
+      "veta": "Nasazené jednotky jsou omráčené, útoky obvykle začnou později."
+    }
+  ]
+}

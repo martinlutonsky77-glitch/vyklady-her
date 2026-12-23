@@ -1,0 +1,45 @@
+{
+  "hra": "The Bad Karmas and the Curse of the Zodiac",
+  "styl": "barevná akční animovaná fantasy, obří nebeští polobozi se souhvězdími, noční fialová a tyrkysová se zářivě oranžovou, hrací plán rozdělený na zóny",
+  "rekvizity": "telefon s aplikací, figurky hrdinů, beraní Boss, řada portrétů, symbol útoku",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma The Bad Karmas – kolo: plánování, Intention, tahy hrdinů s reakcí Bosse a nové kolo nebo konec bitvy",
+  "schema": {
+    "nadpis": "Jedno kolo bitvy",
+    "usporadani": "šest očíslovaných rámečků ve dvou řadách po třech, čtou se po řadách zleva doprava",
+    "ramecky": [
+      {
+        "nadpis": "1 Planning",
+        "text": "Zvolíte pořadí na Timeline a každý hrdina svou Stance.",
+        "videt": "řada čtyř portrétů bez textu"
+      },
+      {
+        "nadpis": "2 Intention",
+        "text": "Aplikace ukáže, co Boss v tomto kole chystá.",
+        "videt": "telefon se symbolem útoku"
+      },
+      {
+        "nadpis": "3 Hero turn",
+        "text": "Pohyb nejvýš o 2 zóny a jedna povinná akce.",
+        "videt": "figurka hrdiny na zónách"
+      },
+      {
+        "nadpis": "4 Boss turn",
+        "text": "Po tahu hrdiny se Boss zachová podle své Intention.",
+        "videt": "beraní Boss útočí"
+      },
+      {
+        "nadpis": "5 Další hrdinové",
+        "text": "Hero turn a Boss turn se opakují pro každého dalšího v pořadí.",
+        "videt": "tři další hrdinové čekající v řadě"
+      },
+      {
+        "nadpis": "6 Konec kola",
+        "text": "Nové kolo s novou Intention, pokud Boss nepadl a scénář neselhal.",
+        "videt": "prázdná životní lišta Bosse"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 → 6 a od 6 zpět k 1; jiné šipky nejsou.",
+    "poznamka": "Vyhrajete, když životní lišta Bosse klesne na nulu."
+  }
+}

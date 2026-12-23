@@ -1,0 +1,39 @@
+{
+  "hra": "Vikomti Západního království",
+  "styl": "raný středověk, iluminovaný rukopis, pergamenové pozadí, teplé okrové, cihlové a tmavě modré barvy, plochá ilustrace s tmavým obrysem",
+  "rekvizity": "vikomt v zeleném plášti a s krátkým hnědým vousem (vždy stejný); karty měšťanů s portrétem bez textu a malou mincí v rohu; kruhový herní plán s vnější a vnitřní cestou kolem hradu; stříbrné mince; hliněné kalamáře; šedé kameny a zlaté cihličky",
+  "povolene": "číslo 2 na minci v rohu vyložené karty",
+  "alt": "Komiks Vikomti Západního království – jeden tah: karta, pohyb, volba akce, obchod, najímání a dobrání",
+  "komiks": [
+    {
+      "nadpis": "Karta",
+      "videt": "Vikomt pokládá jednu kartu měšťana na levé volné místo své dlouhé desky.",
+      "veta": "Jednu kartu měšťana z ruky vlož na desku vlevo."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Vikomt jede na koni po šipkách kruhovou cestou; na vyložené kartě je mince s číslem 2.",
+      "veta": "Mince na kartě říká, o kolik míst pohneš vikomtem."
+    },
+    {
+      "nadpis": "Cesta",
+      "videt": "Vikomt stojí na vnější cestě kruhového plánu a ukazuje na tržiště a na staveniště.",
+      "veta": "Na vnější cestě obchoduješ nebo stavíš, na vnitřní jsou jiné akce."
+    },
+    {
+      "nadpis": "Obchod",
+      "videt": "Vikomt na tržišti přijímá od kupce jeden kalamář; nad jeho kartami září dva stejné symboly váhy.",
+      "veta": "Na správném místě dostaneš za 2 obchodní symboly 1 surovinu."
+    },
+    {
+      "nadpis": "Najímání",
+      "videt": "Vikomt platí mince a bere jednu kartu měšťana z hromádky vedle místa, kde stojí.",
+      "veta": "Za mince smíš najmout 1 měšťana z hromádky u svého vikomta."
+    },
+    {
+      "nadpis": "Dobrání",
+      "videt": "Vikomt drží vějíř přesně tří karet.",
+      "veta": "Nakonec dobereš karty do limitu, na začátku jsou to 3."
+    }
+  ]
+}

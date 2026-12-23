@@ -1,0 +1,38 @@
+{
+  "hra": "Merchants of Magick",
+  "styl": "útulná fantasy tržnice s kouzelnickými krámky, ručně kreslený ráz, teplé dřevo, fialová a tyrkysová magická záře",
+  "rekvizity": "kupkyně s hnědým copem v zelené zástěře (vždy stejná); čtyři kostky různých tvarů (šestistěn, osmistěn, desetistěn, dvanáctistěn); hráčský list se sloupci prázdných koleček a tužka; mince; lahvička s fialovým lektvarem; karty zakázek s obrázkem předmětu; přívěsek se zářícím kamenem",
+  "alt": "Komiks Merchants of Magick – první kolo: hod, výběr čísel, pravidla výroby a výzkumu, hotový řádek, zakázka a konec kola",
+  "komiks": [
+    {
+      "nadpis": "Resource Phase",
+      "videt": "Kupkyně hází čtyři kostky různých tvarů a ostatní si zapisují čísla na list.",
+      "veta": "Hodí se 4 kostky a všichni si zapíší stejná čísla."
+    },
+    {
+      "nadpis": "Dvě čísla",
+      "videt": "Kupkyně škrtá dvě čísla a tužkou vybarvuje dvě kolečka na listu.",
+      "veta": "Vybereš 2 čísla a každým vybarvíš jedno kolečko."
+    },
+    {
+      "nadpis": "Výroba a výzkum",
+      "videt": "Vlevo na listu kladivo a šipka nahoru, vpravo magická koule a šipka dolů.",
+      "veta": "V Crafting stačí číslo stejné či vyšší, v Research stejné či nižší."
+    },
+    {
+      "nadpis": "Hotový řádek",
+      "videt": "Celý jeden řádek koleček je vybarvený, kupkyně si bere lahvičku s fialovým lektvarem.",
+      "veta": "Za hotový řádek získáš Coins a 1 Potion."
+    },
+    {
+      "nadpis": "Zakázka",
+      "videt": "Zákazník elf si odnáší přívěsek, kupkyně si bere kartu zakázky.",
+      "veta": "Máš přívěsek i obě kouzla? Order Everlasting Pendant je tvůj."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Kupkyně zkontroluje kartu úspěchu a posouvá řadu karet zakázek o jedno místo.",
+      "veta": "Pak zkontroluješ Mastery a Orders se posunou dál."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "hra": "Res Arcana",
+  "styl": "alchymistická fantasy, mágova pracovna se svíčkami a starými svitky, noční modrá, zlatá a fialová, detailní malovaná ilustrace",
+  "rekvizity": "mágyně, žetony esencí, karta artefaktu, magický předmět, váhy s body",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Res Arcana – sběr, akce, kontrola vítězství a konec hry",
+  "schema": {
+    "nadpis": "Kolo ve třech fázích",
+    "usporadani": "nahoře tři očíslované rámečky fází v řadě, pod rámečkem 2 rámeček Akce po jedné a rámeček Pas, dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Sběr",
+        "text": "Použiješ sběrné efekty svých karet a vezmeš z karet esence.",
+        "videt": "žetony esencí"
+      },
+      {
+        "nadpis": "2 Akce",
+        "text": "Po směru hodin vždy jedna akce, dokud všichni nepasují.",
+        "videt": "karty kolem stolu"
+      },
+      {
+        "nadpis": "3 Kontrola",
+        "text": "Má někdo aspoň 10 bodů? Jinak narovnejte karty a začne nové kolo.",
+        "videt": "váhy"
+      },
+      {
+        "nadpis": "Akce po jedné",
+        "text": "Artefakt, monument nebo místo moci, odhození karty, schopnost, nebo pas.",
+        "videt": "pět ikonek bez popisků"
+      },
+      {
+        "nadpis": "Pas",
+        "text": "Vyměníš magický předmět a lízneš kartu. První pas dá 1 bod.",
+        "videt": "zvednutá dlaň"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Na konci kola má někdo 10 a víc bodů: vyhrává ten s nejvíc body.",
+        "videt": "mág na vrcholu věže"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; od 2 dolů k Akcím po jedné; od 3 dolů ke Konci hry. K rámečku Pas žádná šipka nevede."
+  }
+}

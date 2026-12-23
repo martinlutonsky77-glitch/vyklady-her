@@ -1,0 +1,38 @@
+{
+  "hra": "Sword & Sorcery",
+  "styl": "epické temné fantasy, kamenná kobka s pochodněmi, zářící duše, sytá rudá, modrá a zlatá, dramatická malovaná ilustrace",
+  "rekvizity": "bojovnice s rudým pláštěm, v ocelové zbroji s mečem a štítem (vždy stejná); zářící drahokam duše; červené a modré desetistěnné kostky bez čísel; zelený skřet; karta střetnutí s obrázkem a bez textu; kamenná svatyně",
+  "alt": "Komiks Sword & Sorcery – jedno kolo: drahokam duše, pohyb, útok, obrana nepřítele, tah nepřátel a smrt",
+  "komiks": [
+    {
+      "nadpis": "Soul Gem",
+      "videt": "Bojovnice drží zářící drahokam, před ní leží list hrdiny.",
+      "veta": "Tvůj Soulrank určí, kolik máš v tahu akcí."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Bojovnice vbíhá z chodby do místnosti, kde stojí jeden zelený skřet.",
+      "veta": "V tahu máš jeden pohyb a k němu své akce."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Bojovnice seká mečem po skřetovi, letí dvě červené a jedna modrá kostka.",
+      "veta": "Hodíš kostky podle zbraně a sečteš zásahy."
+    },
+    {
+      "nadpis": "Obrana",
+      "videt": "Skřet zvedá štít a část úderu odráží, vedle leží jedna modrá kostka.",
+      "veta": "Zbroj a štíty ruší zásahy, zbytek je zranění."
+    },
+    {
+      "nadpis": "Nepřátelé",
+      "videt": "Bojovnice otáčí kartu střetnutí, skřet se napřahuje k protiútoku.",
+      "veta": "Encounter card určí, kteří nepřátelé budou jednat."
+    },
+    {
+      "nadpis": "Smrt",
+      "videt": "Bojovnice se mění v průsvitného modrého ducha nad odloženým mečem, v dálce svítí svatyně.",
+      "veta": "Smrt stojí 1 Soulrank a staneš se Ghost Soul."
+    }
+  ]
+}

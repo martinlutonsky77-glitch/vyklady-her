@@ -1,0 +1,40 @@
+{
+  "hra": "Stars of Akarios",
+  "styl": "space opera, stíhací lodě mezi asteroidy a barevnými mlhovinami, tmavě modré pozadí, zářivé tyrkysové a oranžové akcenty",
+  "rekvizity": "pilotka s krátkými fialovými vlasy v oranžové kombinéze (vždy stejná); její stíhací loď bílá s modrým pruhem; nepřátelská loď tmavě červená; černé akční kostky se symboly; hráčská deska s políčky na kostky; modrý štít jako zářící bublina; mapa z šestiúhelníků",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Stars of Akarios – tři fáze kola vesmírného souboje a dvě zakončení scénáře",
+  "schema": {
+    "nadpis": "Kolo vesmírného souboje",
+    "usporadani": "nahoře tři očíslované rámečky fází ve smyčce, dole vlevo rámeček Success a dole vpravo rámeček Failure",
+    "ramecky": [
+      {
+        "nadpis": "1 Piloti",
+        "text": "Doplň 1 shield, hoď 4 kostkami a pokládej je na akce, které hned provedeš.",
+        "videt": "pilotka s kostkami"
+      },
+      {
+        "nadpis": "2 Nepřátelé",
+        "text": "Otoč combat card každého druhu a lodě ji splní zleva doprava.",
+        "videt": "červené lodě"
+      },
+      {
+        "nadpis": "3 Konec kola",
+        "text": "Vyhodnoť efekty, vezmi kostky zpět a posuň počítadlo kol.",
+        "videt": "kostky a žeton kola"
+      },
+      {
+        "nadpis": "Success",
+        "text": "Splníte cíl scénáře a ten okamžitě končí vítězstvím.",
+        "videt": "lodě letí ke hvězdám"
+      },
+      {
+        "nadpis": "Failure",
+        "text": "Všechny vaše lodě mají 0 hull, nebo to určí text scénáře.",
+        "videt": "poškozená loď"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; k rámečkům Success a Failure žádná šipka nevede.",
+    "poznamka": "Po neúspěchu kampaň pokračuje dál."
+  }
+}

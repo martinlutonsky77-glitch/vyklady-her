@@ -1,0 +1,38 @@
+{
+  "hra": "The Adventures of Conan",
+  "styl": "drsná fantasy z pradávného věku, malovaný dobrodružný komiks, pouštní okr, bronz, tmavě rudá a noční modř, chrámy a skalnaté hory",
+  "rekvizity": "barbar s dlouhými černými vlasy, opálenou kůží a koženou zbrojí (vždy stejný); temný čaroděj v kápi jako jeho protivník; herní plán s krajinami a městy; šestistěnné kostky se symboly místo teček; zlaté mince; ilustrované karty bez textu",
+  "alt": "Komiks The Adventures of Conan – jedno kolo: Event, Plot, akce kostkou, Encounter, Adventure a konec kola",
+  "komiks": [
+    {
+      "nadpis": "Event",
+      "videt": "Barbar otáčí jednu kartu události, na herní plán dopadá několik žetonů.",
+      "veta": "Kolo začne kartou Event, která určí i pořadí tahů."
+    },
+    {
+      "nadpis": "Plot",
+      "videt": "Barbar hází kostkami a jednu s vhodným symbolem odkládá stranou.",
+      "veta": "Na Plot hodíš až třikrát, tři symboly postavy pokus ukončí."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Barbar bere jednu kostku a jeho figurka se na plánu posouvá k ruinám.",
+      "veta": "V hlavní fázi utratíš po jedné kostce za akci podle symbolu."
+    },
+    {
+      "nadpis": "Encounter",
+      "videt": "Temný čaroděj pokládá kostku na stopu vedle karty střetnutí, barbarovi ubývá jedna kostka.",
+      "veta": "Každá kostka Foe na stopě Encounter ubere Conanovi jednu kostku."
+    },
+    {
+      "nadpis": "Adventure",
+      "videt": "Barbar v chrámu ukazuje na jednu kartu dobrodružství a hází kostkami.",
+      "veta": "Conan vybere Adventure v místě, kde stojí, a hráči hází."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Barbar sbírá kostky zpět a bere si odměnu ve zlatě, nad krajinou zapadá slunce.",
+      "veta": "Vrátíte koupené kostky, uplatníte odměny a začne nové kolo."
+    }
+  ]
+}

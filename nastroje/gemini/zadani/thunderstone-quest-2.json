@@ -1,0 +1,50 @@
+{
+  "hra": "Thunderstone Quest",
+  "styl": "klasická hrdinská fantasy, teplá vesnice s lucernami proti chladně modré kobce, bohatě malované karty, kámen a dřevo",
+  "rekvizity": "karty, mince, lucerna, meč, lektvar, starobylé klíče, kamenný strážce",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Thunderstone Quest – tah jako volba mezi Village a Dungeonem, konec tahu a konec hry",
+  "schema": {
+    "nadpis": "Tah: Village, nebo Dungeon",
+    "usporadani": "nahoře rámeček Výběr, pod ním dva sloupce po dvou rámečcích (vlevo Village, vpravo Dungeon), pod nimi rámeček Konec tahu a dole rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "Výběr",
+        "text": "Odhal ruku a zvol jednu cestu: Village, nebo Dungeon.",
+        "videt": "vějíř karet a rozcestí"
+      },
+      {
+        "nadpis": "Village: nákup",
+        "text": "Použij schopnosti, sečti zlato a kup 1 kartu.",
+        "videt": "mince a tržní stánek"
+      },
+      {
+        "nadpis": "Village: péče",
+        "text": "Vyléč 1 Wound a za XP vylepši 1 hrdinu.",
+        "videt": "chrám a léčivý obvaz"
+      },
+      {
+        "nadpis": "Dungeon: cesta",
+        "text": "Použij schopnosti, dej zbraně hrdinům, sečti Light a vstup.",
+        "videt": "lucerna na schodech"
+      },
+      {
+        "nadpis": "Dungeon: souboj",
+        "text": "Útok proti životům monstra, remíza vyhrává. Pak odměny.",
+        "videt": "meč a netvor"
+      },
+      {
+        "nadpis": "Konec tahu",
+        "text": "Odhoď ruku a lízni tolik karet, kolik máš životů. Zlato propadá.",
+        "videt": "balíček a odhozené karty"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 4 Guardian Keys přijde Guardian a poslední tah. Vyhrají body.",
+        "videt": "čtyři klíče a kamenný strážce"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou od Výběru k Village: nákup a k Dungeon: cesta; dále Village: nákup → Village: péče → Konec tahu a Dungeon: cesta → Dungeon: souboj → Konec tahu; od Konce tahu jedna šipka ke Konci hry; mezi oběma sloupci žádná šipka není.",
+    "poznamka": "Body dávají karty v balíčku, Side Quests a každé XP."
+  }
+}

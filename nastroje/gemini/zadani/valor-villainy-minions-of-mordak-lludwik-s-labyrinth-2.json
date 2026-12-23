@@ -1,0 +1,50 @@
+{
+  "hra": "Valor & Villainy: Minions of Mordak",
+  "styl": "rozverná kreslená fantasy, sytá zelená, modrá a fialová, hrad, hory a šestiúhelníkové dlaždice krajiny, přehnaně velké zbraně",
+  "rekvizity": "válečník se sekerou, temný čaroděj v kápi, skřet, truhla s pokladem, přesýpací hodiny, meč",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Valor & Villainy – kolo hrdinů a padoucha, Level Up Step, Final Battle a kdo vyhraje",
+  "schema": {
+    "nadpis": "Kolo hry a závěrečný boj",
+    "usporadani": "nahoře čtyři očíslované rámečky v kruhu, pod nimi rámeček Final Battle a dole dva rámečky Výhra hrdinů a Výhra padoucha",
+    "ramecky": [
+      {
+        "nadpis": "1 Hero Round",
+        "text": "Každý hrdina zahraje Turn, začíná držitel Initiative.",
+        "videt": "válečník se sekerou"
+      },
+      {
+        "nadpis": "2 Level Up Step",
+        "text": "Rozdělíte Treasures a utratíte XP za lepší kostky.",
+        "videt": "truhla s pokladem"
+      },
+      {
+        "nadpis": "3 Villain Round",
+        "text": "Padouch zahraje Turn a každý Minion na mapě jednou.",
+        "videt": "čaroděj a skřet"
+      },
+      {
+        "nadpis": "4 Level Up Step",
+        "text": "Padouch se zlepší a posune časovač o den.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "Final Battle",
+        "text": "Po doběhnutí časovače padouch vstoupí na mapu a bojuje se o vítězství.",
+        "videt": "čaroděj před hradem"
+      },
+      {
+        "nadpis": "Výhra hrdinů",
+        "text": "Srazte padouchovi Health na 0.",
+        "videt": "zvednutá sekera"
+      },
+      {
+        "nadpis": "Výhra padoucha",
+        "text": "Získá 3 Souls za tři poražené hrdiny.",
+        "videt": "tři svítící duše"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 zpět k 1; od 4 jedna šipka k Final Battle; od Final Battle k Výhře hrdinů a k Výhře padoucha.",
+    "poznamka": "Časovač má šest dní v Minions of Mordak a čtyři v Lludwik's Labyrinth."
+  }
+}

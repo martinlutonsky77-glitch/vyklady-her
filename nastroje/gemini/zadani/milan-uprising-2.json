@@ -1,0 +1,60 @@
+{
+  "hra": "Vampire: The Masquerade – Milan Uprising",
+  "styl": "noční gotické Milán, černá, sytá rudá a studená modř, neonové odlesky na mokré dlažbě, elegantní temný komiks",
+  "rekvizity": "upírka, telefon s aplikací, měsíc, hodiny, úkryt s postelí, lovec v dlouhém plášti, noční město",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Milan Uprising – noc: tři Hours, City Phase, Sunrise, Day a Sunset",
+  "schema": {
+    "nadpis": "Jedna noc v Miláně",
+    "usporadani": "devět očíslovaných rámečků ve třech řadách po třech, čtou se po řadách zleva doprava",
+    "ramecky": [
+      {
+        "nadpis": "1 Začátek noci",
+        "text": "Dostanete Nightly Compulsions a startujete v Haven.",
+        "videt": "měsíc nad městem"
+      },
+      {
+        "nadpis": "2 Hour 1",
+        "text": "Každá postava zahraje jeden tah se 3 AP.",
+        "videt": "upírka na střeše"
+      },
+      {
+        "nadpis": "3 City Phase",
+        "text": "Camarilla, NPC a Factions jednají.",
+        "videt": "telefon a postavy ve stínu"
+      },
+      {
+        "nadpis": "4 Hour 2",
+        "text": "Každá postava zahraje další tah.",
+        "videt": "upírka v uličce"
+      },
+      {
+        "nadpis": "5 City Phase",
+        "text": "Znovu jednají Camarilla, NPC a Factions.",
+        "videt": "postavy ve stínu"
+      },
+      {
+        "nadpis": "6 Hour 3",
+        "text": "Poslední tah noci.",
+        "videt": "věžní hodiny"
+      },
+      {
+        "nadpis": "7 Sunrise",
+        "text": "Vrátíte se do Haven a utratíte XP.",
+        "videt": "svítání nad úkrytem"
+      },
+      {
+        "nadpis": "8 Day",
+        "text": "Zasáhne Hand of St. Ambrose a Masquerade klesne o 1.",
+        "videt": "lovec v plášti"
+      },
+      {
+        "nadpis": "9 Sunset",
+        "text": "Rozmístíte Allies a Ghouls a začne další noc.",
+        "videt": "západ slunce"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9 a od 9 zpět k 1; jiné šipky nejsou.",
+    "poznamka": "Když Masquerade klesne na 0, hra končí a načte se začátek noci."
+  }
+}

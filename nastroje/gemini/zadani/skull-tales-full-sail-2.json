@@ -1,0 +1,40 @@
+{
+  "hra": "Skull Tales: Full Sail!",
+  "styl": "pirátské dobrodružství v Karibiku, jeskyně a džungle u tyrkysového moře, pochodně, teplé hnědé a zlaté tóny, malovaná ilustrace",
+  "rekvizity": "pirátka s červeným šátkem, tmavým copem, v bílé košili a hnědé vestě se šavlí (vždy stejná); čtvercové dlaždice jeskyně; černá pirátská vlaječka s bílou lebkou na stupnici; barevné šestistěnné kostky; kulaté žetony akčních bodů; nepřítel jako kostlivý strážce",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Skull Tales – smyčka kola o třech částech, posun pirátské vlajky a konec Adventure Phase",
+  "schema": {
+    "nadpis": "Kolo posádky",
+    "usporadani": "vlevo tři očíslované rámečky ve smyčce, vpravo nahoře rámeček Pirate Flag a vpravo dole rámeček Konec fáze",
+    "ramecky": [
+      {
+        "nadpis": "1 Character Round",
+        "text": "Každý pirát utratí svá AP na pohyb, boj, průzkum a hledání.",
+        "videt": "pirátka u truhly"
+      },
+      {
+        "nadpis": "2 Enemy Round",
+        "text": "Nepřítel vedle postavy útočí, jinak hodí na chování.",
+        "videt": "kostlivec se šavlí"
+      },
+      {
+        "nadpis": "3 Event Round",
+        "text": "Úklid žetonů, stavy a případně karta Event.",
+        "videt": "karta a žetony"
+      },
+      {
+        "nadpis": "Pirate Flag +1",
+        "text": "Explore, neúspěšný Search, Unconscious pirát nebo Take a Breath.",
+        "videt": "vlaječka na stupnici"
+      },
+      {
+        "nadpis": "Konec fáze",
+        "text": "Cíle splněny, vlajka na konci, nebo jsou všichni Unconscious.",
+        "videt": "loď odplouvá"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; k rámečkům Pirate Flag a Konec fáze žádná šipka nevede.",
+    "poznamka": "Splňte cíle dřív, než vlajka dojde na poslední pole."
+  }
+}

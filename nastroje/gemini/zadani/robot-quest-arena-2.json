@@ -1,0 +1,49 @@
+{
+  "hra": "Robot Quest Arena",
+  "styl": "veselá robotí aréna, kreslený vzhled jako ze sobotního animáku, reflektory, čtvercová podlaha, sytá oranžová, tyrkysová a fialová",
+  "rekvizity": "modrý štíhlý robot, žlutý hranatý robot, karty, čtvercová aréna, červené a modré kostičky",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Robot Quest Arena – pět kroků tahu, body a konec hry",
+  "schema": {
+    "nadpis": "Průběh tahu: od ruky k bodům",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod rámečkem 3 rámeček Body, dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Začátek",
+        "text": "Stojíš na středním poli bez dlaždice? Dostaneš +1 VB.",
+        "videt": "robot uprostřed arény"
+      },
+      {
+        "nadpis": "2 Respawn",
+        "text": "Knocked Out robot se vrátí na start s plným Health.",
+        "videt": "robot v záři na okraji arény"
+      },
+      {
+        "nadpis": "3 Hlavní fáze",
+        "text": "Hraješ karty, kupuješ, pohybuješ se, strkáš a útočíš v libovolném pořadí.",
+        "videt": "karty a robot v akci"
+      },
+      {
+        "nadpis": "4 Konec tahu",
+        "text": "Vyhodnotíš efekty na konci tahu.",
+        "videt": "kulatý ukazatel"
+      },
+      {
+        "nadpis": "5 Úklid",
+        "text": "Zahrané karty i ruku odhodíš a dobereš 5. Energy propadá.",
+        "videt": "hromádka karet"
+      },
+      {
+        "nadpis": "Body",
+        "text": "Ubitá červená kostka 1 VB, modrá 2 VB, drahokam 5 VB.",
+        "videt": "červená a modrá kostička a drahokam"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Robot se má vrátit a v rezervě není modrá kostka. Vyhrává nejvíc VB.",
+        "videt": "robot se zvednutými pažemi"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 a od 3 dolů k Body. Od 5 nevede šipka zpět a ke Konci hry žádná šipka nevede."
+  }
+}

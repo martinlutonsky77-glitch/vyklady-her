@@ -1,0 +1,54 @@
+{
+  "hra": "Mice and Mystics",
+  "styl": "pohádkový hrad z pohledu myší, kamenné chodby, svíčky a obří předměty, teplé hnědé a medové světlo, měkká knižní ilustrace",
+  "rekvizity": "řada karet iniciativy bez textu, myší princ, hnědá krysa, sýrové kolo, přesýpací hodiny, malá klec",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Mice and Mystics – Initiative, tahy myší a nepřátel, Cheese Wheel, Surge, Captured a čas",
+  "schema": {
+    "nadpis": "Průběh kola",
+    "usporadani": "vlevo pod sebou rámeček Initiative a pod ním vedle sebe Tah myši a Tah nepřátel, vpravo Cheese Wheel, pod ním Surge, vedle Captured, dole Hourglass a Výhra",
+    "ramecky": [
+      {
+        "nadpis": "Initiative",
+        "text": "Karty myší a nepřátel na stopě určují, kdo právě hraje.",
+        "videt": "řada karet"
+      },
+      {
+        "nadpis": "Tah myši",
+        "text": "1 akce a pohyb v libovolném pořadí.",
+        "videt": "myší princ"
+      },
+      {
+        "nadpis": "Tah nepřátel",
+        "text": "Všichni nepřátelé daného druhu se pohnou a útočí.",
+        "videt": "krysa"
+      },
+      {
+        "nadpis": "Cheese Wheel",
+        "text": "Plní ho sýr nepřátel. Přibude 1, když po tahu poslední myši není nepřítel.",
+        "videt": "sýrové kolo"
+      },
+      {
+        "nadpis": "Surge",
+        "text": "Na 6 sýrech přijde příval nepřátel a kolo se vyprázdní.",
+        "videt": "dav krys"
+      },
+      {
+        "nadpis": "Captured",
+        "text": "Myš, jejíž zranění dosáhne životů, je zajata.",
+        "videt": "myš v kleci"
+      },
+      {
+        "nadpis": "Hourglass",
+        "text": "Surge i Captured ho posunou o 1 stránku. Dojde-li na konec, prohráváte.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Splníte cíl kapitoly dřív, než vyprší čas.",
+        "videt": "myši s praporem"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou od Initiative k Tahu myši a k Tahu nepřátel, od Tahu nepřátel k Cheese Wheel, od Cheese Wheel k Surge, od Surge k Hourglass a od Captured k Hourglass. K rámečku Výhra žádná šipka nevede."
+  }
+}

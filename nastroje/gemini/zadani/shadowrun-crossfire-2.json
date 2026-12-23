@@ -1,0 +1,65 @@
+{
+  "hra": "Shadowrun: Crossfire",
+  "styl": "kyberpunkové noční velkoměsto s magií, neonová fialová a tyrkysová, déšť na asfaltu, komiksová ilustrace s tlustým obrysem",
+  "rekvizity": "pouliční samuraj s krátkým čírem v černé bundě s kybernetickou rukou (vždy stejný); mágyně v modrém plášti; překážka jako karta s ozbrojeným strážným v šedé uniformě a řadou barevných čtvercových políček pod ním; hrací karty bez textu; zlaté žetony měny; nabídka šesti karet černého trhu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Shadowrun Crossfire – karta Crossfire, pět kroků tahu, Staggered, konec Scene, výhra a prohra",
+  "schema": {
+    "nadpis": "Tah Runnera krok za krokem",
+    "usporadani": "nahoře rámeček Crossfire, pod ním pět očíslovaných rámečků v řadě, ve třetí řadě rámečky Staggered a Konec Scene, dole rámečky Výhra a Prohra",
+    "ramecky": [
+      {
+        "nadpis": "Crossfire",
+        "text": "Na začátku kola se otočí karta Crossfire a platí celé kolo.",
+        "videt": "karta s nitkovým křížem"
+      },
+      {
+        "nadpis": "1 Karty",
+        "text": "Zahraj karty k libovolné Obstacle, i cizí.",
+        "videt": "ruka s kartami"
+      },
+      {
+        "nadpis": "2 Zranění",
+        "text": "Políčka se mažou zleva; za poraženou Obstacle jsou nuyeny.",
+        "videt": "řada barevných políček"
+      },
+      {
+        "nadpis": "3 Zásah",
+        "text": "Stojící Obstacles proti tobě útočí.",
+        "videt": "záblesk"
+      },
+      {
+        "nadpis": "4 Dobrat",
+        "text": "Máš-li 3 nebo méně karet, dober 2.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "5 Black Market",
+        "text": "Za nuyeny kupuj karty do ruky.",
+        "videt": "stánek se žetony"
+      },
+      {
+        "nadpis": "Staggered",
+        "text": "Zdraví pod 1: zamícháš karty a nenakupuješ. Další zásah znamená Critical.",
+        "videt": "klečící runner"
+      },
+      {
+        "nadpis": "Konec Scene",
+        "text": "Bez Obstacles přijde Breather: oddech, 1 zdraví a 1 karta.",
+        "videt": "runneři odpočívají"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Dokončíte 3. Scene mise Crossfire.",
+        "videt": "runneři za úsvitu"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Všichni Runneři jsou Critical.",
+        "videt": "ztemnělá ulice"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou Crossfire → 1 → 2 → 3 → 4 → 5; k rámečkům Staggered, Konec Scene, Výhra a Prohra žádná šipka nevede.",
+    "poznamka": "Rozpracované zranění na konci tahu zmizí."
+  }
+}

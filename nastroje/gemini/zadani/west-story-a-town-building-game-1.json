@@ -1,0 +1,38 @@
+{
+  "hra": "West Story: A Town-Building Game",
+  "styl": "Divoký západ, veselá ilustrace, pískově žlutá, rezavá a tyrkysová, dřevěná městečka a kaktusy, teplé zapadající slunce",
+  "rekvizity": "stavitelka města v hnědém klobouku a červeném šátku (vždy stejná); žlutá a zelená hrací kostka; hráčská deska se dvěma řadami karet budov bez textu; černé kulaté markery; zlaté mince, malé klobouky a figurky krav; řada karet na trhu",
+  "alt": "Komiks West Story – první kolo: hod kostkami, označení akcí, obsazená akce, combo, provedení a nákup",
+  "komiks": [
+    {
+      "nadpis": "Roll",
+      "videt": "Stavitelka hází dvěma kostkami, jednou žlutou a jednou zelenou.",
+      "veta": "První hráč hodí dvěma kostkami, žlutou a zelenou."
+    },
+    {
+      "nadpis": "Označení",
+      "videt": "Stavitelka klade jeden černý marker na kartu v horní řadě se žlutým rámem a druhý do dolní řady se zeleným.",
+      "veta": "Žlutá kostka vybírá akci v horní řadě, zelená v dolní."
+    },
+    {
+      "nadpis": "Obsazeno",
+      "videt": "Na jedné kartě už leží marker, stavitelka klade další na první volnou kartu vpravo.",
+      "veta": "Je-li akce už označená, označ první volnou vpravo."
+    },
+    {
+      "nadpis": "Combo",
+      "videt": "Dvě označené karty mají stejný symbol podkovy, stavitelka označuje třetí kartu s podkovou.",
+      "veta": "Stejný symbol dá combo: označíš jednu další akci s ním."
+    },
+    {
+      "nadpis": "Provedení",
+      "videt": "Ze tří označených karet vyskakují mince, klobouk a kráva.",
+      "veta": "Provedeš označené akce a vezmeš coins, hats, cows nebo VP."
+    },
+    {
+      "nadpis": "Nákup",
+      "videt": "Stavitelka platí mincemi za jednu kartu z trhu a pokládá ji na kartu bez markeru; vedle stojí malá kráva.",
+      "veta": "Koupíš kartu z market; za vynechaný druhý nákup dostaneš cow."
+    }
+  ]
+}

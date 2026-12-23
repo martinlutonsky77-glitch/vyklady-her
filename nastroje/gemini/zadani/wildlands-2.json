@@ -1,0 +1,60 @@
+{
+  "hra": "Wildlands",
+  "styl": "temná fantasy, rozpadlá kamenná kobka, chladná šedá a modrá se sytými barevnými vlajkami na kartách, ostrá komiksová kresba, boj bez krve",
+  "rekvizity": "figurka v kápi, karta s barevnou vlajkou, krystalový střep, štít, blesk",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Wildlands – odhalení, hraní karet, dobrání, možnosti karty, přerušení a konec hry",
+  "schema": {
+    "nadpis": "Tah ve Wildlands",
+    "usporadani": "nahoře tři velké očíslované rámečky v řadě, pod prostředním čtyři menší rámečky možností karty, dole vlevo rámeček Interrupt a dole vpravo rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Odhalení",
+        "text": "Odhal aspoň 1 skrytou postavu, pokud nějaká zbývá.",
+        "videt": "figurka vystupující ze stínu"
+      },
+      {
+        "nadpis": "2 Karty",
+        "text": "Hraj karty po jedné, každá dá jen 1 možnost.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "3 Konec",
+        "text": "Dober 3 karty, nejvýš 7 v ruce. Hraje soused vlevo.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "Pohyb",
+        "text": "Postava ze symbolu jde o 1 pole.",
+        "videt": "bota"
+      },
+      {
+        "nadpis": "Vlajka",
+        "text": "Útok, obrana, nebo manévr podle barvy.",
+        "videt": "čtyři barevné vlaječky"
+      },
+      {
+        "nadpis": "Crystal shard",
+        "text": "Postava na svém střepu a 3 karty s jejím symbolem.",
+        "videt": "modrý krystal"
+      },
+      {
+        "nadpis": "Divoká karta",
+        "text": "Libovolný symbol, dobrání 2, nebo Interrupt.",
+        "videt": "karta s hvězdou"
+      },
+      {
+        "nadpis": "Interrupt",
+        "text": "Po cizí akci zahraj divokou kartu a jednej. Nedobíráš.",
+        "videt": "blesk"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Kdo má jako první 5 bodů, vyhrává.",
+        "videt": "pět krystalů v řadě"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3; od rámečku 2 dolů ke čtyřem možnostem karty. K rámečkům Interrupt a Konec hry žádné šipky nevedou.",
+    "poznamka": "Interrupt nejde po odhalení ani po jiném Interruptu."
+  }
+}

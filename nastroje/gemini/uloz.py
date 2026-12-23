@@ -5,13 +5,13 @@ from PIL import Image
 
 repo = pathlib.Path(__file__).resolve().parents[2]
 stazene = pathlib.Path.home() / 'Downloads'
+vyklady = '\n'.join(p.read_text(encoding='utf-8') for p in (repo / 'vyklady').glob('*.md'))
 for jm in sys.argv[1:]:
     src = max(stazene.glob(f'{jm}*.png'), key=lambda p: p.stat().st_mtime)
     im = Image.open(src).convert('RGB'); w, h = im.size
     im.save(repo / 'diagramy' / f'{jm}.webp', 'WEBP', quality=80, method=6)
     alt = json.loads((repo / 'nastroje/gemini/zadani' / f'{jm}.json').read_text(encoding='utf-8'))['alt']
-    md = (repo / 'vyklady' / f'{jm.rsplit("-", 1)[0]}.md').read_text(encoding='utf-8')
-    cap = re.search(r'\[\[obrázek ' + re.escape(jm) + r': (.*?)\]\]', md).group(1)
+    cap = re.search(r'\[\[obrázek ' + re.escape(jm) + r': (.*?)\]\]', vyklady).group(1)
     (repo / 'diagramy' / f'{jm}.html').write_text(
         f'<figure class="schema"><div class="schema-plocha"><img src="diagramy/{jm}.webp" width="{w}" height="{h}" loading="lazy" '
         f'style="display:block;width:100%;height:auto" alt="{html.escape(alt)}"></div>'

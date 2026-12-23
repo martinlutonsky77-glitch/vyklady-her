@@ -1,0 +1,39 @@
+{
+  "hra": "Triplock",
+  "styl": "zámečnická dílna v duchu steampunku, mosaz, tmavé dřevo, černé a zlaté žetony s ozubenými kolečky, teplé světlo lampy",
+  "rekvizity": "zámečnice s hnědým drdolem, koženou zástěrou a lupou na čele (vždy stejná); neoprenová podložka se čtyřmi místy v řadě, tři a jedno oddělené; čtyři sloupky po třech žetonech, nahoře i dole černý žeton se zlatým ozubeným kolečkem a uprostřed žlutý žeton; dvě akční kostky se symboly; karta úkolu se symboly bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Komiks Triplock – první tah: tajná volba Sequence, hod kostkami, Peek, Swap, pokus o Diagram a odměna",
+  "komiks": [
+    {
+      "nadpis": "Tajná volba",
+      "videt": "Zámečnice drží kartu úkolu tak, aby ji nikdo neviděl, a pokládá ji lícem dolů.",
+      "veta": "Tajně vybereš jednu ze čtyř Sequences na své kartě."
+    },
+    {
+      "nadpis": "Hod",
+      "videt": "Zámečnice hází dvěma akčními kostkami vedle podložky se čtyřmi sloupky.",
+      "veta": "Hodíš dvěma Action dice a výsledky použiješ na akce."
+    },
+    {
+      "nadpis": "Peek",
+      "videt": "Zámečnice naklání horní černý žeton jednoho sloupku a nahlíží pod něj, druhou dlaní sloupek zakrývá.",
+      "veta": "Peek: prohlédneš si 2 Mechanism a jejich horní Failsafe."
+    },
+    {
+      "nadpis": "Swap",
+      "videt": "Zámečnice prohazuje dva celé sloupky mezi třemi viditelnými místy.",
+      "veta": "Swap prohodí dva sloupky ve Visible Lock Area."
+    },
+    {
+      "nadpis": "Pokus",
+      "videt": "Zámečnice zvedá ruku a otáčí svou kartu úkolu jako stránku knihy.",
+      "veta": "Jsi-li si jistý, ohlásíš pokus a otočíš kartu jako knihu."
+    },
+    {
+      "nadpis": "Odměna",
+      "videt": "Zámečnice zvedla horní černé žetony a ukazuje žluté žetony, které odpovídají symbolům na kartě.",
+      "veta": "Ukážeš Mechanism jeden po druhém a sedí-li, máš odměnu."
+    }
+  ]
+}

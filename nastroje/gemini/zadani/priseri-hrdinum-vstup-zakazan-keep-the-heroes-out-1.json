@@ -1,0 +1,38 @@
+{
+  "hra": "Příšeří: Hrdinům vstup zakázán",
+  "styl": "veselá kreslená fantasy, útulné kamenné podzemí s pochodněmi, roztomilé příšery jako kladní hrdinové, teplá fialová, oranžová a tyrkysová, tlusté obrysy",
+  "rekvizity": "krysák, malá šedá krysí příšera s růžovýma ušima a koženou vestou (vždy stejný); Hřbitov s náhrobky; Chovná stanice s klecemi a hnízdy; bílý žeton kosti; hrací karty bez textu; malý tvor s velkýma očima",
+  "alt": "Komiks Příšeří – tah: karty v ruce, výroba kosti na Hřbitově, pohyb, výměna za tvora, úklid a vpád hrdinů",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Krysák stojí na Hřbitově a drží vějíř karet; tři z nich jsou zvýrazněné: dvě se stejným symbolem a jedna s jiným.",
+      "veta": "Na Hřbitově máš příšeru a v ruce 2 aktivace a 1 pohyb."
+    },
+    {
+      "nadpis": "Zdroj",
+      "videt": "Krysák na Hřbitově vyhrabává jednu bílou kost.",
+      "veta": "První aktivací vyrobíš na Hřbitově kost."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Krysák nese jednu kost chodbou z Hřbitova do Chovné stanice.",
+      "veta": "Kartou pohybu doneseš kost do Chovné stanice."
+    },
+    {
+      "nadpis": "Kořist",
+      "videt": "V Chovné stanici krysák odevzdává kost a bere jednu novou kartu s obrázkem malého tvora.",
+      "veta": "Druhou aktivací kost vyměníš za kartu tvora z nabídky."
+    },
+    {
+      "nadpis": "Úklid",
+      "videt": "Krysák odkládá zahrané karty na hromádku a dobírá z balíčku nové; v ruce jich má přesně pět.",
+      "veta": "Zahrané karty odhodíš a dobereš si do 5."
+    },
+    {
+      "nadpis": "Vpád",
+      "videt": "Krysák obrací jednu kartu nepřátel, na schodech se objeví hrdina v brnění.",
+      "veta": "Pak otočíš kartu nepřátel a přijdou hrdinové."
+    }
+  ]
+}

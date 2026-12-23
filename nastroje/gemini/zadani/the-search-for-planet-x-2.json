@@ -1,0 +1,49 @@
+{
+  "hra": "The Search for Planet X",
+  "styl": "astronomická observatoř, noční obloha se souhvězdími, tmavě modrá a zlatá, jemná retro vědecká ilustrace",
+  "rekvizity": "astronomka, kruhová časová stopa, figurky na stopě, tablet, dalekohled, Země",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma The Search for Planet X – kdo je na časové stopě vzadu, hraje; ceny akcí a konec hry",
+  "schema": {
+    "nadpis": "Čas v jednom obrázku",
+    "usporadani": "vlevo rámeček Kdo hraje, uprostřed pod sebou čtyři rámečky akcí, vpravo rámeček Pootočení Země, dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "Kdo hraje",
+        "text": "Hraje ten, kdo je na časové stopě nejvíc vzadu.",
+        "videt": "dvě figurky na kruhové stopě, jedna pozadu"
+      },
+      {
+        "nadpis": "Research",
+        "text": "1 čas. Obecná stopa, nikdy dvakrát po sobě.",
+        "videt": "kniha"
+      },
+      {
+        "nadpis": "Survey",
+        "text": "4 časy za 1–3 sektory, 3 časy za 4–6 sektorů.",
+        "videt": "dalekohled"
+      },
+      {
+        "nadpis": "Target",
+        "text": "4 časy. Přesný obsah 1 sektoru, 2× za hru.",
+        "videt": "zaměřovací kříž"
+      },
+      {
+        "nadpis": "Lokalizace X",
+        "text": "5 časů. Sektor planety X a oba sousední objekty.",
+        "videt": "tmavá planeta"
+      },
+      {
+        "nadpis": "Pootočení Země",
+        "text": "Po akci se mění viditelná obloha a spouští se konference a teorie.",
+        "videt": "Země na kruhu sektorů"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Správná lokalizace X. Ostatní mají ještě poslední šanci.",
+        "videt": "zářící planeta"
+      }
+    ],
+    "sipky": "od rámečku Kdo hraje vedou šipky bez nápisů ke čtyřem akcím, od akcí k Pootočení Země a od něj oblouk zpět ke Kdo hraje. Ke Konci hry vede jen jedna šipka od Lokalizace X."
+  }
+}

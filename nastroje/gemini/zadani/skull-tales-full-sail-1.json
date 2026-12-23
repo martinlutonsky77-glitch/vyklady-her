@@ -1,0 +1,38 @@
+{
+  "hra": "Skull Tales: Full Sail!",
+  "styl": "pirátské dobrodružství v Karibiku, jeskyně a džungle u tyrkysového moře, pochodně, teplé hnědé a zlaté tóny, malovaná ilustrace",
+  "rekvizity": "pirátka s červeným šátkem, tmavým copem, v bílé košili a hnědé vestě se šavlí (vždy stejná); čtvercové dlaždice jeskyně; černá pirátská vlaječka s bílou lebkou na stupnici; barevné šestistěnné kostky; kulaté žetony akčních bodů; nepřítel jako kostlivý strážce",
+  "alt": "Komiks Skull Tales – první kolo: příprava, akční body, pohyb, průzkum, útok a nepřátelé",
+  "komiks": [
+    {
+      "nadpis": "Příprava",
+      "videt": "Na stole leží jedna startovní dlaždice s figurkou pirátky, vedle deska se stupnicí a vlaječkou na začátku.",
+      "veta": "Začínáš na startovní dlaždici a vlajka na prvním poli."
+    },
+    {
+      "nadpis": "Začátek tahu",
+      "videt": "Pirátka drží svou kartu postavy a před ní leží řada žetonů akčních bodů.",
+      "veta": "V tahu utrácíš své AP; po zranění máš o 1 méně."
+    },
+    {
+      "nadpis": "Move",
+      "videt": "Pirátka kráčí po polích dlaždice k východu, jeden žeton akčního bodu odkládá stranou.",
+      "veta": "Akce Move tě za 1 AP posune o jedno pole."
+    },
+    {
+      "nadpis": "Explore",
+      "videt": "Pirátka u východu přikládá novou dlaždici, vlaječka na stupnici se posouvá o jedno pole.",
+      "veta": "Explore za 1 AP odkryje dlaždici a posune Pirate Flag."
+    },
+    {
+      "nadpis": "Attack",
+      "videt": "Pirátka se šavlí útočí na sousedního kostlivce, ve vzduchu letí kostky; obránce hází také.",
+      "veta": "Útok stojí 2 AP; kostka nad obráncovým Melee je úspěch."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Kostlivec vedle pirátky se napřahuje k útoku, v pozadí se přesýpají přesýpací hodiny.",
+      "veta": "Pak hrají nepřátelé a kolo uzavře Adventure Event Round."
+    }
+  ]
+}

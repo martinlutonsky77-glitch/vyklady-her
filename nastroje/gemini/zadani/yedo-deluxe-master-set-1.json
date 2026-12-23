@@ -1,0 +1,38 @@
+{
+  "hra": "Yedo: Deluxe Master Set",
+  "styl": "historické japonské město Edo, styl dřevořezu, indigo, rumělka a zlatá na krémovém papíře, lucerny a dřevěné domy, bez násilí",
+  "rekvizity": "vůdce klanu v indigovém kimonu se šedým uzlem vlasů (vždy stejný); jeho učedníci jako postavy v tmavomodrých kápích; dražebník s vějířem; mapa města rozdělená na čtvrti; kulatý zlatý žeton hlídky; strážní v šedých uniformách; mince a karty bez textu",
+  "alt": "Komiks Yedo – první kolo: aukce, událost, rozmístění učedníků, městská hlídka, obchod a akce",
+  "komiks": [
+    {
+      "nadpis": "Bidding",
+      "videt": "Dražebník zvedá vějíř a ukazuje na vystavenou katanu v pochvě, vůdce klanu přihazuje mince.",
+      "veta": "V aukci Bidding kupuj to, co potřebuješ pro své Missions."
+    },
+    {
+      "nadpis": "Event",
+      "videt": "Posel odhaluje jednu kartu a čte ji hráčům nahlas, na tržišti přibývá zboží.",
+      "veta": "V Event se doplní Market a odhalí se nová Event Card."
+    },
+    {
+      "nadpis": "Assign Disciples",
+      "videt": "Vůdce klanu posílá učedníka na volné místo v jedné čtvrti mapy.",
+      "veta": "Po jednom pošleš své Disciples na volná pole ve městě."
+    },
+    {
+      "nadpis": "Watch Patrol",
+      "videt": "Dva strážní s lucernami přicházejí do sousední čtvrti, učedník se schovává za roh.",
+      "veta": "Watch Patrol zatkne Disciples ve čtvrti, kam dorazí."
+    },
+    {
+      "nadpis": "Trade",
+      "videt": "U stolku v hostinci si dva vůdci klanů vyměňují karty otočené rubem.",
+      "veta": "Kdo má Disciple v Tavern nebo Market, smí tam obchodovat."
+    },
+    {
+      "nadpis": "Actions",
+      "videt": "Učedník plní tajný úkol na střeše pod měsícem a vůdce klanu dostává váček mincí.",
+      "veta": "Disciple splní Mission, nebo provede akci svého Districtu."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "hra": "Nezastavitelní",
+  "styl": "dynamická komiksová fantasy bitva, výrazné obrysy, oranžová, tmavě modrá a fialová, energické pohyby",
+  "rekvizity": "oranžový žeton akčního bodu, tři karty, meč, netvor, koště, hvězda úrovně, rohatá maska bosse",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Nezastavitelní – pět fází kola, hrozba jako karta, postup na úroveň, výhra a prohra",
+  "schema": {
+    "nadpis": "Kolo v pěti fázích",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod rámečkem 3 rámeček Hrozba na kartu, dole vedle sebe rámečky Nová úroveň, Výhra a Prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Údržba",
+        "text": "3 AB, obnovíš spojence a vyhodnotíš efekty údržby.",
+        "videt": "oranžové žetony"
+      },
+      {
+        "nadpis": "2 Výběr",
+        "text": "Ze 3 karet si 1 necháš i s vrchní hrozbou v obalu.",
+        "videt": "tři karty"
+      },
+      {
+        "nadpis": "3 Hlavní fáze",
+        "text": "Hraješ karty za AB a kupuješ vylepšení za kredity.",
+        "videt": "meč"
+      },
+      {
+        "nadpis": "4 Hrozby",
+        "text": "Každá aktivní hrozba útočí: brnění, pak zdraví.",
+        "videt": "netvor"
+      },
+      {
+        "nadpis": "5 Úklid",
+        "text": "Taktiky a AB pryč, brnění 0, hrozby na 3, nebezpečí +1.",
+        "videt": "koště"
+      },
+      {
+        "nadpis": "Hrozba na kartu",
+        "text": "Poraženou hrozbu otočíš, vezmeš do ruky a vyhodnotíš bonus.",
+        "videt": "otáčející se karta"
+      },
+      {
+        "nadpis": "Nová úroveň",
+        "text": "Dojde balíček a chybí hrozby: disky +1, taktiky a spojence pryč, ruka 3, boss, zamíchat.",
+        "videt": "hvězda"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Boss je poražen poškozením bosse.",
+        "videt": "padlá rohatá maska"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Zdraví 0, nebo ukazatel nebezpečí na maximu.",
+        "videt": "prázdný ukazatel zdraví"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 a od 5 obloukem zpět k 1; od rámečku 3 dolů k rámečku Hrozba na kartu. K Nové úrovni, Výhře a Prohře žádná šipka nevede."
+  }
+}

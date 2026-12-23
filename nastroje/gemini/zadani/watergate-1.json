@@ -1,0 +1,39 @@
+{
+  "hra": "Watergate",
+  "styl": "americký novinový a kancelářský svět sedmdesátých let, retro tisk, tlumená hnědá, hořčicová a petrolejová, papírové složky a psací stroje",
+  "rekvizity": "redaktorka s krátkými tmavými vlasy v hořčicovém saku (vždy stejná); vymyšlený starší politik s brýlemi a šedými vlasy v tmavém obleku (vždy stejný, nepodobný žádné skutečné osobě); dlouhá stopa s polem uprostřed a pěti poli na každou stranu; kulaté barevné žetony důkazů; karty bez textu; korková nástěnka se špendlíky",
+  "povolene": "otazník v bublině nad redaktorkou",
+  "alt": "Komiks Watergate – první kolo: dobrání karet, skryté důkazy, hodnota karty, odpověď Nixona, akce a vyhodnocení",
+  "komiks": [
+    {
+      "nadpis": "Dobrání",
+      "videt": "Redaktorka i politik drží každý vějíř karet, mezi nimi stopa.",
+      "veta": "Každý dobere 4 nebo 5 karet podle karty iniciativy."
+    },
+    {
+      "nadpis": "Skryté důkazy",
+      "videt": "Politik pokládá lícem dolů přesně tři kulaté žetony na prostřední pole stopy.",
+      "veta": "Nixon položí 3 skryté důkazy na pole 0."
+    },
+    {
+      "nadpis": "Redaktor",
+      "videt": "Redaktorka se ptá s otazníkem v bublině, jeden žeton se otočí modrou stranou a posouvá se k ní.",
+      "veta": "Redaktor hraje první a za hodnotu karty táhne důkaz k sobě."
+    },
+    {
+      "nadpis": "Nixon",
+      "videt": "Politik pokládá kartu a posouvá černý žeton po stopě směrem k sobě.",
+      "veta": "Nixon odpoví a hodnotou karty stáhne hybnost ke své straně."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Redaktorka pokládá jednu kartu a píše na psacím stroji.",
+      "veta": "Kartu zahraješ za hodnotu, nebo za akci, nikdy obojí."
+    },
+    {
+      "nadpis": "Vyhodnocení",
+      "videt": "Redaktorka přišpendluje jeden modrý žeton důkazu na korkovou nástěnku.",
+      "veta": "Po kole přišpendlíte na nástěnku důkazy ze své strany."
+    }
+  ]
+}

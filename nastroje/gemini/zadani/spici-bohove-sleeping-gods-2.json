@@ -1,0 +1,60 @@
+{
+  "hra": "Spící bohové",
+  "styl": "dobrodružná plavba dvacátých let po tajemném moři s ostrovy a starými bohy, akvarelová knižní ilustrace, mořská modrá a teplá okrová",
+  "rekvizity": "kapitánka s hnědými vlasy pod námořnickou čepicí v tmavě modrém kabátu (vždy stejná); malý parník s komínem; atlas s mořem a ostrovy; karty schopností bez textu; dřevěné žetony rozkazů; kapitánský žeton s kotvou",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Spící bohové – čtyři kroky tahu, čtyři druhy akcí a prohra",
+  "schema": {
+    "nadpis": "Tah v Moři ztracenců",
+    "usporadani": "nahoře čtyři očíslované rámečky kroků tahu v řadě, uprostřed čtyři rámečky akcí pod krokem 3, dole široký rámeček Prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Lodní akce",
+        "text": "Figurku přesuneš na jiné místo lodi a vezmeš, co dává.",
+        "videt": "plánek lodi"
+      },
+      {
+        "nadpis": "2 Událost",
+        "text": "Odhalíš kartu události a vyhodnotíš ji.",
+        "videt": "bouřkový mrak"
+      },
+      {
+        "nadpis": "3 Dvě akce",
+        "text": "Zvolíš dvě akce, i stejné. Vynecháš-li akci, dostaneš 1 rozkaz.",
+        "videt": "dvě ruce s žetonem"
+      },
+      {
+        "nadpis": "4 Předání",
+        "text": "Kapitánský žeton dostane hráč po levici.",
+        "videt": "žeton s kotvou"
+      },
+      {
+        "nadpis": "Cestování",
+        "text": "Zkouška zručnosti určí, o kolik oblastí popluješ.",
+        "videt": "parník na vlnách"
+      },
+      {
+        "nadpis": "Průzkum",
+        "text": "Přečteš příběh lokace v oblasti lodi.",
+        "videt": "otevřená kniha"
+      },
+      {
+        "nadpis": "Tržiště",
+        "text": "Za mince koupíš karty z nabídky.",
+        "videt": "stánek na molu"
+      },
+      {
+        "nadpis": "Přístav",
+        "text": "Léčíš posádku, opravíš loď a koupíš úrovně.",
+        "videt": "molo s hostincem"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Zdraví celé posádky klesne na 0, nebo loď utrpí 11 poškození.",
+        "videt": "ztroskotaná loď"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 zpět k 1; od rámečku 3 vede šipka ke každému ze čtyř rámečků akcí; k rámečku Prohra žádná šipka nevede.",
+    "poznamka": "Rozkazy můžeš utrácet kdykoli, i v tahu ostatních."
+  }
+}

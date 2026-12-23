@@ -1,0 +1,65 @@
+{
+  "hra": "Vikomti Západního království",
+  "styl": "raný středověk, iluminovaný rukopis, pergamenové pozadí, teplé okrové, cihlové a tmavě modré barvy, plochá ilustrace s tmavým obrysem",
+  "rekvizity": "karta měšťana, vikomt na koni, váhy, dřevěná budova, kamenný hrad, svitek, dva ukazatele",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Vikomti Západního království – šest fází tahu a čtyři hlavní akce",
+  "schema": {
+    "nadpis": "Tah v šesti fázích",
+    "usporadani": "nahoře šest očíslovaných rámečků v jedné řadě zleva doprava, pod třetím rámečkem čtyři rámečky akcí: dva s nadpisem vnější cesty vlevo a dva vnitřní cesty vpravo",
+    "ramecky": [
+      {
+        "nadpis": "1 Karty",
+        "text": "Posuň měšťany doprava a vlož 1 kartu vlevo.",
+        "videt": "karta měšťana"
+      },
+      {
+        "nadpis": "2 Pohyb",
+        "text": "Pohni vikomtem podle mince na kartě.",
+        "videt": "vikomt na koni"
+      },
+      {
+        "nadpis": "3 Hlavní akce",
+        "text": "Vyber jednu akci podle cesty.",
+        "videt": "rozcestí"
+      },
+      {
+        "nadpis": "4 Najímání",
+        "text": "Smíš najmout 1 měšťana.",
+        "videt": "mince a karta"
+      },
+      {
+        "nadpis": "5 Střet",
+        "text": "Jen když se potkaly zkaženost a počestnost.",
+        "videt": "dva ukazatele proti sobě"
+      },
+      {
+        "nadpis": "6 Dobrání",
+        "text": "Dober karty do limitu v ruce.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "Obchod",
+        "text": "Vnější cesta: zisk podle místa za obchodní symboly.",
+        "videt": "váhy"
+      },
+      {
+        "nadpis": "Stavba",
+        "text": "Vnější cesta: postav budovu za stavební symboly.",
+        "videt": "dřevěná budova"
+      },
+      {
+        "nadpis": "Poddaní",
+        "text": "Vnitřní cesta: pošli poddané do hradu.",
+        "videt": "hrad a figurky"
+      },
+      {
+        "nadpis": "Opis",
+        "text": "Vnitřní cesta: opiš rukopis za církevní symboly.",
+        "videt": "svitek a brk"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 → 6; od rámečku 3 vede jedna šipka dolů ke každému ze čtyř rámečků akcí. Mezi rámečky akcí žádné šipky nejsou.",
+    "poznamka": "Po tvém tahu hraje hráč po levici."
+  }
+}

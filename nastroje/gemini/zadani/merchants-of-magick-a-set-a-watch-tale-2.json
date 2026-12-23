@@ -1,0 +1,40 @@
+{
+  "hra": "Merchants of Magick",
+  "styl": "útulná fantasy tržnice s kouzelnickými krámky, ručně kreslený ráz, teplé dřevo, fialová a tyrkysová magická záře",
+  "rekvizity": "čtyři kostky, tužka a list, medaile, zákazník s brašnou, truhlice s mincemi",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Merchants of Magick – čtyři fáze kola, deset kol a konečné bodování",
+  "schema": {
+    "nadpis": "Kolo ve čtyřech fázích",
+    "usporadani": "čtyři očíslované rámečky v řadě, pod nimi široký rámeček Po 10 kolech",
+    "ramecky": [
+      {
+        "nadpis": "1 Resource Phase",
+        "text": "Hodí se 4 kostky a čísla si zapíšou všichni.",
+        "videt": "kostky"
+      },
+      {
+        "nadpis": "2 Crafting and Research",
+        "text": "Vybereš 2 čísla, vybarvíš kolečka a bereš splněné Orders.",
+        "videt": "tužka a list"
+      },
+      {
+        "nadpis": "3 Mastery Phase",
+        "text": "Dost koleček v jednom sloupci podle karty Mastery dá Coins.",
+        "videt": "medaile"
+      },
+      {
+        "nadpis": "4 Customer Phase",
+        "text": "Orders se posunou po směru hodin a skryté karty se otočí. V 10. kole není.",
+        "videt": "zákazník"
+      },
+      {
+        "nadpis": "Po 10 kolech",
+        "text": "Vyhrává nejvíc Coins. Při shodě víc splněných Orders, pak víc Potions.",
+        "videt": "truhlice s mincemi"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 obloukem zpět k 1; od rámečku 3 vede šipka dolů k rámečku Po 10 kolech.",
+    "poznamka": "Všichni hrají současně."
+  }
+}

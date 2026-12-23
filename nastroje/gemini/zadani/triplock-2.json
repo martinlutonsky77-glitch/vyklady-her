@@ -1,0 +1,50 @@
+{
+  "hra": "Triplock",
+  "styl": "zámečnická dílna v duchu steampunku, mosaz, tmavé dřevo, černé a zlaté žetony s ozubenými kolečky, teplé světlo lampy",
+  "rekvizity": "dvě akční kostky, karta úkolu, korálek na dráze, sloupky žetonů, klíč",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Triplock – tah ze tří částí v libovolném pořadí, konec tahu a konec hry",
+  "schema": {
+    "nadpis": "Tah v libovolném pořadí",
+    "usporadani": "nahoře tři stejně velké rámečky vedle sebe bez čísel, pod nimi dva menší rámečky Akce a Chyba, dole rámečky Konec tahu a Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "Roll and Execute",
+        "text": "Hoď 2 Action dice a proveď akce, nebo oba obětuj a zvol 1 akci.",
+        "videt": "dvě kostky"
+      },
+      {
+        "nadpis": "Complete Diagram",
+        "text": "Ohlas pokus, otoč kartu a ukaž Mechanism.",
+        "videt": "karta úkolu"
+      },
+      {
+        "nadpis": "Use a Skill",
+        "text": "Jednou za tah: PTS, ACT, Reset nebo Character Skill.",
+        "videt": "korálek na dráze"
+      },
+      {
+        "nadpis": "Šest akcí",
+        "text": "Peek, Flip, Swap, Diagnose and Disarm, Expose a Diagram.",
+        "videt": "šest malých ikon zámečnického nářadí"
+      },
+      {
+        "nadpis": "Chyba v pokusu",
+        "text": "Diagram zahodíš a tvůj tah hned končí.",
+        "videt": "přetržená karta"
+      },
+      {
+        "nadpis": "Konec tahu",
+        "text": "Předej tah soupeři.",
+        "videt": "dvě ruce předávající klíč"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Vyhrává, kdo první má 10 Points nebo 5 dokončených Diagrams.",
+        "videt": "otevřený zámek"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou od každého ze tří horních rámečků ke Konci tahu a od Konce tahu ke Konci hry; mezi třemi horními rámečky žádná šipka není a k rámečkům Šest akcí a Chyba v pokusu také ne.",
+    "poznamka": "Trap a Countermeasure se mezi 5 Diagrams nepočítají."
+  }
+}

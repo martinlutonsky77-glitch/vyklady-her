@@ -1,0 +1,60 @@
+{
+  "hra": "Válka v Říši divů",
+  "styl": "pohádkově potrhlý čajový dýchánek a bitevní pole, syté fialové, tyrkysové a růžové barvy, obří šálky a houby, zahradní květy",
+  "rekvizity": "látkový pytlík, zlatý žeton, tmavý žeton šílenství, figurka přívržence, malý hrad, kovadlina",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Válka v Říši divů – startovní síla, tah žetonů, šílenství, konec bitvy a odměny",
+  "schema": {
+    "nadpis": "Bitva s pytlíkem",
+    "usporadani": "nahoře v řadě rámečky 1 Síla a 2 Tah žetonu, pod rámečkem 2 vedle sebe Šílenství, Vypadnutí a Zastavení, dole v řadě Konec bitvy, Vítěz, Druhý a Kovárna",
+    "ramecky": [
+      {
+        "nadpis": "1 Startovní síla",
+        "text": "Vládce + obyvatelé + 2 za hrad. Přívrženci sílu nedávají.",
+        "videt": "koruna a věž"
+      },
+      {
+        "nadpis": "2 Tah žetonu",
+        "text": "Všichni zároveň táhnou žeton a posunou sílu.",
+        "videt": "ruka v pytlíku"
+      },
+      {
+        "nadpis": "Šílenství",
+        "text": "Sílu nepřidá a ubere ti jednotky, kolik ukazuje.",
+        "videt": "tmavý spirálový žeton"
+      },
+      {
+        "nadpis": "Vypadnutí",
+        "text": "Bez jednotek máš sílu 0 a končíš.",
+        "videt": "spadlá figurka"
+      },
+      {
+        "nadpis": "Zastavení",
+        "text": "Smíš od druhého tahu, zpět už se nevrátíš.",
+        "videt": "zvednutá dlaň"
+      },
+      {
+        "nadpis": "Konec bitvy",
+        "text": "Všichni vypadli či zastavili, nebo někdo dosáhl 25.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "Vítěz",
+        "text": "VB krajiny a hrad (ve 2 hráčích až po 2 výhrách).",
+        "videt": "pohár a hrad"
+      },
+      {
+        "nadpis": "Druhý",
+        "text": "Polovina VB krajiny.",
+        "videt": "stříbrná medaile bez textu"
+      },
+      {
+        "nadpis": "Kovárna",
+        "text": "Vylepši pytlík za každý aktivní žeton kovárny.",
+        "videt": "kovadlina"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2; od 2 k Šílenství → Vypadnutí; od 2 k Zastavení; od Vypadnutí i od Zastavení ke Konci bitvy; od Konce bitvy → Vítěz. K rámečkům Druhý a Kovárna žádné šipky nevedou.",
+    "poznamka": "Po 3 kolech: VB + hrady + úkoly − 1 VB za každý úlomek."
+  }
+}

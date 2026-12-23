@@ -1,0 +1,39 @@
+{
+  "hra": "Valor & Villainy: Minions of Mordak",
+  "styl": "rozverná kreslená fantasy, sytá zelená, modrá a fialová, hrad, hory a šestiúhelníkové dlaždice krajiny, přehnaně velké zbraně",
+  "rekvizity": "statný seveřanský válečník Bjorn s rezavými vousy, kožešinou na ramenou a velkou sekerou (vždy stejný) a jeho figurka; zelený skřetí přisluhovač s palicí; dlaždice oblastí; bílé a žluté kostky se symbolem zásahu; malý kulatý žeton se znakem plus; deska hrdiny s řádky akcí bez textu",
+  "povolene": "čísla uvedená v textech a znak plus na žetonu",
+  "alt": "Komiks Valor & Villainy – první tah hrdiny: pohyb, zastavení u nepřítele, útok, utracení Hits a Plus-One token",
+  "komiks": [
+    {
+      "nadpis": "Tvůj Turn",
+      "videt": "Bjorn stojí před hradem a u desky hrdiny má žetony akcí, v dálce na dlaždici čeká skřet.",
+      "veta": "V tahu utrácíš Actions, každá akce stojí jednu."
+    },
+    {
+      "nadpis": "Move",
+      "videt": "Bjornova figurka přechází po sousedních dlaždicích k dlaždici se skřetem.",
+      "veta": "Za 1 Action se pohneš až o 3 kroky na sousední Regions."
+    },
+    {
+      "nadpis": "Nepřítel",
+      "videt": "Bjorn stojí na jedné dlaždici se skřetem, který mu palicí zahrazuje cestu.",
+      "veta": "Z Region s nepřítelem bez schopnosti Evade neodejdeš."
+    },
+    {
+      "nadpis": "Melee",
+      "videt": "Bjorn hází kostkami z řádku útoku nablízko, padají symboly zásahu.",
+      "veta": "Zaútočíš, hodíš kostky a sečteš Hits."
+    },
+    {
+      "nadpis": "Utrácení",
+      "videt": "Bjorn sekerou odhazuje skřeta, který padá z dlaždice.",
+      "veta": "Až po hodu dáš Hits do poškození a Minion je poražen."
+    },
+    {
+      "nadpis": "Plus-One",
+      "videt": "Bjorn pokládá kulatý žeton se znakem plus na řádek útoku své desky.",
+      "veta": "Za 2 zbylé Hits koupíš Plus-One token na příští hod."
+    }
+  ]
+}

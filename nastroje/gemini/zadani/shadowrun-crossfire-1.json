@@ -1,0 +1,38 @@
+{
+  "hra": "Shadowrun: Crossfire",
+  "styl": "kyberpunkové noční velkoměsto s magií, neonová fialová a tyrkysová, déšť na asfaltu, komiksová ilustrace s tlustým obrysem",
+  "rekvizity": "pouliční samuraj s krátkým čírem v černé bundě s kybernetickou rukou (vždy stejný); mágyně v modrém plášti; překážka jako karta s ozbrojeným strážným v šedé uniformě a řadou barevných čtvercových políček pod ním; hrací karty bez textu; zlaté žetony měny; nabídka šesti karet černého trhu",
+  "alt": "Komiks Shadowrun Crossfire – jeden tah: překážka, karta, pomoc spoluhráče, zásah, dobrání a černý trh",
+  "komiks": [
+    {
+      "nadpis": "Obstacle",
+      "videt": "Samuraj stojí proti strážnému v šedé uniformě; pod strážným jsou tři políčka zleva: černé, černé, modré.",
+      "veta": "Proti tobě stojí Obstacle s barevnými políčky."
+    },
+    {
+      "nadpis": "Karta",
+      "videt": "Samuraj pokládá černou kartu ke strážnému, dvě černá políčka zleva se rozsvítí jako splněná, modré zůstává prázdné.",
+      "veta": "Černé zranění smaže jen černá nebo šedá políčka."
+    },
+    {
+      "nadpis": "Assist",
+      "videt": "Mágyně se souhlasem samuraje přikládá jednu modrou kartu; modré políčko se rozsvítí a první strážný padá.",
+      "veta": "Spoluhráčova karta Assist jde zahrát i v tvém tahu."
+    },
+    {
+      "nadpis": "Zásah",
+      "videt": "Druhý strážný, který stojí proti samurajovi a má nesmazaná políčka, útočí zábleskem, samuraj se kryje.",
+      "veta": "Obstacle, která proti tobě stále stojí, ti ubere zdraví."
+    },
+    {
+      "nadpis": "Dobrat",
+      "videt": "Samuraj drží v ruce tři karty a bere z balíčku dvě další.",
+      "veta": "Máš-li nejvýš 3 karty, dobereš si 2."
+    },
+    {
+      "nadpis": "Black Market",
+      "videt": "Samuraj u stánku se šesti kartami odevzdává zlaté žetony a bere si jednu kartu do ruky.",
+      "veta": "Za nuyeny koupíš na Black Market karty rovnou do ruky."
+    }
+  ]
+}

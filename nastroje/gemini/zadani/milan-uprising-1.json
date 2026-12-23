@@ -1,0 +1,39 @@
+{
+  "hra": "Vampire: The Masquerade – Milan Uprising",
+  "styl": "noční gotické Milán, černá, sytá rudá a studená modř, neonové odlesky na mokré dlažbě, elegantní temný komiks",
+  "rekvizity": "mladá upírka s krátkými černými vlasy, bledou pletí a koženou bundou (vždy stejná) a její miniatura; herní mapa nočního města s lokacemi; telefon s aplikací bez textu; černé a červené kostky; svítící chytrá kostka",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Komiks Milan Uprising – první tah: Hour a 3 AP, pohyb, Investigate, Approach, hod a Ability Check",
+  "komiks": [
+    {
+      "nadpis": "Tvoje Hour",
+      "videt": "Upírka se sklání nad mapou se svou miniaturou, na telefonu svítí tři kulaté body.",
+      "veta": "Aplikace ohlásí tvou Hour a v tahu máš 3 AP."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Miniatura přechází na sousední lokaci, na telefonu zbývají dva svítící body.",
+      "veta": "Za 1 AP přejdeš na sousední Location, zbývají 2 AP."
+    },
+    {
+      "nadpis": "Investigate",
+      "videt": "Na telefonu se vynoří tři karty s obrázky setkání a upírka ukazuje na jednu.",
+      "veta": "Investigate odhalí až 3 Encounters a jeden vybereš."
+    },
+    {
+      "nadpis": "Approach",
+      "videt": "Na telefonu jsou tři ikony: ústa, pěst a oko. Upírka klepne na jednu.",
+      "veta": "Vybereš Approach, který sedí k tvé silné Attribute."
+    },
+    {
+      "nadpis": "Hod",
+      "videt": "Upírka drží několik černých a jednu červenou kostku a hází i svítící kostkou.",
+      "veta": "Kostky dá Attribute, červené ukazují Hunger, Skill přidá úspěch."
+    },
+    {
+      "nadpis": "Výsledek",
+      "videt": "Telefon zazáří, upírka stojí v uličce a za ní se otevírají dveře.",
+      "veta": "Aplikace porovná úspěchy s Difficulty a tah tím končí."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "hra": "Mystic Vale",
+  "styl": "kouzelné keltské údolí s duchy lesa, svěží zelená, zlatá a tyrkysová, jemná akvarelová ilustrace",
+  "rekvizity": "mladý druid s rezavými vlasy v zeleném plášti (vždy stejný); průhledné karty v obalech s krajinou bez textu; prokleté karty s popraskanou zemí a jedním znakem uschlého listu; balíček karet s odkrytou vrchní kartou; modré kapky many; kulatý žeton many; zářící listová vylepšení jako tenké průhledné proužky",
+  "povolene": "čísla uvedená ve větách",
+  "alt": "Komiks Mystic Vale – první tah: pole po přípravě, riskování, pasování, koupě vylepšení, odhoz a nové pole",
+  "komiks": [
+    {
+      "nadpis": "Pole",
+      "videt": "Druid před polem se dvěma prokletými kartami, třetí prokletá leží odkrytá na balíčku vpravo.",
+      "veta": "Máš dvě Cursed Land v poli a třetí na řadě: tři hniloby."
+    },
+    {
+      "nadpis": "Push",
+      "videt": "Druid opatrně přesouvá kartu z balíčku do pole, na balíčku se ukazuje nová karta bez uschlého listu.",
+      "veta": "Riskuješ: přidej kartu z řady do pole. Při 4 hnilobách Spoil."
+    },
+    {
+      "nadpis": "Pass",
+      "videt": "Druid zvedá dlaň na znamení stop, pole se rozsvěcí.",
+      "veta": "Pasuješ a sklízíš jen z karet v poli, ne z karty na řadě."
+    },
+    {
+      "nadpis": "Koupě",
+      "videt": "Druid má tři modré kapky a otáčí kulatý žeton, bere si dvě zářící vylepšení.",
+      "veta": "3 many a mana token dají 4: koupíš dvě vylepšení po 2."
+    },
+    {
+      "nadpis": "Discard Phase",
+      "videt": "Druid zasouvá průhledný proužek do obalu karty na prázdné místo a odkládá celé pole stranou.",
+      "veta": "Vylepšení zasuneš do karet, nic nezakryješ, a pole odhodíš."
+    },
+    {
+      "nadpis": "Prep Phase",
+      "videt": "Druid vykládá karty z balíčku do nového pole, vedle něj hraje soupeřka.",
+      "veta": "Vykládáš do tří hnilob, klidně už během tahu soupeře."
+    }
+  ]
+}

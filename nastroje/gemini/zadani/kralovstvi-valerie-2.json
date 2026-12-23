@@ -1,0 +1,44 @@
+{
+  "hra": "Království Valerie",
+  "styl": "veselé pohádkové středověké království, malované karty, sytě modrá, zlatá a zelená, teplé denní světlo",
+  "rekvizity": "dvě hrací kostky, karty občanů, mince, meč, nestvůra, hrad na kopci",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Království Valerie – hod, sklizeň všech, dvě akce, konec kola a konec hry",
+  "schema": {
+    "nadpis": "Kolo ve čtyřech fázích",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi dva široké rámečky Body a Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Hod",
+        "text": "Hod 2 kostkami. Počítá se každá zvlášť i jejich součet.",
+        "videt": "dvě kostky"
+      },
+      {
+        "nadpis": "2 Sklizeň",
+        "text": "Všichni aktivují občany. Na tahu levá schopnost, ostatní pravá.",
+        "videt": "karty a mince"
+      },
+      {
+        "nadpis": "3 Akce",
+        "text": "2 akce: zabít monstrum, najmout občana, získat zdroj, koupit državu.",
+        "videt": "meč a hrad"
+      },
+      {
+        "nadpis": "4 Konec kola",
+        "text": "Zkontroluje se konec hry a kostky jdou doleva.",
+        "videt": "kostky v dlani"
+      },
+      {
+        "nadpis": "Body",
+        "text": "Ze zdrojů platíš občany, monstra a državy. Body dají monstra, državy a vévoda.",
+        "videt": "vítězný pohár"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Dojdou monstra či državy, nebo je vyčerpáno 2× tolik hromádek, než je hráčů.",
+        "videt": "prázdné hromádky"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 obloukem zpět k 1; od rámečku 4 vede šipka ke Konci hry. K rámečku Body žádná šipka nevede."
+  }
+}

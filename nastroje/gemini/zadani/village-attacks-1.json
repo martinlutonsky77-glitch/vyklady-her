@@ -1,0 +1,38 @@
+{
+  "hra": "Village Attacks",
+  "styl": "temná humorná fantasy, noční hrad z šedého kamene, měsíční modrá a teplé světlo pochodní, roztomile strašidelné příšery, boj bez krve",
+  "rekvizity": "velká chlupatá příšera s rohy a fialovou srstí (vždy stejná); vesničané v prostých hnědých šatech s vidlemi a pochodněmi; bílé herní kostky s jednoduchými symboly bez textu; dlaždice hradu rozdělené na místnosti s dveřmi; kamenné srdce hradu zářící červeně; dřevěná deska příšery s prázdnými sloty",
+  "alt": "Komiks Village Attacks – jedno kolo: hod kostkami, strana Villager, útok, obrana, Villager phase a Clean Up phase",
+  "komiks": [
+    {
+      "nadpis": "Hod",
+      "videt": "Příšera hází na svou desku přesně šest kostek, velkých a vedle sebe v řadě.",
+      "veta": "V Monster phase hodíš šesti kostkami pro svou příšeru."
+    },
+    {
+      "nadpis": "Villager",
+      "videt": "Jedna kostka se symbolem vidlí; jeden vesničan ze vzdálené místnosti postoupí o místnost blíž k červeně zářícímu srdci hradu.",
+      "veta": "Strana Villager se neutratí: jeden vesničan postoupí o 1 zónu."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Příšera tlapou odhání jednoho vesničana ve své místnosti, vesničan vyletí ven v obláčku prachu; vedle leží jedna kostka se symbolem pěsti.",
+      "veta": "Kostkou Melee zabiješ Peasant ve své zóně a získáš Experience."
+    },
+    {
+      "nadpis": "Obrana",
+      "videt": "Příšera pokládá dvě kostky, jednu se štítem a jednu se zahnutou šipkou, do dvou slotů na své desce.",
+      "veta": "Zbylé Defence a Retaliate polož na desku pro Villager phase."
+    },
+    {
+      "nadpis": "Villager phase",
+      "videt": "Vesničané nejdřív dloubají vidlemi do štítu před příšerou, v pozadí další kráčejí k srdci hradu.",
+      "veta": "Ve Villager phase vesničané nejdřív útočí a pak se hýbou."
+    },
+    {
+      "nadpis": "Clean Up phase",
+      "videt": "Příšera smetá použité kostky ze stolu a předává kulatou minci další příšeře, zelené a kostnaté.",
+      "veta": "V Clean Up phase zmizí kostky mimo Reserve a First Player Coin jde dál."
+    }
+  ]
+}

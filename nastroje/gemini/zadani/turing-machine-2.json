@@ -1,0 +1,50 @@
+{
+  "hra": "Turing Machine",
+  "styl": "retro počítací stroj padesátých let, matematický ústav, krémový papír, tmavě modrá, hořčicová a fialová, čisté geometrické tvary",
+  "rekvizity": "tři barevné děrné karty, karta ověření, záznamový list, ruka s palcem",
+  "povolene": "čísla uvedená v textech a značka ✓",
+  "alt": "Schéma Turing Machine – čtyři kroky kola, rozhodnutí palcem a ověření kódu",
+  "schema": {
+    "nadpis": "Kolo ve čtyřech krocích",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi rozhodovací kosočtverec Palec nahoru, vedle něj rámečky Ověření kódu a Vítěz",
+    "ramecky": [
+      {
+        "nadpis": "1 Návrh",
+        "text": "Přiložíš tři děrné karty různých barev a návrh zapíšeš.",
+        "videt": "tři karty přes sebe"
+      },
+      {
+        "nadpis": "2 Otázky",
+        "text": "Zeptáš se nejvýš 3 ověřovačů, návrh se v kole nemění.",
+        "videt": "karta ověření se značkou ✓"
+      },
+      {
+        "nadpis": "3 Odvození",
+        "text": "Zapíšeš, co víš, a škrtneš nemožné číslice.",
+        "videt": "záznamový list a tužka"
+      },
+      {
+        "nadpis": "4 Konec kola",
+        "text": "Na tři všichni ukážou palec nahoru, nebo dolů.",
+        "videt": "ruce s palci"
+      },
+      {
+        "nadpis": "Palec nahoru?",
+        "text": "Nikdo: další kolo. Někdo: ověření kódu.",
+        "videt": "palec a otazník"
+      },
+      {
+        "nadpis": "Ověření kódu",
+        "text": "Kód ověříš v tabulce nebo aplikaci. Kdo se splete, vypadává.",
+        "videt": "knížka s tabulkou"
+      },
+      {
+        "nadpis": "Vítěz",
+        "text": "Správný kód s nejméně otázkami. Při shodě vyhrají všichni shodní.",
+        "videt": "odemčený trezor"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → Palec nahoru?; od Palec nahoru? jedna šipka zpět k 1 a druhá k Ověření kódu; od Ověření kódu k Vítězi; jiné šipky nejsou.",
+    "poznamka": "Odpověď ✓ říká jen, že návrh splnil pravidlo ověřovače."
+  }
+}

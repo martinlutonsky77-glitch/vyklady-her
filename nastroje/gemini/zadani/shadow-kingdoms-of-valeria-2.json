@@ -1,0 +1,39 @@
+{
+  "hra": "Shadow Kingdoms of Valeria",
+  "styl": "temné heroické fantasy království, kamenné svatyně s barevnými ohni, sytá fialová, zlatá a tmavě modrá, malovaná deskovková ilustrace",
+  "rekvizity": "strážkyně v tmavě modré kápi s holí a lucernou (vždy stejná); barevné šestistěnné kostky vojska; pět kamenných svatyní a vojenský tábor se stany; zlaté mince; drahokamy; karty bitevních plánů s obrázkem a bez textu",
+  "povolene": "velké číslo 2 na štítku slevy u kostky a na dvou zlatých mincích po čísle 1",
+  "alt": "Komiks Shadow Kingdoms of Valeria – od svatyně zlata přes rezervaci plánu k bitvě v táboře",
+  "komiks": [
+    {
+      "nadpis": "Kam jít",
+      "videt": "Strážkyně přichází ke zlaté svatyni, na oltáři leží několik barevných kostek.",
+      "veta": "Wardena přesuneš do Shrine, třeba do svatyně zlata."
+    },
+    {
+      "nadpis": "Kostka",
+      "videt": "Strážkyně zvedá jednu kostku, vedle ní visí štítek s číslem 2.",
+      "veta": "Vezmeš jednu kostku; má sílu, slevu a druh vojska."
+    },
+    {
+      "nadpis": "Zlato",
+      "videt": "Strážkyně dostává přesně dvě zlaté mince, kostku si ukládá na svou dřevěnou desku.",
+      "veta": "Sleva 2 ti tady dá 2 zlata a kostka zůstane na desce."
+    },
+    {
+      "nadpis": "Plán",
+      "videt": "V jiné svatyni s prapory strážkyně bere kostku a odkládá si k sobě jednu kartu bitevního plánu, platí mincí.",
+      "veta": "V jiném tahu si v Tactics zarezervuješ Battle Plan."
+    },
+    {
+      "nadpis": "Camp",
+      "videt": "Strážkyně v táboře se stany pokládá své barevné kostky na kartu bitevního plánu; žádnou novou kostku si nebere.",
+      "veta": "V Camp dáš na plán kostky požadovaných druhů vojska."
+    },
+    {
+      "nadpis": "Vítězství",
+      "videt": "Prapor vítězství nad kartou plánu, strážkyně jásá, použité kostky padají zpět do pytlíku.",
+      "veta": "Síla smí být nejvýš tvůj Influence; pak získáš body."
+    }
+  ]
+}

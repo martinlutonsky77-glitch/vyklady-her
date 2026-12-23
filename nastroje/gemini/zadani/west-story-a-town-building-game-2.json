@@ -1,0 +1,55 @@
+{
+  "hra": "West Story: A Town-Building Game",
+  "styl": "Divoký západ, veselá ilustrace, pískově žlutá, rezavá a tyrkysová, dřevěná městečka a kaktusy, teplé zapadající slunce",
+  "rekvizity": "dvě kostky, černý marker, klobouk, kráva, karta budovy, zlatá mísa s mincemi",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma West Story – čtyři kroky kola a konec hry",
+  "schema": {
+    "nadpis": "Kolo ve čtyřech krocích",
+    "usporadani": "čtyři velké očíslované rámečky v řadě, pod třetím tři menší rámečky jeho částí pod sebou, dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Roll",
+        "text": "První hráč hodí žlutou a zelenou kostkou.",
+        "videt": "dvě kostky"
+      },
+      {
+        "nadpis": "2 Production",
+        "text": "Všichni naráz označí dvě akce a provedou je.",
+        "videt": "markery na dvou kartách"
+      },
+      {
+        "nadpis": "3 Tah hráče",
+        "text": "Od prvního hráče se vystřídají všichni.",
+        "videt": "figurka kovboje"
+      },
+      {
+        "nadpis": "4 Konec kola",
+        "text": "Nejbohatší vezme kostky a 1 minci z gold pan.",
+        "videt": "mísa s mincemi"
+      },
+      {
+        "nadpis": "Villain",
+        "text": "Je-li ve tvé oblasti, bojuj, nebo zaplať.",
+        "videt": "padouch v šátku"
+      },
+      {
+        "nadpis": "Town trade",
+        "text": "Jednou za tah a před nákupem.",
+        "videt": "městečko"
+      },
+      {
+        "nadpis": "Nákup",
+        "text": "Až 2 karty, vynechaný nákup dá cow. Hats pak propadnou.",
+        "videt": "karta budovy a klobouk"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Z gold pan už nejde vzít minci: vyhrává nejvíc VP.",
+        "videt": "prázdná mísa a hvězda"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 obloukem zpět k 1; od 3 dolů Villain → Town trade → Nákup; od 4 k rámečku Konec hry.",
+    "poznamka": "Stejný symbol na obou označených akcích dá combo."
+  }
+}

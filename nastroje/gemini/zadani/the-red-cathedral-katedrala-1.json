@@ -1,0 +1,38 @@
+{
+  "hra": "Katedrála (The Red Cathedral)",
+  "styl": "staré Rusko 16. století, stavba pestré katedrály s cibulovými kupolemi, lešení, teplá cihlově červená, zlatá a smaragdová, ilustrace jako z iluminovaného rukopisu",
+  "rekvizity": "stavitel s rezavým plnovousem v dlouhém zeleném kabátě (vždy stejný); červené praporky; karty částí katedrály ve věžích; malé čtvercové dílky vylepšení; deska dílny s volnými políčky; stříbrné rubly; kostky materiálu dřeva a kamene",
+  "alt": "Komiks Katedrála – první tah: zamluvení základny, prapor, dílek vylepšení do dílny, zaplacení rublů a výhoda",
+  "komiks": [
+    {
+      "nadpis": "Volba",
+      "videt": "Stavitel si prohlíží řadu karet základen, na každé leží jeden dílek vylepšení.",
+      "veta": "Zvolíš akci zamluvit si část a vybereš základnu s dílkem."
+    },
+    {
+      "nadpis": "Prapor",
+      "videt": "Stavitel bere červený praporek ze své desky dílny a zapichuje ho na jednu kartu základny bez praporu; na desce po něm zůstalo prázdné místo.",
+      "veta": "Prapor z desky dílen dáš na volnou základnu a zvětšíš inventář."
+    },
+    {
+      "nadpis": "Dílek",
+      "videt": "Stavitel zvedá z karty s praporkem jeden malý dílek vylepšení.",
+      "veta": "Z té karty si vezmeš dílek vylepšení."
+    },
+    {
+      "nadpis": "Platba",
+      "videt": "Stavitel pokládá dílek obrázkem nahoru na volné políčko dílny a druhou rukou odevzdává stříbrné mince.",
+      "veta": "Dáš ho do dílny lícem nahoru a zaplatíš rubly podle políčka."
+    },
+    {
+      "nadpis": "Výhoda",
+      "videt": "Z položeného dílku se hned sype do stavitelovy ruky dřevo a kámen.",
+      "veta": "Dílek ti hned dá svou výhodu, například zdroje."
+    },
+    {
+      "nadpis": "Příště",
+      "videt": "Stavitel posouvá barevnou kostku po kruhovém tržišti a jeho dílek v dílně stejné barvy se rozzáří.",
+      "veta": "Až příště pohneš kostkou barvy dílny, výhodu dostaneš znovu."
+    }
+  ]
+}

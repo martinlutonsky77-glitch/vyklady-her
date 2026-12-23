@@ -1,0 +1,50 @@
+{
+  "hra": "Set a Watch",
+  "styl": "noční tábor v temném fantasy lese, teplé oranžové světlo ohně proti studené modré tmě, ručně malovaná dobrodružná ilustrace",
+  "rekvizity": "válečnice s krátkými tmavými vlasy v kožené zbroji se zeleným pláštěm a mečem (vždy stejná); táborový oheň z polínek; barevné šestistěnné kostky; karty schopností s obrázkem a bez textu; tmavě orámované karty odhalených nestvůr; světle šedé karty zakryté nebo vyčerpané",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Set a Watch – noc: hod, Camp, Watch, zbylé nestvůry, další místo, poslední noc a prohra",
+  "schema": {
+    "nadpis": "Noc po noci",
+    "usporadani": "nahoře pět očíslovaných rámečků ve smyčce po směru hodin, dole vlevo rámeček Poslední noc a dole vpravo rámeček Prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Hod",
+        "text": "Všichni hodí kostkami a vyberou, kdo jde do Camp.",
+        "videt": "kostky u ohně"
+      },
+      {
+        "nadpis": "2 Camp",
+        "text": "Jeden obnoví kartu a umístí 3 kostky na akce tábora.",
+        "videt": "postava u ohně s polínky"
+      },
+      {
+        "nadpis": "3 Watch",
+        "text": "Ostatní odhalují nestvůry podle ohně a útočí kostkami a kartami.",
+        "videt": "řada karet nestvůr"
+      },
+      {
+        "nadpis": "4 Zranění",
+        "text": "Za každou zbylou nestvůru dáte karty na exhaust a ona jde do Horde.",
+        "videt": "hromádka karet nestvůr"
+      },
+      {
+        "nadpis": "5 Další místo",
+        "text": "Odhalíte další Location a posunete oheň.",
+        "videt": "stezka lesem a oheň"
+      },
+      {
+        "nadpis": "Poslední noc",
+        "text": "Po 8 nocích hlídají všichni. Porazte Line i Horde a mějte aspoň 1 Ability card.",
+        "videt": "úsvit nad lesem"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Watch má všechny karty exhausted, nebo nezbyl žádný Unhallowed k vyvolání.",
+        "videt": "vyhaslé ohniště"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 a od 5 zpět k 1; od kroku 5 vede jedna šipka k rámečku Poslední noc; k rámečku Prohra žádná šipka nevede.",
+    "poznamka": "Každý Adventurer musí v prvních osmi nocích odpočívat přesně dvakrát."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "hra": "Strážci nové země",
+  "styl": "zelené údolí daleké budoucnosti, příroda zarůstá staré ruiny, klidná solarpunková akvarelová ilustrace, listová zelená a jantarová",
+  "rekvizity": "strážkyně údolí s tmavým copem v zeleném kabátku s batohem a holí (vždy stejná); jelen; karty stezky s obrázkem a bez textu; barevné kulaté žetony energie; vějíř karet v ruce; balíček a hromádka karet lícem dolů",
+  "povolene": "na kartě výzvy číslo −1 a malý symbol slunce",
+  "alt": "Komiks Strážci nové země – jedno kolo: karta stezky, únava, úsilí, karta výzvy, symbol a obnova",
+  "komiks": [
+    {
+      "nadpis": "Stezka",
+      "videt": "Strážkyně otáčí jednu kartu stezky s jelenem a pokládá ji na cestu před sebe.",
+      "veta": "Na začátku kola si táhneš jednu kartu stezky."
+    },
+    {
+      "nadpis": "Únava",
+      "videt": "Mezi strážkyní a jelenem leží karta trnitého křoví; strážkyně odkládá kartu z balíčku lícem dolů.",
+      "veta": "Připravená karta mezi tebou a cílem tě unaví."
+    },
+    {
+      "nadpis": "Úsilí",
+      "videt": "Strážkyně pokládá dva žetony energie a odhazuje jednu kartu z ruky, natahuje ruku k jelenovi.",
+      "veta": "Dáš energii a přidáš karty se správným symbolem."
+    },
+    {
+      "nadpis": "Výzva",
+      "videt": "Strážkyně otáčí jednu kartu výzvy s číslem −1, jelen k ní přistupuje.",
+      "veta": "Karta výzvy upraví výsledek, tady ubere 1."
+    },
+    {
+      "nadpis": "Symbol",
+      "videt": "Na otočené kartě výzvy září slunce a paprsek dopadá na karty na stole.",
+      "veta": "Symbol výzvy platí na aktivních kartách i po neúspěchu."
+    },
+    {
+      "nadpis": "Obnova",
+      "videt": "Ráno: strážkyně bere jednu kartu z balíčku a vrací si žetony energie.",
+      "veta": "Dobereš 1 kartu, doplníš energii a připravíš karty."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "hra": "Sword & Sorcery",
+  "styl": "epické temné fantasy, kamenná kobka s pochodněmi, zářící duše, sytá rudá, modrá a zlatá, dramatická malovaná ilustrace",
+  "rekvizity": "bojovnice s rudým pláštěm, v ocelové zbroji s mečem a štítem (vždy stejná); zářící drahokam duše; červené a modré desetistěnné kostky bez čísel; zelený skřet; karta střetnutí s obrázkem a bez textu; kamenná svatyně",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Sword & Sorcery – tři fáze kola, společné body duší a prohra",
+  "schema": {
+    "nadpis": "Kolo ve třech fázích",
+    "usporadani": "nahoře tři očíslované rámečky fází ve smyčce, pod nimi vlevo rámeček Soul Points a vpravo rámeček Prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Time Phase",
+        "text": "Účinky, štíty a síly; růst Soulrank nebo vzkříšení.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "2 Battle Phase",
+        "text": "Každý hrdina odehraje tah a jednou za kolo hrají i nepřátelé.",
+        "videt": "bojovnice a skřet"
+      },
+      {
+        "nadpis": "3 Event Phase",
+        "text": "Skrytou událost odhalte a vyhodnoťte, už odhalenou odhoďte.",
+        "videt": "karta s bouří"
+      },
+      {
+        "nadpis": "Soul Points",
+        "text": "Body za nepřátele jsou společné: na vyšší Soulrank i na vzkříšení.",
+        "videt": "zářící koule duší"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Odhodí se poslední karta události, nebo jsou všichni hrdinové Ghost Soul.",
+        "videt": "průsvitní duchové"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; k rámečkům Soul Points a Prohra žádná šipka nevede.",
+    "poznamka": "Cíl výpravy určuje zvolený Quest."
+  }
+}

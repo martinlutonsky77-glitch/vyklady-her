@@ -1,0 +1,39 @@
+{
+  "hra": "Hrady v Burgundsku",
+  "styl": "slunná pozdně středověká Burgundie, ilustrované kopcovité vévodství s vinicemi, teplé okrové, vínové a zelené barvy, dřevěné šestiúhelníkové dílky",
+  "rekvizity": "vévodkyně v tmavě červených šatech s jednoduchou zlatou čelenkou (vždy stejná); dvě její hrací kostky a jedna bílá kostka; deska vévodství z barevných šestiúhelníkových políček s hradem uprostřed; šestiúhelníkové dílky (modrá loď, tmavě zelený hrad); skladiště s čísly; malé čtvercové dílky zboží; kamenný most rozdělený na políčka",
+  "povolene": "číslo 3 u skladiště, číslo 5 na modrém políčku a tečky na kostkách",
+  "alt": "Komiks Hrady v Burgundsku – první tah: hod kostkami, vzetí modré lodi, položení na modré pole, efekt lodě a další hráč",
+  "komiks": [
+    {
+      "nadpis": "Hod",
+      "videt": "Tři hráči hodí kostkami, vévodkyně navíc drží bílou kostku a nese dílek zboží do skladiště.",
+      "veta": "Všichni hodí kostkami a bílá určí skladiště pro zboží z kola."
+    },
+    {
+      "nadpis": "Dvě kostky",
+      "videt": "Vévodkyně ukazuje dvě velké kostky, jedna má tři tečky a druhá pět teček.",
+      "veta": "Padla ti 3 a 5 a každá kostka je jedna akce."
+    },
+    {
+      "nadpis": "Vzít dílek",
+      "videt": "Ze skladiště označeného číslem 3 bere dílek s modrou lodí a pokládá ho do zásoby se třemi místy.",
+      "veta": "Za trojku si vezmeš loď ze skladiště 3 do zásoby."
+    },
+    {
+      "nadpis": "Položit dílek",
+      "videt": "Modrý dílek s lodí dosedá na modré šestiúhelníkové políčko s číslem 5 hned vedle hradu.",
+      "veta": "Za pětku položíš loď na modré pole 5 vedle hradu."
+    },
+    {
+      "nadpis": "Efekt lodě",
+      "videt": "Bere všechny dílky zboží z jednoho skladiště a její figurka na mostě postoupí o jedno políčko.",
+      "veta": "Loď ti dá zboží z jednoho skladiště a posune tě na Mostě."
+    },
+    {
+      "nadpis": "Další hráč",
+      "videt": "Obě kostky leží použité stranou, figurka jiného hráče na mostě čeká na řadu.",
+      "veta": "Kostky jsi využil a hraje další podle pořadí na Mostě."
+    }
+  ]
+}

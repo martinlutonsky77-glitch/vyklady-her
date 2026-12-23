@@ -1,0 +1,45 @@
+{
+  "hra": "Strážci nové země",
+  "styl": "zelené údolí daleké budoucnosti, příroda zarůstá staré ruiny, klidná solarpunková akvarelová ilustrace, listová zelená a jantarová",
+  "rekvizity": "strážkyně údolí s tmavým copem v zeleném kabátku s batohem a holí (vždy stejná); jelen; karty stezky s obrázkem a bez textu; barevné kulaté žetony energie; vějíř karet v ruce; balíček a hromádka karet lícem dolů",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Strážci nové země – čtyři fáze kola, test a konec dne",
+  "schema": {
+    "nadpis": "Kolo strážce",
+    "usporadani": "vlevo čtyři očíslované rámečky fází ve smyčce, vpravo velký rámeček Test, dole široký rámeček Konec dne",
+    "ramecky": [
+      {
+        "nadpis": "1 Stezka",
+        "text": "Táhni 1 kartu stezky a dej ji do zóny podle šipky.",
+        "videt": "karta s jelenem"
+      },
+      {
+        "nadpis": "2 Tahy",
+        "text": "Zahraj kartu, udělej akci, nebo si odpočiň a tahy ukonči.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "3 Cesta",
+        "text": "Máš-li v krajině dost postupu a nic nebrání, můžeš putovat dál.",
+        "videt": "stezka údolím"
+      },
+      {
+        "nadpis": "4 Obnova",
+        "text": "Dober 1 kartu, doplň energii a připrav vyčerpané karty.",
+        "videt": "ranní slunce"
+      },
+      {
+        "nadpis": "Test",
+        "text": "Energie + symboly z karet + karta výzvy proti obtížnosti. Pak vyhodnoť symbol.",
+        "videt": "karta výzvy a žetony"
+      },
+      {
+        "nadpis": "Konec dne",
+        "text": "Táboření, prázdný balíček, 3. zranění, nebo pokyn z knihy.",
+        "videt": "stan a táborák"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 zpět k 1; od kroku 2 vede jedna šipka k rámečku Test; k rámečku Konec dne žádná šipka nevede.",
+    "poznamka": "Balíček je tvoje výdrž: únava z něj ubírá karty."
+  }
+}

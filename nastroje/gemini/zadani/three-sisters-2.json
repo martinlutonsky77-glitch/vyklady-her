@@ -1,0 +1,50 @@
+{
+  "hra": "Three Sisters",
+  "styl": "slunná zahrádka za domem, jemný akvarel, svěží zelená, máslově žlutá a terakota, dřevěné záhony a včelí úly",
+  "rekvizity": "kostky s tečkami, dřevěný rondel, konev, kůlna, hvězdička, dýně, stuha za vítězství",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Three Sisters – čtyři kroky kola, řetězy bonusů a bodování po osmi kolech",
+  "schema": {
+    "nadpis": "Kolo a řetěz odměn",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, uprostřed dva rámečky Hvězdička zboží a Dvě dýně, dole široký rámeček Konec a body",
+    "ramecky": [
+      {
+        "nadpis": "1 Hod",
+        "text": "Kostky seskupíte podle čísel a rozložíte na rondel od nejnižší.",
+        "videt": "kostky na rondelu"
+      },
+      {
+        "nadpis": "2 Tvoje kostka",
+        "text": "Vezmeš jednu: akce v záhonu podle čísla a akce podle políčka rondelu.",
+        "videt": "ruka s kostkou"
+      },
+      {
+        "nadpis": "3 Společná kostka",
+        "text": "Všichni použijí nejnižší zbylou kostku, opět obě akce.",
+        "videt": "jedna kostka a několik tužek"
+      },
+      {
+        "nadpis": "4 Událost",
+        "text": "Kůlna, déšť nebo farmářský trh pro všechny.",
+        "videt": "dešťový mrak a kůlna"
+      },
+      {
+        "nadpis": "Hvězdička zboží",
+        "text": "Zaškrtnutá hvězdička dá bonusovou akci, ale nikdy v zahradě.",
+        "videt": "zlatá hvězdička"
+      },
+      {
+        "nadpis": "Dvě dýně",
+        "text": "Dvě sklizené sousední dýně dají akci trvalky mezi nimi.",
+        "videt": "dvě dýně a mezi nimi květina"
+      },
+      {
+        "nadpis": "Konec a body",
+        "text": "Po 8 kolech body za kukuřici, fazole, trvalky, včelín, ovoce a kůlnu.",
+        "videt": "stuha za vítězství"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 zpět k 1; od 4 vede jedna šipka ke Konci a bodům; k rámečkům Hvězdička zboží a Dvě dýně žádná šipka nevede.",
+    "poznamka": "Číslo kostky můžeš upravit kompostem, za každý kus o 1."
+  }
+}

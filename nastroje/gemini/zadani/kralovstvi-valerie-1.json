@@ -1,0 +1,39 @@
+{
+  "hra": "Království Valerie",
+  "styl": "veselé pohádkové středověké království, malované karty, sytě modrá, zlatá a zelená, teplé denní světlo",
+  "rekvizity": "mladý kralevic v modrém plášti se zlatou sponou (vždy stejný); dvě bílé hrací kostky; karty občanů s malovanými postavami bez textu; herold s trubkou; žetony zlata jako mince; lukostřelec v zelené kápi na kartě",
+  "povolene": "tečky na kostkách",
+  "alt": "Komiks Království Valerie – první tah: hod, sklizeň, Herold, získání zlata, najmutí Lukostřelce a předání kostek",
+  "komiks": [
+    {
+      "nadpis": "Hod",
+      "videt": "Kralevic hodil dvě kostky, na jedné jsou tři tečky a na druhé pět.",
+      "veta": "Padne 3 a 5, aktivují se občané s čísly 3, 5 a 8."
+    },
+    {
+      "nadpis": "Sklizeň",
+      "videt": "Kralevic u stolu ukazuje na levou polovinu své karty, soupeři ukazují na pravou polovinu svých karet.",
+      "veta": "Na tahu bereš levou schopnost občanů, ostatní berou pravou."
+    },
+    {
+      "nadpis": "Herold",
+      "videt": "Spoluhráč bez probuzené karty dostává od herolda s trubkou jednu minci.",
+      "veta": "Nemáš-li aktivního občana, Herold ti dá 1 zdroj dle volby."
+    },
+    {
+      "nadpis": "První akce",
+      "videt": "Kralevic má před sebou tři mince a bere čtvrtou, vedle leží karta lukostřelce.",
+      "veta": "Máš 3 zlata a chceš Lukostřelce za 4, vezmeš si 1 zlato."
+    },
+    {
+      "nadpis": "Druhá akce",
+      "videt": "Kralevic odevzdává čtyři mince a přikládá kartu lukostřelce ke svým kartám.",
+      "veta": "Zaplatíš 4 zlata a najatý občan se aktivuje až příští tah."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Kralevic podává obě kostky hráči po své levici.",
+      "veta": "Zkontroluješ konec hry a předáš kostky doleva."
+    }
+  ]
+}

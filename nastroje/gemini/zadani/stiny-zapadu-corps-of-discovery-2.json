@@ -1,0 +1,55 @@
+{
+  "hra": "Stíny západu",
+  "styl": "expedice na divoký západ roku 1804, stará ručně kreslená mapa, komiksová ilustrace s tuší, zemité zelené, hnědé a okrové tóny",
+  "rekvizity": "průzkumník v hnědém koženém kabátě s třásněmi a třírohém klobouku (vždy stejný); čtvercová mřížka mapy zakrytá kulatými žetony se sluncem; dřevěné krychličky surovin: modrá voda, hnědé dřevo, červené jídlo, šedý kámen; karty výzev bez textu; plátěný batoh; táborový oheň",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Stíny západu – čtyři kroky tahu, výzvy, soumrak, noc a prohra",
+  "schema": {
+    "nadpis": "Den na výpravě",
+    "usporadani": "vlevo čtyři očíslované rámečky kroků tahu ve smyčce, vpravo pod sebou rámečky Výzva, Za soumraku a Noc, dole široký rámeček Prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Průzkum",
+        "text": "Odkryj 1 cestu kolmo vedle prozkoumané.",
+        "videt": "ruka zvedá žeton"
+      },
+      {
+        "nadpis": "2 Aktivace",
+        "text": "Vezmi, co dává právě odkryté pole. Kopec dá tah navíc.",
+        "videt": "dřevěné krychličky"
+      },
+      {
+        "nadpis": "3 Čas výzvy",
+        "text": "Žeton cesty dej na výzvu nejvíc vlevo, z kopce ho odhoď.",
+        "videt": "karta se žetony"
+      },
+      {
+        "nadpis": "4 Volné akce",
+        "text": "Postav přístřešek, rozdělej oheň nebo použij vybavení.",
+        "videt": "oheň"
+      },
+      {
+        "nadpis": "Výzva",
+        "text": "Plný počet žetonů: odhoď suroviny, nebo selži. Pak zkontroluj únavu.",
+        "videt": "plátěný batoh"
+      },
+      {
+        "nadpis": "Za soumraku",
+        "text": "Po 3 výzvách odhoď 1 jídlo.",
+        "videt": "zapadající slunce"
+      },
+      {
+        "nadpis": "Noc",
+        "text": "Hrozba, když není nestvůra, 3 nové výzvy a příprava karet.",
+        "videt": "měsíc nad táborem"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Chybí voda k odhození, za soumraku jídlo, nebo nejde doplnit řadu výzev.",
+        "videt": "prázdná čutora"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 zpět k 1; od kroku 3 vede jedna šipka k rámečku Výzva; dál Výzva → Za soumraku → Noc; k rámečku Prohra žádná šipka nevede.",
+    "poznamka": "Cíl výpravy určuje zvolená kapitola."
+  }
+}

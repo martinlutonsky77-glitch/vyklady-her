@@ -1,0 +1,49 @@
+{
+  "hra": "Middara",
+  "styl": "temná moderní fantasy s anime nádechem, ruiny porostlé zářícími krystaly, fialová, modrá a jantarová, ostré linky",
+  "rekvizity": "karty iniciativy, figurka dobrodruha, kamenný netvor, žeton hodin, vlajka cíle, mince",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Middara – kolo Crawl Mode od Initiative Track po Restore a Shop and Train",
+  "schema": {
+    "nadpis": "Kolo v Crawl Mode",
+    "usporadani": "šest očíslovaných rámečků ve dvou řadách po třech, čtou se zleva doprava, pod nimi široký rámeček Výhra a prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Initiative Track",
+        "text": "Zamíchejte karty všech figur do řady.",
+        "videt": "karty v řadě"
+      },
+      {
+        "nadpis": "2 Tah figury",
+        "text": "Hraje první karta. Dobrodruh utrácí SP, nepřítel jde podle AI Steps.",
+        "videt": "dobrodruh a netvor"
+      },
+      {
+        "nadpis": "3 Další figury",
+        "text": "Hrají karty po řadě, Defeated figury z ní mizí.",
+        "videt": "další karta"
+      },
+      {
+        "nadpis": "4 Konec kola",
+        "text": "Zkontrolujte Urgency a zamíchejte Initiative Track znovu.",
+        "videt": "žeton hodin"
+      },
+      {
+        "nadpis": "5 End Condition",
+        "text": "Po splnění přečtěte odměnu a proveďte Restore.",
+        "videt": "vlajka"
+      },
+      {
+        "nadpis": "6 Shop and Train",
+        "text": "Utraťte Gold za Items a XP za Disciplines a jděte dál.",
+        "videt": "mince a kniha"
+      },
+      {
+        "nadpis": "Výhra a prohra",
+        "text": "Scénář vyhrajete v poslední Scene. 4. Urgency token znamená prohru.",
+        "videt": "brána a padlý meč"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4, od 4 zpět k 1, od 3 k 5 a od 5 k 6. K rámečku Výhra a prohra žádná šipka nevede."
+  }
+}

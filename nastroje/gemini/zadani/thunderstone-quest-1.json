@@ -1,0 +1,38 @@
+{
+  "hra": "Thunderstone Quest",
+  "styl": "klasická hrdinská fantasy, teplá vesnice s lucernami proti chladně modré kobce, bohatě malované karty, kámen a dřevo",
+  "rekvizity": "mladý dobrodruh s hnědými vlasy v zeleném plášti (vždy stejný); karty s obrázky bez textu; lucerna; krátký meč; zlaté mince; netvor z kobky podobný velkému ještěrovi; starobylé klíče",
+  "alt": "Komiks Thunderstone Quest – ruka, nákup ve Village, světlo v Dungeonu, souboj, zranění a Guardian Keys",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Dobrodruh drží vějíř karet a rozhlíží se mezi cestou do vesnice a vchodem do kobky.",
+      "veta": "V tahu si vybereš: Village, nebo Dungeon."
+    },
+    {
+      "nadpis": "Village",
+      "videt": "Na tržišti dobrodruh platí mincemi a bere jednu kartu hrdiny.",
+      "veta": "Ve Village smíš koupit jen jednu kartu, třeba hrdinu."
+    },
+    {
+      "nadpis": "Light",
+      "videt": "Dobrodruh s rozsvícenou lucernou schází po schodech do tmavé kobky.",
+      "veta": "V Dungeonu potřebuješ Light za každou místnost na cestě."
+    },
+    {
+      "nadpis": "Souboj",
+      "videt": "Dobrodruh s mečem stojí proti ještěřímu netvorovi.",
+      "veta": "Útok porovnáš se životy monstra a remíza je tvoje výhra."
+    },
+    {
+      "nadpis": "Wounds",
+      "videt": "Dobrodruh si ovazuje ruku, v druhé drží o kartu méně.",
+      "veta": "Každý Wound ti ubere život a příště si lízneš méně karet."
+    },
+    {
+      "nadpis": "Guardian Keys",
+      "videt": "Čtyři starobylé klíče leží v řadě vedle sebe a za nimi se probouzí obrovský kamenný strážce.",
+      "veta": "Čtvrtý Guardian Key přivolá strážce a blíží se konec."
+    }
+  ]
+}

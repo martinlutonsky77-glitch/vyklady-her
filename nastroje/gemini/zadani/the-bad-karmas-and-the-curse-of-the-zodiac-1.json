@@ -1,0 +1,38 @@
+{
+  "hra": "The Bad Karmas and the Curse of the Zodiac",
+  "styl": "barevná akční animovaná fantasy, obří nebeští polobozi se souhvězdími, noční fialová a tyrkysová se zářivě oranžovou, hrací plán rozdělený na zóny",
+  "rekvizity": "mladá hrdinka s krátkými rudými vlasy, zelenou bundou a štítem (vždy stejná) a její figurka; obří beraní polobůh Boss se zahnutými rohy (vždy stejný); hrací plán se zónami; telefon s aplikací bez textu; svítící chytrá kostka",
+  "alt": "Komiks The Bad Karmas – první tah: plánování, Stance, Intention Bosse, pohyb, akce a tah Bosse",
+  "komiks": [
+    {
+      "nadpis": "Planning",
+      "videt": "Hrdinka a její tři spoluhráči se nad stolem domlouvají, na telefonu je řada čtyř portrétů bez textu.",
+      "veta": "V Planning společně zvolíte pořadí tahů na Timeline."
+    },
+    {
+      "nadpis": "Stance",
+      "videt": "Hrdinku obklopuje vír vzduchu, lehce nadskočí.",
+      "veta": "Zvolíš si Stance, například Air ti přidá 1 k pohybu."
+    },
+    {
+      "nadpis": "Intention",
+      "videt": "Na telefonu svítí symbol útoku s beraními rohy, nad plánem se tyčí Boss a hrdinka se dívá na displej.",
+      "veta": "Aplikace ukáže Intention, tedy co Boss v tomto kole chystá."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Figurka hrdinky se posouvá o dvě zóny směrem k figurce Bosse, cesta je vyznačena dvěma stopami.",
+      "veta": "Pohneš se nejvýš o 2 zóny, tady přímo k Bossovi."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Hrdinka klepne na telefon a hodí svítící kostkou.",
+      "veta": "Vybereš akci a potvrdíš ji, kostkou hodíš jen když to chce."
+    },
+    {
+      "nadpis": "Boss turn",
+      "videt": "Aplikace na telefonu zazáří, Boss se otáčí a švihne rohy směrem k hrdince.",
+      "veta": "Aplikace vyhodnotí zásah a Boss zahraje tah podle Intention."
+    }
+  ]
+}

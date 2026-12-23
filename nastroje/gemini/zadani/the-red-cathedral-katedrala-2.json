@@ -1,0 +1,54 @@
+{
+  "hra": "Katedrála (The Red Cathedral)",
+  "styl": "staré Rusko 16. století, stavba pestré katedrály s cibulovými kupolemi, lešení, teplá cihlově červená, zlatá a smaragdová, ilustrace jako z iluminovaného rukopisu",
+  "rekvizity": "stavitel, červené praporky, karty částí katedrály, kruhové tržiště s barevnými kostkami, rubly",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Katedrála – tři akce tahu, volitelné akce za prestiž a konec hry",
+  "schema": {
+    "nadpis": "V každém tahu zahraješ jednu ze tří akcí",
+    "usporadani": "nahoře tři vysoké stejně velké rámečky A, B, C vedle sebe, pod nimi široký rámeček Kdykoli v tahu a úplně dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "A Zamluvit část",
+        "text": "Prapor na základnu nebo nad kartu s praporem. Dílek dáš do dílny.",
+        "videt": "praporek na kartě základny"
+      },
+      {
+        "nadpis": "A Dílek",
+        "text": "Lícem dolů zdarma, nebo lícem nahoru za rubly.",
+        "videt": "dva čtvercové dílky, jeden obrázkem nahoru a jeden rubem"
+      },
+      {
+        "nadpis": "B Stavět",
+        "text": "Až 3 kusy materiálu na karty s tvým praporem.",
+        "videt": "kostky materiálu na kartě"
+      },
+      {
+        "nadpis": "B Hotová část",
+        "text": "Dá body uznání a rubly. Cizí nedokončené části pod ní ztratí body uznání.",
+        "videt": "dostavěná kupole"
+      },
+      {
+        "nadpis": "B Ozdoby",
+        "text": "Ozdoby se šperky dávají body prestiže.",
+        "videt": "zdobené dveře s drahokamem"
+      },
+      {
+        "nadpis": "C Tržiště",
+        "text": "Posuneš kostku, vezmeš zdroje, využiješ vliv a dílek. Pak kostky na poli přehodíš.",
+        "videt": "kruhové tržiště s kostkami"
+      },
+      {
+        "nadpis": "Kdykoli v tahu",
+        "text": "Ztrať 1 bod prestiže a vezmi 2 rubly, nebo přehoď kostky na jednom poli.",
+        "videt": "mince a kostky"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Kdo dokončí svou 6. část, spustí konec. Ostatní mají ještě tah, pak se bodují věže.",
+        "videt": "hotová katedrála"
+      }
+    ],
+    "sipky": "žádné šipky mezi akcemi A, B a C ani k rámečku Kdykoli v tahu; rámečky se stejným písmenem jsou pod sebou v jednom sloupci bez šipek. Žádná šipka nevede ani ke Konci hry."
+  }
+}

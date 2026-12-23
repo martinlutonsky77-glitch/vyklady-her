@@ -1,0 +1,60 @@
+{
+  "hra": "Shadow Kingdoms of Valeria",
+  "styl": "temné heroické fantasy království, kamenné svatyně s barevnými ohni, sytá fialová, zlatá a tmavě modrá, malovaná deskovková ilustrace",
+  "rekvizity": "strážkyně v tmavě modré kápi s holí a lucernou (vždy stejná); barevné šestistěnné kostky vojska; pět kamenných svatyní a vojenský tábor se stany; zlaté mince; drahokamy; karty bitevních plánů s obrázkem a bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Shadow Kingdoms of Valeria – tah: pět svatyní nebo tábor, doplnění kostek a konec hry",
+  "schema": {
+    "nadpis": "Kam se v tahu vydáš",
+    "usporadani": "nahoře uprostřed rámeček Tvůj tah, pod ním řada pěti stejných rámečků svatyní a vedle nich šestý rámeček Camp, dole vlevo rámeček Doplnění a dole vpravo rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "Tvůj tah",
+        "text": "Wardena přesuneš na jedno místo: do některé Shrine, nebo do Camp.",
+        "videt": "strážkyně na rozcestí"
+      },
+      {
+        "nadpis": "Gem",
+        "text": "Vezmeš kostku a 1 drahokam, máš-li na něj místo.",
+        "videt": "drahokam"
+      },
+      {
+        "nadpis": "Magic",
+        "text": "Vezmeš kostku a obsadíš Award, nebo získáš 2 magie.",
+        "videt": "zářící medaile"
+      },
+      {
+        "nadpis": "Champions",
+        "text": "Vezmeš kostku a koupíš šampiona se slevou kostky.",
+        "videt": "rytíř"
+      },
+      {
+        "nadpis": "Gold",
+        "text": "Vezmeš kostku a získáš tolik zlata, kolik je její sleva.",
+        "videt": "zlaté mince"
+      },
+      {
+        "nadpis": "Tactics",
+        "text": "Vezmeš kostku a se slevou zarezervuješ Battle Plan.",
+        "videt": "mapa a karta"
+      },
+      {
+        "nadpis": "Camp",
+        "text": "Kostku nebereš: svými kostkami splníš Battle Plan.",
+        "videt": "vojenské stany"
+      },
+      {
+        "nadpis": "Doplnění",
+        "text": "Na začátku tahu: je-li kostek nejvýš jako hráčů, doplní se všechny Shrines.",
+        "videt": "plátěný pytlík s kostkami"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 7. splněném Battle Planu kohokoli se dohraje kolo a sečtou se body.",
+        "videt": "koruna vítěze"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou od rámečku Tvůj tah ke každému z šesti míst (Gem, Magic, Champions, Gold, Tactics, Camp); mezi místy, k rámečku Doplnění a k rámečku Konec hry žádná šipka nevede.",
+    "poznamka": "Síla v bitvě je nejvýš tvůj Influence."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Stars of Akarios",
+  "styl": "space opera, stíhací lodě mezi asteroidy a barevnými mlhovinami, tmavě modré pozadí, zářivé tyrkysové a oranžové akcenty",
+  "rekvizity": "pilotka s krátkými fialovými vlasy v oranžové kombinéze (vždy stejná); její stíhací loď bílá s modrým pruhem; nepřátelská loď tmavě červená; černé akční kostky se symboly; hráčská deska s políčky na kostky; modrý štít jako zářící bublina; mapa z šestiúhelníků",
+  "alt": "Komiks Stars of Akarios – hod akčními kostkami, pohyb, útok, zranění, stress a tah nepřátel",
+  "komiks": [
+    {
+      "nadpis": "Hod",
+      "videt": "Pilotka v kokpitu hází přesně čtyřmi černými kostkami.",
+      "veta": "Na začátku kola hodíš čtyřmi action dice."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Pilotka pokládá jednu kostku na desku, bílá loď přelétá po šestiúhelnících blíž k červené lodi.",
+      "veta": "Kostku Move položíš na desku a loď hned letí."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Bílá loď střílí na červenou, pilotka otáčí jednu kartu bez textu z balíčku.",
+      "veta": "K damage přičteš kartu z Modifier decku."
+    },
+    {
+      "nadpis": "Zranění",
+      "videt": "Modrá bublina štítu kolem červené lodi praská a střela zasahuje trup.",
+      "veta": "Zásah ubere nejdřív shield a teprve potom hull."
+    },
+    {
+      "nadpis": "Stress",
+      "videt": "Pilotka si otírá čelo a pokládá kostku s bleskem, ukazatel napětí na desce stoupá o jeden dílek.",
+      "veta": "Kostka Stress poslouží jako Wild, ale stress stoupne o 1."
+    },
+    {
+      "nadpis": "Nepřátelé",
+      "videt": "Červená loď se otáčí k bílé lodi a pálí, vedle leží otočená karta s řadou ikon bez textu.",
+      "veta": "Nepřátelé pak plní svou combat card zleva doprava."
+    }
+  ]
+}

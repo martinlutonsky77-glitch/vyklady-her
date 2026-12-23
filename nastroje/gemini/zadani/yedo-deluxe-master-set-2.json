@@ -1,0 +1,55 @@
+{
+  "hra": "Yedo: Deluxe Master Set",
+  "styl": "historické japonské město Edo, styl dřevořezu, indigo, rumělka a zlatá na krémovém papíře, lucerny a dřevěné domy, bez násilí",
+  "rekvizity": "kulatý ukazatel kol, dražební vějíř, svitek, figurka učedníka, lucerna, váček mincí, meč v pochvě",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Yedo – sedm fází kola, další kolo a konec hry",
+  "schema": {
+    "nadpis": "Sedm fází kola",
+    "usporadani": "sedm očíslovaných rámečků ve dvou řadách, čtyři nahoře a tři dole, dole vpravo výrazný rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Preparation",
+        "text": "Posun kola a doplnění Church. V 1. kole se přeskočí.",
+        "videt": "kulatý ukazatel"
+      },
+      {
+        "nadpis": "2 Bidding",
+        "text": "Aukce, nebo vypadneš přes Egress a vezmeš 3 Mon.",
+        "videt": "dražební vějíř"
+      },
+      {
+        "nadpis": "3 Event",
+        "text": "Doplní se Market a odhalí Event Card.",
+        "videt": "svitek"
+      },
+      {
+        "nadpis": "4 Assign",
+        "text": "Po jednom rozmísti své Disciples.",
+        "videt": "figurka učedníka"
+      },
+      {
+        "nadpis": "5 Watch Patrol",
+        "text": "Hlídka se posune a zatýká. V posledním kole odpadá.",
+        "videt": "lucerna"
+      },
+      {
+        "nadpis": "6 Trade",
+        "text": "Jen s Disciple v Tavern nebo Market.",
+        "videt": "dvě ruce s kartami"
+      },
+      {
+        "nadpis": "7 Actions",
+        "text": "Po jednom Disciple: Mission, nebo akce.",
+        "videt": "váček mincí"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po posledním kole závěrečné bodování.",
+        "videt": "brána v zapadajícím slunci"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 → 6 → 7; od 7 obloukem zpět k 1 a od 7 jedna šipka k rámečku Konec hry.",
+    "poznamka": "Po akci se Disciple vrací do Clan House."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "hra": "Too Many Bones: Undertow",
+  "styl": "fantasy kostková výprava na mořském pobřeží, vory a trosky, tyrkysová voda, rezavá a písková, malí hrdinové s velkými kostkami",
+  "rekvizity": "malý podsaditý hrdina gearlok s velkýma ušima, ryšavými vousy a koženou vestou (vždy stejný); druhá gearločka s modrým šátkem; drobní mořští záporáci s klepety; šestiúhelníková bojová podložka s mřížkou polí; barevné kostky se symboly; malá dřevěná bedna",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Komiks Too Many Bones – první den: Encounter, síla souboje, iniciativa, Dex, Backup Plan a odměny",
+  "komiks": [
+    {
+      "nadpis": "Encounter",
+      "videt": "Gearlok otáčí vrchní kartu setkání, gearločka mu nahlíží přes rameno.",
+      "veta": "Den začne kartou Encounter a tou si vyberete, co uděláte."
+    },
+    {
+      "nadpis": "Síla souboje",
+      "videt": "Na podložku nastupují přesně dva drobní záporáci, proti nim stojí oba hrdinové.",
+      "veta": "Body Baddies jsou den krát hrdinové: tady 1 × 2 = 2."
+    },
+    {
+      "nadpis": "Iniciativa",
+      "videt": "Oba hrdinové hodí kostkami, malé žetony vedle podložky se řadí pod sebe.",
+      "veta": "Hodíte iniciativu a hraje se od nejvyšší hodnoty."
+    },
+    {
+      "nadpis": "Dex",
+      "videt": "Gearlok popojde o jedno pole a v ruce drží přesně tři kostky.",
+      "veta": "Dex 4: ujdeš jedno pole a hodíš ještě až 3 kostky."
+    },
+    {
+      "nadpis": "Backup Plan",
+      "videt": "Gearlok odkládá jednu kostku se symbolem kosti na svou desku stranou.",
+      "veta": "Kostky Bones jdou do Backup Planu, vejde se jich 5."
+    },
+    {
+      "nadpis": "Odměny",
+      "videt": "Záporáci zmizeli, hrdinové otevírají bednu s kořistí a radují se.",
+      "veta": "Po vítězství získáte odměny a pak přijde Recovery."
+    }
+  ]
+}

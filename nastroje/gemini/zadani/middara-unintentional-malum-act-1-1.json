@@ -1,0 +1,38 @@
+{
+  "hra": "Middara",
+  "styl": "temná moderní fantasy s anime nádechem, ruiny porostlé zářícími krystaly, fialová, modrá a jantarová, ostré linky",
+  "rekvizity": "mladá dobrodružka s krátkými tmavými vlasy v kožené bundě s mečem (vždy stejná); kamenný netvor se svítícíma očima; řada karet iniciativy bez textu; tři modré žetony energie; bojové kostky; herní mapa ze čtverců",
+  "alt": "Komiks Middara – první tah dobrodruha: Initiative, stavové efekty, Refresh, Move, Attack a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Initiative Track",
+      "videt": "Hráči míchají karty a vykládají je do řady, první karta patří dobrodružce.",
+      "veta": "Zamíchané karty Initiative určí, kdo hraje první."
+    },
+    {
+      "nadpis": "Začátek tahu",
+      "videt": "Dobrodružka vstává a prohlíží si sama sebe, kolem ní slabá záře efektu.",
+      "veta": "Nejdřív projdeš Start of Turn a své Status efekty."
+    },
+    {
+      "nadpis": "Refresh",
+      "videt": "Před dobrodružkou leží přesně tři modré žetony energie a narovnává otočenou kartu.",
+      "veta": "V prvním tahu SP nedoplňuješ, máš obvykle 3 ze setupu."
+    },
+    {
+      "nadpis": "Move",
+      "videt": "Dobrodružka odevzdává jeden modrý žeton a běží po čtvercích k netvorovi, dva žetony jí zbývají.",
+      "veta": "Za 1 SP provedeš Move, a to jen jednou za tah."
+    },
+    {
+      "nadpis": "Attack",
+      "videt": "Dobrodružka odevzdává dva modré žetony, hází kostky a sekne po netvorovi.",
+      "veta": "Za 2 SP útočíš: výsledek aspoň na Defense znamená zásah."
+    },
+    {
+      "nadpis": "End of Turn",
+      "videt": "Dobrodružka bez žetonů ustupuje, v řadě karet se rozsvítí další karta.",
+      "veta": "SP jsou pryč, tah končí a hraje další karta v řadě."
+    }
+  ]
+}

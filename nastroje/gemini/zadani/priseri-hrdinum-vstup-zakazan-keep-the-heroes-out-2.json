@@ -1,0 +1,65 @@
+{
+  "hra": "Příšeří: Hrdinům vstup zakázán",
+  "styl": "veselá kreslená fantasy, útulné kamenné podzemí s pochodněmi, roztomilé příšery jako kladní hrdinové, teplá fialová, oranžová a tyrkysová, tlusté obrysy",
+  "rekvizity": "krysák, hrdinové jako malí nafoukaní dobrodruzi, truhlice, past, pochodeň",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Příšeří – pět kroků tahu, kontroly při vpádu hrdinů a zteč",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "horní řada pět očíslovaných rámečků kroků tahu, dolní řada pět rámečků vpádu hrdinů: Pasti, Povzbuzení, Příšera, Truhlice, Zteč",
+    "ramecky": [
+      {
+        "nadpis": "1 Karty",
+        "text": "Hraješ karty z ruky jednu po druhé.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "2 Nabídka",
+        "text": "Za každou odhozenou kartu z ruky obnovíš nabídku kořisti.",
+        "videt": "vyložené karty"
+      },
+      {
+        "nadpis": "3 Dobrání",
+        "text": "Zahrané karty odhodíš a dobereš do 5.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "4 Vpád",
+        "text": "Otočíš karty nepřátel. Hrdinové se nasadí a pozdraví.",
+        "videt": "hrdina na schodech"
+      },
+      {
+        "nadpis": "5 Konec tahu",
+        "text": "Žeton aktivního hráče pošli doleva.",
+        "videt": "kulatý žeton"
+      },
+      {
+        "nadpis": "Pasti",
+        "text": "Každá past dá hrdinovi 1 zranění.",
+        "videt": "past"
+      },
+      {
+        "nadpis": "Povzbuzení",
+        "text": "Hrdina probudí unavené hrdiny v místnosti.",
+        "videt": "probouzející se hrdina"
+      },
+      {
+        "nadpis": "Příšera",
+        "text": "Hrdina se unaví a příšera dostane 1 zranění.",
+        "videt": "krysák před hrdinou"
+      },
+      {
+        "nadpis": "Truhlice",
+        "text": "U truhlice: dost aktivních hrdinů ji vyrabuje, jinak čekají na posily.",
+        "videt": "truhlice"
+      },
+      {
+        "nadpis": "Zteč",
+        "text": "Aktivní hrdinové postoupí k Pokladnici a kontroly začnou od Pastí.",
+        "videt": "běžící hrdinové"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5; od 4 dolů k Pastem; dole Pasti → Povzbuzení → Příšera → Truhlice → Zteč a od Zteče oblouk zpět k Pastem. Od 5 k dolní řadě žádná šipka nevede.",
+    "poznamka": "Prohra: otevřená truhlice o hodnotě 4. Výhra: přežijete dvě vlny karet nepřátel."
+  }
+}

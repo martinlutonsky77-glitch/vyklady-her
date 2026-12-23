@@ -1,0 +1,39 @@
+{
+  "hra": "The Search for Planet X",
+  "styl": "astronomická observatoř, noční obloha se souhvězdími, tmavě modrá a zlatá, jemná retro vědecká ilustrace",
+  "rekvizity": "astronomka s kulatými brýlemi a vlasy v drdolu v hořčicovém svetru (vždy stejná); tablet s hvězdnou mapou; kruh dvanácti sektorů kolem Slunce; list poznámek bez textu; dalekohled; asteroidy, kometa, mračno",
+  "povolene": "číslo 2 na obrazovce tabletu",
+  "alt": "Komiks The Search for Planet X – od stopy přes průzkum, konferenci, teorii a zaměření k lokalizaci planety X",
+  "komiks": [
+    {
+      "nadpis": "Research",
+      "videt": "Astronomka se ptá tabletu, na obrazovce je obrázek asteroidu; zapisuje si poznámku.",
+      "veta": "Research stojí 1 čas a aplikace ti dá obecnou stopu."
+    },
+    {
+      "nadpis": "Survey",
+      "videt": "Astronomka dalekohledem prohlíží tři sousední sektory kruhu, na tabletu je číslo 2 vedle asteroidu.",
+      "veta": "Survey ti řekne, kolik objektů jednoho typu je v rozsahu."
+    },
+    {
+      "nadpis": "Obloha",
+      "videt": "Nad kruhem sektorů se posouvá osvětlená polovina, na tabletu svítí vykřičník.",
+      "veta": "Země se pootočí, obloha se posune a občas přijde konference."
+    },
+    {
+      "nadpis": "Teorie",
+      "videt": "Astronomka pokládá jeden žeton lícem dolů na jeden sektor kruhu.",
+      "veta": "Ve fázi teorií vsadíš na objekt v sektoru; chyba stojí 1 čas."
+    },
+    {
+      "nadpis": "Target",
+      "videt": "Dalekohled míří na jediný sektor a v kuželu světla se objeví mračno.",
+      "veta": "Target za 4 časy prozradí přesný obsah jednoho sektoru."
+    },
+    {
+      "nadpis": "Planeta X",
+      "videt": "Astronomka nadšeně ukazuje na tmavou planetu v jednom sektoru, po stranách asteroid a kometa.",
+      "veta": "Správně určíš planetu X i oba sousedy a spustíš konec hry."
+    }
+  ]
+}

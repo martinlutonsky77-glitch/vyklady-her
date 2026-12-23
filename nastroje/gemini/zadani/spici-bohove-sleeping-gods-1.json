@@ -1,0 +1,38 @@
+{
+  "hra": "Spící bohové",
+  "styl": "dobrodružná plavba dvacátých let po tajemném moři s ostrovy a starými bohy, akvarelová knižní ilustrace, mořská modrá a teplá okrová",
+  "rekvizity": "kapitánka s hnědými vlasy pod námořnickou čepicí v tmavě modrém kabátu (vždy stejná); malý parník s komínem; atlas s mořem a ostrovy; karty schopností bez textu; dřevěné žetony rozkazů; kapitánský žeton s kotvou",
+  "alt": "Komiks Spící bohové – jeden tah: lodní akce, událost, cestování, průzkum, zkouška a předání tahu",
+  "komiks": [
+    {
+      "nadpis": "Lodní akce",
+      "videt": "Kapitánka přesouvá malou figurku na plánku lodi z jedné místnosti do druhé, na stole přibývá karta a žeton.",
+      "veta": "Přesuneš figurku na jiné místo lodi a vyhodnotíš ho."
+    },
+    {
+      "nadpis": "Událost",
+      "videt": "Kapitánka otáčí vrchní kartu událostí, nad lodí se stahují bouřkové mraky.",
+      "veta": "Odhalíš kartu události, přečteš ji a vyhodnotíš."
+    },
+    {
+      "nadpis": "Cestování",
+      "videt": "Parník pluje po mapě v atlasu od ostrova k ostrovu.",
+      "veta": "První ze dvou akcí může být třeba plavba lodí."
+    },
+    {
+      "nadpis": "Průzkum",
+      "videt": "Kapitánka na břehu ostrova otevírá tlustou knihu příběhů u staré sochy.",
+      "veta": "Průzkum lokace otevře příběh v knize."
+    },
+    {
+      "nadpis": "Zkouška",
+      "videt": "Kapitánka a dva námořníci táhnou lano, vedle leží otočená karta bez textu.",
+      "veta": "Zkoušku zvládneš, když dosáhneš jejího čísla."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Kapitánka podává kapitánský žeton s kotvou hráči po levici.",
+      "veta": "Předáš kapitánský žeton hráči po levici."
+    }
+  ]
+}

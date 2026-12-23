@@ -1,0 +1,50 @@
+{
+  "hra": "Hoplomachus: Victorum",
+  "styl": "antická aréna s mýtickým nádechem, písek, bronz a mramor, syté vínové, zlaté a tyrkysové barvy, figurky jako ploché kovové žetony na šestiúhelnících",
+  "rekvizity": "stan tábora, karta události, soupeřův tmavý žeton, tvůj tyrkysový žeton, přesýpací hodiny, bronzová přilba hrdiny",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Hoplomachus: Victorum – cesta, událost, boj se střídáním tahů, úklid a cíl kampaně",
+  "schema": {
+    "nadpis": "Kolo kampaně",
+    "usporadani": "nahoře v řadě rámečky 1 a 2, pod nimi velká skupina Boj se dvěma rámečky vedle sebe Tah soupeře a Tvůj tah, níže rámeček 3, vpravo nahoře rámeček Spectate, dole široký rámeček Konec kampaně",
+    "ramecky": [
+      {
+        "nadpis": "1 Travel Phase",
+        "text": "Posuneš encampment na sousední místo.",
+        "videt": "mapa a stan"
+      },
+      {
+        "nadpis": "2 Event Phase",
+        "text": "Přečteš kartu místa. Sport a Bloodshed jsou boje, Opportunity je úkol.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "Tah soupeře",
+        "text": "Jde vždy první: nasazení, tactic, pohyb, schopnosti, útok.",
+        "videt": "tmavý žeton"
+      },
+      {
+        "nadpis": "Tvůj tah",
+        "text": "Stejné kroky. Tahy se střídají, dokud boj neskončí.",
+        "videt": "tyrkysový žeton"
+      },
+      {
+        "nadpis": "3 Cleanup Phase",
+        "text": "Škrtneš týden, po boji vyřešíš odměnu nebo trest a vrátíš vše do tábora.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "Spectate",
+        "text": "Událost jen přihlížíš: Scion Influence stoupne, hrdina se vyléčí a jde se dál.",
+        "videt": "hrdina sedící v hledišti"
+      },
+      {
+        "nadpis": "Konec kampaně",
+        "text": "Vyhraješ, když porazíš tři Primus a pak Scion. Padlý hrdina bez záchrany znamená konec.",
+        "videt": "vavřínový věnec"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2, od rámečku 2 dolů k Tahu soupeře, mezi Tahem soupeře a Tvým tahem dvě šipky do kruhu, od skupiny Boj k rámečku 3, od rámečku 2 ke Spectate a od rámečku 3 i od Spectate zpět k rámečku 1. Ke Konci kampaně nevede žádná šipka.",
+    "poznamka": "Přijaté Opportunity nezačíná boj, ale i tak se po něm uklidí."
+  }
+}

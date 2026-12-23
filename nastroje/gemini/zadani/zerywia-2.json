@@ -1,0 +1,55 @@
+{
+  "hra": "Zerywia",
+  "styl": "temná slovanská fantasy, mlžné lesy a bažiny, dřevěné modly, tmavě zelená, rezavá a studená modrá, malovaná ilustrace bez krve",
+  "rekvizity": "dřevěná modla se čtyřmi tvářemi, bota, ohniště, mlžný přízrak, černý kámen",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Zerywia – čtyři fáze kola, tah hrdiny, vítězství a prohra",
+  "schema": {
+    "nadpis": "Kolo ve čtyřech fázích",
+    "usporadani": "čtyři velké očíslované rámečky v řadě, pod druhým dva menší rámečky Action a Region Option, dole vlevo rámeček Vítězství a dole vpravo rámeček Prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Sventovit's Phase",
+        "text": "Otoč sochu o 90° a vyhodnoť efekty Start of the Cycle.",
+        "videt": "dřevěná modla"
+      },
+      {
+        "nadpis": "2 Journey Phase",
+        "text": "Čtyři tahy: Dawn, Noon, Dusk a Night.",
+        "videt": "slunce a měsíc"
+      },
+      {
+        "nadpis": "3 Camp Phase",
+        "text": "Všichni najednou táboří a obnovují síly.",
+        "videt": "ohniště"
+      },
+      {
+        "nadpis": "4 Nix's Phase",
+        "text": "Herald, Murk a Threat se šíří, přibude Blackstone.",
+        "videt": "mlžný přízrak a černý kámen"
+      },
+      {
+        "nadpis": "Action",
+        "text": "V tahu zvol Explore, Rest, nebo Use the Harbour.",
+        "videt": "bota, ohniště a loďka"
+      },
+      {
+        "nadpis": "Region Option",
+        "text": "Pak nejvýš jedna možnost oblasti.",
+        "videt": "svatyně"
+      },
+      {
+        "nadpis": "Vítězství",
+        "text": "Splníte cíl scénáře, v hlavním porazíte Heralda.",
+        "videt": "hrdinové se zdviženou pochodní"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Čas dojde: na soše přibude poslední Blackstone.",
+        "videt": "potemnělá modla"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 obloukem zpět k 1; od 2 dolů k Action → Region Option. K rámečkům Vítězství a Prohra žádné šipky nevedou.",
+    "poznamka": "Po neúspěchu v Challenge tah končí bez Region Option."
+  }
+}

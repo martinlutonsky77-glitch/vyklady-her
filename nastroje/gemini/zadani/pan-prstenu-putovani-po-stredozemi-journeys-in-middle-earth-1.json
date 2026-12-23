@@ -1,0 +1,39 @@
+{
+  "hra": "Pán prstenů: Putování po Středozemi",
+  "styl": "epická knižní fantasy, mlhavé kopce, staré kamenné ruiny a lesy, tlumená zelená, okrová a šedomodrá, olejomalba",
+  "rekvizity": "hraničářka s tmavým copem v zeleném plášti s lukem (vždy stejná); mapové díly ze šestiúhelníků; kulaté žetony na mapě s lupou a s okem; tablet s aplikací jako zdroj událostí, bez textu; karty se symbolem listu úspěchu a hvězdy osudu; tmaví skřetí nepřátelé",
+  "povolene": "čísla uvedená ve větách",
+  "alt": "Komiks Pán prstenů: Putování po Středozemi – tah hrdiny: cestování, průzkum, interakce, test, fáze stínu a zotavení",
+  "komiks": [
+    {
+      "nadpis": "Cestování",
+      "videt": "Hraničářka kráčí o dvě políčka k žetonu na mapě.",
+      "veta": "První akcí popojdeš až o 2 políčka."
+    },
+    {
+      "nadpis": "Průzkum",
+      "videt": "Vstupuje na nový díl mapy, žeton s lupou mizí a v dlani jí svítí jedna jiskra inspirace.",
+      "veta": "Vstup na díl s průzkumem ti dá 1 inspiraci, akci nestojí."
+    },
+    {
+      "nadpis": "Interakce",
+      "videt": "Hraničářka poklekne u žetonu a zkoumá starý kámen s runami bez písmen.",
+      "veta": "Druhou akcí prozkoumáš žeton ve svém políčku."
+    },
+    {
+      "nadpis": "Test",
+      "videt": "Vykládá tři karty, na dvou je list a na jedné hvězda, jiskra mění hvězdu v list.",
+      "veta": "Otáčíš karty: inspirací změníš symbol osudu na úspěch."
+    },
+    {
+      "nadpis": "Fáze stínu",
+      "videt": "Stíny skřetů se blíží, hraničářka se brání, nad krajinou tmavne obloha.",
+      "veta": "Po tazích všech hrdinů nepřátelé útočí a roste hrozba."
+    },
+    {
+      "nadpis": "Zotavení",
+      "videt": "Hraničářka u ohně míchá karty a jednu vykládá před sebe.",
+      "veta": "Zamícháš odhozené a ze 2 karet si smíš 1 připravit."
+    }
+  ]
+}

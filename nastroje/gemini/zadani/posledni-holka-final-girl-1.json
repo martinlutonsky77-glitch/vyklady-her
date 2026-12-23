@@ -1,0 +1,39 @@
+{
+  "hra": "Poslední holka (Final Girl)",
+  "styl": "hororový film z letního tábora z osmdesátých let, noční les a chatky u jezera, tlumená modrá s teplým světlem lamp, plakát ze staré videokazety, napětí bez krve",
+  "rekvizity": "táborová vedoucí, mladá žena s culíkem v zeleném tričku s baterkou (vždy stejná); vrah jako vysoká temná silueta v zástěře, na mapě červený čtvereček; oběti jako vyděšení táborníci, na mapě modré kulaté žetony; východ z tábora jako zelené kolečko; mapa tábora s poli spojenými čarami; bílé hrací kostky s hvězdou",
+  "povolene": "číslo 6 na ukazateli času",
+  "alt": "Komiks Poslední holka – jedno kolo: hod hrůzy, pohyb s oběťmi, záchrana, plánování, tah vraha a karta hrůzy",
+  "komiks": [
+    {
+      "nadpis": "Hod",
+      "videt": "Žena zahrála jednu kartu bez textu a hází dvěma bílými kostkami, na jedné je nahoře hvězda.",
+      "veta": "Zahraješ kartu a hodíš tolika kostkami, kolik dovolí tvá hrůza."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Na mapě tábora jde žena po čáře na sousední pole a vede s sebou dva táborníky.",
+      "veta": "Jdeš po spojnicích a s sebou smíš vzít až 2 oběti."
+    },
+    {
+      "nadpis": "Záchrana",
+      "videt": "Žena přivádí dva táborníky k bráně se zeleným kolečkem, oni s úlevou vybíhají ven.",
+      "veta": "Doveď oběti na zelený východ: jsou zachráněné a dostaneš odměnu."
+    },
+    {
+      "nadpis": "Plánování",
+      "videt": "Žena si u lampy bere ze stolu s vyloženými kartami jednu novou kartu do ruky.",
+      "veta": "Za zbylý čas koupíš nové karty a čas se vrátí na 6."
+    },
+    {
+      "nadpis": "Vrah",
+      "videt": "Temná silueta vraha se blíží po čáře k poli s jedním táborníkem, žena to sleduje z vedlejšího pole.",
+      "veta": "Pak táhne vrah: vyhodnotíš jeho akci, útočí nejdřív na oběti."
+    },
+    {
+      "nadpis": "Karta hrůzy",
+      "videt": "Žena obrací vrchní kartu z balíčku lícem nahoru, za oknem chatky blesk.",
+      "veta": "Po akci vraha vyhodnotíš kartu hrůzy, dokud nepřijde finále."
+    }
+  ]
+}

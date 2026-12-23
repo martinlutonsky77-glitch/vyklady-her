@@ -1,0 +1,38 @@
+{
+  "hra": "Wildlands",
+  "styl": "temná fantasy, rozpadlá kamenná kobka, chladná šedá a modrá se sytými barevnými vlajkami na kartách, ostrá komiksová kresba, boj bez krve",
+  "rekvizity": "zlodějka v tmavě zelené kápi (vždy stejná); soupeř, svalnatý gladiátor s přilbou; mapa kobky ze čtvercových polí se zdmi; akční karty s barevnou vlaječkou a portrétem bez textu; zářící modrý krystalový střep; kulaté žetony zranění",
+  "alt": "Komiks Wildlands – první tahy: odhalení, jedna možnost z karty, pohyb, útok, obrana a dobrání",
+  "komiks": [
+    {
+      "nadpis": "Odhalení",
+      "videt": "Zlodějka shazuje plášť stínu a objevuje se jako figurka na poli mapy.",
+      "veta": "Na začátku tahu odhal aspoň jednu skrytou postavu."
+    },
+    {
+      "nadpis": "Jedna karta",
+      "videt": "Zlodějka drží jednu kartu, z ní vedou dvě cesty: bota a červená vlajka, vybírá jen jednu.",
+      "veta": "Každá karta dá jen jednu možnost: pohyb, nebo vlajku."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Zlodějka přeběhne o jedno pole, zeď obchází.",
+      "veta": "Karta se symbolem postavy ji posune o 1 pole, ne skrz zeď."
+    },
+    {
+      "nadpis": "Střelba",
+      "videt": "Zlodějka střílí z praku na gladiátora na viditelném poli, nad kartou modrá vlajka.",
+      "veta": "Modrou vlajkou střílíš na cíl, který tvá postava vidí."
+    },
+    {
+      "nadpis": "Obrana",
+      "videt": "Gladiátor zvedá štít a střela se od něj odráží; vedle karta se zelenou vlajkou.",
+      "veta": "Proti střelbě se soupeř brání zelenou vlajkou."
+    },
+    {
+      "nadpis": "Konec",
+      "videt": "Zlodějka bere z balíčku tři karty do vějíře.",
+      "veta": "Na konci tahu dobereš 3 karty, v ruce máš nejvýš 7."
+    }
+  ]
+}

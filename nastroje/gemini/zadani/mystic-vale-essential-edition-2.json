@@ -1,0 +1,45 @@
+{
+  "hra": "Mystic Vale",
+  "styl": "kouzelné keltské údolí s duchy lesa, svěží zelená, zlatá a tyrkysová, jemná akvarelová ilustrace",
+  "rekvizity": "karta krajiny, uschlý list, snop sklizně, zásuvka s vylepšením, balíček karet, zelený bodový žeton",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Mystic Vale – čtyři fáze tahu, Spoil a konec hry",
+  "schema": {
+    "nadpis": "Tah ve čtyřech fázích",
+    "usporadani": "nahoře v řadě rámečky 1, 2, 3 a 4, pod rámečky 1 a 2 rámeček Spoil, pod rámečkem 4 rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Planting Phase",
+        "text": "Pasuj, nebo dej kartu z řady do pole. Po každé zkontroluj hniloby.",
+        "videt": "karta a balíček"
+      },
+      {
+        "nadpis": "2 Harvest Phase",
+        "text": "Sečti manu a duchy z pole, vezmi body, kup až 2 vale cards a 2 vylepšení.",
+        "videt": "snop"
+      },
+      {
+        "nadpis": "3 Discard Phase",
+        "text": "Zasuň vylepšení, odhoď pole, doplň commons a vale cards.",
+        "videt": "průhledný proužek"
+      },
+      {
+        "nadpis": "4 Prep Phase",
+        "text": "Vykládej, dokud nemáš 3 hniloby. Pak hraje další.",
+        "videt": "řada karet"
+      },
+      {
+        "nadpis": "Spoil",
+        "text": "4 a více hnilob: přeskoč sklizeň a otoč mana token na active.",
+        "videt": "zčernalé pole"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Dojdou body tokens, dohraje se kolo a vyhrává nejvíc bodů.",
+        "videt": "zelené žetony"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 obloukem zpět k 1; od rámečku 1 ke Spoil a od Spoil k rámečku 3. Ke Konci hry žádná šipka nevede.",
+    "poznamka": "Růst (growth) ruší jednu hnilobu."
+  }
+}

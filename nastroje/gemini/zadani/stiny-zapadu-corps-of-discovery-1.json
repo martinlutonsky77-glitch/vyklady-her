@@ -1,0 +1,39 @@
+{
+  "hra": "Stíny západu",
+  "styl": "expedice na divoký západ roku 1804, stará ručně kreslená mapa, komiksová ilustrace s tuší, zemité zelené, hnědé a okrové tóny",
+  "rekvizity": "průzkumník v hnědém koženém kabátě s třásněmi a třírohém klobouku (vždy stejný); čtvercová mřížka mapy zakrytá kulatými žetony se sluncem; dřevěné krychličky surovin: modrá voda, hnědé dřevo, červené jídlo, šedý kámen; karty výzev bez textu; plátěný batoh; táborový oheň",
+  "povolene": "šedý žeton se znakem otazníku",
+  "alt": "Komiks Stíny západu – jeden den: odhalení cesty, terén, dedukce, čas výzvy, únava a soumrak",
+  "komiks": [
+    {
+      "nadpis": "Mapa",
+      "videt": "Průzkumník zvedá jeden žeton z mřížky hned vedle už odkryté cesty, ne šikmo.",
+      "veta": "Prozkoumáš jednu cestu kolmo vedle už prozkoumané."
+    },
+    {
+      "nadpis": "Terén",
+      "videt": "Pod žetonem je jezírko, průzkumník dává modrou krychličku do batohu.",
+      "veta": "Aktivuje se jen právě odkryté pole, třeba voda."
+    },
+    {
+      "nadpis": "Dedukce",
+      "videt": "Průzkumník se dívá do zápisníku a pokládá šedý žeton s otazníkem na sousední zakryté pole.",
+      "veta": "Z pravidel krajiny odhaduj, co leží vedle."
+    },
+    {
+      "nadpis": "Čas výzvy",
+      "videt": "Sejmutý žeton cesty leží na kartě výzvy vedle dalších dvou žetonů.",
+      "veta": "Žetony cest na kartě výzvy odměřují její čas."
+    },
+    {
+      "nadpis": "Únava",
+      "videt": "Průzkumník se sklání pod přeplněným batohem a vylévá trochu vody z čutory.",
+      "veta": "S 5 a více surovinami po výzvě odhoď na 4, nebo 1 vodu."
+    },
+    {
+      "nadpis": "Konec dne",
+      "videt": "Soumrak, průzkumník u ohně jí z misky, jedna červená krychlička mizí.",
+      "veta": "Po třetí výzvě přijde soumrak a sníš 1 jídlo."
+    }
+  ]
+}

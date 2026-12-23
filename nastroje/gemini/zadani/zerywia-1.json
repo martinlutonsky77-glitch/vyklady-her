@@ -1,0 +1,38 @@
+{
+  "hra": "Zerywia",
+  "styl": "temná slovanská fantasy, mlžné lesy a bažiny, dřevěné modly, tmavě zelená, rezavá a studená modrá, malovaná ilustrace bez krve",
+  "rekvizity": "hrdinka se světlým copem, v kožené kazajce a zeleném plášti (vždy stejná); mapa krajiny rozdělená na oblasti; karty bez textu; tmavé a barevné hrací kostky; malé kulaté žetony; černý kámen",
+  "alt": "Komiks Zerywia – první tah hrdiny: Explore, přesun, karta Exploration, kostky, hod a odměna",
+  "komiks": [
+    {
+      "nadpis": "Explore",
+      "videt": "Hrdinka nad mapou ukazuje na sousední klidnou oblast bez mlhy.",
+      "veta": "V tahu Dawn zvol Explore a vyber oblast bez Threat a Murk."
+    },
+    {
+      "nadpis": "Přesun",
+      "videt": "Hrdinka vchází do lesa sousední oblasti.",
+      "veta": "Přesuneš se do vlastní nebo sousední oblasti."
+    },
+    {
+      "nadpis": "Karta",
+      "videt": "Hrdinka otáčí jednu kartu s obrázkem rozbitého mostu.",
+      "veta": "Lízni Exploration kartu podle terénu a vyřeš ji shora dolů."
+    },
+    {
+      "nadpis": "Kostky",
+      "videt": "Hrdinka bere do dlaní jednu tmavou kostku a dvě světlé.",
+      "veta": "Ke zkoušce patří Nix kostka a kostky z Banners za vlastnosti."
+    },
+    {
+      "nadpis": "Hod",
+      "videt": "Kostky se kutálejí po pařezu, hrdinka jednu zvedá k novému hodu, v ruce jí září kulička Prime.",
+      "veta": "Za 1 Prime přehodíš jednu kostku, pak pokryješ obtížnost."
+    },
+    {
+      "nadpis": "Odměna",
+      "videt": "Hrdinka si bere kulatý žeton se stromem a odpočívá u malé svatyně.",
+      "veta": "Po úspěchu si vezmi Journey token a použij jednu Region Option."
+    }
+  ]
+}

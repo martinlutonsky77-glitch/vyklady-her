@@ -1,0 +1,38 @@
+{
+  "hra": "Válka v Říši divů",
+  "styl": "pohádkově potrhlý čajový dýchánek a bitevní pole, syté fialové, tyrkysové a růžové barvy, obří šálky a houby, zahradní květy",
+  "rekvizity": "vládkyně v červených šatech s malou zlatou korunou (vždy stejná); dlouhý čajový stůl s židlemi a kartami bez textu; fialové úlomky jako střepy skla a hrací kostka; látkový pytlík s kulatými žetony; malý věžovitý hrad; figurky přívrženců jako vojáčci z karet bez zbraní",
+  "alt": "Komiks Válka v Říši divů – kolo od čajového dýchánku po hrad v krajině",
+  "komiks": [
+    {
+      "nadpis": "Dýchánek",
+      "videt": "Vládkyně usedá na volnou židli u čajového stolu a bere kartu ležící před ní.",
+      "veta": "Posuň vládce po směru hodin na volné místo a vezmi odměny."
+    },
+    {
+      "nadpis": "Čelo stolu",
+      "videt": "Vládkyně u čela stolu hází kostkou, vedle leží fialové úlomky.",
+      "veta": "U čela stolu zastav, hoď kostkou úlomků a doplň karty."
+    },
+    {
+      "nadpis": "Odchod",
+      "videt": "Vládkyně opouští stůl se čtyřmi kartami v ruce a kráčí do krajiny s houbami.",
+      "veta": "Se 4 kartami jde vládce do krajiny, ve 2 hráčích s 5."
+    },
+    {
+      "nadpis": "Šílenství",
+      "videt": "Nad stolem víří tmavé žetony a každý hráč si jeden vhazuje do svého pytlíku.",
+      "veta": "Na konci dýchánku dá každý do pytlíku 1 šílenství."
+    },
+    {
+      "nadpis": "Bitva",
+      "videt": "Vládkyně vytahuje z pytlíku jeden zlatý žeton, proti ní soupeř v modrém dělá totéž.",
+      "veta": "V bitvě taháte žetony, od druhého tahu se smíš zastavit."
+    },
+    {
+      "nadpis": "Hrad",
+      "videt": "Vládkyně staví v krajině malý hrad, nad ní letí hvězdy bodů.",
+      "veta": "Vítěz bitvy bere VB krajiny a ve 3 a více hráčích i hrad."
+    }
+  ]
+}

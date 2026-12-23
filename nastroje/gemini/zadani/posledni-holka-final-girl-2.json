@@ -1,0 +1,54 @@
+{
+  "hra": "Poslední holka (Final Girl)",
+  "styl": "hororový film z letního tábora z osmdesátých let, noční les a chatky u jezera, tlumená modrá s teplým světlem lamp, plakát ze staré videokazety, napětí bez krve",
+  "rekvizity": "kostka s hvězdou, karta akce bez textu, hodiny jako ukazatel času, silueta vraha, táborník",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Poslední holka – pět fází kola, finále, výhra a prohra",
+  "schema": {
+    "nadpis": "Kolo v pěti fázích",
+    "usporadani": "nahoře pět očíslovaných rámečků fází v řadě, pod nimi vlevo rámeček Finále, uprostřed rámeček Výhra, vpravo rámeček Prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Akce",
+        "text": "Hraješ karty a házíš podle hrůzy. Odhozená karta ti dá +1 čas.",
+        "videt": "kostka s hvězdou"
+      },
+      {
+        "nadpis": "2 Plánování",
+        "text": "Za čas kupuješ karty, v ruce nejvýš 10. Pak čas zpět na 6.",
+        "videt": "hodiny a karty"
+      },
+      {
+        "nadpis": "3 Vrah",
+        "text": "Akce vraha a po ní 1 karta hrůzy.",
+        "videt": "silueta vraha"
+      },
+      {
+        "nadpis": "4 Panika",
+        "text": "Jen po smrti oběti: oběti v poli s vrahem utečou.",
+        "videt": "běžící táborník"
+      },
+      {
+        "nadpis": "5 Údržba",
+        "text": "Přeskládáš předměty. Prázdný balíček hrůzy spustí finále.",
+        "videt": "baterka a batoh"
+      },
+      {
+        "nadpis": "Finále",
+        "text": "Vrah dostane novou akci a karty hrůzy se už netáhnou.",
+        "videt": "blesk nad chatkou"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Vrah nemá žádné zdraví a ani poslední žeton ho nezachrání.",
+        "videt": "východ slunce"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Totéž se stane tobě. Když padnete oba naráz, vyhráváš.",
+        "videt": "zhasnutá baterka"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 a od 5 zpět k 1; od 5 vede jedna šipka k Finále. K rámečkům Výhra a Prohra nevede žádná šipka."
+  }
+}

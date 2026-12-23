@@ -1,0 +1,39 @@
+{
+  "hra": "Set a Watch",
+  "styl": "noční tábor v temném fantasy lese, teplé oranžové světlo ohně proti studené modré tmě, ručně malovaná dobrodružná ilustrace",
+  "rekvizity": "válečnice s krátkými tmavými vlasy v kožené zbroji se zeleným pláštěm a mečem (vždy stejná); táborový oheň z polínek; barevné šestistěnné kostky; karty schopností s obrázkem a bez textu; tmavě orámované karty odhalených nestvůr; světle šedé karty zakryté nebo vyčerpané",
+  "povolene": "čísla 2 a 4 na dvou kostkách a číslo 6 na štítku zdraví u nestvůry",
+  "alt": "Komiks Set a Watch – jedna noc: hod kostkami, tábor, oheň a nestvůry, útok, karta schopnosti a konec noci",
+  "komiks": [
+    {
+      "nadpis": "Hod",
+      "videt": "Válečnice a její tři druhové u ohně hází kostkami; před každým leží přesně tři kostky.",
+      "veta": "Na začátku noci každý hodí svými třemi kostkami."
+    },
+    {
+      "nadpis": "Camp",
+      "videt": "Jeden druh sedí u ohně, pokládá kostku na dřevěnou desku s políčky a přikládá polínka. Ostatní stojí opodál na stráži.",
+      "veta": "Jeden jde do Camp: obnoví kartu a dá kostky na akce."
+    },
+    {
+      "nadpis": "Oheň",
+      "videt": "Velký oheň, před válečnicí řada tří karet nestvůr: přední dvě jsou odhalené a tmavě orámované, třetí je světle šedá a zakrytá.",
+      "veta": "Oheň určí, kolik nestvůr v řadě uvidíš."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Válečnice pokládá dvě kostky s čísly 2 a 4 na první odhalenou nestvůru se štítkem 6.",
+      "veta": "Kostky se součtem aspoň jejího Health nestvůru porazí."
+    },
+    {
+      "nadpis": "Ability card",
+      "videt": "Válečnice otáčí jednu svou kartu schopnosti lícem dolů, karta zešedne a z druhé karty vyšlehne záblesk.",
+      "veta": "Ability card použiješ i bez kostky, když ji dáš na exhaust."
+    },
+    {
+      "nadpis": "Konec noci",
+      "videt": "Nestvůra, která přežila, odchází na hromádku stranou, válečnice otáčí dvě své karty lícem dolů.",
+      "veta": "Zbylá nestvůra vás zraní a jde do Horde na poslední noc."
+    }
+  ]
+}
