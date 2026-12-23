@@ -36,6 +36,7 @@ díky kterým obrázek vychází napoprvé (ověřeno na 26 obrázcích 18. 12. 
 - **Pravidlo musí platit i v kresbě**, nejen ve větě: co má být nad čím, kolik krajin má dílek, kolik figurek celkem zbývá. Popiš to ve `videt`.
 - **Známé věci pojmenuj vzhledem** („Mars: celá rezavá pouštní koule bez kontinentů“), jinak vyjde Země.
 - **Vojáci, zbraně, mučení, krev, skutečné symboly:** Gemini je odmítá, kresli je mírně a obecně (strážný v šedé uniformě).
+- **Odmítnutí („nemůžu generovat nebezpečné obrázky“):** ze zadání pryč „válečná“, „komando“, puška, výbuch; pomohlo retro sci-fi, dobrodružka a robot (Reichbusters 23. 12.).
 - **Podklady a kontrola:** `py -3 nastroje/gemini/podklady.py <slug>` vypíše potřebné části výkladu, `py -3 nastroje/gemini/kontrola.py <slug>...`
   zkontroluje formát a délky. Pořadí her je ve `FRONTA.md`.
 
