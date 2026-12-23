@@ -69,7 +69,7 @@
 4. Kolem 10. tahu upozorni na bonusy za oblasti: kdo má největší les, řeku…
 5. Při bodování boduj druh po druhu společně, ne každý svůj bloček zvlášť.
 
-🔧 **Příprava vysvětlovače:** přečti dvakrát část pravidel o tahu a o kartách zvířat (v českých pravidlech str. 6–7 a 11), odehraj 1–2 sólo hry podle záložky Učíme se hrát. Video: „How to Play Cascadia – With Examples“ (asi 7 min) ❓ \[neotevřeno, ověřit\].
+🔧 **Příprava vysvětlovače:** přečti dvakrát část pravidel o tahu a o kartách zvířat (v českých pravidlech str. 6–7 a 11), odehraj 1–2 sólo hry podle záložky Učíme se hrát. Video: „How to Play Cascadia – With Examples“ (asi 7 min) (video jsem neviděl).
 
 ## Rozšíření Krajiny Kaskádie
 

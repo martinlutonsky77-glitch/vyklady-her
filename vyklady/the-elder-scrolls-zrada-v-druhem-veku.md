@@ -16,8 +16,8 @@
   - **Artbook** (180 stran) – jen ilustrace a texty, bez herního obsahu. Doplňky (organizéry, váčky, neoprenová podložka apod.) nejsou rozšíření.
 - **Česky nevydáno / nenalezeno:** provincie Elsweyr, Hammerfell a Summerset jsou v českých pravidlech označené jako „z rozšíření“, česky jsem je na e-shopech nenašel. U anglické edice se objevuje i balíček Heroes of Tamriel, česky jsem jej nenašel. Skyrim: Adventure Board Game je samostatná hra, ne rozšíření.
 - **Komponenty základní hry (podle českých pravidel, str. 4–7):** 4 podložky dobrodruhů se 17 meči, 3 oboustranné mapy provincií, 5 průvodců provincií, pravidla, výukový průvodce, blok deníku kampaně; dílek šarvátky, vstupní dílek, dílek hlubiny s 19 poli a 9 menších dílků hlubiny; 20 žetonů dobrodruhů, 50 žetonů nepřátel, 15 žetonů úkolových jednotek, 2 společníci, 90 žetonů BZ, 36 žetonů atributů, 48 čtvercových žetonů vlastností; 96 kostek dovedností, 20 kostek slabé a 12 silné únavy, 14 kostek dovednosti Souboj, 6 soubojových kostek nepřátel, 12 kostek stavů, 3 kostky páčení zámků a kostka nestability; 100 karet běžných a 60 legendárních předmětů, 100 karet setkání, 65 karet hlubin, 30 karet vedlejších úkolů, 24 karet dovednostních linií, 20 karet ras, 15 karet tříd, 9 karet cechů.
-- **BGG:** nezkoušel jsem, výklad z diskusí tedy nemá podklad. ❓ [ověřit] Vlákna na BGG nebyla čtena.
-- **NotebookLM:** sešit k této hře není ověřený. Návrh, co do něj nahrát: česká pravidla (PDF), Výukový průvodce (PDF), Seznam úspěchů a změn pravidel (PDF), Přehled dovedností nepřátel (PDF), errata v1.1 (PDF). První zpráva: „Odpovídej česky, jen z nahraných zdrojů, a u každého tvrzení uveď stranu v pravidlech.“
+- **BGG:** z fóra Rules jsem prošel jen názvy nejnovějších vláken a vlákno k Šéfkuchaři (otázka tam zůstala bez odpovědi). Seznam „pozor na“ je z pravidel, ne z diskusí.
+- **NotebookLM:** sešit k této hře není ověřený. Návrh, co do něj nahrát: česká pravidla (PDF), Výukový průvodce (PDF), Seznam úspěchů a změn pravidel (PDF), Přehled dovedností nepřátel (PDF), errata v1.4 (PDF). První zpráva: „Odpovídej česky, jen z nahraných zdrojů, a u každého tvrzení uveď stranu v pravidlech.“
 
 ## Rozbor a styl
 
@@ -40,9 +40,16 @@
 8. **Výpomoc cechu:** jen jednou za kampaň, jen v 1. nebo 2. sezení, ne v závěrečném (str. 51).
 9. **Bonusové BZ** se při běžném poškození odečtou první, ale **přímé poškození** je neodstraní a bere BZ ze sloupce pod žetonem dobrodruha (str. 20).
 
-**Errata v1.1** (11. 8. 2026, 1 strana): pravidla hry neopravují. Týkají se jen Výukového průvodce (str. 38), průvodců provincií Cyrodiil (str. 21, 25, 47) a Skyrim (str. 8, 15, 59: náměstí v Ivarově dvoře a Mor Khazguru není skupinová akce) a karty dovednostní linie Lehká zbroj (Zneplatnění). Body výše tedy platí.
+**Errata v1.4** (10. 10. 2026, 3 strany, [ke stažení na Zatrolených hrách](https://www.zatrolene-hry.cz/spolecenska-hra/the-elder-scrolls-zrada-v-druhem-veku-14152/k-stazeni/oficialni-errata-v1-4-19675/)) mění i pravidla a mají před nimi přednost:
 
-❓ **[ověřit]** Výukový průvodce (Tutorial) a rozšířený tutoriál jsem nečetl. Rozšířený tutoriál je na stránce označen jako „bude doplněno“.
+- Kostky vyhodnocuješ po jedné, ale veškeré poškození pro jednu jednotku sečteš a udělíš najednou. Poškození dobrodruhům se uděluje hned po každé kostce (str. 60 a 63).
+- Dovednost nebo schopnost vyhodnotíš co nejúplněji a neproveditelné části vynecháš. Má-li cenu, musíš ji umět zaplatit celou (str. 61).
+- Nepřítel míří na nejbližší neobsazené pole, ze kterého má zacílitelnou jednotku v dosahu a dohledu. Je-li takových polí víc, rozhodne jeho symbol priority. Když žádné není, přesune se co nejblíž k nejbližší soupeřící jednotce (str. 64).
+- Upravené je i znění stavů Oslepení a Strach (str. 67) a úklid předmětů na konci sezení (str. 49).
+
+Další opravy se týkají Výukového průvodce, průvodců provincií a několika karet tříd a dovednostních linií.
+
+Výukový průvodce (Tutorial) a rozšířený tutoriál jsem nečetl. Rozšířený tutoriál je na stránce označen jako „bude doplněno“.
 
 ## Jádro hry
 
@@ -65,7 +72,7 @@
 
 - [Stránka hry na Fox in the Box (česká pravidla, tutoriál, errata, seznam změn)](https://foxinthebox.cz/tes-botse)
 - [Česká pravidla, verze 1.0 (PDF, 41 MB)](https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_TES_Rulebook_web.pdf)
-- [Výukový průvodce (PDF)](https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_TES_Tutorial_web.pdf) · [Seznam úspěchů a změn pravidel (PDF)](https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_TES_Achievements_List.pdf) · [Přehled dovedností nepřátel (PDF)](https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_TES_Reference%20Sheet.pdf) · [Errata v1.1 (PDF)](https://foxinthebox.cz/image/catalog/ke-stazeni/Errata_The_Elder_Scrolls_ZVDV_v1.1.pdf)
+- [Výukový průvodce (PDF)](https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_TES_Tutorial_web.pdf) · [Seznam úspěchů a změn pravidel (PDF)](https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_TES_Achievements_List.pdf) · [Přehled dovedností nepřátel (PDF)](https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_TES_Reference%20Sheet.pdf) · [Errata v1.4](https://www.zatrolene-hry.cz/spolecenska-hra/the-elder-scrolls-zrada-v-druhem-veku-14152/k-stazeni/oficialni-errata-v1-4-19675/) (Zatrolené hry)
 - [Tlama Games: základní hra](https://www.tlamagames.com/en/board-games/the-elder-scrolls--zrada-v-druhem-veku/) · [Valenwood](https://www.tlamagames.com/en/board-games/the-elder-scrolls--zrada-v-druhem-veku-valenwood/) · [Artbook](https://www.tlamagames.com/en/rpg/the-elder-scrolls--zrada-v-druhem-veku-artbook/)
 - [Fox in the Box: Valenwood](https://foxinthebox.cz/tes-valenwood) – české názvy tříd a dovednostních linií · [Zatrolené hry: rozšíření a doplňky](https://www.zatrolene-hry.cz/clanek/fox-in-the-box-the-elder-scrolls-zrada-v-druhem-veku-skladem-vcetne-rozsireni-a-dalsich-doplnku-17697/) · [Tlama Games: Výběr sýrů](https://www.tlamagames.com/deskove-hry/the-elder-scrolls--zrada-v-druhem-veku-vyber-syru/)
 - [Chip Theory Games: The Elder Scrolls](https://chiptheorygames.com/the-elder-scrolls) (originál; stránka vracela 429, obsah jsem nečetl)
@@ -176,7 +183,7 @@ Panel 6: Tah nepřátel. Nepřítel s nejvyšší úrovní táhne první. Přesu
 2. **Začátek tahu a Zotavení:** odeber ze stupnice regenerace tolik kostek zleva, kolik udává hodnota regenerace. Kostky dovedností obnov do výřezů, kostky slabé únavy a stavů vrať do zásoby. Kostka silné únavy se nevrací: polož ji zpět na stupnici na nejlevější volné místo.
 3. **Přesun:** dobrodruh se pohne nejvýš o tolik polí, kolik je výdrž. Akci přesun smíš udělat i dvakrát, ale pak už v tom tahu nesmíš útočit. Když útočíš, smíš se přesunout buď před útokem, nebo po něm, ne obojí.
 4. **Útok:** vyber bojový styl (určuje dosah a kostky), zvol cíl v dohledu a v dosahu, vezmi kostky dovedností a hoď jimi společně. Dosah u zbraní na dálku a magie odpovídá výdrži, resp. magii.
-5. **Vyhodnoť hod:** použij výsledky, které chceš. Kostky dovedností podle zkratky: aktivní kostka jde do výřezu pro aktivní kostky (max 4), na stupnici regenerace se vyčerpá hned, spálená jde na kartu rasy, okamžitý účinek se použije a kostka se vyčerpá.
+5. **Vyhodnoť hod:** použij výsledky, které chceš. Poškození pro jednu jednotku sečti a uděl najednou (errata v1.4). Kostky dovedností podle zkratky: aktivní kostka jde do výřezu pro aktivní kostky (max 4), na stupnici regenerace se vyčerpá hned, spálená jde na kartu rasy, okamžitý účinek se použije a kostka se vyčerpá.
 6. **Další útok?** Smíš útočit znovu, ale za každý další útok v tahu získáš 1 kostku slabé únavy (na obtížnosti Odborník 2).
 7. **Konec tahu** a pak táhnou společníci a nepřátelé. Nepřátelé od nejvyšší úrovně přesunou a zaútočí. Na konci kola vyhodnoť, zda byl splněn cíl bitvy. V Útěku z vězení musíš porazit všechny nepřátele, nebo musí všichni neporažení dobrodruzi utéct (z tmavě zelených polí na západní straně dílku šarvátky).
 8. **Po bitvě:** zaznamenej úspěchy, které jednotliví dobrodruzi dosáhli (porážka konkrétního nepřítele, první na tahu atd.), podle toho si vyber třídu ze seznamu na str. 94. Pak úklid po bitvě a první den kampaně v Lilmothu (Black Marsh).
@@ -312,7 +319,7 @@ Dole: po splnění cechovního úkolu následuje Fáze odměn a konec sezení (b
 - Sólo hra nemá zvláštní pravidla, hraje se podle běžných. Pravidla jen doporučují odstranit duplicitní kopie žetonů dovednostních linií.
 - ZN se počítá jako počet dobrodruhů krát ZkB družiny, tedy 1 × ZkB. Tabulky ZN poslední bitvy mají sloupec „1 hráč“.
 - Úvodní setkání Útěk z vězení se hraje s 1 nepřítelem úrovně 1.
-- ❓ **[ověřit]** Jestli je sólo hra vyvážená stejně jako družina, pravidla nepíší. Autor jedné sólové recenze považuje hru s jedním dobrodruhem za výrazně těžší a méně odpouštějící než hru se dvěma ([Stidjen Plays Solo](https://stidjenplayssolo.wordpress.com/2025/04/17/the-elder-scrolls-betrayal-of-the-second-era-a-solo-review/)). Zkus Učeň.
+- Jestli je sólo hra vyvážená stejně jako družina, pravidla nepíší. Autor jedné sólové recenze považuje hru s jedním dobrodruhem za výrazně těžší a méně odpouštějící než hru se dvěma ([Stidjen Plays Solo](https://stidjenplayssolo.wordpress.com/2025/04/17/the-elder-scrolls-betrayal-of-the-second-era-a-solo-review/)). Zkus Učeň.
 
 ### Rozšíření Valenwood (česky vyšlo)
 

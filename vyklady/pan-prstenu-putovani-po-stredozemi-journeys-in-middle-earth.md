@@ -120,7 +120,7 @@ Komiks ukazuje tah jednoho hrdiny se dvěma akcemi (cestování a interakce) a p
 - **Koučuj v prvních kolech:** prozkoumávat, inspiraci šetřit na klíčový test, při útoku sčítat řádky zbraně, ve fázi zotavení dávat úspěchy navrch a slabosti dospod.
 - **Zkušební kolo** není potřeba; první dobrodružství je učební a kampaň pokračuje i po prohrá.
 - **Příprava vysvětlovače:** přečti dvakrát Pravidla hry (učebnice) a v Přehledu pravidel kapitoly Poslední vzdor, Útok, Připravené karty a Kampaň. Odehraj sám první dobrodružství se dvěma hrdiny (záložka Učíme se hrát).
-- **Video:** [POD VÍKEM – Pán Prstenů: Putování po Středozemi](https://www.youtube.com/watch?v=IGFqmQchg2o) (česky). ❓ \[ověřit, zda jde o výukové video, nebo recenzi\]
+- **Video:** [POD VÍKEM – Pán Prstenů: Putování po Středozemi](https://www.youtube.com/watch?v=IGFqmQchg2o) (česky; video jsem nezhlédl, nevím, jestli je výukové, nebo recenze).
 
 ## Příprava s rozšířeními
 
@@ -148,6 +148,7 @@ Komiks ukazuje tah jednoho hrdiny se dvěma akcemi (cestování a interakce) a p
 - [FFG – stránka hry s odkazy ke stažení](https://www.fantasyflightgames.com/en/products/the-lord-of-the-rings-journeys-in-middle-earth/products/spreading-war/)
 - Balíčky figurek (pravidla nemají, obsah z e-shopů a Zatrolených her): [Villains of Eriador](https://shop.asmodee.ca/en/ffgjme04), [Dwellers in Darkness](https://shop.asmodee.ca/en/ffgjme07), [ICV2 k Dwellers in Darkness](https://icv2.com/articles/news/view/46278/ffg-plans-new-figure-pack-journeys-middle-earth), [Scourges of the Wastes](https://www.waylandgames.co.uk/the-lord-of-the-rings-journeys-in-middle-earth-board-game-scourges-of-the-wastes-figure-pack-ffgjme10)
 - České názvy a pojmy z popisů na Zatrolených hrách: [Stínové cesty](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-stinove-cesty-10017/), [Válečné tažení](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-valecne-tazeni-12034/), [Nepřátelé Eriadoru](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-nepratele-eriadoru-9198/), [Bytosti z temnot](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-bytosti-z-temnot-10944/), [Zhouba z pustin](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-zhouba-z-pustin-13942/). Česká pravidla rozšíření výklad nepoužil. ❓ \[pojmy ověřit podle české krabice\]
+- [Zatrolené hry – Přehledová karta dovedností (Role)](https://www.zatrolene-hry.cz/spolecenska-hra/pan-prstenu-putovani-po-stredozemi-8829/k-stazeni/prehledova-karta-dovednosti-role-10818/): české názvy všech 17 rolí; soubor neuvádí anglické názvy, Lišák = Trickster vyplývá z toho, že na něj zbyl jako jediný.
 
 
 ---
@@ -237,8 +238,8 @@ Platí jen tam, kde máte dané rozšíření zapnuté v aplikaci. Názvy jsou p
 | odhodlání | (determined) |
 | větvení · správce sbírky | (branching choices · Collection Manager) |
 | Stínové cesty · Válečné tažení · Nepřátelé Eriadoru · Bytosti z temnot · Zhouba z pustin · Jedovatý příslib | (Shadowed Paths · Spreading War · Villains of Eriador · Dwellers in Darkness · Scourges of the Wastes · Poison Promise) |
-| bylinkář · kovokop · cestovatel · kovář · všetečka ❓ | (Herbalist · Delver · Traveller · Smith · Meddler) |
-| sečtělý · průvodce · štítonoška · zásobovač · voják ❓ · šibal ❓ | (Lorekeeper · Guide · Shieldmaiden · Provisioner · Soldier · Trickster) |
+| bylinkář · kovkop · cestovatel · kovář · všetečka | (Herbalist · Delver · Traveller · Smith · Meddler) |
+| sečtělý · průvodce · štítonoška · zásobovač · voják · lišák | (Lorekeeper · Guide · Shieldmaiden · Provisioner · Soldier · Trickster) |
 | Medděd · velký medvěd ❓ · uručtí válečníci ❓ · jezdci na vrrcích | (Beorn · The Great Bear · Uruk Warriors · Warg Riders) |
 
 Šest modifikátorů útoku: probodnutí ignoruje zbroj, průnik ignoruje kouzla, proražení trvale sníží zbroj o 1.
@@ -360,7 +361,7 @@ Výklad je pro základní hru: tři fáze kola, dvě akce a testy kartami se roz
 | **Nepřátelé Eriadoru** (balíček figurek) | 3 figurky padouchů, 6 tretek a 3 tituly. Figurky patří do kampaní Kosti Arnoru a Hunt for the Ember Crown. Karty jsou podle Zatrolených her jen anglicky. | Kdykoli; mění hlavně vzhled a trochu výbavy, pravidla nemění. |
 | **Bytosti z temnot** (balíček figurek) | 3 figurky vůdců nepřátel, další kopii nože s vylepšeními, novou tretku a 3 tituly. Určeno pro Stínové cesty a Haunting of Dale. | Spolu se Stínovými cestami nebo Haunting of Dale. |
 | **Zhouba z pustin** (balíček figurek) | 3 figurky, nový předmět a karty nové role; určeno pro kampaně Jedovatý příslib a Válečné tažení. | Spolu s Válečným tažením. Česky vyšlo (Asmodee Czech Republic). |
-| Digitální kampaně v aplikaci (Hunt for the Ember Crown, Haunting of Dale a další) | Další příběhy bez nových komponent. Haunting of Dale vyžaduje Stínové cesty. | Po základní kampani. ❓ \[ověřit český překlad a cenu v aplikaci\] |
+| Digitální kampaně v aplikaci (Hunt for the Ember Crown, Haunting of Dale a další) | Další příběhy bez nových komponent. Haunting of Dale vyžaduje Stínové cesty. | Po základní kampani. Český překlad a cenu si zkontroluj přímo v aplikaci. |
 
 ### Stínové cesty: co se mění
 
@@ -370,7 +371,7 @@ Výklad je pro základní hru: tři fáze kola, dvě akce a testy kartami se roz
 - **Čtvrtá zkaženost:** má-li hrdina tři a měl by získat čtvrtou, aplikace místo toho zadá poslední vzdor. Neuspěje: hrdina padá. Uspěje: čtvrtou zkaženost nezíská a pokračuje.
 - **Náročný terén:** kdo vstoupí na takové políčko, může odhodit 1 připravenou kartu. Když ji neodhodí, nesmí v tomto tahu políčko opustit a zbylý pohyb propadá. Hrdina, kterého efekt na políčko „umisťuje“, náročný terén ignoruje.
 - **Terén na bojové mapě:** *vyvýšenina* prodlouží dosah střelby na dvě políčka a zasáhnout hrdinu nebo skupinu na ní lze jen z jiné vyvýšeniny; *kláda* je interakce s testem hbitosti (úspěch dá 1 inspiraci a odhodlání); *suť* můžeš při útoku použít navíc k výbavě (test důvtipu); *pavučina* vyžaduje test moci, než z políčka vyjdeš.
-- **Role:** Bylinkář léčí družinu a pomáhá s výzvědami, Kovokop riskuje a využívá temnotu, Cestovatel se rychle hýbe a prozkoumává, Kovář jinak používá předměty a tretky, Všetečka manipuluje s balíčky ❓ \[ověřit názvy rolí podle české krabice\]. Roli lze měnit mezi dobrodružstvími.
+- **Role:** Bylinkář léčí družinu a pomáhá s výzvědami, Kovkop riskuje a využívá temnotu, Cestovatel se rychle hýbe a prozkoumává, Kovář jinak používá předměty a tretky, Všetečka manipuluje s balíčky. Roli lze měnit mezi dobrodružstvími.
 - 🔴 **Často se zapomíná:** zkaženost zůstává mezi dobrodružstvími (jen žetony se vrátí do zásoby a před dalším se rozdají znovu); náročný terén se „platí“ odhozenou připravenou kartou.
 
 ### Válečné tažení: co se mění
@@ -385,7 +386,7 @@ Výklad je pro základní hru: tři fáze kola, dvě akce a testy kartami se roz
 - **Předměty 4. úrovně:** otevřou se s rostoucími znalostmi, ale každý hrdina má v celé kampani jen jeden.
 - **Terén:** barikáda (nelze vstoupit, přes ni lze střílet), truhla (interakce s testem moudrosti, od 2 úspěchů znalosti stoupnou o 4), plot a příkop na hranici políček, fontána (zlepšuje obranu) a rybník (test ducha při vstupu: pod 2 úspěchy z políčka v tomto tahu neodejdeš; na začátku tahu 1 inspirace). Plot vyžaduje test hbitosti, příkop způsobí 2 zranění lícem dolů.
 - **Univerzální vlastnost:** tato ikona znamená, že hrdina zvolí libovolnou z pěti vlastností.
-- **Role:** Sečtělý urychluje získávání znalostí, Průvodce pomáhá v divočině, Štítonoška bojuje týmově, Zásobovač podporuje družinu jídlem, Voják vítězí disciplínou, Šibal je vždy o krok před nepřítelem. ❓ \[Voják a Šibal jsou pracovní překlad, ověřit podle české krabice\]
+- **Role:** Sečtělý urychluje získávání znalostí, Průvodce pomáhá v divočině, Štítonoška bojuje týmově, Zásobovač podporuje družinu jídlem, Voják vítězí disciplínou, Lišák je vždy o krok před nepřítelem.
 - **Orkové:** uručtí válečníci a jezdci na vrrcích se pro efekty počítají mezi orky. ❓ \[ověřit názvy podle české krabice\]
 
 ### Balíčky figurek

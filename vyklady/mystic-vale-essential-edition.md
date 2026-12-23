@@ -11,11 +11,11 @@
 - **Hra:** Mystic Vale: Essential Edition (John D. Clair, vydavatel AEG), anglické vydání, česky nevyšlo. Pro 2–4 hráče od 14 let, asi 45 minut (údaj z obchodu AEG).
 - **Co je v krabici (podle oficiálních pravidel):** základní hra Mystic Vale + první tři rozšíření **Vale of Magic**, **Vale of the Wild** a **Mana Storm**; k tomu dřevěné spirit tokens (žetony duchů) a playmat (podložka) jako pomůcky. Pravidla radí první hru nebo dvě hrát jen se základní hrou a ostatní balíčky nechat v krabici.
 - **Rozsah výkladu:** základní hra a pak (od druhé hry) tři rozšíření, každé se svým pravidlem: Vale of Magic (nové karty, bez nových pravidel), Vale of the Wild (leaders a eclipse advancements), Mana Storm (amulets). Dále conclaves (způsob, jak sestavit nabídku).
-- **Sólo hra:** v Essential Edition **není**. Oficiální pravidla této krabice jsou pro 2–4 hráče a o sólu nemluví. Solitaire variantu přináší samostatné rozšíření **Mystic Vale: Nemesis** (1–4 hráči; 108 advancements, 36 vale cards, 8 leaders, 13 nemesis cards, corruption track a curse tokens), které se kupuje zvlášť. Podle AEG vyžaduje základní hru a jeho sólo příprava stojí na pravidlech základní hry (nemesis card se zasune přes jednu Cursed Land). Základní hra je v Essential Edition celá, takže by Nemesis měl jít použít i s touto krabicí, výslovné potvrzení AEG jsem ale nenašel. Sólo hra proto v tomto výkladu chybí. ❓ [ověřit, zda AEG výslovně potvrzuje kompatibilitu Nemesis s Essential Edition]
+- **Sólo hra:** v Essential Edition **není**. Oficiální pravidla této krabice jsou pro 2–4 hráče a o sólu nemluví. Solitaire variantu přináší samostatné rozšíření **Mystic Vale: Nemesis** (1–4 hráči; 108 advancements, 36 vale cards, 8 leaders, 13 nemesis cards, corruption track a curse tokens), které se kupuje zvlášť. Podle AEG vyžaduje základní hru a jeho sólo příprava stojí na pravidlech základní hry (nemesis card se zasune přes jednu Cursed Land). Základní hra je v Essential Edition celá, takže by Nemesis měl jít použít i s touto krabicí, výslovné potvrzení AEG jsem ale nenašel. Sólo hra proto v tomto výkladu chybí.
 - **Karty z plastu:** advancement cards mají na líci ochrannou fólii, kterou pravidla nabádají odlepit od rohu; po pár hrách jde snáz. Nebrání hře. Startovní karty se v prvním kroku vloží do průhledných obalů (sleeves) a už v nich zůstanou.
 - **České pojmy:** hra i pravidla této krabice jsou v angličtině ([TLAMA games](https://tlamagames.com/en/board-games/mystic-vale--essential-edition)). Zásadní pojmy proto nechávám anglicky, v každé záložce poprvé s pracovním překladem v závorce.
 - **NotebookLM:** sešit není ověřený. Návrh, co do něj nahrát: PDF pravidel níže, pravidla Nemesis (pokud se bude řešit sólo) a seznam karet z krabice.
-- **BGG:** diskusi na BoardGameGeek jsem nečetl, výklad stojí na oficiálních pravidlech. ❓ [ověřit případné erraty karet na BGG]
+- **BGG:** výklad stojí na oficiálních pravidlech. Ve fóru Rules na BoardGameGeek jsem mezi názvy vláken erratu karet nenašel.
 
 ## Rozbor a styl
 
@@ -64,7 +64,7 @@ Výklad konkrétních karet (Argent Owl, Centaur, Hatchery a další) je v pravi
 - [Mystic Vale na webu AEG](https://alderac.com/mystic-vale)
 - [TLAMA games: Mystic Vale: Essential Edition (jazyk hry a pravidel)](https://tlamagames.com/en/board-games/mystic-vale--essential-edition)
 - [Nemesis na webu AEG](https://alderac.com/?p=58352) a [pravidla Nemesis, PDF](https://www.alderac.com/wp-content/uploads/2020/02/MV-Nemesis_rulebook.pdf): jen kvůli ověření, co je Nemesis a že jde o samostatné rozšíření se solitaire variantou. Do výkladu nezahrnuto.
-- Videa a diskuse na BGG jsem nečetl.
+- [Fórum Rules na BGG](https://boardgamegeek.com/boardgame/308762/mystic-vale-essential-edition/forums/66): prošel jsem jen názvy vláken.
 
 
 ---

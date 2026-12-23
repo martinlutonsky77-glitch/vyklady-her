@@ -179,7 +179,7 @@ Každý tah patří kartě na Initiative. Sýr nepřátel plní Cheese Wheel, Su
 **Další kapitoly**
 
 - **Lost Tales / Lost Chapters:** samostatné kapitoly ke stažení od vydavatele.
-- ❓ „Sorrowful Fortune“ se nepodařilo dohledat. **Sorrow and Remembrance** je příběhová kniha (Story Book) přibalená k základní hře, ne rozšíření. Ověř na krabici, co doma máš **\[ověřit\]**.
+- ❓ „Sorrowful Fortune“ se nepodařilo dohledat, ani mezi rozšířeními hry na BoardGameGeek. **Sorrow and Remembrance** je příběhová kniha (Story Book) přibalená k základní hře, ne rozšíření. Ověř na krabici **\[ověřit\]**.
 
 ## Sólo hra
 

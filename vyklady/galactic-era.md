@@ -12,12 +12,12 @@
 ## Vydání a zdroje
 
 - **Hra:** Galactic Era (2021), autor Channing Jones, ilustrace Diego Sanchez, vydavatel Seajay Games. [BGG 281676](https://boardgamegeek.com/boardgame/281676/galactic-era), 1–6 hráčů, 180 minut, náročnost 3,79/5.
-- **Vydání uživatele:** anglické, základní hra a rozšíření 2-Player Variant with Passive Automa (varianta pro 2 hráče s pasivním automatem, 2022). Galactic Anomaly (2025, print-and-play, tedy k vytištění) nemá. Krabice je dvojjazyčná, anglicko-německá.
-- ❓ **\[ověřit\]** Uživatel uvedl Stronghold Games. Pravidla, web hry i BGG uvádějí jen Seajay Games a žádný zdroj Stronghold Games neuvádí.
+- **Popisované vydání:** anglické, základní hra a rozšíření 2-Player Variant with Passive Automa (varianta pro 2 hráče s pasivním automatem, 2022). Galactic Anomaly (2025, print-and-play, tedy k vytištění) výklad neřeší. Krabice je dvojjazyčná, anglicko-německá.
+- **Vydavatel:** Pravidla, web hry i BGG uvádějí jen Seajay Games; Stronghold Games neuvádí žádný z nich.
 - ❓ **\[ověřit\]** Edice: Deluxe 6-player má miniatury pro 6 barev a 9 sektorů. Basic 4-player má méně sektorů, Galactic Story (příběhů galaxie) a Galactic Goal (cílů galaxie). Výklad vychází z plných pravidel.
 - **Pravidla:** rulebook v1.1, Solo Variant (sólová pravidla), 2-Player Variant with Passive Automa (verze 1.8, obsahuje i errata a upřesnění k základní hře), Growth Actions Player Aid a Domination Card Helper. Vše je zdarma na [galacticera.net](https://galacticera.net/advanced-game/).
 - **NotebookLM:** nevím, zda máš sešit. Návrh obsahu je v oddílu První hra a příprava.
-- **BGG fórum:** při přípravě nebylo dostupné (přístup odmítnut). Seznam Pozor na proto vychází z pravidel, jejich Clarifications a recenzí.
+- **BGG fórum:** fórum Rules je malé, nejvíc se v něm řeší válka a blokování. Autor v něm vede [souhrn errat a upřesnění](https://boardgamegeek.com/thread/2748066) a odpovídá na dotazy ([např. k válce STO hráče](https://boardgamegeek.com/thread/3713139)).
 
 ## Rozbor a styl
 
@@ -38,8 +38,7 @@
 6. **Retreat before combat (ústup před bojem)** se ohlásí před odhalením fleets (flotil) a platí pro všechny lodě, nebo pro žádnou (kap. 6.1.2).
 7. **Spirituality 5** tě automaticky a natrvalo přepne na STO. Nestává se to v kroku Switch Alignment (změna přesvědčení), ale hned při dosažení úrovně (kap. 12.2.2).
 8. **Sólo:** 4 DP za sector (sektor) dostaneš jen s aspoň 1 lodí a automas (automaty) ti mohou bodování přebít (sólová pravidla, kap. 5.9.1).
-
-❓ **\[ověřit\]** Nejčastější dotazy z BGG fóra (Rules) nebyly dostupné. Projdi fórum na BGG a doplň seznam.
+9. **STO ve válce:** jakmile je STO hráč at war s STS hráčem (ten mu ji vyhlásil, nebo se STO postavil jeho Conquer), smí vše, co válka dovoluje, i osvobozovat hvězdy tohoto STS hráče. Neobydlená neutrální hvězda se jako důvod k vyhlášení nepočítá, musí být primitive nebo advanced (odpověď autora, [BGG](https://boardgamegeek.com/thread/3713139)).
 
 ❓ **\[ověřit\]** Sada má 6 oválných growth action counters (žetonů akcí růstu), pravidla ale popisují 5 akcí. Zjisti v krabici, který žeton je navíc.
 
@@ -234,7 +233,7 @@ Oct 29, 2026 · @Promens
 
 ## Tahák na stůl
 
-**Vydání:** anglické, základní hra a 2-Player Variant with Passive Automa (verze 1.8). Vesmírná 4X strategie pro 1–6 hráčů, 8 kol, asi 3 hodiny. Výklad je podle pravidel v1.1 (Seajay Games, autor Channing Jones). ❓ **\[ověřit\]** Pravidla i BGG uvádějí vydavatele Seajay Games, ne Stronghold Games; ověř na krabici. ❓ **\[ověřit\]** Deluxe edice je pro 6 hráčů, Basic edice jen pro 4 a má méně sektorů, Galactic Story a Galactic Goal.
+**Vydání:** anglické, základní hra a 2-Player Variant with Passive Automa (verze 1.8). Vesmírná 4X strategie pro 1–6 hráčů, 8 kol, asi 3 hodiny. Výklad je podle pravidel v1.1 (Seajay Games, autor Channing Jones). Vydavatel podle pravidel a BGG je Seajay Games. ❓ **\[ověřit\]** Deluxe edice je pro 6 hráčů, Basic edice jen pro 4 a má méně sektorů, Galactic Story a Galactic Goal.
 
 **Styl výkladu:** výuka po fázích s mapou kola předem. Kolo má čtyři opakující se fáze a spoustu podmínek, takže jdeme fázi po fázi a v pěti blocích. Na konci ukážeš tři cesty k vítězství, protože nováček jinak neví, jestli má stavět, nebo válčit. Výklad trvá asi 30 minut.
 
@@ -456,7 +455,7 @@ Vaše lodě se hýbou podle běžných pravidel.
 
 Podle BoardGameGeek vyšla dvě rozšíření: 2-Player Variant with Passive Automa (popsaná výš v oddílu 2 hráči) a Galactic Anomaly.
 
-- **Galactic Anomaly** (2025, nemáš ji): mini-rozšíření zdarma k vytištění (print-and-play) pro 3–5 hráčů, ve kterém jeden hráč řídí Prime Anomaly proti týmu ostatních.
+- **Galactic Anomaly** (2025): mini-rozšíření zdarma k vytištění (print-and-play) pro 3–5 hráčů, ve kterém jeden hráč řídí Prime Anomaly proti týmu ostatních.
 - **Další rozšíření:** žádná. Web hry má jen stránku s náhledem možných rozšíření.
 - **Varianty v základní hře:** Galactic Goal (vynech v první hře, pak přidej), Deterministic Setup (příprava bez náhody, ne pro začátečníky) a Handicap (nováček +5 DP, hráč se 4 a více partiemi −5 DP).
 

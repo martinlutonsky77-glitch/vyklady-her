@@ -11,10 +11,10 @@
 
 - **Vydání:** české, **Příšeří: Hrdinům vstup zakázán**, MINDOK 2023. Originál *Keep the Heroes Out!* (Luís Brüeh, Brueh Games, 2022). Český překlad Michal Stárek & MINDOK.
 - **Parametry podle MINDOK:** 1–4 hráči, od 10 let, asi 40 minut. 45 dřevěných figurek, 12 desek místností, 222 karet, 96 žetonů, Kniha podzemí a česká pravidla.
-- **Obsah hry:** 9 klanů příšer, 4 druhy hrdinů, scénáře v Knize podzemí. ❓ **\[ověřit podle české krabice\]** Počet scénářů: autorova anglická Kniha podzemí (verze 0.99) jich má 20 a o 20 se mluví i na BGG.
+- **Obsah hry:** 9 klanů příšer, 4 druhy hrdinů, scénáře v Knize podzemí. Samostatných scénářů je 20 ([česká Kniha scénářů](https://www.zatrolene-hry.cz/spolecenska-hra/priseri-hrdinum-vstup-zakazan-13511/k-stazeni/)).
 - **Pravidla:** česká pravidla MINDOK jsou ke stažení na stránce hry. Pojmy v tomto výkladu jsou z nich.
-- **Vlastněná rozšíření:** The Great Dreamer a The Sparkling Guardian (anglicky, česky nevyšla, nebo jsem to nenašel). The Great Dreamer: popis ve Výkladu je z autorových karet pravidel verze 0.95. The Sparkling Guardian: pravidla jsem nenašel, popis je z krabice a od prodejců. Před hraním si přečti karty pravidel z krabiček. ❓ \[ověřit podle krabic\]
-- **NotebookLM:** ❓ \[ověřit, zda máš sešit\]. Když ne, nahraj do něj česká pravidla, ukázku Knihy podzemí a vlákno General compiled FAQ z BGG.
+- **Popisovaná rozšíření:** The Great Dreamer a The Sparkling Guardian (anglicky, česky nevyšla, nebo jsem to nenašel). The Great Dreamer: popis ve Výkladu je z autorových karet pravidel verze 0.95. The Sparkling Guardian: pravidla jsem nenašel, popis je z krabice a od prodejců. Před hraním si přečti karty pravidel z krabiček.
+- **NotebookLM:** navrhuji do sešitu nahrát česká pravidla, ukázku Knihy podzemí a vlákno General compiled FAQ z BGG.
 
 ## Rozbor hry a styl výkladu
 
@@ -24,7 +24,7 @@
 - **Body nejsou.** Rozhoduje jen přežití dvou vln a zavřená truhlice o hodnotě 4.
 - **Asymetrie:** 9 klanů se třemi rolemi a vlastní schopností.
 
-**Zvolený styl výkladu:** výklad po fázích s mapou předem. Nejdřív cíl a obrázek kola, pak tah příšer, ekonomika a nakonec vpád hrdinů krok za krokem podle diagramu. Důvod: hra se opakuje v pevných fázích a hrdinové se řídí pevným postupem, který je potřeba ukazovat na stole. Výklad je rozdělený do 5 bloků po nejvýš asi 4 nových pojmech. Celý výklad zabere asi 15 minut ❓ \[odhad\]. První hru hrajte se scénářem 1 v Rodinném módu a vpád vyhodnocujte společně nahlas.
+**Zvolený styl výkladu:** výklad po fázích s mapou předem. Nejdřív cíl a obrázek kola, pak tah příšer, ekonomika a nakonec vpád hrdinů krok za krokem podle diagramu. Důvod: hra se opakuje v pevných fázích a hrdinové se řídí pevným postupem, který je potřeba ukazovat na stole. Výklad je rozdělený do 5 bloků po nejvýš asi 4 nových pojmech. Celý výklad zabere asi 15 minut (odhad). První hru hrajte se scénářem 1 v Rodinném módu a vpád vyhodnocujte společně nahlas.
 
 ## Pozor na
 
@@ -52,7 +52,7 @@
 - **Koučuj v prvních kolech:** používat Katakomby, ničit hrdiny dřív, než povzbudí ostatní, a první zbytečné karty odhazovat na obnovu nabídky.
 - **Zkušební kolo:** vyplatí se. Odehraj předem sám vzorový tah krysáků z pravidel (s. 12–15), včetně vpádu.
 - **Příprava vysvětlovače:** pravidla s. 5 a s. 10–11 si přečti dvakrát. Pak odehraj 2–3 kola sám podle záložky Učíme se hrát.
-- **Video:** české video jsem nenašel. Anglické návody jsou v seznamu na BGG (níže). Jejich obsah jsem neověřoval ❓ \[ověřit\].
+- **Video:** české video jsem nenašel. Anglické návody jsou v seznamu na BGG (níže). Jejich obsah jsem neprocházel.
 
 ## Slovníček (český pojem a anglický pro dohledání)
 
@@ -80,15 +80,15 @@
 | příšerné dilema | Choose wisely |
 | podmíněná akce | Surge |
 | Krutopřísný mód | Hardcore |
-| šlofík ❓ | Nap time |
-| ovládnutí mysli ❓ | Mind Control |
-| vyhnání ❓ | Banish |
-| kofeinový lektvar ❓ | Caffeine Potion |
-| duchovní procesí ❓ | Ghostly Procession |
-| režim kroniky ❓ | Chronicle Mode |
-| nošení příšer ❓ | Piggyback Riders |
+| spánek | Nap time |
+| ovládnutí mysli | Mind Control |
+| vyhnání | Banish |
+| kofeinový lektvar | Caffeine Potion |
+| přízračné procesí | Ghostly Procession |
+| režim kroniky | Chronicle Mode |
+| Na koníčka! | Piggyback Riders |
 
-❓ \[ověřit\] Názvy označené ❓ jsou můj pracovní překlad (rozšíření a režim kroniky), v českých pravidlech jsem je nenašel. Český název režimu kroniky ověř v Knize podzemí.
+Režim kroniky a schopnost Na koníčka! jsou podle české Knihy scénářů. Názvy akcí z The Great Dreamer jsou hlavně podle neoficiálního českého překladu karet pravidel (Zatrolené hry); Cthulhu se v něm jmenuje Cthutůl.
 
 ## Zdroje
 
@@ -222,7 +222,7 @@ Karta hotová, až jsou všichni hrdinové unavení. Hrdina má 1 život.
 - Žetony jsou omezené. Chybí-li v zásobě, akce nejde.
 - Příšera nese při pohybu jen 1 žeton.
 
-**S Cthulhuem (The Great Dreamer):** Cthulhu nemůže zemřít: po zranění ho polož, spí a hrdinové si ho nevšímají. Ve spánku platí na jeho akčních kartách jen šlofík a aktivace. Aktivací speciální schopnosti ovládne unaveného hrdinu: přesun, nebo útok na blízko na jiného hrdinu. Ovládnutý hrdina nic nenese, nevšímá si truhlic a nepovzbuzuje, ale past na něj platí. Šlofík Cthulhua uspí, nebo probudí. Začíná vždy poslední. ❓ \[názvy šlofík a ovládnutí jsou pracovní překlad\]
+**S Cthulhuem (The Great Dreamer):** Cthulhu nemůže zemřít: po zranění ho polož, spí a hrdinové si ho nevšímají. Ve spánku platí na jeho akčních kartách jen spánek a aktivace. Aktivací speciální schopnosti ovládne unaveného hrdinu: přesun, nebo útok na blízko na jiného hrdinu. Ovládnutý hrdina nic nenese, nevšímá si truhlic a nepovzbuzuje, ale past na něj platí. Spánek Cthulhua uspí, nebo probudí. Začíná vždy poslední.
 
 ## Připomenutí na 2 minuty
 
@@ -389,16 +389,16 @@ Efekty truhlic: **kořist** (odhoďte 1 zdroj z místnosti), **kletba** (každý
 
 ### Rozšíření (zatím jen anglicky)
 
-České vydání rozšíření od MINDOK jsem nenašel, proto zůstávají anglické názvy ❓ \[ověřit podle české krabice\]. Na Zatrolených hrách jsou české soubory ke stažení pro Guild Master's Revenge a The Great Dreamer (nahrál je uživatel, nejde o oficiální vydání; obsah jsem neotevřel). Vlastníš The Great Dreamer a The Sparkling Guardian. Popis The Great Dreamer v tabulce je z autorových karet pravidel verze 0.95 (PDF na jeho Google Disku); tištěné karty se mohou lišit. Pravidla The Sparkling Guardian jsem nenašel, proto u něj uvádím jen text z krabice a popis prodejce. Názvy nových akcí jsou můj pracovní překlad ❓ \[ověřit podle krabice\], anglické názvy jsou ve slovníčku v Přípravě. Autor vydal i tři sváteční scénáře s Cthulhuem (Holiday Special), ve kterých Cthulhu není hratelný; potřebný materiál jsem nekontroloval. Před první hrou s jednorožci si přečti karty pravidel z krabičky a doplň tento oddíl.
+České vydání rozšíření od MINDOK jsem nenašel, proto zůstávají anglické názvy. Na Zatrolených hrách jsou české soubory ke stažení pro Guild Master's Revenge a The Great Dreamer (nejde o oficiální vydání). Popis The Great Dreamer v tabulce je z autorových karet pravidel verze 0.95 (PDF na jeho Google Disku); tištěné karty se mohou lišit. Pravidla The Sparkling Guardian jsem nenašel, proto u něj uvádím jen text z krabice a popis prodejce. Názvy nových akcí vycházejí z neoficiálního překladu, anglické názvy jsou ve slovníčku v Přípravě. Autor vydal i tři sváteční scénáře s Cthulhuem (Holiday Special), ve kterých Cthulhu není hratelný; potřebný materiál jsem nekontroloval. Před první hrou s jednorožci si přečti karty pravidel z krabičky a doplň tento oddíl.
 
 | Rozšíření | Co přidá | Kdy zapojit |
 | --- | --- | --- |
-| **The Great Dreamer** (2022) | Cthulhu jako nový hratelný klan s jedinou figurkou. Nemůže zemřít: když utrží zranění, položíš ho a spí. Spícího si hrdinové nevšímají a na jeho akčních kartách platí jen symboly šlofík a aktivace. Šlofík Cthulhua uspí, nebo probudí. Ve spánku může aktivací speciální schopnosti ovládnout kteréhokoli unaveného hrdinu v podzemí. Hrdina se buď přesune, nebo zaútočí na blízko na jiného hrdinu. Při přesunu nic nenese, nevšímá si truhlic a nepovzbuzuje, ale past na něj platí. Další nové akce: vyhnání odhodí vrchní kartu nepřátel bez vyhodnocení. Kofeinový lektvar: otočíš 3 vrchní akční karty, ty s příšerným dilematem si vezmeš do ruky a ostatní odhodíš. Duchovní procesí: ke každé příšeře ve zvolené místnosti přidáš další stejného druhu. Krabička podle popisu prodejce: figurka, 19 karet, 2 karty pravidel. Karty pravidel neříkají, jestli jsou mezi nimi i karty kořisti. Hráči na BGG popisují ikony na „kartách kořisti z Great Dreamer“ (bez potvrzení autora), takže tam kořist nejspíš je ❓ \[ověřit podle krabice\] | až po pár partiích se základní hrou ❓ \[doporučení\]. Cthulhu vždy začíná poslední, i když má nejméně početný klan. V režimu kroniky ❓ \[pracovní překlad\] se ve spánku neúčastní odemčených schopností. Při nošení příšer platí za stejně velkého jako drak: navzájem se nenosí, jiné příšery nosit může a sám nošen být nemůže. |
-| **Guild Master's Revenge** (2022) | režim jeden proti všem: jeden hráč vede Guild Mastera proti ostatním | až skupina zvládne základní hru ❓ \[ověřit, zda vlastníš\] |
-| **Boss Battles** (2024) | bossové: každý má vlastní balíček karet a k výhře ho musíš porazit a přitom ubránit truhlici 4. Povzbuzují hrdiny, ale sami povzbuzení nejsou. Obsahuje 11 druhů příšer, 90 karet bossů a scénáře 21–30 plus 3 sváteční | až po základních scénářích ❓ \[ověřit, zda vlastníš\] |
-| **The Sparkling Guardian** (2024) | Jednorožci jako nový hratelný klan a promokarty Year of the Rabbit, které se podle krabice zamíchají a hrají ve všech scénářích. Krabička: 6 figurek, 5 žetonů, 17 karet. Podle prodejce rozpoutávají jednorožci po podzemí duhová překvapení a dávají svým příšerám kouzelné boty. Na obrázku krabice je 5 duhových žetonů a na kartě symbol boty. Jak to přesně funguje, nevím, karty pravidel jsem nenašel ❓ \[ověřit podle krabice\] Podle BGG Store jsou v krabičce i karty Dice Tower 2023: 1 akční karta a 4 karty kořisti. Jestli jde o tytéž promokarty, nevím ❓ \[ověřit\] | stejně jako Great Dreamer až po pár partiích se základní hrou ❓ \[doporučení\] |
-| **Underground Market** (2025) | jen doplněk bez pravidel: 5 neoprenových podložek (4 doupata příšer a tržiště) v krabici s plastovou vložkou | kdykoli ❓ \[ověřit, zda vlastníš\] |
-| **Playing With Fire** (2025) | ohňoví tvorové Emberlings a oheň, který v místnostech zraňuje hrdiny i příšery a ničí zdroje. K tomu 3 promo balíčky (Quijote, Year of the Dragon, Very Jolly); prodejci uvádějí 25 karet a 8 dřevěných figurek | ❓ \[ověřit, zda vlastníš\] |
+| **The Great Dreamer** (2022) | Cthulhu jako nový hratelný klan s jedinou figurkou. Nemůže zemřít: když utrží zranění, položíš ho a spí. Spícího si hrdinové nevšímají a na jeho akčních kartách platí jen symboly spánek a aktivace. Spánek Cthulhua uspí, nebo probudí. Ve spánku může aktivací speciální schopnosti ovládnout kteréhokoli unaveného hrdinu v podzemí. Hrdina se buď přesune, nebo zaútočí na blízko na jiného hrdinu. Při přesunu nic nenese, nevšímá si truhlic a nepovzbuzuje, ale past na něj platí. Další nové akce: vyhnání odhodí vrchní kartu nepřátel bez vyhodnocení. Kofeinový lektvar: otočíš 3 vrchní akční karty, ty s příšerným dilematem si vezmeš do ruky a ostatní odhodíš. Přízračné procesí: ke každé příšeře ve zvolené místnosti přidáš další stejného druhu. Krabička podle popisu prodejce: figurka, 19 karet, 2 karty pravidel. Karty pravidel neříkají, jestli jsou mezi nimi i karty kořisti. Hráči na BGG popisují ikony na „kartách kořisti z Great Dreamer“ (bez potvrzení autora), takže tam kořist nejspíš je ❓ \[ověřit podle krabice\] | až po pár partiích se základní hrou (doporučení). Cthulhu vždy začíná poslední, i když má nejméně početný klan. V režimu kroniky se ve spánku neúčastní odemčených schopností. Pro schopnost Na koníčka! platí za stejně velkého jako drak: navzájem se nenosí, jiné příšery nosit může a sám nošen být nemůže. |
+| **Guild Master's Revenge** (2022) | režim jeden proti všem: jeden hráč vede Guild Mastera proti ostatním | až skupina zvládne základní hru |
+| **Boss Battles** (2024) | bossové: každý má vlastní balíček karet a k výhře ho musíš porazit a přitom ubránit truhlici 4. Povzbuzují hrdiny, ale sami povzbuzení nejsou. Obsahuje 11 druhů příšer, 90 karet bossů a scénáře 21–30 plus 3 sváteční | až po základních scénářích |
+| **The Sparkling Guardian** (2024) | Jednorožci jako nový hratelný klan a promokarty Year of the Rabbit, které se podle krabice zamíchají a hrají ve všech scénářích. Krabička: 6 figurek, 5 žetonů, 17 karet. Podle prodejce rozpoutávají jednorožci po podzemí duhová překvapení a dávají svým příšerám kouzelné boty. Na obrázku krabice je 5 duhových žetonů a na kartě symbol boty. Z odpovědí autora na BGG: jednorožec pokládá do podzemí žetony překvapení z vlastní zásoby rubem nahoru (kde který leží, je věc paměti), pokládat je smí jen on, ale sebrat je, otočit a získat bonus může kdokoli, i jednorožec ([pravidla žetonů](https://boardgamegeek.com/thread/3394332), [paměť](https://boardgamegeek.com/thread/3349087)). Pohyb z žetonu se provede jako z karty, tedy kteroukoli tvou příšerou ([BGG](https://boardgamegeek.com/thread/3589912)), a žeton se srdcem vyléčí všechna zranění jako schopnost draka ([BGG](https://boardgamegeek.com/thread/3363606)). Celé karty pravidel jsem nenašel ❓ \[ověřit podle krabice\] Podle BGG Store jsou v krabičce i karty Dice Tower 2023: 1 akční karta a 4 karty kořisti. Jestli jde o tytéž promokarty, nevím ❓ \[ověřit\] | stejně jako Great Dreamer až po pár partiích se základní hrou (doporučení) |
+| **Underground Market** (2025) | jen doplněk bez pravidel: 5 neoprenových podložek (4 doupata příšer a tržiště) v krabici s plastovou vložkou | kdykoli |
+| **Playing With Fire** (2025) | ohňoví tvorové Emberlings a oheň, který v místnostech zraňuje hrdiny i příšery a ničí zdroje. K tomu 3 promo balíčky (Quijote, Year of the Dragon, Very Jolly); prodejci uvádějí 25 karet a 8 dřevěných figurek | kdykoli po základní hře (doporučení) |
 
 💡 První partie hraj jen se základní hrou. Hra má víc scénářů a devět klanů, takže pestrosti je dost i bez rozšíření.
 

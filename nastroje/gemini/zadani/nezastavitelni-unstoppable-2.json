@@ -19,23 +19,23 @@
         "videt": "tři karty"
       },
       {
-        "nadpis": "3 Hlavní fáze",
+        "nadpis": "3 Fáze akcí",
         "text": "Hraješ karty za AB a kupuješ vylepšení za kredity.",
         "videt": "meč"
       },
       {
         "nadpis": "4 Hrozby",
-        "text": "Každá aktivní hrozba útočí: brnění, pak zdraví.",
+        "text": "Každá aktivní hrozba útočí: zbroj, pak zdraví.",
         "videt": "netvor"
       },
       {
         "nadpis": "5 Úklid",
-        "text": "Taktiky a AB pryč, brnění 0, hrozby na 3, nebezpečí +1.",
+        "text": "Taktiky a AB pryč, zbroj 0, hrozby na 3, ohrožení +1.",
         "videt": "koště"
       },
       {
         "nadpis": "Hrozba na kartu",
-        "text": "Poraženou hrozbu otočíš, vezmeš do ruky a vyhodnotíš bonus.",
+        "text": "Poraženou hrozbu otočíš, vezmeš do ruky a smíš využít bonus.",
         "videt": "otáčející se karta"
       },
       {
@@ -50,7 +50,7 @@
       },
       {
         "nadpis": "Prohra",
-        "text": "Zdraví 0, nebo ukazatel nebezpečí na maximu.",
+        "text": "Zdraví 0, nebo ukazatel ohrožení na maximu.",
         "videt": "prázdný ukazatel zdraví"
       }
     ],

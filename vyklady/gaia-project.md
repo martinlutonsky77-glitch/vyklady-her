@@ -76,9 +76,9 @@ Doplňkové akce (výměny zdrojů) kolikrát chceš, před hlavní akcí nebo p
 ## Vydání a zdroje
 
 - **Vydání:** české, TLAMA games (Miroslav Tlamicha, Praha). Pravidla: překlad Ondřej Polák, korektury Daniel Knápek. Původní hra © 2017 Feuerland Verlagsgesellschaft, autoři Helge Ostertag a Jens Drögemüller, ilustrace Dennis Lohausen. Základní hra je podle webu vydavatele TLAMA games už v prodeji ukončená.
-- **Jazyk:** hra je bez textu na komponentách. Pravidla jsou česky ([PDF](https://www.tlamagames.com/user/documents/upload/pravidla/Gaia.pdf), přečteno celé). ❓ \[ověřit podle krabice\] Stránky TLAMA si odporují: česká stránka hry uvádí česká pravidla, anglická verze stránky „English rules“ a stránka pronájmu němčinu (podle stránky hry je v pronájmu samostatně vedená německá verze „Gaia Project DE“, česká stránka uvádí „Hra a pravidla jsou v češtině“). Česká sólová příručka k Automě (podle českých pravidel součást krabice) není na webu ke stažení, četl jsem ji jen anglicky.
+- **Jazyk:** hra je bez textu na komponentách. Pravidla jsou česky ([PDF](https://www.tlamagames.com/user/documents/upload/pravidla/Gaia.pdf), přečteno celé). ❓ \[ověřit podle krabice\] Stránky TLAMA si odporují: česká stránka hry uvádí česká pravidla, anglická verze stránky „English rules“ a stránka pronájmu němčinu (podle stránky hry je v pronájmu samostatně vedená německá verze „Gaia Project DE“, česká stránka uvádí „Hra a pravidla jsou v češtině“). Česká pravidla Automy (součást krabice) jsou ke stažení na [Zatrolených hrách](https://www.zatrolene-hry.cz/spolecenska-hra/gaia-project-galaxie-terra-mystica-6674/k-stazeni/).
 - **BoardGameGeek:** [hra na BGG](https://boardgamegeek.com/boardgame/220308/gaia-project) (ID 220308 potvrzeno vyhledávačem, stránka sama vracela 403 a nebyla otevřena).
-- **NotebookLM:** o sešitu k této hře nevím ❓. Navrhuji nahrát: česká pravidla Gaia Project, pravidla Ztracené flotily, pravidla Automy a odkazy na videa.
+- **NotebookLM:** o sešitu k této hře nevím. Navrhuji nahrát: česká pravidla Gaia Project, pravidla Ztracené flotily, pravidla Automy a odkazy na videa.
 
 ## Rozbor hry a zvolený styl výkladu
 
@@ -91,7 +91,7 @@ Doplňkové akce (výměny zdrojů) kolikrát chceš, před hlavní akcí nebo p
 
 ## Pozor na
 
-BoardGameGeek (fórum pravidel) byl nedostupný (403), proto je seznam sestaven z českých pravidel (čísla stran jsou podle českého PDF) a není podložen vlákny z BGG ❓ \[doplnit z BGG a oficiálního FAQ\].
+Seznam je sestaven z českých pravidel (čísla stran jsou podle českého PDF); z fóra pravidel na BoardGameGeek nevychází.
 
 | Pozor na | Protože | Str. |
 | --- | --- | --- |
@@ -119,7 +119,7 @@ BoardGameGeek (fórum pravidel) byl nedostupný (403), proto je seznam sestaven 
 
 - **Tipy pro první hru (náš návrh podle pravidel):** dát pevnou přípravu a doporučené národy, držet první dvě kola jednoduchá (stavba dolu, výzkum, vylepšení), před každou akcí spočítat dolet a cenu. Zkušební kolo se vyplatí, otevřené karty ve hře nejsou.
 - **Co koučovat:** dobíjení energie a pasivní dobíjení sousedů, výběr bonusové databanky při pasování, sledování destičky kola.
-- **Příprava vysvětlovače:** přečti pravidla na str. 4 až 19 dvakrát, odehraj sám 2 až 3 zkušební kola (nejlépe sólo proti Automě) a pak si projdi přílohy podle národů, které budeš vysvětlovat. Video k hře jsem neověřil ❓ \[doporučit konkrétní video po dohledání\].
+- **Příprava vysvětlovače:** přečti pravidla na str. 4 až 19 dvakrát, odehraj sám 2 až 3 zkušební kola (nejlépe sólo proti Automě) a pak si projdi přílohy podle národů, které budeš vysvětlovat. Video ke hře jsem neověřil.
 - **Kontrola v NotebookLM:** má-li sešit, polož dotaz „Je v tomto výkladu něco v rozporu s pravidly, nebo chybí něco podstatného?“
 
 ## Slovníček
@@ -148,9 +148,10 @@ Anglické názvy jsou ověřené v anglických pravidlech hry a Automy.
 - [Ztracená flotila na Zboží.cz](https://www.zbozi.cz/vyrobek/tlama-games-ztracena-flotila/)
 - [Pravidla Automy (anglicky)](https://cs.uwaterloo.ca/~dtompkin/archive/dtlib/base/Gaia%20Project%20~%20Automa.pdf)
 - [Anglická pravidla základní hry (kopie, PDF)](https://lot.ahml.info/GaiaProject.pdf)
-- Federation FAQ na BGG (nalezeno ve vyhledávání, neotevřeno, BGG vracelo 403) ❓
+- Federation FAQ na BGG (nalezeno ve vyhledávání, neotevřeno)
+- [Česká pravidla Automy (Zatrolené hry, PDF)](https://www.zatrolene-hry.cz/spolecenska-hra/gaia-project-galaxie-terra-mystica-6674/k-stazeni/)
 
-**Co jsem hledal:** oficiální české PDF jsem našel přímo na webu vydavatele TLAMA games (cesta user/documents/upload/pravidla/), pro základní hru i pro Ztracenou flotilu. Videa a diskuse z BGG se mi dohledat nepodařilo, výklad je tedy psán z oficiálních pravidel, bez vláken BGG.
+**Co jsem hledal:** oficiální české PDF jsem našel přímo na webu vydavatele TLAMA games (cesta user/documents/upload/pravidla/), pro základní hru i pro Ztracenou flotilu. Videa jsem neprocházel, výklad je psán z oficiálních pravidel.
 
 
 ---
@@ -221,7 +222,7 @@ Nov 1, 2026 · @Promens
 
 **Vydání:** české, TLAMA games (pravidla česky, komponenty bez textu). Pojmy jsou podle českých pravidel. Anglické názvy jsou jen ve slovníčku v záložce Příprava.
 
-**Styl výkladu:** nejdřív mapa zdrojů a energie, potom výuka po fázích kola, v šesti blocích s pauzami. Hra má dlouhý řetěz převodů (zdroje, energie, stavby, výzkum, body) a čtyři opakující se fáze. Body přicházejí z mnoha stran a nováček neví, kam táhnout, proto ve výkladu ukazuji tři cesty k vítězství. Délka výkladu asi 30 až 40 minut ❓ \[odhad, neověřeno u stolu\].
+**Styl výkladu:** nejdřív mapa zdrojů a energie, potom výuka po fázích kola, v šesti blocích s pauzami. Hra má dlouhý řetěz převodů (zdroje, energie, stavby, výzkum, body) a čtyři opakující se fáze. Body přicházejí z mnoha stran a nováček neví, kam táhnout, proto ve výkladu ukazuji tři cesty k vítězství. Délka výkladu asi 30 až 40 minut (odhad).
 
 🔧 **Příprava stolu (první hra podle českých pravidel):**
 
@@ -370,14 +371,14 @@ Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hr
 
 ### Sólo proti Automě
 
-📝 Zdroj: anglická pravidla Automy ([kopie na univerzitě Waterloo](https://cs.uwaterloo.ca/~dtompkin/archive/dtlib/base/Gaia%20Project%20~%20Automa.pdf)). Česká příručka Automy je v české krabici, ale nebyla k čtení; Česká pravidla v přehledu materiálu uvádějí 7 karet národů a 17 karet rozhodnutí a národy Automy: Terrani, Geodeni, Aviané, Yodarace, Yettariáni, Krustonauti, Oktopodi. Ostatní české názvy z příručky Automy ❓ \[ověřit podle české krabice\].
+📝 Zdroj: anglická pravidla Automy ([kopie na univerzitě Waterloo](https://cs.uwaterloo.ca/~dtompkin/archive/dtlib/base/Gaia%20Project%20~%20Automa.pdf)). Česká příručka Automy (pojmy: karty rozhodnutí, karty národů, odstupování = pasování Automy, směrová a číselná volba; [PDF](https://www.zatrolene-hry.cz/spolecenska-hra/gaia-project-galaxie-terra-mystica-6674/k-stazeni/)) doporučuje pro úplně první hru: ty Hadsch Hallové, Automa Taklonové, nejlehčí obtížnost Automalein. Česká pravidla v přehledu materiálu uvádějí 7 karet národů a 17 karet rozhodnutí a národy Automy: Terrani, Geodeni, Aviané, Yodarace, Yettariáni, Krustonauti, Oktopodi.
 
 - Jsi první na tahu, Automa má místo v pořadí jako hráč. Má 7 karet národů a 17 karet rozhodnutí, žádné zdroje, technologie ani federace.
 - V tahu Automa táhne kartu rozhodnutí (v prvním tahu kola dvě): levá karta určí akci, pravá pomáhá s výběrem (směr, číslovaný výběr). Za každý tah dostane VB z karty.
 - Body Automa bere z karet, z pevné hodnoty na destičce kola, z výzkumu a ze závěrečného hodnocení proti tobě.
 - Za pasování Automa dostane pevný počet VB z destičky kola (1. až 3. kolo levé číslo, 4. až 6. pravé).
-- Obtížnosti od nejlehčí (české názvy jsou z pravidel Ztracené flotily, str. 12; anglicky Automalein, Automa, Automächtig, Ultoma, Alptrauma): Automička odebere kartu rozhodnutí č. 2 a začíná s 0 VB místo 10. Automa je základ. Automachr přidá kartu č. 9, Ultoma karty č. 9 a 15. Autrauma je jako Ultoma a navíc dostává 1 VB za každé získání bodů mimo závěrečné hodnocení.
-- Pro první hru česká pravidla doporučují: ty hraješ Aviané, Automa Krustonauty. Anglická pravidla Automy pro první hru určují nejlehčí obtížnost.
+- Obtížnosti od nejlehčí (české názvy jsou z pravidel Ztracené flotily, str. 12; příručka Automy k základní hře používá Automalein, Automa, Automächtig, Ultoma, Alptrauma): Automička odebere kartu rozhodnutí č. 2 a začíná s 0 VB místo 10. Automa je základ. Automachr přidá kartu č. 9, Ultoma karty č. 9 a 15. Autrauma je jako Ultoma a navíc dostává 1 VB za každé získání bodů mimo závěrečné hodnocení.
+- Pro první hru česká pravidla základní hry doporučují: ty hraješ Aviané, Automa Krustonauty. Anglická pravidla Automy pro první hru určují nejlehčí obtížnost.
 
 ## Rozšíření
 
@@ -386,9 +387,9 @@ Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hr
 | Co | Česky? | Jak je to doloženo |
 | --- | --- | --- |
 | [Ztracená flotila](https://www.tlamagames.com/deskove-hry/gaia-project--ztracena-flotila/) | ano | web vydavatele TLAMA games (čeština), [Zboží.cz](https://www.zbozi.cz/vyrobek/tlama-games-ztracena-flotila/) (rok 2024, od 14. 6. 2024), [PDF pravidel](https://www.tlamagames.com/user/documents/upload/pravidla/ztracena-flotila-pravidla.pdf) |
-| Vložka do krabice (Folded Space) | není rozšíření | TLAMA ji uvádí jako související produkt, není to nic ke hře ❓ \[dostupnost neověřena\] |
+| Vložka do krabice (Folded Space) | není rozšíření | TLAMA ji uvádí jako související produkt, není to nic ke hře |
 | Terra Mystica: Fire and Ice (Oheň a led) | není pro Gaia Project | TLAMA ji uvádí u Gaia Project jako související; je to [rozšíření hry Terra Mystica](https://dicetower.com/board-game/161317) |
-| jiná rozšíření Gaia Project | nedoloženo | žádné další jsem v dostupných zdrojích nenašel ❓ \[ověřit na BoardGameGeek, který vracel 403\] |
+| jiná rozšíření Gaia Project | nedoloženo | BoardGameGeek uvádí mezi rozšířeními jen Ztracenou flotilu |
 
 ### Ztracená flotila: co přidá a kdy ji zapojit
 

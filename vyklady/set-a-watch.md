@@ -81,7 +81,7 @@ Ukažte obrázek nováčkům před první nocí. Tmavě orámované karty jsou o
 Přípravu udělá vysvětlovač předem, nováčci nic nevybírají.
 
 - **Obtížnost:** lehká, 1 karta Summon (vyvolání) v balíčku Creatures.
-- ❓ **Adventurers (dobrodruzi):** čtyři ze základu bez zvláštních pravidel. Doporučeně Warrior (válečník), Rogue (zloděj), Elven Scout (elfí zvěd) a Beast Master (krotitel zvěře) **\[ověřit, kteří jsou nejjednodušší\]**. Ve 4 každý jednoho, ve 2 každý dva, ve 3 jeden společný, sólo všechny.
+- **Adventurers (dobrodruzi):** čtyři ze základu bez zvláštních pravidel. Doporučeně Warrior (válečník), Rogue (zloděj), Elven Scout (elfí zvěd) a Beast Master (krotitel zvěře) (Volba je jen doporučení, pravidla neříkají, kdo je nejjednodušší.) Ve 4 každý jednoho, ve 2 každý dva, ve 3 jeden společný, sólo všechny.
 - **Karty:** každý 2 Ability cards lícem nahoru, 3. exhausted, 2 bokem. Žeton odpočinku u desky.
 - **Mapa:** 8 náhodných Locations (míst) a Final Location dospod. Oheň na 7 Firewood (dřeva).
 - **Unhallowed (Neposvěcení):** 1 lícem dolů do Horde (hordy), 7 lícem nahoru jako balíček.
@@ -144,8 +144,8 @@ Přípravu udělá vysvětlovač předem, nováčci nic nevybírají.
 
 - **Vydání:** anglické, Rock Manor Games (2019), kooperativní, 1–4 hráči, asi 45 minut.
 - **Série:** Set a Watch (tento dokument), Swords of the Coin a Forsaken Isles mají vlastní výklady.
-- **Vlastněné doplňky:** Upgrade Pack (obsah Deluxe: Knight – rytíř a Bard, 10 Ability cards – schopností, 4 Unhallowed – Neposvěcení, 11 Locations – míst, 5 Variant Summon – variantních vyvolání) a Outriders (34 Creatures – nestvůr, 6 Unhallowed, nová schopnost Rider – jezdec; hodí se i ke Swords of the Coin). Kampaň Doomed Run nemáš. Do první hry doplňky nemíchej, výklad je na konci záložky Výklad.
-- **NotebookLM:** sešit nemáš, návrh obsahu je v oddílu První hra a příprava.
+- **Popisované doplňky:** Upgrade Pack (obsah Deluxe: Knight – rytíř a Bard, 10 Ability cards – schopností, 4 Unhallowed – Neposvěcení, 11 Locations – míst, 5 Variant Summon – variantních vyvolání) a Outriders (34 Creatures – nestvůr, 6 Unhallowed, nová schopnost Rider – jezdec; hodí se i ke Swords of the Coin). Kampaň Doomed Run výklad neřeší. Do první hry doplňky nemíchej, výklad je na konci záložky Výklad.
+- **NotebookLM:** návrh obsahu je v oddílu První hra a příprava.
 - **Hlavní zdroj:** oficiální pravidla (PDF) a FAQ na UltraBoardGames.
 
 ## Rozbor a styl
@@ -160,7 +160,7 @@ Přípravu udělá vysvětlovač předem, nováčci nic nevybírají.
 
 ## Časté chyby a nejasnosti
 
-Body jsou z pravidel a oficiálního FAQ ([UltraBoardGames](https://www.ultraboardgames.com/set-a-watch/faq.php)). Vlákna z fóra pravidel na BGG zatím zapracovaná nejsou.
+Body jsou z pravidel a oficiálního FAQ ([UltraBoardGames](https://www.ultraboardgames.com/set-a-watch/faq.php)). Z fóra pravidel na BGG je doplněná jen odpověď autora o míchání Locations.
 
 1. **Neodhalené Creatures.** Útočit jde až na odhalené. Nejdřív se odhalí všechny, které oheň dovolí, a vyhodnotí se jejich schopnosti, teprve pak boj (FAQ 1).
 2. **Oheň během odhalování.** Když odhalená Creature stáhne oheň pod hranici, další už se neodhalí (FAQ 2). Už odhalené zůstávají.
@@ -203,6 +203,7 @@ Body jsou z pravidel a oficiálního FAQ ([UltraBoardGames](https://www.ultraboa
 - [Pravidla Set a Watch (EN, PDF)](https://cdn.1j1ju.com/medias/dc/f3/99-set-a-watch-rulebook.pdf)
 - [Pravidla Set a Watch, verze 2 (PDF vydavatele)](https://cdn.shopify.com/s/files/1/0559/8245/6947/files/SetaWatchRules_v2.pdf)
 - [Pravidla Swords of the Coin (PDF)](https://www.rulespal.com/rulebooks/set-a-watch-swords-of-the-coin.pdf)
+- [BGG: autor o míchání Creatures a Locations](https://boardgamegeek.com/thread/3536850)
 - [Pravidla Outriders na Rulespal](https://rulespal.com/set-a-watch-outriders-expansion/rulebook)
 - [FAQ na UltraBoardGames](https://www.ultraboardgames.com/set-a-watch/faq.php)
 - [Pravidla na UltraBoardGames](https://www.ultraboardgames.com/set-a-watch/game-rules.php)
@@ -321,8 +322,8 @@ Oba doplňky patří k základnímu Set a Watch. Outriders jdou použít i se Sw
 **Upgrade Pack (obsah Deluxe)**
 
 - Obsah: 2 desky Adventurers, Knight (rytíř) a Bard, 10 Ability cards, 4 Unhallowed, 11 Locations a 5 karet Variant Summon (variantní vyvolání). Je to obsah Deluxe vydání, který v běžném vydání chyběl.
-- ❓ Příprava: Knight a Barda přidejte k ostatním Adventurers na výběr. Nové Locations zamíchejte do balíčku Locations, nové Unhallowed k ostatním Unhallowed. Odpočinkové a Final Locations z doplňku roztřiďte stejně jako v základu **\[ověřit\]**. (Vyplývá to z pravidel základu: uvádějí i obsah Upgrade Packu a při přípravě berou všechny Locations a Unhallowed, o doplňku ale výslovně nemluví.)
-- ❓ Variant Summon: použijte je místo běžných karet Summon, nebo navíc pro vyšší obtížnost. Účinek čtěte na kartě **\[ověřit\]**. Při víc než 4 Summon přidejte za každé navíc 1 Unhallowed do balíčku (pravidlo ze Swords of the Coin) **\[ověřit pro základ\]**.
+- Příprava: Knight a Barda přidejte k ostatním Adventurers na výběr. Nové Locations zamíchejte do balíčku Locations, nové Unhallowed k ostatním Unhallowed. Odpočinkové a Final Locations z doplňku roztřiďte stejně jako v základu. Vyplývá to z pravidel základu (při přípravě berou všechny Locations a Unhallowed) a autor hry na [BGG](https://boardgamegeek.com/thread/3536850) píše, že Creatures a Locations jde volně míchat a hru stavět z libovolných 8 Locations a 1 Final Location.
+- ❓ Variant Summon: použijte je místo běžných karet Summon, nebo navíc pro vyšší obtížnost. Účinek čtěte na kartě **\[ověřit\]**. Při víc než 4 Summon přidejte za každé navíc 1 Unhallowed do balíčku (pravidlo ze Swords of the Coin) (pro samotný základ pravidlo nemám potvrzené) **\[ověřit\]**.
 - Kolo: beze změny. Nové jsou jen texty karet.
 
 🗣️ „Dnes máme na výběr i Knight a Barda. Pravidla jsou stejná, nové jsou jen jejich schopnosti, pár Locations a Unhallowed.“

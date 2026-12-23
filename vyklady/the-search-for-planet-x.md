@@ -95,6 +95,7 @@ Planet X má sólo v aplikaci, takže se hru nejlépe naučíš sám.
 
 - [RulesPal: The Search for Planet X rulebook](https://rulespal.com/the-search-for-planet-x/rulebook)
 - [Renegade Game Studios: stránka hry](https://renegadegamestudios.com/the-search-for-planet-x/)
+- [Česká pravidla (PDF na Zatrolených hrách)](https://www.zatrolene-hry.cz/spolecenska-hra/the-search-for-planet-x-10722/k-stazeni/)
 - [Board Game Bliss: New Horizon Upgrade Pack](https://www.boardgamebliss.com/collections/restock-nov-4-10-2024/products/the-search-for-planet-x-new-horizon-upgrade-pack)
 
 
@@ -201,7 +202,7 @@ Levné akce znamenají, že jste brzy znovu na tahu. Pootočení Země po každ�
 ### Sólo
 
 - Hra má sólo režim přímo v aplikaci: dokončete přípravu a v aplikaci zvolte „Start Solo Game“.
-- ❓ **\[ověřit\]** jak sólo hodnotí výsledek (aplikace). Sólo pravidla popisují hru proti botovi, kterého řídí aplikace, ale vyhodnocení jsme nedohledali.
+- Jak se sólo hodnotí, tištěná pravidla nepopisují: podle nich se v sólu dokončí jen kroky 1–11 přípravy a další nastavení a pravidla ukáže aplikace po tlačítku „Start Solo Game“ ([česká pravidla na Zatrolených hrách](https://www.zatrolene-hry.cz/spolecenska-hra/the-search-for-planet-x-10722/k-stazeni/)).
 
 ### Expertní hra
 

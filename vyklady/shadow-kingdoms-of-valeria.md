@@ -12,7 +12,7 @@
 - **Hra:** Shadow Kingdoms of Valeria (Daily Magic Games), anglické Kickstarter vydání. 2–5 hráčů + sólo proti Adversary (protivníkovi).
 - **Rozšíření:** Rise of Titans, Riftlands.
 - Délka hry 30–75 minut (údaj obchodu).
-- Kickstarter kampaň (2020) slibovala ke hře zdarma dvě exkluzivní rozšíření. ❓ **\[ověřit\]** co přesně je ve vaší krabici.
+- Kickstarter kampaň (2020) slibovala ke hře zdarma dva exkluzivní moduly; [GeekDad](https://geekdad.com/2020/07/kickstarter-tabletop-alert-shadow-kingdoms-of-valeria/) u nich uvádí destičku Shrine of the Titans, 10 kostek jednotek, 10 karet Great Battle, 20 žetonů účasti a destičku vítězných bodů. ❓ **\[ověřit\]** co přesně je v konkrétní krabici.
 
 ## Rozbor a styl
 

@@ -2,7 +2,7 @@
   "hra": "Fallout",
   "styl": "retro postapokalyptická pustina ve stylu padesátých let, rezavá, okrová a zelená, zničené benzinky a vyschlá krajina",
   "rekvizity": "poutnice v ošoupané kožené bundě s batohem (vždy stejná); mapa z velkých šestiúhelníkových dílů; karty bez textu; přesně tři zelené kostky; velký zmutovaný šváb jako nepřítel",
-  "alt": "Komiks Fallout – první kola: průzkum, pohyb, setkání, test, životy s radiací a konec kola",
+  "alt": "Komiks Fallout – první kola: průzkum, pohyb, střetnutí, test, životy s radiací a konec kola",
   "komiks": [
     {
       "nadpis": "Průzkum",
@@ -15,9 +15,9 @@
       "veta": "Máš 2 body pohybu, červený terén stojí oba."
     },
     {
-      "nadpis": "Setkání",
+      "nadpis": "Střetnutí",
       "videt": "Poutnice u opuštěné benzinky potkává obchodníka s károu, v ruce drží kartu bez textu.",
-      "veta": "Na symbolu setkání si lízneš kartu a vybereš možnost."
+      "veta": "Na symbolu střetnutí si lízneš kartu a vybereš možnost."
     },
     {
       "nadpis": "Test",

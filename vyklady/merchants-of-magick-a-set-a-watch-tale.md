@@ -125,8 +125,7 @@ Komiks ukazuje jen jedno kolo. Hodnoty koleček jsou příklad, na tvém listu b
 - **Vydání:** anglické, Rock Manor Games (2021), autor Clarence Simpson. 1–8 hráčů, 45–60 minut. Základní hra a rozšíření Dangerous Business a Draught of the Dragons.
 - **Pravidla:** oficiální PDF z webu vydavatele, 8 stran. Verze z 2021 a 2022 se liší jen uvedeným věkem (10+ / 14+) a dvěma slovy. V krabici je 100 listů, 56 Orders (zakázek), 8 Sponsored Adventurer (sponzorovaných dobrodruhů), 6 karet Mastery, 30 žetonů Potions (lektvarů) a 4 kostky.
 - **Pravidla rozšíření:** oficiální PDF vydavatele, každé 4 strany (odkazy ve Zdrojích). Dangerous Business má moduly Creatures (nestvůry) a Traveling Merchant (cestující obchodník, sólo), Draught of the Dragons moduly Collectors (sběratelé), Advertising (reklama), Potion Recipes (recepty na lektvary) a variantu Potion Mastery. Sólo s Draught of the Dragons popisují pravidla Dangerous Business. Výklad rozšíření je podle nich. ❓ \[ověřit podle krabice\] Efekty Brew (vaření), Tinker (kutění), Entice (lákání) a 8 Potion Recipes pravidla neuvádějí, jsou na kartách. Cenu Advanced Orders (pokročilých zakázek) určuje karta Advertise: platíš v Potions tolik, kolik je uvedeno nad kartou na Central Market (text karty je na obrázku v pravidlech Draught of the Dragons, str. 3). Počet Solo Action Tokens (sólo akčních žetonů): pravidla říkají 12, obsah 10. Starting Coins (počáteční mince): pravidla uvádějí $20 u Normal i Hard.
-- **NotebookLM:** nevím, jestli k hře sešit máš. ❓ \[ověřit\]
-- **Fórum BGG:** stránky BoardGameGeek se nepodařilo načíst (přístup odepřen). Seznam „pozor na“ je proto z pravidel a recenzí, ne z vláken BGG. ❓ \[ověřit na fóru Rules\]
+- **Fórum BGG:** ve fóru Rules jsem prošel názvy vláken a několik z nich. Na pásma obtížnosti, Mastery v sólu s Traveling Merchant ani počet Solo Action Tokens tam odpověď není. Seznam „pozor na“ je z pravidel a recenzí.
 
 ## Rozbor a styl
 
@@ -197,7 +196,7 @@ Komiks ukazuje jen jedno kolo. Hodnoty koleček jsou příklad, na tvém listu b
 - [Pravidla Dangerous Business (PDF)](https://drive.google.com/open?id=1HfJR2C10G9hNY30uMfGjrPFZ35PKgv7Q&usp=drive_fs), [Pravidla Draught of the Dragons (PDF)](https://drive.google.com/open?id=1wM2SGTLsqzInLL8GLlcHjcXQT5ycgCM2&usp=drive_fs)
 - [Výukové video vydavatele: Demo, How to Play (YouTube)](https://www.youtube.com/watch?v=LCYh0ljCNK8)
 - [Videa vydavatele (YouTube playlist)](https://youtube.com/playlist?list=PLriykBHgifXwIEYo-ouPoy4XLq_f76ySh)
-- [BoardGameGeek: Merchants of Magick](https://boardgamegeek.com/boardgame/321641/merchants-magick-set-watch-tale) (fórum Rules se nepodařilo načíst)
+- [BoardGameGeek: Merchants of Magick](https://boardgamegeek.com/boardgame/321641/merchants-magick-set-watch-tale) ([fórum Rules](https://boardgamegeek.com/boardgame/321641/merchants-of-magick-a-set-a-watch-tale/forums/66))
 - Recenze: [The Start Player](https://www.thestartplayer.com/review-merchants-of-magick/), [Zatu](https://zatu.com/en-us/blogs/reviews/merchants-of-magick-review), [The Family Gamers](https://www.thefamilygamers.com/merchants-of-magick/), [Casual Game Revolution](https://casualgamerevolution.com/node/2692)
 - [RulesPal: přehled pravidel](https://rulespal.com/merchants-of-magick/rulebook)
 

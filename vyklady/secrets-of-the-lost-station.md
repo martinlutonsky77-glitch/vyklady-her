@@ -97,10 +97,10 @@
 
 - **Hra:** *Secrets of the Lost Station* (kooperativní příběhová hra, 1–6 hráčů, pokračování *Secrets of the Lost Tomb*, ale samostatná hra s přepracovanými pravidly).
 - **Vydavatel:** Everything Epic Games, Christopher Batarlis (vydavatel a spoluautor), Jim Samartino (hlavní autor, spisovatel a art director). Copyright 2018 podle pravidel.
-- **Vydání:** anglické. ❓ \[Která přesně: základní s kartónovými standees, nebo s miniaturami, nebo Gamefound pledge. Pravidla jsou stejná.\]
+- **Vydání:** anglické (základní se standees, s miniaturami nebo Gamefound pledge; pravidla jsou stejná).
 - **Oficiální pravidla:** našel jsem na webu vydavatele a přečetl celá (*Rules of Play*, 35 stran). Odkaz je níže v sekci Zdroje.
-- **BoardGameGeek:** server vrátil 403, takže diskuse k pravidlům nejsou prověřené. ❓
-- **NotebookLM:** sešit k této hře neznám. ❓ \[Doplň, pokud existuje.\]
+- **Errata:** vydavatel Everything Epic vede [tabulku errat a upřesnění](https://docs.google.com/spreadsheets/d/1V1v4rJxN-PLZhTfj5ggoAUgADCJFY80LuOYr2V9PcV8/) (odkaz sdílí hráči ve [vlákně na BGG](https://boardgamegeek.com/thread/2840462)). Opravuje hlavně jednotlivé scénáře.
+- **NotebookLM:** návrh, co nahrát, je v oddílu o přípravě.
 
 ## Rozbor hry a zvolený styl výkladu
 
@@ -121,6 +121,7 @@
 5. 🔴 **Chyba v pravidlech:** v oddílu Station Systems (s. 19) stojí „Place all active Ability Cards on the Station System Board“. Setup (s. 10) ale výslovně klade na tuto desku vybrané Station System Cards, řiďte se Setupem.
 6. 🔴 **Konflikt pravidel:** komponenty a Scenario Guide mají přednost před pravidly (s. 3). Když pravidla situaci neřeší, rozhodne Expedition Leader podle logiky příběhu.
 7. 🔴 **Oblivion:** ARC a opakování tam nejsou. Prohraný scénář planety planetu ztratí (s. 30).
+8. 🔴 **Errata před scénářem:** u svého scénáře zkontroluj [tabulku vydavatele](https://docs.google.com/spreadsheets/d/1V1v4rJxN-PLZhTfj5ggoAUgADCJFY80LuOYr2V9PcV8/) (opravy má mimo jiné u scénářů 1, 3 a 4). Upřesňuje v ní i dvě obecné věci: nově položená Search místnost spustí svůj efekt a dostane žetony hledání, pokud scénář neřekne jinak; když padne bojová událost a na stole není žádná příšera ani vstup k nalodění, objeví se náhodná příšera v místnosti aktivního Explorera.
 
 ## Jádro hry
 
@@ -137,7 +138,7 @@
 - **Tipy:** hrajte Tutorial a čtěte jen Setup. Při 1–3 hráčích použijte Companions. Zkuste v prvních kolech prozkoumávat, bojujte jen když musíte a ukládejte Audacity na důležitý hod.
 - **Co koučovat:** jiná akce uprostřed pohybu pohyb ukončí, Station Phase se nevynechává, Downed hráč se musí zvednout do svého dalšího tahu.
 - **Příprava:** přečti Quick Start Guide dvakrát, pak s. 10–27. Sám si zahraj 2–3 kola Tutorialu. Video: [hra prvního scénáře Training Grounds](https://www.youtube.com/watch?v=h-f5Q_hbGIA) (obsahuje spoilery).
-- **NotebookLM:** nahrajte *Rules of Play* a odkazy na recenze. Scenario Guide nenahrávejte, jsou v něm spoilery.
+- **NotebookLM:** nahrajte *Rules of Play*, tabulku errat (bez čtení dopředu, jsou v ní spoilery) a odkazy na recenze. Scenario Guide nenahrávejte, jsou v něm spoilery.
 
 ## Zdroje
 
@@ -145,8 +146,9 @@
 - [RulesPal, přepis pravidel](https://rulespal.com/secrets-of-the-lost-station/rulebook) (jen doplněk).
 - [Gamefound kampaň](https://gamefound.com/projects/cbatarlis/station) (92 scénářů, 13 undiscovered missions, 10 Explorer Archives, 1060 komponent v pledgi Galaxy Defender, „no expansions“; otevřeno přes WebFetch).
 - [GameNerdz, Core Game & Miniatures Set](https://www.gamenerdz.com/secrets-of-the-lost-station-core-game-miniatures-set) (108 miniatur) a [Board Game Bliss](https://www.boardgamebliss.com/products/secrets-of-the-lost-station) (1–6 hráčů, 60–240 minut, data z BGG).
-- Recenze [Co-op Board Games](https://coopboardgames.com/cooperative-board-game-reviews/secrets-of-the-lost-station-review/) a blog [Chaos Cards](https://www.chaoscards.co.uk/blog/are-you-ready-for-your-first-mission-on-the-lost-station): server vrátil 403, čerpám jen z výpisů vyhledávání. ❓
-- BoardGameGeek: 403, nepoužito. Videa od Rahdo a Dice Tower se nenašla, jiná ano: [Training Grounds](https://www.youtube.com/watch?v=h-f5Q_hbGIA).
+- Recenze [Co-op Board Games](https://coopboardgames.com/cooperative-board-game-reviews/secrets-of-the-lost-station-review/) a blog [Chaos Cards](https://www.chaoscards.co.uk/blog/are-you-ready-for-your-first-mission-on-the-lost-station): server vrátil 403, čerpám jen z výpisů vyhledávání.
+- [Errata a upřesnění vydavatele](https://docs.google.com/spreadsheets/d/1V1v4rJxN-PLZhTfj5ggoAUgADCJFY80LuOYr2V9PcV8/) · BoardGameGeek: [errata](https://boardgamegeek.com/thread/2840462), [odpověď autora o povinných postavách](https://boardgamegeek.com/thread/2909277).
+- Videa od Rahdo a Dice Tower se nenašla, jiná ano: [Training Grounds](https://www.youtube.com/watch?v=h-f5Q_hbGIA).
 
 
 ---
@@ -163,7 +165,7 @@ Nauč se hru sólo, jen s Tutorial Scenario (úvodním scénářem). Sólo je v 
 
 - Najdi ve **Scenario Guide** (knize scénářů) Tutorial Scenario a čti jen část **Setup**. Část **Mission Briefing** (úvod mise) přečti až při startu. Nic dalšího předem nečti.
 - Při 1 hráči dostaneš 2 **Companions** (společníky), +3 **Audacity** (smělost) navíc a každá příšera začne s 1 **shield tokenem** (štítem). Companion nesmí být postava, kterou hraješ.
-- Vyber si **Explorera** (průzkumníka). V Setupu Tutorialu je uvedeno, které postavy se hrát musí nebo nesmí ❓ \[ověřit ve Scenario Guide\].
+- Vyber si **Explorera** (průzkumníka). V Setupu Tutorialu je uvedeno, které postavy se hrát musí nebo nesmí ❓ \[ověřit ve Scenario Guide\]. Podle [autora hry na BGG](https://boardgamegeek.com/thread/2909277) je povinná postava tematická; v sólu a při malém počtu hráčů ji můžeš mít jen jako Companion (ten sám neútočí a nezískává úrovně).
 - **Explorer Setup:** přilož **A.R.M. Device** (podložku postavy) na **Explorer Sheet** (kartu postavy) stranou „Combat Effective“ nahoru. Na začáteční pozice polož tracker cubes na stopy **Stamina** (výdrž), Audacity, **Power** (zkušenosti) a **Courage** (odvaha). Na Special Ability polož token. Vyber až 3 **Explorer Ability Cards** (karty schopností), jen 1 z nich bojovou, a polož je stranou Level 1 nahoru. Startovní předměty vyber, jak určí Scenario Guide.
 - **Stanice:** vlevo polož Icarus Shuttle a Docking Station, vedle nich startovní **Room Tiles** (dílky místností). Zbylé dílky zamíchej do balíčku. Na Station System Board polož vybrané Station Systems, připrav **Objective Card** (kartu cílů) a **Station Event Track** (stopu událostí) a odkladiště příšer. Postupuj po bodech Game Setup v pravidlech, s. 6–7.
 - **Expedition Leader** jsi ty. U soló hry čteš události sám a hlídáš spouštěče.
@@ -311,7 +313,7 @@ Boj v šesti krocích: (1) poskládej kostky, (2) hoď, (3) vyhodnoť schopnosti
 
 ## Čím je hra jiná a pro koho je
 
-**Na papíře funguje jako kampaňový adventure systém, ale má jinou kostru: příběh vede kniha a stanice místo nepřítele hraje časovač.** ❓ \[Závěr vychází z čtení pravidel, ne z odehraných partií; nezávislé recenze jsou jen kusé.\]
+**Na papíře funguje jako kampaňový adventure systém, ale má jinou kostru: příběh vede kniha a stanice místo nepřítele hraje časovač.** Je to závěr z čtení pravidel, ne z odehraných partií; nezávislé recenze jsou jen kusé.
 
 | Co je jiné | Jak to funguje | Co z toho plyne |
 | --- | --- | --- |
@@ -368,7 +370,7 @@ Konec: až je odehráno všech 10 Planet Scenarios, začne závěrečný scéná
 
 🔴 **Pozor:** v Oblivionu ARC ani opakování neexistuje. Prohraný scénář planety ji definitivně ztratí.
 
-Rules of Play nazývají Oblivion „final Campaign“ a jeho Oblivion Tracker je na s. 311 téže Scenario Guide. Je součástí základní hry (vydavatel navíc na Gamefoundu píše, že rozšíření nikdy nebudou a hra obsahuje všechno), i když pravidla mluví o „Oblivion Expansion“ a jeho komponenty uvádějí zvlášť na s. 28. ❓ \[kolik kampaní je před ním, pravidla neuvádějí, recenze mluví o 10\]
+Rules of Play nazývají Oblivion „final Campaign“ a jeho Oblivion Tracker je na s. 311 téže Scenario Guide. Je součástí základní hry (vydavatel navíc na Gamefoundu píše, že rozšíření nikdy nebudou a hra obsahuje všechno), i když pravidla mluví o „Oblivion Expansion“ a jeho komponenty uvádějí zvlášť na s. 28. Pravidla počet kampaní před ním neuvádějí; [seznam komponent od vydavatele](https://docs.google.com/spreadsheets/d/1V1v4rJxN-PLZhTfj5ggoAUgADCJFY80LuOYr2V9PcV8/) jich před Oblivionem vede devět celků (šest kampaní a tři sady Lost Missions).
 
 ## Obsah krabice a rozšíření
 
@@ -377,18 +379,18 @@ Rules of Play nazývají Oblivion „final Campaign“ a jeho Oblivion Tracker j
 | Co | Obsah | Stav |
 | --- | --- | --- |
 | Základní hra (Core Game) | 55 Room Tiles, 11 Explorer Sheets a standees, 84 Explorer Ability Cards, 64 Item Cards, 56 Companion Cards, 37 Station System Cards, 89 Objective Cards, Creature a Boss standees, Creature a Boss Cards, 24 Station Dice, 2 d6, tokeny a trackery. | Podle Rules of Play, s. 4–5. |
-| Scenario Guide a Explorer Archives | Kampaně a scénáře (Gamefound uvádí 92 plných narrativních scénářů a 13 „undiscovered missions“) a 10 deníků postav. | Gamefound; v rulebooku není počet uveden ❓ |
+| Scenario Guide a Explorer Archives | Kampaně a scénáře (Gamefound uvádí 92 plných narrativních scénářů a 13 „undiscovered missions“) a 10 deníků postav. | Gamefound; v rulebooku není počet uveden |
 | Zamknutý obsah | Část dílků místností, schopností, předmětů a systémů stanice. Kniha ho odemyká po scénářích. | Podle s. 4–5 je na začátku zamčeno 25 z 55 Room Tiles, 5 z 11 Explorers, 66 z 84 Explorer Ability Cards, 40 z 64 Item Cards, 11 z 56 Companion Cards, 33 z 37 Station System Cards, 56 z 88 figurek a 25 z 36 karet příšer a 7 z 9 bossů |
 | Oblivion | Finální kampaň: Galaxy Map, Station Sheet, 13 Planet Tokens, 36 Alliance Tokens, Threat Marker, exterior Creature Cards. | Pravidla jsou 4. část rulebooku „Oblivion Expansion“. Oblivion Tracker je na s. 311 Scenario Guide, hra je tedy v základní krabici |
 | Miniatury | Ve výchozím vydání jsou standees. V limitované edici Core Game & Miniatures Set je 108 pryskyřičných miniatur. | Rulebook (nahrazení standees) a prodejce GameNerdz. |
-| Kickstarter / Gamefound pledge | „Galaxy Defender“, celkem 1060 komponent, kostky jako add-on a pozdní pledge. | Obsah úrovní a ceny nejsou na stránce uvedeny ❓ |
-| Bazarové nabídky | „Lycaon Chronicas“, „Undiscovered Pack“, „Expansions #1–#5“. | Jen bazarová nabídka, nepotvrzeno ❓ |
+| Kickstarter / Gamefound pledge | „Galaxy Defender“, celkem 1060 komponent, kostky jako add-on a pozdní pledge. | Obsah úrovní a ceny nejsou na stránce uvedeny |
+| Bazarové nabídky | „Lycaon Chronicas“, „Undiscovered Pack“, „Expansions #1–#5“. | Jen bazarová nabídka, nepotvrzeno |
 
 **Kdy co zapojit:** nic nepřidáváte sami. Odemykáte jen to, co kniha po scénáři přikáže. Oblivion hrajte až po předchozích kampaních, protože síla závěrečného nepřítele závisí na počtu použití ARC v nich.
 
 🔴 **Spoilery:** jména bossů ani názvy kampaní jsou zde záměrně vynechána. Do Scenario Guide, Explorer Archives ani do zamknutých karet a dílků se předem nedívejte.
 
-❓ \[Vydavatel tvrdí, že hra může rozšířit původní *Secrets of the Lost Tomb*. Pravidla pro sloučení v rulebooku není, takže to v tomto výkladu neřeším.\]
+Vydavatel tvrdí, že hra může rozšířit původní *Secrets of the Lost Tomb*. Pravidla pro sloučení v rulebooku nejsou, takže to v tomto výkladu neřeším.
 
 ## Tah v jednom obrázku
 

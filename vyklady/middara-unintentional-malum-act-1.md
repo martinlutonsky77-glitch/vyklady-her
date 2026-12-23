@@ -8,10 +8,10 @@
 
 ## Vydání a zdroje
 
-- **Hra:** Middara: Unintentional Malum – Act 1 (Succubus Publishing). Anglické vydání, česky nevyšlo. Pravidla v1.2; [PDF pravidel](https://www.rulespal.com/rulebooks/middara.pdf) je datované květnem 2023. ❓ [ověřit verzi na krabici; novější než 1.2 jsem nenašel]
+- **Hra:** Middara: Unintentional Malum – Act 1 (Succubus Publishing). Anglické vydání, česky nevyšlo. Pravidla v1.2; [PDF pravidel](https://www.rulespal.com/rulebooks/middara.pdf) je datované květnem 2023. Vydavatel nabízí ke stažení jako aktuální [pravidla 1.2 Final](https://middara.com/pages/downloads); starší krabice (Kickstarter) mohou mít 1.1, pak si 1.2 stáhni.
 - **Rozsah výkladu:** základní hra Act 1, režim **Crawl Mode** (souboj bez navazujícího příběhu) přes první Crawl scénář, **Adventure Mode** (příběh) a nákupy mezi střetnutími stručně. Rozšíření a Bounty packy tu nejsou.
 - **Obsah krabice (podle [PDF pravidel 1.2](https://www.rulespal.com/rulebooks/middara.pdf)):** Rulebook, Adventure Book, Crawl Book, Diagram Book, Bounty Book, 44 miniatur, 17 kostek, 40 standups, 36 oboustranných dílů mapy a 380 žetonů.
-- **Počet hráčů:** krabice a obchody uvádějí 1–4 hráče. Pravidla v1.2 počítají se 4 dobrodruhy (obvyklý minimální počet). Pro 2 a 3 hráče odkazují na zvláštní variantu k vytištění na middara.com a pátý hráč je jen nedoporučená varianta. Samostatná sólo pravidla jsem nenašel; sólo hráč zřejmě ovládá všechny 4 dobrodruhy. ❓ [ověřit sólo podle stránek vydavatele]
+- **Počet hráčů:** krabice a obchody uvádějí 1–4 hráče. Pravidla v1.2 počítají se 4 dobrodruhy (obvyklý minimální počet). Pro 2 a 3 hráče odkazují na zvláštní variantu k vytištění na middara.com a pátý hráč je jen nedoporučená varianta. Podle [stránky hry u vydavatele](https://middara.com/products/base-game-template) je hra vyvážená na 4 hráče; sólo a hru ve 2 a ve 3 umožňují zvláštní varianty.
 
 ## Rozbor a styl
 
@@ -27,7 +27,7 @@
 2. **První tah v Encounteru:** dobrodruzi mají na začátku SP nastavené na recovery value (obvykle 3), ale v Refresh Phase prvního tahu nic nedoberou.
 3. **Prohra v Crawl Mode** znamená ztrátu celého scénáře včetně Gold, Items, Disciplines a XP. Nejde o jedno střetnutí.
 4. **Černá kostka** u Empower i Dodge: Skull u útoku znamená minutí, u Spellu selhání a 3 IRREDUCIBLE DMG, Shield u Dodge přidává Defense.
-5. **Errata:** vydavatel vede na middara.com/pages/faq seznam s názvem „Middara 1.1 Errata Notes“, tedy k verzi 1.1. Seznam k verzi 1.2 jsem nenašel. Podle [komunitní odpovědi na RulesPal](https://www.rulespal.com/middara/faq/rulebook-1-2-supersedes-1-1-errata) pravidla 1.2 errata 1.1 nahrazují tam, kde se překrývají. ❓ [ověřit; odpověď je označená jako nepotvrzená]
+5. **Errata:** vydavatel vede na middara.com/pages/faq a ve složce ke stažení seznam s názvem „Middara 1.1 Errata Notes“, tedy k verzi 1.1. Samostatnou erratu k verzi 1.2 nezveřejnil; pravidla 1.2 jsou novější, takže když se s erratou 1.1 liší, drž se 1.2.
 
 ## Jádro hry
 
@@ -64,7 +64,7 @@
 
 # Pro hráče
 
-**Hráči:** 1–4 (podle krabice; pravidla počítají se 4 dobrodruhy, pro 2 a 3 hráče je zvláštní varianta na middara.com) ❓ [ověřit sólo hru]
+**Hráči:** 1–4 (podle krabice; pravidla počítají se 4 dobrodruhy, pro sólo, 2 a 3 hráče jsou zvláštní varianty od vydavatele)
 
 ## Pomocná karta
 

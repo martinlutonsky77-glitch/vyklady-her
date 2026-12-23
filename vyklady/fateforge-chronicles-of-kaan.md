@@ -226,7 +226,7 @@ Kampaň střídá Story Scenes (i s průzkumem mapy), Combat Scenes a Rest Scene
 
 - **Pets (mazlíčci):** zvířecí společníci s vlastní deskou, schopnostmi a akčními kostkami – jako malá postava, bojují, prozkoumávají a rostou.
 - 2 nové frakce s balíčky schopností vůdců, nové díly (les, dřevěné interiéry), scény, místa pro Rest, zbraně a předměty.
-- 💡 Napovídej: v sólu Pet hodně pomůže – je to další sada kostek bez dalšího hrdiny. ❓ **\[ověřit\]**
+- 💡 Napovídej: v sólu Pet hodně pomůže – je to další sada kostek bez dalšího hrdiny (odhad, ze hraní neověřeno).
 
 ## Sólo hra
 

@@ -8,20 +8,20 @@
 
 ## Tahák na stůl
 
-**Vydání:** české (REXhry), základní hra + minirozšíření **Nepřátelské posily** a **Královská stráž** + samostatné rozšíření **Přívrženci temnoty** (kooperativní příběhový režim). Soutěžní karetní hra pro 1 až 5 hráčů, 45 minut. Výklad je podle oficiálních pravidel Daily Magic Games (2. vydání, anglicky). České pojmy jsou pracovní překlad ❓ [ověřit podle české krabice].
+**Vydání:** české (REXhry), základní hra + minirozšíření **Nepřátelské posily** a **Královská stráž** + samostatné rozšíření **Přívrženci temnoty** (kooperativní příběhový režim). Soutěžní karetní hra pro 1 až 5 hráčů, 45 minut. Výklad i pojmy jsou podle oficiálních českých pravidel REXhry.
 
-🔧 **Příprava stolu:** uprostřed mřížka 4 řádky × 5 sloupců hromádek. Nahoře monstra, pod nimi dva řádky občanů (aktivační čísla 1 až 5 a 6 až 12), dole državy. Nad monstry hromádka vyčerpaných karet (2 na hráče). Každý hráč: hráčská deska, startovní Rolník, Rytíř a Herold, 2 zlata, 1 magie, tajný vévoda (z 2 karet si vybereš 1). První hráč dostane kostky. Podrobně v záložce Příprava a v Učíme se hrát.
+🔧 **Příprava stolu:** uprostřed mřížka 4 řádky × 5 sloupců balíčků. Nahoře nestvůry, pod nimi dva řádky obyvatel (aktivační čísla 1 až 5 a 6 až 12), dole panství. Nad nestvůrami balíček karet vyčerpání (2 na hráče). Každý hráč: deska hráče, základní Rolník, Rytíř a Herold, 2 zlaťáky, 1 magie, tajný vévoda (z 2 karet si vybereš 1). První hráč dostane kostky. Podrobně v záložce Příprava a v Učíme se hrát.
 
 ### Blok 1 · O čem to je a z čeho jsou body
 
-🗣️ „Jsme vévodové a královi poddaní. Král je starý a Valerii ohrožují monstra. Ten z vás, kdo si nejlépe vybuduje panství, získá trůn. Najímáte občany, kteří vám každé kolo přinášejí zdroje, bijete se s monstry a kupujete državy. Na konci vyhrává ten, kdo má nejvíc **vítězných bodů**.“
+🗣️ „Jsme vévodové a král je starý, Valerii ohrožují nestvůry. Ten z vás, kdo si nejlépe vybuduje své vévodství, získá trůn. Najímáte obyvatele, kteří vám každé kolo přinášejí zdroje, bijete se s nestvůrami a budujete panství. Na konci vyhrává ten, kdo má nejvíc **vítězných bodů**.“
 
 Z čeho jsou body na konci:
 
-- vítězné body natištěné na zabitých monstrech,
-- vítězné body natištěné na koupených državách,
-- vítězné body, které jsi během hry posunul na hráčské desce,
-- body z tajného vévody (každý vévoda boduje něco jiného, třeba ikony rolí nebo zbylé zdroje).
+- vítězné body natištěné na zabitých nestvůrách,
+- vítězné body natištěné na vybudovaných panstvích,
+- vítězné body, které jsi během hry posunul na desce hráče,
+- body z tajného vévody (každý vévoda boduje něco jiného, třeba stavovské symboly nebo zbylé zdroje).
 
 🗣️ „Vévodu držte v tajnosti, ale kdykoli se na něj podívejte. Ukazuje, kterou cestou se vyplatí jít.“
 
@@ -29,25 +29,25 @@ Z čeho jsou body na konci:
 
 ### Blok 2 · Mapa kola: čtyři fáze
 
-🗣️ „Kolo má čtyři fáze. Kostky hází hráč na tahu, ale sklízí **všichni**. To je srdce hry: i když nejste na tahu, něco dostanete.“
+🗣️ „Kolo má čtyři fáze. Kostky hází hráč na tahu, ale příjmy berou **všichni**. To je srdce hry: i když nejste na tahu, něco dostanete.“
 
-1. **Hod:** hráč na tahu hodí dvěma kostkami.
-2. **Sklizeň:** všichni hráči aktivují své občany podle hodu.
-3. **Akce:** hráč na tahu provede **dvě akce**.
-4. **Konec kola:** kontrola konce hry, kostky jdou doleva.
+1. **Fáze házení:** hráč na tahu hodí dvěma kostkami.
+2. **Fáze příjmů:** všichni hráči aktivují své obyvatele podle hodu.
+3. **Fáze akcí:** hráč na tahu provede **dvě akce**.
+4. **Fáze závěru:** kontrola konce hry, kostky jdou doleva.
 
 ⏸️ Pauza na otázky.
 
-### Blok 3 · Hod a sklizeň
+### Blok 3 · Hod a příjmy
 
-- Aktivují se občané, jejichž **aktivační číslo** (vlevo nahoře na kartě) se rovná hodu **první kostky, druhé kostky i jejich součtu**. Hod 3 a 5 aktivuje občany s čísly 3, 5 a 8.
-- Každý občan má dvě schopnosti dole. **Levá platí jen pro hráče na tahu, pravá jen pro ostatní.**
-- Dva stejní občané se aktivují oba. Při **dubletu** (obě kostky stejné) se aktivuje každý odpovídající občan dvakrát.
-- Aktivované občany můžeš použít v libovolném pořadí a zdroje z jedné schopnosti hned utratit v další. Výjimka: **Zloděj** jde vždy první, ještě před ostatními.
-- Některé državy mění hodnotu kostky ještě před sklizní. Každou takovou državu lze za hod použít jednou.
-- 🔴 **Herold:** nepadlo-li ti žádné číslo, které máš na svých občanech, aktivuje se tvůj Herold a vezmeš si 1 libovolný zdroj (zlato, sílu nebo magii). Platí i mimo tah. Při dubletu se Herold aktivuje vždy (a když dublet nic neaktivoval, dokonce dvakrát). Když sice máš aktivní občany, ale nemůžeš (nebo nechceš) jejich schopnost provést, Herold se neaktivuje.
+- Aktivují se obyvatelé, jejichž **aktivační číslo** (vlevo nahoře na kartě) se rovná hodu **první kostky, druhé kostky i jejich součtu**. Hod 3 a 5 aktivuje obyvatele s čísly 3, 5 a 8.
+- Každý obyvatel má dva efekty dole. **Levý platí jen pro hráče na tahu, pravý jen pro ostatní.**
+- Dva stejní obyvatelé se aktivují oba. Při **dvojici** (obě kostky stejné) se aktivuje každý odpovídající obyvatel dvakrát.
+- Aktivované obyvatele můžeš použít v libovolném pořadí a zdroje z jednoho efektu hned utratit v dalším. Výjimka: **Zlodějka** (a jiné karty, které berou soupeřům) jde vždy první, ještě před ostatními.
+- Některá panství mění hodnotu kostky ve fázi házení, ještě před příjmy. Každou takovou kartu lze za fázi použít jednou.
+- 🔴 **Herold:** nepadlo-li ti žádné číslo, které máš na svých obyvatelích, aktivuje se tvůj Herold a vezmeš si 1 libovolný zdroj (zlaťák, sílu nebo magii). Platí i mimo tah. Při dvojici se Herold aktivuje vždy (a když dvojice nic neaktivovala, dokonce dvakrát). Když sice máš aktivní obyvatele, ale nemůžeš (nebo nechceš) jejich efekt využít, Herold se neaktivuje.
 
-🗣️ „Zdroje jsou tři: **zlato** (platíte jím občany a državy), **síla** (platíte jí monstra) a **magie**. Magii můžete přidat místo zlata nebo síly, ale vždy musíte zaplatit aspoň jedno skutečné zlato, resp. jednu sílu.“
+🗣️ „Zdroje jsou tři: **zlaťáky** (platíte jimi obyvatele a panství), **síla** (platíte jí nestvůry) a **magie**. Magii můžete přidat místo zlaťáků nebo síly, ale vždy musíte zaplatit aspoň jeden skutečný zlaťák, resp. jednu sílu.“
 
 ⏸️ Pauza na otázky.
 
@@ -55,92 +55,92 @@ Z čeho jsou body na konci:
 
 🗣️ „Teď provedete dvě akce. Stejnou můžete udělat i dvakrát. První akci musíte dokončit, než začnete druhou.“
 
-- **Zabít monstrum:** vezmi monstrum z vrchu hromádky. Zaplať sílu (a případně magii) vyznačenou na kartě. Kartu polož lícem nahoru k vévodovi do své hromádky vítězství. Získej odměnu ze spodku karty (zdroje, karta, vítězné body). Body ze středu karty se počítají až na konci.
-- **Najmout občana:** vezmi občana z vrchu hromádky. Zaplať **základní cenu v zlatě plus 1 zlato za každého stejného občana, kterého už máš.** (Rolník stojí 2+: druhý Rolník tě stojí 3 zlata.) Občan se aktivuje až od příštího tahu.
-- **Získat zdroj:** vezmi 1 zlato, sílu nebo magii.
-- **Koupit državu:** vezmi državu z vrchu hromádky. Musíš mít v panství občany s **ikonami rolí** shodnými s ikonami na državě (u vícenásobné ikony stejný počet občanů; startovní Rolník a Rytíř ikony nemají). Zaplať zlato. Dostaneš jednorázovou odměnu nebo trvalou schopnost. Pak odkryj další državu.
+- **Zabít nestvůru:** vezmi nestvůru z vrchu balíčku. Zaplať sílu (a případně magii) vyznačenou na kartě. Kartu polož lícem nahoru k vévodovi do svého balíčku poražených nestvůr. Získej odměnu ze spodku karty (zdroje, karta, vítězné body). Body z pravé části karty se počítají až na konci.
+- **Najmout obyvatele:** vezmi obyvatele z vrchu balíčku. Zaplať **základní cenu ve zlaťácích plus 1 zlaťák za každého stejného obyvatele, kterého už máš.** (Rolník stojí 2+: druhý Rolník tě stojí 3 zlaťáky.) V tahu, kdy ho najmeš, se neaktivuje.
+- **Získat zdroj:** vezmi 1 zlaťák, sílu nebo magii.
+- **Vybudovat panství:** vezmi panství z vrchu balíčku. Musíš mít ve vévodství obyvatele se **stavovskými symboly** shodnými se symboly na panství (u vícenásobného symbolu stejný počet obyvatel; základní Rolník a Rytíř symboly nemají). Zaplať zlaťáky. Dostaneš jednorázovou odměnu nebo trvalý efekt. Pak odkryj další panství.
 
-🔴 **Častá chyba:** zapomenout, že hlavním motorem jsou občané. Kdo jen sbírá zdroje, přijde o zlato do sklizně dalších hráčů.
+🔴 **Častá chyba:** zapomenout, že hlavním motorem jsou obyvatelé. Kdo jen sbírá zdroje, přijde o příjmy ve fázích příjmů dalších hráčů.
 
-🔴 **Častá chyba:** myslet si, že se občan aktivuje hned v kole, kdy ho najmeš. Aktivuje se až při dalším hodu.
+🔴 **Častá chyba:** myslet si, že se obyvatel aktivuje hned v kole, kdy ho najmeš. Aktivuje se až při dalším hodu.
 
-🗣️ „Když hromádka uprostřed stolu dojde, na konci akce na její místo přijde vyčerpaná karta.“
+🗣️ „Když balíček uprostřed stolu dojde, na konci akce na jeho místo přijde karta vyčerpání.“
 
 ### Blok 5 · Konec hry
 
-- Hra končí, když na konci kola nastane **kterákoli** z podmínek: všechna monstra jsou zabitá, všechny državy koupené, nebo je počet vyčerpaných hromádek roven **dvojnásobku počtu hráčů**.
+- Hra končí, když na konci kola nastane **kterákoli** z podmínek: všechny nestvůry jsou zabité, všechna panství postavená, nebo je počet vyčerpaných balíčků roven **dvojnásobku počtu hráčů**.
 - Dohrává se do konce kola, aby měl každý stejný počet tahů. Pak se sčítají body.
-- Remíza: vyhraje ten z remizujících, kdo má nejméně karet v panství. Je-li stále remíza, dělí se o vítězství.
-- Ve hře dvou hráčů může být těžké zabít všechna monstra nebo koupit všechny državy, takže hra obvykle skončí vyčerpanými hromádkami.
+- Remíza: vyhraje ten z remizujících, kdo má nejméně karet ve vévodství. Je-li stále remíza, dělí se o vítězství.
+- Ve hře dvou hráčů nemusí jít zabít všechny nestvůry nebo postavit všechna panství, takže hra obvykle skončí vyčerpanými balíčky.
 
-💡 Napovídej: „Podívej se na vévodu. Ptej se, co ti dá nejvíc: občany, državy, monstra, nebo zbylé zdroje?“
+💡 Napovídej: „Podívej se na vévodu. Ptej se, co ti dá nejvíc: obyvatelé, panství, nestvůry, nebo zbylé zdroje?“
 
 ### Co vysvětlit až během hry
 
-- Zloděj bere až 3 zlata nebo 3 magie od jednoho hráče (ne obojí) na začátku sklizně.
-- Odměna „občan do ceny 3 zlata“ (Válečník) a „do ceny 2 zlata“ (Přízrak) ignoruje „+“ u ceny.
+- Zlodějka bere až 3 zlaťáky nebo 3 magie od jednoho soupeře (ne obojí) na začátku fáze příjmů.
+- Odměna „obyvatel do ceny 3 zlaťáků“ (Orčí válečník) a „do ceny 2 zlaťáků“ (Přízrak) ignoruje „+“ u ceny.
 - Obecně: když text na kartě odporuje pravidlům, platí text na kartě.
-- Hráčské stupnice se po 10 označují žetonem +10 a počítají se znovu od 1.
+- Stupnice na desce hráče jdou do 10; dál přidáš žeton +10 a počítáš znovu od 1.
 
 ### Tah v jednom obrázku
 
-[[obrázek kralovstvi-valerie-2: kolo ve čtyřech fázích: hod, sklizeň všech, dvě akce, konec kola]]
+[[obrázek kralovstvi-valerie-2: kolo ve čtyřech fázích: hod, příjmy všech, dvě akce, konec kola]]
 
 Obsah obrázku (čtyři rámečky za sebou a pod nimi výsledek):
 
-1. **Hod.** Hráč na tahu hodí dvěma kostkami. Počítá se každá kostka zvlášť i jejich součet.
-2. **Sklizeň.** Všichni hráči aktivují občany se shodným číslem. Hráč na tahu používá levou schopnost, ostatní pravou.
-3. **Akce.** Hráč na tahu provede dvě akce z nabídky: zabít monstrum, najmout občana, získat zdroj, koupit državu.
-4. **Konec kola.** Zkontroluje se konec hry, pak hráč předá kostky doleva.
-- Pod rámečky: zdroje, které přijdou při sklizni, platíš v akcích za občany, monstra a državy; z nich vzniknou body (monstra, državy, vévoda). Hra končí, když dojdou monstra či državy, nebo je vyčerpáno dvakrát tolik hromádek, než je hráčů.
+1. **Fáze házení.** Hráč na tahu hodí dvěma kostkami. Počítá se každá kostka zvlášť i jejich součet.
+2. **Fáze příjmů.** Všichni hráči aktivují obyvatele se shodným číslem. Hráč na tahu používá levý efekt, ostatní pravý.
+3. **Fáze akcí.** Hráč na tahu provede dvě akce z nabídky: zabít nestvůru, najmout obyvatele, získat zdroj, vybudovat panství.
+4. **Fáze závěru.** Zkontroluje se konec hry, pak hráč předá kostky doleva.
+- Pod rámečky: zdroje z fáze příjmů platíš v akcích za obyvatele, nestvůry a panství; z nich vzniknou body (nestvůry, panství, vévoda). Hra končí, když dojdou nestvůry či panství, nebo je vyčerpáno dvakrát tolik balíčků, než je hráčů.
 
-Sklizeň se děje u všech najednou, takže hráči nečekají na svůj tah s prázdnýma rukama.
+Příjmy berou všichni najednou, takže hráči nečekají na svůj tah s prázdnýma rukama.
 
 ## Sólo, pět hráčů a varianty
 
 ### Pět hráčů
 
-- Každá hromádka monster má 6 karet (zařaď karty s ikonou pro pět hráčů), každá hromádka občanů má 6 karet, hromádka držav 4 karty (3 lícem dolů, 1 nahoru).
-- Hráč vpravo od prvního hráče dostane žeton odpočívajícího hráče. Odpočívající hráč během tahu aktivního **nesklízí** a nelze na něj cílit negativními efekty. Žeton putuje spolu s kostkami doleva.
+- Každý balíček nestvůr má 6 karet (zařaď karty se symbolem pro pět hráčů), každý balíček obyvatel má 6 karet, balíček panství 4 karty (3 lícem dolů, 1 nahoru).
+- Hráč po pravici prvního hráče dostane žeton odpočívajícího hráče. Odpočívající hráč během tahu aktivního **nezíská příjmy**, nelze na něj cílit negativními efekty a nepočítá se za hráče ve hře. Žeton putuje spolu s kostkami doleva.
 
 ### Sólo (proti Temnému pánovi)
 
-🗣️ (sobě) „Hraji sám proti zrádnému vévodovi. Každý hod nás stlačuje: monstra útočí na sloupce občanů a držav.“
+🗣️ (sobě) „Hraji sám proti zrádnému vévodovi. Každý hod nás stlačuje: nestvůry útočí na sloupce obyvatel a panství.“
 
-- Příprava: po výběru vévody položíš jednoho náhodného dalšího vévodu lícem dolů nad hromádky monster. To je Temný pán.
-- **Hod:** hodnota každé kostky aktivuje monstra v hromádce na odpovídající pozici (1 = nejlevější). Součet se nepočítá. Dublet aktivuje hromádku dvakrát. Šestka aktivuje libovolnou nevyčerpanou hromádku podle tvé volby.
-- **Útok monster:** z jednoho ze dvou občanských hromádek ve sloupci aktivované hromádky monster vezmeš kartu a dáš ji vedle Temného pána. Jsou-li obě prázdné, vezmeš državu z toho sloupce. Nejde-li to, protože sloupec je prázdný, kontroluj konec hry.
-- **Sklizeň:** používáš **levé** schopnosti, pak v akcích dvě akce, pak **druhou sklizeň** s pravými schopnostmi všech aktivovaných občanů (i čerstvě najatých).
-- **Konec:** vyhraješ okamžitě, když zabiješ všechna monstra. Prohraješ okamžitě, pokud monstrum zaútočí na sloupec bez občanů a držav. Hra končí také vyčerpáním pěti hromádek. Pak porovnáš své body s Temným pánem (body na monstrech, které přežily, na zajatých državách a občanech a z jeho vévody). Máš-li víc, vyhráváš.
-- Zvýšení obtížnosti: aktivuj hromádky i podle součtu 2 až 6.
+- Příprava: po výběru vévody položíš jednoho náhodného dalšího vévodu lícem dolů nad řadu balíčků nestvůr. To je Temný pán.
+- **Fáze házení:** hodnota každé kostky aktivuje balíček nestvůr na odpovídající pozici (1 = nejlevější). Součet se nepočítá. Dvojice aktivuje balíček dvakrát. Šestka aktivuje libovolný nevyčerpaný balíček podle tvé volby.
+- **Útok nestvůr:** z jednoho ze dvou balíčků obyvatel ve sloupci pod aktivovaným balíčkem nestvůr vezmeš kartu a dáš ji vedle Temného pána. Jsou-li oba vyčerpané, vezmeš panství z toho sloupce. Nejde-li to, protože sloupec je prázdný, hra končí.
+- **Fáze příjmů:** používáš **levé** efekty, pak dvě akce, pak **druhá fáze příjmů** s pravými efekty všech aktivovaných obyvatel (i čerstvě najatých). Když ti karta káže něco vzít jinému hráči, prostě si to vezmeš ze zásoby.
+- **Konec:** vyhraješ okamžitě, když zabiješ všechny nestvůry. Prohraješ okamžitě, pokud nestvůra zaútočí na sloupec bez obyvatel a panství. Hra končí také vyčerpáním pěti balíčků. Pak porovnáš své body s Temným pánem (body na nestvůrách, které přežily, na obsazených panstvích a z jeho karty vévody, pro kterou se počítají i zajatí obyvatelé). Máš-li víc, vyhráváš.
+- Zvýšení obtížnosti: aktivuj balíčky i podle součtu 2 až 6. Ještě těžší: když máš aktivovat vyčerpaný balíček, zaútočí na jeho sloupec sám Temný pán.
 
 ### Další varianty z pravidel
 
-- **Události monster:** při přípravě zamícháš 1 kartu události na hráče a položíš je navrch hromádky vyčerpaných karet. Když se hromádka uprostřed vyprázdní, může na její místo přijít událost. Událost se aktivuje číslem kostky nebo součtem (při dubletu jen jednou) a hráč na tahu ji vyhodnotí na konci fáze hodu, ještě před sklizní. Často přidá žetony síly, magie nebo zlata na monstra. Událost lze zabít jako monstrum a na konci se boduje jako monstrum; hromádka s událostí se počítá za vyčerpanou. Používají je i karty Královské stráže. ❓ [ověřit, zda je česká krabice obsahuje]
-- **Smíšení občanů:** občany se stejným aktivačním číslem zamícháš dohromady a z hromádky 4 karty lícem dolů, 1 nahoru (u pěti hráčů 5 a 1).
-- **Bez vévodů:** body za ikony rolí na občanech a državách (1 bod za každou ikonu Worker (dělník) a Soldier (voják), 2 body za každou ikonu Shadow (stín) a Holy (svatý) na občanech a državách; pravidla, str. 13), 1 bod za každé 3 zbylé zdroje a po 7 bodech pro hráče s nejvíce občany, monstry a državami (při remíze dostanou remizující po 3 bodech).
+- **Nepřátelské události:** při přípravě zamícháš 1 kartu nepřátelské události na hráče a položíš je navrch balíčku karet vyčerpání. Když balíček uprostřed dojde, může na jeho místo přijít událost. Aktivuje se číslem kostky nebo součtem (při dvojici jen jednou) a hráč na tahu provede její instrukce na konci fáze házení, ještě před příjmy. Často přidá žetony síly, magie nebo zlaťáků na nestvůry. Událost lze zabít jako nestvůru a na konci se boduje jako nestvůra; balíček s událostí se počítá za vyčerpaný. Krabice obsahuje 6 těchto karet; v první hře je nepoužívej. Používají je i karty Královské stráže.
+- **Náhodní obyvatelé:** obyvatele se stejným aktivačním číslem zamícháš dohromady a do balíčku dáš 4 karty lícem dolů a 1 nahoru (u pěti hráčů 5 a 1).
+- **Bez vévodů:** body za stavovské symboly na kartách obyvatel a panství (1 bod za každý symbol dělníků a vojáků, 2 body za každý symbol podsvětí a duchovních), 1 bod za každé 3 zbylé zdroje a po 7 bodech pro hráče s nejvíce obyvateli, nestvůrami a panstvími (při remíze dostanou remizující po 3 bodech).
 
 ## Rozšíření
 
-- **Královská stráž (minirozšíření):** přidá nové občany Královské stráže a 5 karet událostí. Stráž je 8 stejných občanů. Karta události Povolej královskou stráž se zamíchá mezi vyčerpané karty; když se odkryje, položí se na ni karty stráže. Tato hromádka se vždy počítá za vyčerpanou. ❓ [ověřit, počty a text podle české krabice]
-- **Nepřátelské posily (minirozšíření, anglicky Expansion Pack #05: Monster Reinforcements):** 13 nových monster (strážců, anglicky Wardens) a 1 karta pravidel. Každá oblast monster ze základní hry a z rozšíření Plameny a mráz dostane jedno nové monstrum, tím se mění složení hromádek monster. ❓ [ověřit podle karty pravidel, kam přesně se strážce v hromádce zařazuje; u jiného balíčku (Undead Samurai) se podle RulesPal pokládá nad bosse dané oblasti]
+- **Královská stráž (minirozšíření):** přidá nové obyvatele Královské stráže a 5 karet událostí. Stráž je 8 stejných obyvatel. Karty událostí se zamíchají mezi karty vyčerpání; když se odkryje karta, která povolává královskou stráž (Recruit the King's Guard), položí se na ni karty stráže. Tento balíček se vždy počítá za vyčerpaný. ❓ [ověřit počty karet v české krabici; české pravidla je neuvádějí]
+- **Nepřátelské posily (minirozšíření, anglicky Expansion Pack #05: Monster Reinforcements):** 13 nových nestvůr (strážců, anglicky Wardens) a 1 karta pravidel. Každá oblast nestvůr ze základní hry a z rozšíření Plameny a mráz dostane jednu novou nestvůru, tím se mění složení balíčků nestvůr. ❓ [ověřit podle karty pravidel, kam přesně se strážce v balíčku zařazuje; u jiného balíčku (Undead Samurai) se podle RulesPal pokládá nad velitele dané oblasti]
 - Obě minirozšíření zapojuj do hry, až znáš základ.
 
 ## Přívrženci temnoty (kooperativní režim)
 
 Samostatný režim, který se hraje spolu **proti hře**. Příběh má šest navazujících knih (ságu) a navíc sedmou knihu Dungeon Delve. Kniha přidává karty a pravidla, jedna kniha trvá jednu hru. Po dohrání knihy se komponenty uloží do krabice pro další. Potřebuješ základní hru. Lze 1 až 5 hráčů.
 
-Co se mění oproti základní hře (podle anglických pravidel Darksworn, Kniha jedna):
+Co se mění oproti základní hře (podle českého překladu pravidel Darksworn, Kniha první):
 
-- **Příprava:** příběhová deska nahoře, do přihrádky kniha, pod ni v řadě 5 monster (z hromádek Kopce, Zříceniny, Les, Údolí a Hory, bez karet s ikonou 5 hráčů, strážců a vůdců) a pod každé monstrum **hradba** lícem s celou zdí. Hráči mají startovní Průzkumníka, Rolníka a Rytíře, 2 zlata, 1 magii a 1 vítězný bod. Hromádky občanů mají počet hráčů + 2 karet (nejvýš 6). Nad nimi 3 požehnání.
-- **Kolo:** hod a sklizeň beze změn. **Odpadá koupě državy.** Zabít monstrum znamená kartu odložit, hned získat její vítězné body a odměnu (karta državy v odměně se mění na 5 zlata).
-- **Nové akce:** **Modlit se k Akvile** (za 8 vítězných bodů postavíš hradbu pod monstrum bez ní, nebo za body použiješ požehnání), **Sdílet zdroje** (zaplatíš libovolné množství jednoho zdroje, jiný hráč dostane polovinu, zaokrouhleno nahoru, jiného zdroje) a **Plnit knihu** (zaplatíš najednou všechny zdroje, které úkol v knize žádá, magií smíš nahradit sílu i zlato, položíš žeton úspěchu a vezmeš odměnu úkolu).
-- **Fáze monster** po akční fázi hráče na tahu: čísla obou kostek i jejich součet aktivují číselné dílky nad řadou monster a monstra pod nimi útočí, po sloupcích od 1 do 5. Hradba se při prvním útoku otočí na poškozenou stranu, při dalším se zničí (přesune se na desku Akvily). Bez hradby musí hráč na tahu odložit občana do žaláře. Pak se vyhodnotí stínová monstra, pokud jsou splněny jejich podmínky. Při šestce se nejdřív vyhodnotí stínová monstra v řadě a pak pokyny knihy.
+- **Příprava:** příběhová deska nahoře, do ní kniha. Nestvůry z oblastí Kopce, Ruiny, Lesy, Údolí a Hory (bez karet s ikonou 5 hráčů, strážců a vůdců) zamícháš do jednoho balíčku a 5 z nich vyložíš do řady; nad řadu přijdou dílky s čísly 1 až 5 a pod každou nestvůru **zeď** nepoškozenou stranou nahoru. Hráči mají základního Průzkumníka, Rolníka a Rytíře, 2 zlaťáky, 1 magii a 1 vítězný bod. Balíčky obyvatel mají počet hráčů + 2 karet (nejvýš 6). Nahoře leží 3 požehnání.
+- **Kolo:** fáze házení a příjmů beze změn. **Odpadá vybudování panství.** Zabít nestvůru znamená kartu odložit, hned získat její vítězné body a odměnu (panství v odměně se čte jako 5 zlaťáků).
+- **Nové akce:** **Modlit se k Aquilovi** (za 8 vítězných bodů postavíš zeď pod nestvůru bez ní, nebo za body použiješ požehnání), **Sdílet zdroje** (zaplatíš libovolné množství jednoho zdroje, jiný hráč dostane polovinu, zaokrouhleno nahoru, zdroje podle svého výběru) a **Splnit úkol v knize** (zaplatíš najednou všechny zdroje, které úkol žádá, magií smíš nahradit sílu i zlaťáky, položíš žeton úspěchu a vezmeš odměnu úkolu; splněný je, až má tolik žetonů, kolik je hráčů).
+- **Fáze nestvůr** po akcích hráče na tahu: čísla obou kostek i jejich součet aktivují dílky nad řadou a nestvůry pod nimi útočí, po sloupcích od 1 do 5. Zeď se při prvním útoku otočí na poškozenou stranu, při dalším se přesune na desku Aquily. Bez zdi musí hráč na tahu vzít obyvatele z jednoho ze dvou balíčků v tom sloupci a dát ho do žaláře. Pak se vyhodnotí stínové nestvůry, pokud jsou splněny jejich podmínky. Při šestce se nejdřív zkontrolují stíny v řadě a pak pokyny knihy. Sólo hráč má po této fázi ještě druhou fázi příjmů.
 - **Vítězné body na startu** odpovídají číslu knihy (Kniha jedna 1 bod, Kniha tři 3 body).
 - **Konec kola:** pokud jsou na úkolu všechny žetony, otočí se stránka knihy. Doplní se požehnání na 3 a řada monster na 5, kostky jdou doleva.
-- **Výhra a prohra:** vyhráváte, když dosáhnete poslední stránky knihy. Prohráváte okamžitě, když musíte odložit občana a žádného nemáte.
+- **Výhra a prohra:** vyhráváte, když dosáhnete poslední stránky knihy. Prohráváte okamžitě, když musíte odložit obyvatele a v daném sloupci žádný není.
 
-❓ [ověřit] Přívrženci temnoty: oficiální PDF se nepodařilo najít, vycházím z přepisu pravidel (RulesPal) a recenzí. Akce Plnit knihu je popsaná podle oddílu Dungeon Delve v přepisu, úplné znění pro ságu a průběh knih 2 až 6 jsou neověřené. Sólo pravidla režimu přepis neobsahuje, ačkoli česká stránka uvádí 1 až 5 hráčů.
+Pravidla pro knihy 2 až 6 jsou na kartách jednotlivých knih (zadní strana krycí karty). Český překlad pravidel Darksworn používá jiné pojmy (monstrum, občan, sklizeň) než krabice základní hry; tady jsou sjednocené s pravidly REXhry.
 
 ---
 
@@ -154,48 +154,48 @@ Co se mění oproti základní hře (podle anglických pravidel Darksworn, Kniha
 
 Nauč se hru **sám**, jen se základní hrou a bez rozšíření. Přečti si pravidla jednou a pak rozlož stůl podle prvního doporučeného složení. Karty z krabic Královská stráž a Nepřátelské posily i Přívrženci temnoty nech zatím stranou.
 
-- Mřížku 4 × 5 postav podle záložky Příprava. Monstra: Kopce, Zříceniny, Les, Údolí, Hory (bez ikony 5 hráčů). Občané v řadě 1 až 5: Klerik, Obchodník, Žoldák, Lukostřelec, Rolník; v řadě 6 až 12: Rytíř, Darebák, Šampion, Paladin, Řezník. ❓ [ověřit české názvy karet]
-- Z každé hromádky občanů dej 5 karet. Državy zamíchej a do každé hromádky dej 2 lícem dolů a 1 lícem nahoru.
-- Vedle monster polož 2 vyčerpané karty na hráče. Událostí monster zatím nepoužívej.
-- Hráčská deska: síla 0, zlato 2, magie 1, vítězné body 0. Startovní Rolník, Rytíř a Herold, jeden vévoda ze dvou.
-- 🔧 Hlavní myšlenka: občané jsou tvůj stroj. Kupuješ je kvůli sklizni, a kdo má lepší stroj, ten později bere monstra a državy.
+- Mřížku 4 × 5 postav podle záložky Příprava. Nestvůry: Kopce, Ruiny, Lesy, Údolí, Hory (bez karet se symbolem 5 hráčů). Obyvatelé v řadě 1 až 5: Léčitelka, Obchodník, Žoldák, Zbojnice, Rolník; v řadě 6 až 12: Rytíř, Vrah, Šampión, Paladin, Řezník.
+- Z každého balíčku obyvatel dej 5 karet. Panství zamíchej a do každého balíčku dej 2 lícem dolů a 1 lícem nahoru.
+- Nad nestvůry polož 2 karty vyčerpání na hráče. Nepřátelské události a kartonové žetony zatím nepoužívej.
+- Deska hráče: síla 0, zlaťáky 2, magie 1, vítězné body 0. Základní Rolník, Rytíř a Herold, jeden vévoda ze dvou.
+- 🔧 Hlavní myšlenka: obyvatelé jsou tvůj stroj. Najímáš je kvůli příjmům, a kdo má lepší stroj, ten později bere nestvůry a panství.
 
 ## Komiks
 
-[[obrázek kralovstvi-valerie-1: komiks · první tah: hod, sklizeň, získání zdroje, najmutí občana, konec kola]]
+[[obrázek kralovstvi-valerie-1: komiks · první tah: hod, příjmy, získání zdroje, najmutí obyvatele, konec kola]]
 
 Obsah komiksu, šest panelů prvního tahu:
 
-1. **Hod.** Hráč hodí dvěma kostkami. Padne 3 a 5. Aktivují se občané s čísly 3, 5 a 8.
-2. **Sklizeň.** Hráč na tahu používá levé schopnosti aktivovaných občanů. Ostatní u stolu používají pravé schopnosti svých aktivovaných občanů.
-3. **Herold.** Kdo nemá žádného aktivovaného občana, vezme si díky Heroldovi 1 libovolný zdroj.
-4. **První akce.** Hráč má 3 zlata a chce Lukostřelce za 4. Vezme si 1 zlato (akce Získat zdroj).
-5. **Druhá akce.** Zaplatí 4 zlata a najme Lukostřelce. Karta jde do panství a aktivuje se až od příštího tahu.
+1. **Hod.** Hráč hodí dvěma kostkami. Padne 3 a 5. Aktivují se obyvatelé s čísly 3, 5 a 8.
+2. **Příjmy.** Hráč na tahu používá levé efekty aktivovaných obyvatel. Ostatní u stolu používají pravé efekty svých aktivovaných obyvatel.
+3. **Herold.** Kdo nemá žádného aktivovaného obyvatele, vezme si díky Heroldovi 1 libovolný zdroj.
+4. **První akce.** Hráč má 3 zlaťáky a chce Zbojnici za 4. Vezme si 1 zlaťák (akce Získat zdroj).
+5. **Druhá akce.** Zaplatí 4 zlaťáky a najme Zbojnici. Karta jde do vévodství a aktivuje se až od příštího tahu.
 6. **Konec kola.** Zkontroluje se konec hry, pak předá kostky doleva. Hráč nalevo hází a začíná nové kolo.
 
 ## Kolo 1 krok za krokem
 
 1. **Hoď:** dvě kostky. Zapiš si, která čísla padla a jaký je jejich součet.
-2. **Sklízej:** podívej se na aktivační čísla ve svém panství. Najdi občany s odpovídajícím číslem a použij levou schopnost, protože jsi na tahu. Nic neaktivováno? Herold ti dá 1 zdroj.
-3. **První akce:** na začátku zvaž Získat zdroj nebo najmout levného občana. Rolník stojí 2+ zlata, ale startovní Rolník se započítává, takže první další Rolník tě stojí 3 zlata.
-4. **Druhá akce:** zaplať 1 až 2 zdroji a pokračuj (např. zabít nejslabší monstrum, které stojí 1 až 3 síly).
+2. **Vezmi příjmy:** podívej se na aktivační čísla ve svém vévodství. Najdi obyvatele s odpovídajícím číslem a použij levý efekt, protože jsi na tahu. Nic neaktivováno? Herold ti dá 1 zdroj.
+3. **První akce:** na začátku zvaž Získat zdroj nebo najmout levného obyvatele. Rolník stojí 2+ zlaťáky, ale základní Rolník se započítává, takže první další Rolník tě stojí 3 zlaťáky.
+4. **Druhá akce:** zaplať 1 až 2 zdroji a pokračuj (např. zabít nejslabší nestvůru, která stojí 1 až 3 síly).
 5. **Zkontroluj konec hry** (zatím jistě neskončila) a předej kostky doleva.
-6. **Při tahu ostatních:** sklízej pravé schopnosti. Dívej se, co berou, a zvažuj, co by sis vzal ty.
+6. **Při tahu ostatních:** ber příjmy z pravých efektů. Dívej se, co berou, a zvažuj, co by sis vzal ty.
 
-💡 Napovídej (sobě): „Nemám sílu na monstrum? Mohu přidat magii, ale jednu sílu musím zaplatit vždy.“
+💡 Napovídej (sobě): „Nemám sílu na nestvůru? Mohu přidat magii, ale jednu sílu musím zaplatit vždy.“
 
 ## Kolo 2 a 3
 
-- Zkus **najmout druhého stejného občana**: cena se zvedne o 1 zlato. Uvidíš, proč se někdy vyplatí vzít jiného.
-- Zkus **zabít první monstrum** a přečti si jeho odměnu. Body ze středu karty se přičtou až na konci.
-- Podívej se na državy: jaké ikony rolí vyžaduje? Začni sbírat občany, kteří je mají. Koukni také na svého vévodu.
-- Jakmile hromádka dojde, doplň vyčerpanou kartu. Sleduj, kolik jich je: hra končí při dvojnásobku počtu hráčů.
+- Zkus **najmout druhého stejného obyvatele**: cena se zvedne o 1 zlaťák. Uvidíš, proč se někdy vyplatí vzít jiného.
+- Zkus **zabít první nestvůru** a přečti si její odměnu. Body z pravé části karty se přičtou až na konci.
+- Podívej se na panství: jaké stavovské symboly vyžaduje? Začni sbírat obyvatele, kteří je mají. Koukni také na svého vévodu.
+- Jakmile balíček dojde, doplň kartu vyčerpání. Sleduj, kolik jich je: hra končí při dvojnásobku počtu hráčů.
 
-⏸️ Pauza: spočítej si, kolik občanů potřebuješ pro nejbližší državu a kolik zlata vyděláš za kolo.
+⏸️ Pauza: spočítej si, kolik obyvatel potřebuješ pro nejbližší panství a kolik zlaťáků vyděláš za kolo.
 
 ## Co dál
 
-- Dohraj celou hru až do konce (zabití všech monster, koupě všech držav, nebo vyčerpání hromádek).
+- Dohraj celou hru až do konce (zabití všech nestvůr, postavení všech panství, nebo vyčerpání balíčků).
 - Zkus sólo proti Temnému pánovi, pak hru ve dvou nebo třech.
 - Poté přidej Královskou stráž a Nepřátelské posily, nakonec Přívrženci temnoty se spoluhráči.
 - U stolu vysvětluj z taháku a dej spoluhráčům pomocnou kartu.
@@ -212,61 +212,61 @@ Obsah komiksu, šest panelů prvního tahu:
 
 | Co | Jak |
 | --- | --- |
-| Cíl | Mít na konci nejvíc vítězných bodů (monstra, državy, body na desce, vévoda). |
-| Kolo | Hod → Sklizeň (všichni) → 2 akce → Konec kola. |
-| Hod | Dvě kostky. Aktivují se občané s číslem první kostky, druhé kostky i součtu. |
-| Sklizeň | Na tahu levá schopnost, ostatní pravá. Dublet aktivuje dvakrát. Zloděj první. |
-| Herold | Žádný aktivovaný občan (nebo dublet): 1 libovolný zdroj. |
-| Akce | Zabít monstrum · Najmout občana · Získat zdroj · Koupit državu. Stejnou lze i dvakrát. |
-| Zabít monstrum | Zaplať sílu (a případně magii) z karty → karta do hromádky vítězství → odměna. |
-| Najmout občana | Základní cena + 1 zlato za každou kopii, kterou už máš. Aktivuje se až příště. |
-| Koupit državu | Ikony rolí ve tvém panství + zlato. Startovní Rolník a Rytíř ikony nemají. |
-| Magie | Lze přidat místo zlata nebo síly, ale zaplať aspoň jedno skutečné. |
-| Konec hry | Všechna monstra zabita, nebo všechny državy koupeny, nebo vyčerpané hromádky = 2 × hráči. Dohraje se kolo. |
-| Remíza | Rozhoduje nejméně karet v panství. Pak sdílené vítězství. |
-| Pět hráčů | Odpočívající hráč nesklízí během tahu aktivního. |
-| Sólo | Proti Temnému pánovi. Monstra podle kostek útočí na sloupce. |
-| Přívrženci temnoty | Kooperace: bez koupě državy, akce Modlit se k Akvile, Sdílet zdroje, Plnit knihu. Prohra: nemáš občana k odložení. |
+| Cíl | Mít na konci nejvíc vítězných bodů (nestvůry, panství, body na desce, vévoda). |
+| Kolo | Házení → Příjmy (všichni) → 2 akce → Závěr. |
+| Hod | Dvě kostky. Aktivují se obyvatelé s číslem první kostky, druhé kostky i součtu. |
+| Příjmy | Na tahu levý efekt, ostatní pravý. Dvojice aktivuje dvakrát. Zlodějka první. |
+| Herold | Žádný aktivovaný obyvatel (nebo dvojice): 1 libovolný zdroj. |
+| Akce | Zabít nestvůru · Najmout obyvatele · Získat zdroj · Vybudovat panství. Stejnou lze i dvakrát. |
+| Zabít nestvůru | Zaplať sílu (a případně magii) z karty → karta do poražených nestvůr → odměna. |
+| Najmout obyvatele | Základní cena + 1 zlaťák za každou kopii, kterou už máš. Aktivuje se až příště. |
+| Vybudovat panství | Stavovské symboly ve tvém vévodství + zlaťáky. Základní Rolník a Rytíř symboly nemají. |
+| Magie | Lze přidat místo zlaťáků nebo síly, ale zaplať aspoň jeden skutečný. |
+| Konec hry | Všechny nestvůry zabity, nebo všechna panství postavena, nebo vyčerpané balíčky = 2 × hráči. Dohraje se kolo. |
+| Remíza | Rozhoduje nejméně karet ve vévodství. Pak sdílené vítězství. |
+| Pět hráčů | Odpočívající hráč nezíská příjmy během tahu aktivního. |
+| Sólo | Proti Temnému pánovi. Nestvůry podle kostek útočí na sloupce. |
+| Přívrženci temnoty | Kooperace: bez panství, akce Modlit se k Aquilovi, Sdílet zdroje, Splnit úkol v knize. Prohra: ve sloupci není obyvatel k odložení. |
 
 ## Připomenutí na 2 minuty
 
-🗣️ „Každé kolo hází hráč na tahu dvěma kostkami. Všichni sklízí podle občanů s číslem jedné kostky, druhé kostky nebo součtu. Na tahu používáte levou schopnost, ostatní pravou. Potom hráč na tahu udělá dvě akce: zabije monstrum, najme občana, vezme zdroj, nebo koupí državu. Na konci vyhrává ten, kdo má nejvíc bodů z monster, držav, desky a vévody.“
+🗣️ „Každé kolo hází hráč na tahu dvěma kostkami. Všichni berou příjmy z obyvatel s číslem jedné kostky, druhé kostky nebo součtu. Na tahu používáte levý efekt, ostatní pravý. Potom hráč na tahu udělá dvě akce: zabije nestvůru, najme obyvatele, vezme zdroj, nebo vybuduje panství. Na konci vyhrává ten, kdo má nejvíc bodů z nestvůr, panství, desky a vévody.“
 
 🔴 **Nejčastěji se zapomíná:**
 
-- občan se aktivuje až od příštího tahu,
-- magie nenahradí všechno: vždy aspoň 1 zlato nebo síla,
-- Zloděj jde první,
-- Herold se při dubletu aktivuje vždy, a když dublet neaktivoval žádného tvého občana, tak dvakrát,
-- body ze středu karet monster a držav se počítají až na konci,
-- při remíze rozhoduje nejméně karet v panství.
+- obyvatel se aktivuje až od příštího tahu,
+- magie nenahradí všechno: vždy aspoň 1 zlaťák nebo síla,
+- Zlodějka jde první,
+- Herold se při dvojici aktivuje vždy, a když dvojice neaktivovala žádného tvého obyvatele, tak dvakrát,
+- body z pravé části karet nestvůr a panství se počítají až na konci,
+- při remíze rozhoduje nejméně karet ve vévodství.
 
 ## Slovníček (české pojmy)
 
-Všechny české pojmy jsou pracovní překlad podle popisů českých obchodů a pravidel ❓ [ověřit podle české krabice].
+Pojmy základní hry jsou podle českých pravidel REXhry; pojmy Přívrženců temnoty podle českého překladu jejich pravidel.
 
 | Česky | Anglicky |
 | --- | --- |
-| občan | Citizen |
-| monstrum | Monster |
-| država | Domain |
+| obyvatel | Citizen |
+| nestvůra | Monster |
+| panství | Domain |
 | vévoda | Duke |
-| zlato · síla · magie | Gold · Strength · Magic |
+| zlaťáky · síla · magie | Gold · Strength · Magic |
 | vítězné body | Victory Points |
-| Herold | Starter Herald |
-| vyčerpaná karta | Exhausted card |
-| panství | tableau (duchy) |
+| Herold | Herald |
+| karta vyčerpání | Exhaustion card |
+| vévodství (karty před tebou) | tableau (duchy) |
 | aktivační číslo | Activation number |
-| ikona role (dělník, voják, stín, svatý) | Role icon (Worker, Soldier, Shadow, Holy) |
-| hromádka vítězství | Victory stack |
+| stavovský symbol (dělníci, vojáci, podsvětí, duchovní) | Role icon (Worker, Soldier, Shadow, Holy) |
+| balíček poražených nestvůr | Victory stack |
 | Temný pán | Dark Lord |
-| fáze sklizně | Harvest Phase |
+| fáze příjmů | Harvest Phase |
 | příběhová deska | Story board |
-| hradba | Wall |
-| Modlit se k Akvile | Pray to Aquila |
-| Plnit knihu | Engage the Book |
+| zeď | Wall |
+| Modlit se k Aquilovi | Pray to Aquila |
+| Splnit úkol v knize | Engage the Book |
 | požehnání | Blessing |
-| stínová karta | Shade card |
+| karta Stínu | Shade card |
 
 ---
 
@@ -281,53 +281,53 @@ Všechny české pojmy jsou pracovní překlad podle popisů českých obchodů 
 - **Hra:** Království Valerie: Karetní hra (Valeria: Card Kingdoms), autor Isaias Vallejo, ilustrace Mihajlo Dimitrievski, původně Daily Magic Games (2016, 2. vydání 2021). České vydání: REXhry (Rexport, Brno). 1 až 5 hráčů, od 13 let, asi 45 minut.
 - **České vydání:** základní hra, minirozšíření **Královská stráž** (2016), **Nepřátelské posily** (2017), samostatné rozšíření **Přívrženci temnoty** (2021). Česky vyšla i další rozšíření, která tento výklad nepokrývá: Plameny a mráz, Temné údolí, Agenti, Relikvie, Markrabata, Kaharští nájezdníci, Smečka gnollů, Stínové nepřátelské události, Zplozenci z Ohnivého chrámu, Nemrtvý samuraj.
 - **Pozor na záměnu:** Shadow Kingdoms of Valeria a Margraves of Valeria jsou jiné hry (výklad Shadow Kingdoms máme zvlášť).
-- **Pravidla:** oficiální PDF pravidel **českého** vydání jsem nenašel (hras.cz, tlamagames.com, czechmovie.com odkaz neuvádějí; krabice pravidla obsahuje). Výklad je podle oficiálních anglických pravidel Daily Magic Games, **2. vydání** (zdroj: how-to-play.s3, soubor 170561). České pojmy jsou pracovní překlad ❓ [ověřit podle české krabice].
-- ❓ [ověřit] Základní hra má v 2. vydání Herolda a karty událostí monster. České vydání Markrabata uvádí, že nahrazuje „hlasatele“ ve hře, takže česká krabice Herolda zřejmě má. Pravidla tohoto výkladu platí pro 2. vydání. Český e-shop [Planeta her](https://www.planetaher.cz/kralovstvi-valerie-karetni-hra) uvádí 226 karet, stejně jako 2. vydání, z toho vyplývá, že jde o jeho překlad. Zda je česká krabice 2. vydání, ověř ve hře.
-- **Obsah základní hry (2. vydání anglicky):** 226 karet (108 občanů, 48 monster, 24 držav, 10 vévodů, 15 startovních, 10 vyčerpaných, 6 událostí monster, 5 pomocných), přepážky, 2 kostky, dřevěné a kartonové žetony, 5 hráčských desek (podle oficiálních pravidel 2. vydání).
-- **Přívrženci temnoty (česká stránka):** 1 příběhová deska, 5 číslovaných dílků, 5 žetonů úspěchu, 7 knih, 1 deska Akvila, 5 hradeb, 9 karet monster, 12 požehnání; 1 až 5 hráčů, 10+.
-- **NotebookLM:** sešit není ověřený. Návrh, co do něj nahrát: anglická pravidla základní hry (PDF), pravidla Darksworn, FAQ BGG, odkazy z oddílu Zdroje.
+- **Pravidla:** oficiální česká pravidla REXhry (16 stran, ke stažení na Zatrolených hrách). Výklad a pojmy základní hry jsou podle nich.
+- **Obsah české krabice:** 226 karet (108 obyvatel, 48 nestvůr, 24 panství, 10 vévodů, 15 základních, 10 karet vyčerpání, 6 nepřátelských událostí a 5 přehledových), 35 oddělovačů, 2 kostky, dřevěné a kartonové žetony, 5 desek hráčů. Je to 2. vydání, včetně Herolda.
+- **Přívrženci temnoty (česká stránka):** 1 příběhová deska, 5 číslovaných dílků, 5 žetonů úspěchu, 7 knih, 1 deska Aquily, 5 zdí, 9 karet nestvůr, 12 požehnání; 1 až 5 hráčů, 10+.
+- **NotebookLM:** návrh, co do sešitu nahrát: česká pravidla základní hry, Královské stráže a Darksworn (PDF ze Zatrolených her) a odkazy z oddílu Zdroje.
 
 ## Rozbor a styl
 
 - **Žánr:** budování karetního tableau s kostkami (každá kostka aktivuje všechny hráče).
-- **Těžiště:** čtyři fáze kola (s. 4 až 5), dvě akce (s. 6 až 7), bodování (s. 5) a vévoda (s. 11).
-- **Ekonomika:** kostky → občané → zdroje (zlato, síla, magie) → monstra a državy → vítězné body. Zdroje jsou omezeny jen časem.
-- **Hlavní napětí:** investovat do občanů (motor), nebo do bodů (monstra, državy); pomalé hromádky monster a držav vs. tempo oponentů.
+- **Těžiště:** čtyři fáze kola (s. 4 až 5), akce (s. 6 až 7), bodování (s. 5) a vévodové (s. 11).
+- **Ekonomika:** kostky → obyvatelé → zdroje (zlaťáky, síla, magie) → nestvůry a panství → vítězné body. Zdroje jsou omezeny jen časem.
+- **Hlavní napětí:** investovat do obyvatel (motor), nebo do bodů (nestvůry, panství); pomalé balíčky nestvůr a panství vs. tempo soupeřů.
 - **Bodování řídí rozhodnutí:** tajný vévoda.
-- **Zvolený styl výkladu:** mapa kola předem (4 fáze), potom sklizeň a akce po blocích, nakonec bodování a konec hry. Důvod: opakující se fáze, řetěz zdroj → karta → body. Bloky ano (5 bloků s pauzou). Délka výkladu 10 až 15 minut, první hra podle doporučeného složení z pravidel.
+- **Zvolený styl výkladu:** mapa kola předem (4 fáze), potom příjmy a akce po blocích, nakonec bodování a konec hry. Důvod: opakující se fáze, řetěz zdroj → karta → body. Bloky ano (5 bloků s pauzou). Délka výkladu 10 až 15 minut, první hra podle doporučeného složení z pravidel.
 
 ## Pozor na
 
-1. 🔴 **Občan se neaktivuje v kole najmutí.** Aktivuje se od příštího hodu (pravidla s. 6).
-2. 🔴 **Herold:** aktivuje se, když hod neaktivoval žádného tvého občana, a při dubletu vždy (při dubletu bez aktivovaných občanů dvakrát). Když se tvůj občan aktivoval, ale jeho schopnost nemůžeš nebo nechceš provést, Herold se neaktivuje.
-3. **Zloděj** jde první ve sklizni; bere až 3 zlata nebo 3 magie (ne obojí) od jednoho hráče.
-4. **Magie** nikdy nenahradí všechno: vždy aspoň 1 zlato (občan, država) nebo 1 síla (monstrum).
-5. **Odměny „občan do ceny X“** ignorují „+“ u ceny.
-6. **Ikony rolí:** startovní Rolník a Rytíř je nemají. Vévoda počítá ikony na občanech **i** državách.
-7. **Remíza:** nejméně karet v panství; pak sdílené vítězství.
+1. 🔴 **Obyvatel se neaktivuje v kole najmutí.** Aktivuje se od příštího hodu (pravidla s. 6).
+2. 🔴 **Herold:** aktivuje se, když hod neaktivoval žádného tvého obyvatele, a při dvojici vždy (při dvojici bez aktivovaných obyvatel dvakrát). Když se tvůj obyvatel aktivoval, ale jeho efekt nemůžeš nebo nechceš využít, Herold se neaktivuje.
+3. **Zlodějka** jde první ve fázi příjmů; bere až 3 zlaťáky nebo 3 magie (ne obojí) od jednoho soupeře.
+4. **Magie** nikdy nenahradí všechno: vždy aspoň 1 zlaťák (obyvatel, panství) nebo 1 síla (nestvůra).
+5. **Odměny „obyvatel do ceny X“** ignorují „+“ u ceny.
+6. **Stavovské symboly:** základní Rolník a Rytíř je nemají. Vévoda počítá symboly na obyvatelích **i** panstvích.
+7. **Remíza:** nejméně karet ve vévodství; pak sdílené vítězství.
 
-❓ [ověřit] BGG blokuje automatický přístup, takže vlákna fóra jsem nečetl. Body výše jsou z oficiálních pravidel (s. 4 až 16), ne z diskusí.
+Vlákna na fóru BGG jsem nečetl; body výše jsou z oficiálních pravidel (s. 4 až 16), ne z diskusí.
 
 ## Jádro hry
 
-1. **O čem:** jsme vévodové, kteří kolo za kolem najímají občany, bijí monstra a kupují državy, aby získali trůn.
-2. **Jak se vyhrává:** nejvíc vítězných bodů z monster, držav, desky a tajného vévody.
-3. **Kostra:** hod, sklizeň všech, dvě akce, konec kola.
-4. **Tah:** zabít monstrum, najmout občana, získat zdroj, koupit državu (dvě akce).
-5. **Dilema:** motor (občané), nebo body (monstra a državy); ceny rostou s kopiemi.
-6. **Konec:** všechna monstra zabita, nebo všechny državy koupeny, nebo vyčerpané hromádky = 2 × hráči; dohraje se kolo.
-7. **Až přijde řada:** Zloděj, Herold, dublet, vyčerpané hromádky, text karty má přednost.
+1. **O čem:** jsme vévodové, kteří kolo za kolem najímají obyvatele, bijí nestvůry a budují panství, aby získali trůn.
+2. **Jak se vyhrává:** nejvíc vítězných bodů z nestvůr, panství, desky a tajného vévody.
+3. **Kostra:** házení, příjmy všech, dvě akce, závěr.
+4. **Tah:** zabít nestvůru, najmout obyvatele, získat zdroj, vybudovat panství (dvě akce).
+5. **Dilema:** motor (obyvatelé), nebo body (nestvůry a panství); ceny rostou s kopiemi.
+6. **Konec:** všechny nestvůry zabity, nebo všechna panství postavena, nebo vyčerpané balíčky = 2 × hráči; dohraje se kolo.
+7. **Až přijde řada:** Zlodějka, Herold, dvojice, vyčerpané balíčky, text karty má přednost.
 
 ## První hra a příprava
 
-- **Video předem:** výukové video Daily Magic Games a Rahdo/Watch It Played ❓ [ověřit, videa jsem neviděl].
+- **Video předem:** výukové video Daily Magic Games a Rahdo/Watch It Played (videa jsem neviděl).
 - **Přečti dvakrát:** s. 4 až 7 (kolo a akce) a s. 5 (konec a bodování).
 - **Zkušebně sám:** 2 až 3 kola, třeba sólo.
-- **Pro skupinu:** první hra podle doporučeného složení z pravidel (Kopce, Zříceniny, Les, Údolí, Hory). Pravidla dávají i doporučení pro další sady (Glittering Gold, Mastery Over Magic, Monster Blood).
-- 💡 Koučuj: ukazuj, které občany lze koupit, a upozorňuj na ikony rolí pro državy.
+- **Pro skupinu:** první hra podle doporučeného složení z pravidel (Kopce, Ruiny, Lesy, Údolí, Hory).
+- 💡 Koučuj: ukazuj, které obyvatele lze najmout, a upozorňuj na stavovské symboly pro panství.
 
 ## Zdroje
 
+- [Oficiální česká pravidla REXhry (Zatrolené hry)](https://www.zatrolene-hry.cz/spolecenska-hra/kralovstvi-valerie-karetni-hra-4745/k-stazeni/oficialni-cz-pravidla-rexhry-14130/) · [Královská stráž, pravidla (Zatrolené hry)](https://www.zatrolene-hry.cz/spolecenska-hra/kralovska-straz-7494/k-stazeni/pravidla-8463/) · [Přívrženci temnoty, pravidla česky (Zatrolené hry)](https://www.zatrolene-hry.cz/spolecenska-hra/kralovstvi-valerie-karetni-hra-privrzenci-temnoty-12808/k-stazeni/pravidla-cz-14109/)
 - [Oficiální pravidla Valeria: Card Kingdoms (2. vydání, anglicky, PDF)](https://how-to-play.s3.us-east-2.amazonaws.com/170561/rules/170561_rules.pdf)
 - [RulesPal: Valeria Card Kingdoms](https://rulespal.com/valeria-card-kingdoms/rulebook) · [RulesPal: Darksworn](https://rulespal.com/valeria-card-kingdoms-darksworn/rulebook) · [RulesPal: King's Guard](https://rulespal.com/valeria-card-kingdoms-expansion-pack-01-kings-guard/rulebook)
 - České e-shopy: [Království Valerie (hras.cz)](https://www.hras.cz/karetni-hry/kralovstvi-valerie/) · [Přívrženci temnoty (hras.cz)](https://www.hras.cz/karetni-hry/privrzenci-temnoty-kralovstvi-valerie) · [Královská stráž (hras.cz)](https://www.hras.cz/en/karetni-hry/kralovska-straz-kralovstvi-valerie/) · [Nepřátelské posily (TLAMA)](https://www.tlamagames.com/en/board-games/kralovstvi-valerie--nepratelske-posily--inirozsireni/) · [Přívrženci temnoty (TLAMA)](https://tlamagames.com/en/board-games/kralovstvi-valerie--karetni-hra---privrzenci-temnoty)

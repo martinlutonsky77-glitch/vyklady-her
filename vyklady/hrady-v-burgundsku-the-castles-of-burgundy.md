@@ -7,10 +7,10 @@
 ## Vydání a zdroje
 
 - **Hra:** Hrady v Burgundsku (The Castles of Burgundy), Stefan Feld, české vydání Ravensburger, edice 2019 (EAN 4005556275250, číslo Ravensburger 27525). 1–4 hráči, od 12 let, 90–120 minut. Krabice: 1 oboustranný hrací plán, 16 hráčských desek, 9 perforovaných desek (přes 300 dílků), 9 kostek, 8 figurek, brožurka pravidel (podle stránky Ravensburger CZ).
-- **Rozšíření v krabici:** oficiální pravidla edice 2019 (anglická verze 26925) uvádějí v seznamu materiálu **8 rozšíření**: 4 další dílky (Most, Dělníci, Jeřáb, Husy), Hraniční přechody (6 vévodství 11a–11f), Bílé hrady (9 dílků), Hostince (5 dílků), Obchodní cesty (12 karet), Týmová hra (vévodství 12a a 12b), Sólo hra (vévodství 13a a 13b) a Štíty (18 dílků). Navíc mají variantu přípravy pro zkušené hráče. Obchody a stránka Ravensburgeru píšou o „více než 10 rozšířeních“ a české recenze o deseti, protože počítají jinak (například jednotlivé dílky zvlášť). České názvy modulů ❓ [ověřit podle české krabice].
-- **Pravidla:** oficiální české PDF jsem nenašel (stránka Ravensburger CZ ho nenabízí, nový web ravensburger.cz vrací chybu 404, ravensburger.de chybu 500). Výklad je zkontrolovaný podle **oficiálních anglických pravidel** stejné edice (Ravensburger 26925, PDF ze stránky Ravensburger US). Původně byl psán z přepisu RulesPal a českých recenzí.
-- **Pojmy:** česká pravidla jsem neměl, proto jsou české pojmy **pracovní překlad** podle českých recenzí (Říše her, Hrajeme.cz, Deskolog, Zatrolené hry). Celý překlad je označen ❓ [ověřit podle české krabice]; anglické názvy jsou jen ve slovníčku (záložka Pro hráče).
-- **NotebookLM:** sešit není ověřený. Návrh, co do něj nahrát: brožurku z krabice (vyfocenou), anglická pravidla vydání 2019, FAQ ze stránky RulesPal, odkazy na videa níže.
+- **Rozšíření v krabici:** oficiální pravidla edice 2019 (anglická verze 26925) uvádějí v seznamu materiálu **8 rozšíření**: 4 další dílky (Most, Dělníci, Jeřáb, Husy), Hraniční věže (6 vévodství 11a–11f), Bílé hrady (9 dílků), Hostince (5 dílků), Obchodní cesty (12 karet), Týmová hra (vévodství 12a a 12b), Sólo hra (vévodství 13a a 13b) a Štíty (18 dílků). Navíc mají variantu přípravy pro zkušené hráče. Obchody a stránka Ravensburgeru píšou o „více než 10 rozšířeních“ a české recenze o deseti, protože počítají jinak (například jednotlivé dílky zvlášť). Česká pravidla je jmenují: 4 další šestihranné destičky, nová vévodství 11a–11f „Hraniční věže“, „Bílé hrady“, „Hostince“, „Obchodní cesty“, „Týmová hra“, „Sólo varianta pro jednoho“ a „Štíty“.
+- **Pravidla:** [oficiální česká pravidla Ravensburger (PDF, 16 stran, Zatrolené hry)](https://www.zatrolene-hry.cz/spolecenska-hra/hrady-v-burgundsku-10065/k-stazeni/pravidla-ravensburger-15899/). Výklad byl zkontrolovaný podle **oficiálních anglických pravidel** stejné edice (Ravensburger 26925, PDF ze stránky Ravensburger US) a pojmy jsou porovnané s českými. Původně byl psán z přepisu RulesPal a českých recenzí.
+- **Pojmy:** podle českých pravidel. Výklad si pro stručnost říká „dílek“ místo „šestihranná destička“ (i „destička zboží“), „figurka“ místo „hrací kámen“, „stříbrňák“ místo „stříbrná mince“ a „zásoba“ místo „políčka s klíči“. Anglické názvy jsou jen ve slovníčku (záložka Pro hráče).
+- **NotebookLM:** sešit není ověřený. Návrh, co do něj nahrát: brožurku z krabice (vyfocenou), česká a anglická pravidla vydání 2019, FAQ ze stránky RulesPal, odkazy na videa níže.
 
 ## Rozbor a styl
 
@@ -53,6 +53,7 @@ Body výše jsou ověřené podle oficiálních anglických pravidel edice 2019.
 ## Zdroje
 
 - [Ravensburger CZ: Hrady v Burgundsku (27525)](https://www.ravensburger.org/cz/produkte/hry/spole%C4%8Densk%C3%A9-hry/hrady-v-burgundsku-27525/index.html)
+- [Oficiální česká pravidla Ravensburger (PDF) na Zatrolených hrách](https://www.zatrolene-hry.cz/spolecenska-hra/hrady-v-burgundsku-10065/k-stazeni/pravidla-ravensburger-15899/)
 - [RulesPal: pravidla The Castles of Burgundy (přepis, vydání s moduly)](https://rulespal.com/the-castles-of-burgundy/rulebook) · [FAQ](https://rulespal.com/the-castles-of-burgundy/faq)
 - [Oficiální anglická pravidla edice 2019, Ravensburger 26925 (PDF)](https://product-files.ravensburger.cloud/manuals/664462.pdf) · [stránka hry na Ravensburger US](https://www.ravensburger.us/en-US/pdp/26925)
 - České recenze (pojmy): [Zatrolené hry](https://www.zatrolene-hry.cz/spolecenska-hra/hrady-v-burgundsku-10065/recenze/13703/) · [Deskolog](https://www.deskolog.cz/l/recenze-hrady-v-burgundsku/) · [Hrajeme.cz](https://www.hrajeme.cz/recenze-hry-hrady-v-burgundsku/) · [Říše her](https://www.riseher.cz/hrady-v-burgundsku/)
@@ -82,7 +83,7 @@ Body výše jsou ověřené podle oficiálních anglických pravidel edice 2019.
 | Vzít 2 dělníky | Libovolná kostka. |
 | Dělník | Změní kostku o 1 (6↔1). Bílá kostka se nemění. |
 | Dílky | Modrá loď: zboží ze skladiště + krok na Mostě · Tmavě zelený hrad: další akce · Světle zelená pastvina: body · Šedý důl: 1 stříbrňák za fázi · Béžová budova: jednorázový efekt · Žlutý klášter: trvalý efekt nebo body na konci. |
-| Budovy | Trh, Tesařství, Kostel, Sklad, Penzion (4 dělníci), Banka (2 stříbrňáky), Radnice, Strážní věž (4 body). Každá jednou v městě. |
+| Budovy | Trh, Tesařská dílna, Kostel, Obchod, Penzion (4 dělníci), Banka (2 stříbrňáky), Radnice, Strážní věž (4 body). Každá jednou v městě. |
 | Oblast | Uzavření oblasti: body podle velikosti 1/3/6/10/15/21/28/36 (1–8 polí) + bonus fáze 10/8/6/4/2 (fáze A–E). |
 | Bonus barvy | Kdo první zaplní všechna pole jedné barvy: velká destička (5/6/7 bodů), druhý malá (2–4). |
 | Konec fáze | Každý dostane 1 stříbrňák za důl. |
@@ -103,20 +104,20 @@ Body výše jsou ověřené podle oficiálních anglických pravidel edice 2019.
 
 ## Slovníček
 
-České pojmy jsou pracovní překlad podle českých recenzí. ❓ [ověřit podle české krabice]
+České pojmy jsou podle českých pravidel Ravensburger. V závorce je jejich plný tvar, když výklad používá kratší.
 
 | Česky | Anglicky (jen pro orientaci v zahraničních zdrojích) |
 | --- | --- |
 | vévodství | duchy / player board |
 | skladiště, černé skladiště | depot, black depot |
-| zásoba (3 místa) | key spaces / storage |
+| zásoba (3 místa; v pravidlech „políčka s klíči“) | key spaces / storage |
 | dělník | worker |
-| stříbrňák | silver coin |
+| stříbrňák (stříbrná mince) | silver coin |
 | Most | bridge (turn order track) |
 | loď · hrad · důl · pastvina · budova · klášter | ship · castle · mine · livestock · building · monastery |
-| Trh · Tesařství · Kostel · Sklad · Penzion · Banka · Radnice · Strážní věž | Market · Carpenter's Workshop · Church · Warehouse · Boarding house · Bank · Town hall · Watchtower |
-| destička bonusu | bonus tile |
-| bílý hrad · hostinec · obchodní cesty · štíty · hraniční přechody | white castle · inn · trade routes · shields · border posts |
+| Trh · Tesařská dílna · Kostel · Obchod · Penzion · Banka · Radnice · Strážní věž | Market · Carpenter's Workshop · Church · Warehouse · Boarding house · Bank · Town hall · Watchtower |
+| destička bonusu (bonusový žeton) | bonus tile |
+| bílý hrad · hostinec · obchodní cesty · štíty · hraniční věže | white castle · inn · trade routes · shields · border posts |
 
 
 ---
@@ -192,7 +193,7 @@ Komiks ukazuje jeden první tah, kdy hráč padne 3 a 5. Šest panelů:
 
 ## Tahák na stůl
 
-**Vydání:** české, Ravensburger 2019 (základ + 8 rozšíření). Fakta jsou ověřená podle oficiálních anglických pravidel stejné edice; česká pravidla jsem neměl, pojmy jsou pracovní ❓ [ověřit podle české krabice].
+**Vydání:** české, Ravensburger 2019 (základ + 8 rozšíření). Fakta jsou ověřená podle oficiálních anglických pravidel stejné edice, pojmy podle českých pravidel.
 
 🔧 **Příprava stolu:** hrací plán doprostřed (pro 2–3 hráče otočit na druhou stranu), šest číslovaných skladišť a černé skladiště uprostřed, zboží na pět hromádek po 5 pro fáze A–E, velké destičky bonusu položit na malé. Všichni hráči mají vévodství se stejným číslem (1, nebo 2) s hradem na tmavě zeleném poli 6 uprostřed, 3 zboží, 1 stříbrňák, 2 kostky, 2 figurky, přehledovou desku a žeton bodů. Dělníci: začínající 1, další po směru hodin 2, 3, 4. Figurky na Most v pořadí tahů, začínající nahoře; začínající dostane bílou kostku.
 
@@ -228,7 +229,7 @@ Z čeho jsou body:
 - **Tmavě zelený hrad:** další akce navíc.
 - **Světle zelená pastvina:** body (2–4), plus za stejná zvířata na téže pastvině.
 - **Šedý důl:** na konci fáze 1 stříbrňák.
-- **Béžová budova:** jednorázový efekt (každý druh jednou v městě): Trh, Tesařství, Kostel, Sklad, Penzion, Banka, Radnice, Strážní věž.
+- **Béžová budova:** jednorázový efekt (každý druh jednou v městě): Trh, Tesařská dílna, Kostel, Obchod, Penzion, Banka, Radnice, Strážní věž.
 - **Žlutý klášter:** trvalá výhoda nebo body na konci; každý je jiný, číslo odkazuje na přehled.
 
 🔴 **Častá chyba:** položit dílek na špatnou barvu nebo číslo. První dílek musí sousedit s hradem.
@@ -264,7 +265,7 @@ Navíc: 1× za tah koupíš dílek z černého skladiště za 2 stříbrňáky. 
 
 - Přesné efekty klášterů (čte se z přehledu).
 - Černé skladiště a Most.
-- Pravidla pro 2 a 3 hráče (jiné počty polí). Ve 3 hráčích se tmavě zelené pole skladiště 6 plní ve fázích A, C a E hradem, ve fázích B a D dolem. ❓ [ověřit podle plánu] jak přesně se ve 3 hráčích rozmístí osm polí označených „3“.
+- Pravidla pro 2 a 3 hráče (jiné počty polí; ve 3 hráčích se navíc používá 8 polí označených „3“). Ve 3 hráčích se tmavě zelené pole skladiště 6 plní ve fázích A, C a E hradem, ve fázích B a D dolem.
 
 ### Tah v jednom obrázku
 
@@ -281,18 +282,18 @@ Obrázek ukazuje jedno kolo a návaznost na fáze. Kroky:
 
 ## Rozšíření
 
-Oficiální pravidla edice 2019 obsahují 8 rozšíření a variantu přípravy pro zkušené. ❓ [ověřit podle české krabice] české názvy.
+Oficiální pravidla edice 2019 obsahují 8 rozšíření a variantu přípravy pro zkušené.
 
 - **4 další dílky:** zamíchají se do hromádek (žluté a černé). Klášter Most: tvoje figurka na Mostě je ve skupince figurek vždy nahoře. Klášter Dělníci: smíš kupovat 2 dělníky za 1 stříbrňák. Jeřáb (černá budova): po položení spustí efekt libovolné budovy, i takové, kterou nemáš; na konci hry se počítá jako budova podle tvé volby pro kláštery 16–23 a 29. Husy (černý dobytek): 2 body plus body za jeden jiný druh dobytka na téže pastvině; za každý další dobytek na té pastvině později ještě 2 body. Kdy: od druhé hry, jen zamíchat.
 - **Bílé hrady (9 dílků: 6 budov, 1 klášter, 2 černé):** zamíchají se do hromádek. Po položení bílého hradu hned provedeš akci s číslem bílé kostky; to číslo smíš změnit dělníky (samotnou bílou kostku neotáčej). Kdy: od druhé hry.
-- **Hraniční přechody (vévodství 11a–11f):** kdo dílky propojí dva hraniční přechody, dostane body podle fáze (10/8/6/4/2). Za propojení třetího přechodu dostane znovu body podle fáze a navíc velký bonus (5/6/7 bodů při 2/3/4 hráčích); další hráč, který propojí tři přechody, dostane malý bonus (2/3/4). Kdy: od druhé hry, jen vyměnit desky.
+- **Hraniční věže (vévodství 11a–11f):** kdo dílky propojí dvě hraniční věže, dostane body podle fáze (10/8/6/4/2). Za připojení třetí věže dostane znovu body podle fáze a navíc velký bonus (5/6/7 bodů při 2/3/4 hráčích); další hráč, který propojí tři věže, dostane malý bonus (2/3/4). Kdy: od druhé hry, jen vyměnit desky.
 - **Hostince (5 dílků):** na začátku každé fáze se jeden hostinec přidá k černému skladišti (na případné starší navrch); hostince se na konci fáze neodklízejí. Kupuje se jako jiné dílky z černého skladiště za 2 stříbrňáky. Položí se na libovolné prázdné pole podle běžných pravidel, nejvýš jeden do jedné oblasti. Sám nemá efekt, ale zvětší oblast o 1 pole (nejvýš na 8), takže oblast při uzavření dá víc bodů. Kdy: po pár hrách.
 - **Obchodní cesty (12 karet):** každý dostane náhodné karty (2 hráči 5, 3 hráči 4, 4 hráči 3) a vyskládá je nad deskou. Prodané zboží pokládáš zleva doprava na políčka cesty; když barva sedí, dostaneš bonus z políčka. Když je cesta plná, prodané zboží jde zase na desku. Kdy: po pár hrách.
-- **Štíty (18 dílků):** štíty se rozloží na místa pro zboží ve skladištích (2 hráči po 1 v každém skladišti, 3 hráči po 1 ve skladištích 1, 3, 5 a po 2 ve 2, 4, 6, 4 hráči po 2 v každém); nedoplňují se. Když hodíš dvě stejná čísla (i s pomocí dělníků), smíš místo obou akcí vzít štít ze skladiště s tím číslem a položit ho na svůj hrad. Štít dává trvalou výhodu a na konci hry 8 nebo 12 bodů. Na konci každé fáze, před výplatou za doly, zaplatíš za každý štít 1 stříbrňák; když nezaplatíš, štít odstraníš ze hry. Kdy: se zkušenými.
+- **Štíty (18 dílků):** štíty se rozloží na místa pro zboží ve skladištích (2 hráči po 1 v každém skladišti, 3 hráči po 1 ve skladištích 1, 3, 5 a po 2 ve 2, 4, 6, 4 hráči po 2 v každém); nedoplňují se. Když hodíš dvě stejná čísla (i s pomocí dělníků), smíš místo obou akcí vzít štít ze skladiště s tím číslem a položit ho na svůj hrad. Štít dává trvalou výhodu a na konci hry 4, 8 nebo 12 bodů. Na konci každé fáze, před výplatou za doly, zaplatíš za každý štít 1 stříbrňák; když nezaplatíš, štít odstraníš ze hry. Kdy: se zkušenými.
 - **Týmová hra 2 proti 2:** týmová deska ze dvou polovin (12a pro začátek, 12b pokročilá), hrad na tmavě zelené pole 1. Tým A má 3 dělníky, tým B 5, každý tým 2 stříbrňáky. Dělníci, stříbrňáky, zboží a 2 společná místa v zásobě jsou společné, každý hráč má vlastní kostky a 2 vlastní místa v zásobě. Body členů týmu se sčítají. Kdy: když hrajete ve čtyřech a chcete variantu.
-- **Sólo hra (vévodství 13a pro začátečníky, 13b pro pokročilé):** 25 kol, vyhraješ, když zaplníš všech 37 polí vévodství. Každé kolo bílá kostka určí skladiště pro zboží a jeden dílek z něj se vyřadí. Body slouží jako ukazatel: když dosáhneš cílové značky (začíná na 50), vrátíš body na start, značku posuneš o 5 níž a dostaneš akci navíc. Kdy: když hraješ sám.
+- **Sólo hra (vévodství 13a pro začátečníky, 13b pro pokročilé):** 25 kol, vyhraješ, když zaplníš všech 37 polí vévodství. Každé kolo bílá kostka určí skladiště pro zboží a jeden dílek z něj se vyřadí. Do dalších oblastí se smíš rozšiřovat jen přes řeky. Body slouží jako ukazatel: když dosáhneš cílové značky (začíná na 50), vrátíš body na start, značku posuneš o 5 níž a dostaneš akci navíc. Kdy: když hraješ sám.
 - **Varianta pro zkušené:** každý dostane náhodné vévodství, zvolí jeho stranu a tmavě zelené pole pro výchozí hrad. Kdy: jen pro zkušené.
 
-🗣️ **Doporučení po první hře:** nejdřív vyměnit vévodství (hraniční přechody) a přidat bílé hrady s dalšími dílky. Pak obchodní cesty nebo hostince. Štíty, týmovou hru a variantu pro zkušené až po několika partiích. Přidávej jednu novinku po druhé.
+🗣️ **Doporučení po první hře:** nejdřív vyměnit vévodství (hraniční věže) a přidat bílé hrady s dalšími dílky. Pak obchodní cesty nebo hostince. Štíty, týmovou hru a variantu pro zkušené až po několika partiích. Přidávej jednu novinku po druhé.
 
-❓ [ověřit] Doporučené pořadí je můj návrh. Oficiální pravidla pořadí rozšíření nedoporučují, jen radí začít týmovou deskou 12a a variantu přípravy nechat zkušeným.
+Doporučené pořadí je můj návrh. Oficiální pravidla pořadí rozšíření nedoporučují, jen radí začít týmovou deskou 12a a variantu přípravy nechat zkušeným.

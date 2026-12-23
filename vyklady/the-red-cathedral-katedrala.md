@@ -123,11 +123,11 @@ Obsah obrázku:
 
 ## Rozšíření Předáci (Contractors)
 
-❓ [ověřit podle české krabice] Česká pravidla rozšíření jsem nenašel; níže je výklad podle oficiálních anglických pravidel Devir a pojmy jsou pracovní překlad. Od druhé hry.
+❓ [ověřit podle české krabice] České vydání rozšíření od BoardBros má pravidla v krabici, na webu jsem je nenašel (na Zatrolených hrách je jen neoficiální český překlad, který předákům říká „poslové“); níže je výklad podle oficiálních anglických pravidel Devir a pojmy jsou pracovní překlad. Od druhé hry.
 
 **Co přidá:** další města a další tah. Každý hráč dostane 6 předáků (pěšáků) na rozšíření desky dílen a 1 povolení (Permit). Přibude deska Moskevského velkoknížectví, černá kostka specialistů, 24 žetonů specialistů, 6 žetonů měst, 6 nových karet katedrály a karta Ivana pro sólo. Krabice má i 10 nových cechů (viz níže).
 
-**Změny v přípravě:** žeton zdroje za 1 bod uznání se nahradí žetonem za 1 povolení a dva dílky vylepšení se vymění za dílky s povolením a s černou kostkou. Černá kostka se přidá k ostatním pěti a začíná na poli s povolením. Na desku velkoknížectví se vyloží 5 specialistů lícem nahoru. Na vrchol každé věže se položí 1 žeton města; zbylá města se na desce zakryjí a jsou po celou hru nedostupná.
+**Změny v přípravě:** žeton zdroje za 1 bod uznání se nahradí žetonem za 1 povolení a dva dílky vylepšení se vymění za dílky s povolením a s černou kostkou. Černá kostka se přidá k ostatním pěti a začíná na poli s povolením. Při základní straně desky dílen položí každý hráč své dva zbývající prapory navrch inventáře. Na desku velkoknížectví se vyloží 5 specialistů lícem nahoru. Na vrchol každé věže se položí 1 žeton města; zbylá města se na desce zakryjí a jsou po celou hru nedostupná.
 
 **Čtvrtá akce, najímání (Hiring):**
 
@@ -287,10 +287,10 @@ Obsah komiksu (6 panelů):
 ## Vydání a zdroje
 
 - **Hra:** Katedrála (The Red Cathedral), Sheila Santos a Israel Cendrero, původní vydavatel Devir, české vydání BoardBros (překlad David Navrátil, Marek Dvořák). 1–4 hráči, asi 80 minut.
-- **Rozšíření:** Předáci (The Red Cathedral: Contractors, Devir), 1–4 hráči. Česká pravidla jsem nenašel. ❓ [ověřit podle české krabice]
+- **Rozšíření:** Předáci (The Red Cathedral: Contractors, Devir), 1–4 hráči. České vydání od BoardBros má pravidla v krabici, ta jsem nečetl; pojmy proto ověř podle nich. ❓ [ověřit podle české krabice]
 - **Pravidla:** oficiální česká pravidla základní hry (PDF, ze stránky distributora hras.cz) a oficiální anglická pravidla Předáků od Devir (PDF na Yucata) jsem přečetl celé.
 - **Errata a FAQ:** oficiální errata jsem nenašel. RulesPal má neoficiální FAQ k Contractors, výklad se řídí oficiálními pravidly.
-- **NotebookLM:** sešit není ověřený. Návrh, co do něj nahrát: česká pravidla Katedrály (PDF hras.cz), pravidla Contractors z krabice, anglická pravidla Devir, odkazy na videa a vlákna z BGG.
+- **NotebookLM:** návrh, co do něj nahrát: česká pravidla Katedrály (PDF hras.cz), pravidla Contractors z krabice, anglická pravidla Devir, odkazy na videa a vlákna z BGG.
 
 ## Rozbor a styl
 
@@ -308,7 +308,7 @@ Obsah komiksu (6 panelů):
 4. 🔴 **Bílá dílna:** aktivuješ jen jeden ze dvou dílků.
 5. **Limit 3 kusů** platí i pro ozdoby a šperky.
 6. Na konci se počítadlo vrací na **nižší** pole prestiže.
-7. ❓ [ověřit] BGG a FAQ jsem nemohl číst, body „pozor na“ jsou z pravidel.
+7. Body „pozor na“ vycházejí z pravidel.
 
 ## Jádro hry
 
@@ -322,7 +322,7 @@ Obsah komiksu (6 panelů):
 
 ## První hra a příprava
 
-- **Video předem:** vyhledej si ukázku „The Red Cathedral how to play“ ❓ [ověřit, videa jsem neviděl].
+- **Video předem:** vyhledej si ukázku „The Red Cathedral how to play“.
 - **Přečti dvakrát:** česká pravidla, kapitoly Tah hráče, Práce na části katedrály, Pořízení zdrojů z tržiště a Závěrečné bodování.
 - **Zkušebně sám:** 2–3 kola podle záložky Učíme se hrát.
 - **Pro skupinu:** první partie základní stranou desky dílen, bez Předáků.
@@ -335,4 +335,5 @@ Obsah komiksu (6 panelů):
 - [RulesPal: The Red Cathedral, pravidla](https://www.rulespal.com/the-red-cathedral/rulebook) · [FAQ](https://rulespal.com/the-red-cathedral/faq)
 - [RulesPal: Contractors](https://www.rulespal.com/the-red-cathedral-contractors/rulebook)
 - [Oficiální anglická pravidla Contractors od Devir (PDF na Yucata)](https://www.yucata.de/game-plugins/redcathedral/1.1.52/images/rules/contractors-rules-en.pdf)
+- [Zatrolené hry: Předáci, neoficiální český překlad](https://www.zatrolene-hry.cz/spolecenska-hra/katedrala-predaci-13563/k-stazeni/)
 - Návrh do NotebookLM: viz výše.

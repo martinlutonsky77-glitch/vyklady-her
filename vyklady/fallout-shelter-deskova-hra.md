@@ -158,7 +158,7 @@ Pojmy jsou z českých pravidel vydání ADC Blackfire.
 
 ## Pozor na
 
-Fórum pravidel na BGG se nepodařilo otevřít (přístup odepřen). Body vycházejí z českých a anglických pravidel, recenze jsou jen doplněk.
+Body vycházejí z českých a anglických pravidel, recenze jsou jen doplněk. Z fóra Rules na BGG jsem prošel názvy vláken a otevřel jen několik; k bodům za předměty jsem v nich odpověď nenašel.
 
 1. **Žeton prvního hráče nepřechází sám.** Podle pravidel ho získáš jen na poli s jeho ikonou. Recenze Fuzzy Llama píše, že se předává každé kolo. To je chyba, platí pravidla.
 2. **Hrozba zmizí až při odvolání obyvatel.** Jen když z ní odchází nezraněný obyvatel. Po prohře i bez obyvatele zůstává.
@@ -202,7 +202,7 @@ Fórum pravidel na BGG se nepodařilo otevřít (přístup odepřen). Body vych�
 - [Recenze Fuzzy Llama](https://fuzzyllamareviews.com/2020/09/11/fallout-shelter-the-board-game/)
 - [Recenze Geeks Under Grace](https://www.geeksundergrace.com/tabletop/review-fallout-shelter-the-board-game/)
 - [Fallout Wiki: Fallout Shelter: The Board Game](https://fallout.wiki/wiki/Fallout_Shelter:_The_Board_Game)
-- BGG: [stránka hry](https://boardgamegeek.com/boardgame/293889/fallout-shelter-the-board-game) – fórum nebylo dostupné ❓
+- BGG: [stránka hry](https://boardgamegeek.com/boardgame/293889/fallout-shelter-the-board-game) a fórum Rules
 
 * [Recenze ppe.pl (polsky)](https://www.ppe.pl/publicystyka/9359/fallout-shelter-recenzja-i-opinia-gra-planszowa.html)
 

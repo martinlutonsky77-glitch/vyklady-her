@@ -3,7 +3,7 @@
   "styl": "retro postapokalyptická pustina ve stylu padesátých let, rezavá, okrová a zelená, zničené benzinky a vyschlá krajina",
   "rekvizity": "retro kompas, kostka, karta, vlajka frakce, šváb",
   "povolene": "čísla uvedená v textech",
-  "alt": "Schéma Fallout – dvě akce, agenda, konec kola, výhra vlivem a prohra silnou frakcí",
+  "alt": "Schéma Fallout – dvě akce, agenda, konec kola, výhra vlivem a prohra mocnou frakcí",
   "schema": {
     "nadpis": "Kolo ve třech krocích",
     "usporadani": "nahoře tři očíslované rámečky v řadě, uprostřed široký rámeček Akce na výběr, dole dva rámečky Výhra a Prohra vedle sebe",
@@ -20,12 +20,12 @@
       },
       {
         "nadpis": "3 Další kolo",
-        "text": "Dojde-li balíček agend, obě frakce zesílí o 1.",
+        "text": "Dojde-li balíček agend, moc obou frakcí stoupne o 1.",
         "videt": "dvě vlajky"
       },
       {
         "nadpis": "Akce na výběr",
-        "text": "Průzkum, pohyb, úkol, setkání, souboj, nebo tábor.",
+        "text": "Průzkum, pohyb, úkol, střetnutí, boj, nebo táboření.",
         "videt": "šest ikonek bez popisků: lupa, boty, svitek, dvě postavy, zkřížené zbraně, stan"
       },
       {
@@ -35,7 +35,7 @@
       },
       {
         "nadpis": "Prohra",
-        "text": "Frakce dojde na konec ukazatele síly a nikdo nemá dost vlivu.",
+        "text": "Frakce dojde na konec ukazatele moci a nikdo nemá dost vlivu.",
         "videt": "spadlá vlajka"
       }
     ],

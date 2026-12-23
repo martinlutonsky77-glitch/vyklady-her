@@ -37,7 +37,7 @@ První tah hrajete u stolu společně a každý krok jednou nahlas zopakujete. A
 4. **Adrenalin:** jen poslední auto (při pěti a více autech dvě poslední). Ostatní tenhle krok přeskočí. Ukaž to na prvním autu vzadu.
 5. **Reakce:** I. rychlost dává ochlazení 3, II. ochlazení 1, ale ochlazení pomůže, jen když máš v ruce kartu Heat. V prvním tahu ji může mít jen ten, kdo si do úvodní ruky dobral třetí kartu startovního vylepšení, která se chová jako další Heat. Boost zatím nikdo nepotřebuje.
 6. **Větrný pytel:** nabídni ho těm, kdo skončili vedle auta nebo hned za ním. Je dobrovolný a posune o 2 pole navíc.
-7. **Kontrola zatáčky:** ukaž na první zatáčce, že se porovnává celková rychlost z tohoto tahu, ne jedna karta. V prvním tahu limit překročí jen ten, kdo zahraje vysoké karty a přejede linii zatáčky ❓.
+7. **Kontrola zatáčky:** ukaž na první zatáčce, že se porovnává celková rychlost z tohoto tahu, ne jedna karta. Limit se kontroluje jen tehdy, když auto v tahu přejede linii zatáčky, takže v prvním tahu se to týká jen toho, kdo zahraje vysoké karty.
 8. **Odhození:** ukaž, že odhodit se dají jen nechtěné karty, ne Heat a ne napětí.
 9. **Doplnění ruky:** zahrané karty na odhazovací hromádku a dober na sedm. Pak jede další auto.
 
@@ -153,10 +153,9 @@ Pojmy jsou z českých pravidel v1.1 (základní i pokročilé). Anglický náze
 - **Vydání:** české, vydavatel Asmodee Czech Republic, původně Days of Wonder (2022). Autoři Asger Harding Granerud a Daniel Skjold Pedersen, ilustrace Vincent Dutrait. Pravidla jsou ve verzi 1.1. Hra je pro 1–6 hráčů, od 10 let, asi 60 minut.
 - **Český název:** v pravidlech jen HEAT. Zatrolené hry uvádějí podtitul „Pedál až na podlahu“, Asmodee.cz u rozšíření „Pedál na podlahu“. V závěru českých pravidel Hustého deště stojí „Pedál až na podlahu!“ a Tunelového vidění „Pedál až na zem!“, jako podtitul to ale neuvádějí. Board Game Arena česky píše „HEAT: Pedál až na podlahu!“. ❓ \[ověřit podle české krabice\]
 - **Oficiální pravidla jsem našel a přečetl celá:** česká základní příručka v1.1 (7 stran) a česká Pokročilá hra a pravidla šampionátu v1.1, obě ze stránky Days of Wonder. K nim jsem přečetl česká pravidla rozšíření Kamenité cesty a Legendy z webu Asmodee.cz a česká pravidla Hustého deště a Tunelového vidění ze stránek Days of Wonder. Anglické verze základní a pokročilé příručky sloužily k ověření anglických názvů a symbolů.
-- **Co jsem neotevřel:** Zatrolené hry mají soubory ke hře (pravidla, přehled pravidel, opravené karty událostí), ale stahování vyžaduje přihlášení, takže jsem je neotevřel.
-- **BoardGameGeek:** server vrátil 403, další pokusy jsem nedělal. Diskuse k pravidlům tedy nejsou zohledněné.
+- **Soubory na Zatrolených hrách:** [Přehled pravidel](https://www.zatrolene-hry.cz/spolecenska-hra/heat-13497/k-stazeni/prehled-pravidel-19005/) je český fanouškovský překlad pomocné karty (překlad mirosh) pro základní hru, Hustý déšť, Tunelové vidění a Kamenité cesty. Počet hráčů při kombinaci rozšíření neřeší.
+- **BoardGameGeek:** z fóra Rules jsem prošel jen názvy nejnovějších vláken. K počtu hráčů s více rozšířeními jsem tam mezi nimi nic nenašel.
 - **Výukové video:** česky [Heat – sólo gameplay a pravidla základní hry](https://www.youtube.com/watch?v=8t8AYIMHSzc) od kanálu Připravit, pozor, hrajem! (odkaz ze Zatrolených her). Video jsem neviděl.
-- **Sešit v NotebookLM** jsem nehledal. ❓ \[zjistit, zda sešit existuje\]
 
 ## Rozbor a styl
 
@@ -164,12 +163,12 @@ Pojmy jsou z českých pravidel v1.1 (základní i pokročilé). Anglický náze
 - **Ekonomika:** jediná „měna“ je karta Heat, která putuje z motoru přes odhazovací hromádku a balíček do ruky a ochlazením zpět na motor. Ukazuje to diagram na konci záložky Výklad.
 - **Co výklad drží pohromadě:** jedna smyčka: rychlost stojí Heat, Heat se vrací ochlazením a ochlazení dává hlavně nízký stupeň. Kdo tohle pochopí, pochopí hru.
 - **Styl výkladu: výuka po krocích tahu s mapou předem.** Opakuje se stále stejný tah o devíti krocích, z nich jsou čtyři povinné. Proto nejdřív ukazuji celý tah jako mapu (diagram), pak samé povinné kroky a až pak Heat a zatáčky. Výklad je rozdělen na čtyři bloky s nejvýše asi čtyřmi novými pojmy a s pauzou na otázky po každém z nich. První hra je krátký závod na jedno kolo, takže je možné „odehrát a dovysvětlit“.
-- **Odhadovaná délka výkladu:** kolem deseti minut a několik tahů do té doby, než ho nováčci zvládnou. ❓ \[odhad, neměřeno\]
-- **Strategická orientace pro nováčka** (odvozeno z pravidel, ne ze hraní ❓): šetři karty Heat na zatáčky a boost používej hlavně na rovinkách, kde ti nehrozí překročení limitu. Jedeš-li vzadu, větrný pytel a adrenalin tě přiblíží. Ochlazení na I. a II. stupni dává smysl, když máš v ruce karty Heat.
+- **Odhadovaná délka výkladu:** kolem deseti minut a několik tahů do té doby, než ho nováčci zvládnou (odhad, neměřeno).
+- **Strategická orientace pro nováčka** (odvozeno z pravidel, ne ze hraní): šetři karty Heat na zatáčky a boost používej hlavně na rovinkách, kde ti nehrozí překročení limitu. Jedeš-li vzadu, větrný pytel a adrenalin tě přiblíží. Ochlazení na I. a II. stupni dává smysl, když máš v ruce karty Heat.
 
 ## Pozor na
 
-BoardGameGeek byl nedostupný (403), takže tento seznam vychází z textu českých pravidel v1.1, ne z diskusí hráčů.
+Tento seznam vychází z textu českých pravidel v1.1, ne z diskusí hráčů.
 
 1. **Boost a větrný pytel se pletí.** Boost stojí 1 Heat, jde použít jednou za tah a jeho hodnota se počítá do rychlosti pro kontrolu zatáčky. Větrný pytel je zdarma, posune o 2 pole, ale rychlost pro kontrolu zatáčky nezvyšuje. (česká pravidla s. 6)
 2. **Karty Heat v ruce jsou zbytečné.** Zahrát ani odhodit je nejde, vrátí je jen ochlazení. (s. 6 a 7)
@@ -183,7 +182,7 @@ BoardGameGeek byl nedostupný (403), takže tento seznam vychází z textu česk
 
 **Ochlazení na III. a IV. stupni:** symboly na kartách a na podložce se z textu PDF nepřečetly, proto jsem prohlédl obrázek podložky v základní příručce (s. 3). Symbol ochlazení je u I. a II. stupně, u III. a IV. není. Obrázek je malý, tak si to na podložce jedním pohledem potvrď.
 
-❓ **\[ověřit\]** Zatrolené hry nabízejí také soubor Přehled pravidel (březen 2026). Neotevřel jsem ho, protože stahování vyžaduje přihlášení.
+Jako tahák ke stolu se hodí český Přehled pravidel ze Zatrolených her (fanouškovský překlad, odkaz v záložce Příprava).
 
 ## Jádro hry
 
@@ -372,7 +371,7 @@ Základní hra je pro 1–6 hráčů. Hustý déšť, Tunelové vidění a Kamen
 ### Co česky doložené není
 
 - ❓ **Počet hráčů při kombinaci rozšíření.** Česká pravidla ani Days of Wonder neříkají, zda lze sady pro dalšího hráče z více rozšíření sčítat. Asmodee.cz uvádí u Tunelového vidění 1–8, Miniature Market až 9 se všemi třemi rozšířeními.
-- ❓ **Texty na kartách.** Česká pravidla všech čtyř rozšíření jsou doložená z PDF, karty samotné jsem v ruce neměl. Názvy vylepšení a sponzorů mimo pravidla proto neuvádím.
+- **Texty na kartách.** Česká pravidla všech čtyř rozšíření jsou doložená z PDF, karty samotné ne. Názvy vylepšení a sponzorů mimo pravidla proto neuvádím.
 - Obchody se rozcházejí, zda je Tunelové vidění první, nebo druhé rozšíření (Bohemian Games uvádí obojí). Podle roku vydání a Zatrolených her je druhé po Hustém dešti.
 - Další doplňky (promo karty, drobné balíčky) česky v žádném zdroji nejsou. Nevylučuji, že existují jen v angličtině.
 

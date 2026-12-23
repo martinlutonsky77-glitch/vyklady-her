@@ -1,9 +1,9 @@
 {
   "hra": "Království Valerie",
   "styl": "veselé pohádkové středověké království, malované karty, sytě modrá, zlatá a zelená, teplé denní světlo",
-  "rekvizity": "dvě hrací kostky, karty občanů, mince, meč, nestvůra, hrad na kopci",
+  "rekvizity": "dvě hrací kostky, karty obyvatel, mince, meč, nestvůra, hrad na kopci",
   "povolene": "čísla uvedená v textech",
-  "alt": "Schéma Království Valerie – hod, sklizeň všech, dvě akce, konec kola a konec hry",
+  "alt": "Schéma Království Valerie – hod, příjmy všech, dvě akce, konec kola a konec hry",
   "schema": {
     "nadpis": "Kolo ve čtyřech fázích",
     "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi dva široké rámečky Body a Konec hry",
@@ -14,13 +14,13 @@
         "videt": "dvě kostky"
       },
       {
-        "nadpis": "2 Sklizeň",
-        "text": "Všichni aktivují občany. Na tahu levá schopnost, ostatní pravá.",
+        "nadpis": "2 Příjmy",
+        "text": "Všichni aktivují obyvatele. Na tahu levý efekt, ostatní pravý.",
         "videt": "karty a mince"
       },
       {
         "nadpis": "3 Akce",
-        "text": "2 akce: zabít monstrum, najmout občana, získat zdroj, koupit državu.",
+        "text": "2 akce: zabít nestvůru, najmout obyvatele, získat zdroj, vybudovat panství.",
         "videt": "meč a hrad"
       },
       {
@@ -30,13 +30,13 @@
       },
       {
         "nadpis": "Body",
-        "text": "Ze zdrojů platíš občany, monstra a državy. Body dají monstra, državy a vévoda.",
+        "text": "Zdroji platíš obyvatele, nestvůry a panství. Body dají nestvůry, panství a vévoda.",
         "videt": "vítězný pohár"
       },
       {
         "nadpis": "Konec hry",
-        "text": "Dojdou monstra či državy, nebo je vyčerpáno 2× tolik hromádek, než je hráčů.",
-        "videt": "prázdné hromádky"
+        "text": "Dojdou nestvůry či panství, nebo je vyčerpáno 2× tolik balíčků, než je hráčů.",
+        "videt": "prázdná místa po balíčcích"
       }
     ],
     "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 obloukem zpět k 1; od rámečku 4 vede šipka ke Konci hry. K rámečku Body žádná šipka nevede."

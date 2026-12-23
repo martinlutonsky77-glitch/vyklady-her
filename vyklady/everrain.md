@@ -10,7 +10,7 @@
 ## Vydání a zdroje
 
 - **Vydání:** anglické, Grimlord Games (2022). Retail, nebo Kickstarter? Neznámo ❓.
-- **Oficiální PDF pravidel:** konečnou verzi jsem nenašel. Vydavatel ale v příspěvku kampaně z 16. 9. 2020 zveřejnil [téměř konečný návrh pravidel](https://www.kickstarter.com/projects/grimlordgames/the-everrain/posts/2956666) (PDF), který jsem použil k ověření. **Výklad vychází hlavně z neoficiálních zdrojů** a před hrou ho porovnej s pravidly z krabice ❓.
+- **Oficiální PDF pravidel:** konečnou verzi jsem nenašel. Vydavatel ale v příspěvku kampaně z 16. 9. 2020 zveřejnil [téměř konečný návrh pravidel](https://www.kickstarter.com/projects/grimlordgames/the-everrain/posts/2956666) (PDF), který jsem použil k ověření. **Výklad vychází hlavně z neoficiálních zdrojů** a před hrou ho porovnej s pravidly z krabice.
 - **NotebookLM:** žádný sešit neznám. Doporučuji nahrát pravidla z krabice, shrnutí EOG, referenční příručku z Lysatoru a opravy pravidel.
 
 ## Rozbor hry a zvolený styl výkladu
@@ -25,10 +25,10 @@
 1. 🔴 **Pravidla jsou rozházená.** Recenzenti uvádějí, že je těžké je číst a malá pravidla se zapomínají ([Zatu](https://zatu.com/blogs/reviews/the-everrain-review), [Order of Gamers](https://orderofgamers.com/?p=25933)).
 2. 🔴 **Konec Discovery Track a Elder One.** Elder One token se posouvá směrem dolů (při konci Actu, když nepřítel vede, při pohybu nepřítele od hráčů a při potopení lodi). Konec tracku se tím nemění: je to pole, na které jste Elder One token položili při přípravě (8, 12 nebo 16), jak výslovně píše Lysator. Elder One se probudí, jen když se na jednom poli sejdou jeho žeton a enemy discovery token (návrh pravidel vydavatele, shrnutí EOG i stránka Elder One na Lysatoru).
 3. 🔴 **Opravené pravidlo End of Act a kontrola vydání.** Shrnutí EOG zmiňuje opravu poškození děl, upřesnění lízání karet a opravené pravidlo End of Act. Zkontroluj, zda máš aktuální pravidla ❓.
-4. 🔴 **Nejasný začátek Actu mimo Enemy Phase.** Když Act spustí něco jiného než posun v Enemy Phase (třeba University), příručka z Lysatoru uvádí, že pravidla neříkají, zda hned začne nové kolo, nebo zda rozehrané kolo pokračuje ❓. Dohodněte se před hrou.
+4. 🔴 **Nejasný začátek Actu mimo Enemy Phase.** Když Act spustí něco jiného než posun v Enemy Phase (třeba University), hráč na tahu svůj tah dohraje a pak proběhne End of Act (odpověď autora Adama Smitha ve [sbírce jeho odpovědí na BGG](https://boardgamegeek.com/thread/2899752)). Zda potom začne nové kolo, nebo rozehrané pokračuje, odpověď neříká a příručka z Lysatoru uvádí, že to neříkají ani pravidla ❓. Dohodněte se před hrou.
 5. 🔴 **Testy se házejí na nízko.** Fate die: výsledek rovný hodnotě nebo nižší je úspěch. Fate die je desetistěnná s hodnotami 0 až 9.
 6. 🔴 **Nepoužité startovní karty.** Zbylé startovní karty Improvement a Artillery vrať do krabice (shrnutí EOG; Lysator to píše u Improvement, když hrajete v méně než čtyřech).
-7. 🔴 **Délka hry.** Obchodní popis uvádí 30 až 180 minut, recenze zhruba 3 hodiny pro jednoho a hodinu navíc za každého dalšího ❓.
+7. 🔴 **Délka hry.** Obchodní popis uvádí 30 až 180 minut, recenze zhruba 3 hodiny pro jednoho a hodinu navíc za každého dalšího (jde o odhady).
 
 ## Jádro hry
 
@@ -55,6 +55,7 @@
 - [Rozpracovaná pravidla v příspěvku Kickstarteru](https://www.kickstarter.com/projects/grimlordgames/the-everrain/posts/2332630) (nepřečteno, stránka vrací 403)
 - [Téměř konečný návrh pravidel od vydavatele, Kickstarter update č. 70](https://www.kickstarter.com/projects/grimlordgames/the-everrain/posts/2956666), oficiální, ale ne konečná verze
 - [Odpovědi vydavatele a autora (FAQ a errata) na Lysatoru](https://www.lysator.liu.se/~leif/boardgames/the-everrain/faq.html)
+- [Unofficial FAQ with Official Answers, vlákno na BGG](https://boardgamegeek.com/thread/2899752) (hráč Khula v něm sbírá odpovědi autora)
 - [Gamefound](https://gamefound.com/en/projects/grimlord-games/everrain), [Kickstarter, článek Brückenkopf](https://www.brueckenkopf-online.com/2018/the-everrain-kickstarter-laeuft-2/)
 - Recenze: [Zatu](https://zatu.com/blogs/reviews/the-everrain-review), [Tabletop Gaming](https://tabletopgaming.co.uk/reviews/the-everain-review)
 - Obchody: [Board Game Bliss](https://www.boardgamebliss.com/products/the-everrain), [GameNerdz](https://www.gamenerdz.com/the-everrain), [Twilight Flood](https://shop.app/products/8835227910445/the-everrain-twilight-flood-expansion), [Undertow of Madness](https://totalcards.net/products/the-everrain-undertow-of-madness-expansion)
@@ -187,11 +188,11 @@ Nejčastěji se zapomíná:
 
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
-**Vydání:** anglické, Grimlord Games (2022, autor Adam Smith). ❓ Konečné oficiální PDF pravidel jsem nenašel. Výklad je psaný hlavně z neoficiálních zdrojů a částečně ověřený podle téměř konečného návrhu pravidel od vydavatele (shrnutí Esoteric Order of Gamers v1.3, referenční příručka na Lysatoru, RulesPal, recenze). Co jde jen z nich, je označené ❓. Seznam zdrojů je v Příprava → Zdroje.
+**Vydání:** anglické, Grimlord Games (2022, autor Adam Smith). Konečné oficiální PDF pravidel jsem nenašel. Výklad je psaný hlavně z neoficiálních zdrojů a částečně ověřený podle téměř konečného návrhu pravidel od vydavatele (shrnutí Esoteric Order of Gamers v1.3, referenční příručka na Lysatoru, RulesPal, recenze). Co jde jen z nich, je označené ❓. Seznam zdrojů je v Příprava → Zdroje.
 
 ## Styl výkladu
 
-🔧 **Mapa závodu předem, pak prohlídka lodi a výuka po fázích, v blocích po nejvýš čtyřech nových pojmech.** Proč: tah je volný (akce děláš v libovolném pořadí), komponent a ikon je hodně a hlavní napětí je závod dvou značek na Discovery Track. Kdo závod pochopí, pochopí, proč jednotlivé akce dělá. Odhad: výklad 20 až 30 minut, první partie na krátkou hru (Short) několik hodin ❓ (recenze uvádí zhruba 3 hodiny pro jednoho hráče a hodinu navíc na každého dalšího).
+🔧 **Mapa závodu předem, pak prohlídka lodi a výuka po fázích, v blocích po nejvýš čtyřech nových pojmech.** Proč: tah je volný (akce děláš v libovolném pořadí), komponent a ikon je hodně a hlavní napětí je závod dvou značek na Discovery Track. Kdo závod pochopí, pochopí, proč jednotlivé akce dělá. Odhad: výklad 20 až 30 minut, první partie na krátkou hru (Short) několik hodin (odhad; recenze uvádí zhruba 3 hodiny pro jednoho hráče a hodinu navíc na každého dalšího).
 
 ## Tahák na stůl
 
