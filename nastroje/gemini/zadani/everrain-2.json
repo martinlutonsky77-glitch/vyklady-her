@@ -1,0 +1,45 @@
+{
+  "hra": "Everrain",
+  "styl": "temné námořní dobrodružství v zatopeném světě, věčný déšť, bouřková modrá a šedozelená, dřevěná plachetnice, lovecraftovská atmosféra",
+  "rekvizity": "plachetnice, kormidlo, kompas, chobotnicový stín, dešťové kapky",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Everrain – Refresh, Player Phase, Enemy Phase, Agenda a závod na Discovery Track",
+  "schema": {
+    "nadpis": "Kolo a závod o objev",
+    "usporadani": "nahoře tři velké očíslované rámečky v řadě, pod nimi rámeček Agenda, dole dva rámečky Výhra a Prohra vedle sebe",
+    "ramecky": [
+      {
+        "nadpis": "1 Refresh",
+        "text": "Vrátíte až 3 orders a sundáte fatigue.",
+        "videt": "karty s kruhovou šipkou"
+      },
+      {
+        "nadpis": "2 Player Phase",
+        "text": "Každý hraje své orders: posádka, plavba, děla, přístavy a boj.",
+        "videt": "plachetnice"
+      },
+      {
+        "nadpis": "3 Enemy Phase",
+        "text": "Jednají Elder One, bouře a nepřátelé.",
+        "videt": "chapadla ve vlnách"
+      },
+      {
+        "nadpis": "Agenda",
+        "text": "Každé kolo se posune o 2 a o 1 za hráče. Na 10 postoupí nepřítel.",
+        "videt": "ručička na stupnici bez čísel"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Váš žeton dojede na konec Discovery Track první.",
+        "videt": "maják"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "První dojede nepřítel nebo Elder One splní svůj cíl.",
+        "videt": "potápějící se loď"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; od rámečku 3 dolů k Agendě.",
+    "poznamka": "Vy postupujete na Discovery Track hlavně za 5 clues v University."
+  }
+}

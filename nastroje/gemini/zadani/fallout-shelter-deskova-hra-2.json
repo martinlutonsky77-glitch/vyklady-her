@@ -1,0 +1,50 @@
+{
+  "hra": "Fallout Shelter",
+  "styl": "veselý retro podzemní úkryt ve stylu padesátých let, řez patry s výtahem uprostřed, teplá žlutá a modrá, zaoblené tvary",
+  "rekvizity": "výtah, místnost úkrytu, žlutá, zelená a modrá kostka, šváb jako hrozba, smajlík spokojenosti",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Fallout Shelter – tři kroky kola, proměna zdrojů a obyvatel, konec hry",
+  "schema": {
+    "nadpis": "Kolo ve třech krocích",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, uprostřed tři menší rámečky, dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Výskyt hrozeb",
+        "text": "Kostky určí, kde se objeví hrozba. V 1. kole se vynechá.",
+        "videt": "šváb a dvě kostky"
+      },
+      {
+        "nadpis": "2 Umísťování",
+        "text": "Střídáte se po jednom obyvateli, dokud všichni nepasují.",
+        "videt": "figurka"
+      },
+      {
+        "nadpis": "3 Návrat",
+        "text": "Obyvatelé se vrátí a dokončí se trénink.",
+        "videt": "výtah"
+      },
+      {
+        "nadpis": "Zdroje",
+        "text": "Energií, jídlem a vodou platíš cenu polí a místností.",
+        "videt": "tři kostky"
+      },
+      {
+        "nadpis": "Místnosti",
+        "text": "Dávají nová pole a příjem, když na ně přijde soused.",
+        "videt": "místnost"
+      },
+      {
+        "nadpis": "Spokojenost",
+        "text": "Jsou to body. Nikdy se s nimi neplatí.",
+        "videt": "smajlík"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Hraje se do kola, kdy někdo postaví 6. místnost nebo dojdou hrozby.",
+        "videt": "vlajka v cíli"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; v prostřední řadě Zdroje → Místnosti → Spokojenost.",
+    "poznamka": "Vyhrává nejvíc spokojenosti. Hrozba na tvém patře stojí 1 bod."
+  }
+}

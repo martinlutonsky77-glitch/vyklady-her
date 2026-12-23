@@ -1,0 +1,55 @@
+{
+  "hra": "Galactic Era",
+  "styl": "mystická vesmírná sci-fi, hluboký fialový a modrý vesmír, zářící hvězdy, kontrast zlatého světla a temné purpurové",
+  "rekvizity": "kosmická loď, bílý disk, dva podávající si ruce mimozemšťané, zářící hvězda, purpurová hvězda",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Galactic Era – čtyři fáze kola, tři éry a konec hry po osmém kole",
+  "schema": {
+    "nadpis": "Kolo a tři éry",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, uprostřed časová osa ze tří rámečků ér (světlý zlatý, tmavý purpurový, světlý zlatý), dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Move/Combat",
+        "text": "Pohneš loděmi, prozkoumáš hvězdy a případně bojuješ.",
+        "videt": "loď"
+      },
+      {
+        "nadpis": "2 Growth",
+        "text": "Tajně vybereš akce, pak je v pořadí vyhodnotíte.",
+        "videt": "bílé disky"
+      },
+      {
+        "nadpis": "3 Trading",
+        "text": "Kdo je v míru a ve styku, smí obchodovat.",
+        "videt": "podání rukou"
+      },
+      {
+        "nadpis": "4 Scoring",
+        "text": "Přičtete body podle éry a příběhu.",
+        "videt": "hvězda"
+      },
+      {
+        "nadpis": "Kola 1 a 2",
+        "text": "Era of Light: STO získá 1 DP za kolo.",
+        "videt": "zlaté světlo"
+      },
+      {
+        "nadpis": "Kola 3 až 6",
+        "text": "Era of Darkness: STS získá 1 DP za kolo.",
+        "videt": "purpurová tma"
+      },
+      {
+        "nadpis": "Kola 7 a 8",
+        "text": "Era of Light: STO získá 1 DP za kolo.",
+        "videt": "zlaté světlo"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 8. kole přičtete body za populaci, sectory a Galactic Goal.",
+        "videt": "galaxie"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 zpět k 1; na časové ose zleva doprava; od poslední éry dolů ke Konci hry.",
+    "poznamka": "STO je strana světla, STS strana tmy."
+  }
+}

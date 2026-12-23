@@ -1,0 +1,65 @@
+{
+  "hra": "The Elder Scrolls: Zrada v druhém věku",
+  "styl": "epické fantasy severského ražení, kamenné žaláře a pochodně, tlumená zlatá, ocelová šedá a hnědá, pergamen",
+  "rekvizity": "kompas, mapa provincie, zkřížené meče, truhla, táborový oheň, kostka",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma The Elder Scrolls: Zrada v druhém věku – pět fází dne, kolo bitvy a konec sezení",
+  "schema": {
+    "nadpis": "Den a bitva",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, uprostřed široký pás se čtyřmi menšími rámečky kola bitvy, dole široký rámeček Konec sezení",
+    "ramecky": [
+      {
+        "nadpis": "1 Nový den",
+        "text": "Posunete ukazatel dní.",
+        "videt": "slunce"
+      },
+      {
+        "nadpis": "2 Život v provincii",
+        "text": "Družina se přesune o 3 pole.",
+        "videt": "mapa"
+      },
+      {
+        "nadpis": "3 Setkání",
+        "text": "Úkol, město nebo setkání v provincii.",
+        "videt": "zkřížené meče"
+      },
+      {
+        "nadpis": "4 Odměny",
+        "text": "Získáte zkušenosti a vylepšíte se.",
+        "videt": "truhla"
+      },
+      {
+        "nadpis": "5 Konec dne",
+        "text": "Odpočinete si a vyměníte předměty.",
+        "videt": "táborový oheň"
+      },
+      {
+        "nadpis": "Dobrodruzi",
+        "text": "Zotavíš se, přesuneš se a útočíš.",
+        "videt": "štít s mečem"
+      },
+      {
+        "nadpis": "Společníci",
+        "text": "Táhnou po dobrodruzích.",
+        "videt": "vlčí společník"
+      },
+      {
+        "nadpis": "Nepřátelé",
+        "text": "Táhnou od nejvyšší úrovně.",
+        "videt": "lebka"
+      },
+      {
+        "nadpis": "Konec kola",
+        "text": "Zkontrolujete, zda je splněn cíl bitvy.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "Konec sezení",
+        "text": "Cechovní úkol musíte splnit do konce 12. dne. Kampaň má 3 sezení.",
+        "videt": "pečeť na svitku"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5; od rámečku 3 Setkání vede šipka dolů k pásu bitvy; v pásu Dobrodruzi → Společníci → Nepřátelé → Konec kola.",
+    "poznamka": "Bitva nastane, jen když k ní setkání vede."
+  }
+}

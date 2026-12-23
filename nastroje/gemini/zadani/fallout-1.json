@@ -1,0 +1,38 @@
+{
+  "hra": "Fallout",
+  "styl": "retro postapokalyptická pustina ve stylu padesátých let, rezavá, okrová a zelená, zničené benzinky a vyschlá krajina",
+  "rekvizity": "poutnice v ošoupané kožené bundě s batohem (vždy stejná); mapa z velkých šestiúhelníkových dílů; karty bez textu; přesně tři zelené kostky; velký zmutovaný šváb jako nepřítel",
+  "alt": "Komiks Fallout – první kola: průzkum, pohyb, setkání, test, životy s radiací a konec kola",
+  "komiks": [
+    {
+      "nadpis": "Průzkum",
+      "videt": "Poutnice u okraje mapy otáčí nový šestiúhelníkový díl s ruinami, na dílu se objevuje figurka švába.",
+      "veta": "Otočíš sousední díl a na symboly položíš nepřátele."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Poutnice kráčí pustinou, za ní dva kroky vyznačené stopami; vedle kamenitý červený svah.",
+      "veta": "Máš 2 body pohybu, červený terén stojí oba."
+    },
+    {
+      "nadpis": "Setkání",
+      "videt": "Poutnice u opuštěné benzinky potkává obchodníka s károu, v ruce drží kartu bez textu.",
+      "veta": "Na symbolu setkání si lízneš kartu a vybereš možnost."
+    },
+    {
+      "nadpis": "Test",
+      "videt": "Poutnice hází přesně třemi zelenými kostkami.",
+      "veta": "Hodíš 3 kostkami a potřebuješ dost zásahů."
+    },
+    {
+      "nadpis": "Radiace",
+      "videt": "Vodorovná stupnice na desce hráčky: zleva zelený kolíček radiace, zprava červený kolíček životů, mezi nimi mezera.",
+      "veta": "Když životy klesnou k radiaci, umíráš a ztratíš inventář."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Ruka odkrývá kartu bez textu a šváb se na mapě posouvá o jedno pole k poutnici.",
+      "veta": "Agenda pohne nepřáteli a začne další kolo."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Galactic Era",
+  "styl": "mystická vesmírná sci-fi, hluboký fialový a modrý vesmír, zářící hvězdy, kontrast zlatého světla a temné purpurové",
+  "rekvizity": "mírumilovná velvyslankyně lidu Star People ve zlatobílém rouchu (vždy stejná); mapa z šestiúhelníků s hvězdami; malé bílé kosmické lodě; kulaté bílé disky populace; žetony bez textu",
+  "alt": "Komiks Galactic Era – první tah za STO: Star People, pohyb, scouting, výběr akcí, Ally na hvězdě a bodování",
+  "komiks": [
+    {
+      "nadpis": "Star People",
+      "videt": "Velvyslankyně stojí před mapou hvězd, na její domovské hvězdě leží bílé disky a bílá loď.",
+      "veta": "Začínáš na své home star jako STO, strana světla."
+    },
+    {
+      "nadpis": "Move",
+      "videt": "Bílá loď letí po mapě k sousední hvězdě, za ní tečkovaná dráha přes tři šestiúhelníky.",
+      "veta": "Loď pošleš k jiné hvězdě, na začátku až o 3 hexy."
+    },
+    {
+      "nadpis": "Scouting",
+      "videt": "Velvyslankyně si u hvězdy tajně prohlíží malý žeton a zakrývá ho dlaní.",
+      "veta": "Kde loď zastaví, tajně si prohlédneš žeton hvězdy."
+    },
+    {
+      "nadpis": "Výběr",
+      "videt": "Velvyslankyně pokládá lícem dolů dva oválné žetony a jeden čtvercový.",
+      "veta": "Tajně vybereš dvě akce růstu a jeden čtvercový žeton."
+    },
+    {
+      "nadpis": "Gain Star",
+      "videt": "Na hvězdě s městem místních obyvatel si velvyslankyně podává ruku s mimozemšťanem a na hvězdu pokládá přesně tři bílé disky.",
+      "veta": "Akcí Ally vyměníš 1 loď za 3 disky na vyspělé hvězdě."
+    },
+    {
+      "nadpis": "Scoring",
+      "videt": "Velvyslankyně posouvá svůj žeton po stupnici, nad ní září zlaté světlo.",
+      "veta": "V Era of Light dostane STO 1 DP navíc."
+    }
+  ]
+}

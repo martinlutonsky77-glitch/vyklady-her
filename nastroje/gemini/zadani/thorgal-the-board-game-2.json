@@ -1,0 +1,50 @@
+{
+  "hra": "Thorgal: The Board Game",
+  "styl": "severská vikingská sága, realistická komiksová kresba, chladné moře, skály a borové lesy, kožešiny a dřevo, tlumená modrá, šedá a okrová",
+  "rekvizity": "dřevěný žeton akce, karta krajiny, dílek polyomina, meč, hodiny z run bez písmen",
+  "povolene": "čísla uvedená v textech a číslo 1 u ikonky prvního bonusu",
+  "alt": "Schéma Thorgal – fáze akcí, tři bonusy Action Row, fáze událostí, zranění a konec dobrodružství",
+  "schema": {
+    "nadpis": "Kolo ve dvou fázích",
+    "usporadani": "nahoře dva velké rámečky vedle sebe, uprostřed řada tří menších rámečků s bonusy, dole dva rámečky vedle sebe",
+    "ramecky": [
+      {
+        "nadpis": "1 Fáze akcí",
+        "text": "Postupně umístíte 4 žetony, každý pod jinou kartu, a vyhodnotíte akci i bonusy.",
+        "videt": "čtyři žetony"
+      },
+      {
+        "nadpis": "2 Fáze událostí",
+        "text": "Kolo se posune, žetony se obnoví a vyhodnotí se události.",
+        "videt": "ukazatel kol"
+      },
+      {
+        "nadpis": "Bonus 1",
+        "text": "Platí, když je pod kartou jen jeden žeton.",
+        "videt": "jeden žeton s číslem 1"
+      },
+      {
+        "nadpis": "Bonus šipka",
+        "text": "Počítá žetony pod kartami vlevo.",
+        "videt": "šipka doleva"
+      },
+      {
+        "nadpis": "Bonus spirála",
+        "text": "Počítá žetony pod touto kartou.",
+        "videt": "spirála"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Splníte cíle dobrodružství dřív, než dojdou kola.",
+        "videt": "vikingská loď na moři"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Dojdou kola nebo se některé postavě nevejde zranění.",
+        "videt": "červené dílky"
+      }
+    ],
+    "sipky": "jedna šipka od fáze 1 k fázi 2 a jedna šipka od fáze 2 zpět k fázi 1; jinde žádné šipky.",
+    "poznamka": "Journey a Collect dávají Goods, Assign je mění na postup k cíli."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Everrain",
+  "styl": "temné námořní dobrodružství v zatopeném světě, věčný déšť, bouřková modrá a šedozelená, dřevěná plachetnice, lovecraftovská atmosféra",
+  "rekvizity": "kapitánka v tmavém nepromokavém kabátě a třírohém klobouku (vždy stejná); dřevěná plachetnice se strážním košem na stěžni; malé figurky námořníků; herní plán z velkých čtvercových dlaždic s mořem",
+  "alt": "Komiks Everrain – první tah: posádka do strážního koše, navigace, odkrytí dlaždice, propadlé body, Strain a Sea Event",
+  "komiks": [
+    {
+      "nadpis": "Crew order",
+      "videt": "Kapitánka ukazuje nahoru a jeden námořník šplhá po provazovém žebříku do strážního koše na stěžni.",
+      "veta": "Crew order pošle námořníka do Crow’s Nest."
+    },
+    {
+      "nadpis": "Navigation order",
+      "videt": "Kapitánka drží velké dřevěné kormidlo a vedle ní leží jeden mosazný kompas.",
+      "veta": "Navigation order ti dá aspoň 1 NP na plavbu."
+    },
+    {
+      "nadpis": "Nová dlaždice",
+      "videt": "Před přídí lodi ruka otáčí velkou dlaždici s klidným mořem a ostrůvkem, loď k ní míří.",
+      "veta": "Za 1 NP odkryješ dlaždici před lodí a vezmeš si clue."
+    },
+    {
+      "nadpis": "Další NP",
+      "videt": "Loď pluje po klidném moři na nové místo, za ní bílá brázda.",
+      "veta": "Za další NP pluješ dál. Nevyužité NP propadnou."
+    },
+    {
+      "nadpis": "Strain",
+      "videt": "Unavení a promočení námořníci na palubě v dešti, jeden si utírá čelo.",
+      "veta": "Končíš na moři: každý na palubě dostane 1 Strain."
+    },
+    {
+      "nadpis": "Sea Event",
+      "videt": "Spoluhráč po boku čte z karty bez viditelného textu a kapitánka napjatě poslouchá, za nimi vlna s tajemným stínem.",
+      "veta": "Bez nepřátel poblízku přijde Sea Event a čte ho soused."
+    }
+  ]
+}

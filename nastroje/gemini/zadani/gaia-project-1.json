@@ -1,0 +1,38 @@
+{
+  "hra": "Gaia Project",
+  "styl": "čistá vesmírná sci-fi, tmavě modrý vesmír, barevné planety na šestiúhelníkové mapě, světlé rámečky",
+  "rekvizity": "mimozemská vědkyně s modrou kůží v bílém skafandru (vždy stejná); mapa vesmíru ze šestiúhelníků s barevnými planetami; malé modré budovy dolů; kovové kostky materiálu a mince kreditů; fialové krystaly energie; soupeř s červenými budovami",
+  "alt": "Komiks Gaia Project – stavba dolu: volba akce, dolet, teraformace, důl, pasivní dobíjení souseda a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Akce",
+      "videt": "Vědkyně ukazuje na jednu prázdnou planetu na mapě vesmíru.",
+      "veta": "V tahu uděláš jednu hlavní akci, třeba stavbu dolu."
+    },
+    {
+      "nadpis": "Dolet",
+      "videt": "Od modrého dolu na jedné planetě vede tečkovaná dráha k sousední prázdné planetě.",
+      "veta": "Planeta musí být ve tvém doletu."
+    },
+    {
+      "nadpis": "Teraformace",
+      "videt": "Stroje mění oranžovou planetu na modrou, vědkyně odevzdává kovové kostky.",
+      "veta": "Cizí typ planety změníš teraformací za materiál."
+    },
+    {
+      "nadpis": "Důl",
+      "videt": "Na modré planetě stojí nový modrý důl, vědkyně odevzdává dvě mince a jednu kovovou kostku.",
+      "veta": "Za 2 kredity a 1 materiál postavíš důl."
+    },
+    {
+      "nadpis": "Soused",
+      "videt": "Vedle na planetě stojí červená budova soupeře, který si posouvá fialové krystaly energie.",
+      "veta": "Soupeř s budovou do 2 polí si smí dobít energii."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Vědkyně ukazuje na soupeře v červeném skafandru, ten se natahuje nad mapu.",
+      "veta": "Hraje další hráč, dokud všichni nepasují."
+    }
+  ]
+}

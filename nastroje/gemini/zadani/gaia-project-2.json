@@ -1,0 +1,45 @@
+{
+  "hra": "Gaia Project",
+  "styl": "čistá vesmírná sci-fi, tmavě modrý vesmír, barevné planety na šestiúhelníkové mapě, světlé rámečky",
+  "rekvizity": "mince, kovová kostka, zelená planeta, fialový krystal, budova na planetě",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Gaia Project – čtyři fáze kola, zdroje bodů a závěrečné hodnocení",
+  "schema": {
+    "nadpis": "Kolo ve čtyřech fázích",
+    "usporadani": "nahoře čtyři rámečky v řadě, rámeček třetí fáze je zvýrazněný, uprostřed široký rámeček Body během hry, dole široký rámeček Závěrečné hodnocení",
+    "ramecky": [
+      {
+        "nadpis": "I Příjmy",
+        "text": "Dostaneš zdroje z desky národa a z databanky.",
+        "videt": "mince a kostky"
+      },
+      {
+        "nadpis": "II Gaia",
+        "text": "Dokončí se Projekty Gaia.",
+        "videt": "zelená planeta"
+      },
+      {
+        "nadpis": "III Akce",
+        "text": "Střídáte se po jedné akci, dokud všichni nepasují.",
+        "videt": "budova na planetě"
+      },
+      {
+        "nadpis": "IV Příprava",
+        "text": "Uklidíte záslepky a otočíte databanky.",
+        "videt": "kruhová šipka"
+      },
+      {
+        "nadpis": "Body během hry",
+        "text": "Za destičku kola, federace, technologie a databanky.",
+        "videt": "hvězda"
+      },
+      {
+        "nadpis": "Závěrečné hodnocení",
+        "text": "Po 6. kole místo fáze IV: výzkum, dvě destičky hodnocení a zbylé zdroje.",
+        "videt": "galaxie"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou I → II → III → IV a od IV zpět k I; od III dolů k Bodům během hry; od Bodů během hry dolů k Závěrečnému hodnocení.",
+    "poznamka": "Hraje se 6 kol. V tahu uděláš jednu hlavní akci."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Thorgal: The Board Game",
+  "styl": "severská vikingská sága, realistická komiksová kresba, chladné moře, skály a borové lesy, kožešiny a dřevo, tlumená modrá, šedá a okrová",
+  "rekvizity": "vikingský hrdina s tmavými vlasy, jizvou na tváři a kožešinovým pláštěm (vždy stejný); řada karet akcí s obrázkem bez textu; přesně čtyři kulaté dřevěné žetony akcí; barevné dílky ve tvaru polyomina; deska postavy s mřížkou",
+  "alt": "Komiks Thorgal – jedno kolo: žeton akce, Journey, Assign, Combat, Wounds a fáze událostí",
+  "komiks": [
+    {
+      "nadpis": "Action chip",
+      "videt": "Hrdina zvedá jeden dřevěný žeton a pokládá ho pod jinou kartu v řadě karet akcí, oblouková šipka ukazuje přesun z jedné karty pod druhou.",
+      "veta": "Žeton akce dáš pod jinou kartu, než kde právě leží."
+    },
+    {
+      "nadpis": "Journey",
+      "videt": "Hrdina pokládá modrý dílek polyomina na kartu s krajinou, vpravo od staršího dílku, a zakrývá jím ikonku kamene rudy.",
+      "veta": "Dílek cesty položíš vpravo a zakryté Goods si vezmeš."
+    },
+    {
+      "nadpis": "Assign",
+      "videt": "Hrdina odevzdává ve vikingské vesnici kámen rudy a kus dřeva stařešinovi.",
+      "veta": "Goods odevzdáš na místo na mapě a splníš jeho požadavek."
+    },
+    {
+      "nadpis": "Combat",
+      "videt": "Hrdina s mečem stojí proti velkému vlkovi, vedle leží karta vlka s mřížkou zčásti zakrytou červenými dílky a dvě kostky.",
+      "veta": "Hodíš kostkami a dílky zakrýváš kartu nepřítele."
+    },
+    {
+      "nadpis": "Wounds",
+      "videt": "Detail mřížky na desce postavy, do které hrdinova ruka vkládá červený dílek těsně vedle jiného červeného dílku.",
+      "veta": "Zranění skládáš na svou desku. Nevejde se? Prohráváte."
+    },
+    {
+      "nadpis": "Události",
+      "videt": "Hrdina otáčí všechny čtyři dřevěné žetony lícem nahoru a posouvá ukazatel kol, v pozadí se blíží bouřka nad mořem.",
+      "veta": "Po čtyřech akcích se posune kolo a vyhodnotí události."
+    }
+  ]
+}

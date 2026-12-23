@@ -1,0 +1,45 @@
+{
+  "hra": "Fallout",
+  "styl": "retro postapokalyptická pustina ve stylu padesátých let, rezavá, okrová a zelená, zničené benzinky a vyschlá krajina",
+  "rekvizity": "retro kompas, kostka, karta, vlajka frakce, šváb",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Fallout – dvě akce, agenda, konec kola, výhra vlivem a prohra silnou frakcí",
+  "schema": {
+    "nadpis": "Kolo ve třech krocích",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, uprostřed široký rámeček Akce na výběr, dole dva rámečky Výhra a Prohra vedle sebe",
+    "ramecky": [
+      {
+        "nadpis": "1 Tahy hráčů",
+        "text": "Každý udělá 2 akce, klidně dvakrát stejnou.",
+        "videt": "poutnice"
+      },
+      {
+        "nadpis": "2 Agenda",
+        "text": "Odhalíte kartu agendy a nepřátelé se pohnou nebo bojují.",
+        "videt": "karta a šváb"
+      },
+      {
+        "nadpis": "3 Další kolo",
+        "text": "Dojde-li balíček agend, obě frakce zesílí o 1.",
+        "videt": "dvě vlajky"
+      },
+      {
+        "nadpis": "Akce na výběr",
+        "text": "Průzkum, pohyb, úkol, setkání, souboj, nebo tábor.",
+        "videt": "šest ikonek bez popisků: lupa, boty, svitek, dvě postavy, zkřížené zbraně, stan"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Nasbíráš dost vlivu ze svých agend.",
+        "videt": "hvězda"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Frakce dojde na konec ukazatele síly a nikdo nemá dost vlivu.",
+        "videt": "spadlá vlajka"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; od rámečku 1 dolů k Akcím na výběr.",
+    "poznamka": "Potřebný vliv: 1 hráč 11, 2 hráči 10, 3 hráči 9 a 4 hráči 8."
+  }
+}

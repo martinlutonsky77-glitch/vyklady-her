@@ -1,0 +1,39 @@
+{
+  "hra": "Hledání ztraceného druhu",
+  "styl": "tropický ostrov, deníkové přírodovědné ilustrace, svěží zelená a tyrkysová, béžový papír terénního zápisníku",
+  "rekvizity": "bioložka v khaki vestě a slaměném klobouku (vždy stejná); mapa ostrova rozdělená na území; zápisník s kresbami zvířat bez textu; telefon s aplikací bez čitelného textu; fotopast připevněná na stromě; malé dřevěné figurky vědců na kruhové stopě",
+  "povolene": "číslo 2 na displeji telefonu",
+  "alt": "Komiks Hledání ztraceného druhu – časová stopa, průzkum, dedukce, fotopast, pozorování a nalezení ztraceného druhu",
+  "komiks": [
+    {
+      "nadpis": "Časová stopa",
+      "videt": "Dřevěné figurky vědců stojí na stopě kolem ostrova, poslední z nich drží v prstech bioložka.",
+      "veta": "Hraje ten, kdo je na časové stopě nejvíc vzadu."
+    },
+    {
+      "nadpis": "Průzkum",
+      "videt": "Bioložka se brodí džunglí a dívá se na telefon, u nohou sedí dvě ropuchy.",
+      "veta": "Zeptáš se aplikace na jedno zvíře a dozvíš se počet."
+    },
+    {
+      "nadpis": "Dedukce",
+      "videt": "Bioložka si v zápisníku škrtá místa na mapce ostrova.",
+      "veta": "Do zápisníku si značíš, kde které zvíře být nemůže."
+    },
+    {
+      "nadpis": "Fotopast",
+      "videt": "Fotopast na stromě fotí krajtu na větvi, bioložka vykukuje zpoza listí.",
+      "veta": "Fotopast přesně ukáže, co žije v jednom území."
+    },
+    {
+      "nadpis": "Pozorování",
+      "videt": "Bioložka tajně pokládá malý žeton lícem dolů na mapu ostrova.",
+      "veta": "Máš jistotu? Polož tajně žeton pozorování za body."
+    },
+    {
+      "nadpis": "Nalezení",
+      "videt": "Bioložka v úžasu objevuje mezi listím neznámého barevného ptáka.",
+      "veta": "Kdo správně určí místo ztraceného druhu, ukončí hru."
+    }
+  ]
+}

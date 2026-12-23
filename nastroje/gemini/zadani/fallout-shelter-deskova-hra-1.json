@@ -1,0 +1,38 @@
+{
+  "hra": "Fallout Shelter",
+  "styl": "veselý retro podzemní úkryt ve stylu padesátých let, řez patry s výtahem uprostřed, teplá žlutá a modrá, zaoblené tvary",
+  "rekvizity": "obyvatelka úkrytu v modrém overalu se žlutým pruhem bez čísla (vždy stejná); podzemní místnosti jako karty v patrech u výtahu; malé dřevěné kostky zdrojů: žlutá energie, zelené jídlo, modrá voda; figurky obyvatel modré a žluté",
+  "alt": "Komiks Fallout Shelter – umístění obyvatele: prázdné pole, cena, odměna, příjem sousedovi, stavba místnosti a návrat obyvatel",
+  "komiks": [
+    {
+      "nadpis": "Pole",
+      "videt": "Obyvatelka stoupá na prázdné pole v kuchyni úkrytu, sousední pole je obsazené žlutou figurkou.",
+      "veta": "Obyvatele postavíš na prázdné pole v místnosti."
+    },
+    {
+      "nadpis": "Cena",
+      "videt": "Obyvatelka odevzdává jednu žlutou kostku energie do přepážky.",
+      "veta": "Nejdřív zaplatíš cenu pole."
+    },
+    {
+      "nadpis": "Odměna",
+      "videt": "Obyvatelka dostává dvě zelené kostky jídla s radostným výrazem.",
+      "veta": "Potom si vezmeš odměnu."
+    },
+    {
+      "nadpis": "Příjem",
+      "videt": "V patře souseda stojí modrá figurka, soused v žlutém overalu si bere jednu kostku.",
+      "veta": "Jsi na cizím patře? Jeho majitel dostane 1 zdroj."
+    },
+    {
+      "nadpis": "Stavba",
+      "videt": "Ruka přikládá novou místnost, dílnu, z boku k výtahu do volného místa v patře.",
+      "veta": "Na poli stavby přistavíš místnost k výtahu nebo k jiné své."
+    },
+    {
+      "nadpis": "Návrat",
+      "videt": "Modré i žluté figurky jedou výtahem zpět domů.",
+      "veta": "Na konci kola se obyvatelé vrátí ke svým hráčům."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "hra": "The Elder Scrolls: Zrada v druhém věku",
+  "styl": "epické fantasy severského ražení, kamenné žaláře a pochodně, tlumená zlatá, ocelová šedá a hnědá, pergamen",
+  "rekvizity": "jedna dobrodružka s krátkým mečem a štítem v kožené zbroji (vždy stejná); jeden kostlivec se sekerou jako nepřítel (vždy stejný); podlaha žaláře ze šestiúhelníkových polí; kostky dovedností se symboly bez čísel; deska dobrodružky s řadou výřezů na kostky",
+  "povolene": "číslo 1 na počítadle kol v prvním panelu a číslo 2 na počítadle kol v posledním panelu",
+  "alt": "Komiks The Elder Scrolls: Zrada v druhém věku – první tah v bitvě: příprava, zotavení, přesun, útok, vyhodnocení kostek a tah nepřátel",
+  "komiks": [
+    {
+      "nadpis": "Příprava",
+      "videt": "Žalář z šestiúhelníkových polí, na jednom konci stojí dobrodružka, na druhém kostlivec; vedle počítadlo kol s číslem 1.",
+      "veta": "Dobrodruh stojí na vstupu, proti němu nepřítel úrovně 1."
+    },
+    {
+      "nadpis": "Zotavení",
+      "videt": "Dobrodružka si klidně sundává kostky z řady výřezů na své desce.",
+      "veta": "Na začátku tahu se ti vrátí část vyčerpaných kostek."
+    },
+    {
+      "nadpis": "Přesun",
+      "videt": "Dobrodružka běží přes několik polí blíž ke kostlivci, za ní tečkovaná stopa.",
+      "veta": "Přesuneš se nejvýš o tolik polí, kolik máš výdrže."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Dobrodružka útočí mečem na kostlivce a vedle letí tři kostky.",
+      "veta": "Zvolíš bojový styl a cíl v dosahu a hodíš kostkami."
+    },
+    {
+      "nadpis": "Vyhodnocení",
+      "videt": "Ruka vkládá kostku s ikonou meče do výřezu na desce, kostlivec se zapotácí.",
+      "veta": "Kostky vyhodnotíš podle symbolů a cíl utrpí poškození."
+    },
+    {
+      "nadpis": "Tah nepřátel",
+      "videt": "Kostlivec seká sekerou, dobrodružka se kryje štítem; vedle počítadlo kol s číslem 2.",
+      "veta": "Pak táhnou nepřátelé, nejdřív ti s nejvyšší úrovní."
+    }
+  ]
+}

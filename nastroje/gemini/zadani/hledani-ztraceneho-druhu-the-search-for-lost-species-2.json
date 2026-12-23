@@ -1,0 +1,55 @@
+{
+  "hra": "Hledání ztraceného druhu",
+  "styl": "tropický ostrov, deníkové přírodovědné ilustrace, svěží zelená a tyrkysová, béžový papír terénního zápisníku",
+  "rekvizity": "figurka vědce, budova města, loďka, turistické boty, fotopast, exotický pták",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Hledání ztraceného druhu – ceny akcí v čase, vedoucí výpravy a body za pozorování",
+  "schema": {
+    "nadpis": "Platíš časem",
+    "usporadani": "nahoře široký rámeček Kdo je na tahu, uprostřed pět rámečků akcí v řadě seřazených podle ceny, dole dva rámečky vedle sebe",
+    "ramecky": [
+      {
+        "nadpis": "Kdo je na tahu",
+        "text": "Hraje poslední na časové stopě. Po akci se posune dopředu o její cenu.",
+        "videt": "figurky na stopě"
+      },
+      {
+        "nadpis": "Čas 1",
+        "text": "Navštiv město: karta a soukromé pravidlo.",
+        "videt": "budova města"
+      },
+      {
+        "nadpis": "Čas 2",
+        "text": "Průzkum lodí: 4 až 6 pobřežních území.",
+        "videt": "loďka"
+      },
+      {
+        "nadpis": "Čas 3",
+        "text": "Průzkum pěšky: 1 až 3 území.",
+        "videt": "boty"
+      },
+      {
+        "nadpis": "Čas 4",
+        "text": "Fotopast: přesně jedno území.",
+        "videt": "fotopast"
+      },
+      {
+        "nadpis": "Čas 5",
+        "text": "Najdi ztracený druh a ukonči hru.",
+        "videt": "exotický pták"
+      },
+      {
+        "nadpis": "Vedoucí výpravy",
+        "text": "Když je poslední, vyhodnotí se jeho pole, třeba pozorování nebo konference.",
+        "videt": "stan s vlajkou"
+      },
+      {
+        "nadpis": "Body",
+        "text": "Lori 2, kuskus 3, ropucha 4, krajta 5 a ztracený druh 12.",
+        "videt": "hvězda"
+      }
+    ],
+    "sipky": "jedna šipka od rámečku Kdo je na tahu dolů k řadě akcí, jinde žádné šipky.",
+    "poznamka": "Špatné pozorování tě posune o 1 čas dopředu."
+  }
+}

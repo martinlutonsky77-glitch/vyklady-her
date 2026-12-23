@@ -1,0 +1,38 @@
+{
+  "hra": "Fateforge: Chronicles of Kaan",
+  "styl": "temnější epické fantasy, kamenné město a kovárna, žhavá oranžová proti modrošedé, výrazné obrysy",
+  "rekvizity": "válečnice v rudém plášti s mečem (vždy stejná) a její spoluhráč lučištník v zelené kápi (vždy stejný); tablet s mapou bez textu; přesně čtyři kostky u každého hrdiny; podlahové díly žaláře, truhla, skřetí nepřítel",
+  "alt": "Komiks Fateforge – první bitva: aplikace, cíle, společný hod, domluva, akce a Rest",
+  "komiks": [
+    {
+      "nadpis": "Aplikace",
+      "videt": "Oba hrdinové se sklánějí nad tabletem s obrázkem mapy a stavějí díly žaláře.",
+      "veta": "Aplikace ukáže, jak postavit díly, truhly a nepřátele."
+    },
+    {
+      "nadpis": "Cíle",
+      "videt": "Válečnice ukazuje na truhlu a na skřeta, vedle stojí přesýpací hodiny.",
+      "veta": "Přečtete si cíle bitvy a počet kol."
+    },
+    {
+      "nadpis": "Hod",
+      "videt": "Oba hrdinové hážou najednou, každému letí z ruky čtyři kostky.",
+      "veta": "Všichni hodí najednou, každý nejvýš 4 kostkami."
+    },
+    {
+      "nadpis": "Domluva",
+      "videt": "Hrdinové se nad kostkami domlouvají, lučištník ukazuje na truhlu, válečnice na skřeta.",
+      "veta": "Domluvíte se, kdo půjde první a co udělá."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Válečnice útočí mečem na skřeta a lučištník otevírá truhlu.",
+      "veta": "Meč zraní nepřítele, pohyb tě dovede k truhle."
+    },
+    {
+      "nadpis": "Rest",
+      "videt": "Oba hrdinové odpočívají v kovárně, kovář opravuje meč a léčitelka obvazuje ruku.",
+      "veta": "Po bitvě přijde Rest: léčení, trénink a kovář."
+    }
+  ]
+}
