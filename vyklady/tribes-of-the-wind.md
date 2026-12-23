@@ -11,7 +11,7 @@
 
 - **Vydání:** anglické, La Boîte de Jeu (anglická pravidla z února 2023, překlad Antoine Prono a Matthew Legault). Autor Joachim Thôme, ilustrace Vincent Dutrait. Francouzský originál je Les Tribus du Vent (2022).
 - **Počet hráčů:** 2–5. Oficiální sólo není, existují jen fanouškovské varianty na BGG.
-- **Rozšíření:** oficiální jsem nenašel. ❓ \[ověřit, zda vlastníš nějaké rozšíření nebo promo.\]
+- **Rozšíření:** žádné nevyšlo (podle BoardGameGeek, prosinec 2026).
 - **Opravy:** samolepka na Player board (hráčskou desku) Grey Guide (šedý průvodce): odměna za červený Temple (chrám) je 2 odstraněné Pollution (znečištění), ne 5.
 - **BGG:** [Tribes of the Wind, id 362986](https://boardgamegeek.com/boardgame/362986/tribes-of-the-wind). Fórum pravidel jsem nemohl otevřít (BGG blokuje automatické čtení), použil jsem jen názvy vláken z vyhledávání.
 - **Sešit v NotebookLM:** nevím, zda ho máš. ❓ \[ověřit.\] Evidenci Herní Kallax jsem neměl k dispozici.
@@ -302,7 +302,7 @@ Základní hra je pro 2–5 hráčů a **oficiální sólo režim nemá** (pravi
 
 ### Rozšíření
 
-- Oficiální rozšíření jsem nenašel ani u vydavatele, ani ve vyhledávání. ❓ \[ověřit, zda vlastníš nějaké rozšíření nebo promo.\]
+- Žádné nevyšlo (podle BoardGameGeek, prosinec 2026).
 - Vydavatel vydal **opravu Player board** pro Grey Guide (šedý průvodce): odměna za červený Temple má být jen 2 odstraněné Pollution místo 5. Ke stažení je samolepka ([TRI-correctif.pdf](https://www.laboitedejeu.fr/wp-content/uploads/2022/10/TRI-correctif.pdf), tisk ve 100 %). ❓ \[ověřit, jestli tvá anglická deska už má opravenou hodnotu.\]
 
 ## Tah v jednom obrázku

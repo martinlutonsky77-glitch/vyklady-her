@@ -12,10 +12,10 @@
 ## Vydání a zdroje
 
 - **Hra:** Galactic Era (2021), autor Channing Jones, ilustrace Diego Sanchez, vydavatel Seajay Games. [BGG 281676](https://boardgamegeek.com/boardgame/281676/galactic-era), 1–6 hráčů, 180 minut, náročnost 3,79/5.
-- **Vydání uživatele:** anglické, základní hra, bez rozšíření. Krabice je dvojjazyčná, anglicko-německá.
+- **Vydání uživatele:** anglické, základní hra a rozšíření 2-Player Variant with Passive Automa (varianta pro 2 hráče s pasivním automatem, 2022). Galactic Anomaly (2025, print-and-play, tedy k vytištění) nemá. Krabice je dvojjazyčná, anglicko-německá.
 - ❓ **\[ověřit\]** Uživatel uvedl Stronghold Games. Pravidla, web hry i BGG uvádějí jen Seajay Games a žádný zdroj Stronghold Games neuvádí.
 - ❓ **\[ověřit\]** Edice: Deluxe 6-player má miniatury pro 6 barev a 9 sektorů. Basic 4-player má méně sektorů, Galactic Story (příběhů galaxie) a Galactic Goal (cílů galaxie). Výklad vychází z plných pravidel.
-- **Pravidla:** rulebook v1.1, Solo Variant (sólová pravidla), 2-Player Variant with Passive Automa, Growth Actions Player Aid a Domination Card Helper. Vše je zdarma na [galacticera.net](https://galacticera.net/advanced-game/).
+- **Pravidla:** rulebook v1.1, Solo Variant (sólová pravidla), 2-Player Variant with Passive Automa (verze 1.8, obsahuje i errata a upřesnění k základní hře), Growth Actions Player Aid a Domination Card Helper. Vše je zdarma na [galacticera.net](https://galacticera.net/advanced-game/).
 - **NotebookLM:** nevím, zda máš sešit. Návrh obsahu je v oddílu První hra a příprava.
 - **BGG fórum:** při přípravě nebylo dostupné (přístup odmítnut). Seznam Pozor na proto vychází z pravidel, jejich Clarifications a recenzí.
 
@@ -73,6 +73,7 @@
 - [Growth Actions Player Aid (EN, PDF)](https://galacticera.net/wp-content/uploads/2022/07/Growth-Actions-Player-Aid.pdf)
 - [Domination Card Helper (EN, PDF)](https://galacticera.net/wp-content/uploads/2023/12/Domination_Cards_Helpers.pdf)
 - [Pravidla a pomůcky na webu hry](https://galacticera.net/advanced-game/)
+- [2-Player Variant, úsporná verze pro tisk (EN, PDF)](https://galacticera.net/wp-content/uploads/2022/07/Passive-Automa-Variant-for-2-Players-low-ink-EN.pdf)
 - [Rozšíření Galactic Anomaly](https://galacticera.net/expansions/)
 - [Doporučení pro počty hráčů](https://galacticera.net/advanced-game/recommendations-for-player-counts/)
 - [BGG: Galactic Era](https://boardgamegeek.com/boardgame/281676/galactic-era)
@@ -138,7 +139,7 @@ Komiks ukazuje tvůj první tah jako STO s akcí Ally. Jako STS bys na primitive
 - Dohraj všech 8 kol a sečti konec hry: population track, 4 DP za sector s nejvíc ships (s aspoň 1 lodí) a Domination cards. Výsledek porovnej se sólovým žebříčkem (lunar až cosmic).
 - Další sólo zkus na difficulty level 1 (standard) a s Galactic Goal.
 - Pak uč u stolu ze záložky Výklad a rozdej pomocnou kartu z Pro hráče.
-- Pro dva hráče si stáhni variantu Passive Automa (Příprava → Zdroje).
+- Pro dva hráče použij 2-Player Variant with Passive Automa (varianta s pasivním automatem). Postup je v záložce Výklad v oddílu 2 hráči.
 
 
 ---
@@ -174,6 +175,17 @@ Komiks ukazuje tvůj první tah jako STO s akcí Ally. Jako STS bys na primitive
 | Domination cards (karty nadvlády) | 2 za hru: jedna za A a jedna za B, nebo obě za B. První zahraná před 3. Era = dober novou. Začátek 2. Era: smíš vyměnit. Začátek 3. Era: dober druhou, nebo vyměň. |
 | Konec hry | Nejvyšší odkryté číslo na population track · 4 DP za sector (sektor) s nejvíc ships · Galactic Goal (cíl galaxie). |
 | Sólo | Genetic Farmers (mírumilovní, obchodují) a Slavers (hrozba). Automas (automaty) nesbírají body. 4 DP za sector jen s aspoň 1 lodí. |
+
+## 2 hráči: Passive Automa (pasivní automat)
+
+| Co | Jak |
+| --- | --- |
+| Příprava | Jako pro 3 hráče. Automa je STO, bez Domination cards (karet nadvlády). Vyřaďte karty Alignment a Central. |
+| Tahy | Automa žádné nemá: nehýbe se, nebojuje sám a nevybírá growth actions (akce růstu). Místo v turn order (pořadí) má. |
+| Válka | Napadnout ho smí jen STS. |
+| Boj s automatem | O jeho retreat (ústupu) a o tom, kam ustoupí, rozhoduje hráč, který neútočí. Když automa vyhraje, vybírá tento hráč i zničené lodě obou stran. Když vyhraje útočník, vybírá je útočník. |
+| Trading (obchod) | At peace (v míru) a in contact (ve styku). Obě technologie vybíráš ty. 1 trade s automatem za kolo: přednost má STO, jinak první v pořadí. |
+| Body | Automa nebere DP, ale počítá se při zjišťování, kdo boduje. |
 
 ## Připomenutí na 2 minuty
 
@@ -222,7 +234,7 @@ Oct 29, 2026 · @Promens
 
 ## Tahák na stůl
 
-**Vydání:** anglické, základní hra. Vesmírná 4X strategie pro 1–6 hráčů, 8 kol, asi 3 hodiny. Výklad je podle pravidel v1.1 (Seajay Games, autor Channing Jones). ❓ **\[ověřit\]** Pravidla i BGG uvádějí vydavatele Seajay Games, ne Stronghold Games; ověř na krabici. ❓ **\[ověřit\]** Deluxe edice je pro 6 hráčů, Basic edice jen pro 4 a má méně sektorů, Galactic Story a Galactic Goal.
+**Vydání:** anglické, základní hra a 2-Player Variant with Passive Automa (verze 1.8). Vesmírná 4X strategie pro 1–6 hráčů, 8 kol, asi 3 hodiny. Výklad je podle pravidel v1.1 (Seajay Games, autor Channing Jones). ❓ **\[ověřit\]** Pravidla i BGG uvádějí vydavatele Seajay Games, ne Stronghold Games; ověř na krabici. ❓ **\[ověřit\]** Deluxe edice je pro 6 hráčů, Basic edice jen pro 4 a má méně sektorů, Galactic Story a Galactic Goal.
 
 **Styl výkladu:** výuka po fázích s mapou kola předem. Kolo má čtyři opakující se fáze a spoustu podmínek, takže jdeme fázi po fázi a v pěti blocích. Na konci ukážeš tři cesty k vítězství, protože nováček jinak neví, jestli má stavět, nebo válčit. Výklad trvá asi 30 minut.
 
@@ -356,15 +368,111 @@ Sólo má vlastní Solo Variant rulebook (sólová pravidla). Hraješ proti dvě
 
 ### 2 hráči
 
-Pro dva hráče je samostatná příručka 2-Player Variant with Passive Automa (pasivní automat jako třetí hráč), zdarma ke stažení. Web hry ji doporučuje zkušeným hráčům. ❓ **\[ověřit\]** Pravidla této varianty výklad nepopisuje, odkaz je v Přípravě → Zdroje.
+**2-Player Variant with Passive Automa** (varianta pro 2 hráče s pasivním automatem) je samostatná příručka zdarma. Hrajete dva a třetí frakci tvoří automa. Hra se připraví a hraje jako ve třech, ale automa nemá vlastní tahy a jen pasivně reaguje. Ve všem, co není uvedeno níž, se počítá jako běžný hráč.
+
+**Kdy zapojit:** kdykoli hrajete ve dvou, klidně hned napoprvé. Podle příručky je rychlejší a méně pracná než varianta pro 2 hráče z pravidel, a hodí se i pro začátečníky. Úsporná tisková verze uvádí asi 2 hodiny.
+
+🗣️ „Na okraji galaxie jsme narazili na starou civilizaci, která patří ke světlu. Je tak zkostnatělá, že neumí reagovat na nové situace. Nehýbe se a nic nestaví, ale stojí nám v cestě, dá se s ní obchodovat a můžete ji dobýt.“
+
+#### Příprava
+
+Sestavte plán jako pro 3 hráče: center sector a kolem něj tři sectors, do velkých mezer wormholes. **Automa připravte první**, náhodně, teprve pak si vybíráte vy. Náhodný výběr znamená, že všechny možnosti mají stejnou šanci. Potřebujete k němu dvě šestistěnné kostky.
+
+1. Z balíčku Domination cards vyřaďte **Alignment** a **Central**.
+2. Z nabídky Star People pro hráče vyjměte dlaždici **ICC**. Automa ICC dostat může.
+3. Automa dostane sector, náhodné Star People, sector starting bonus a turn order counter jako hráč. Začíná jako **STO** a **nedostává Domination card**. Když má začít s úrovní 2 v technologii, kterou už má, vyberte jinou náhodně.
+4. **Technologie:** hoďte dvěma kostkami, šestky přehoďte. Každá kostka přidá automatovi +2 úrovně: 1 Military, 2 Spirituality, 3 Propulsion, 4 Robotics, 5 Genetics. Padne-li stejné číslo dvakrát, dostane v jednom oboru +4.
+5. **Populace:** jeho population track se nepoužívá. V jeho home sectoru nepokládejte neutrální star counters. Na každou hvězdu, kde by ležely, dejte disky automatu podle barvy ikony hvězdy: červená 1, oranžová 2, žlutá 3, zelená 4. Počet odpovídá vzdálenosti od jeho home star.
+6. **Ships na ostatních hvězdách:** na každou další hvězdu v jeho sectoru dejte 2 ship pieces.
+7. **Fleet na home star** místo běžných startovních lodí: z 16 hidden ship chips (3× „0“, 8× „1“, 2× „2“, 2× „5“, 1× „10“) vylosujte lícem dolů 4 a dejte je na hromádku. Zbylých 12 odložte lícem dolů. Nahoru položte lícem dolů 1 náhodný fleet counter automatu z A, B, C a E (bez D). Ostatní nechte také lícem dolů. Fleet má v průměru asi 8 lodí, nejméně 1 a nejvíc 22.
+8. Kdykoli automa dostane advanced fleet tactic (i během hry), položte ji na náhodné volné místo stranou „x2“ nahoru.
+
+#### Co automa dělá v každé fázi
+
+| Fáze | Automa | Vy |
+| --- | --- | --- |
+| Move/Combat | Tah nemá. Jen se brání. | Hrajete normálně. |
+| Growth | Tah nemá, nevybírá žádné countery a nic nestaví. | Hrajete normálně. Jeho turn order counter zůstává v pořadí, takže se s ním při změně pořadí můžete vyměnit. |
+| Trading | Sám nic nenavrhuje. | Smíte s ním obchodovat. |
+| Scoring | DP nedostává. | Započítáváte ho, když se určuje, kdo boduje. |
+
+#### Pohyb
+
+Automa sám nikdy nepohne loděmi. Jeho lodě nebo disky se přesunou jen kvůli vám nebo kvůli pravidlu:
+
+- **Ústup:** kdykoli zaútočíte na lodě automatu a ty by směly retreat before combat, rozhodne o tom **hráč, který neútočí**, a určí i jak. Když ustoupit nesmí a po otočení se ukáže fleet E, smí ten hráč přece jen ustoupit (s advanced fleet tactic i po odhalení útočících fleets).
+- **Po prohrané bitvě** určí ten samý hráč, kam přeživší lodě ustoupí.
+- **Evacuation home star:** má-li automa víc možných míst pro novou home star, vyberte náhodně.
+
+Vaše lodě se hýbou podle běžných pravidel.
+
+#### Válka a mír
+
+- Automa je STO, proto mu válku smí vyhlásit **jen STS hráč**: ve svém pohybu před bojem, nebo až při Conquer ve Growth. STO hráč by musel nejdřív udělat Switch Alignment.
+- Automa sám válku nevyhlašuje. ❓ **\[ověřit\]** Příručka to výslovně neříká, plyne to z toho, že nemá tahy a reaguje jen pasivně. Jeho lodě blokují akce jen hráči, který je s ním at war.
+- STS hráč mu bere hvězdy přes **Conquer**: potřebuje víc ships, než je na hvězdě disků (home star se počítá jako 6). Dokud na hvězdě stojí lodě automatu, Conquer blokují, takže je nejdřív musí porazit nebo vytlačit v Move/Combat. Za dobytou hvězdu dostane technologii jako za hvězdu kteréhokoli hráče.
+- STO hráč může vyhlásit válku STS soupeři, aby mu zabránil dobýt hvězdu automatu. Potřebuje na ní ale svou loď. Příručka to přímo nepíše, plyne to z pravidel (kap. 7.2 a 7.3): hvězdy STO hráčů jsou „innocent population“ (nevinná populace) a automa se počítá jako hráč.
+- **Když automa bitvu vyhraje** (sám jako obránce, nebo spolu s hráčem), vybírá zničené lodě na obou stranách **hráč, který neútočí**.
+
+#### Obchod
+
+- Platí běžné podmínky: at peace a in contact.
+- **Vy vybíráte obě strany obchodu:** kterou úroveň dostanete i kterou automa naučíte.
+- Automa obchoduje jednou za kolo. Chtějí-li a mohou-li oba hráči, dá přednost STO hráči. Jsou-li STO oba, nebo žádný, obchoduje s tím, kdo je dřív v pořadí.
+
+#### Zvláštní případy
+
+- **Star People automatu:** Anchara Coalition = pro porovnání má o 2 DP víc. Caninoids = obor, ve kterém začínají na úrovni 2, určete náhodně. Cosmic Mayans = kdykoli se jeho populace přemisťuje, přesune se celá na jednu náhodně vybranou hvězdu automatu v dosahu (pokud nějaká je). Felines = vynucený ústup útočníka použijí jen na home star, při první příležitosti v každém kole. ICC = v jednom kole mohou obchodovat oba hráči, první ten s předností.
+- **Domination card General Scientific:** při hraní za horní část A smí hráč okamžitým efektem obchodovat s automatem navíc, bez ohledu na alignment a pořadí. Běžné podmínky obchodu platí. Automa tento obchod udělá až po tom běžném.
+- Ostatní Star People se řídí běžnými pravidly.
+
+#### Bodování a konec
+
+- Automa **nedostává žádné DP**, takže vyhrát může jen jeden z vás. Efekty, které by mu body ubraly, použít smí.
+- **Počítá se při porovnání**, takže vám může body sebrat. Příklad z příručky: má-li automa ve svém sectoru nejvíc ships, nedostane za ten sector na konci body nikdo z vás.
+- Hra končí po 8. kole a vyhodnocuje se jako obvykle.
+- Jen s Galactic Goal **Leadership** (porovnávají se DP) se automatu přisuzuje tolik DP:
+
+| Galactic Story | 1. Era | 2. Era | 3. Era |
+| --- | --- | --- | --- |
+| Journeys | 3 | 13 | 28 |
+| Migrations | 5 | 15 | 30 |
+| Wars | 4 | 25 | 40 |
+| Rivalry | 4 | 10 | 32 |
+
+#### Časté chyby ve 2 hráčích
+
+🔴 Neutrální star counters v home sectoru automatu. Patří tam jeho disky a lodě.
+
+🔴 Automa „hraje tah“. Nehraje, v Move/Combat ani v Growth.
+
+🔴 STO hráč chce automa napadnout. Nesmí, musí nejdřív přejít na STS.
+
+🔴 O ústupu automatu rozhodne útočník. Rozhoduje ten druhý, a když automa bitvu vyhraje, vybírá i zničené lodě. Když vyhraje útočník, vybírá je útočník jako obvykle.
+
+🔴 Na automa se při bodování zapomene. Počítá se do většin, i když body nedostává.
 
 ### Rozšíření
 
-Výklad je jen pro základní hru. Oficiální rozšíření je jedno:
+Podle BoardGameGeek vyšla dvě rozšíření: 2-Player Variant with Passive Automa (popsaná výš v oddílu 2 hráči) a Galactic Anomaly.
 
-- **Galactic Anomaly** ❓ **\[ověřit, zda vlastníš\]**: mini-rozšíření zdarma k vytištění (print-and-play) pro 3–5 hráčů. Jeden hráč řídí Prime Anomaly proti ostatním, kteří spolu vyhrávají nebo prohrávají jako tým. Prime Anomaly má zvláštní schopnosti a umí hráče týmu zkazit. **Kdy zapojit:** až po několika partiích základní hry, když chcete místo soupeření hru jeden proti všem.
-- **Další rozšíření:** web hry má jen stránku s náhledem možných rozšíření. ❓ **\[ověřit\]** Jiné vydané rozšíření zdroje neuvádějí.
+- **Galactic Anomaly** (2025, nemáš ji): mini-rozšíření zdarma k vytištění (print-and-play) pro 3–5 hráčů, ve kterém jeden hráč řídí Prime Anomaly proti týmu ostatních.
+- **Další rozšíření:** žádná. Web hry má jen stránku s náhledem možných rozšíření.
 - **Varianty v základní hře:** Galactic Goal (vynech v první hře, pak přidej), Deterministic Setup (příprava bez náhody, ne pro začátečníky) a Handicap (nováček +5 DP, hráč se 4 a více partiemi −5 DP).
+
+## Errata a upřesnění k základní hře
+
+Jsou na konci příručky 2-Player Variant a platí i pro hru ve více lidech. Většinu z nich už PDF pravidel v1.1 obsahuje, tištěná pravidla v krabici je mít nemusí.
+
+- **Research+ u Robotics a turn order change:** ❓ **\[ověřit\]** Příručka uvádí větu „nelze kombinovat s turn order change counterem“ a dodává „tuto část textu v pravidlech škrtněte“ (s. 30). Nejspíš tedy zákaz ruší, jednoznačné to ale není a PDF pravidel v1.1 ho pořád obsahuje. Při hře na tom sotva záleží: efekt přidá úroveň jen v jiném oboru, který v tomtéž tahu zkoumáš, takže oba čtvercové countery stejně potřebuješ na technologie.
+- **Research+ u Robotics z relikvie** „Ancient Technology: Robotics“ se použije jen na obor, který v tomtéž tahu zkoumáš. Jinak propadne.
+- **STS Felines:** v dolním řádku tabulky Gain Star, v pravém sloupci, má být „1 population“, ne „all population“.
+- **Declare war proti additional growth action** smí STS hráč jen během výběru counterů. Po odhalení už ne.
+- **Declare war proti Stargate 2** smí STS hráč jen tehdy, když má na výchozí nebo cílové hvězdě loď. Stejně i jinde, kde má válka smysl jen s blokující lodí (příklad: STS Caninoids se vyhlášením války nedá zabránit ve vynuceném obchodu).
+- **Galactic Wars:** v Era of Darkness se ti počítají jen zničené lodě soupeřovy strany.
+- **Anchara Coalition:** na Spirituality 5–6 smí Switch Alignment pořád vybrat kvůli svému zvláštnímu efektu.
+- **Caninoids:** přepne-li tě na STO obchod (Spirituality 5–6), hned použij efekt STO Caninoids (1 DP tobě i partnerovi).
+- **Cosmic Mayans (STO)** a **Rogue AI (STO):** Cosmic Mayans svůj zvláštní efekt použijí jen tehdy, když jiný hráč dobude jejich vlastní hvězdu. Rogue AI používá svůj efekt jen na vlastní lodě, cizí lodě přeměnit nemůže.
 
 ## Kolo v jednom obrázku
 
