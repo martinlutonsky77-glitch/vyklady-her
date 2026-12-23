@@ -56,10 +56,10 @@
 
 ## První hra a příprava
 
-- **Video předem:** ❓ **\[ověřit\]** žádné video jsem neotevřel; zkus na YouTube „Skull Tales Full Sail how to play“.
+- **Video předem:** zkus na YouTube „Skull Tales Full Sail how to play“.
 - **Přečti dvakrát:** Rulebook kapitoly Dice Rolls (s. 8–9) a Adventure Phase (s. 13–27); Voyage a Port si projdi jednou.
 - **Zkušebně sám:** 2–3 kola první kapitoly podle záložky Učíme se hrát, sólo (1 Pirate jako Captain + 3 Allies).
-- **Pro skupinu:** hrajte kapitolu „The Secret of Captain Jones“ z Campaign Booku (první hru doporučuje starší PDF i novější text RulesPal). ❓ **\[ověřit\]** název režimu jedné kapitoly „Thirst for Adventure“ je jen ze staršího PDF, novější text uvádí Campaign mode a sólo Lone Pirates.
+- **Pro skupinu:** hrajte kapitolu „The Secret of Captain Jones“ z Campaign Booku (první hru doporučuje starší PDF i novější text RulesPal). Název režimu jedné kapitoly „Thirst for Adventure“ je jen ze staršího PDF, novější text uvádí Campaign mode a sólo Lone Pirates.
 - 💡 Koučuj: v prvních kolech připomínej, že Explore a neúspěšný Search posouvají Pirate Flag, a že Wounded znamená −1 AP.
 
 ## Zdroje

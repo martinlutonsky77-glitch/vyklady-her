@@ -269,7 +269,8 @@ Kostky jsou měna. Zlato kupuje kostky a God tokens, Fate a bohové mění výsl
 
 ## Sólo
 
-- Krabice obsahuje samostatná **Solo Mode Rulebook (pravidla pro sólo)**.
+- Sólo má samostatná **Solo Mode Rulebook (pravidla pro sólo)**.
+- BGG vede sólo jako samostatné rozšíření [Legend of Cimmeria](https://boardgamegeek.com/boardgameexpansion/441522) a u základní hry uvádí 2–4 hráče. ❓ Zkontroluj, zda jsou sólo pravidla v krabici.
 - ❓ Jejich znění není veřejně dostupné – přesný postup, roli ovládanou hrou a skóre doplň ze sólo pravidel v krabici **\[ověřit\]**.
 - Do té doby: základní pravidla z taháku platí, sólo mění hlavně to, kdo ovládá Foe.
 

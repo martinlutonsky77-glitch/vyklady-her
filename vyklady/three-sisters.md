@@ -13,7 +13,7 @@
 - Zadání uvádělo autora Ryana Hendricksona, oficiální pravidla ale jako autory hry uvádějí jen Bena Pinchbacka a Matta Riddla.
 - ❓ **\[ověřit podle české krabice\]** České vydání ani česká pravidla se nepodařilo najít. České obchody (HRAS, Tlama Games) prodávají jen anglickou verzi „Three Sisters (EN)“. Všechny české pojmy v tomto výkladu jsou proto pracovní překlad. Máš-li českou krabici, přepiš pojmy podle ní (slovníček níže).
 - **Obsah:** herní deska s rondelem (z druhé strany sólo), 6 kostek, figurka farmářky Edith, ukazatel kola, ukazatel začínajícího hráče, 2 bloky listů (zahrada a kůlna).
-- **Novější vydání:** Three Sisters: Harvest Edition (2025, autory doplněn Adam Hill) je samostatné vydání s kampaní o 12 kapitolách. ❓ **\[ověřit\]**, kterou krabici máš.
+- **Novější vydání:** Three Sisters: Harvest Edition (2025, autory doplněn Adam Hill) je samostatné vydání s kampaní o 12 kapitolách. Tento výklad je pro původní vydání; listy Harvest Edition jsou téměř stejné, liší se sloupec tulipánu (podle hráčů na BGG, [vlákno](https://boardgamegeek.com/thread/3721094/bonus-action)).
 - **NotebookLM:** sešit ke hře není známý. Navrhuji do něj nahrát pravidla z BGG, shrnutí z RulesPal a odkaz na výukové video.
 
 ## Rozbor a styl výkladu
@@ -26,7 +26,11 @@
 
 ## Pozor na
 
-Fórum pravidel na BoardGameGeek se nepodařilo načíst (přístup odepřen). Body jsou z pravidel a recenzí. ❓ **\[ověřit\]** na BGG v sekci Rules.
+Body jsou z pravidel, recenzí a fóra pravidel na BoardGameGeek.
+
+- 🔴 **Ovoce:** škrtá se vždy nejlevější volné políčko v řádku daného ovoce, ne libovolné. Odpověď autora Matta Riddla ([BGG](https://boardgamegeek.com/thread/3721094/bonus-action)).
+- **Trvalky nejsou součást zahrady,** i když jsou na stejném listu. Akce Zasadit nebo zalít je nezaplní, trvalku dostaneš jen jako odměnu (podle hráčů na BGG, [vlákno](https://boardgamegeek.com/thread/3708714)).
+- **Sólo:** když Edith škrtne kukuřici, fazole k ní už nezasadíš (podle hráčů na BGG, [vlákno](https://boardgamegeek.com/thread/3753406)).
 
 - 🔴 **Fazole:** až vedle kukuřice, která má aspoň 2 políčka. První kola jsou proto jen kukuřice a dýně (Opinionated Gamers).
 - 🔴 **Bonusová akce do zahrady nesmí** – pravidla to zdůrazňují vykřičníkem (RulesPal).
@@ -251,7 +255,7 @@ Po 8. kole sečtěte body: sklizená kukuřice a fazole, dokončené trvalky, v�
 
 ### Rozšíření
 
-❓ **\[ověřit, zda vlastníš\]** – výklad výše platí pro základní hru.
+Výklad výše platí pro základní hru. Rozšíření zapojte jen, pokud je v krabici.
 
 | Rozšíření | Co přidá | Kdy zapojit |
 | --- | --- | --- |

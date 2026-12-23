@@ -88,8 +88,8 @@ Ukažte obrázek před prvním tahem. Barvy karet a políček odpovídají rolí
 ## Vydání a zdroje
 
 - **Hra:** Shadowrun: Crossfire, Catalyst Game Labs. Kooperativní budování balíčku, 1–4 hráči (s rozšířením až 6), 45–90 minut.
-- **Máš:** původní vydání (2014) i Prime Runner Edition a rozšíření High Caliber Ops (2 vícebarevné role, hra až pro 6, 5 misí, 50 Obstacles – překážek) a Character Creation Kit (noví Runners – běžci a nálepky Upgrade – vylepšení, nejspíš totožný s Character Expansion Pack 1). Výklad obou je na konci záložky Výklad. ❓ Totožnost druhého rozšíření **\[ověřit\]**.
-- **Která pravidla:** výklad je podle pravidel Prime Runner Edition (novější, opravená). Prime Runner má upravená pravidla, lepší Runner screens (štítky běžců) a některé změněné karty. ❓ Karty z původní krabice upraví sada Refit Kit **\[ověřit, zda ji máš\]**.
+- **Výklad počítá s:** původním vydáním (2014) i Prime Runner Edition, rozšířením High Caliber Ops (2 vícebarevné role, hra až pro 6, 5 misí, 50 Obstacles – překážek) a sadou Character Creation Kit (noví Runners – běžci a nálepky Upgrade – vylepšení). Výklad obou je na konci záložky Výklad. ❓ Produkt s názvem Character Creation Kit BGG ani prodejci nevedou, popisu odpovídá Character Expansion Pack 1 **\[ověřit\]**.
+- **Která pravidla:** výklad je podle pravidel Prime Runner Edition (novější, opravená). Prime Runner má upravená pravidla, lepší Runner screens (štítky běžců) a některé změněné karty. Karty a Runner screens z původního vydání upravuje sada Refit Kit.
 - **Kampaň:** hraješ s karmou a nálepkami Upgrade na Runner screens.
 - **NotebookLM:** sešit nemáš, návrh obsahu je v oddílu První hra a příprava.
 
@@ -312,7 +312,7 @@ Obě rozšíření přidejte až po pár misích základní hry. Tým má nejdř
 
 **Character Creation Kit**
 
-- ❓ Podle popisu jde nejspíš o Character Expansion Pack 1 (2014) **\[ověřit\]**.
+- ❓ Podle popisu jde nejspíš o [Character Expansion Pack 1](https://boardgamegeek.com/boardgameexpansion/161992) (2014): postavy s novými obrázky, startovní balíček pro každou a sadu nálepek Upgrade **\[ověřit\]**.
 - Přidává nové Runner screens s novými obrázky: 20 Runnerů, po čtyřech pro každou metarasu, startovní balíček pro každou postavu, 4 bonusové základní karty a 100 nálepek Upgrade.
 - Nepřidává nové role ani nové metarasy. Zůstává pět metaras: člověk, trpaslík, elf, ork a troll.
 

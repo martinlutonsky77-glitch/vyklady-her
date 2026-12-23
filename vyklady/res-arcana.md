@@ -229,7 +229,7 @@ Kola se opakují, dokud někdo při kontrole nemá 10 bodů.
 
 ## Sólo hra
 
-- Základní pravidla (2–4 hráči) **oficiální sólo neobsahují** a ani Res Arcana Duo podle popisu sólo nemá. ❓ Pokud máš v krabici sólo pravidla (např. z některého rozšíření nebo propagace), nahraj je – sekce se doplní **\[ověřit\]**.
+- Základní pravidla (2–4 hráči) **oficiální sólo neobsahují** a ani Res Arcana Duo podle popisu sólo nemá. Pokud je v některé krabici sólo pravidlo (např. z rozšíření nebo propagace), má přednost před tréninkem níže.
 - Do té doby: **„skóre“ režim** – hraj sám a zkus dosáhnout 10 bodů v co nejméně kolech (např. do 5 kol). Nejde o oficiální pravidlo, jen o trénink.
 - Nebo otevřená hra za 2 mágy – na naučení interakcí (ztráta životů, kdo vynechá tah první).
 - 💡 Napovídej: v tréninku sleduj, kolik esencí ti stroj dává při sběru – to je klíč k rychlé výhře.

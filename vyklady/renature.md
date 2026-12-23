@@ -84,7 +84,7 @@
 
 ## Časté chyby a nejasnosti
 
-❓ Body jsou z pravidel a z recenzí, které popisují časté omyly. Vlákna z fóra pravidel na BGG zatím zapracovaná nejsou **\[ověřit\]**.
+Body jsou z pravidel, z recenzí, které popisují časté omyly, a z fóra pravidel na BGG.
 
 1. **Remízy se škrtají.** Barvy se stejným součtem se nepočítají vůbec, takže Area (oblast) může vyhrát i barva s jedním bodem. Podle pravidel ([PDF](https://cdn.1j1ju.com/medias/45/48/f6-renature-rulebook.pdf)) a [A.V. Club](https://www.avclub.com/renature-board-game-review).
 2. **Všechna dotýkající se zvířata musí sedět.** Nestačí jedna shoda: jedno nesedící sousedství dělá tah neplatným. Sousedí se jen stranou.
@@ -93,6 +93,7 @@
 5. **Plná deska clouds.** Na začátku máš všech 6 políček plných. Cloud z Area, na který nemáš místo, propadne, pokud nejdřív clouds neutratíš. Pravidla a [Yucata](https://www.yucata.de/en/Rules/Renature).
 6. **Neutrální rostliny jsou další hráč.** Body nedostanou, ale při většině obsazují místo a můžou vytvořit remízu. Vrátit smíš jakoukoliv neutrální, i soupeřovu.
 7. **Ve 2 hráčích hraje každý jednou barvou se dvěma deskami.** Jeden bere obě desky s bílým paraglidem, druhý obě s černým a položí je vedle sebe. V Area se tedy sčítá jedna barva na hráče. Podle pravidel ([PDF](https://cdn.1j1ju.com/medias/45/48/f6-renature-rulebook.pdf)).
+8. **Area token políčko neblokuje.** Když chceš sázet tam, kde leží, přesuň ho na jiné volné místo v Area a rostlinu postav. Podle hráčů na BGG ([vlákno](https://boardgamegeek.com/thread/2687852/does-the-area-token-block-the-last-spot-in-an-area)).
 
 ## Jádro hry
 

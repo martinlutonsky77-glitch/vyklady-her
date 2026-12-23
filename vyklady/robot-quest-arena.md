@@ -65,8 +65,8 @@ Tah robota Crate: stejně, jen se mu vyplatí jít blíž ke Striderovi.
 
 - **Hra:** Robot Quest Arena, vydavatel Wise Wizard Games. Anglické vydání, 2–4 hráči, týmová hra 2 na 2.
 - **2 hráči:** každý dostane 2 desky robotů a řídí oba z jednoho balíčku. Energy i Move mají roboti společné. Zahraná karta platí jen pro jednoho z nich (dosah útoku se měří od něj).
-- **Robot packy:** Jaws, Kettle, Dozer. ❓ **\[ověřit\]** které z nich máš v krabici (odpověď „Jaws / Kettle / Dozer“ beru jako všechny tři).
-- ❓ **\[ověřit\]** délku hry na krabici (obchody uvádějí různě, nejčastěji 30–60 minut); délka se ladí počtem modrých kostek v rezervě.
+- **Robot packy:** Jaws, Kettle, Dozer. Výklad popisuje všechny tři, použijte jen ty, které máte v krabici.
+- **Délka a věk:** 30–60 minut, od 12 let ([BGG](https://boardgamegeek.com/boardgame/304668/robot-quest-arena)); délka se ladí počtem modrých kostek v rezervě.
 - Oficiální FAQ a doplňky pravidel jsou na webu Wise Wizard Games (viz Zdroje).
 
 ## Rozbor a styl

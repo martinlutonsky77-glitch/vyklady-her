@@ -61,7 +61,7 @@
 
 - Přečti kapitoly: kolo, tah hrdiny, boj, nepřátelé a Enemy Scrolls (svitky), duše a smrt; pak úvod prvního Questu.
 - Odehraj nanečisto jeden útok a jednu obranu.
-- ❓ Video: „how to play“ Sword & Sorcery od Ares Games **\[ověřit\]**.
+- Video: na YouTube hledej „Sword & Sorcery how to play“.
 - Návrh sešitu NotebookLM: pravidla Immortal Souls a Ancient Chronicles, listy pravidel rozšíření, FAQ z webu Sword & Sorcery.
 
 ## Zdroje
@@ -332,7 +332,7 @@ Teburu Dungeon: Sword & Sorcery je samostatná hra od Xplored (značka Teburu), 
 
 ## Rozšíření a další krabice
 
-🔧 Vydané akty a pořadí. Immortal Souls: AKT I je základní krabice (k ní Arcane Portal, další Quests AKT I), AKT II je Darkness Falls (k němu Vastaryous' Lair). Ancient Chronicles: AKT I je základní krabice, AKT II je Northwind Tales. Abyssal Legends uzavírá obě kampaně a vyžaduje jeden Core Set a jednu krabici AKT II. Pořadí, máš-li všechno: Immortal Souls → Arcane Portal → Darkness Falls → Vastaryous' Lair → Abyssal Legends; nebo Ancient Chronicles → Northwind Tales → Abyssal Legends. Abyssal Legends stačí dohrát jednou, po kampani, kterou hraješ. ❓ Zda hrát Vastaryous' Lair před Abyssal Legends, pravidla výslovně neříkají; plyne to z minimálního Soulrank (V u obou) a z toho, že Abyssal Legends kampaň uzavírá \[ověřit\]. Hrdinové a nepřátelé z obou kampaní jsou kompatibilní, balíčky hrdinů přidávej podle chuti.
+🔧 Vydané akty a pořadí. Immortal Souls: AKT I je základní krabice (k ní Arcane Portal, další Quests AKT I), AKT II je Darkness Falls (k němu Vastaryous' Lair). Ancient Chronicles: AKT I je základní krabice, AKT II je Northwind Tales. Abyssal Legends uzavírá obě kampaně a vyžaduje jeden Core Set a jednu krabici AKT II. Pořadí, máš-li všechno: Immortal Souls → Arcane Portal → Darkness Falls → Vastaryous' Lair → Abyssal Legends; nebo Ancient Chronicles → Northwind Tales → Abyssal Legends. Abyssal Legends stačí dohrát jednou, po kampani, kterou hraješ. Pořadí Vastaryous' Lair před Abyssal Legends pravidla výslovně neurčují; je to doporučení podle minimálního Soulrank (V u obou) a toho, že Abyssal Legends kampaň uzavírá. Hrdinové a nepřátelé z obou kampaní jsou kompatibilní, balíčky hrdinů přidávej podle chuti.
 
 **Ancient Chronicles (samostatná kampaň, AKT I)**
 
@@ -353,7 +353,7 @@ Teburu Dungeon: Sword & Sorcery je samostatná hra od Xplored (značka Teburu), 
 - **Darkness Falls – Soulrank:** minimum je III, žádný hrdina pod něj nespadne ani po smrti. Doporučený strop pro tuto krabici je Soulrank VI; VII se dá dosáhnout jen s Vastaryous' Lair.
 - **Darkness Falls – co přidává:** sedm vysokoúrovňových Quests, 20 figurek nepřátel (mj. Succubi, Skeletons, Death Knights, Werewolves), 2 master enemies, 14 dlaždic a karty AKT II (předměty, pasti, poklady, události, nepřátelé). Každá Quest AKT II určí, kolik karet se táhne z pokladů AKT I a kolik z pokladů AKT II.
 - ❓ Zda hrdinové z AKT I nesou dál i vybavení a koruny, jsem ve veřejně dostupných pravidlech nenašel; ověř v úvodu Storybooku AKT II **\[ověřit\]**.
-- **Vastaryous' Lair:** dodatek k AKT II pro hrdiny s vysokým Soulrank. Minimum je V, maximum VII, přidává Legendary Powers a Talents pro Soulrank VII, nepřátele z Talon Coast (Drakonians a Vastaryous) a nové mechaniky (Bleeding, Break, Airborne, Lava). Hraj ho po Darkness Falls, až je družina silná; pro slabší družinu lze v Quest XI vyměnit purpurovou kartu Vastaryous za verzi Whelp. Jeho Quests mají čísla VIII–XI, takže v AKT II navazují na Quests I–VII z Darkness Falls. Hrají se i samostatně s hodnotami ze Storybooku. ❓ Zda kromě Immortal Souls potřebuješ i Darkness Falls, jsem jednoznačně neověřil \[ověřit\].
+- **Vastaryous' Lair:** dodatek k AKT II pro hrdiny s vysokým Soulrank. Minimum je V, maximum VII, přidává Legendary Powers a Talents pro Soulrank VII, nepřátele z Talon Coast (Drakonians a Vastaryous) a nové mechaniky (Bleeding, Break, Airborne, Lava). Hraj ho po Darkness Falls, až je družina silná; pro slabší družinu lze v Quest XI vyměnit purpurovou kartu Vastaryous za verzi Whelp. Jeho Quests mají čísla VIII–XI, takže v AKT II navazují na Quests I–VII z Darkness Falls. Hrají se i samostatně s hodnotami ze Storybooku. Povinné je jen Immortal Souls: [přepis pravidel rozšíření](https://rulespal.com/sword-and-sorcery-vastaryous-lair/rulebook) zmiňuje Darkness Falls pouze u volitelných budov.
 
 **Ancient Chronicles: AKT II a finále obou kampaní**
 

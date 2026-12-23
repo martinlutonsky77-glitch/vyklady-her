@@ -80,7 +80,7 @@ Komiks ukazuje jedno kolo boje z pohledu jednoho pilota. Jeho poznámky odpovíd
 
 ## Pozor na
 
-BGG ani oficiální FAQ jsem neotevřel (BGG vrátil 403, FAQ 404), takže každý bod níže vychází z příručky. ❓ **\[ověřit\]** Zda je něco z toho v FAQ upraveno nebo hráno jinak.
+Body 1–7 vycházejí z příručky, bod 8 z fóra pravidel na BGG. Oficiální FAQ se nepodařilo otevřít.
 
 1. **Nepřítel určuje cíl před každou akcí** na command line a drží se ho (rámeček Important v příručce, str. 20).
 2. **Akce bez supply nejde provést**, ale akce bez uvedené supply je neomezená (str. 11).
@@ -89,6 +89,7 @@ BGG ani oficiální FAQ jsem neotevřel (BGG vrátil 403, FAQ 404), takže každ
 5. **Combat effect na jiné akci** platí jen na první cíl té akce (str. 23).
 6. **Space event** se spouští jen po Explore & Move (str. 27).
 7. **Bolster boost:** každý hráč přidá jednu kartu bolster ×2 za každý označený bolster boost. Příprava (str. 8) to říká souhrnně pro všechny, odstavec na str. 26 upřesňuje jednu kartu do decku každého hráče; stejně i pravidla 1.5.
+8. **Stress se nuluje i po World exploration,** nejen po scénáři. Odpověď autora Brendana McCaskella ([BGG](https://boardgamegeek.com/thread/3640765)).
 
 ## Jádro hry
 
@@ -105,13 +106,13 @@ BGG ani oficiální FAQ jsem neotevřel (BGG vrátil 403, FAQ 404), takže každ
 - Hraj první partii sólo s jedním pilotem a 5 kostkami nebo spolu s jedním zkušeným hráčem.
 - Ve hře coachuj: „Kostku položíš a akci hned provedeš.“ A: „Drž stress pod 3, pokud to jde.“
 - Zkušební kolo: první boj hraj s otevřeně odloženými kartami a pravidla doplňuj při každém „Learn to Play“.
-- Příprava: přečti dvakrát str. 8–26 příručky, podívej se na videa na StarsOfAkarios.com/HowTo ❓ (neotevíral jsem). Vyzkoušej jedno kolo sólo.
+- Příprava: přečti dvakrát str. 8–26 příručky, podívej se na videa na StarsOfAkarios.com/HowTo. Vyzkoušej jedno kolo sólo.
 
 ## Co zbývá ověřit ❓
 
 - Který tisk (1.0 nebo 1.5) má tvoje krabice a jak se liší pravidla.
 - Obsah Kickstarteru, Legendary Upgrade Pack, Starlight Academy a doplňků (Terrain).
-- FAQ a errata vydavatele; vlákna na BGG.
+- Oficiální FAQ a errata vydavatele.
 
 ## Zdroje
 
@@ -125,7 +126,7 @@ BGG ani oficiální FAQ jsem neotevřel (BGG vrátil 403, FAQ 404), takže každ
 - [RulesPal: Battles of Akarios](https://rulespal.com/stars-of-akarios-battles-of-akarios/rulebook)
 - [RulesPal: Legendary Weapon Upgrade Pack](https://rulespal.com/stars-of-akarios-legendary-weapon-upgrade-pack/rulebook)
 - [Open Owl Studios: 1.5 Update Pack](https://openowlstudios.com/products/stars-of-akarios-1-5-update-pack)
-- [BGG: Stars of Akarios 1.5 update](https://boardgamegeek.com/thread/3117689/stars-of-akarios-15-update-with-upgrade-pack-info) (neotevřeno, 403)
+- [BGG: Stars of Akarios 1.5 update](https://boardgamegeek.com/thread/3117689/stars-of-akarios-15-update-with-upgrade-pack-info)
 - [Kickstarter: oznámení 1.5](https://www.kickstarter.com/projects/mccaskellgames/starlight-2/posts/3840896) (neotevřeno, 403)
 - [ISS Vanguard u prodejce Wayland Games](https://www.waylandgames.co.uk/iss-vanguard-awaisscore)
 
@@ -353,7 +354,7 @@ Příručka zná jednu kampaň. Režimy se liší počtem hráčů, obtížnost�
 | Obtížnost | Před každým Space combat scénářem si zvolíte úroveň (tabulka níže). Lze měnit kdykoli. |
 | Ironman | Zvolíte na začátku Act 1 (viz níže). |
 | Prolog | Scenario book se zeptá na každou herní část a odkáže na „Learn to Play“; k tomu je i QR kód na videa. |
-| Aplikace | Ke hře existuje aplikace s digitální Scenario book, Creation Kit (vlastní scénáře) a sdílenými příběhy komunity. ❓ **\[ověřit\]** Aplikaci jsem nezkoušel. |
+| Aplikace | Ke hře existuje aplikace s digitální Scenario book, Creation Kit (vlastní scénáře) a sdílenými příběhy komunity. |
 
 **Obtížnost (Adjusting the difficulty).** Změny platí na hull, shield a damage každého nepřítele a na cíl scénáře. Za úspěch dostane každý pilot bonus credits. Tabulka odpovídá příručce 1.0, pořadí sloupců potvrzuje přepis pravidel 1.5 (Enemy Hull, Enemy Shield, Enemy Damage, Credit Bonus). Ve vydání 1.5 má Easy i damage −1, ostatní úrovně jsou stejné.
 
@@ -390,7 +391,7 @@ Příručka zná jednu kampaň. Režimy se liší počtem hráčů, obtížnost�
 
 | Název | Co přidává | Kdy zapojit |
 | --- | --- | --- |
-| 1.5 Upgrade Pack | Opravené a nové karty, nová příručka a kniha scénářů, Galaxy Atlas a nálepky. Převádí vydání 1.0 na 1.5. | Před začátkem kampaně, pokud máš 1.0. ❓ |
+| 1.5 Upgrade Pack | Opravené a nové karty (kolem 340 změn), nová příručka a kniha scénářů, Galaxy Atlas a nálepky, i opravná na playerboard. Převádí vydání 1.0 na 1.5. | Před začátkem kampaně, pokud máš 1.0. |
 | Ships of Akarios | Miniatury všech nepřátel ze základní krabice (podle prodejců 42). Nemění pravidla. | Kdykoli; jen vzhled. |
 | Drones of Akarios | Šest dronů jako upgrade lodi (hráč smí mít 1), pilot Chull Ray a Johtee, nové karty a minikampaň The Automated Asteroid. | Minikampaň pravidla doporučují mezi Prologem a Act 1 (mezi scénáři 11 a 12); kdo je dál, hraje ji kdykoli jako vzpomínku. Jde hrát i samostatně. |
 | Battles of Akarios | Bitvy z velké „Battle Book“ na jedno sezení: lodě se vylepšují během bitvy na trhu a místo modifier decku se hází kostkou (modifier die). Vyžaduje základ. | Když chceš rychlou bitvu mimo kampaň. |
@@ -398,7 +399,7 @@ Příručka zná jednu kampaň. Režimy se liší počtem hráčů, obtížnost�
 | Starlight Academy pledge | Název pledge z crowdfundingu. Obsah neověřen. | ❓ |
 | Doplňky | Prodejci uvádějí deníky, herní podložky, artbook a rozšíření Terrain. | ❓ |
 
-❓ **\[ověřit\]** Stránky Kickstarteru a BGG vracely 403, takže přesný obsah pledge úrovní jsem nenašel. Podle oznámení kampaně 1.5 nabízí aktualizovanou krabici, nové herní rozšíření, upgrade pack pro stávající majitele a bezplatnou digitální verzi.
+❓ **\[ověřit\]** Přesný obsah pledge úrovní jsem nenašel. Podle oznámení kampaně 1.5 nabízí aktualizovanou krabici, nové herní rozšíření, upgrade pack pro stávající majitele a bezplatnou digitální verzi.
 
 ## Kolo v jednom obrázku
 

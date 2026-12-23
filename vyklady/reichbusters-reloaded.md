@@ -196,7 +196,7 @@ Obrázek ukazuje tři kroky kola za sebou a u každého, co se v něm děje.
 ## Sólo, ve více hráčích a rozšíření
 
 - **Sólo a víc hráčů:** pravidla jsou stejná. Vždy hrají čtyři Heroes, jeden hráč jich ovládá víc, nebo se o ně dělí. Samostatné sólo pravidlo jsem v přepisu pravidel ani v souhrnu Order of Gamers nenašel. ❓ [ověřit v krabici]
-- **Rozšíření:** pro Reloaded jsem žádné neověřil. Vydavatel oznámil upgrade kit pro majitele původní hry. Kampaně (3 kampaně, 20 misí) jsou v krabici ve složkách. ❓ [ověřit] jestli existuje ➕ rozšíření měnící počet hráčů.
+- **Rozšíření:** BGG pro Reloaded neuvádí žádné nové rozšíření, které by měnilo počet hráčů (stav 23. 12. 2026). [Green Box](https://boardgamegeek.com/boardgameexpansion/473440/reichbusters-green-box) je upgrade a rozšíření pro majitele původní hry Projekt Vril. Kampaně (3 kampaně, 20 misí) jsou v krabici ve složkách.
 
 ---
 
@@ -272,8 +272,8 @@ Komiks ukazuje první tah jednoho Hero a odpověď Enemies.
 - **Hra:** Reichbusters: Reloaded, Monolith (2026), anglické vydání. Hra vznikla z Reichbusters: Projekt Vril (Mythic Games, 2018). Monolith vlastnictví koupil od Mythic.
 - **Obsah:** 3 kampaně s 20 misemi ve složkách, pravidla, 4 týmy Heroes. Balení Reloaded Pledge má podle [stránky Monolith](https://monolithedition.com/en/product/rbr-reloaded-pledge-eng/) 2 úložné krabice, 20 misí, 198 miniatur, 68 dílků, 439 karet, 154 žetonů, 20 kostek, 18 Hero Dashboards, 1 pravidla a 4 přehledové karty. Podrobnosti ke kampaním jsou ve složkách, aby se nespoilerovaly.
 - **Oficiální PDF pravidel:** nenašlo se ani při kontrole 22. 12. 2026 (vyhledávač vrací jen RulesPal, Tabletopia s pravidly původního Projekt Vril a Order of Gamers). Hledal jsem na webu Monolith (stránka hry, stránka s QR kódy, ta vrátila jen odkazy na videa ukázek a FAQ označené „Work in progress“), v prohlížeči a ve vyhledávači (rulebook pdf, FAQ, errata). Výklad je psaný z RulesPal, což je webový přepis pravidel. Pokud se podaří získat PDF z krabice, ověř podle něj zejména Upkeep a Alarm.
-- **FAQ a errata:** oficiální [errata v1.0](https://monolithedition.com/download/rbr_errata-en-v1-0/) (29. 6. 2026) opravují: Björnova pistole Colt má „Double Impact“ místo „Precise“; helmy (Loot cards) přidávají k Defense Test 1 Defense die (ne 3 Successes); Mission card č. 2 dovoluje vybrat Hanse a Taneho, i když jsou jejich jména šedá; karta „Experiment XX“ se jmenuje „Experiment 6XX“; v pravidlech jsou opravené obrázek Reinforcements (s. 43) a příklad Burst (s. 54). Oficiální FAQ Monolith je na QR stránce pořád označené jako rozpracované. ❓ [ověřit] až bude FAQ hotové.
-- **Rozšíření:** žádné pro Reloaded jsem neověřil. Upgrade kit pro majitele původní hry byl oznámen.
+- **FAQ a errata:** oficiální [errata v1.0](https://monolithedition.com/download/rbr_errata-en-v1-0/) (29. 6. 2026) opravují: Björnova pistole Colt má „Double Impact“ místo „Precise“; helmy (Loot cards) přidávají k Defense Test 1 Defense die (ne 3 Successes); Mission card č. 2 dovoluje vybrat Hanse a Taneho, i když jsou jejich jména šedá; karta „Experiment XX“ se jmenuje „Experiment 6XX“; v pravidlech jsou opravené obrázek Reinforcements (s. 43) a příklad Burst (s. 54). Oficiální FAQ Monolith je na QR stránce pořád označené jako rozpracované (stav 23. 12. 2026). ❓ [ověřit] až bude FAQ hotové.
+- **Rozšíření:** nové rozšíření pro Reloaded BGG neuvádí. Green Box je upgrade pro majitele původní hry Projekt Vril.
 - **BGG:** [Reichbusters Reloaded](https://boardgamegeek.com/boardgame/440395/reichbusters-reloaded).
 - **NotebookLM:** sešit není ověřený. Návrh, co nahrát: PDF pravidel z krabice, FAQ z webu Monolith, RulesPal rulebook, odkazy na videa z QR stránky.
 
@@ -294,7 +294,7 @@ Komiks ukazuje první tah jednoho Hero a odpověď Enemies.
 6. **Cíle Enemies:** nejbližší Hero, při shodě nejvíc Wound cards pod Dashboard, potom nejméně karet v ruce, potom rozhodnou hráči.
 7. **Line of Sight** vede jen rovně vodorovně nebo svisle (sousední Areas ho mají vždy), nikdy úhlopříčně. Blokují ho černé zdi, Closed Doors, miniatury protistrany a Smoke tokeny.
 
-❓ **[ověřit]** Fórum BGG jsem neotevřel a oficiální FAQ ještě není hotové. Body 1–6 jsem porovnal s přepisem pravidel na RulesPal, body 1–7 se souhrnem [Order of Gamers](https://www.orderofgamers.com/games/reichbusters-reloaded/); s oficiálním PDF ne.
+Oficiální FAQ ještě není hotové. Body 1–6 jsem porovnal s přepisem pravidel na RulesPal, body 1–7 se souhrnem [Order of Gamers](https://www.orderofgamers.com/games/reichbusters-reloaded/); s oficiálním PDF ne.
 
 ## Jádro hry
 
@@ -308,7 +308,7 @@ Komiks ukazuje první tah jednoho Hero a odpověď Enemies.
 
 ## První hra a příprava
 
-- **Video předem:** videa ukázek na QR stránce Monolith (Tests, Special Results, Attack). ❓ [ověřit] nepřehrál jsem.
+- **Video předem:** videa ukázek na QR stránce Monolith (Tests, Special Results, Attack).
 - **Přečti dvakrát:** kapitoly o kole, Testech, Noise a Alarm, chování Enemies.
 - **Zkušebně sám:** 2–3 kola první mise.
 - **Pro skupinu:** první hra jen Objective Cadet.
