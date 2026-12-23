@@ -13,7 +13,7 @@
 - **Hra:** Skull Tales: Full Sail! (Draco Ideas / Eclipse Editorial), anglické vydání. Polokooperativní pirátské dobrodružství pro 1–5 hráčů, 90–120 minut na kapitolu. Základní hra obsahuje Rulebook, Campaign Book „Shadows of the Caribbean“, Record Sheet, kostky, mince, desky, dlaždice, karty Aid, Search, Gear, Event a další.
 - **Rozšíření ve sbírce:** Mega-Expansion (Legends of the Caribbean), Tortuga, Pirates!, O Captain! My Captain!, The Dynamic Duo. Všechna vyžadují základní hru.
 - **Vydání pravidel:** existují dva texty. Starší tištěné pravidlo (PDF z archivu Waterloo) začíná kolo Incident Round a používá pojmy Knocked Out, Break Away, Prestige. Novější text (RulesPal) používá Adventure Event Round, Unconscious, Disengage, Fame. Výklad je psaný podle novějšího textu, který odpovídá staré pomocné kartě. ❓ **\[ověřit\]** Které pojmy jsou na tvých kartách a v tvém Rulebooku (v krabici může být třetí vydání z roku 2025).
-- **BGG:** [Skull Tales: Full Sail!](https://boardgamegeek.com/boardgame/271069/skull-tales-full-sail) ❓ **\[ověřit\]** adresu jsem nemohl otevřít.
+- **BGG:** [Skull Tales: Full Sail!](https://boardgamegeek.com/boardgame/248949/skull-tales-full-sail)
 - **NotebookLM:** sešit k této hře není ověřený. Návrh, co do něj nahrát:
   - PDF Rulebooku (archiv Waterloo) a text z RulesPal (Rulebook i FAQ);
   - Campaign Book z krabice (přepsat nebo vyfotit), pravidla rozšíření z RulesPal;
@@ -35,7 +35,7 @@
 3. 🔴 **Druhý útok stejnou rukou za sebou:** další AP a −1 ke všem kostkám. Střídání rukou penalizaci ruší, ale slabá ruka má vždy −1.
 4. 🔴 **Search jen na dlaždici bez nepřátel**, jen 1× za tah. Neúspěch posouvá Pirate Flag.
 5. **Take a Breath, Reload Firearm a Revive nejdou vedle aktivního nepřítele.**
-6. **Destiny Point:** 1× za tah. První možnost je podle RulesPal „Discard one die during your turn“, tedy zahodíš jednu kostku z hodu během svého tahu (starší PDF má místo slova jen ikonu). Wound token se tímto nezahazuje. ❓ **\[ověřit\]** v Rulebooku z krabice.
+6. **Destiny Point:** 1× za tah. První možnost je zahodit 1 Wound, tedy trochu se vyléčit. Přepis na RulesPal má na jednom místě „Discard one die“, ale jinde v témže textu stojí, že za Destiny Point zahodíš 1 Wound, a starší PDF tam má ikonu Wound.
 7. **Ally nejsou Pirates:** při 5 postavách (Pirates + Allies) nejde další Ally najmout; Ally nemůže Run ani Take a Breath.
 8. **Oficiální FAQ ani errata jsem nenašel.** RulesPal má komunitní FAQ (261 otázek), BGG se mi nepodařilo otevřít.
 
@@ -75,7 +75,7 @@
 
 # Pro hráče
 
-**Hráči:** 1–5 (Pirates + Allies nejvýš 5; sólo = 1 Pirate jako Captain + 3 Allies) · ➕ Pillage and Plunder (PvP) z Mega-Expansion a Pirates! 2–4 ❓ **\[ověřit\]** počet hráčů PvP v pravidlech rozšíření
+**Hráči:** 1–5 (Pirates + Allies nejvýš 5; sólo = 1 Pirate jako Captain + 3 Allies) · ➕ Pillage and Plunder (PvP) z Mega-Expansion a Pirates! 2–4
 
 ## Pomocná karta
 
@@ -94,7 +94,7 @@
 | Run (první akce tahu) | AP dvojnásobně, jen na Move, Open Door, Explore, Push, Jump / Climb |
 | Take a Breath | žádná jiná akce; obnoví všechna AP; Pirate Flag +1 |
 
-**Destiny Point (1× za tah):** zahoď 1 kostku z hodu · akce do 3 AP navíc · +1 ke každé kostce jednoho hodu · aktivace schopnosti.
+**Destiny Point (1× za tah):** zahoď 1 Wound · akce do 3 AP navíc · +1 ke každé kostce jednoho hodu · aktivace schopnosti.
 
 **Pirate Flag +1:** Explore · neúspěšný Search · Pirate se stane Unconscious (a pak za každého Unconscious na začátku Adventure Event Round při 1–2 na kostce) · Take a Breath · nelze postavit figurku nepřítele · první otevření budovy ve městě.
 
@@ -171,7 +171,7 @@ Nauč se hru **sólo** (Pirate jako Captain + 3 Allies, jen fáze Adventure). P�
 3. **Move** na východ dlaždice (1 AP za pole, 2 při odchodu z vody).
 4. **Explore (1 AP):** Pirate Flag +1, otoč Tile token, polož odpovídající dlaždici tak, aby se spojily východy. Nejde-li položit, polož Dead End token (vlajka +1).
 5. **Nepřátelé:** vždy podle Enemy Chart kapitoly (hod 1d6) nebo podle Campaign Booku. První nepřítel jde na nejvzdálenější východ od postav.
-6. **Attack (2 AP):** melee = confronted roll Melee proti Melee: útočník hází Melee a chce přehodit Melee obránce, obránce hází Melee a chce přehodit Melee útočníka (bez zbraně hází jen 1 kostku ❓ **\[ověřit\]**). Každý úspěch obránce zablokuje jeden úspěch útočníka; nevyblokovaný úspěch dá Wounds podle zbraně, každý nevyblokovaný critical +1 Wound. Střelba potřebuje Line of Sight a dosah.
+6. **Attack (2 AP):** melee = confronted roll Melee proti Melee: útočník hází Melee a chce přehodit Melee obránce, obránce hází Melee a chce přehodit Melee útočníka (obránce Pirate hází Melee jen se zbraní na blízko nebo s obouruční zbraní; beze zbraně nebo jen s jednoruční střelnou zbraní hází 1 kostku. Enemies a Allies se brání vždy Melee). Každý úspěch obránce zablokuje jeden úspěch útočníka; nevyblokovaný úspěch dá Wounds podle zbraně, každý nevyblokovaný critical +1 Wound. Střelba potřebuje Line of Sight a dosah.
 7. **Search (2 AP, jen když na dlaždici nikdo nestojí):** hod Perception, cíl 4; úspěch = karta Search, neúspěch = Pirate Flag +1.
 8. **Konec tahu** (zbylé AP propadnou). Po všech Pirates následuje **Enemy Round**: nepřátelé v pořadí z Campaign Booku zaútočí na sousedního hrdinu, jinak hodí Behavior Roll.
 9. **Adventure Event Round:** žetony Fallen Enemy a Throwing Weapon se odstraní z dlaždic bez postav, vyléčí se Stunned, proběhne hod na Poisoned, dobijí se Magic karty. Jsou-li všichni v klidu, vylosuj Event kartu.
@@ -205,7 +205,7 @@ Nauč se hru **sólo** (Pirate jako Captain + 3 Allies, jen fáze Adventure). P�
 
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
-**Hráči:** 1–5 · ➕ Pillage and Plunder (PvP, Mega-Expansion a Pirates!) 2–4 ❓ **\[ověřit\]**
+**Hráči:** 1–5 · ➕ Pillage and Plunder (PvP, Mega-Expansion a Pirates!) 2–4
 
 ## Tahák na stůl
 
@@ -233,7 +233,7 @@ Nauč se hru **sólo** (Pirate jako Captain + 3 Allies, jen fáze Adventure). P�
 - **Charisma roll:** 1 kostka + hodnota Charisma; vyhrává vyšší.
 - **Critical hit:** natural 6 při útoku. Vyblokuje ho jen critical obránce; každý nevyblokovaný critical dá +1 Wound.
 - Bonusy se nesčítají, platí nejvyšší; penalizace se sčítají. Vždy zaokrouhluj nahoru.
-- **Destiny Point** (1× za tah): zahoď 1 kostku z hodu, udělej akci do 3 AP navíc, přidej +1 ke každé kostce jednoho hodu, nebo aktivuj schopnost.
+- **Destiny Point** (1× za tah): zahoď 1 Wound, udělej akci do 3 AP navíc, přidej +1 ke každé kostce jednoho hodu, nebo aktivuj schopnost.
 
 ⏸️ Pauza na otázky.
 
@@ -257,7 +257,7 @@ Seznam akcí (AP): viz Pomocná karta. Důležité detaily:
 - **Explore (1 AP):** jen z východu dlaždice. Pirate Flag +1, nová dlaždice, hod na Enemy Chart.
 - **Search (2 AP, 1× za tah):** jen na dlaždici bez nepřátel. Perception, cíl 4; úspěch = karta Search, neúspěch = vlajka +1.
 - **Loot (1 AP):** otočí sousední Fallen Enemy token (0–3 Coins nebo Search karta), nebo vezme věc Unconscious postavě.
-- **Revive (2 AP):** Intelligence, cíl 3; při úspěchu postava zahodí všechna Wounds a vstane, ale přijde o tah (při critical smí hrát hned, pokud ještě nehrála). Pak může znovu používat Destiny Points. ❓ **\[ověřit\]** zda Revive dává i Destiny Point.
+- **Revive (2 AP):** Intelligence, cíl 3; při úspěchu postava zahodí všechna Wounds a vstane, ale přijde o tah (při critical smí hrát hned, pokud ještě nehrála). Pak může znovu používat Destiny Points. Kdo oživuje, získá při úspěchu 1 Destiny Point.
 - **Run:** první akce tahu, AP dvojnásobně na Move, Open Door, Explore, Push, Jump / Climb.
 - **Take a Breath:** nic jiného neděláš, obnoví se AP, vlajka +1; nesmí být vedle aktivního nepřítele.
 
@@ -307,4 +307,4 @@ Obrázek ukazuje tři části kola za sebou jako smyčku:
 - **Pirates!:** 6 nových postav a PvP gangy (3 Pirates, 2 akce na tah) ➕ 2–4 hráči. Zapoj, když chcete soutěžit.
 - **Tortuga:** přidá Voyage Event karty, Rumor, Assignment a karty míst Port Phase (110 karet). Pro 1–5 hráčů. Zapoj ji, když chcete pestřejší Voyage a Port. ❓ **\[ověřit\]** přesná pravidla jsem nečetl.
 - **O Captain! My Captain!:** 45 karet, 14 žetonů, karty Jobs a Strategy, Trade Ports; podle obchodů vylepšuje sólo a Allies. ❓ **\[ověřit\]** pravidla jsem nečetl.
-- **The Dynamic Duo:** karty postav a výbavy (Musician, Bodyguard). ❓ **\[ověřit\]** obsah a pravidla nejsou ověřeny.
+- **The Dynamic Duo:** postavy Musician a Bodyguard s výbavou (Bladed Pistols, Lute, Glaive). ❓ **\[ověřit\]** kartu Bodyguarda a týmové karty přepis pravidel neobsahuje.

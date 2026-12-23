@@ -28,7 +28,7 @@ Ukažte obrázek před prvním tahem. Barvy karet a políček odpovídají rolí
 
 - **Mise:** Crossfire, normální obtížnost, žádné Upgrades – vylepšení (nový Runner, karma 0).
 - **Role:** ve 4 každý jednu. Ve 3 si vysvětlovač vezme dvě, ve 2 mají oba po dvou (podle taháku: Icon Grab, +1 nuyen, Crossfire (Křížová palba) −1 / −2).
-- ❓ **Rasy:** nováčkům doporuč člověka nebo orka (vyvážené zdraví a ruka) **\[ověřit na štítcích\]**.
+- **Rasy:** nováčkům doporuč člověka. Pravidla Prime Runner říkají: kdo si není jistý, vezme si člověka.
 - Startovní balíčky zamíchat, do ruky podle Runner screen (štítku), nuyeny podle Runner screen.
 - Black Market (Černý trh): 6 karet. Scene 1: tolik normálních Obstacles, kolik je Runnerů, každá k Runnerovi své barvy.
 - Mission leader (vedoucí mise): vysvětlovač.
@@ -149,6 +149,7 @@ Body jsou z pravidel Prime Runner Edition ([RulesPal](https://www.rulespal.com/s
 - [Character Expansion Pack, počty karet (GeekDad)](https://geekdad.com/2014/12/shadowrun-crossfire/)
 - [Refit Kit pro původní vydání (Noble Knight)](https://www.nobleknight.com/P/2147736370/Shadowrun-Crossfire---Refit-Kit)
 - [Recenze Prime Runner Edition, zmínka o High Caliber Ops (TechRaptor)](https://techraptor.net/tabletop/reviews/shadowrun-crossfire-prime-runner-edition-review-deck-building-in-sixth-world)
+- [Oficiální pravidla High Caliber Ops (PDF, RulesPal)](https://www.rulespal.com/rulebooks/shadowrun-crossfire-high-caliber-ops.pdf)
 
 
 ---
@@ -157,7 +158,7 @@ Body jsou z pravidel Prime Runner Edition ([RulesPal](https://www.rulespal.com/s
 
 # Pro hráče
 
-**Hráči:** 1–4 · ➕ s rozšířením High Caliber Ops 1–6 ❓
+**Hráči:** 1–4 · ➕ s rozšířením High Caliber Ops 1–6
 
 ## Česká pomocná karta
 
@@ -215,7 +216,7 @@ Výklad trvá asi 15 minut ve 4 blocích. Kooperativní budování balíčku: ne
 🔧 **0. Příprava stolu**
 
 - Každý Runner (běžec): Runner screen (štítek běžce) s rasou (člověk, trpaslík, elf, ork, troll), ten určí zdraví, počet karet do ruky a startovní nuyeny.
-- Role a barvy: Face (tvář, červená), Decker (zelená), Mage (mág, modrá), Street Samurai (pouliční samuraj, černá). ❓ Startovní balíček: 7 základních karet, 4 tvé barvy a po 1 od každé další **\[ověřit u Tváře a Deckera\]**.
+- Role a barvy: Face (tvář, červená), Decker (zelená), Mage (mág, modrá), Street Samurai (pouliční samuraj, černá). Startovní balíček: 7 základních karet, 4 tvé barvy a po 1 od každé další.
 - Ve 3 hráčích má jeden dvě role, ve 2 mají obě dvě. Kdo má dvě role, vymění 1 kartu za Icon Grab a má +1 nuyen. Úroveň Crossfire (Křížové palby) začíná na −1 (3 hráči) nebo −2 (2 hráči).
 - Black Market (Černý trh): 6 karet lícem nahoru. Balíčky Obstacles (překážek) normální a těžký, balíček Crossfire.
 - Karta mise Crossfire: Scene 1 = tolik Obstacles, kolik je Runnerů. Každá jde k Runnerovi její barvy.
@@ -296,7 +297,9 @@ Obě rozšíření přidejte až po pár misích základní hry. Tým má nejdř
 
 - Přidává 2 nové role, přes tucet karet Black Market, 50 nových Obstacles, 5 nových misí, nové Upgrades za karmu a základní karty s novými obrázky.
 - Nové role jsou vícebarevné: Drone Rigger (dronový rigger) a Social Adept (sociální adept). Vícebarevná role si na začátku hry zvolí jednu ze svých dvou barev.
-- Social Adept je modro-červený (Mage a Face). ❓ Barvy riggera **\[ověřit\]**.
+- Drone Rigger je černo-zelený: nahrazuje buď Street Samuraie (černá strana karty), nebo Deckera (zelená strana). Startovní balíček má 3× Mark, 3× Quick Shot a 1× Street Smarts.
+- Social Adept je modro-červený: nahrazuje buď Mage (modrá), nebo Face (červená). Startovní balíček má 3× Mana, 1× Quick Shot a 3× Street Smarts.
+- V jedné misi může být nejvýš jeden rigger a nejvýš jeden adept.
 - Díky nim hraje až 6 hráčů. Pátý a šestý hráč musí mít vícebarevnou roli.
 
 **Změny v přípravě**
@@ -318,11 +321,11 @@ Obě rozšíření přidejte až po pár misích základní hry. Tým má nejdř
 - Mise z High Caliber Ops dávají karmu podle své karty mise, stejně jako mise základu.
 - Nové nálepky Upgrade z High Caliber Ops se kupují stejně jako ostatní: jen mezi misemi a do výše získané karmy.
 - Character Creation Kit dává víc výběru při založení nového Runnera do probíhající kampaně.
-- Prime Runner pravidla dovolují hrát s Runner screens z vlastní krabice. ❓ Runner screens z původního vydání ale mohou mít jiné hodnoty než Prime Runner **\[ověřit\]**.
+- Prime Runner pravidla dovolují hrát s Runner screens z vlastní krabice. Runner screens z původního vydání ale mají jiné hodnoty: Prime Runner Edition některé hodnoty postav upravila (podle popisu sady Refit Kit).
 
 **Mluvená věta k výkladu**
 
-🗣️ „Dnes hrajeme s rozšířením. Přibyl rigger a adept. Každý si před hrou zvolí jednu ze dvou barev a ta platí celou misi. S pěti nebo šesti hráči má každá Scene jednu Obstacle navíc.“
+🗣️ „Dnes hrajeme s rozšířením. Přibyl rigger a adept. Kdo si je vezme, zvolí si před hrou jednu ze dvou barev a ta platí celou misi. S pěti nebo šesti hráči má každá Scene jednu Obstacle navíc.“
 
 **Časté chyby a nejasnosti**
 

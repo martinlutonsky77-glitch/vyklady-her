@@ -58,3 +58,7 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | sword-sorcery | 20 → 16 | 23. 12. 2026 | chování nepřátel, Soulrank v Northwind Tales, vydání Teburu |
 | the-adventures-of-conan | 7 → 5 | 23. 12. 2026 | kostka zdarma jen jedna |
 | the-bad-karmas-and-the-curse-of-the-zodiac | 10 → 7 | 23. 12. 2026 | internet není ke hře potřeba, složení rozšíření |
+| shadowrun-crossfire | 9 → 4 | 23. 12. 2026 | barvy a startovní balíčky riggera a adepta, nováčkům člověk |
+| skull-tales-full-sail | 13 → 7 | 23. 12. 2026 | Destiny Point zahodí 1 Wound (ne kostku), obrana s jednoruční střelnou zbraní 1 kostka |
+| spici-bohove-sleeping-gods | 12 → 11 | 23. 12. 2026 | anglické názvy míst; zbytek je v Příručce z krabice |
+| stars-of-akarios | 18 → 13 | 23. 12. 2026 | složení Modifier decku, obtížnosti 1.5, Drones a Battles |

@@ -46,7 +46,7 @@ Komiks ukazuje jedno kolo boje z pohledu jednoho pilota. Jeho poznámky odpovíd
 - Sleduj nepřátele. Nepřemýšlejí: před každou akcí vyberou nejbližší loď a drží se jí. Využij toho.
 - Na stopu stressu se podívej po každém kole. Tiše přiroste ke třem a pak je tu stress miss karta.
 
-⏸️ Pauza: prohlédni si svůj Modifier deck. Má 20 karet a v průběhu hry se mění. ❓ **\[ověřit\]** Přesné složení startovního balíčku jsem z příručky nepřečetl, ikony jsou v textu poškozené.
+⏸️ Pauza: prohlédni si svůj Modifier deck. Má 20 karet a v průběhu hry se mění. Na začátku je v něm 6× 0, 5× +1, 5× −1, 1× +2, 1× −2, 1× Miss a 1× ×2.
 
 ## Co dál
 
@@ -110,11 +110,8 @@ BGG ani oficiální FAQ jsem neotevřel (BGG vrátil 403, FAQ 404), takže každ
 ## Co zbývá ověřit ❓
 
 - Který tisk (1.0 nebo 1.5) má tvoje krabice a jak se liší pravidla.
-- Obsah krabice 1.5, miniatury hráčských lodí v základní hře.
 - Obsah Kickstarteru, Legendary Upgrade Pack, Starlight Academy a doplňků (Terrain).
 - FAQ a errata vydavatele; vlákna na BGG.
-- Pravidla Battles of Akarios a Drones of Akarios.
-- Tabulka obtížnosti ve vydání 1.5 (zda zůstaly Insane a Abyss) a složení startovního modifier decku (20 karet).
 
 ## Zdroje
 
@@ -124,6 +121,9 @@ BGG ani oficiální FAQ jsem neotevřel (BGG vrátil 403, FAQ 404), takže každ
 - [Table Talk Reviews: dojmy z dema](https://tabletalkreviews.com/2022/10/05/stars-of-akarios/)
 - [Miniature Market: vydání 1.5](https://www.miniaturemarket.com/stars-akarios-15-edition-owlsoa01en.html)
 - [Miniature Market: Drones of Akarios](https://www.miniaturemarket.com/Stars-of-Akarios-Drones-of-Akarios-Expansion/OWLSOA03EN)
+- [RulesPal: The Drones of Akarios](https://rulespal.com/stars-of-akarios-the-drones-of-akarios/rulebook)
+- [RulesPal: Battles of Akarios](https://rulespal.com/stars-of-akarios-battles-of-akarios/rulebook)
+- [RulesPal: Legendary Weapon Upgrade Pack](https://rulespal.com/stars-of-akarios-legendary-weapon-upgrade-pack/rulebook)
 - [Open Owl Studios: 1.5 Update Pack](https://openowlstudios.com/products/stars-of-akarios-1-5-update-pack)
 - [BGG: Stars of Akarios 1.5 update](https://boardgamegeek.com/thread/3117689/stars-of-akarios-15-update-with-upgrade-pack-info) (neotevřeno, 403)
 - [Kickstarter: oznámení 1.5](https://www.kickstarter.com/projects/mccaskellgames/starlight-2/posts/3840896) (neotevřeno, 403)
@@ -355,7 +355,7 @@ Příručka zná jednu kampaň. Režimy se liší počtem hráčů, obtížnost�
 | Prolog | Scenario book se zeptá na každou herní část a odkáže na „Learn to Play“; k tomu je i QR kód na videa. |
 | Aplikace | Ke hře existuje aplikace s digitální Scenario book, Creation Kit (vlastní scénáře) a sdílenými příběhy komunity. ❓ **\[ověřit\]** Aplikaci jsem nezkoušel. |
 
-**Obtížnost (Adjusting the difficulty).** Změny platí na hull, shield a damage každého nepřítele a na cíl scénáře. Za úspěch dostane každý pilot bonus credits. Tabulka odpovídá příručce 1.0, pořadí sloupců potvrzuje přepis pravidel 1.5 (Enemy Hull, Enemy Shield, Enemy Damage, Credit Bonus). Ve vydání 1.5 má Easy i damage −1 a úrovně Insane a Abyss v přepisu chybí. ❓ **\[ověřit v krabici\]**
+**Obtížnost (Adjusting the difficulty).** Změny platí na hull, shield a damage každého nepřítele a na cíl scénáře. Za úspěch dostane každý pilot bonus credits. Tabulka odpovídá příručce 1.0, pořadí sloupců potvrzuje přepis pravidel 1.5 (Enemy Hull, Enemy Shield, Enemy Damage, Credit Bonus). Ve vydání 1.5 má Easy i damage −1, ostatní úrovně jsou stejné.
 
 | Úroveň | Hull | Shield | Damage | Bonus credits |
 | --- | --- | --- | --- | --- |
@@ -384,7 +384,7 @@ Příručka zná jednu kampaň. Režimy se liší počtem hráčů, obtížnost�
 | Boj | Game board, 8 Enemyboards, 42 Enemy punchouts (kartónové lodě nepřátel), 8 žlutých a 8 černých stojanců, terén (8 Asteroids, 4 Nebula, 4 malé a 4 velké planety, 4 Wormholes), 6 Scenario markers, očíslované žetony |
 | Ostatní | Galaxy Map, 16 action dice, 1 vlastní D6, kostky v 5 barvách, podnosy a víčka |
 
-❓ **\[ověřit v krabici\]** Příručka 1.0 v přípravě mluví o „ship miniature“ a „pilot miniature“: lodě i piloti hráčů jsou miniatury, nepřátelé jsou kartónové Enemy punchouts. Přepis pravidel 1.5 uvádí navíc Galaxy Atlas, 57 Weapon, 57 Engine a 57 Tech, 28 Sparrow upgrade, 28 Event a 22 Trauma karet. Vydání 1.5 podle prodejce: 19 miniatur, 900+ karet, 50stránková příručka, 204stránková kniha scénářů, 17 vlastních kostek. Nevím, které vydání má tvoje krabice.
+❓ **\[ověřit v krabici\]** Příručka 1.0 v přípravě mluví o „ship miniature“ a „pilot miniature“: lodě i piloti hráčů jsou miniatury, nepřátelé jsou kartónové Enemy punchouts. Seznam komponent 1.5 má 10 Player Ship Miniatures, 8 Pilot Miniatures a 42 Enemy Standees. Přepis pravidel 1.5 uvádí navíc Galaxy Atlas, 57 Weapon, 57 Engine a 57 Tech, 28 Sparrow upgrade, 28 Event a 22 Trauma karet. Vydání 1.5 podle prodejce: 19 miniatur, 900+ karet, 50stránková příručka, 204stránková kniha scénářů, 17 vlastních kostek. Nevím, které vydání má tvoje krabice.
 
 **Rozšíření a doplňky (nic z toho není potřeba k základní hře):**
 
@@ -392,9 +392,9 @@ Příručka zná jednu kampaň. Režimy se liší počtem hráčů, obtížnost�
 | --- | --- | --- |
 | 1.5 Upgrade Pack | Opravené a nové karty, nová příručka a kniha scénářů, Galaxy Atlas a nálepky. Převádí vydání 1.0 na 1.5. | Před začátkem kampaně, pokud máš 1.0. ❓ |
 | Ships of Akarios | Miniatury všech nepřátel ze základní krabice (podle prodejců 42). Nemění pravidla. | Kdykoli; jen vzhled. |
-| Drones of Akarios | Podle prodejce nová mechanika dronů a samostatný příběh. Vyžaduje základ. ❓ Pravidla jsem neviděl. | ❓ po základní hře; pořadí vydavatel neuvádí. |
-| Battles of Akarios | Samostatné bitvy z velké „Battle Book“ a zjednodušená rychlejší pravidla souboje. Vyžaduje základ. | Když chceš rychlou bitvu mimo kampaň. ❓ |
-| Legendary Upgrade Pack | Prodejce jej nabízí, obsah se mi nepodařilo zjistit. | ❓ |
+| Drones of Akarios | Šest dronů jako upgrade lodi (hráč smí mít 1), pilot Chull Ray a Johtee, nové karty a minikampaň The Automated Asteroid. | Minikampaň pravidla doporučují mezi Prologem a Act 1 (mezi scénáři 11 a 12); kdo je dál, hraje ji kdykoli jako vzpomínku. Jde hrát i samostatně. |
+| Battles of Akarios | Bitvy z velké „Battle Book“ na jedno sezení: lodě se vylepšují během bitvy na trhu a místo modifier decku se hází kostkou (modifier die). Vyžaduje základ. | Když chceš rychlou bitvu mimo kampaň. |
+| Legendary Upgrade Pack | Prodejce jej nabízí bez seznamu obsahu. ❓ Podobně nazvaný Legendary Weapon Upgrade Pack má 6 legendary zbraní, které se kupují na trzích za 40 credits (loď smí mít nejvýš jednu); zda je to totéž, nevím. | Weapon Upgrade Pack jde přidat kdykoli. |
 | Starlight Academy pledge | Název pledge z crowdfundingu. Obsah neověřen. | ❓ |
 | Doplňky | Prodejci uvádějí deníky, herní podložky, artbook a rozšíření Terrain. | ❓ |
 

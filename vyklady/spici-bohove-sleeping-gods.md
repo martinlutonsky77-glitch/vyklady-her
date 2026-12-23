@@ -28,7 +28,7 @@ Komiks ukazuje obecný tah. V první kampani tvůj první tah přesně povede P�
 
 ## Tah 1 krok za krokem
 
-1. **Připrav stůl** podle s. 4–5 a otevři Příručku pro rychlý začátek. ❓ Co přesně příručka přikáže, jsem neviděl.
+1. **Připrav stůl** podle s. 4–5 a otevři Příručku pro rychlý začátek. Oficiální anglické FAQ říká, že její úvodní scénář ti dá úkoly 1 a 2 a že jimi máš začít i další kampaň. ❓ Zbytek, co příručka přikáže, jsem neviděl.
 2. **Lodní akce.** V prvním tahu můžeš zvolit kterékoli místo. Dobrý start je Můstek, Kuchyně, Kajuty nebo Ošetřovna: dobereš si kartu schopnosti a vezmeš rozkazy. Rozkazy a karty potřebuješ hned.
 3. **Událost.** Odhal vrchní kartu události, přečti ji nahlas a vyhodnoť ji. Neignoruj ji, i když má jen jednu zkoušku.
 4. **Dvě akce.** Nejběžnější zahájení: Průzkum (kniha příběhů), nebo Cestování. Nezapomeň, že akci můžeš vynechat za 1 rozkaz.
@@ -66,7 +66,7 @@ Komiks ukazuje obecný tah. V první kampani tvůj první tah přesně povede P�
 
 ## Vydání a zdroje
 
-- **Hra:** *Spící bohové* (*Sleeping Gods*), autor a ilustrátor Ryan Laukat, originál Red Raven Games (2020). České vydání: REXhry (Rexport, s.r.o.), překlad Alena Byrne a Ondřej Zabloudil Pechník, redakce překladu Jan Březina a Martin Hrabálek. ❓ \[ověřit rok českého vydání: BGG ho podle výsledku vyhledávání uvádí jako 2023, stránku jsem neotevíral\].
+- **Hra:** *Spící bohové* (*Sleeping Gods*), autor a ilustrátor Ryan Laukat, originál Red Raven Games (2020). České vydání: REXhry (Rexport, s.r.o.), překlad Alena Byrne a Ondřej Zabloudil Pechník, redakce překladu Jan Březina a Martin Hrabálek. ❓ \[ověřit rok českého vydání: BGG ho podle výsledku vyhledávání uvádí jako 2023, stránku jsem neotevíral; hrajeme.cz v březnu 2021 ohlašoval rok 2022 a tiskové PDF českých pravidel nese datum 4. 4. 2023, z čehož vyplývá spíš 2023\].
 - **Co hra obsahuje** (podle české knihy pravidel): 9 desek členů posádky, deska lodi, deska přístavu, atlas s 9 mapami, kniha příběhů, 90 karet dobrodružství, 180 karet úkolů, 78 karet nepřátel, 54 karet událostí, 60 karet schopností, 32 karet nákupu, 24 karet úrovní, žetony, kostičky, lodní deník, Příručka pro rychlý začátek, Přehledová karta a tabulka dosažených úspěchů.
 - **Pravidla:** přečetl jsem celá oficiální česká pravidla REXhry (PDF z webu vydavatele) a oficiální anglické errata a FAQ od Red Raven. Anglické PDF pravidel je naskenované a text z něj nelze číst, proto jsem ho nepoužil. Pojmy jsou tedy z české knihy pravidel.
 - **Co jsem neotevřel:** Příručku pro rychlý začátek, Přehledovou kartu a fan příručku „Praktické připomenutí důležitých pravidel“ (vše na Zatrolených hrách za přihlášením), BGG (vrátilo 403).
@@ -108,13 +108,13 @@ Komiks ukazuje obecný tah. V první kampani tvůj první tah přesně povede P�
 - **Co koučovat v prvních tazích:** rozkazy (pokládá se, nebo vrací), zkoušku jako týmové rozhodnutí a hlavně přijímat únavu jako cenu, ne jako chybu.
 - **Zkušební kolo:** zkus sám dva tři tahy, a pokud zbude čas, i první boj, než hru poprvé vysvětlíš.
 - **Doporučené video:** český videonávod od Milforda (viz Zdroje), pak před první hrou přečti dvakrát Základy a Tahy a akce.
-- **Lehký režim:** oficiální anglické FAQ nabízí Easy Mode: na začátku 20 BZ, 20 mincí a po 1 mase, obilí a zelenině navíc; když zdraví celé posádky klesne na 0, získáte 5 BZ, 7 mincí a 8 rozkazů a odstraní se všechny stavy; aktivní hráč má na začátku každého tahu 1 rozkaz navíc. Jde zapnout i uprostřed kampaně. ❓ \[ověřit, zda česká krabice tento režim zná; český název je můj pracovní překlad\].
+- **Lehký režim:** oficiální anglické FAQ nabízí Easy Mode: na začátku 20 BZ, 20 mincí a po 1 mase, obilí a zelenině navíc; když zdraví celé posádky klesne na 0, získáte 5 BZ, 7 mincí a 8 rozkazů a odstraní se všechny stavy; aktivní hráč má na začátku každého tahu 1 rozkaz navíc. Jde zapnout i uprostřed kampaně. ❓ \[ověřit, zda česká krabice tento režim zná, česká kniha pravidel ho nezmiňuje; český název je můj pracovní překlad\].
 
 ## Zdroje
 
 - [Oficiální česká kniha pravidel REXhry (PDF)](https://www.rexhry.cz/storage/instructions/sg.rulebook.cze_.web2_.pdf), odkaz je na [stránce hry u REXhry](https://www.rexhry.cz/produkt/spici-bohove). Celá přečtena.
 - [Oficiální errata a FAQ k 1. tisku (Red Raven Games, PDF)](https://www.dropbox.com/scl/fi/u1wyedk3o5mdm09nri562/sleeping-gods_1st-printing-errata-and-FAQ_ver-01.1.pdf?rlkey=uwyecblvxgsz0zb8t0h4nriji&st=xg2gqh3h&dl=0), přečteno celé.
-- [Anglická pravidla (PDF, Red Raven Games)](https://www.dropbox.com/scl/fi/uznxgogk2ccpscosd37xh/Sleeping-Gods-Rulebook_updated.pdf?rlkey=9umbfocntldl0vqzsm0rr3hut&st=899dljtg&dl=0), naskenovaná, necitováno. Stránka hry u vydavatele: [Red Raven Games](https://www.redravengames.com/sleeping-gods).
+- [Anglická pravidla (PDF, Red Raven Games)](https://www.dropbox.com/scl/fi/uznxgogk2ccpscosd37xh/Sleeping-Gods-Rulebook_updated.pdf?rlkey=9umbfocntldl0vqzsm0rr3hut&st=899dljtg&dl=0), naskenovaná, necitováno. Stránka hry u vydavatele: [Red Raven Games](https://www.redravengames.com/sleeping-gods). Názvy míst na lodi podle [anglických pravidel na nastol.io](https://nastol.io/storage/games/files/sleeping_gods/690052/rule-book_sleeping-gods_ver-3.1-(post-release).pdf).
 - [Spící bohové na Zatrolených hrách](https://www.zatrolene-hry.cz/spolecenska-hra/spici-bohove-9161/), [ke stažení](https://www.zatrolene-hry.cz/spolecenska-hra/spici-bohove-9161/k-stazeni/) (opravená verze pravidel, Příručka pro rychlý začátek, Achievement list), [otázky](https://www.zatrolene-hry.cz/spolecenska-hra/spici-bohove-9161/otazky/), [videa](https://www.zatrolene-hry.cz/spolecenska-hra/spici-bohove-9161/videa/).
 - Videa: [Videonávod od Milforda](https://www.zatrolene-hry.cz/spolecenska-hra/spici-bohove-9161/videa/9717/) (česky), [REXhry představují Spící bohy](https://www.zatrolene-hry.cz/video/rexhry-predstavuji-spici-bohy-28/) (Planeta her), [Deskoherní Chuťovka](https://www.zatrolene-hry.cz/spolecenska-hra/spici-bohove-9161/videa/11978/). Videa jsem neotevíral, jen jejich popis.
 - Vydání a rozšíření: [oznámení REXhry na Hrajeme.cz](https://www.hrajeme.cz/rexhry-vydaji-velkou-pribehovou-hru-sleeping-gods-od-ryana-laukata/), [Tides of Ruin na Zatrolených hrách](https://www.zatrolene-hry.cz/spolecenska-hra/sleeping-gods-tides-of-ruin-11591/), [Pod neznámým nebem u hras.cz](https://www.hras.cz/kooperativni-hry/spici-bohove--pod-neznamym-nebem), [Primeval Peril u Asmodee](https://www.asmodee.co.uk/products/rvm029-sleeping-gods-primeval-peril).
@@ -159,7 +159,7 @@ Komiks ukazuje obecný tah. V první kampani tvůj první tah přesně povede P�
 
 ## Slovníček pojmů (česky a anglicky)
 
-Na kartách a v pravidlech jsou české pojmy, anglický název je jen pro orientaci ve FAQ a na webech. Anglické názvy míst na lodi nemám ověřené ❓.
+Na kartách a v pravidlech jsou české pojmy, anglický název je jen pro orientaci ve FAQ a na webech. Místa na lodi: Můstek = Bridge, Kuchyně = Galley, Paluba = Deck, Kajuty = Quarters, Ošetřovna = Sick Bay (podle anglických pravidel).
 
 | Česky | Anglicky | Poznámka |
 | --- | --- | --- |
@@ -196,7 +196,7 @@ Nov 5, 2026 · @Promens
 
 **Vydání:** české, *Spící bohové* (REXhry; originál *Sleeping Gods*, Red Raven Games, Ryan Laukat). Pojmy jsou z oficiální české knihy pravidel REXhry. Kooperativní kampaň pro 1–4 hráče: jedna partie trvá hodinu či dvě, celá kampaň 10–20 hodin a hra se dá kdykoli uložit. Příběh tu nevyprávím, ten ať zůstane na hře.
 
-🔧 **Příprava stolu (nová kampaň):** atlas doprostřed na stranu 2, loď do mořské oblasti s lokací číslo 2. Desku lodi poblíž atlasu, stranou nahoru podle počtu hráčů (1–2, nebo 3–4), na ni figurku lodní akce, 3 mince a 1 obilí. Desku kapitánky Sofi Odessové doprostřed stolu, zbylých 8 desek členů posádky rozdělit mezi hráče co nejrovnoměrněji. Zamíchat karty schopností a balíček tržiště (karty nákupu). Balíček událostí o 18 kartách složit lícem dolů zdola nahoru: 6 smrtících, 6 nebezpečných, 6 běžných. Čtyři počáteční karty dobrodružství (Gloria Walkerová, Polévka, Výbava, Lívance; v balíčku tržiště je poznáš podle chybějící ceny vpravo dole) dát vedle lodi. Balíček nepřátel, knihu příběhů a karty úrovní mít po ruce, žetony hledání zamíchat a dát lícem dolů. Každý hráč dostane 1 žeton rozkazu a 1 kartu schopnosti, první hráč kapitánský žeton. Do nové strany lodního deníku zapiš, zda hrajete běžnou, nebo nelítostnou verzi. Karty úkolů a dobrodružství v magnetické krabičce nepřehazuj a neprohlížej. První kampaň vedeš podle Příručky pro rychlý začátek, kterou pravidla doporučují. ❓ \[ověřit podle české krabice, příručku jsem neviděl\]
+🔧 **Příprava stolu (nová kampaň):** atlas doprostřed na stranu 2, loď do mořské oblasti s lokací číslo 2. Desku lodi poblíž atlasu, stranou nahoru podle počtu hráčů (1–2, nebo 3–4), na ni figurku lodní akce, 3 mince a 1 obilí. Desku kapitánky Sofi Odessové doprostřed stolu, zbylých 8 desek členů posádky rozdělit mezi hráče co nejrovnoměrněji. Zamíchat karty schopností a balíček tržiště (karty nákupu). Balíček událostí o 18 kartách složit lícem dolů zdola nahoru: 6 smrtících, 6 nebezpečných, 6 běžných. Čtyři počáteční karty dobrodružství (Gloria Walkerová, Polévka, Výbava, Lívance; v balíčku tržiště je poznáš podle chybějící ceny vpravo dole) dát vedle lodi. Balíček nepřátel, knihu příběhů a karty úrovní mít po ruce, žetony hledání zamíchat a dát lícem dolů. Každý hráč dostane 1 žeton rozkazu a 1 kartu schopnosti, první hráč kapitánský žeton. Do nové strany lodního deníku zapiš, zda hrajete běžnou, nebo nelítostnou verzi. Karty úkolů a dobrodružství v magnetické krabičce nepřehazuj a neprohlížej. První kampaň vedeš podle Příručky pro rychlý začátek, kterou pravidla doporučují; její úvodní scénář dá úkoly 1 a 2 (oficiální anglické FAQ). ❓ \[ověřit podle české krabice, příručku jsem neviděl\]
 
 ### Blok 1 · Proč a jak se vyhrává
 
