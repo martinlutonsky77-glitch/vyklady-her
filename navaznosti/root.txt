@@ -1,0 +1,31 @@
+# Root: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Základ
+Cíl hry = Blok 1 · O čem to je a jak se vyhrává: –
+Fáze tahu = Tah v jednom obrázku: Cíl hry
+Mapa: –
+Ovládání mýtiny: Mapa
+Karty: Mapa, Fáze tahu
+Výroba: Karty
+Pohyb: Ovládání mýtiny
+Bitva: Cíl hry, Mapa, Karty
+Dominance: Cíl hry, Karty, Ovládání mýtiny
+
+## Frakce
+Markýza z Kocourova: Výroba, Pohyb, Bitva
+Rody Orlího hnízda: Výroba, Pohyb, Bitva
+Lesní aliance: Výroba, Pohyb, Bitva
+Tulák: Výroba, Pohyb, Bitva
+Ještěří kult: Výroba, Pohyb, Bitva
+Společnost Říčního lidu: Výroba, Pohyb, Bitva
+Podzemní hrabství: Výroba, Pohyb, Bitva
+Krkavčí spiknutí: Výroba, Pohyb, Bitva
+Vůdce zástupů: Výroba, Pohyb, Bitva
+Ochránci ve zbroji: Výroba, Pohyb, Bitva
+
+## Další moduly
+Pomocníci: Cíl hry, Ovládání mýtiny, Bitva
+Dominanty: Mapa, Bitva

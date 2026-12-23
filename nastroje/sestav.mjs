@@ -7,7 +7,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
 import { fileURLToPath } from 'node:url';
-import { rozeberKnihovnu, sestavHru, porovnej, proTisk } from './prevod.mjs';
+import { rozeberKnihovnu, rozdelNaZalozky, sestavHru, porovnej, proTisk } from './prevod.mjs';
+import { krokZaKrokem } from './navaznosti.mjs';
 import { TYPY, rozeberTypy, pocty, podobne } from './typy.mjs';
 
 const KOREN = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -25,7 +26,13 @@ function nactiHry() {
     videne.add(r.slug);
     const soubor = path.join(KOREN, 'vyklady', r.slug + '.md');
     if (!fs.existsSync(soubor)) throw new Error(`${r.hra}: chybí soubor vyklady/${r.slug}.md`);
-    return sestavHru(r, fs.readFileSync(soubor, 'utf8'), obrazky);
+    const md = fs.readFileSync(soubor, 'utf8'), hra = sestavHru(r, md, obrazky), vazby = path.join(KOREN, 'navaznosti', r.slug + '.txt');
+    if (fs.existsSync(vazby)) {
+      const vyklad = rozdelNaZalozky(md).find(z => z.nazev === 'Výklad').md;
+      try { hra.zalozky.splice(hra.zalozky.findIndex(z => z.nazev === 'Výklad') + 1, 0, krokZaKrokem(fs.readFileSync(vazby, 'utf8'), vyklad, obrazky)); }
+      catch (e) { throw new Error(`navaznosti/${r.slug}.txt: ${e.message}`); }
+    }
+    return hra;
   });
   const navic = fs.readdirSync(path.join(KOREN, 'vyklady')).map(f => f.replace(/\.md$/, '')).filter(s => !videne.has(s));
   if (navic.length) console.log(`Pozor, soubory bez řádku v knihovně (na web nejdou): ${navic.join(', ')}`);

@@ -85,6 +85,16 @@ a.chip { text-decoration: none; }
 .vyber { flex: 1 1 100%; min-width: 0; }
 .vyber > summary, .vyber > .otazka { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
 .vyber > summary { cursor: pointer; width: fit-content; }
+[hidden] { display: none !important; }
+.oddil-h { display: flex; gap: 12px; align-items: baseline; justify-content: space-between; }
+.umim { flex: none; font: inherit; font-size: 13px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); cursor: pointer; }
+.umim[aria-pressed="true"] { background: var(--felt-soft); border-color: var(--felt-soft); color: var(--felt); font-weight: 700; }
+.oddil-h.hotovo h2, .oddil-h.hotovo h3 { color: var(--muted); }
+.postup { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-size: 14px; background: var(--bg); border-radius: 8px; padding: 8px 12px; margin-bottom: 14px; }
+.vazby { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
+.md .vazby p { margin: 2px 0; }
+.odkaz { font: inherit; padding: 0; border: 0; background: none; color: var(--felt); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; text-align: left; }
+.umim:focus-visible, .odkaz:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .podobne { margin-top: 24px; scroll-margin-top: 12px; }
 .podobne h2 { font-family: var(--font-display); font-size: 1.25rem; margin: 0 0 8px; }
 .podobne a { display: block; padding: 10px 4px; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
@@ -279,7 +289,84 @@ function renderDetail() {
   nadpisy.forEach((h, i) => { h.id = 'o-' + i; });
   toc.insertAdjacentHTML('beforeend', nadpisy.map((h, i) => `<a href="#" data-o="${i}"${h.tagName === 'H3' ? ' class="l3"' : ''}>${esc(h.textContent)}</a>`).join(''));
   toc.open = !matchMedia('(max-width: 760px)').matches;
+  const { zalozky } = obsahy.get(g.slug), z = zalozky[state.tab.get(g.slug) || 0] || zalozky[0];
+  if (S_POSTUPEM.includes(z.nazev)) pripravPostup(el, `${g.slug}|${z.nazev}`);
   oznac();
+}
+
+// „Umím“: oddíly, které čtenář zná, se sbalí a nahoře je vidět, co je na řadě. Pamatuje si to jen jeho prohlížeč.
+// Kde jsou vazby (data-potrebuje, záložka Krok za krokem), ukáže i na čem pravidlo stojí, co z něj plyne a nejkratší cestu k němu.
+const S_POSTUPEM = ['Výklad', 'Krok za krokem', 'Učíme se hrát'];
+const UMIM = (() => { try { return JSON.parse(localStorage.getItem('kv-umim')) || {}; } catch (e) { return {}; } })();
+function pripravPostup(el, klic) {
+  const md = el.querySelector('.md'), videno = {}, oddily = [];
+  for (const h of md.querySelectorAll(':scope > h2, :scope > h3')) {
+    const telo = document.createElement('div');
+    while (h.nextSibling && !/^H[23]$/.test(h.nextSibling.nodeName)) telo.append(h.nextSibling);
+    const nazev = h.textContent.trim(), hlava = document.createElement('div');
+    hlava.className = 'oddil-h'; h.before(hlava); hlava.append(h); hlava.after(telo);
+    if (!telo.textContent.trim() && !telo.querySelector('img, svg')) { hlava.classList.add('skupina'); continue; }
+    videno[nazev] = (videno[nazev] || 0) + 1;
+    const o = { h, hlava, telo, nazev, id: videno[nazev] > 1 ? `${nazev} #${videno[nazev]}` : nazev, potrebuje: (h.dataset.potrebuje || '').split('|').filter(Boolean) };
+    hlava.insertAdjacentHTML('beforeend', `<button class="umim" type="button" data-umim="${esc(o.id)}"></button>`);
+    if (h.dataset.potrebuje !== undefined) { o.vazby = document.createElement('div'); o.vazby.className = 'vazby'; hlava.after(o.vazby); }
+    oddily.push(o);
+  }
+  if (oddily.length < 2) return;
+  const podle = id => oddily.find(o => o.id === id), sVazbami = oddily.some(o => o.vazby);
+  const umi = new Set((UMIM[klic] || []).filter(podle)); // oddíl, který ve výkladu už není, se nepočítá
+  const cesta = (o, s = new Set()) => { o.potrebuje.forEach(p => cesta(podle(p), s)); return s.add(o); };
+  const odkaz = id => `<button class="odkaz" type="button" data-jdi="${esc(id)}">${umi.has(id) ? '✓ ' : ''}${esc(id)}</button>`;
+  let cil = null;
+  const postup = document.createElement('div');
+  postup.className = 'postup'; md.prepend(postup);
+  const uloz = () => {
+    if (umi.size) UMIM[klic] = [...umi]; else delete UMIM[klic];
+    try { localStorage.setItem('kv-umim', JSON.stringify(UMIM)); } catch (e) {}
+  };
+  const jdi = o => o.h.scrollIntoView({ block: 'start' });
+  function kresli() {
+    const naCeste = cil && cesta(cil), vyber = oddily.filter(o => !cil || naCeste.has(o)), zbyva = vyber.filter(o => !umi.has(o.id));
+    const hotovo = vyber.length - zbyva.length, dal = zbyva.find(o => o.potrebuje.every(p => umi.has(p)));
+    for (const o of oddily) {
+      const zna = umi.has(o.id), videt = vyber.includes(o), b = o.hlava.querySelector('.umim');
+      o.hlava.classList.toggle('hotovo', zna); o.hlava.hidden = !videt; o.telo.hidden = zna || !videt;
+      b.textContent = zna ? '✓ Umím' : 'Umím'; b.setAttribute('aria-pressed', String(zna)); b.setAttribute('aria-label', `Umím: ${o.nazev}`);
+      b.title = zna ? 'Znovu zobrazit text' : 'Sbalit a jít dál';
+      if (!o.vazby) continue;
+      const plyne = oddily.filter(x => x.potrebuje.includes(o.id)).map(x => x.id), chybi = [...cesta(o)].filter(x => x !== o && !umi.has(x.id)).length;
+      o.vazby.hidden = zna || !videt;
+      o.vazby.innerHTML = `<p>${o.potrebuje.length ? `K tomu je potřeba znát: ${o.potrebuje.map(odkaz).join(', ')}` : 'Tady se dá začít, nic předem znát nemusíte.'}</p>` +
+        (plyne.length ? `<p>Navazuje na to: ${plyne.map(odkaz).join(', ')}</p>` : '') +
+        (chybi && !cil ? `<p><button class="odkaz" type="button" data-cesta="${esc(o.id)}">Ukázat jen cestu sem (předtím zbývá ${chybi})</button></p>` : '');
+    }
+    md.querySelectorAll('.skupina').forEach(s => { s.hidden = !!cil; });
+    el.querySelectorAll('.toc a').forEach(a => {
+      const o = oddily.find(x => x.h.id === 'o-' + a.dataset.o);
+      if (o) { a.textContent = (umi.has(o.id) ? '✓ ' : '') + o.nazev; a.hidden = !vyber.includes(o); } else a.hidden = !!cil;
+    });
+    postup.innerHTML = `<span>${cil ? `<strong>Cesta: ${esc(cil.nazev)}</strong> · ` : ''}${hotovo || cil ? `Umíte ${hotovo} z ${vyber.length}.`
+      : `Co už znáte, označte „Umím“. Sbalí se to a ${sVazbami ? 'uvidíte, co na to navazuje' : 'uvidíte, co je na řadě'}.`}</span>` +
+      (dal ? (hotovo || cil ? `<span>Na řadě: ${odkaz(dal.id)}</span>` : '') : '<strong>Hotovo.</strong>') +
+      (cil ? '<button class="odkaz" type="button" data-vse>Zobrazit všechna pravidla</button>' : hotovo ? '<button class="odkaz" type="button" data-znovu>Začít znovu</button>' : '');
+  }
+  md.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    const d = b.dataset;
+    if (d.umim) {
+      const y = b.getBoundingClientRect().top;
+      if (!umi.delete(d.umim)) umi.add(d.umim);
+      uloz(); kresli(); scrollBy(0, b.getBoundingClientRect().top - y); // tlačítko zůstane pod prstem
+    } else if (d.jdi) {
+      const o = podle(d.jdi);
+      if (cil && !cesta(cil).has(o)) { cil = null; kresli(); }
+      jdi(o);
+    } else if (d.cesta) { cil = podle(d.cesta); kresli(); md.scrollIntoView({ block: 'start' }); }
+    else if ('vse' in d) { const o = cil; cil = null; kresli(); jdi(o); }
+    else if ('znovu' in d) { umi.clear(); uloz(); kresli(); }
+  });
+  kresli();
 }
 
 // Zvýrazní v osnově oddíl, který se právě čte.
@@ -287,7 +374,7 @@ function oznac() {
   const el = document.getElementById('detail');
   if (el.hidden) return;
   let i = 0;
-  el.querySelectorAll('.md [id^="o-"]').forEach((h, j) => { if (h.getBoundingClientRect().top < 140) i = j; });
+  el.querySelectorAll('.md [id^="o-"]').forEach((h, j) => { if (h.offsetParent && h.getBoundingClientRect().top < 140) i = j; });
   el.querySelectorAll('.toc a').forEach(a => a.classList.toggle('on', Number(a.dataset.o) === i));
 }
 addEventListener('scroll', oznac, { passive: true });
