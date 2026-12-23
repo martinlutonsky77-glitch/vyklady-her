@@ -39,6 +39,6 @@
         "videt": "prázdná místa po balíčcích"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 obloukem zpět k 1; od rámečku 4 vede šipka ke Konci hry. K rámečku Body žádná šipka nevede."
+    "sipky": "přesně čtyři šipky bez nápisů: 1 → 2, 2 → 3, 3 → 4 a od rámečku 4 dolů ke Konci hry. Žádné jiné šipky, ani zpětná. K rámečku Body žádná šipka nevede."
   }
 }

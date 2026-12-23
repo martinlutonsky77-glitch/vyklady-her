@@ -39,7 +39,7 @@
         "videt": "koruna"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 → 6. Žádné další ani zpětné šipky.",
+    "sipky": "jen vodorovné šipky bez nápisů uvnitř řad: 1 → 2 → 3 v horní řadě a 4 → 5 → 6 v dolní řadě. Mezi horní a dolní řadou není žádná šipka, pořadí určují čísla.",
     "poznamka": "Dělník změní kostku o 1. Jednou za tah smíš koupit dílek z černého skladiště za 2 stříbrňáky."
   }
 }

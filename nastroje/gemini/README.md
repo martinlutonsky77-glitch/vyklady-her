@@ -31,6 +31,8 @@ díky kterým obrázek vychází napoprvé (ověřeno na 26 obrázcích 18. 12. 
 
 - **Šipky ve schématu:** vypiš přesně, odkud kam vedou, a kde žádná není. Jinak Gemini spojí všechno se vším (Na křídlech 23. 12.: šipka
   k efektům od akce, která je nespouští). Šipku nikdy nedávej do ikonky, směr si Gemini obrátí.
+- **Zpětné šipky a šipky mezi řadami** Gemini plete nejčastěji. Napiš „přesně N šipek“, vyjmenuj je a zpětnou raději vynech.
+- **Kostky s danou hodnotou** chtěj „zepředu jako ploché čtverce, vidět je jen jedna stěna“, jinak je nahoře jiné číslo.
 - **Pravidlo musí platit i v kresbě**, nejen ve větě: co má být nad čím, kolik krajin má dílek, kolik figurek celkem zbývá. Popiš to ve `videt`.
 - **Známé věci pojmenuj vzhledem** („Mars: celá rezavá pouštní koule bez kontinentů“), jinak vyjde Země.
 - **Vojáci, zbraně, mučení, krev, skutečné symboly:** Gemini je odmítá, kresli je mírně a obecně (strážný v šedé uniformě).

@@ -6,7 +6,7 @@
   "alt": "Schéma Hoplomachus: Victorum – cesta, událost, boj se střídáním tahů, úklid a cíl kampaně",
   "schema": {
     "nadpis": "Kolo kampaně",
-    "usporadani": "nahoře v řadě rámečky 1 a 2, pod nimi velká skupina Boj se dvěma rámečky vedle sebe Tah soupeře a Tvůj tah, níže rámeček 3, vpravo nahoře rámeček Spectate, dole široký rámeček Konec kampaně",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, uprostřed tři menší rámečky bez čísla v řadě, dole široký rámeček Konec kampaně bez čísla; číslo v kroužku mají jen tři horní rámečky",
     "ramecky": [
       {
         "nadpis": "1 Travel Phase",
@@ -19,8 +19,13 @@
         "videt": "karta"
       },
       {
+        "nadpis": "3 Cleanup Phase",
+        "text": "Škrtneš týden, po boji vyřešíš odměnu nebo trest a vrátíš vše do tábora.",
+        "videt": "přesýpací hodiny"
+      },
+      {
         "nadpis": "Tah soupeře",
-        "text": "Jde vždy první: nasazení, tactic, pohyb, schopnosti, útok.",
+        "text": "V boji jde vždy první: nasazení, tactic, pohyb, schopnosti, útok.",
         "videt": "tmavý žeton"
       },
       {
@@ -29,13 +34,8 @@
         "videt": "tyrkysový žeton"
       },
       {
-        "nadpis": "3 Cleanup Phase",
-        "text": "Škrtneš týden, po boji vyřešíš odměnu nebo trest a vrátíš vše do tábora.",
-        "videt": "přesýpací hodiny"
-      },
-      {
         "nadpis": "Spectate",
-        "text": "Událost jen přihlížíš: Scion Influence stoupne, hrdina se vyléčí a jde se dál.",
+        "text": "Událost jen přihlížíš: Scion Influence stoupne, hrdina se vyléčí a hned začíná další kolo.",
         "videt": "hrdina sedící v hledišti"
       },
       {
@@ -44,7 +44,7 @@
         "videt": "vavřínový věnec"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2, od rámečku 2 dolů k Tahu soupeře, mezi Tahem soupeře a Tvým tahem dvě šipky do kruhu, od skupiny Boj k rámečku 3, od rámečku 2 ke Spectate a od rámečku 3 i od Spectate zpět k rámečku 1. Ke Konci kampaně nevede žádná šipka.",
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 obloukem zpět k 1; mezi rámečky Tah soupeře a Tvůj tah jsou dvě šipky do kruhu. K rámečkům Spectate a Konec kampaně žádná šipka nevede.",
     "poznamka": "Přijaté Opportunity nezačíná boj, ale i tak se po něm uklidí."
   }
 }

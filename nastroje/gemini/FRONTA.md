@@ -57,7 +57,7 @@ Hotová hra = obrázky v `diagramy/`; co chybí, ukáže `node nastroje/obrazky.
 53. yedo-deluxe-master-set (2)
 54. zerywia (2)
 55. clank-brink-v-katakombach (2)
-56. kaskadie-cascadia-2 – překreslit (česká krabice má „destička“, v obrázku je „dílek“)
+56. kaskadie-cascadia-2 – překresleno 23. 12. 2026 („destička“)
 57. fallout-1, fallout-2 – překreslit (česká pravidla mají „střetnutí“, „boj“, „táboření“ a „moc“; zadání už je opravené)
 
 Před kreslením west-story-a-town-building-game počkat na přepsaný a zkontrolovaný výklad (23. 12. 2026).

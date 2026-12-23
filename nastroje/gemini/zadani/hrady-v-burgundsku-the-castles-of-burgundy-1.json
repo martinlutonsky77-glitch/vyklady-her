@@ -12,17 +12,17 @@
     },
     {
       "nadpis": "Dvě kostky",
-      "videt": "Vévodkyně ukazuje dvě velké kostky, jedna má tři tečky a druhá pět teček.",
+      "videt": "Vévodkyně ukazuje na dvě velké kostky nakreslené zepředu jako ploché čtverce, vidět je jen jedna stěna každé kostky: na levé přesně tři tečky v úhlopříčce, na pravé přesně pět teček.",
       "veta": "Padla ti 3 a 5 a každá kostka je jedna akce."
     },
     {
       "nadpis": "Vzít dílek",
-      "videt": "Ze skladiště označeného číslem 3 bere dílek s modrou lodí a pokládá ho do zásoby se třemi místy.",
+      "videt": "Na stole je jediné skladiště, označené číslem 3. Vévodkyně z něj bere dílek s modrou lodí a pokládá ho do zásoby se třemi místy.",
       "veta": "Za trojku si vezmeš loď ze skladiště 3 do zásoby."
     },
     {
       "nadpis": "Položit dílek",
-      "videt": "Modrý dílek s lodí dosedá na modré šestiúhelníkové políčko s číslem 5 hned vedle hradu.",
+      "videt": "Detail desky: hned vedle hradu je jediné modré šestiúhelníkové políčko s číslem 5, ostatní políčka jsou jiných barev a bez čísel. Ruka drží modrý dílek s lodí těsně nad tímto políčkem.",
       "veta": "Za pětku položíš loď na modré pole 5 vedle hradu."
     },
     {

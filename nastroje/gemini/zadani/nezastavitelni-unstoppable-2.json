@@ -11,7 +11,7 @@
       {
         "nadpis": "1 Údržba",
         "text": "3 AB, obnovíš spojence a vyhodnotíš efekty údržby.",
-        "videt": "oranžové žetony"
+        "videt": "přesně tři oranžové žetony vedle sebe v řadě"
       },
       {
         "nadpis": "2 Výběr",
@@ -54,6 +54,6 @@
         "videt": "prázdný ukazatel zdraví"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 a od 5 obloukem zpět k 1; od rámečku 3 dolů k rámečku Hrozba na kartu. K Nové úrovni, Výhře a Prohře žádná šipka nevede."
+    "sipky": "přesně pět šipek bez nápisů: 1 → 2, 2 → 3, 3 → 4, 4 → 5 a krátká šipka od rámečku 3 dolů k rámečku Hrozba na kartu. Žádné jiné šipky, ani zpětná k rámečku 1."
   }
 }
