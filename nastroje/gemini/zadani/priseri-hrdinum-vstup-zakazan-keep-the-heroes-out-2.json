@@ -59,7 +59,7 @@
         "videt": "běžící hrdinové"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5; od 4 dolů k Pastem; dole Pasti → Povzbuzení → Příšera → Truhlice → Zteč a od Zteče oblouk zpět k Pastem. Od 5 k dolní řadě žádná šipka nevede.",
+    "sipky": "přesně devět šipek bez nápisů: 1 → 2, 2 → 3, 3 → 4, 4 → 5; jedna od 4 dolů k rámečku Pasti; Pasti → Povzbuzení, Povzbuzení → Příšera, Příšera → Truhlice, Truhlice → Zteč. Žádná další šipka, ani zpětná, a od 5 dolů také žádná.",
     "poznamka": "Prohra: otevřená truhlice o hodnotě 4. Výhra: přežijete dvě vlny karet nepřátel."
   }
 }

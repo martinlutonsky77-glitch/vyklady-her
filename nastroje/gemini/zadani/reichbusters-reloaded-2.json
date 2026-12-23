@@ -44,7 +44,7 @@
         "videt": "zavřená ocelová vrata"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; od Noise vede šipka k Alarm. K Výhře a Prohře žádná šipka nevede a mezi horní řadou a Noise také ne.",
+    "sipky": "přesně tři šipky bez nápisů: 1 → 2, 2 → 3 a od Noise k Alarm. Žádná další šipka, ani zpětná; k Výhře, Prohře a mezi horní řadou a Noise žádná nevede.",
     "poznamka": "Alarm spustí také Explosion nebo Enemies, kteří tě uvidí při Surveillance."
   }
 }

@@ -6,7 +6,7 @@
   "alt": "Schéma Set a Watch – noc: hod, Camp, Watch, zbylé nestvůry, další místo, poslední noc a prohra",
   "schema": {
     "nadpis": "Noc po noci",
-    "usporadani": "nahoře pět očíslovaných rámečků ve smyčce po směru hodin, dole vlevo rámeček Poslední noc a dole vpravo rámeček Prohra",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě zleva doprava, dole vlevo rámeček Prohra a dole vpravo pod rámečkem 5 rámeček Poslední noc",
     "ramecky": [
       {
         "nadpis": "1 Hod",
@@ -44,7 +44,7 @@
         "videt": "vyhaslé ohniště"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 a od 5 zpět k 1; od kroku 5 vede jedna šipka k rámečku Poslední noc; k rámečku Prohra žádná šipka nevede.",
+    "sipky": "přesně pět šipek bez nápisů: 1 → 2, 2 → 3, 3 → 4, 4 → 5 a od 5 dolů k rámečku Poslední noc. Žádná další šipka, ani zpětná; k rámečku Prohra žádná nevede.",
     "poznamka": "Každý Adventurer musí v prvních osmi nocích odpočívat přesně dvakrát."
   }
 }

@@ -49,6 +49,6 @@
         "videt": "zhasnutá baterka"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 a od 5 zpět k 1; od 5 vede jedna šipka k Finále. K rámečkům Výhra a Prohra nevede žádná šipka."
+    "sipky": "přesně pět šipek bez nápisů: 1 → 2, 2 → 3, 3 → 4, 4 → 5 a od 5 k rámečku Finále. Žádná další šipka, ani zpětná."
   }
 }

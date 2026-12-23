@@ -44,6 +44,6 @@
         "videt": "robot se zvednutými pažemi"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5 a od 3 dolů k Body. Od 5 nevede šipka zpět a ke Konci hry žádná šipka nevede."
+    "sipky": "přesně pět šipek bez nápisů: 1 → 2, 2 → 3, 3 → 4, 4 → 5 a od 3 dolů k Body. Žádná další šipka, ani zpětná; ke Konci hry žádná nevede."
   }
 }

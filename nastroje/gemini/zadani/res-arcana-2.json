@@ -39,6 +39,6 @@
         "videt": "mág na vrcholu věže"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 zpět k 1; od 2 dolů k Akcím po jedné; od 3 dolů ke Konci hry. K rámečku Vynechání tahu žádná šipka nevede."
+    "sipky": "přesně čtyři šipky bez nápisů: 1 → 2, 2 → 3, od 2 dolů k Akcím po jedné, od 3 dolů ke Konci hry. Žádná další šipka, ani zpětná; k rámečku Vynechání tahu žádná nevede."
   }
 }

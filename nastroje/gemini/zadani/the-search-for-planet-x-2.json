@@ -44,6 +44,6 @@
         "videt": "zářící planeta"
       }
     ],
-    "sipky": "od rámečku Kdo hraje vedou šipky bez nápisů ke čtyřem akcím, od akcí k Pootočení Země a od něj oblouk zpět ke Kdo hraje. Ke Konci hry vede jen jedna šipka od Lokalizace X."
+    "sipky": "přesně tři šipky bez nápisů: jedna od rámečku Kdo hraje doprava k celému sloupci čtyř akcí, jedna od celého sloupce akcí doprava k Pootočení Země a jedna od Lokalizace X dolů ke Konci hry. Mezi akcemi navzájem žádná šipka není a zpětná také ne."
   }
 }

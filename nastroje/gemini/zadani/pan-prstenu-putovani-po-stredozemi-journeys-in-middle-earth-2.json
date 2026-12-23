@@ -39,7 +39,7 @@
         "videt": "táborový oheň a stan"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 a od 3 obloukem zpět k 1; od rámečku Výhra i Prohra vede šipka k Táboru. Od fází k Výhře a Prohře žádná šipka nevede.",
+    "sipky": "přesně dvě šipky bez nápisů: 1 → 2 a 2 → 3. Žádná další šipka, ani zpětná, ani mezi rámečky dolní řady.",
     "poznamka": "Průzkum ubírá neprozkoumané díly, a tím zpomaluje růst hrozby."
   }
 }
