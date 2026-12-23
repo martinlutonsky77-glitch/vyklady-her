@@ -1,0 +1,39 @@
+{
+  "hra": "Mars: Teraformace",
+  "styl": "vědecká sci-fi o přeměně Marsu, rezavě červená planeta, modré oceány, svěží zeleň, bílé kopule měst, lesklé kovové kostičky surovin",
+  "rekvizity": "jedna hráčka v oranžovém kombinézovém overalu korporace (vždy stejná) u stolu; herní deska s kulatým Marsem ze šestiúhelníkových polí; deska hráčky se šesti políčky surovin; karty projektů s obrázkem bez textu; malé průhledné zelené kostky hráčky",
+  "povolene": "číslo 1 a číslo 2 na žetonu generace",
+  "alt": "Komiks Mars: Teraformace – první generace: korporace a karty, zahrání karty, další akce, pas, produkce a výzkum druhé generace",
+  "komiks": [
+    {
+      "nadpis": "Korporace",
+      "videt": "Hráčka drží kartu korporace a z vějíře karet projektů si vybírá, které si nechá; vedle leží mince. Na stole deska s holým červeným Marsem.",
+      "veta": "Vybereš korporaci a koupíš si karty, každou za 3 megakredity."
+    },
+    {
+      "nadpis": "Zahraná karta",
+      "videt": "Hráčka vykládá kartu projektu s obrázkem elektrárny a platí mincemi.",
+      "veta": "Zaplatíš cenu karty a zvýšíš si produkci."
+    },
+    {
+      "nadpis": "Další akce",
+      "videt": "Hráčka pokládá na planetu jeden zelený šestiúhelník s lesem.",
+      "veta": "Zahraješ další kartu nebo standardní projekt, třeba zeleň."
+    },
+    {
+      "nadpis": "Pas",
+      "videt": "Hráčka odkládá zbylé karty lícem dolů a zvedá dlaň na znamení, že už nehraje.",
+      "veta": "Když už nechceš hrát, pasuješ a čekáš na konec generace."
+    },
+    {
+      "nadpis": "Produkce",
+      "videt": "Na desce hráčky se fialové kostky energie přesouvají šipkou do políčka tepla s plamenem; vedle přibývají mince a nové suroviny.",
+      "veta": "Energie se změní na teplo, pak dostaneš suroviny a megakredity."
+    },
+    {
+      "nadpis": "Další generace",
+      "videt": "Žeton generace se posouvá z 1 na 2, hráčka drží v ruce přesně čtyři nové karty ve vějíři.",
+      "veta": "V druhé generaci si lízneš 4 karty a koupíš si ty, které chceš."
+    }
+  ]
+}

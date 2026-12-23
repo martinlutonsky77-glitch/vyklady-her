@@ -1,0 +1,65 @@
+{
+  "hra": "Heat: Pedal to the Metal",
+  "styl": "závody formulí v šedesátých letech, retro plakát, krémové pozadí, sytá červená a žlutá, doutníkové závodní vozy, sluneční světlo",
+  "rekvizity": "řadicí páka, karta rychlosti, červené závodní auto, rudá karta s plamenem, zatáčka",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Heat – tah v devíti krocích, čtyři povinné jsou zvýrazněné, a oběh karet Heat",
+  "schema": {
+    "nadpis": "Tah v devíti krocích",
+    "usporadani": "devět rámečků v mřížce 3×3 očíslovaných po řádcích zleva doprava, rámečky 1, 2, 3 a 9 mají žluté pozadí, rámečky 4, 5, 6, 7 a 8 mají bílé pozadí; pod mřížkou pás s rámečkem Oběh karet Heat",
+    "ramecky": [
+      {
+        "nadpis": "1 Řazení",
+        "text": "O jeden stupeň zdarma, o dva za 1 kartu Heat.",
+        "videt": "řadicí páka"
+      },
+      {
+        "nadpis": "2 Karty",
+        "text": "Zahraješ tolik karet, kolikátý máš stupeň.",
+        "videt": "karty lícem dolů"
+      },
+      {
+        "nadpis": "3 Pohyb",
+        "text": "Sečteš karty a popojedeš, první jede přední auto.",
+        "videt": "červené auto"
+      },
+      {
+        "nadpis": "4 Adrenalin",
+        "text": "Pomáhá poslednímu autu.",
+        "videt": "srdce"
+      },
+      {
+        "nadpis": "5 Reakce",
+        "text": "Použiješ ochlazení nebo boost.",
+        "videt": "sněhová vločka"
+      },
+      {
+        "nadpis": "6 Větrný pytel",
+        "text": "Vedle auta nebo hned za ním smíš o 2 pole dál.",
+        "videt": "dvě auta za sebou"
+      },
+      {
+        "nadpis": "7 Kontrola zatáčky",
+        "text": "Za každý bod nad limit zaplatíš 1 kartu Heat.",
+        "videt": "zatáčka"
+      },
+      {
+        "nadpis": "8 Odhození",
+        "text": "Odhodíš karty, které nechceš.",
+        "videt": "odhozená karta"
+      },
+      {
+        "nadpis": "9 Doplnění",
+        "text": "Dobereš si do 7 karet.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "Oběh karet Heat",
+        "text": "Z motoru jdou na odhazovací hromádku, pak do balíčku a do ruky. Zpět na motor je vrátí ochlazení.",
+        "videt": "motor, hromádka, balíček a ruka v kruhu se šipkami"
+      }
+    ],
+    "sipky": "mezi kroky nejsou žádné šipky, pořadí ukazují čísla; jen v rámečku Oběh karet Heat jsou čtyři šipky v kruhu.",
+    "poznamka": "Žluté kroky jsou povinné, ostatní přijdou jen někdy."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "hra": "Heat: Pedal to the Metal",
+  "styl": "závody formulí v šedesátých letech, retro plakát, krémové pozadí, sytá červená a žlutá, doutníkové závodní vozy, sluneční světlo",
+  "rekvizity": "jeden závodník v bílé kombinéze a červené přilbě (vždy stejný) a jeho červené závodní auto bez čísla; hráčská deska s řadicí pákou a místem pro karty motoru; karty rychlosti s jedním velkým číslem; rudé karty Heat s plamenem bez textu; závodní dráha rozdělená na pole",
+  "povolene": "římské číslice I a II u řadicí páky, čísla 4 a 2 na dvou kartách rychlosti a číslo 5 na značce u zatáčky",
+  "alt": "Komiks Heat – první tah: řazení na druhý stupeň, dvě karty, pohyb o 6 polí, kontrola zatáčky s limitem 5, zaplacení karty Heat a doplnění ruky",
+  "komiks": [
+    {
+      "nadpis": "Řazení",
+      "videt": "Závodník přehazuje řadicí páku ze stupně I na stupeň II.",
+      "veta": "Přeřadíš o jeden stupeň zdarma, třeba z I. na II."
+    },
+    {
+      "nadpis": "Karty",
+      "videt": "Závodník pokládá na stůl přesně dvě karty lícem dolů.",
+      "veta": "Na II. stupni zahraješ dvě karty lícem dolů."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Dvě odkryté karty rychlosti, jedna s číslem 4 a druhá s číslem 2; červené auto vyráží po dráze.",
+      "veta": "Karty odkryješ a sečteš: 4 a 2, auto jede o 6 polí."
+    },
+    {
+      "nadpis": "Zatáčka",
+      "videt": "Červené auto projíždí zatáčkou přes čáru, u čáry stojí kulatá značka s číslem 5.",
+      "veta": "Zatáčka má limit 5 a ty jedeš 6, tedy o 1 víc."
+    },
+    {
+      "nadpis": "Platba",
+      "videt": "Závodník přesouvá jednu rudou kartu s plamenem z motoru na odhazovací hromádku.",
+      "veta": "Za 1 bod navíc zaplatíš jednu kartu Heat z motoru."
+    },
+    {
+      "nadpis": "Doplnění",
+      "videt": "Závodník drží vějíř karet a bere další kartu z balíčku.",
+      "veta": "Dobereš si do sedmi karet a jede další auto."
+    }
+  ]
+}

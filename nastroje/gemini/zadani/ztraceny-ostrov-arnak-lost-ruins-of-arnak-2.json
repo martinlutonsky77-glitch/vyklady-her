@@ -1,0 +1,45 @@
+{
+  "hra": "Ztracený ostrov Arnak",
+  "styl": "dobrodružná archeologická výprava ve stylu třicátých let, tropická džungle, kamenné ruiny a sochy, teplé zlaté světlo, tyrkysové moře",
+  "rekvizity": "kompas, mince, karta, lupa, stan, kamenná socha strážce, měsíc",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Ztracený ostrov Arnak – čtyři kroky kola, sedm hlavních akcí a konec hry po pátém kole",
+  "schema": {
+    "nadpis": "Kolo na ostrově Arnak",
+    "usporadani": "vlevo pod sebou čtyři očíslované rámečky kroků kola, vpravo velký rámeček Hlavní akce se sedmi stejně velkými ikonkami, dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Dolíznutí",
+        "text": "Každý si dolízne do 5 karet.",
+        "videt": "karty"
+      },
+      {
+        "nadpis": "2 Tahy",
+        "text": "V tahu uděláš jednu hlavní akci a libovolně volných akcí.",
+        "videt": "figurka archeologa"
+      },
+      {
+        "nadpis": "3 Pasování",
+        "text": "Kdo pasuje, v tomto kole už nehraje. Kolo končí, až pasují všichni.",
+        "videt": "odložené karty"
+      },
+      {
+        "nadpis": "4 Konec kola",
+        "text": "Archeologové se vrátí, karty zamícháš dospodu balíčku a doplní se nabídka.",
+        "videt": "stan a měsíc"
+      },
+      {
+        "nadpis": "Hlavní akce",
+        "text": "Prohledat lokalitu, objevit lokalitu, porazit strážce, koupit kartu, zahrát kartu, bádat, nebo pasovat.",
+        "videt": "sedm ikonek bez popisků: figurka, kompas, kamenný strážce, mince, karta, lupa, zvednutá dlaň"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 5. kole se archeologové vrátí a sečtou se body.",
+        "videt": "úplněk nad chrámem"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 zpět k 1; od kroku 2 vede šipka k rámečku Hlavní akce; od kroku 4 ke Konci hry.",
+    "poznamka": "Za archeologa z lokality se strážcem si na konci kola vezmeš kartu Strachu."
+  }
+}

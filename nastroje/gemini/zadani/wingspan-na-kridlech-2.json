@@ -1,0 +1,50 @@
+{
+  "hra": "Na křídlech",
+  "styl": "jemné přírodovědné akvarely ptáků, pastelové barvy, krémový papír, dřevěné krmítko ve tvaru budky, pastelová vajíčka",
+  "rekvizity": "akvarelový ptáček, modrá akční kostička, vajíčko, karta ptáka, žeton potravy",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Na křídlech – tah se čtyřmi akcemi, efekty ptáků, konec kola a bodování po čtvrtém kole",
+  "schema": {
+    "nadpis": "Tah, kolo a konec hry",
+    "usporadani": "nahoře v řadě čtyři stejně velké rámečky akcí, první tři zleva (Lesy, Lučiny, Mokřady) spojuje zespodu společná svorka, čtvrtý vpravo (Vyložení ptáka) stojí samostatně s mezerou; dole vlevo pod svorkou rámeček Efekty ptáků, dole uprostřed Konec kola, dole vpravo Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "Lesy: potrava",
+        "text": "Vezmeš kostky z krmítka a k nim žetony potravy.",
+        "videt": "krmítko"
+      },
+      {
+        "nadpis": "Lučiny: vejce",
+        "text": "Vezmeš vejce a položíš je na své ptáky.",
+        "videt": "tři vajíčka"
+      },
+      {
+        "nadpis": "Mokřady: karty",
+        "text": "Dobereš karty z víka nebo z balíčku.",
+        "videt": "dvě karty"
+      },
+      {
+        "nadpis": "Vyložení ptáka",
+        "text": "Zaplatíš potravu a vejce a dáš kartu do řady jejího biotopu.",
+        "videt": "karta ptáka"
+      },
+      {
+        "nadpis": "Efekty ptáků",
+        "text": "Po akci v řadě smíš využít efekty jejích ptáků zprava doleva.",
+        "videt": "tři ptáčci na větvi, žádná šipka"
+      },
+      {
+        "nadpis": "Konec kola",
+        "text": "Uklidíte kostičky, vyhodnotíte veřejný úkol a vyměníte 3 karty na víku.",
+        "videt": "kostičky"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 4. kole sečtete body a vyhrává nejvyšší součet.",
+        "videt": "zápisník"
+      }
+    ],
+    "sipky": "přesně tři šipky bez nápisů: jedna od společné svorky dolů k rámečku Efekty ptáků, jedna od Efektů ptáků doprava ke Konci kola, jedna od Konce kola doprava ke Konci hry. U rámečku Vyložení ptáka není žádná šipka.",
+    "poznamka": "Při vyložení ptáka se efekty řady nespouštějí. Kola jsou čtyři a mají 8, 7, 6 a 5 tahů."
+  }
+}

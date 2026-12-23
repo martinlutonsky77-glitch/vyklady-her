@@ -1,0 +1,38 @@
+{
+  "hra": "Na křídlech",
+  "styl": "jemné přírodovědné akvarely ptáků, pastelové barvy, krémový papír, dřevěné krmítko ve tvaru budky, pastelová vajíčka",
+  "rekvizity": "jedna hráčka ornitoložka v zeleném svetru (vždy stejná); její voliéra, tedy deska se třemi vodorovnými řadami shora: lesy, lučiny, mokřady; karty ptáků s obrázkem bez textu; modré akční kostičky; dřevěné krmítko s velkými kostkami potravy; kulaté žetony potravy",
+  "alt": "Komiks Na křídlech – výběr karet, zaplacení potravy, vyložení ptáka, opatřování potravy, efekty ptáků zprava doleva, konec kola",
+  "komiks": [
+    {
+      "nadpis": "Výběr karet",
+      "videt": "Hráčka vybírá z pěti karet ptáků, dvě si nechává a odkládá za ně dva žetony potravy.",
+      "veta": "Za každou ponechanou kartu ptáka odhodíš 1 žeton potravy."
+    },
+    {
+      "nadpis": "Cena ptáka",
+      "videt": "Hráčka drží jednu kartu ptáka a odevzdává do společného banku žeton potravy s obilným klasem.",
+      "veta": "Prvního ptáka zaplatíš potravou, v prvním sloupci nestojí vejce."
+    },
+    {
+      "nadpis": "Vyložení",
+      "videt": "Pohled shora na voliéru: karta ptáka leží v horní lesní řadě úplně vlevo, v prvním sloupci. Modrá kostička leží přesně nad touto kartou, na horním okraji desky ve stejném prvním sloupci. Ostatní pole jsou prázdná.",
+      "veta": "Ptáka dáš do řady jeho biotopu a kostičku do záhlaví sloupce."
+    },
+    {
+      "nadpis": "Potrava",
+      "videt": "Hráčka bere jednu kostku z misky dřevěného krmítka, druhou rukou bere z banku žeton stejné potravy; její modrá kostička leží v lesní řadě.",
+      "veta": "V dalším tahu vezmeš z krmítka kostku a z banku její žeton."
+    },
+    {
+      "nadpis": "Efekty ptáků",
+      "videt": "Detail lesní řady se dvěma kartami ptáků vlevo, karty jemně svítí; nad kartami míří tlustá šipka zprava doleva. Hráčka přidržuje modrou kostičku vpravo od karet v téže lesní řadě.",
+      "veta": "Pak využiješ efekty svých ptáků v této řadě zprava doleva."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Hráčka sbírá kostičky z voliéry a jednu kostičku pokládá na desku úkolů.",
+      "veta": "Po všech kostičkách kolo končí a hodnotí se veřejný úkol."
+    }
+  ]
+}

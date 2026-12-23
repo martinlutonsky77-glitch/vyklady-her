@@ -1,0 +1,40 @@
+{
+  "hra": "Mars: Teraformace",
+  "styl": "vědecká sci-fi o přeměně Marsu, rezavě červená planeta, modré oceány, svěží zeleň, bílé kopule měst, lesklé kovové kostičky surovin",
+  "rekvizity": "rezavě červený Mars s krátery, karty, kostky surovin, mince",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Mars: Teraformace – generace ve čtyřech fázích se opakuje, dokud nejsou teplota, kyslík a oceány na maximu, pak bodování",
+  "schema": {
+    "nadpis": "Generace ve čtyřech fázích",
+    "usporadani": "čtyři velké rámečky v kruhu, uprostřed kruhu planeta Mars: celá rezavě červená pouštní koule s krátery, bez kontinentů a bez podoby Země, jen s jedním malým jezírkem a jednou malou bílou kopulí; pod kruhem široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Pořadí hráčů",
+        "text": "První hráč se posune a generace stoupne o 1.",
+        "videt": "žeton prvního hráče"
+      },
+      {
+        "nadpis": "2 Výzkum",
+        "text": "Lízneš 4 karty a koupíš libovolný počet, každou za 3 megakredity.",
+        "videt": "čtyři karty"
+      },
+      {
+        "nadpis": "3 Akce",
+        "text": "Hrajete dokola po 1 nebo 2 akcích, dokud všichni nepasují.",
+        "videt": "karta a zelený šestiúhelník"
+      },
+      {
+        "nadpis": "4 Produkce",
+        "text": "Energie se změní na teplo, pak všichni dostanou suroviny a megakredity.",
+        "videt": "kostka energie a plamen"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Teplota, kyslík i oceány jsou na maximu: generace se dohraje a sčítají se body.",
+        "videt": "teploměr, bublina kyslíku a vlna oceánu"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 zpět k 1; od fáze 4 vede jedna šipka dolů ke Konci hry.",
+    "poznamka": "V první generaci se výzkum přeskakuje."
+  }
+}

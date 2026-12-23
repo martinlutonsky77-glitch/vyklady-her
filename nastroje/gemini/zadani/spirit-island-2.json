@@ -1,0 +1,65 @@
+{
+  "hra": "Spirit Island",
+  "styl": "mystický tropický ostrov, zářící duchové přírody z vody, listí a světla, syté tyrkysové a zelené barvy, vetřelci jako bílé plastové figurky",
+  "rekvizity": "zářící duch vody, žeton energie, karta síly, bílá figurka osady, slunce s měsícem",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Spirit Island – pět fází kola, cesta karty vetřelců průzkum, stavba, pustošení a konec hry",
+  "schema": {
+    "nadpis": "Kolo v pěti fázích",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě spojených šipkami, uprostřed pás se třemi rámečky Průzkum, Stavba, Pustošení, dole vlevo rámeček Výhra a dole vpravo rámeček Prohra",
+    "ramecky": [
+      {
+        "nadpis": "1 Duchové",
+        "text": "Vyberete růst, získáte energii a zaplatíte karty.",
+        "videt": "zářící duch"
+      },
+      {
+        "nadpis": "2 Rychlé síly",
+        "text": "Vyhodnotíte rychlé karty a vrozené síly.",
+        "videt": "blesk"
+      },
+      {
+        "nadpis": "3 Vetřelci",
+        "text": "Nejdřív strach, pak pustošení, stavba a průzkum.",
+        "videt": "bílá figurka"
+      },
+      {
+        "nadpis": "4 Pomalé síly",
+        "text": "Vyhodnotíte pomalé karty a vrozené síly.",
+        "videt": "list"
+      },
+      {
+        "nadpis": "5 Čas plyne",
+        "text": "Odhodíte zahrané karty a smažete poškození.",
+        "videt": "slunce a měsíc"
+      },
+      {
+        "nadpis": "Průzkum",
+        "text": "V tomto kole karta určí, kam přijdou průzkumníci.",
+        "videt": "bílý průzkumník"
+      },
+      {
+        "nadpis": "Stavba",
+        "text": "V dalším kole tatáž karta určí, kde se staví.",
+        "videt": "bílý domek"
+      },
+      {
+        "nadpis": "Pustošení",
+        "text": "O kolo později určí, kde se pustoší.",
+        "videt": "uschlý strom"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Strach zvyšuje úroveň hrůzy a ta usnadňuje podmínku výhry.",
+        "videt": "fialový žeton strachu"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Duch bez přítomnosti, příliš mnoho pustiny nebo prázdný balíček vetřelců.",
+        "videt": "šedý žeton pustiny"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 → 5; v prostředním pásu Průzkum → Stavba → Pustošení.",
+    "poznamka": "Podle karet vetřelců víte dopředu, kde hrozí nebezpečí."
+  }
+}

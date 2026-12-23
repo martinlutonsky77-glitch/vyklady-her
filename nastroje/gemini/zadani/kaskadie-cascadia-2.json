@@ -1,0 +1,50 @@
+{
+  "hra": "Kaskádie",
+  "styl": "klidná malovaná příroda severozápadu Ameriky, hory, jehličnaté lesy, zlaté prérie, modré řeky, dřevěné kulaté žetony zvířat",
+  "rekvizity": "šestiúhelníkový dílek krajiny, žeton lišky, šiška, plátěný sáček",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Kaskádie – tah v pěti krocích, využití šišky a konec hry",
+  "schema": {
+    "nadpis": "Tah v pěti krocích",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě spojených šipkami, rámeček 4 je zvýrazněný silným oranžovým okrajem, dole vlevo rámeček Šiška a dole vpravo rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Přemnožení",
+        "text": "Čtyři stejná zvířata se vymění vždy, tři stejná jen když chceš.",
+        "videt": "čtyři stejné žetony medvěda"
+      },
+      {
+        "nadpis": "2 Výběr",
+        "text": "Vezmeš jednu dvojici, dílek i zvíře.",
+        "videt": "dílek a žeton"
+      },
+      {
+        "nadpis": "3 Dílek",
+        "text": "Přiložíš ho ke své krajině.",
+        "videt": "dva dílky u sebe"
+      },
+      {
+        "nadpis": "4 Zvíře",
+        "text": "Položíš ho na kterýkoli volný dílek s jeho symbolem.",
+        "videt": "žeton lišky na dílku"
+      },
+      {
+        "nadpis": "5 Doplnění",
+        "text": "Doplníš dílek z hromádky a zvíře ze sáčku.",
+        "videt": "plátěný sáček"
+      },
+      {
+        "nadpis": "Šiška",
+        "text": "Zaplatíš jí za volný výběr dílku i zvířete nebo za výměnu žetonů. Nevyužitá je 1 bod.",
+        "videt": "šiška"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Každý odehraje 20 tahů a sečte zvířata, největší oblasti a šišky.",
+        "videt": "bodovací bloček"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou mezi kroky 1 → 2 → 3 → 4 → 5; ze šišky vede šipka ke kroku 2.",
+    "poznamka": "Zvíře nemusíš dát na dílek, který jsi právě vzal."
+  }
+}

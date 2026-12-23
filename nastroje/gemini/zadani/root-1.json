@@ -1,0 +1,38 @@
+{
+  "hra": "Root",
+  "styl": "pohádkový podzimní les s roztomilými zvířecími bojovníky, teplá oranžová, okrová a tmavě zelená, ilustrace s tlustým tmavým obrysem jako z dětské knihy",
+  "rekvizity": "Markýza z Kocourova, oranžová kočka v čepici s peřím a plášti (vždy stejná); malí oranžoví kočičí bojovníci jako dřevěné figurky; mapa lesa s kruhovými mýtinami spojenými cestami; kamenná pevnost; budovy pila, dílna a sídlo verbíře; dřevěná polínka",
+  "alt": "Komiks Root – první tah Markýzy z Kocourova: příprava, dřevo, výroba, verbování, stavba, dobrání karet",
+  "komiks": [
+    {
+      "nadpis": "Příprava",
+      "videt": "Markýza ukazuje na mapu lesa. V rohu stojí pevnost a kolem ní pila, dílna a sídlo verbíře. Na mýtinách stojí po jednom kočičím bojovníkovi, opačný roh je prázdný.",
+      "veta": "Markýza začíná v rohu mapy a má bojovníky skoro všude."
+    },
+    {
+      "nadpis": "Rozbřesk",
+      "videt": "Východ slunce nad lesem, vedle pily na mýtině leží jedno nové polínko.",
+      "veta": "Na mýtinu s pilou položíš jedno dřevo."
+    },
+    {
+      "nadpis": "Výroba",
+      "videt": "Markýza u dílny drží jednu kartu bez textu, z dílny vychází hotová kožená bota.",
+      "veta": "Ve dne aktivuješ dílnu a vyrobíš kartu z ruky."
+    },
+    {
+      "nadpis": "Verbování",
+      "videt": "U sídla verbíře přibývá jeden nový kočičí bojovník, Markýza ho vítá.",
+      "veta": "První akcí přidáš bojovníka ke každému sídlu verbíře."
+    },
+    {
+      "nadpis": "Stavba",
+      "videt": "Kočičí bojovníci staví na mýtině novou pilu, jedno polínko mizí jako platba.",
+      "veta": "Druhou akcí postavíš stavbu a zaplatíš ji dřevem."
+    },
+    {
+      "nadpis": "Večer",
+      "videt": "Noc s měsícem, Markýza u svíčky přidává jednu novou kartu do vějíře v tlapce.",
+      "veta": "Po třetí akci dobereš kartu a v ruce ti zůstane nejvýš 5 karet."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Ztracený ostrov Arnak",
+  "styl": "dobrodružná archeologická výprava ve stylu třicátých let, tropická džungle, kamenné ruiny a sochy, teplé zlaté světlo, tyrkysové moře",
+  "rekvizity": "jedna hráčka archeoložka v klobouku a khaki košili (vždy stejná); dvě dřevěné figurky archeologů červené barvy; hráčská deska se dvěma stany; karty s obrázkem bez textu a malým symbolem boty; mapa ostrova s lokalitami",
+  "alt": "Komiks Ztracený ostrov Arnak – hlavní akce Prohledání lokality: dobrání karet, výběr lokality, zaplacení cesty, přesun archeologa, efekt lokality, konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Karty",
+      "videt": "Hráčka drží v ruce vějíř přesně pěti karet, před ní deska se dvěma červenými figurkami ve stanech.",
+      "veta": "Na začátku kola si dolízneš do pěti karet."
+    },
+    {
+      "nadpis": "Lokalita",
+      "videt": "Hráčka ukazuje prstem na mapě ostrova prázdné pole u tábora v džungli, u pole je symbol boty.",
+      "veta": "Vybereš lokalitu s volným polem a podíváš se na cenu cesty."
+    },
+    {
+      "nadpis": "Cesta",
+      "videt": "Hráčka vykládá před sebe jednu kartu se symbolem boty.",
+      "veta": "Cestu zaplatíš symbolem na kartě, efekt karty se nepoužije."
+    },
+    {
+      "nadpis": "Archeolog",
+      "videt": "Hráčka přesouvá jednu červenou figurku ze stanu na své desce na pole lokality; druhá figurka zůstává ve stanu.",
+      "veta": "Archeologa přesuneš ze své desky na pole lokality."
+    },
+    {
+      "nadpis": "Odměna",
+      "videt": "Figurka stojí na lokalitě u ruin, hráčka si bere kompas a minci.",
+      "veta": "Hned vyhodnotíš efekt lokality, třeba získáš suroviny."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Hráčka podává rukou gesto spoluhráči v modré košili, který bere karty a je na řadě.",
+      "veta": "Hlavní akce je v tahu jen jedna, pak hraje další hráč."
+    }
+  ]
+}

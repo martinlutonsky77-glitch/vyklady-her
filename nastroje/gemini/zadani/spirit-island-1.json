@@ -1,0 +1,38 @@
+{
+  "hra": "Spirit Island",
+  "styl": "mystický tropický ostrov, zářící duchové přírody z vody, listí a světla, syté tyrkysové a zelené barvy, vetřelci jako bílé plastové figurky",
+  "rekvizity": "jeden duch řeky ze zářící modré vody (vždy stejný, bez lidské tváře); mapa ostrova s džunglí, horami, pískem a mokřadem; malé kulaté modré žetony přítomnosti ducha; bílé figurky vetřelců: průzkumník a osada (domek); karty sil bez textu; dřevěné chýše domorodců",
+  "alt": "Komiks Spirit Island – jedno kolo ducha: růst, karty, rychlá síla, pustošení, obrana Dahanů, strach",
+  "komiks": [
+    {
+      "nadpis": "Růst",
+      "videt": "Duch pokládá na mapu ostrova jeden nový modrý žeton přítomnosti.",
+      "veta": "Vybereš růst, třeba rozšíříš svou přítomnost na ostrově."
+    },
+    {
+      "nadpis": "Karty sil",
+      "videt": "Duch drží dvě karty sil bez textu a platí za ně zářícími žetony energie.",
+      "veta": "Získáš energii a zaplatíš karty, které chceš zahrát."
+    },
+    {
+      "nadpis": "Rychlá síla",
+      "videt": "Vlna vody od ducha odsouvá bílou figurku průzkumníka z jedné země do sousední.",
+      "veta": "Rychlé síly přijdou na řadu dřív než vetřelci."
+    },
+    {
+      "nadpis": "Pustošení",
+      "videt": "Na suché zemi stojí bílá osada, kolem uschlé stromy, na zemi přibývá jeden šedý žeton pustiny.",
+      "veta": "Vetřelci pustoší: 2 a víc poškození přidá zemi pustinu."
+    },
+    {
+      "nadpis": "Dahanové",
+      "videt": "Domorodí Dahanové u chýší společně brání svou zemi a bílá osada se rozpadá.",
+      "veta": "Přeživší Dahanové vetřelcům poškození vrátí."
+    },
+    {
+      "nadpis": "Strach",
+      "videt": "Bílé figurky vetřelců se vyděšeně krčí před velkým zářícím duchem, na hromádce přibývá fialový žeton strachu.",
+      "veta": "Zničená osada přidá strach a strach vás přiblíží k výhře."
+    }
+  ]
+}

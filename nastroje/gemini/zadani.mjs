@@ -7,7 +7,7 @@ const dir = new URL('./', import.meta.url);
 const nacti = (j) => JSON.parse(readFileSync(new URL(`zadani/${j}.json`, dir), 'utf8'));
 
 const pravidlaTextu = (povolene) =>
-  'Text v obrázku: jen nadpisy a věty uvedené níže, přesně v uvedeném znění, česky, bez překlepů. ' +
+  'Text v obrázku: jen nadpisy a věty uvedené níže, přesně v uvedeném znění, česky, bez překlepů; uvozovky jen vymezují text, do obrázku je nekresli. ' +
   'Žádné jiné nápisy, bubliny, čísla, loga ani popisky na kartách a komponentech' +
   (povolene ? ` (jediná výjimka: ${povolene})` : '') +
   '; karty a komponenty kresli bez čitelného textu. Nic nepřidávej, co v zadání není, a nic nevynechávej.';

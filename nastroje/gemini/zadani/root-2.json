@@ -1,0 +1,50 @@
+{
+  "hra": "Root",
+  "styl": "pohádkový podzimní les s roztomilými zvířecími bojovníky, teplá oranžová, okrová a tmavě zelená, ilustrace s tlustým tmavým obrysem jako z dětské knihy",
+  "rekvizity": "vycházející slunce, polední slunce, měsíc, karta, zvířecí bojovníci (kočka, orel, myš)",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Root – tah ve třech fázích Rozbřesk, Bílý den a Večer, zdroje bodů a konec hry",
+  "schema": {
+    "nadpis": "Tah má tři fáze",
+    "usporadani": "nahoře tři velké rámečky v řadě spojené šipkami, pod nimi tři rámečky se zdroji bodů a úplně dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "Rozbřesk",
+        "text": "Připravíš si tah podle své frakce, třeba získáš dřevo.",
+        "videt": "vycházející slunce nad lesem"
+      },
+      {
+        "nadpis": "Bílý den",
+        "text": "Vyrábíš karty, pohybuješ se, bojuješ a stavíš podle své frakce.",
+        "videt": "polední slunce a dva zvířecí bojovníci"
+      },
+      {
+        "nadpis": "Večer",
+        "text": "Většina frakcí dobere karty a v ruce smí zůstat nejvýš 5.",
+        "videt": "měsíc a karty"
+      },
+      {
+        "nadpis": "Boj",
+        "text": "Za každou odstraněnou stavbu nebo žeton soupeře máš 1 bod.",
+        "videt": "rozbitá stavba"
+      },
+      {
+        "nadpis": "Předměty",
+        "text": "Za vyrobený předmět máš body uvedené na kartě.",
+        "videt": "meč a bota"
+      },
+      {
+        "nadpis": "Tvoje frakce",
+        "text": "Každá frakce má navíc vlastní způsob, jak bodovat.",
+        "videt": "tlapka na praporu"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Vyhrává, kdo má první 30 bodů nebo splní kartu dominance.",
+        "videt": "koruna"
+      }
+    ],
+    "sipky": "šipky bez nápisů vedou Rozbřesk → Bílý den → Večer; od tří rámečků s body (Boj, Předměty, Tvoje frakce) dolů ke Konci hry.",
+    "poznamka": "Co přesně v každé fázi děláš, říká list tvé frakce."
+  }
+}
