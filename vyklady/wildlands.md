@@ -56,7 +56,7 @@ Základní hra sólo nemá, takže si ji vyzkoušíš **ve dvou rukách**: hraje
 - Každá frakce 7 karet, ruce drž odděleně.
 - 🔧 Hlavní myšlenka: karta je mince. Každou utracenou kartu už nemáš na obranu ani na Interrupt (přerušení).
 
-Když se pravidla usadí, zkus sólo scénář z The Ancients ❓ **\[ověřit\]** pravidla v krabici.
+Když se pravidla usadí, zkus sólo scénář z The Ancients (pro jednoho hráče se hraje strana B scénáře).
 
 ## Komiks
 
@@ -139,6 +139,8 @@ Když se pravidla usadí, zkus sólo scénář z The Ancients ❓ **\[ověřit\]
 - [RulesPal: Wildlands](https://rulespal.com/wildlands/rulebook)
 - [Osprey: pravidla základu (PDF)](https://ospreypublishing.com/media/z1fhohrv/wild_rulebook_for_web.pdf)
 - [Osprey: pravidla The Adventuring Party (PDF)](https://ospreypublishing.com/media/vfkb3jpx/wild3_rulebook_lr.pdf)
+- [Osprey: pravidla The Unquiet Dead (PDF)](https://ospreypublishing.com/media/w2xixwpr/wild_tud_rulebook_for_web.pdf)
+- [Order of Gamers: Wildlands, shrnutí pravidel včetně The Ancients (PDF)](https://www.orderofgamers.com/downloads/Wildlands_v2.1.pdf)
 - [Board Game Quest: The Unquiet Dead](https://boardgamequest.com/wildlands-the-unquiet-dead-expansion-review)
 - [Zatu: The Ancients](https://zatu.com/en-us/blogs/reviews/wildlands-the-ancients-review)
 - [Osprey blog: sólo s The Ancients](https://ospreypublishing.com/ca/osprey-blog/2021/wildlands-the-ancients-solo-game-the-lawbringers-take-on-the-phantasm)
@@ -224,7 +226,7 @@ Základní krabice: **Guild (Cech**), **Gnomad**s (Gnomadi), **Lawbringers (Str�
 - 6 figurek (zombie a kostlivci), jen **2 symboly postav**: jedna karta pohne až polovinou frakce.
 - Každá postava má 3 životy. Na sebrání crystal shardu je potřeba **4 karty** místo 3.
 - Divoké akce jsou rozeseté po balíčku, ne na samostatných kartách.
-- Varianta **They Won't Stay Down (Nezůstanou ležet**): vyřazená postava kohokoli se změní v nemrtvého, kterého může kdokoli aktivovat kartou vyřazené postavy. Nemrtví nesbírají střepy, nebodují, nebrání se a za jejich vyřazení není bod ❓ **\[ověřit\]** detaily.
+- Varianta **They Won't Stay Down (Nezůstanou ležet**): vyřazená postava kohokoli se změní v nemrtvého, kterého může kdokoli aktivovat kartou vyřazené postavy. Nemrtví nesbírají střepy, nebodují, nebrání se a za jejich vyřazení není bod. Nemrtví neprovádějí otevřené akce (bez symbolu postavy) a variantu nelze použít, když někdo hraje za Unquiet Dead jako frakci.
 
 ### The Adventuring Party (Dobrodruzi)
 
@@ -235,12 +237,12 @@ Základní krabice: **Guild (Cech**), **Gnomad**s (Gnomadi), **Lawbringers (Str�
 
 ### The Ancients (Prastarí)
 
-- Hratelná frakce božstev se silnými schopnostmi, které platí pálením crystal shardů soupeřů. Vyhrávají jen **5 vyřazeními**, crystal shardy nesbírají. Vyřazený Prastarý dá 2 body ❓ **\[ověřit\]**.
+- Hratelná frakce božstev se silnými schopnostmi, které platí pálením crystal shardů soupeřů. Vyhrávají jen **5 vyřazeními**, crystal shardy nesbírají. Vyřazený Prastarý dá 2 body.
 - Nová oboustranná deska a týmová hra pro 5–6 hráčů.
 - **Sólo a kooperace ve dvou:** 5 scénářů proti minions (přisluhovačům) řízeným dvěma balíčky umělé inteligence; na konci přijde Prastarý jako finální protivník. Vítězství: posbírat sadu, nebo vyřadit protivníka.
 
 ## Hra ve dvou
 
-- Pravidla jsou stejná, cíl je pořád 5 bodů. Map cards posíláte přímo soupeři, takže každý rozhoduje o crystal shardech toho druhého ❓ **\[ověřit\]**, zda není zvláštní pravidlo.
+- Pravidla jsou stejná, cíl je pořád 5 bodů. Map cards posíláte přímo soupeři, takže každý rozhoduje o crystal shardech toho druhého. Žádné zvláštní pravidlo pro dva hráče pravidla základní hry neuvádějí.
 - Ve dvou je hra víc souboj: každý Interrupt míří na jediného soupeře.
 - 💡 Napovídej: „Dobrodruzi jako Encounter dělají ze dvou hráčů hru pro tři.“

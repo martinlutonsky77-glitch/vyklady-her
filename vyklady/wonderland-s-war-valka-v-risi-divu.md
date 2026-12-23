@@ -11,44 +11,45 @@
 
 - České vydání: Válka v Říši divů (Tlama Games), 2–5 hráčů.
 - Rozšíření Úlomky šílenství: 24 obyvatel, 12 karet Čaj a sušenky, 10 úkolů, odměna za první bitvu, zkažená kovárna, žetony „10×“.
-- Pravidla čerpána z anglické verze; české názvy pojmů se můžou lišit ❓ **\[ověřit\]**.
+- Pojmy a pravidla základní hry jsou ověřené podle českých pravidel TLAMA games (viz Zdroje); rozšíření je popsané podle obchodů a přehledů.
 - Další existující rozšíření: Caterpillar & White Queen; ve sbírce není.
 
 ## Rozbor a styl
 
-- Dvě poloviny kola: dýchánek je draft na „kolotoči“ židlí, válka je pokoušení štěstí s pytlíkem (bag building).
-- Hlavní napětí: silné karty dávají úlomky a šílenství; šílenství v pytlíku ubírá jednotky v bitvě.
+- Dvě poloviny kola: dýchánek je draft na „kolotoči“ židlí, válka je pokoušení štěstí se sáčkem (bag building).
+- Hlavní napětí: silné karty dávají úlomky a šílenství; šílenství v sáčku ubírá jednotky v bitvě.
 - Bitvy jsou současné a rychlé, ale chaotické; hra je hlučná a interaktivní.
 - Styl výkladu: cíl → dýchánek → bitva (obrázek) → odměny → konec. Do 15 minut.
 
 ## Časté chyby
 
-- 🔴 **Častá chyba:** přičítat přívržence ke startovní síle.
+- 🔴 **Častá chyba:** přičítat přívržence k počáteční síle.
 - 🔴 **Častá chyba:** zastavit se po prvním žetonu.
 - 🔴 **Častá chyba:** zapomenout na šílenství pro všechny na konci dýchánku.
 - 🔴 **Častá chyba:** odhodit dvojité šílenství odměnou karty; odhazuje se jen obyčejné.
 - 🔴 **Častá chyba:** po odemknutí kovárny použít její efekt hned ve stejné bitvě.
-- 🔴 **Častá chyba:** dávat jedové žetony (Jabberwock) na stopu šílenství.
+- 🔴 **Častá chyba:** dávat žetony otravy (Tlachapoud) na stupnici šílenství.
 
 ## Jádro hry
 
 1. 3 kola: čajový dýchánek, pak fáze války.
-2. Dýchánek: 4 karty (jednotky, žetony, hrady, síla vládce, úkoly) a odchod do krajiny.
-3. Válka: krajina po krajině, žetony z pytlíku, šílenství ubírá jednotky.
-4. Vítěz bitvy: VB + hrad; kovárna vylepšuje pytlík.
+2. Dýchánek: 4 karty (jednotky, žetony, hrady, síla velitele, úkoly) a odchod do oblasti.
+3. Válka: oblast po oblasti, žetony ze sáčku, šílenství ubírá jednotky.
+4. Vítěz bitvy: VB + hrad; vykování vylepšuje sáček.
 5. Konec: VB + hrady + úkoly − úlomky.
 
 ## První hra u stolu
 
 1. Sada spojenců A, bez rozšíření.
-2. Rozdejte frakce s vládci a startovní pytlík (10 žetonů).
+2. Rozdejte frakce s veliteli a počáteční sáček (10 žetonů).
 3. První dýchánek hrajte nahlas, u každé karty řekněte, co dává.
 4. První bitvu odehrajte pomalu a užijte si losování žetonů.
 
-🔧 Začíná ten, kdo naposledy pil čaj. Počáteční úlomky podle pořadí a počtu hráčů najdeš v tabulce v pravidlech ❓ **\[ověřit\]**.
+🔧 Začíná ten, kdo naposledy pil čaj. Počáteční úlomky podle pořadí hráčů: ve 2 hráčích 2 a 1; ve 3 hráčích 3, 2, 1; ve 4 hráčích 3, 2, 2, 1; v 5 hráčích 3, 2, 2, 1 a pátý žádný.
 
 ## Zdroje
 
+- [TLAMA games: Válka v Říši divů, české pravidla (PDF)](https://www.tlamagames.com/user/documents/upload/pravidla/WW_Rulebook_cz%20v.2%20web.pdf)
 - [RulesPal: Wonderland's War](https://rulespal.com/wonderlands-war/rulebook)
 - [Tlama Games: Válka v Říši divů + Úlomky šílenství](https://www.tlamagames.com/en/board-games/valka-v-risi-divu-ulomky-silenstvi-2/)
 - [Hras.cz: Úlomky šílenství](https://www.hras.cz/fantasy-hry/valka-v-rsi-divu-ulomky-silenstvi)
@@ -68,30 +69,30 @@
 | Co | Jak |
 | --- | --- |
 | Cíl | 3 kola, nejvíc VB vyhrává. |
-| Dýchánek | Vládce po směru hodin na volné místo, vzít odměny karty. |
+| Dýchánek | Velitel po směru hodin na volné místo, vzít odměny karty. |
 | Čelo stolu | Zastavit, hodit kostkou úlomků, doplnit karty. |
-| Odchod | Se 4 kartami (ve 2 hráčích 5) vládce do krajiny. |
+| Odchod | Se 4 kartami (ve 2 hráčích 5) velitel do oblasti. |
 | Konec dýchánku | Všichni +1 šílenství, nejvíc úlomků +1 a odhodit polovinu. |
-| Startovní síla | Vládce + obyvatelé + 2 za hrad. Přívrženci 0. |
-| Bitva | Táhnout žetony z pytlíku, šílenství ubírá jednotky. |
+| Počáteční síla | Velitel + obyvatelé + 2 za hrad. Přívrženci 0. |
+| Bitva | Táhnout žetony ze sáčku, šílenství ubírá jednotky. |
 | Zastavení | Až od 2. tahu, potom už nevratně. |
-| Vítěz bitvy | VB krajiny + hrad; druhý polovinu VB. |
-| Kovárna | Za každý aktivní žeton kovárny + políčko kovárny. |
+| Vítěz bitvy | VB oblasti + hrad; druhý polovinu VB. |
+| Kovárna | Za každý aktivní žeton kovárny + symbol kovárny na bojové stupnici. |
 | Konec hry | VB + hrady 3–6 + úkoly − 1 za každý úlomek. |
 
 ## Připomenutí na 2 minuty
 
-- Krajiny se vyhodnocují po směru hodin od značky startovní bitvy.
+- Oblasti se vyhodnocují po směru hodin od figurky první bitvy.
 - V kole II a III začíná ten, kdo má nejméně VB.
 - Za jednu bitvu jde splnit jen 1 skutek.
 
 🔴 **Nejčastěji se zapomíná:**
 
-- přívrženci **nepřidávají sílu**, jen chrání před vypadnutím;
+- přívrženci **nepřidávají sílu**, jen chrání před přestřelením;
 - zastavit se jde **až od druhého** tahu;
 - na konci dýchánku dostává šílenství **každý**;
 - každý úlomek je na konci **−1 VB**;
-- štít se otočí jen při vypadnutí, draftu symbolu nebo schopnosti.
+- štít se otočí jen při přestřelení, draftu symbolu nebo schopnosti.
 
 
 ---
@@ -104,10 +105,10 @@
 
 Hra nemá sólo, takže si ji vyzkoušíš **ve dvou rukách** s pravidly pro 2 hráče: dvě frakce, střídáš tahy.
 
-- Sada spojenců A, desky frakcí otoč stranou pro 2 hráče, jednu krajinu odeber.
-- Každá frakce: startovní pytlík 10 žetonů + 1 kovárna navíc, 4 přívrženci, síla vládce 1.
+- Sada spojenců A, desky frakcí otoč stranou pro 2 hráče, jednu oblast odeber.
+- Každá frakce: počáteční sáček 10 žetonů + 1 žeton kovárny navíc, 14 přívrženců (z toho 4 začínají na stupnici kovárny), síla velitele 1.
 - Rozšíření nech v krabici.
-- 🔧 Hlavní myšlenka: každá silná karta něco stojí (úlomky, šílenství). Hlídej, co si do pytlíku pouštíš.
+- 🔧 Hlavní myšlenka: každá silná karta něco stojí (úlomky, šílenství). Hlídej, co si do sáčku pouštíš.
 
 ## Komiks
 
@@ -117,26 +118,26 @@ Hra nemá sólo, takže si ji vyzkoušíš **ve dvou rukách** s pravidly pro 2 
 
 ## Kolo 1 krok za krokem
 
-1. **Dýchánek:** střídej frakce. Vládce se posune na volné místo s kartou, vezme odměny, přívržence dá do jedné krajiny.
+1. **Dýchánek:** střídej frakce. Velitel se posune na volné místo s kartou, vezme odměny, přívržence dá do jedné oblasti.
 2. Projde-li čelem stolu: zastav, hod kostkou úlomků, doplň karty.
-3. S 5 kartami (ve dvou) jde vládce do krajiny.
+3. S 5 kartami (ve dvou) jde velitel do oblasti.
 4. Konec dýchánku: obě frakce dostanou +1 šílenství; kdo má víc úlomků, dostane ještě +1 a polovinu úlomků odhodí.
 
-💡 Napovídej: „Hrad v krajině dává +2 sílu v každé další bitvě tam i body na konci.“
+💡 Napovídej: „Hrad v oblasti dává +2 sílu v každé další bitvě tam i body na konci.“
 
 ## Bitvy a body
 
-- Krajiny vyhodnocuj po směru hodin od značky startovní bitvy. Spočti startovní sílu: vládce + obyvatelé + 2 za hrad.
-- Obě frakce táhnou žetony. Šílenství jde na stopu a bere jednotky. Od druhého tahu se můžeš zastavit.
-- Vítěz: VB krajiny a hrad (ve dvou hrad až po 2 vítězstvích). Druhý: polovina VB.
-- Kovárna: za každý aktivní žeton kovárny vylepšíš pytlík.
+- Oblasti vyhodnocuj po směru hodin od figurky první bitvy. Spočti počáteční sílu: velitel + obyvatelé + 2 za hrad.
+- Obě frakce táhnou žetony. Šílenství jde na stupnici šílenství a bere jednotky. Od druhého tahu se můžeš zastavit.
+- Vítěz: VB oblasti a hrad (ve dvou hrad až po 2 vítězstvích). Druhý: polovina VB. Ve dvou musíš na 1. i 2. místo aspoň dorovnat místní hnutí odporu (síla 3, 5 a 7 v I., II. a III. kole).
+- Kovárna: za každý aktivní žeton kovárny vylepšíš sáček.
 - Po 3 kolech: VB + hrady + úkoly − úlomky.
 
-⏸️ Pauza: projdi pytlík a spočti, kolik žetonů šílenství v něm teď je.
+⏸️ Pauza: projdi sáček a spočti, kolik žetonů šílenství v něm teď je.
 
 ## Co dál
 
-- Zkus jiné sady spojenců (B–D) a schopnosti vládců.
+- Zkus jiné sady spojenců (B–D) a schopnosti velitelů.
 - Přidej Úlomky šílenství, nejdřív modul Čaj a sušenky.
 - U stolu vysvětluj z taháku a dej spoluhráčům českou pomocnou kartu.
 
@@ -153,36 +154,36 @@ Oct 28, 2026 · @Promens
 
 ## Tahák na stůl
 
-**Vydání:** české (Válka v Říši divů, Tlama Games) + Úlomky šílenství. Pravidla čerpána z anglické verze; české názvy pojmů v krabici se můžou lišit ❓ **\[ověřit\]**.
+**Vydání:** české (Válka v Říši divů, Tlama Games) + Úlomky šílenství. Pojmy základní hry jsou podle českých pravidel.
 
 ### 1. O čem hra je
 
-🗣️ „Jste vládci frakcí Říše divů. Na **čajovém dýchánku** (Tea Party) sbíráte karty: přívržence, spojence a hrady. Pak ve **fázi války** bojujete v 5 krajinách tahem žetonů z pytlíku. Hrajete 3 kola, vyhrává, kdo má nejvíc vítězných bodů (VB).“
+🗣️ „Jste velitelé frakcí Říše divů. Na **čajovém dýchánku** (Tea Party) sbíráte karty: přívržence, spojence a hrady. Pak ve **fázi války** bojujete v 5 oblastech tahem žetonů ze sáčku. Hrajete 3 kola, vyhrává, kdo má nejvíc vítězných bodů (VB).“
 
 ### 2. Čajový dýchánek
 
-- Na tahu posunete vládce po směru hodin na volnou židli s kartou a vezmete její odměny. Získané přívržence dáte do jedné krajiny.
+- Na tahu posunete velitele po směru hodin na volnou židli s kartou a vezmete její odměny. Získané přívržence dáte do jedné oblasti.
 - Kdo projde **čelem stolu**, zastaví se, hodí kostkou úlomků, vezme si tolik úlomků šílenství, kolik padlo, a doplní prázdná místa karet.
-- Se **4 kartami** (ve 2 hráčích 5) odcházíte: vládce postavíte do jedné z 5 krajin.
-- Konec dýchánku: každý dostane 1 žeton šílenství do pytlíku. Kdo má **nejvíc úlomků**, dostane ještě 1 a polovinu úlomků odhodí.
+- Se **4 kartami** (ve 2 hráčích 5) odcházíte: velitele postavíte do jedné z 5 oblastí.
+- Konec dýchánku: každý dostane 1 žeton šílenství do sáčku. Kdo má **nejvíc úlomků**, dostane ještě 1 a polovinu úlomků odhodí.
 
 | Odměna karty | Co dá |
 | --- | --- |
-| Přívrženci (Supporters) | figurky do krajiny; dávají životy, ne sílu |
-| Spojenec (Ally chip) | nový žeton do pytlíku |
-| Hrad (Castle) | do krajiny bez vašeho hradu; +2 síla v bitvě |
-| Síla vládce | +1, max. 6 |
-| Obyvatel Říše divů | figurka do krajiny, nebo 2 žetony předmětů |
+| Přívrženci (Supporters) | figurky do oblasti; dávají životy, ne sílu |
+| Spojenec (Ally chip) | nový žeton do sáčku |
+| Hrad (Castle) | do oblasti bez vašeho hradu; +2 síla v bitvě |
+| Síla velitele | +1, max. 6 |
+| Obyvatel Říše divů | figurka do oblasti, nebo 2 žetony předmětů |
 | Úkol (Quest) | táhnete 1, nebo 2 a 1 odhodíte |
 
 ### 3. Fáze války
 
-1. **Startovní síla:** síla vládce + obyvatelé v krajině + 2 za váš hrad tam.
-2. Krajiny se vyhodnocují po směru hodin od značky startovní bitvy. Bojuje každý, kdo tam má aspoň 1 jednotku.
-3. Všichni zároveň tahají žetony z pytlíku: síla žetonu posune ukazatel na stopě bitvy.
-4. **Žeton šílenství** nepřidá nic, jde na stopu šílenství a ztrácíte tolik jednotek, kolik ukazuje.
-5. Bez jednotek = **vypadnutí** (bust): síla 0, konec. Od druhého tahu se můžete **zastavit**.
-6. Bitva končí, když všichni vypadli nebo se zastavili, nebo někdo dosáhl 25.
+1. **Počáteční síla:** síla velitele + obyvatelé v oblasti + 2 za váš hrad tam.
+2. Oblasti se vyhodnocují po směru hodin od figurky první bitvy. Bojuje každý, kdo tam má aspoň 1 jednotku.
+3. Všichni zároveň tahají žetony ze sáčku: síla žetonu posune ukazatel na bojové stupnici.
+4. **Žeton šílenství** nepřidá nic, jde na stupnici šílenství a ztrácíte tolik jednotek, kolik ukazuje.
+5. Bez jednotek = **přestřelení** (bust): síla 0, konec. Od druhého tahu se můžete **zastavit**.
+6. Bitva končí, když všichni přestřelili nebo skončili, někdo dosáhl 25, nebo zbývá jediný aktivní hráč a je ve vedení.
 
 🔴 **Častá chyba:** počítat přívržence do síly. Jsou to jen „životy“, které šílenství ubírá.
 
@@ -190,15 +191,15 @@ Oct 28, 2026 · @Promens
 
 ### 4. Odměny za bitvu
 
-- **Vítěz:** VB krajiny pro aktuální kolo + hrad, pokud tam ještě není.
+- **Vítěz:** VB oblasti pro aktuální kolo + hrad, pokud tam ještě není.
 - **Druhý:** polovina VB.
 - Shoda na 1. místě: každý si vybere VB, nebo hrad; druhý nedostane nic.
-- **Kovárna (Forge):** vylepšíte pytlík jednou za každý aktivní žeton kovárny + jednou, končíte-li na políčku s kovárnou.
-- **Sázky** (od 3 hráčů): kdo v krajině nebojuje, může vsadit na vítěze. Správně = slabý spojenec, špatně = 1 úlomek.
+- **Kovárna (Forge):** vylepšíte sáček jednou za každý aktivní žeton kovárny + jednou, končíte-li na symbolu kovárny.
+- **Sázky** (od 3 hráčů): kdo v oblasti nebojuje, může vsadit na vítěze. Správně = slabý spojenec, špatně = 1 úlomek.
 
 ### 5. Konec hry
 
-Hra končí po 3 kolech. Sečtěte VB ze stopy + 3–6 VB za každý hrad (podle stopy hradů) + úkoly (skutek 3, cíl 3, obojí bonus 3) **− 1 VB za každý úlomek**. Při shodě vyhrává, kdo má méně úlomků, pak kdo má víc jednotek.
+Hra končí po 3 kolech. Sečtěte VB ze stupnice + 3–6 VB za každý hrad (podle stupnice hradů) + úkoly (skutek 3, cíl 3, obojí bonus 3) **− 1 VB za každý úlomek**. Při shodě vyhrává, kdo má méně úlomků, pak kdo má víc jednotek.
 
 💡 Napovídej: „Úlomky jsou dluh: každý stojí na konci bod a na konci dýchánku může přinést šílenství.“
 
@@ -206,17 +207,17 @@ Hra končí po 3 kolech. Sečtěte VB ze stopy + 3–6 VB za každý hrad (podle
 
 ### Bitva v jednom obrázku
 
-[[obrázek wonderland-s-war-valka-v-risi-divu-2: bitva · tah žetonů z pytlíku]]
+[[obrázek wonderland-s-war-valka-v-risi-divu-2: bitva · tah žetonů ze sáčku]]
 
-Přívrženci sílu nepřidávají, ale chrání před vypadnutím: čím víc jich v krajině máte, tím déle můžete riskovat.
+Přívrženci sílu nepřidávají, ale chrání před přestřelením: čím víc jich v oblasti máte, tím déle můžete riskovat.
 
 ## Úlomky šílenství (Shards of Madness)
 
 | Co přidává | Jak to hraje |
 | --- | --- |
 | 24 nových obyvatel Říše divů | silné efekty ve fázi války kolem získávání, rozdávání a odhazování úlomků, za cenu šílenství |
-| 10 úkolů | nové typy: skutek vládce a dvojitý skutek |
-| Odměna za první bitvu | oboustranná karta pro vítěze startovní bitvy |
+| 10 úkolů | nové typy: skutek velitele a dvojitý skutek |
+| Odměna za první bitvu | oboustranná karta pro vítěze první bitvy |
 | Modul **Čaj a sušenky** (12 karet) | asymetrický začátek: každý začíná s jiným obyvatelem a bonusem |
 | Zkažená kovárna (Corrupted Forge) | alternativní karta kovárny ❓ **\[ověřit\]** |
 | Žetony úlomků „10×“ | hodnota 10 pro velké hromady úlomků |
@@ -228,4 +229,4 @@ Přívrženci sílu nepřidávají, ale chrání před vypadnutím: čím víc j
 
 ## Hra ve dvou (pro přehled)
 
-Jedna krajina se odebere, desky frakcí se otočí na stranu pro 2 hráče, každý bere 5 karet, má navíc 1 žeton kovárny, hrad vyžaduje 2 vítězství a sázky se nehrají.
+Jedna oblast se odebere (určí ji náhodný úkol; úkoly z této oblasti jdou pryč), desky frakcí se otočí na stranu pro 2 hráče, každý bere na dýchánku 5 karet, má v sáčku 1 žeton kovárny navíc a sázky se nehrají. Z obyvatel se odstraní Amulet Vévodkyně a Zajíc Březňák. Hrad vyžaduje 2 vítězství v oblasti (po prvním leží naležato). V bitvě hraje proti vám místní hnutí odporu se silou 3, 5 a 7 v I., II. a III. kole: na 1. i 2. místo ho musíte aspoň dorovnat a bojuje se, i když má v oblasti jednotky jen jeden hráč.

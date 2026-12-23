@@ -14,7 +14,7 @@
 
 ## Kolo 1 krok za krokem
 
-1. **Dober:** redaktor 5 karet, Nixon 4 (šipky iniciativy ukazují k redaktorovi). ❓ Která strana karty iniciativy dává 5, ověř na kartě \[ověřit\].
+1. **Dober:** redaktor 5 karet, Nixon 4 (šipky iniciativy ukazují k redaktorovi). Na začátku hry má iniciativu redaktor, takže v prvním kole dobírá 5 karet.
 2. **Skryté důkazy:** vytáhni 3 důkazy a polož je lícem dolů na pole 0.
 3. **Redaktor hraje první:** zkus hodnotu na důkaz – zeptej se na barvu, otoč, posuň.
 4. **Nixon odpovídá:** hodnotou stáhne hybnost ke sobě.
@@ -44,8 +44,9 @@
 ## Vydání a zdroje
 
 - **Watergate**, autor Matthias Cramer (Frosted Games / Capstone Games). Asymetrická hra pro 2 hráče, karty a přetahování o žetony.
-- ❓ České vydání: vydavatele, délku partie a české názvy pojmů ověř na krabici **\[ověřit\]**.
-- Pravidla: souhrn RulesPal a UltraBoardGames.
+- **Délka partie:** 30–60 minut.
+- ❓ České vydání: vydavatele a české názvy pojmů ověř na krabici **\[ověřit\]**.
+- Pravidla: souhrn RulesPal a UltraBoardGames, kopie anglických pravidel.
 
 ## Rozbor a styl
 
@@ -81,6 +82,8 @@
 - [Watergate – souhrn pravidel (RulesPal)](https://rulespal.com/watergate/rulebook)
 - [Watergate – pravidla (UltraBoardGames)](https://ultraboardgames.com/watergate/game-rules.php)
 - [Watergate (desková hra) – Wikipedia](<https://en.wikipedia.org/wiki/Watergate_(board_game)>)
+- [Watergate – pravidla EN (PDF, kopie na lot.ahml.info)](https://lot.ahml.info/Watergate%20Rules.pdf)
+- [Board Game Arena: Watergate](https://en.boardgamearena.com/gamepanel?game=watergate) (kdo má iniciativu na začátku)
 
 
 ---

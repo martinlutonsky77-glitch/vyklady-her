@@ -1,22 +1,22 @@
 {
   "hra": "Válka v Říši divů",
   "styl": "pohádkově potrhlý čajový dýchánek a bitevní pole, syté fialové, tyrkysové a růžové barvy, obří šálky a houby, zahradní květy",
-  "rekvizity": "látkový pytlík, zlatý žeton, tmavý žeton šílenství, figurka přívržence, malý hrad, kovadlina",
+  "rekvizity": "látkový sáček, zlatý žeton, tmavý žeton šílenství, figurka přívržence, malý hrad, kovadlina",
   "povolene": "čísla uvedená v textech",
-  "alt": "Schéma Válka v Říši divů – startovní síla, tah žetonů, šílenství, konec bitvy a odměny",
+  "alt": "Schéma Válka v Říši divů – počáteční síla, tah žetonů, šílenství, konec bitvy a odměny",
   "schema": {
-    "nadpis": "Bitva s pytlíkem",
-    "usporadani": "nahoře v řadě rámečky 1 Síla a 2 Tah žetonu, pod rámečkem 2 vedle sebe Šílenství, Vypadnutí a Zastavení, dole v řadě Konec bitvy, Vítěz, Druhý a Kovárna",
+    "nadpis": "Bitva se sáčkem",
+    "usporadani": "nahoře v řadě rámečky 1 Síla a 2 Tah žetonu, pod rámečkem 2 vedle sebe Šílenství, Přestřelení a Zastavení, dole v řadě Konec bitvy, Vítěz, Druhý a Kovárna",
     "ramecky": [
       {
-        "nadpis": "1 Startovní síla",
-        "text": "Vládce + obyvatelé + 2 za hrad. Přívrženci sílu nedávají.",
+        "nadpis": "1 Počáteční síla",
+        "text": "Velitel + obyvatelé + 2 za hrad. Přívrženci sílu nedávají.",
         "videt": "koruna a věž"
       },
       {
         "nadpis": "2 Tah žetonu",
         "text": "Všichni zároveň táhnou žeton a posunou sílu.",
-        "videt": "ruka v pytlíku"
+        "videt": "ruka v sáčku"
       },
       {
         "nadpis": "Šílenství",
@@ -24,7 +24,7 @@
         "videt": "tmavý spirálový žeton"
       },
       {
-        "nadpis": "Vypadnutí",
+        "nadpis": "Přestřelení",
         "text": "Bez jednotek máš sílu 0 a končíš.",
         "videt": "spadlá figurka"
       },
@@ -35,26 +35,26 @@
       },
       {
         "nadpis": "Konec bitvy",
-        "text": "Všichni vypadli či zastavili, nebo někdo dosáhl 25.",
+        "text": "Všichni skončili či přestřelili, někdo dosáhl 25, nebo jediný aktivní vede.",
         "videt": "přesýpací hodiny"
       },
       {
         "nadpis": "Vítěz",
-        "text": "VB krajiny a hrad (ve 2 hráčích až po 2 výhrách).",
+        "text": "VB oblasti a hrad (ve 2 hráčích až po 2 výhrách).",
         "videt": "pohár a hrad"
       },
       {
         "nadpis": "Druhý",
-        "text": "Polovina VB krajiny.",
+        "text": "Polovina VB oblasti.",
         "videt": "stříbrná medaile bez textu"
       },
       {
         "nadpis": "Kovárna",
-        "text": "Vylepši pytlík za každý aktivní žeton kovárny.",
+        "text": "Vylepši sáček za každý aktivní žeton kovárny.",
         "videt": "kovadlina"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2; od 2 k Šílenství → Vypadnutí; od 2 k Zastavení; od Vypadnutí i od Zastavení ke Konci bitvy; od Konce bitvy → Vítěz. K rámečkům Druhý a Kovárna žádné šipky nevedou.",
+    "sipky": "šipky bez nápisů vedou 1 → 2; od 2 k Šílenství → Přestřelení; od 2 k Zastavení; od Přestřelení i od Zastavení ke Konci bitvy; od Konce bitvy → Vítěz. K rámečkům Druhý a Kovárna žádné šipky nevedou.",
     "poznamka": "Po 3 kolech: VB + hrady + úkoly − 1 VB za každý úlomek."
   }
 }

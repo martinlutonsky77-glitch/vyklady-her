@@ -155,7 +155,7 @@ Od druhého kola se hraje vždy všech sedm fází. Nově přibude Preparation a
 - **Tisk:** first print má errata sheet a sedm aktualizovaných karet (BackerKit, prosinec 2020). Sheet se mi stáhnout nepodařilo (Dropbox vrátil webovou stránku), a proto jeho obsah neznám. ❓ \[ověřit podle errata sheetu\]
 - **BoardGameGeek:** stránka hry vrátila chybu 403, další pokusy jsem nedělal. Seznam „Pozor na“ proto vychází jen z pravidel, ne z diskusí.
 - **NotebookLM:** sešit k Yedo neznám. Návrh, co do něj nahrát, je v sekci První hra níže.
-- **Videa:** výukové video jsem nenalezl, výklad je psán z pravidel (bez videa).
+- **Videa:** existuje výukový playthrough od JonGetsGames (Yedo: Deluxe, viz Zdroje). Nepřehrál jsem ho, výklad je psán z pravidel.
 - **Rozšíření:** všechny moduly z pravidel (Teahouse, Specialists, Jesuits Bidding, Clan Powers, Shogun Must Die) jsou popsány v záložce Výklad. Balíček (Un)Pleasant Surprise není součástí tohoto výkladu.
 
 ## Rozbor hry a zvolený styl výkladu
@@ -207,7 +207,7 @@ Seznam vychází z pravidel (2nd print). Diskuse z BoardGameGeek se nepodařilo 
 
 - Přečti dvakrát strany 14 až 24 (fáze kola) a jednou Clan board a limity (str. 7), moduly až podle potřeby.
 - Zahraj si 2 až 3 kola sám za dva hráče, abys měl průběh kola v ruce.
-- Video: výukové video k Yedo Deluxe Master Set jsem nenalezl. ❓ \[dohledat\]
+- Video: JonGetsGames má k Yedo: Deluxe tutorial playthrough (viz Zdroje; na YouTube ho najdeš pod „JonGetsGames Yedo Deluxe“).
 - NotebookLM: pokud sešit nemáš, nahraj do něj anglická pravidla 2nd print, errata sheet pro first print a (až budou) odkazy na videa a uložená vlákna z BGG.
 - Po sepsání výkladu nech v NotebookLM zkontrolovat dotazem „Je v tomto výkladu něco v rozporu s pravidly, nebo chybí něco podstatného?“.
 
@@ -232,6 +232,7 @@ Základní slovníček je na kartě Pro hráče. Tady zbytek:
 Otevřeno a přečteno:
 
 - [Yedo Deluxe Master Set, rules EN 2nd print (PDF, nastol.io)](https://nastol.io/storage/games/files/yedo_deluxe_master_set/664727/Yedo_rules_EN_2nd-print.pdf) – přečteno celé, hlavní zdroj výkladu.
+- [Boardgame Stories: Yedo Deluxe Playthrough (video JonGetsGames s tutorialem)](https://boardgamestories.com/playthrough/yedo-deluxe-playthrough/)
 - [BackerKit: project updates (Updated rulebooks and cards plus Errata sheets, 14. 12. 2020)](https://yedo.backerkit.com/hosted_preorders/project_updates) – odkazy na errata sheet a nové karty.
 
 Odkazy z BackerKitu, které se nepodařilo stáhnout (vrátila se webová stránka místo PDF):
@@ -241,7 +242,7 @@ Odkazy z BackerKitu, které se nepodařilo stáhnout (vrátila se webová strán
 - [Updated rulebook 2nd print (Dropbox)](https://www.dropbox.com/s/3atljxpep7v6nxc/Yedo_rules_EN_2ndprint.pdf?dl=0)
 - [Aktualizované karty, přední strany, letter](https://www.dropbox.com/s/pdavys5s441f89w/yedo_ERRATA_for_home_print_CARDS_FRONT_letter_size.pdf?dl=0), [zadní strany](https://www.dropbox.com/s/5o68am8yz6d2wj8/yedo_ERRATA_for_home_print_CARDS_BACK_letter_size.pdf?dl=0)
 
-Nenalezeno nebo nedostupné: BoardGameGeek (403), web boardanddice.com (chyba certifikátu), výukové video.
+Nenalezeno nebo nedostupné: BoardGameGeek (403), web boardanddice.com (chyba certifikátu).
 
 
 ---

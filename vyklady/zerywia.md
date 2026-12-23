@@ -59,7 +59,7 @@ Oficiální FAQ jsem nenašel a BGG jsem neotevíral. Níže jsou místa, na kte
 
 - **Tipy pro první hru:** začněte tutoriálem Path of the Chosen One (Rulebook s. 6). Neprohlížejte Reward karty ve Story balíčcích (s. 11), udrží to překvapení. Začněte s navrženými Saga sadami (s. 15) a nováčkům doporučte Svaru.
 - **Co koučovat:** Rest, když dojdou body; pozor na Taint při odchodu z Murk; nenechávat Prime a Offering nevyužité; Journey tokeny pro Story.
-- **Příprava vysvětlovatele:** přečtěte Rulebook aspoň po s. 32, podívejte se na tutoriálová videa Koliba Games (YouTube; konkrétní odkaz jsem nenašel) a odehrajte 2–3 zkušební kola sám.
+- **Příprava vysvětlovatele:** přečtěte Rulebook aspoň po s. 32, podívejte se na tutoriálová videa Koliba Games (YouTube: How to play Zerywia – [Set up](https://www.youtube.com/watch?v=1hQRBDHqs5w) a [Hero and Actions](https://www.youtube.com/watch?v=M5yjiJ6rudU)) a odehrajte 2–3 zkušební kola sám.
 
 ## Zdroje
 
@@ -69,6 +69,9 @@ Oficiální FAQ jsem nenašel a BGG jsem neotevíral. Níže jsou místa, na kte
 - Download na webu vydavatele: https://www.kolibagames.com/s-projects-basic
 - E-shop vydavatele (produkty a doplňky): https://www.kolibagames.com/zerywia-the-boardgame
 - Doplněk (neoficiální online kopie pravidel): https://rulespal.com/zerywia/rulebook
+- Herald expansions (přepis RulesPal): https://rulespal.com/zerywia-nix-the-lady-of-the-void/rulebook
+- Videa vydavatele: https://www.youtube.com/watch?v=1hQRBDHqs5w a https://www.youtube.com/watch?v=M5yjiJ6rudU
+- Pozn.: 23. 12. 2026 odkazy na kolibagames.com nefungovaly (chyba domény).
 - Gamefound (pledge manager): https://gamefound.com/en/projects/koliba-games/zerywia
 - Kicktraq (základní kampaň): https://www.kicktraq.com/projects/kolibaboardgames/zerywia/
 - Kicktraq (reprint): https://www.kicktraq.com/projects/kolibaboardgames/zerywia-the-board-game-reprint/
@@ -189,7 +192,7 @@ Nejčastěji se zapomíná:
 
 Nauč se hru soló nebo s jedním spoluhráčem na úvodním scénáři **Path of the Chosen One**. Rulebook ho s. 6 doporučuje jako první a jde ho hrát jako samostatné dobrodružství, nebo jako úvod ke kampani Ughmor's Masks.
 
-- Přečti si Rulebook (oficiální PDF zdarma, viz Příprava → Zdroje) aspoň po s. 32 (konec kapitoly Challenge) a podívej se na video tutoriály vydavatele (kanál Koliba Games na YouTube; Rulebook je doporučuje jako hlavní zdroj, konkrétní video jsem nenašel ❓).
+- Přečti si Rulebook (oficiální PDF zdarma, viz Příprava → Zdroje) aspoň po s. 32 (konec kapitoly Challenge) a podívej se na video tutoriály vydavatele (kanál Koliba Games na YouTube; Rulebook je doporučuje jako hlavní zdroj, konkrétně videa How to play Zerywia – [Set up](https://www.youtube.com/watch?v=1hQRBDHqs5w) a [Hero and Actions](https://www.youtube.com/watch?v=M5yjiJ6rudU); obsah jsem nepřehrál).
 - Slož desku ze 4 dílků, doprostřed polož sochu Sventovita s Dawnstones, připrav balíčky Exploration, Gods, Creatures a Items.
 - Vyber si hrdinu. Pro první hru doporučuji Svaru: Rulebook s. 15 navrhuje startovní Saga karty Wholeater's Fang, Quarrel a Kora Hope of Dawn. Vezmi i její Feat kartu (s portrétem na rubu), Mark of Thymor, Character Board a Path Stone.
 - Připrav scénář (Rulebook s. 16–17): hrdina začíná v Cradle, Herald je na Chasm of Oblivion, Murk leží v Shroud, Exis Temple a Hollows, Threat v oblastech bez zvláštního symbolu a ve Stronghold. Balíček Enemy má 18 karet, Breed 12 (skupiny Fiends, Scorned, Drowners, Rotfiends, Upirs). Exploration je základní sada. Soló si na začátku vezmeš navíc jednu libovolnou Saga Base Card.
@@ -403,7 +406,7 @@ Pravidla (s. 3) uvádějí: **true solo mode**, **single scenario**, **campaign*
 - **Into the Wild:** 2 hrdinové (Otok a Asuba), 31 nových Exploration karet, 22 Saga karet. Rulebook uvádí, že jde o exkluzivní obsah odemčený podporovateli kampaní. ❓ \[ověřit v krabici\]
 - **Legends:** 110 karet **Delve Quest**. Stejně exkluzivní obsah kampaní. ❓ \[ověřit v krabici\]
 - **Scorned Renegades:** 4 hrdinové (Kost, Zagra, Asir, Widnur); hrdina Scorned si na začátku vylosuje kartu Scorned. Rulebook je zmiňuje na s. 42. ❓ \[ověřit v krabici\]
-- **Herald expansions:** Rules for Herald Expansions je samostatný PDF soubor (nepodařilo se ho přečíst, obsahuje jen obrázky). E-shop vydavatele nabízí Herald expansions Titan, Nix a Milrod. ❓ \[ověřit\]
+- **Herald expansions:** Titan, Nix a Milrod, každé se svým Heraldem. Ten nahradí Ughmora (model i kartu Heralda), vedle dáte jeho aktivační kartu, karty se symbolem rozšíření zamícháte do odpovídajících balíčků a připravíte kartu Herald and Epic Battle. Každé rozšíření se hraje samostatně, mezi sebou se smí míchat jen Adventure karty. Zdroj: přepis RulesPal (postup je tam podrobně popsaný u Nix).
 - **Další prodávané doplňky:** Pochara (expansion), Wholeater (Dragon Expansion), Thymor Gods Expansion, Scorned (Heroes Expansion), Into the Wild (Heroes Expansion) a promo model Shaggy. E-shop vydavatele prodává základ jako „Zerywia - Kickstarter Edition“ (polská stránka v adrese uvádí „zawiera wszystkie małe dodatki“, tedy včetně všech malých doplňků; pro anglickou verzi jsem to neověřil). Co přesně obsahuje vaše krabice, musíte zkontrolovat. ❓
 - **Scenario Book** (čtyři kampaně) je k dispozici jako PDF zdarma na stránce vydavatele; tištěná verze se prodává zvlášť. ❓ \[ověřit v krabici\]
 

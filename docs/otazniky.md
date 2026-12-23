@@ -72,3 +72,11 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | village-attacks | 7 → 5 | 23. 12. 2026 | léčí se symbolem Magic |
 | viscounts-of-the-west-kingdom-vikomti-zapadniho-kralovstvi | 11 → 5 | 23. 12. 2026 | anglické pojmy podle oficiálních pravidel |
 | viticulture-essential-edition | 6 → 2 | 23. 12. 2026 | nalezena česká pravidla Albi (Vinohrad), pojmy podle nich, Automa, Rhine Valley se nemíchá |
+| watergate | 3 → 2 | 23. 12. 2026 | na začátku má iniciativu redaktor |
+| west-story-a-town-building-game | 8 → 6 | 23. 12. 2026 | video, počet hráčů s Pioneers; oficiální pravidla nejsou na webu |
+| wildlands | 4 → 0 | 23. 12. 2026 | nemrtví, Prastarý za 2 body, hra ve dvou |
+| wonderland-s-war-valka-v-risi-divu | 5 → 2 | 23. 12. 2026 | nalezena česká pravidla, pojmy podle nich (velitel, oblast, sáček, přestřelení), konec bitvy, hra ve dvou |
+| yedo-deluxe-master-set | 8 → 7 | 23. 12. 2026 | video |
+| zerywia | 16 → 14 | 23. 12. 2026 | Herald expansions, videa; web vydavatele nefunguje |
+
+Výběr k obrázkům (FRONTA) je projitý celý; Poslední holka a Břink! V katakombách se hledaly už při doplňování rozšíření.

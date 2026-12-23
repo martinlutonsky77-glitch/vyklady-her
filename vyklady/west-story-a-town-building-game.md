@@ -7,7 +7,7 @@
 
 # Výklad: West Story: A Town Building Game
 
-**Hráči:** 2–4 (základní hra) · ➕ 1–4 s rozšířením Pioneers (sólo a hra proti automatickému soupeři Tom) ❓ [ověřit v pravidlech]
+**Hráči:** 2–4 (základní hra) · ➕ 1–4 s rozšířením Pioneers (sólo a hra proti automatickému soupeři Tom)
 
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
@@ -69,7 +69,7 @@ Po Production hrajete postupně od prvního hráče:
 ### Blok 4 · Konec kola, certifikáty a konec hry
 
 - **Konec kola:** nejbohatší hráč (nejvíc mincí) vezme kostky, stane se prvním hráčem a vezme 1 minci z gold pan. Při shodě se mince zahodí a kostky se posílají doleva k nejbližšímu ze shodných hráčů.
-- **Gold panning:** kdo dosáhne 42 VP nebo víc, vezme si minci z gold pan (pokud tam nějaká je). Tím se hra zkrátí. ❓ [ověřit, zda jen jednou za hru]
+- **Gold panning:** kdo dosáhne 42 VP nebo víc, vezme si minci z gold pan (pokud tam nějaká je). Tím se hra zkrátí. ❓ [ověřit, zda jen jednou za hru; přepis RulesPal říká, že minci si vezme každý hráč, který dosáhne 42 VP, ale opakování neřeší]
 - **Railroad certificate:** v poušti za 4 mince z horní karty stohu, za 6 ze spodní. Položí se na desku přes tištěný symbol. S certifikátem: **3 VP za každý pár** jeho symbolu na koupených kartách. Bez něj: 2 VP za každou kartu se symbolem vytištěným na desce.
 - **Konec hry:** kolo, na jehož konci už nejde z gold pan vzít minci. Spočítejte VP.
 
@@ -85,7 +85,7 @@ Po Production hrajete postupně od prvního hráče:
 
 ### Rozšíření Pioneers
 
-➕ Vyžaduje základní hru. Přidává nové budovy (včetně budovy **Sheriff**), nové zvíře (**Raccoon**), karty se symbolem **Gold** (provedou se hned po koupi), **starting cards** (položí se na desky před hrou) a **Automa cards** pro sólo hru nebo hru proti automatickému soupeři Tom. ❓ [ověřit podrobná pravidla v krabici; podle přepisu RulesPal má 13 automa cards už základní hra (pro sólo a hru 2–3 hráčů) a sólo pravidla jsou tam „work in progress“, takže není jasné, co přesně přidává Pioneers]
+➕ Vyžaduje základní hru. Přidává nové budovy (včetně budovy **Sheriff**), nové zvíře (**Raccoon**), karty se symbolem **Gold** (provedou se hned po koupi), **starting cards** (položí se na desky před hrou) a **Automa cards** pro sólo hru nebo hru proti automatickému soupeři Tom. ❓ [ověřit podrobná pravidla v krabici; podle přepisu RulesPal má 13 automa cards už základní hra (pro sólo a hru 2–3 hráčů) a sólo pravidla jsou tam „work in progress“]
 
 **Kdy zapojit:** až když znáte základní hru (první 1–2 partie). Starting cards dávají hráčům různé startovní podmínky, takže hra je méně vyrovnaná na první pohled.
 
@@ -286,7 +286,7 @@ Obsah komiksu (6 panelů prvního kola):
 
 ## První hra a příprava
 
-- **Video předem:** ❓ [ověřit] BGG odkazuje na video How to play.
+- **Video předem:** stránka vydavatele Smart Flamingo odkazuje na videa, mimo jiné na how to play od Weekly Game Night (viz Zdroje).
 - **Přečti dvakrát:** celá pravidla (kolo, tah, bodování).
 - **Zkušebně sám:** 2–3 kola podle Učíme se hrát.
 - **Pro skupinu:** první hra bez Pioneers; koučuj hats a umístění karet.
@@ -300,3 +300,4 @@ Obsah komiksu (6 panelů prvního kola):
 - [Philibert: Pioneers](https://www.philibertnet.com/en/smar/172665-west-story-pioneers-5901397454023.html)
 - [TLAMA games: Pioneers](https://www.tlamagames.com/en/board-games/west-story--pioneers/)
 - [Tabletopping: West Story](https://tabletopping.games/2024/09/26/west-story-build-trade-and-battle-in-the-wild-west/)
+- [analog.games: West Story Pioneers](https://www.analog.games/games/1e4524ea-1b83-44ef-9bba-51685cd9824e/west-story-pioneers?lang=en) (počet hráčů, sólo, Tom)
