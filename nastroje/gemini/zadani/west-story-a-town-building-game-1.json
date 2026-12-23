@@ -1,38 +1,38 @@
 {
   "hra": "West Story: A Town-Building Game",
   "styl": "Divoký západ, veselá ilustrace, pískově žlutá, rezavá a tyrkysová, dřevěná městečka a kaktusy, teplé zapadající slunce",
-  "rekvizity": "stavitelka města v hnědém klobouku a červeném šátku (vždy stejná); žlutá a zelená hrací kostka; hráčská deska se dvěma řadami karet budov bez textu; černé kulaté markery; zlaté mince, malé klobouky a figurky krav; řada karet na trhu",
-  "alt": "Komiks West Story – první kolo: hod kostkami, označení akcí, obsazená akce, combo, provedení a nákup",
+  "rekvizity": "stavitelka města v hnědém klobouku a červeném šátku (vždy stejná); žlutá a zelená hrací kostka; hráčská deska se dvěma řadami po šesti kartách bez textu; malé šedé dřevěné krychličky jako aktivační žetony; stříbrné mince, malé klobouky a figurky krav; zlatý šerifský odznak",
+  "alt": "Komiks West Story – první kolo: hod kostkami, aktivace dvou karet, Combo, obchod ve městě, nákup a nový šerif",
   "komiks": [
     {
-      "nadpis": "Roll",
-      "videt": "Stavitelka hází dvěma kostkami, jednou žlutou a jednou zelenou.",
-      "veta": "První hráč hodí dvěma kostkami, žlutou a zelenou."
+      "nadpis": "Hod",
+      "videt": "Stavitelka se šerifským odznakem hází dvěma kostkami, jednou žlutou a jednou zelenou.",
+      "veta": "Sheriff hodí žlutou a zelenou kostkou pro všechny."
     },
     {
-      "nadpis": "Označení",
-      "videt": "Stavitelka klade jeden černý marker na kartu v horní řadě se žlutým rámem a druhý do dolní řady se zeleným.",
-      "veta": "Žlutá kostka vybírá akci v horní řadě, zelená v dolní."
-    },
-    {
-      "nadpis": "Obsazeno",
-      "videt": "Na jedné kartě už leží marker, stavitelka klade další na první volnou kartu vpravo.",
-      "veta": "Je-li akce už označená, označ první volnou vpravo."
+      "nadpis": "Aktivace",
+      "videt": "Na desce se dvěma řadami karet klade stavitelka šedou krychličku na druhou kartu zleva v horní řadě a druhou na druhou kartu zleva v dolní řadě.",
+      "veta": "Žlutá kostka vybírá kartu v horní řadě, zelená v dolní."
     },
     {
       "nadpis": "Combo",
-      "videt": "Dvě označené karty mají stejný symbol podkovy, stavitelka označuje třetí kartu s podkovou.",
-      "veta": "Stejný symbol dá combo: označíš jednu další akci s ním."
+      "videt": "Dvě karty s krychličkou mají stejný modrý symbol pírka, stavitelka klade třetí krychličku na další kartu s pírkem.",
+      "veta": "Stejný Symbol dá Combo: vezmeš cow, nebo aktivuješ třetí kartu."
     },
     {
-      "nadpis": "Provedení",
-      "videt": "Ze tří označených karet vyskakují mince, klobouk a kráva.",
-      "veta": "Provedeš označené akce a vezmeš coins, hats, cows nebo VP."
+      "nadpis": "Obchod",
+      "videt": "Stavitelka v městečku platí jednou mincí a podává jeden klobouk, na volné políčko pokládá kulatý disk.",
+      "veta": "Akcí Business in Town zaplatíš, aktivuješ kartu a založíš Trading Post."
     },
     {
       "nadpis": "Nákup",
-      "videt": "Stavitelka platí mincemi za jednu kartu z trhu a pokládá ji na kartu bez markeru; vedle stojí malá kráva.",
-      "veta": "Koupíš kartu z market; za vynechaný druhý nákup dostaneš cow."
+      "videt": "Stavitelka platí mincemi za kartu z trhu a pokládá ji na kartu desky, na které neleží krychlička.",
+      "veta": "Koupenou kartou zakryješ na své desce nezamčenou kartu."
+    },
+    {
+      "nadpis": "Nový Sheriff",
+      "videt": "Stavitelka si na vestu připíná zlatý šerifský odznak a dostává jednu minci, na stole leží otočená modrá karta.",
+      "veta": "Na konci kola dostane nový Sheriff odznak a 1 coin."
     }
   ]
 }

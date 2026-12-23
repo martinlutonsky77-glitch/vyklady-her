@@ -1,55 +1,35 @@
 {
   "hra": "West Story: A Town-Building Game",
   "styl": "Divoký západ, veselá ilustrace, pískově žlutá, rezavá a tyrkysová, dřevěná městečka a kaktusy, teplé zapadající slunce",
-  "rekvizity": "dvě kostky, černý marker, klobouk, kráva, karta budovy, zlatá mísa s mincemi",
+  "rekvizity": "žlutá a zelená kostka, šedé dřevěné krychličky, klobouk, kráva, karta budovy, kovboj, zlatý šerifský odznak",
   "povolene": "čísla uvedená v textech",
-  "alt": "Schéma West Story – čtyři kroky kola a konec hry",
+  "alt": "Schéma West Story – tři fáze kola a konec hry po osmi kolech",
   "schema": {
-    "nadpis": "Kolo ve čtyřech krocích",
-    "usporadani": "čtyři velké očíslované rámečky v řadě, pod třetím tři menší rámečky jeho částí pod sebou, dole široký rámeček Konec hry",
+    "nadpis": "Jedno z 8 kol",
+    "usporadani": "tři velké očíslované rámečky v řadě vedle sebe, pod nimi uprostřed široký rámeček Konec hry",
     "ramecky": [
       {
-        "nadpis": "1 Roll",
-        "text": "První hráč hodí žlutou a zelenou kostkou.",
-        "videt": "dvě kostky"
+        "nadpis": "1 Hometown Phase",
+        "text": "Všichni naráz hodem aktivují karty a vezmou Production.",
+        "videt": "dvě kostky a karty s krychličkami"
       },
       {
-        "nadpis": "2 Production",
-        "text": "Všichni naráz označí dvě akce a provedou je.",
-        "videt": "markery na dvou kartách"
+        "nadpis": "2 Cowboy Phase",
+        "text": "Po jednom: dvě různé Main Actions a pak nákup až 2 karet.",
+        "videt": "kovboj na mapě a karta budovy"
       },
       {
-        "nadpis": "3 Tah hráče",
-        "text": "Od prvního hráče se vystřídají všichni.",
-        "videt": "figurka kovboje"
-      },
-      {
-        "nadpis": "4 Konec kola",
-        "text": "Nejbohatší vezme kostky a 1 minci z gold pan.",
-        "videt": "mísa s mincemi"
-      },
-      {
-        "nadpis": "Villain",
-        "text": "Je-li ve tvé oblasti, bojuj, nebo zaplať.",
-        "videt": "padouch v šátku"
-      },
-      {
-        "nadpis": "Town trade",
-        "text": "Jednou za tah a před nákupem.",
-        "videt": "městečko"
-      },
-      {
-        "nadpis": "Nákup",
-        "text": "Až 2 karty, vynechaný nákup dá cow. Hats pak propadnou.",
-        "videt": "karta budovy a klobouk"
+        "nadpis": "3 Restoring Order",
+        "text": "Zvolí se nový Sheriff a nevyužité hats propadnou.",
+        "videt": "šerifský odznak a klobouk"
       },
       {
         "nadpis": "Konec hry",
-        "text": "Z gold pan už nejde vzít minci: vyhrává nejvíc VP.",
-        "videt": "prázdná mísa a hvězda"
+        "text": "Po 8. kole přičtete Trading Posts, License a zvířata.",
+        "videt": "táborák a zlatá hvězda"
       }
     ],
-    "sipky": "šipky bez nápisů vedou 1 → 2 → 3 → 4 a od 4 obloukem zpět k 1; od 3 dolů Villain → Town trade → Nákup; od 4 k rámečku Konec hry.",
-    "poznamka": "Stejný symbol na obou označených akcích dá combo."
+    "sipky": "šipky bez nápisů vedou od rámečku 1 k 2 a od 2 ke 3; od rámečku 3 jedna šipka obloukem nad rámečky zpět k 1; od rámečku 2 jedna šipka dolů k rámečku Konec hry; jiné šipky nejsou.",
+    "poznamka": "V 8. kole se třetí fáze nehraje, po Cowboy Phase následuje konec hry."
   }
 }

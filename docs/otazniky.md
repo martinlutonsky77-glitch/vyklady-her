@@ -89,4 +89,4 @@ U každé hry z výběru:
 
 Výběr k obrázkům (FRONTA) je projitý celý; Poslední holka a Břink! V katakombách se hledaly už při doplňování rozšíření.
 
-**Po druhém kole (23. 12. 2026):** 57 her výběru 331 → 176 otazníků. Zbytek jde většinou zjistit jen z krabice, z aplikace, nebo ještě nevyšel (Sword & Sorcery pro Teburu, FAQ Reichbusters). West Story se přepisuje podle oficiálních pravidel, dosavadní zdroj (RulesPal) popisoval jinou verzi hry.
+**Po druhém kole (23. 12. 2026):** 57 her výběru 331 → 176 otazníků. Zbytek jde většinou zjistit jen z krabice, z aplikace, nebo ještě nevyšel (Sword & Sorcery pro Teburu, FAQ Reichbusters). West Story je celý přepsaný podle oficiálních pravidel (dřívější zdroj RulesPal popisoval jinou verzi hry) a zkontrolovaný Opusem.
