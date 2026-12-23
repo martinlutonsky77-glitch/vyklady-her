@@ -1,0 +1,21 @@
+# Hledání odpovědí na otazníky ❓
+
+Uživatel 23. 12. 2026: postupně projít otazníky ve výkladech a hledat k nim odpovědi na webu.
+Seznam otazníků hry: `py -3 nastroje/otazniky.py <slug>`, počty všech her: bez parametru.
+
+## Postup u jedné hry
+
+1. Vypiš otazníky a seřaď je podle důležitosti: pravidla, která mění průběh hry → české názvy pojmů → obsah a edice → zbytek (videa, odhady délky, odkazy).
+2. Hledej v tomto pořadí: oficiální pravidla daného vydání (web vydavatele, u českých TLAMA, REXhry, Mindok, Asmodee/ADC, Fox in the Box, Albi), oficiální FAQ a errata, stránka hry v českém obchodě, přepisy (RulesPal, Dized), fórum BGG a recenze.
+   U jednoho otazníku nejvýš 3 pokusy, pak ho nech být.
+3. Odpověď zapiš přímo do textu, smaž u ní ❓ i `\[ověřit…\]` a dej odkaz do Příprava → Zdroje, pokud tam není. Stejný údaj oprav ve všech záložkách.
+4. Zdroj musí odpověď říkat výslovně. Co jen vyplývá, nech s ❓ a doplň, co z čeho vyplývá. Paměť modelu není zdroj.
+   Fórum nebo recenze stačí, jen když si zdroje neodporují; napiš, odkud to je.
+5. Co jde zjistit jen z krabice (co má uživatel doma, tisk, text na kartě), nech s ❓. Otazník nesmaž proto, že se odpověď nenašla.
+6. Nic jiného ve výkladu nepřepisuj. Zástupné řádky obrázků neměň.
+7. Když odpověď mění pravidlo, podívej se do `nastroje/gemini/zadani/<slug>-1.json` a `-2.json` (jsou-li) a rozpor nahlas, neopravuj.
+
+Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test` a commitne.
+
+## Stav
+
