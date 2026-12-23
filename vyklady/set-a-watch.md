@@ -201,6 +201,9 @@ Body jsou z pravidel a oficiálního FAQ ([UltraBoardGames](https://www.ultraboa
 ## Zdroje
 
 - [Pravidla Set a Watch (EN, PDF)](https://cdn.1j1ju.com/medias/dc/f3/99-set-a-watch-rulebook.pdf)
+- [Pravidla Set a Watch, verze 2 (PDF vydavatele)](https://cdn.shopify.com/s/files/1/0559/8245/6947/files/SetaWatchRules_v2.pdf)
+- [Pravidla Swords of the Coin (PDF)](https://www.rulespal.com/rulebooks/set-a-watch-swords-of-the-coin.pdf)
+- [Pravidla Outriders na Rulespal](https://rulespal.com/set-a-watch-outriders-expansion/rulebook)
 - [FAQ na UltraBoardGames](https://www.ultraboardgames.com/set-a-watch/faq.php)
 - [Pravidla na UltraBoardGames](https://www.ultraboardgames.com/set-a-watch/game-rules.php)
 - [Upgrade Pack (Miniature Market)](https://www.miniaturemarket.com/setwatch-upgrade-pack-rma110up.html)
@@ -318,7 +321,7 @@ Oba doplňky patří k základnímu Set a Watch. Outriders jdou použít i se Sw
 **Upgrade Pack (obsah Deluxe)**
 
 - Obsah: 2 desky Adventurers, Knight (rytíř) a Bard, 10 Ability cards, 4 Unhallowed, 11 Locations a 5 karet Variant Summon (variantní vyvolání). Je to obsah Deluxe vydání, který v běžném vydání chyběl.
-- ❓ Příprava: Knight a Barda přidejte k ostatním Adventurers na výběr. Nové Locations zamíchejte do balíčku Locations, nové Unhallowed k ostatním Unhallowed. Odpočinkové a Final Locations z doplňku roztřiďte stejně jako v základu **\[ověřit\]**.
+- ❓ Příprava: Knight a Barda přidejte k ostatním Adventurers na výběr. Nové Locations zamíchejte do balíčku Locations, nové Unhallowed k ostatním Unhallowed. Odpočinkové a Final Locations z doplňku roztřiďte stejně jako v základu **\[ověřit\]**. (Vyplývá to z pravidel základu: uvádějí i obsah Upgrade Packu a při přípravě berou všechny Locations a Unhallowed, o doplňku ale výslovně nemluví.)
 - ❓ Variant Summon: použijte je místo běžných karet Summon, nebo navíc pro vyšší obtížnost. Účinek čtěte na kartě **\[ověřit\]**. Při víc než 4 Summon přidejte za každé navíc 1 Unhallowed do balíčku (pravidlo ze Swords of the Coin) **\[ověřit pro základ\]**.
 - Kolo: beze změny. Nové jsou jen texty karet.
 
@@ -331,7 +334,7 @@ Oba doplňky patří k základnímu Set a Watch. Outriders jdou použít i se Sw
 
 - Obsah: 34 nových Creatures a 6 nových Unhallowed. Nová schopnost Creatures: Rider (jezdec).
 - Beast Rider (jezdec zvěře) se spojuje s Forest Creatures (lesními nestvůrami), Dragon Rider (dračí jezdec) s Dragons (draky).
-- ❓ Příprava: nové Creatures zamíchejte k ostatním, než náhodně vyberete 28 do balíčku **\[ověřit\]**. Swords of the Coin pro sestavený balíček 30 Creatures doporučují aspoň 4 lesní, 4 nemrtvé, 2 draky a po 1 člověku, goblinovi a golemovi. Nové Unhallowed přidejte k ostatním, do hry jde dál 7.
+- Příprava: nové Creatures zamíchejte k ostatním, než náhodně vyberete 28 do balíčku a přidáte 2 Acolytes (dohromady 30). Swords of the Coin pro sestavený balíček 30 Creatures doporučují aspoň 4 lesní, 4 nemrtvé, 2 draky a po 1 člověku, goblinovi a golemovi. Nové Unhallowed přidejte k ostatním, do hry jde dál 7.
 - Kolo: když se Forest Creature odhalí hned před Beast Rider nebo za ním, Rider se položí na ni. Spolu jsou jedna Creature typu Rider. Její Health = Health Ridera + základní Health Forest Creature.
 - Spojenou Creature nejde zkrotit.
 - Line se spojením zkrátí. Posunou se pozice a mohou se spustit další schopnosti Creatures, třeba „na první pozici“.

@@ -11,7 +11,8 @@
 
 - **Hra:** Shadow Kingdoms of Valeria (Daily Magic Games), anglické Kickstarter vydání. 2–5 hráčů + sólo proti Adversary (protivníkovi).
 - **Rozšíření:** Rise of Titans, Riftlands.
-- ❓ **\[ověřit\]** co navíc obsahuje Kickstarter vydání a délku hry na krabici.
+- Délka hry 30–75 minut (údaj obchodu).
+- Kickstarter kampaň (2020) slibovala ke hře zdarma dvě exkluzivní rozšíření. ❓ **\[ověřit\]** co přesně je ve vaší krabici.
 
 ## Rozbor a styl
 
@@ -32,7 +33,7 @@
 ## Jádro hry
 
 1. **Warden (strážce) chodí mezi Camp (táborem) a 5 Shrines (svatyněmi**).
-2. **Kostky vojska** v 5 barvách (po 9) v pytlíku; každá Shrine má tolik kostek, kolik je hráčů.
+2. **Kostky vojska** v 5 barvách (celkem po 9, do hry jich jde 6–9 od barvy podle počtu hráčů) v pytlíku; každá Shrine začíná se 4–7 kostkami a při doplnění jich dostane tolik, kolik je hráčů.
 3. **S**hrines dávají drahokamy, magii, Championy, zlato a Battle Plans.
 4. **B**attle Plans = hlavní zdroj bodů a bonusů na mapě tažení (9 šarvátek, 12 řetězových bonusů).
 5. **Influence** omezuje sílu v bitvě a rozhoduje remízu.
@@ -40,8 +41,8 @@
 ## První hra a příprava
 
 1. Herní deska, zamíchat 48 Battle Plans a vyložit řadu.
-2. Drahokamy do Shrine (Gem): 4 / 6 / 8 / 10 pro 2 / 3 / 4 / 5 hráčů.
-3. Kostky do pytlíku a do Shrines podle tabulky v pravidlech. ❓ **\[ověřit\]** počet kostek na Shrine při přípravě.
+2. Drahokamy do Shrine (Gem): 6 / 7 / 8 / 9 pro 2 / 3 / 4 / 5 hráčů.
+3. Do pytlíku dej 6 / 7 / 8 / 9 kostek od každé barvy pro 2 / 3 / 4 / 5 hráčů (zbytek vrať do krabice). Do každé Shrine pak hoď 4 / 5 / 6 / 7 kostek.
 4. Každý: deska hráče, Warden, 10 značek dobytí, ukazatel bodů, žetony zlata, magie a Influence, mapa tažení.
 5. Začínající hráč dostane žeton.
 
@@ -50,6 +51,10 @@
 ## Zdroje
 
 - [RulesPal: Shadow Kingdoms of Valeria rulebook](https://rulespal.com/shadow-kingdoms-of-valeria/rulebook)
+- [Pravidla základní hry (PDF, 2020)](https://www.zestolu.cz/files/46/3446.pdf); počet drahokamů se liší od přepisu na RulesPal (4/6/8/10), platí PDF
+- [Miniature Market: základní hra](https://www.miniaturemarket.com/dmgshk001.html)
+- [GamingTrend: náhled Kickstarter kampaně](https://gamingtrend.com/previews/even-monsters-are-beautiful-shadow-kingdoms-of-valeria-kickstarter-preview/)
+- [RulesPal: pravidla Rise of Titans](https://rulespal.com/shadow-kingdoms-of-valeria-rise-of-titans/rulebook)
 - [Miniature Market: Riftlands](https://miniaturemarket.com/shadow-kingdoms-valeria-riftlands-expansion-dmgshk003.html)
 - [Zatu: Rise of Titans](https://zatu.com/en-au/products/shadow-kingdoms-of-valeria-expansion-rise-of-titans)
 
@@ -150,7 +155,7 @@ Na začátku tahu: pokud je na desce kostek nejvýš tolik, kolik je hráčů, v
 
 | Rozšíření | Co přináší |
 | --- | --- |
-| **Rise of Titans** | **S**hrine of the Titans (svatyně titánů): oživení nejsilnějších válečníků a starověká kouzla, která mění průběh bitvy. ❓ **\[ověřit\]** přesná pravidla v krabici. |
+| **Rise of Titans** | **S**hrine of the Titans (svatyně titánů): čtyři moduly, každý lze zapojit zvlášť. **Shrine of the Titans:** po bitvě do ní dáš svou nejvyšší kostku z plánu; místo běžné návštěvy svatyně si tam koupíš 1–3 kostky. **Great Battles:** po bitvě posíláš nejnižší vhodnou kostku na společnou velkou bitvu, za odměnu a body. **Ancient Spells:** každý dostane 3 karty kouzel, každé se použije jednou. **Wraith Dice:** fialové divoké kostky 1–3. |
 | **Riftlands** | **Shrine Riftlands** se třemi magickými portály: vysíláte výpravy, obsazujete území a získáváte relikvie. Přídavek desky, překryvy desek hráčů, 35 žetonů výprav, 30 karet relikvií, 5 Award, 23 Championů. |
 
 - Každé rozšíření přidá další Shrine, tedy další místo, kam může Warden jít. Na první hru je nechte v krabici.
@@ -160,7 +165,8 @@ Na začátku tahu: pokud je na desce kostek nejvýš tolik, kolik je hráčů, v
 - Adversary se po každém vašem tahu posune po směru hodin na další Shrine a tu vám **zablokuje**.
 - Když vstoupí do Tactics, splní Battle Plan za 5 zlata a získá VB podle symbolů kostek.
 - Na konci: 7 VB za každý Award, který nikdo neobsadil, 5 VB za každý, který máte vy. **Remízu bere Adversary.**
-- ❓ **\[ověřit\]** bodová tabulka Adversary v pravidlech.
+- Body za splněný plán podle počtu ikon kostek na něm: 2 kostky = 9 VB, 3 = 12 VB, 4 = 15 VB.
+- V sólu se kostky doplňují jinak: když jsou na začátku tvého tahu na desce 3 nebo méně, vrať je do pytlíku a do každé Shrine dej 2 (při přípravě také 2, z pytlíku s 5 kostkami od každé barvy).
 
 
 ---

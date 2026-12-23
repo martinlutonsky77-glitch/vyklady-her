@@ -117,8 +117,8 @@
 1. 🔴 **Pohyb:** jakmile začnete jinou akci, Move Action končí. Další pohyb stojí hlavní akci (Rules of Play, s. 12).
 2. 🔴 **Pořadí kampaní:** s. 9 říká „play in order“, s. 10 „recommended order, any order“. Scénáře uvnitř kampaně jdou vždy po pořadí. Rozpor v PDF je skutečný; s. 10 je podrobnější a s. 9 na ni odkazuje, proto platí doporučené, ale volné pořadí. ❓ \[ověřit ve Scenario Guide\]
 3. 🔴 **Spoilery:** události se čtou jen tehdy, když nastanou, a výsledky voleb a kontrol až po jejich vyhodnocení (s. 9).
-4. 🔴 **Tabulka Investigate:** ve výpisu textu z PDF chybí ikony (zda se ztrácí Stamina, Courage nebo se získává Power), proto jsem u ní typy odhadl (při kontrole se ikony nepodařilo vykreslit ani z PDF). ❓ \[ověřit v krabici\]
-5. 🔴 **Chyba v pravidlech?** V oddílu Station Systems (s. 19) stojí „Place all active Ability Cards on the Station System Board“. Podle Setupu jde zřejmě o Station System Cards. ❓
+4. 🔴 **Tabulka Investigate:** výpis textu z PDF neobsahuje ikony. Typy jsou ověřené z obrázku stránky (s. 13 a s. 8): Stamina je červená hůl s hady, Courage medaile, Power meč v kruhu.
+5. 🔴 **Chyba v pravidlech:** v oddílu Station Systems (s. 19) stojí „Place all active Ability Cards on the Station System Board“. Setup (s. 10) ale výslovně klade na tuto desku vybrané Station System Cards, řiďte se Setupem.
 6. 🔴 **Konflikt pravidel:** komponenty a Scenario Guide mají přednost před pravidly (s. 3). Když pravidla situaci neřeší, rozhodne Expedition Leader podle logiky příběhu.
 7. 🔴 **Oblivion:** ARC a opakování tam nejsou. Prohraný scénář planety planetu ztratí (s. 30).
 
@@ -136,7 +136,7 @@
 
 - **Tipy:** hrajte Tutorial a čtěte jen Setup. Při 1–3 hráčích použijte Companions. Zkuste v prvních kolech prozkoumávat, bojujte jen když musíte a ukládejte Audacity na důležitý hod.
 - **Co koučovat:** jiná akce uprostřed pohybu pohyb ukončí, Station Phase se nevynechává, Downed hráč se musí zvednout do svého dalšího tahu.
-- **Příprava:** přečti Quick Start Guide dvakrát, pak s. 10–27. Sám si zahraj 2–3 kola Tutorialu. Video jsem nenašel. ❓ \[dohledat Rahdo nebo Dice Tower, pokud existuje\]
+- **Příprava:** přečti Quick Start Guide dvakrát, pak s. 10–27. Sám si zahraj 2–3 kola Tutorialu. Video: [hra prvního scénáře Training Grounds](https://www.youtube.com/watch?v=h-f5Q_hbGIA) (obsahuje spoilery).
 - **NotebookLM:** nahrajte *Rules of Play* a odkazy na recenze. Scenario Guide nenahrávejte, jsou v něm spoilery.
 
 ## Zdroje
@@ -146,7 +146,7 @@
 - [Gamefound kampaň](https://gamefound.com/projects/cbatarlis/station) (92 scénářů, 13 undiscovered missions, 10 Explorer Archives, 1060 komponent v pledgi Galaxy Defender, „no expansions“; otevřeno přes WebFetch).
 - [GameNerdz, Core Game & Miniatures Set](https://www.gamenerdz.com/secrets-of-the-lost-station-core-game-miniatures-set) (108 miniatur) a [Board Game Bliss](https://www.boardgamebliss.com/products/secrets-of-the-lost-station) (1–6 hráčů, 60–240 minut, data z BGG).
 - Recenze [Co-op Board Games](https://coopboardgames.com/cooperative-board-game-reviews/secrets-of-the-lost-station-review/) a blog [Chaos Cards](https://www.chaoscards.co.uk/blog/are-you-ready-for-your-first-mission-on-the-lost-station): server vrátil 403, čerpám jen z výpisů vyhledávání. ❓
-- BoardGameGeek: 403, nepoužito. Videa (Rahdo, Dice Tower): nenalezena. ❓
+- BoardGameGeek: 403, nepoužito. Videa od Rahdo a Dice Tower se nenašla, jiná ano: [Training Grounds](https://www.youtube.com/watch?v=h-f5Q_hbGIA).
 
 
 ---
@@ -219,7 +219,7 @@ Nov 3, 2026 · @Promens
 
 ## Tahák na stůl
 
-**Vydání:** anglické, základní hra *Secrets of the Lost Station* (Everything Epic Games, autoři Jim Samartino a Christopher Batarlis). Kooperativní příběhová hra pro 1–6 hráčů, jedno sezení 60–240 minut ❓ \[údaj z e-shopu, pravidla ho neuvádějí\]. Výklad je podle oficiálních *Rules of Play* (35 stran). Příběhová kniha se předem nečte, viz Blok 1.
+**Vydání:** anglické, základní hra *Secrets of the Lost Station* (Everything Epic Games, autoři Jim Samartino a Christopher Batarlis). Kooperativní příběhová hra pro 1–6 hráčů, jedno sezení 60–240 minut (údaj e-shopu, pravidla ho neuvádějí). Výklad je podle oficiálních *Rules of Play* (35 stran). Příběhová kniha se předem nečte, viz Blok 1.
 
 🔧 **Příprava stolu (Tutorial):** otevři Scenario Guide (kniha scénářů) na Tutorial Scenario a čti jen část Setup. Vlevo polož dílky Icarus Shuttle a Docking Station, vedle nich startovní Room Tiles (dílky místností) podle knihy. Na dílek se symbolem Search polož 3 search tokens. Zbylé dílky zamíchej do Room Tile Stack (balíček místností) lícem dolů. K mapě polož Station System Board se Station System Cards (kartami systémů stanice) a Station Event Track (stopu událostí) se žetony podle knihy. Do Objective Card slotu dej kartu Tutorialu. Creature Cards (karty příšer) ze Setupu dej do Creature Holding Area (odkladiště příšer), ostatní zamíchej do Random Creature Stack (náhodný balíček příšer).
 
@@ -307,7 +307,7 @@ Boj v šesti krocích: (1) poskládej kostky, (2) hoď, (3) vyhodnoť schopnosti
 - **Companion** (společník): zranění z jednoho zdroje dáte buď společníkovi, nebo postavě, nelze ho rozdělit. Při 1–3 hráčích je to vyrovnání síly družiny.
 - **Shuttle** (raketoplán): Icarus se dá přemístit Move Actionem, příšery do něj nevstoupí, ale mohou na něj útočit. Při 10 zraněních vypadne ze hry.
 - **Transporter Location** (transportér): přesun do jiné odkryté místnosti s transportérem v rámci normálního pohybu.
-- **Investigate**, tabulka d6: 1 Threatened (vznikne náhodná příšera), 2 Injured (–1, asi Stamina), 3 Spooked (–1, asi Courage), 4 Intrigued (+1, asi Power), 5 Confident (+1, asi Courage), 6 Discovered (líznete předmět) ❓ \[ve výpisu textu z PDF chybí ikony, typy jsou odhad, ověř v krabici\].
+- **Investigate**, tabulka d6: 1 Threatened (vznikne náhodná příšera), 2 Injured (–1 Stamina), 3 Spooked (–1 Courage), 4 Intrigued (+1 Power), 5 Confident (+1 Courage), 6 Discovered (líznete předmět).
 
 ## Čím je hra jiná a pro koho je
 
@@ -325,7 +325,7 @@ Boj v šesti krocích: (1) poskládej kostky, (2) hoď, (3) vyhodnoť schopnosti
 
 **Pro koho:** pro skupinu, která chce sdílený příběh, sci-fi a čtení nahlas, a pro soló hráče, který si hru rád chystá a vede kampaň. Hodí se, když už víte, že budete hrát déle než jedno sezení.
 
-**Pro koho ne:** kdo hledá hluboký taktický boj nebo skládání balíčku, kdo nesnáší náhodu kostek, nebo kdo nesnáší dlouhý setup. Hra má hodně komponent a sezení trvá podle e-shopů 60–240 minut ❓.
+**Pro koho ne:** kdo hledá hluboký taktický boj nebo skládání balíčku, kdo nesnáší náhodu kostek, nebo kdo nesnáší dlouhý setup. Hra má hodně komponent a sezení trvá podle e-shopů 60–240 minut.
 
 💡 Rychlý test: začněte Tutorial Scenario. Pokud vás po něm baví odkrývat místnosti a poslouchat příběh, kampaň vás unese. Pokud ne, uvidíte to za jedno sezení.
 
@@ -368,7 +368,7 @@ Konec: až je odehráno všech 10 Planet Scenarios, začne závěrečný scéná
 
 🔴 **Pozor:** v Oblivionu ARC ani opakování neexistuje. Prohraný scénář planety ji definitivně ztratí.
 
-Rules of Play nazývají Oblivion „final Campaign“ a jeho Oblivion Tracker je na s. 311 téže Scenario Guide. Je tedy zřejmě součástí základní krabice, i když pravidla mluví o „Oblivion Expansion“ a jeho komponenty uvádějí zvlášť na s. 28. ❓ \[ověřit v krabici; kolik kampaní před ním je, pravidla neuvádějí, recenze mluví o 10\]
+Rules of Play nazývají Oblivion „final Campaign“ a jeho Oblivion Tracker je na s. 311 téže Scenario Guide. Je součástí základní hry (vydavatel navíc na Gamefoundu píše, že rozšíření nikdy nebudou a hra obsahuje všechno), i když pravidla mluví o „Oblivion Expansion“ a jeho komponenty uvádějí zvlášť na s. 28. ❓ \[kolik kampaní je před ním, pravidla neuvádějí, recenze mluví o 10\]
 
 ## Obsah krabice a rozšíření
 
@@ -378,8 +378,8 @@ Rules of Play nazývají Oblivion „final Campaign“ a jeho Oblivion Tracker j
 | --- | --- | --- |
 | Základní hra (Core Game) | 55 Room Tiles, 11 Explorer Sheets a standees, 84 Explorer Ability Cards, 64 Item Cards, 56 Companion Cards, 37 Station System Cards, 89 Objective Cards, Creature a Boss standees, Creature a Boss Cards, 24 Station Dice, 2 d6, tokeny a trackery. | Podle Rules of Play, s. 4–5. |
 | Scenario Guide a Explorer Archives | Kampaně a scénáře (Gamefound uvádí 92 plných narrativních scénářů a 13 „undiscovered missions“) a 10 deníků postav. | Gamefound; v rulebooku není počet uveden ❓ |
-| Zamknutý obsah | Část dílků místností, schopností, předmětů a systémů stanice. Kniha ho odemyká po scénářích. | Podle s. 4–5 je na začátku zamčeno zřejmě 25 z 55 Room Tiles, 5 z 11 Explorers, 66 z 84 Explorer Ability Cards, 40 z 64 Item Cards, 11 z 56 Companion Cards a většina příšer a bossů ❓ \[čísla jsou přiřazená podle polohy v textu PDF, ověřit v krabici\] |
-| Oblivion | Finální kampaň: Galaxy Map, Station Sheet, 13 Planet Tokens, 36 Alliance Tokens, Threat Marker, exterior Creature Cards. | Pravidla jsou 4. část rulebooku „Oblivion Expansion“. Oblivion Tracker je na s. 311 Scenario Guide, tedy zřejmě v základní krabici ❓ |
+| Zamknutý obsah | Část dílků místností, schopností, předmětů a systémů stanice. Kniha ho odemyká po scénářích. | Podle s. 4–5 je na začátku zamčeno 25 z 55 Room Tiles, 5 z 11 Explorers, 66 z 84 Explorer Ability Cards, 40 z 64 Item Cards, 11 z 56 Companion Cards, 33 z 37 Station System Cards, 56 z 88 figurek a 25 z 36 karet příšer a 7 z 9 bossů |
+| Oblivion | Finální kampaň: Galaxy Map, Station Sheet, 13 Planet Tokens, 36 Alliance Tokens, Threat Marker, exterior Creature Cards. | Pravidla jsou 4. část rulebooku „Oblivion Expansion“. Oblivion Tracker je na s. 311 Scenario Guide, hra je tedy v základní krabici |
 | Miniatury | Ve výchozím vydání jsou standees. V limitované edici Core Game & Miniatures Set je 108 pryskyřičných miniatur. | Rulebook (nahrazení standees) a prodejce GameNerdz. |
 | Kickstarter / Gamefound pledge | „Galaxy Defender“, celkem 1060 komponent, kostky jako add-on a pozdní pledge. | Obsah úrovní a ceny nejsou na stránce uvedeny ❓ |
 | Bazarové nabídky | „Lycaon Chronicas“, „Undiscovered Pack“, „Expansions #1–#5“. | Jen bazarová nabídka, nepotvrzeno ❓ |

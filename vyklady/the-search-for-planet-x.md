@@ -56,7 +56,7 @@ Planet X má sólo v aplikaci, takže se hru nejlépe naučíš sám.
 - **Hra:** The Search for Planet X (Renegade Game Studios / Foxtrot Games), anglické vydání. 1–4 hráči.
 - **Rozšíření:** New Horizon Upgrade Pack (lepší žetony a organizéry, bez nových pravidel).
 - Potřebujete zařízení s aplikací (PlanetXApp.com), tužky, listy poznámek a zástěny.
-- ❓ **\[ověřit\]** délku hry na krabici.
+- Délka hry 60–75 minut (údaj vydavatele).
 
 ## Rozbor a styl
 
@@ -94,6 +94,7 @@ Planet X má sólo v aplikaci, takže se hru nejlépe naučíš sám.
 ## Zdroje
 
 - [RulesPal: The Search for Planet X rulebook](https://rulespal.com/the-search-for-planet-x/rulebook)
+- [Renegade Game Studios: stránka hry](https://renegadegamestudios.com/the-search-for-planet-x/)
 - [Board Game Bliss: New Horizon Upgrade Pack](https://www.boardgamebliss.com/collections/restock-nov-4-10-2024/products/the-search-for-planet-x-new-horizon-upgrade-pack)
 
 
@@ -200,7 +201,7 @@ Levné akce znamenají, že jste brzy znovu na tahu. Pootočení Země po každ�
 ### Sólo
 
 - Hra má sólo režim přímo v aplikaci: dokončete přípravu a v aplikaci zvolte „Start Solo Game“.
-- ❓ **\[ověřit\]** jak sólo hodnotí výsledek (aplikace).
+- ❓ **\[ověřit\]** jak sólo hodnotí výsledek (aplikace). Sólo pravidla popisují hru proti botovi, kterého řídí aplikace, ale vyhodnocení jsme nedohledali.
 
 ### Expertní hra
 

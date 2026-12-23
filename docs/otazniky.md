@@ -45,3 +45,7 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | middara-unintentional-malum-act-1 | 8 → 4 | 23. 12. 2026 | nalezena pravidla 1.2: vyšší pozice +1, postihy se sčítají, varianta pro 2–3 hráče |
 | mystic-vale-essential-edition | 3 → 2 | 23. 12. 2026 | jazyk vydání |
 | nezastavitelni-unstoppable | 9 → 8 | 23. 12. 2026 | nalezena anglická pravidla: obnova spojenců v údržbě, Hrůza |
+| the-search-for-planet-x | 2 → 1 | 23. 12. 2026 | délka hry |
+| secrets-of-the-lost-station | 23 → 14 | 23. 12. 2026 | tabulka Investigate, zamčené komponenty, chyba v pravidlech na s. 19 |
+| set-a-watch | 4 → 3 | 23. 12. 2026 | míchání Outriders |
+| shadow-kingdoms-of-valeria | 4 → 1 | 23. 12. 2026 | drahokamy 6/7/8/9 (přepis RulesPal má chybu), kostky při přípravě, sólo doplňování |
