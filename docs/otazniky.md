@@ -36,3 +36,6 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | kralovstvi-valerie | 14 → 11 | 23. 12. 2026 | bodování bez vévodů |
 | merchants-of-magick-a-set-a-watch-tale | 16 → 8 | 23. 12. 2026 | sloupce kostek, ceny Extra Dice a Advanced Orders, Charms |
 | mice-and-mystics | 5 → 2 | 23. 12. 2026 | Sorrow and Remembrance je kniha v základní hře, novinky rozšíření |
+| fallout | 7 → 5 | 23. 12. 2026 | New California: míchání karet a vlastní kooperativní pravidla; Atomic Bonds: cíle a prohra |
+| gaia-project | 14 → 9 | 23. 12. 2026 | druhý záznam „Oktopodi“ jsou Krytoni |
+| galactic-era | 10 → 6 | 23. 12. 2026 | éry 2–4–2 kola, errata Robotics |

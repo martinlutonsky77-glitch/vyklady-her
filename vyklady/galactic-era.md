@@ -43,7 +43,7 @@
 
 ❓ **\[ověřit\]** Sada má 6 oválných growth action counters (žetonů akcí růstu), pravidla ale popisují 5 akcí. Zjisti v krabici, který žeton je navíc.
 
-❓ **\[ověřit\]** Pravidla říkají, že délka Era je na stopě kol. Rozdělení 2–4–2 kola je ze sólo recenze Meeple Shelter, ověř ho na stopě kol.
+Délku Era ukazuje stopa kol: na obrázku v pravidlech v1.1 (s. 12–13) jsou 2 kola Era of Light, 4 kola Era of Darkness a 2 kola Era of Light.
 
 ## Jádro hry
 
@@ -248,7 +248,7 @@ Oct 29, 2026 · @Promens
 
 🗣️ „Na začátku si tajně zvolíte alignment. STO, service-to-others (služba druhým), je světlo: hrajete mírově a spojenectví vám jde snadno. STS, service-to-self (služba sobě), je tma: smíte útočit a podmaňovat. Během hry ho můžete změnit.“
 
-🗣️ „Hra má osm kol ve třech Era (věky). Kola 1–2 jsou Era of Light (věk světla), kola 3–6 Era of Darkness (věk temnoty) a kola 7–8 znovu Era of Light. (❓ rozdělení ověř na stopě kol) Galactic Story u stopy kol říká, za co se v které Era boduje. Ve světlé Era dostane každý STO hráč bod za kolo, v temné každý STS hráč.“
+🗣️ „Hra má osm kol ve třech Era (věky). Kola 1–2 jsou Era of Light (věk světla), kola 3–6 Era of Darkness (věk temnoty) a kola 7–8 znovu Era of Light. Galactic Story u stopy kol říká, za co se v které Era boduje. Ve světlé Era dostane každý STO hráč bod za kolo, v temné každý STS hráč.“
 
 Z čeho jsou DP:
 
@@ -464,7 +464,7 @@ Podle BoardGameGeek vyšla dvě rozšíření: 2-Player Variant with Passive Aut
 
 Jsou na konci příručky 2-Player Variant a platí i pro hru ve více lidech. Většinu z nich už PDF pravidel v1.1 obsahuje, tištěná pravidla v krabici je mít nemusí.
 
-- **Research+ u Robotics a turn order change:** ❓ **\[ověřit\]** Příručka uvádí větu „nelze kombinovat s turn order change counterem“ a dodává „tuto část textu v pravidlech škrtněte“ (s. 30). Nejspíš tedy zákaz ruší, jednoznačné to ale není a PDF pravidel v1.1 ho pořád obsahuje. Při hře na tom sotva záleží: efekt přidá úroveň jen v jiném oboru, který v tomtéž tahu zkoumáš, takže oba čtvercové countery stejně potřebuješ na technologie.
+- **Research+ u Robotics a turn order change:** errata ruší zákaz z pravidel (s. 30), že efekt nelze kombinovat s turn order change counterem. Větu v pravidlech škrtni, i když ji PDF v1.1 pořád obsahuje. Při hře na tom sotva záleží: efekt přidá úroveň jen v jiném oboru, který v tomtéž tahu zkoumáš, takže oba čtvercové countery stejně potřebuješ na technologie.
 - **Research+ u Robotics z relikvie** „Ancient Technology: Robotics“ se použije jen na obor, který v tomtéž tahu zkoumáš. Jinak propadne.
 - **STS Felines:** v dolním řádku tabulky Gain Star, v pravém sloupci, má být „1 population“, ne „all population“.
 - **Declare war proti additional growth action** smí STS hráč jen během výběru counterů. Po odhalení už ne.

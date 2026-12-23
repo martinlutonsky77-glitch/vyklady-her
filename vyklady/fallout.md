@@ -54,7 +54,7 @@ Průzkum, pohyb, setkání, test, životy s radiací a konec kola.
 
 ## Vydání a zdroje
 
-- **Fallout** – desková hra podle počítačové série (Fantasy Flight Games, 2017). Česká verze – ❓ vydavatele a české názvy pojmů ověř na krabici **\[ověřit\]**. Výklad vychází z anglických pravidel.
+- **Fallout** – desková hra podle počítačové série (Fantasy Flight Games, 2017). Česká verze – ❓ vydavatele a české názvy pojmů ověř na krabici **\[ověřit\]**. Výklad vychází z anglických pravidel. Obchod TLAMA games prodává anglickou verzi ([Fallout - EN](https://www.tlamagames.com/en/board-games/fallout-en)), českou jsem nedohledal.
 - 1–4 hráči, 2–3 hodiny. 5 přeživších, 4 scénáře, 3 kostky V.A.T.S.
 - Rozšíření ve sbírce: New California, Atomic Bonds a další, co vyšlo česky.
 - Pravidla: krátká brožura „Učíme se hrát“ a podrobná příručka pravidel (Rules Reference) pro výjimky.
@@ -97,6 +97,9 @@ Průzkum, pohyb, setkání, test, životy s radiací a konec kola.
 - [Fallout – pravidla Učíme se hrát (RulesPal)](https://rulespal.com/fallout/rulebook)
 - [How to Play Fallout – Zatu](https://zatu.com/blogs/how-to-play/how-to-play-fallout)
 - [Atomic Bonds – popis (Abyss Game Store)](https://abyssgamestore.ca/products/fallout-the-board-game-atomic-bonds-expansion)
+- [Rules Reference základu (FFG, PDF na 1jour-1jeu)](https://cdn.1j1ju.com/medias/7a/a1/dc-fallout-rulebook.pdf)
+- [Pravidla New California (FFG, PDF na 1jour-1jeu)](https://cdn.1j1ju.com/medias/49/80/5b-fallout-new-california-rulebook.pdf)
+- [Pravidla Atomic Bonds (FFG, PDF)](https://images-cdn.fantasyflightgames.com/filer_public/8c/a1/8ca189ab-e871-4af6-b744-0489a3b32ad6/zx05_cooperative_card_pack_rules.pdf)
 
 
 ---
@@ -233,13 +236,17 @@ Hráči mají po dvou akcích, pak agenda pohne nepřáteli a frakcemi; vyhráv�
 **New California**
 
 - Nové scénáře ze západního pobřeží, noví přeživší, nové díly mapy, nepřátelé a karty setkání a úkolů.
-- Pravidla základu platí; nové karty se zamíchají do balíčků a knihovny podle listu scénáře. ❓ Pravidla navíc ověř v jeho brožuře **\[ověřit\]**.
+- Pravidla základu platí. Nové karty vybavení, kořisti, unikátního vybavení a perků přidej do balíčků a nové přeživší můžeš vybrat v každém scénáři. Karty setkání a úkolů můžeš spojit se základními (řaď je podle čísel), knihovnu ale můžeš nechat zvlášť.
+- Přináší **2 nové scénáře** a rozšířené listy 4 základních. Nové díly mapy se v nerozšířených základních scénářích nepoužívají.
+- **Scénář „New California“ má vlastní kooperativní pravidla:** agendy se nerozdávají a vliv se nepočítá. Skupina vyhraje, když dojde na konec ukazatele síly žeton jedné frakce, a prohraje, když tam dojde žeton druhé (kterých, ukazuje list scénáře). Když přeživší padne, prohrávající žeton se posune o 1.
 
 **Atomic Bonds (kooperativní rozšíření)**
 
 - Přidává **kooperativní verzi každého scénáře** ze základu i z New California – všichni hrajete spolu proti hře.
 - Navíc **modifikace, mutace a dílenská vylepšení** výbavy.
-- ❓ Jak přesně funguje společný cíl a prohra v kooperaci, ověř v pravidlech rozšíření **\[ověřit\]**.
+- **Společná výhra:** na začátku se odkryjí 4 karty cílů. Splňte 1 cíl za každého přeživšího a k tomu podmínku z listu scénáře (úkol).
+- **Prohra:** žeton síly nepřátelské frakce dojde na poslední pole. Když přeživší padne, posune se o 1.
+- Agendy ani vliv se nepoužívají. Na konci kola se místo agendy otočí **aktivační karta** (Activation card).
 - 💡 Napovídej: pro nováčky je kooperace příjemnější – tajné agendy v základu umožňují „ukradenou“ výhru, což první hru často pokazí.
 
 **Další česká vydání**
@@ -253,4 +260,4 @@ Hráči mají po dvou akcích, pak agenda pohne nepřáteli a frakcemi; vyhráv�
 - Karty setkání si čteš sám – **možnost vyber dřív, než si přečteš výsledek**.
 - Když dojdou agendy, posune se jen **slabší frakce** (při remíze obě).
 - 🔴 **Častá chyba:** v sólu číst výsledky setkání před volbou – hra pak ztratí napětí i obtížnost.
-- S Atomic Bonds lze sólo hrát i v kooperativní verzi scénáře. ❓ **\[ověřit\]**
+- S Atomic Bonds lze sólo hrát i v kooperativní verzi scénáře. ❓ **\[ověřit\]** Rozšíření se hraje podle Rules Reference základu, která sólo pravidla má, ale pravidla rozšíření sólo výslovně nezmiňují.

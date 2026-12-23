@@ -76,8 +76,8 @@ Doplňkové akce (výměny zdrojů) kolikrát chceš, před hlavní akcí nebo p
 ## Vydání a zdroje
 
 - **Vydání:** české, TLAMA games (Miroslav Tlamicha, Praha). Pravidla: překlad Ondřej Polák, korektury Daniel Knápek. Původní hra © 2017 Feuerland Verlagsgesellschaft, autoři Helge Ostertag a Jens Drögemüller, ilustrace Dennis Lohausen. Základní hra je podle webu vydavatele TLAMA games už v prodeji ukončená.
-- **Jazyk:** hra je bez textu na komponentách. Pravidla jsou česky ([PDF](https://www.tlamagames.com/user/documents/upload/pravidla/Gaia.pdf), přečteno celé). ❓ \[ověřit podle krabice\] Stránky TLAMA si odporují: česká stránka hry uvádí česká pravidla, anglická verze stránky „English rules“ a stránka pronájmu němčinu. Česká sólová příručka k Automě (podle českých pravidel součást krabice) není na webu ke stažení, četl jsem ji jen anglicky.
-- **BoardGameGeek:** [hra na BGG](https://boardgamegeek.com/boardgame/220308/gaia-project) ❓ \[stránka vracela 403, neotevřeno, ID ověřit\].
+- **Jazyk:** hra je bez textu na komponentách. Pravidla jsou česky ([PDF](https://www.tlamagames.com/user/documents/upload/pravidla/Gaia.pdf), přečteno celé). ❓ \[ověřit podle krabice\] Stránky TLAMA si odporují: česká stránka hry uvádí česká pravidla, anglická verze stránky „English rules“ a stránka pronájmu němčinu (podle stránky hry je v pronájmu samostatně vedená německá verze „Gaia Project DE“, česká stránka uvádí „Hra a pravidla jsou v češtině“). Česká sólová příručka k Automě (podle českých pravidel součást krabice) není na webu ke stažení, četl jsem ji jen anglicky.
+- **BoardGameGeek:** [hra na BGG](https://boardgamegeek.com/boardgame/220308/gaia-project) (ID 220308 potvrzeno vyhledávačem, stránka sama vracela 403 a nebyla otevřena).
 - **NotebookLM:** o sešitu k této hře nevím ❓. Navrhuji nahrát: česká pravidla Gaia Project, pravidla Ztracené flotily, pravidla Automy a odkazy na videa.
 
 ## Rozbor hry a zvolený styl výkladu
@@ -103,7 +103,7 @@ BoardGameGeek (fórum pravidel) byl nedostupný (403), proto je seznam sestaven 
 | Federace | co nejméně satelitů, nová federace nesmí přímo sousedit s dřívější | 14 |
 | Pokročilá technologie a 5. úroveň | potřebuje zelený odznak federace, a 5. úroveň oblasti jen jeden hráč | 13, 15 |
 | Pasování | stará databanka se vrací a nesmí se hned vzít zpět; v 6. kole se jen vrací | 16 |
-| Národy v příloze I | Oktopodi jsou uvedeni dvakrát (v přehledu národů v pravidlech Ztracené flotily je čtrnáctý národ Krytoni), pravděpodobně chyba v PDF. Druhý záznam (posun v oblasti s nejnižší úrovní) jsou zřejmě Krytoni ❓ \[ověřit podle krabice\] | 21 |
+| Národy v příloze I | Oktopodi jsou uvedeni dvakrát (v přehledu národů v pravidlech Ztracené flotily je čtrnáctý národ Krytoni), pravděpodobně chyba v PDF. Druhý záznam (posun v oblasti s nejnižší úrovní) jsou Krytoni: anglická pravidla přiřazují titanovým planetám národy Firaks a Bescods (popis druhého záznamu odpovídá Bescods) a podle pravidel Ztracené flotily mají Krytoni šedé domovské planety | 21 |
 
 ## Jádro hry
 
@@ -124,7 +124,7 @@ BoardGameGeek (fórum pravidel) byl nedostupný (403), proto je seznam sestaven 
 
 ## Slovníček
 
-Anglické názvy jsou z anglických pravidel Automy (ověřeno), ostatní ❓.
+Anglické názvy jsou ověřené v anglických pravidlech hry a Automy.
 
 | Česky | Anglicky |
 | --- | --- |
@@ -147,6 +147,7 @@ Anglické názvy jsou z anglických pravidel Automy (ověřeno), ostatní ❓.
 - [Ztracená flotila, TLAMA games](https://www.tlamagames.com/deskove-hry/gaia-project--ztracena-flotila/), [pravidla (PDF)](https://www.tlamagames.com/user/documents/upload/pravidla/ztracena-flotila-pravidla.pdf), přečteno celé
 - [Ztracená flotila na Zboží.cz](https://www.zbozi.cz/vyrobek/tlama-games-ztracena-flotila/)
 - [Pravidla Automy (anglicky)](https://cs.uwaterloo.ca/~dtompkin/archive/dtlib/base/Gaia%20Project%20~%20Automa.pdf)
+- [Anglická pravidla základní hry (kopie, PDF)](https://lot.ahml.info/GaiaProject.pdf)
 - Federation FAQ na BGG (nalezeno ve vyhledávání, neotevřeno, BGG vracelo 403) ❓
 
 **Co jsem hledal:** oficiální české PDF jsem našel přímo na webu vydavatele TLAMA games (cesta user/documents/upload/pravidla/), pro základní hru i pro Ztracenou flotilu. Videa a diskuse z BGG se mi dohledat nepodařilo, výklad je tedy psán z oficiálních pravidel, bez vláken BGG.
@@ -375,7 +376,7 @@ Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hr
 - V tahu Automa táhne kartu rozhodnutí (v prvním tahu kola dvě): levá karta určí akci, pravá pomáhá s výběrem (směr, číslovaný výběr). Za každý tah dostane VB z karty.
 - Body Automa bere z karet, z pevné hodnoty na destičce kola, z výzkumu a ze závěrečného hodnocení proti tobě.
 - Za pasování Automa dostane pevný počet VB z destičky kola (1. až 3. kolo levé číslo, 4. až 6. pravé).
-- Obtížnosti od nejlehčí (české názvy jsou z pravidel Ztracené flotily, str. 12; k anglickým popisům je přiřazuji podle pořadí ❓): Automička odebere kartu rozhodnutí č. 2 a začíná s 0 VB místo 10. Automa je základ. Automachr přidá kartu č. 9, Ultoma karty č. 9 a 15. Autrauma je jako Ultoma a navíc dostává 1 VB za každé získání bodů mimo závěrečné hodnocení.
+- Obtížnosti od nejlehčí (české názvy jsou z pravidel Ztracené flotily, str. 12; anglicky Automalein, Automa, Automächtig, Ultoma, Alptrauma): Automička odebere kartu rozhodnutí č. 2 a začíná s 0 VB místo 10. Automa je základ. Automachr přidá kartu č. 9, Ultoma karty č. 9 a 15. Autrauma je jako Ultoma a navíc dostává 1 VB za každé získání bodů mimo závěrečné hodnocení.
 - Pro první hru česká pravidla doporučují: ty hraješ Aviané, Automa Krustonauty. Anglická pravidla Automy pro první hru určují nejlehčí obtížnost.
 
 ## Rozšíření
@@ -386,7 +387,7 @@ Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hr
 | --- | --- | --- |
 | [Ztracená flotila](https://www.tlamagames.com/deskove-hry/gaia-project--ztracena-flotila/) | ano | web vydavatele TLAMA games (čeština), [Zboží.cz](https://www.zbozi.cz/vyrobek/tlama-games-ztracena-flotila/) (rok 2024, od 14. 6. 2024), [PDF pravidel](https://www.tlamagames.com/user/documents/upload/pravidla/ztracena-flotila-pravidla.pdf) |
 | Vložka do krabice (Folded Space) | není rozšíření | TLAMA ji uvádí jako související produkt, není to nic ke hře ❓ \[dostupnost neověřena\] |
-| Terra Mystica: Fire and Ice (Oheň a led) | není pro Gaia Project | TLAMA ji uvádí u Gaia Project jako související, podle názvu jde o rozšíření Terra Mystica ❓ |
+| Terra Mystica: Fire and Ice (Oheň a led) | není pro Gaia Project | TLAMA ji uvádí u Gaia Project jako související; je to [rozšíření hry Terra Mystica](https://dicetower.com/board-game/161317) |
 | jiná rozšíření Gaia Project | nedoloženo | žádné další jsem v dostupných zdrojích nenašel ❓ \[ověřit na BoardGameGeek, který vracel 403\] |
 
 ### Ztracená flotila: co přidá a kdy ji zapojit
