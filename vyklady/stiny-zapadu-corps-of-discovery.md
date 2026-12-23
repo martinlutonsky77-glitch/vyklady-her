@@ -102,7 +102,7 @@
 
 - Přečti kapitoly: příprava, tah, terény, výzvy, den a noc; pak souhrn mise zvolené kapitoly.
 - Vyzkoušej si vložení mapy pod desku se zakrývacím listem, ať mapu neuvidíš.
-- ❓ Video: anglické „how to play“ Corps of Discovery **\[ověřit\]**.
+- Video (anglicky, neoficiální): [The Diminutive Soldier: „Corps of Discovery“ board game How to Play](https://www.youtube.com/watch?v=62Y9aaSTzJE).
 - Návrh sešitu NotebookLM: česká pravidla (PDF z HRAS), anglická pravidla, recenze Space-Biff!.
 
 ## Zdroje

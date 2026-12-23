@@ -7,7 +7,7 @@
   "komiks": [
     {
       "nadpis": "Stezka",
-      "videt": "Strážkyně otáčí jednu kartu stezky s jelenem a pokládá ji na cestu před sebe.",
+      "videt": "Strážkyně otáčí jednu kartu stezky s jelenem a pokládá ji podél cesty před sebe.",
       "veta": "Na začátku kola si táhneš jednu kartu stezky."
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "nadpis": "Úsilí",
-      "videt": "Strážkyně pokládá dva žetony energie a odhazuje jednu kartu z ruky, natahuje ruku k jelenovi.",
+      "videt": "Strážkyně pokládá dva žetony energie a odkládá jednu kartu z ruky, natahuje ruku k jelenovi.",
       "veta": "Dáš energii a přidáš karty se správným symbolem."
     },
     {

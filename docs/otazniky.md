@@ -53,3 +53,8 @@ Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test
 | renature | 5 → 1 | 23. 12. 2026 | ve 2 hráčích má každý jednu barvu a dvě desky |
 | res-arcana | 6 → 1 | 23. 12. 2026 | nalezena česká pravidla, pojmy podle nich (elán, otočit, vynechání tahu), odhození karty, Duo |
 | robot-quest-arena | 4 → 3 | 23. 12. 2026 | ve 2 hráčích řídí každý dva roboty z jednoho balíčku |
+| stiny-zapadu-corps-of-discovery | 1 → 0 | 23. 12. 2026 | video |
+| strazci-nove-zeme-earthborne-rangers | 3 → 0 | 23. 12. 2026 | nalezena česká pravidla: únava za zranění v obnově, táboření při cestování, až 2 kopie odměny, české pojmy |
+| sword-sorcery | 20 → 16 | 23. 12. 2026 | chování nepřátel, Soulrank v Northwind Tales, vydání Teburu |
+| the-adventures-of-conan | 7 → 5 | 23. 12. 2026 | kostka zdarma jen jedna |
+| the-bad-karmas-and-the-curse-of-the-zodiac | 10 → 7 | 23. 12. 2026 | internet není ke hře potřeba, složení rozšíření |

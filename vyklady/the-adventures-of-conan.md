@@ -127,7 +127,7 @@ Kontrola po kole 3: máte oba body z Adventure nebo Fight? Jste v tempu.
 4. **Hyperborea a Východní poušť:** odchod za 2 kostky pohybu ([RulesPal](https://rulespal.com/the-adventures-of-conan/rulebook)).
 5. **Omezení Encounter** (kostky Foe) platí pro Conana a Ally, ne pro Foes ([RulesPal](https://rulespal.com/the-adventures-of-conan/rulebook)).
 6. **Fate (osud) na stopy Achievement (úspěchů):** každá stopa jen jednou za konec kola ([RulesPal](https://rulespal.com/the-adventures-of-conan/rulebook)).
-7. ❓ **Kostky zdarma za polovinu stopy Achievement:** pravidla neuvádějí, kolik jich můžeš mít najednou **\[ověřit\]** ([RulesPal](https://rulespal.com/the-adventures-of-conan/rulebook)).
+7. **Kostky zdarma za polovinu stopy Achievement:** jen jedna, i když je v polovině víc tvých značek. Druhá může být za 3. kapitolu Plot ([RulesPal](https://rulespal.com/the-adventures-of-conan/rulebook)).
 8. ❓ **Žetony Encounter Foe:** seznam komponent uvádí 3, obrázek 8 **\[ověřit\]** ([RulesPal](https://rulespal.com/the-adventures-of-conan/rulebook)).
 
 ## Jádro hry
@@ -153,7 +153,7 @@ Kontrola po kole 3: máte oba body z Adventure nebo Fight? Jste v tempu.
 🔧 **Příprava vysvětlovače**
 
 - Přečti pravidla a průvodce rolí; vyzkoušej hod na Plot a jedno Adventure.
-- ❓ Video: „how to play“ The Adventures of Conan od Gale Force Nine **\[ověřit\]**.
+- Video (anglicky, neoficiální): [Tabletop Sci-Fi: The Adventures of Conan – Review & How to Play](https://www.youtube.com/watch?v=w6cR3TURCzA).
 - Návrh sešitu NotebookLM: pravidla, Solo Mode Rulebook, pravidla obou rozšíření, průvodci rolí (fotky).
 
 ## Zdroje

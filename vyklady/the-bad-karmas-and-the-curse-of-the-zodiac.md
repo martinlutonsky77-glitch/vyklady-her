@@ -124,7 +124,7 @@ Obrázek ukazuje jedno kolo. Panel 1: **Planning**, hráči zvolí pořadí na T
 - **Volume 2** (Leo, Virgo, Libra, Scorpio): čtyři další Zodiacs. Není samostatná, potřebuje Volume 1 a Teburu Board.
 - **Volume 3** (Sagittarius, Capricorn, Aquarius, Pisces): závěrečná kapitola se čtyřmi posledními Zodiacs, takže dohromady všech dvanáct. Není samostatná, potřebuje Volume 1 a Teburu Board (podle stránky Pegasus Spiele).
 - **The New World Heroes:** čtyři nové hrdinské figurky. Není samostatné, potřebuje Teburu Board a Volume 1.
-- **Hero Expansions / Gil:** další hrdinové a Gilové (Merchant, Monk, Prophet) a 13. Zodiac Ophiuchus jako doplněk. ❓ [ověřit] přesné složení balení.
+- **Hero Expansions / Gil:** další hrdinové a Gilové (Merchant, Monk, Prophet) a 13. Zodiac Ophiuchus jako doplněk. RulesPal vypisuje hrdinské sady The Dark Ages (Alexander, Björn, Katsue, Klara), The New World (Charles, Clara, Diego el Pistolero, Kath) a The Zodiac Apocalypse (John, K1tty, Margaret, Raul), čtyři figurky Gila a Ophiucha. ❓ [ověřit] v jakých baleních se prodávají Gilové a Ophiuchus.
 - **The Bad Karmas and the Curse of Cthulhu** (Volume 4, 5, 6): samostatné díly s novými hrdiny z 20. let a bossy z Cthulhu Mythos. Základní hra k nim nutná není, stačí systém Teburu. Hrdiny lze podle webu Teburu míchat se základními.
 
 ## Slovníček
@@ -253,7 +253,7 @@ Komiks ukazuje první tah jednoho hrdiny v prvním kole. Panel 1: **Planning**, 
 
 ## Vydání a zdroje
 
-- **Hra:** The Bad Karmas and the Curse of the Zodiac (Volume 1), Xplored, systém Teburu, vydáno 2024 (zdroj BGG přes katalog; autoři Riccardo Landi a Davide Garofalo, ❓ ověřit). Anglické vydání s aplikací. 1 až 5 hráčů, kooperativní, věk 14+, 40 až 90 minut.
+- **Hra:** The Bad Karmas and the Curse of the Zodiac (Volume 1), Xplored, systém Teburu, vydáno 2024 (zdroj BGG přes katalog; autoři Riccardo Landi a Davide Garofalo; část databází uvádí rok 2023). Anglické vydání s aplikací. 1 až 5 hráčů, kooperativní, věk 14+, 40 až 90 minut.
 - **Obsah krabice Volume 1** (podle stránky Pegasus Spiele): 5 hrdinských Smart Miniatures (Alex, Claire, Kittysnypes, Fernando a Gil), 4 Smart Miniatures Zodiacs (Aries, Taurus, Gemini, Cancer), 3 oboustranné Battle Boards (tedy 6 plánů), 31 prvků prostředí, Teburu Smart Dice (D6) a LED Ring. Starší katalog uvádí 8 figurek a 27 prvků prostředí. ❓ [ověřit] počet prvků prostředí podle krabice.
 - **Teburu Board a Core se prodávají zvlášť** od retailové krabice (v Kickstarteru byl systém součástí). Chcete-li hrát, potřebujete systém Teburu (Teburu Core, Teburu Board, USB-C kabel), figurky a aspoň jedno zařízení s bezplatnou aplikací.
 - **NotebookLM:** sešit není ověřený. Návrh: nahrát Quick Start Guide Teburu (PDF), rulebook z krabice, odkaz na stránku hry na Teburu a FAQ.
@@ -275,7 +275,7 @@ Komiks ukazuje první tah jednoho hrdiny v prvním kole. Panel 1: **Planning**, 
 1. Úplně rozlož Teburu Board.
 2. Zapoj USB-C kabel do desky a do USB napájení. Logo Teburu začne blikat.
 3. Stáhni aplikaci (QR kód na obrázku). Aplikace je pro provoz Teburu nutná.
-4. Spáruj zařízení přes Bluetooth. ❓ [ověřit] vyžaduje aplikace při přípravě internet (v betě ano).
+4. Spáruj zařízení přes Bluetooth. Internet k hraní u stolu není potřeba, jen ke stažení aplikace a ke hře na dálku; s více zařízeními potřebujete místní wifi, třeba hotspot z jednoho z nich ([Kickstarter FAQ](https://www.kickstarter.com/projects/xplored/the-bad-karmas/faqs)).
 5. Na výzvu naskenuj hrdiny: polož každou figurku do kulatého slotu na desce. Pak je postav na startovní pozice.
 6. Na výzvu naskenuj Bosse: polož ho na kulatý slot. Pak ho nasaď na LED Ring (zarovnej zámek) a jemně otoč po směru hodin.
 7. Na výzvu spáruj kostku zatřesením.
@@ -311,7 +311,7 @@ Komiks ukazuje první tah jednoho hrdiny v prvním kole. Panel 1: **Planning**, 
 
 ## První hra a příprava
 
-- **Video předem:** ❓ [ověřit] žádné konkrétní vysvětlovací video jsem neověřoval; hledej „Bad Karmas Teburu how to play“ na YouTube.
+- **Video předem (neoficiální):** [Boardgame Stories / Quackalope: partie tří hráčů, anglicky](https://boardgamestories.com/playthrough/the-bad-karmas-new-boss-3p-gameplay/), nebo [recenze CoBo, německy](https://www.youtube.com/watch?v=mPTMxSZZmis). Vysvětlovací video pravidel jsem nenašel.
 - **Přečti:** Quick Start Guide Teburu a článek [Board Game Quest: preview](https://boardgamequest.com/the-bad-karmas-and-the-curse-of-the-zodiac-preview).
 - **Zkušebně sám:** jeden Skirmish podle záložky Učíme se hrát.
 - **Pro skupinu:** první bitva Aries v Campaign; každému dej vlastní Controller.
@@ -328,4 +328,5 @@ Komiks ukazuje první tah jednoho hrdiny v prvním kole. Panel 1: **Planning**, 
 - [Pegasus: Volume 1 (obsah krabice)](https://pegasus.de/en/Teburu-The-Bad-Karmas/34005G) · [Volume 3](https://pegasus.de/en/Teburu-The-Bad-Karmas-and-the-Curse-of-the-Zodiac-Volume-3-Erweiterung/34016G)
 - [Volume 3 (maďarský e-shop)](https://tarsasjatekok.com/tarsasjatek/the-bad-karmas-and-the-curse-of-the-zodiac-2023/kiegeszito/the-bad-karmas-and-the-curse-of-the-zodiac-volume-3-2024)
 - [Katalog her (autoři, rok)](https://boardgame-directory.vercel.app/games/348872)
+- [Kickstarter FAQ (internet, zařízení, míchání hrdinů)](https://www.kickstarter.com/projects/xplored/the-bad-karmas/faqs)
 - Oficiální PDF pravidel hry se nenašlo: hledáno na teburu.com (Documentation, Games, stránka hry), v Gamefoundu, na produktových stránkách Pegasus Spiele (bez ke stažení) a vyhledáváním „rulebook pdf“ i „Spielregel PDF“. Pravidla jsou zřejmě jen v aplikaci a v krabici.

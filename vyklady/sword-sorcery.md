@@ -14,7 +14,7 @@
 - **Máš:** Immortal Souls (základ), Ancient Chronicles, Arcane Portal, Darkness Falls, podle tvých slov všechny další vydané akty (Vastaryous' Lair, Northwind Tales, Abyssal Legends) a Hero packs (balíčky hrdinů).
 - **Obsah základu:** hrdinové a nepřátelé (figurky), dlaždice mapy, 8 kostek d10, balíčky (události, Encounter (střetnutí), síly, předměty), žetony, Storybook (Kniha příběhů) a Book of Secrets (Kniha tajemství).
 - **NotebookLM:** nemáš – návrh obsahu je v části První hra a příprava.
-- **Zdroj pravidel:** RulesPal (Immortal Souls, Ancient Chronicles, Darkness Falls, Vastaryous' Lair, Abyssal Legends), německý Storybook Arcane Portal, popis Northwind Tales u prodejce. Oficiální PDF pravidel Ares Games se nepodařilo otevřít (web vracel 403). ❓ Podrobnosti AI nepřátel v tomto shrnutí nejsou; české názvy jsou překlad **\[ověřit\]**.
+- **Zdroj pravidel:** RulesPal (Immortal Souls, Ancient Chronicles, Darkness Falls, Vastaryous' Lair, Abyssal Legends), německý Storybook Arcane Portal, popis Northwind Tales u prodejce. Oficiální pravidla základu od Ares Games jsou ke stažení na [Tabletopii](https://c.tabletopia.com/games/sword-and-sorcery/rules/grpr101-immortalsouls-rulebook-encompressed/en) (web Ares vracel 403). České názvy v závorkách jsou pracovní překlad.
 
 ## Rozbor a styl
 
@@ -66,6 +66,8 @@
 
 ## Zdroje
 
+- [Sword & Sorcery: Immortal Souls, oficiální pravidla (PDF, Tabletopia)](https://c.tabletopia.com/games/sword-and-sorcery/rules/grpr101-immortalsouls-rulebook-encompressed/en)
+- [RulesPal: Northwind Tales](https://rulespal.com/sword-sorcery-northwind-tales/rulebook)
 - [RulesPal: Sword & Sorcery – Immortal Souls](https://rulespal.com/sword-and-sorcery-immortal-souls/rulebook)
 - [RulesPal: Sword & Sorcery – Ancient Chronicles](https://rulespal.com/sword-and-sorcery-ancient-chronicles/rulebook)
 - [RulesPal: Darkness Falls](https://rulespal.com/sword-sorcery-darkness-falls/rulebook)
@@ -83,7 +85,9 @@
 - [Teilzeithelden: náhled prototypu (aplikace, Smart Board, Smart Dice)](https://www.teilzeithelden.de/2025/07/13/teburu-dungeon-sword-sorcery-teburu-hightech-trifft-hexenwerk-crowdfunding-vorschau/)
 - [OnTableTop (Beasts of War): oznámení kampaně (1–5 hráčů, nová kampaň, Core Conversion Pledge)](https://www.ontabletop.com/?p=1937136)
 - [Ares Games: oznámení](https://aresgames.eu/36298) (nešlo otevřít, 403; využito jen ve výsledcích vyhledávání)
-- ❓ Pravidla Teburu verze (PDF) jsem nenašel ani při kontrole (vyhledávání, Gamefound se bez přihlášení načte prázdný) \[ověřit\].
+- [Gamefound update #47: stavba kampaně Unending Hunger](https://gamefound.com/en/projects/xplored/teburu-dungeon-sword--sorcery/updates/47)
+- [Gamefound update #51: rozesílání a vydání aplikace (17. 12. 2026)](https://gamefound.com/en/projects/xplored/teburu-dungeon-sword--sorcery/updates/51)
+- ❓ Pravidla Teburu verze (PDF) jsem nenašel: [dokumentace Teburu](https://teburu.com/documentation) má jen obecné návody k systému, ne pravidla této hry \[ověřit\].
 
 
 ---
@@ -101,7 +105,7 @@ Tahle záložka tě provede prvními třemi koly úvodního Questu (výpravy) Im
 - Prohlédni si Soul Gem: kolik máš pohybů, bojových akcí a akcí.
 - Přečti Enemy Scroll (svitek) prvního nepřítele: jak se pohybuje a útočí.
 
-🔧 **Hraješ s Teburu?** Tenhle postup platí pro papírovou verzi. S Teburu System místo přípravy balíčků spustíš aplikaci, Time Phase a tah nepřátel ti vyřídí ona a kostky hážeš Smart Dice. Kolo 1 si proto projdi s aplikací a papírové kroky ber jen jako představu o tom, co se děje na pozadí. Viz Hra s Teburu v záložce Výklad. ❓ \[ověřit\]
+🔧 **Hraješ s Teburu?** Tenhle postup platí pro papírovou verzi. S Teburu System místo přípravy balíčků spustíš aplikaci, Time Phase a tah nepřátel ti vyřídí ona a kostky hážeš Smart Dice. Kolo 1 si proto projdi s aplikací a papírové kroky ber jen jako představu o tom, co se děje na pozadí. Viz Hra s Teburu v záložce Výklad. Popis vychází z předvedení prototypu ([Teilzeithelden](https://www.teilzeithelden.de/2025/07/13/teburu-dungeon-sword-sorcery-teburu-hightech-trifft-hexenwerk-crowdfunding-vorschau/)).
 
 ## Obrázkový průvodce kolem
 
@@ -179,7 +183,7 @@ Kontrola po kole 3: kolik událostí zbývá? Tolik máte zhruba dvojic kol na c
 ## Poznámka k Teburu
 
 - Time Phase, tah nepřátel a Event Phase v Teburu verzi řídí aplikace; časté chyby typu zapomenuté vychládnutí sil tam tedy odpadají.
-- Hlídej, že figurky nepřátel se posouvají ručně podle aplikace. ❓ \[ověřit\]
+- Hlídej, že figurky nepřátel se posouvají ručně podle aplikace (tak to bylo u předvedeného prototypu).
 - Závislost na aplikaci a baterii kostek: připrav náhradní postup, pokud zkolabuje spojení.
 
 
@@ -237,6 +241,7 @@ Výklad na 12–15 minut pro Immortal Souls. Styl: cíl Questu (výpravy) a proh
 - **Obrana:** slabiny a odolnosti → zbroj → magické štíty → hod modrými → účinky zbroje → sečti Shields. Každý zbylý Hit = 1 zranění.
 - **Lethal (smrtelné zásahy)** obcházejí zbroj i modré kostky.
 - **Tah nepřátel:** aktivní hrdina táhne **Encounter card (kartu střetnutí)**; ta aktivuje nepřátele podle stylu boje nebo barvy. Nepřátelé jednají podle svého **Enemy Scroll (svitku nepřítele)**.
+- **Jak nepřítel jedná:** shora dolů najde první pravidlo chování, ve kterém má hrdinu v dosahu a na dohled, a provede jen to. Cíl vybírá podle ikony oblíbené oběti; při shodě nejzraněnějšího, pak s nejméně zdravím, pak nejbližšího. Když nesedí žádné pravidlo, platí poslední, se symbolem +, které dohled nepotřebuje.
 - 🔴 **Častá chyba:** přeházet kostku dvakrát. Každou kostku jde přeházet nejvýš jednou.
 
 ⏸️ *Pauza na otázky.*
@@ -290,12 +295,12 @@ Poražení nepřátelé dávají Soul Points a poklady, koruny kupují vybavení
 
 ## Hra s Teburu
 
-Teburu Dungeon: Sword & Sorcery je samostatná hra od Xplored (značka Teburu), postavená na světě Immortal Souls. Hraje se s elektronikou Teburu System a aplikací, takže nejde o dodatek k papírové hře, ale o její jinou verzi. Je pro 1–5 hráčů, uvádí se 60–90 minut a věk 13+. ❓ Zdroje z kampaně a z předvedení prototypu; konečná pravidla a hotovou krabici jsem neviděl.
+Teburu Dungeon: Sword & Sorcery je samostatná hra od Xplored (značka Teburu), postavená na světě Immortal Souls. Hraje se s elektronikou Teburu System a aplikací, takže nejde o dodatek k papírové hře, ale o její jinou verzi. Je pro 1–5 hráčů, uvádí se 60–90 minut a věk 13+. ❓ Zdroje z kampaně a z předvedení prototypu; konečná pravidla a hotovou krabici jsem neviděl. Kampaň se teď jmenuje Sword & Sorcery: Unending Hunger. Podle vydavatele se má rozesílat od poloviny ledna 2027, aplikace vyjde 14. ledna (anglicky, německy, francouzsky, italsky a španělsky, ne česky); příběhová rozšíření přibudou o pár týdnů později a procedurální výpravy v únoru.
 
 **Co hra obsahuje**
 
-- **Příběh:** nová původní kampaň ve stejném světě, ne přepis kampaně Immortal Souls. Vypravěče a text dělá aplikace.
-- **Krabice:** hlavní hra (Core), k tomu příběhová rozšíření The Infernal Tower, Bone & Blood a Shadows over Hollowstone a balíčky hrdinů (Skeld & Morrigan, Ryld & Victoria, Kroghan & Volkor, Onamor, Samyria). Samotná elektronika Teburu se kupuje zvlášť. ❓ Názvy krabic a balíčků hrdinů jsou z kampaně na Gamefoundu, nezávisle jsem je neověřil \[ověřit\].
+- **Příběh:** nová původní kampaň ve stejném světě, ne přepis kampaně Immortal Souls. Hlavní kampaň má 7 Quests, tři příběhová rozšíření po 4 a k tomu jsou dvě sólové Quests. Hlavní kampaň vydavatel doporučuje hrát první, pořadí rozšíření je volné. Vypravěče a text dělá aplikace.
+- **Krabice:** hlavní hra (Core), k tomu příběhová rozšíření The Infernal Tower, Bone & Blood a Shadows over Hollowstone a balíčky hrdinů (Skeld & Morrigan, Ryld & Victoria, Kroghan & Volkor, Onamor, Samyria). Samotná elektronika Teburu se kupuje zvlášť.
 - ❓ Zda a jak zapojit Ancient Chronicles: autor kampaně uváděl, že existující rozšíření se ještě zvažují \[ověřit\].
 
 **Co dělá aplikace a elektronika**
@@ -353,11 +358,12 @@ Teburu Dungeon: Sword & Sorcery je samostatná hra od Xplored (značka Teburu), 
 **Ancient Chronicles: AKT II a finále obou kampaní**
 
 - **Northwind Tales (AKT II Ancient Chronicles):** vyžaduje Ancient Chronicles Core Set. Hraj ho po dokončení AKT I z Core Setu. Přidává příběh z 9 propojených Quests, volnou Journey phase s více než 100 záznamy, 15 nepřátel, 5 Minions, 2 master enemies, 17 dlaždic, Twin Weapons, Omens, kletbu Werebeast a minihry (lezení, rybaření).
+- **Northwind Tales – Soulrank:** minimum je III, žádný hrdina pod něj neklesne ani po smrti; vzkříšení v Shrine pak stojí 3 Soul Points ([RulesPal](https://rulespal.com/sword-sorcery-northwind-tales/rulebook)).
 - ❓ Pravidla přenosu hrdinů a Soul Points z AKT I do Northwind Tales jsem nenašel \[ověřit\] v úvodu Storybooku AKT II.
 - **Abyssal Legends:** finále Ancient Chronicles i Immortal Souls, není samostatná hra. Potřebuješ aspoň jeden Core Set (Immortal Souls nebo Ancient Chronicles) a jednu krabici AKT II (Darkness Falls nebo Northwind Tales). Obsahuje šest Quests (X–XV, číslování navazuje na Northwind Tales); v kampani se hraje pět (X–XIV), Quest XV je volitelná a otevře se přes související Venture.
 - **Abyssal Legends – Soulrank a duše:** minimum je Soulrank V, nikdo pod něj nespadne. Přenést lze nejvýš 10 Soul Points na hrdinu. Při hře po Immortal Souls použij aspoň všechny karty z Immortal Souls a Darkness Falls; pro Ancient Chronicles to platí stejně s Northwind Tales. Nově přináší podmořská dobrodružství.
 - **Myths of the Arena:** není akt, ale vedlejší krabice (čtyři Side-Quests do obou aktů kterékoli kampaně, survival Lords of Endless Pain a hra proti sobě Clash of the Heroes); potřebuje Immortal Souls nebo Ancient Chronicles.
-- **Minimální Soulrank v kostce:** Arcane Portal II, Darkness Falls III, Vastaryous' Lair a Abyssal Legends V.
+- **Minimální Soulrank v kostce:** Arcane Portal II, Darkness Falls a Northwind Tales III, Vastaryous' Lair a Abyssal Legends V.
 
 **Hero packs (balíčky hrdinů)**
 

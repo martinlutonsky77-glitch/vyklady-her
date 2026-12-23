@@ -10,22 +10,22 @@
     "ramecky": [
       {
         "nadpis": "1 Stezka",
-        "text": "Táhni 1 kartu stezky a dej ji do zóny podle šipky.",
+        "text": "Táhni 1 kartu stezky a dej ji do oblasti podle šipky.",
         "videt": "karta s jelenem"
       },
       {
         "nadpis": "2 Tahy",
-        "text": "Zahraj kartu, udělej akci, nebo si odpočiň a tahy ukonči.",
+        "text": "Zahraj kartu, proveď test, nebo si odpočiň a tahy ukonči.",
         "videt": "vějíř karet"
       },
       {
-        "nadpis": "3 Cesta",
-        "text": "Máš-li v krajině dost postupu a nic nebrání, můžeš putovat dál.",
+        "nadpis": "3 Cestování",
+        "text": "Má-li lokace dost postupu a nic nebrání, můžeš cestovat dál.",
         "videt": "stezka údolím"
       },
       {
         "nadpis": "4 Obnova",
-        "text": "Dober 1 kartu, doplň energii a připrav vyčerpané karty.",
+        "text": "Za každé zranění 1 únava. Pak dober 1 kartu, doplň energii a připrav karty.",
         "videt": "ranní slunce"
       },
       {
@@ -35,7 +35,7 @@
       },
       {
         "nadpis": "Konec dne",
-        "text": "Táboření, prázdný balíček, 3. zranění, nebo pokyn z knihy.",
+        "text": "Táboření při cestování, prázdný balíček, 3. zranění, nebo pokyn z průvodce kampaní.",
         "videt": "stan a táborák"
       }
     ],
