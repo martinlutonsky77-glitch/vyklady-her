@@ -1,37 +1,37 @@
 {
   "hra": "Reichbusters: Reloaded",
-  "styl": "dobrodružná válečná sci-fi ve stylu starých sešitových komiksů čtyřicátých let, tajná podzemní základna, ocelové dveře, petrolejová, okrová a oranžová, žádné vlajky ani politické symboly",
-  "rekvizity": "členka komanda s krátkými tmavými vlasy v olivové bundě s batohem (vždy stejná); strážný nepřítel v šedé uniformě a kukle jako figurka; futuristická puška se světelným výbojem; deska základny ze čtvercových dílů; kulaté žetony; černé a zelené hrací kostky s hvězdou",
+  "styl": "dobrodružná retro sci-fi ve stylu starých sešitových komiksů, tajná podzemní laboratoř, ocelové dveře, petrolejová, okrová a oranžová, žádné vlajky ani symboly",
+  "rekvizity": "dobrodružka s krátkými tmavými vlasy v olivové bundě s batohem (vždy stejná); strážný robot v šedém plášti jako herní figurka; velká svítilna s modrým světelným paprskem; deska laboratoře ze čtvercových dílů; kulaté žetony; černé a zelené hrací kostky s hvězdou",
   "alt": "Komiks Reichbusters – první tah: pohyb, odhalení nepřítele, útok s hlukem, hvězda na kostce, tah nepřátel a údržba",
   "komiks": [
     {
       "nadpis": "Start",
-      "videt": "Hrdinka stojí u vchodu základny, před ní leží dva kulaté žetony akcí a drží pár karet.",
+      "videt": "Dobrodružka stojí u vchodu do laboratoře, před ní leží dva kulaté žetony a drží pár karet.",
       "veta": "Na tah máš 2 Basic Action tokeny a karty v ruce."
     },
     {
       "nadpis": "Move",
-      "videt": "Hrdinka vejde o jednu místnost dál; kulatý žeton za dveřmi se otáčí a objevují se dva strážní.",
+      "videt": "Dobrodružka vejde o jednu místnost dál; kulatý žeton za dveřmi se otáčí a objevují se dvě figurky strážných robotů.",
       "veta": "Když po Move uvidíš Enemy token, otočí se a přijdou nepřátelé."
     },
     {
       "nadpis": "Attack",
-      "videt": "Hrdinka z vedlejší místnosti vystřelí puškou, kolem jsou zvukové vlny; na liště se žeton posouvá zpět.",
+      "videt": "Dobrodružka z vedlejší místnosti posvítí na figurku robota modrým paprskem svítilny, kolem jsou zvukové vlny; na liště se žeton posouvá zpět.",
       "veta": "Před Alarm posune hlučný Attack Discretion token zpět."
     },
     {
       "nadpis": "Hvězda",
-      "videt": "Na stole leží černé kostky, na jedné svítí hvězda; hrdinka bere do ruky ještě jednu černou kostku.",
+      "videt": "Na stole leží černé kostky, na jedné svítí hvězda; dobrodružka bere do ruky ještě jednu černou kostku.",
       "veta": "Special Result musíš utratit, třeba za další kostku."
     },
     {
       "nadpis": "Nepřátelé",
-      "videt": "Strážný se přiblíží k hrdince a zaútočí, ona hází dvěma zelenými kostkami.",
+      "videt": "Figurka strážného robota se přiblíží k dobrodružce, ona hází dvěma zelenými kostkami a kryje se světelným štítem.",
       "veta": "V Enemies’ Turn se Enemy pohne a útočí, ty hodíš na obranu."
     },
     {
       "nadpis": "Upkeep",
-      "videt": "Hrdinka si bere zpět dva žetony a lízne jednu kartu, ukazatel na liště se posune o jedno pole.",
+      "videt": "Dobrodružka si bere zpět dva žetony a lízne jednu kartu, ukazatel na liště se posune o jedno pole.",
       "veta": "Vrátíš tokeny, s nejvýš 4 kartami lízneš 1 a Mission Tracker jde o 1."
     }
   ]
