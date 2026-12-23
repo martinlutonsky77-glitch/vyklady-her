@@ -17,6 +17,14 @@ Seznam otazníků hry: `py -3 nastroje/otazniky.py <slug>`, počty všech her: b
 
 Hlavní relace pak projde rozdíly (`git diff`), pustí `cd nastroje && npm test` a commitne.
 
+## Druhé kolo (23. 12. 2026, uživatel zvolil „Dohledat i uklidit“)
+
+U každé hry z výběru:
+
+1. **Dohledat** v Chromu uživatele, kde je přihlášený: fórum Rules a stránka hry na BoardGameGeek, stránka „ke stažení“ na Zatrolených hrách (česká pravidla, errata, přehledy).
+2. **Uklidit** otazníky, které nejsou o pravidlech ani o obsahu hry: „nevím, jestli máš sešit v NotebookLM“, „délka je odhad“, „pořadí je můj návrh“, „BGG jsem nečetl“. Buď řádek smazat, nebo ho přepsat na obyčejnou větu bez ❓ (odhad zůstává označený slovem „odhad“).
+3. **Nechat** ❓ u toho, co jde zjistit jen z krabice nebo co ještě nevyšlo. Do reportu vypsat přesně, co má uživatel vyfotit.
+
 ## Stav
 
 | Hra | Otazníky před → po | Datum | Důležité opravy |
