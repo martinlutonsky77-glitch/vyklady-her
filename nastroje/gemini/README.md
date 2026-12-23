@@ -29,6 +29,14 @@ díky kterým obrázek vychází napoprvé (ověřeno na 26 obrázcích 18. 12. 
 - **Tematičnost nejvíc zlepší fotka** vlastní krabice nebo komponent přiložená do chatu před odesláním (Chrome: file_upload na tlačítko +).
   Gemini pak sladí barvy a styl se skutečnou hrou; v zadání napiš „drž se barev a stylu z přiložené fotky, nekopíruj ji“.
 
+- **Šipky ve schématu:** vypiš přesně, odkud kam vedou, a kde žádná není. Jinak Gemini spojí všechno se vším (Na křídlech 23. 12.: šipka
+  k efektům od akce, která je nespouští). Šipku nikdy nedávej do ikonky, směr si Gemini obrátí.
+- **Pravidlo musí platit i v kresbě**, nejen ve větě: co má být nad čím, kolik krajin má dílek, kolik figurek celkem zbývá. Popiš to ve `videt`.
+- **Známé věci pojmenuj vzhledem** („Mars: celá rezavá pouštní koule bez kontinentů“), jinak vyjde Země.
+- **Vojáci, zbraně, mučení, krev, skutečné symboly:** Gemini je odmítá, kresli je mírně a obecně (strážný v šedé uniformě).
+- **Podklady a kontrola:** `py -3 nastroje/gemini/podklady.py <slug>` vypíše potřebné části výkladu, `py -3 nastroje/gemini/kontrola.py <slug>...`
+  zkontroluje formát a délky. Pořadí her je ve `FRONTA.md`.
+
 ## Formát JSON
 
 ```json
