@@ -6,7 +6,7 @@
   "alt": "Schéma Fallout Shelter – tři kroky kola, proměna zdrojů a obyvatel, konec hry",
   "schema": {
     "nadpis": "Kolo ve třech krocích",
-    "usporadani": "nahoře tři očíslované rámečky v řadě, uprostřed tři menší rámečky, dole široký rámeček Konec hry",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, uprostřed tři menší rámečky, dole široký rámeček Konec hry bez čísla; číslo v kroužku mají jen tři horní rámečky",
     "ramecky": [
       {
         "nadpis": "1 Odhalení hrozeb",
