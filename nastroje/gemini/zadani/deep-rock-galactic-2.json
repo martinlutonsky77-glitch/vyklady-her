@@ -1,0 +1,50 @@
+{
+  "hra": "Deep Rock Galactic",
+  "styl": "sci-fi jeskyně hluboko v planetě, svítící krystaly, baterky a robustní stroje, tmavě modrá, oranžová a žlutá, hranatý komiksový styl",
+  "rekvizity": "trpaslík se zrzavým plnovousem, v oranžové přilbě se svítilnou a v oranžové kombinéze, s krumpáčem (vždy stejný); malý létající robot BOSCO s jedním světlem; velké jeskynní brouky podobné pavoukům; červené a modré nerosty",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Deep Rock Galactic – Action phase, Event phase, další hráč, Swarm, výhra a prohra",
+  "schema": {
+    "nadpis": "Tah trpaslíka",
+    "usporadani": "nahoře tři očíslované velké rámečky v řadě, pod nimi čtyři samostatné rámečky v řadě",
+    "ramecky": [
+      {
+        "nadpis": "1 Action phase",
+        "text": "Až 3 akce v libovolném pořadí. Akci smíš opakovat.",
+        "videt": "krumpáč a přilba"
+      },
+      {
+        "nadpis": "2 Event phase",
+        "text": "Otoč kartu Event a vyhodnoť ji.",
+        "videt": "karta s okem"
+      },
+      {
+        "nadpis": "3 Další hráč",
+        "text": "Hraje hráč vlevo.",
+        "videt": "trpaslík v zelené přilbě"
+      },
+      {
+        "nadpis": "Rock ’n’ Stone",
+        "text": "Tyto karty hraješ zdarma, kolikrát chceš.",
+        "videt": "zdvižená pěst s krumpáčem"
+      },
+      {
+        "nadpis": "Swarm",
+        "text": "Dojde-li Swarm Threat na symbol tvora, otoč Swarm card a aktivuj všechny tvory.",
+        "videt": "skupina brouků"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Cíle jsou splněné a všichni stojí v Drop pod.",
+        "videt": "přistávací kapsle"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Všichni jsou unconscious, nebo Swarm Threat přejde za poslední pole.",
+        "videt": "zhasnutá přilba"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; spodní čtyři rámečky jsou bez šipek",
+    "poznamka": "Za 3 Nitra zavoláš Resupply."
+  }
+}

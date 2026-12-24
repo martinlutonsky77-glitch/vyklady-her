@@ -1,0 +1,38 @@
+{
+  "hra": "Guards of Atlantis II",
+  "styl": "barevná fantasy aréna v ruinách Atlantidy, tyrkysové moře, bílé sloupy, zářivá modrá, červená a zlatá, dynamický kreslený styl",
+  "rekvizity": "hrdinka s dlouhými bílými vlasy v modré zbroji s kopím (vždy stejná); soupeř je mohutný hrdina s červenou hřívou v červené zbroji (vždy stejný); karty s obrázky bez textu; malé modré a červené figurky minionů",
+  "alt": "Komiks Guards of Atlantis II – první tah: ruka, karta lícem dolů, odkrytí podle Initiative, akce, dashboard a konec kola",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Hrdinka stojí před bílým chrámem a drží vějíř přesně pěti karet.",
+      "veta": "Začínáš u svého Throne a v ruce máš 5 karet."
+    },
+    {
+      "nadpis": "Zahraj kartu",
+      "videt": "Hrdinka a soupeř zároveň pokládají na kamenný stůl po jedné kartě rubem nahoru.",
+      "veta": "Všichni zároveň zahrají 1 kartu lícem dolů."
+    },
+    {
+      "nadpis": "Odkrytí",
+      "videt": "Na kamenném stole leží dvě karty lícem nahoru, hrdinka vykračuje jako první a soupeř čeká.",
+      "veta": "Karty se odkryjí. První jde nejvyšší Initiative."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Hrdinka běží arénou k malým červeným figurkám minionů.",
+      "veta": "Provedeš jen jednu akci z karty, třeba Movement."
+    },
+    {
+      "nadpis": "Dashboard",
+      "videt": "Hrdinka pokládá svou kartu lícem nahoru na první ze čtyř prázdných míst na desce.",
+      "veta": "Zahranou kartu položíš na slot tohoto tahu."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Malé modré a červené figurky minionů stojí proti sobě v řadách uprostřed arény, hrdinka je sleduje.",
+      "veta": "Po 4 tazích přijde Minion Battle a karty se ti vrátí."
+    }
+  ]
+}

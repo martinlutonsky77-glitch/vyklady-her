@@ -1,0 +1,55 @@
+{
+  "hra": "Guards of Atlantis II",
+  "styl": "barevná fantasy aréna v ruinách Atlantidy, tyrkysové moře, bílé sloupy, zářivá modrá, červená a zlatá, dynamický kreslený styl",
+  "rekvizity": "hrdinka s dlouhými bílými vlasy v modré zbroji s kopím (vždy stejná); soupeř je mohutný hrdina s červenou hřívou v červené zbroji (vždy stejný); karty s obrázky bez textu; malé modré a červené figurky minionů",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Guards of Atlantis II – zahraj, odkryj, proveď akci, odlož, konec kola a tři způsoby výhry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi široký rámeček Konec kola, dole tři rámečky v řadě",
+    "ramecky": [
+      {
+        "nadpis": "1 Zahraj",
+        "text": "Všichni dají 1 kartu lícem dolů.",
+        "videt": "karta rubem nahoru"
+      },
+      {
+        "nadpis": "2 Odkryj",
+        "text": "Otočte karty, začíná nejvyšší Initiative.",
+        "videt": "otočená karta"
+      },
+      {
+        "nadpis": "3 Akce",
+        "text": "Proveď jednu akci z karty.",
+        "videt": "kopí"
+      },
+      {
+        "nadpis": "4 Odlož",
+        "text": "Kartu dej na dashboard.",
+        "videt": "deska se čtyřmi místy"
+      },
+      {
+        "nadpis": "Konec kola",
+        "text": "Po 4 tazích: Minion Battle, tokeny pryč, Push the Lane, karty zpět, Level Up, Pity coin.",
+        "videt": "řady minionů"
+      },
+      {
+        "nadpis": "Push do Throne",
+        "text": "Dotlačíte bitvu až k Throne soupeře.",
+        "videt": "trůn"
+      },
+      {
+        "nadpis": "Last Push",
+        "text": "Vyhrajete poslední Push hry.",
+        "videt": "prapor"
+      },
+      {
+        "nadpis": "Life counters",
+        "text": "Soupeřům dojdou všechny.",
+        "videt": "zhaslé srdce"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Tři spodní rámečky jsou tři způsoby, jak vyhrát."
+  }
+}
