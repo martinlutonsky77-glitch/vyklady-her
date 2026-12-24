@@ -1,0 +1,60 @@
+{
+  "hra": "Port Royal: Big Box",
+  "styl": "karibský přístav v 17. století, tyrkysové moře, teplé slunce, dřevěná mola, veselý malovaný styl",
+  "rekvizity": "obchodnice v červeném šátku a bílé halence (vždy stejná) a její soupeř v modrém kabátě (vždy stejný); karty s obrázky lodí a postav bez textu; zlaté mince",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Port Royal – objevování, obchodování a najímání, pasivní hráč, úklid a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Objevování",
+        "text": "Otáčej karty do přístavu, dokud chceš.",
+        "videt": "balíček a lodě"
+      },
+      {
+        "nadpis": "2 Tvůj nákup",
+        "text": "Vezmi loď, nebo najmi postavu.",
+        "videt": "ruka s kartou"
+      },
+      {
+        "nadpis": "3 Ostatní",
+        "text": "Každý smí vzít 1 kartu a dá ti 1 minci.",
+        "videt": "mince"
+      },
+      {
+        "nadpis": "4 Úklid",
+        "text": "Zbylé karty odhoď.",
+        "videt": "hromádka karet"
+      },
+      {
+        "nadpis": "Stejná barva",
+        "text": "Druhá loď stejné barvy smaže přístav a tah končí.",
+        "videt": "dvě modré lodě"
+      },
+      {
+        "nadpis": "Kolik karet",
+        "text": "Do 3 barev lodí 1 karta, za 4 barvy 2, za 5 barev 3.",
+        "videt": "pět barevných lodí"
+      },
+      {
+        "nadpis": "Výběr daní",
+        "text": "Kdo má 12 a víc mincí, odevzdá polovinu.",
+        "videt": "měšec"
+      },
+      {
+        "nadpis": "Expedice",
+        "text": "Odhoď postavy se správnými symboly.",
+        "videt": "kompas"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Kdo získá 12 bodů vlivu, spustí konec. Dohraje se kolo a vyhraje nejvíc bodů.",
+        "videt": "přístav při západu slunce"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Loď s dost slabými šavlemi smíš hned po otočení odehnat."
+  }
+}

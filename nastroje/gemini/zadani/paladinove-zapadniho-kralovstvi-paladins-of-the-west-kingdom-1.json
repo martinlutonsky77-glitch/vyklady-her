@@ -1,0 +1,38 @@
+{
+  "hra": "Paladinové západního království",
+  "styl": "raně středověké franské město, tlumená zelená, okrová a vínová, kamenné hradby, výrazná kreslená ilustrace s hranatými postavami",
+  "rekvizity": "šlechtic s plnovousem ve vínovém plášti (vždy stejný); dřevěné figurky dělníků: červený bojovník, modrý obchodník, černý duchovní a zelený zvěd; karty bez textu",
+  "alt": "Komiks Paladinové západního království – rozkaz, paladin, dělníci, jednoduchá akce, soupeř a velká akce",
+  "komiks": [
+    {
+      "nadpis": "Králův rozkaz",
+      "videt": "Posel rozvíjí před šlechticem svitek s velkou pečetí, bez písma.",
+      "veta": "Odkryj králův rozkaz pro toto kolo."
+    },
+    {
+      "nadpis": "Paladin",
+      "videt": "Šlechtic drží v ruce přesně tři karty s rytíři a jednu z nich vytahuje.",
+      "veta": "Odkryj hostinec. Pak lízni 3 paladiny a 1 si nech."
+    },
+    {
+      "nadpis": "Dělníci",
+      "videt": "Na stole v hostinci stojí barevné dřevěné figurky dělníků a šlechtic si je přisouvá k sobě.",
+      "veta": "Dělníky dostaneš od paladina a z karty hostince."
+    },
+    {
+      "nadpis": "První akce",
+      "videt": "Šlechtic pokládá figurku dělníka na desku, vedle leží stříbrné mince a pytel zásob.",
+      "veta": "Začni lovem nebo obchodem, získáš zásoby nebo stříbro."
+    },
+    {
+      "nadpis": "Soupeř",
+      "videt": "Soupeřka v modrém plášti otáčí jednu kartu, šlechtic přihlíží.",
+      "veta": "Soupeř otočí kartu plánu a provede její akci."
+    },
+    {
+      "nadpis": "Velká akce",
+      "videt": "Šlechtic stojí u nové kamenné hradby, na desce před ním jsou vedle sebe přesně tři figurky dělníků.",
+      "veta": "Se 3 správnými dělníky a atributem postavíš opevnění."
+    }
+  ]
+}

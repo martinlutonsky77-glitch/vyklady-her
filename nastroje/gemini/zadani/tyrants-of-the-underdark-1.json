@@ -1,0 +1,38 @@
+{
+  "hra": "Tyrants of the Underdark",
+  "styl": "temné podzemní město v obří jeskyni, fialová a tyrkysová záře krystalů a hub, dramatická fantasy malba; všechny postavy jsou vlastní, obecné",
+  "rekvizity": "vládkyně podzemního rodu s dlouhými bílými vlasy ve fialovém plášti (vždy stejná); malé dřevěné štítky jako jednotky: její jsou fialové, neutrální bílé; karty bez textu",
+  "alt": "Komiks Tyrants of the Underdark – zahrání karet, Recruit, Deploy, Assassinate, Control a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Zahraj karty",
+      "videt": "Vládkyně vykládá na kamenný stůl karty, nad nimi září fialové a tyrkysové světlo.",
+      "veta": "Karty ti dají Influence a Power."
+    },
+    {
+      "nadpis": "Recruit",
+      "videt": "Vládkyně si bere jednu kartu z řady šesti karet na trhu.",
+      "veta": "Za Influence kup kartu. Dej ji do odhazovacího balíčku."
+    },
+    {
+      "nadpis": "Deploy",
+      "videt": "Vládkyně pokládá jeden fialový štítek na mapu jeskyní, hned vedle jiného fialového štítku.",
+      "veta": "Za 1 Power nasaď jednotku tam, kde máš Presence."
+    },
+    {
+      "nadpis": "Assassinate",
+      "videt": "Vládkyně zvedá z mapy jeden bílý štítek a odkládá ho do kamenné truhlice.",
+      "veta": "Za 3 Power odstraň cizí jednotku a nech si ji."
+    },
+    {
+      "nadpis": "Control",
+      "videt": "Na jednom místě mapy stojí přesně tři štítky: dva fialové a jeden bílý. Vládkyně se spokojeně usmívá.",
+      "veta": "Máš-li na místě nejvíc jednotek, ovládáš ho."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Vládkyně odkládá zahrané karty na hromádku a v ruce drží vějíř přesně pěti karet zezadu.",
+      "veta": "Všechno odhoď a dober si 5 nových karet."
+    }
+  ]
+}

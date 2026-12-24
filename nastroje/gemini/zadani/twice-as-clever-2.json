@@ -1,0 +1,60 @@
+{
+  "hra": "Twice as Clever!",
+  "styl": "veselý čistý plochý styl, tmavě šedé pozadí, svěží barvy žlutá, modrá, zelená, růžová, stříbrná a bílá",
+  "rekvizity": "hráčka s krátkými zrzavými vlasy v šedé mikině (vždy stejná); šest kostek: žlutá, modrá, zelená, růžová, stříbrná a bílá, kreslené zepředu jako ploché čtverce, vidět je jen jedna stěna s puntíky; kulatý stříbrný tácek",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Twice as Clever – hod, výběr, zápis, Silver Platter, passive players a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod nimi tři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Hoď",
+        "text": "Active player hodí všemi kostkami.",
+        "videt": "barevné kostky"
+      },
+      {
+        "nadpis": "2 Vyber",
+        "text": "Vyber 1 kostku a zapiš ji.",
+        "videt": "fixa a kostka"
+      },
+      {
+        "nadpis": "3 Odlož",
+        "text": "Nižší kostky dej na Silver Platter.",
+        "videt": "stříbrný tácek"
+      },
+      {
+        "nadpis": "4 Opakuj",
+        "text": "Hoď zbylými kostkami, celkem až třikrát.",
+        "videt": "kostky v ruce"
+      },
+      {
+        "nadpis": "5 Ostatní",
+        "text": "Každý zapíše 1 kostku ze Silver Platter.",
+        "videt": "dva hráči s bloky"
+      },
+      {
+        "nadpis": "Reroll",
+        "text": "Smíš znovu hodit všemi právě hozenými kostkami.",
+        "videt": "kruhová šipka"
+      },
+      {
+        "nadpis": "Extra die",
+        "text": "Po zápisu smíš přidat libovolnou kostku.",
+        "videt": "kostka se znakem plus"
+      },
+      {
+        "nadpis": "Return",
+        "text": "Před hodem vrátíš kostku ze Silver Platter.",
+        "videt": "kostka u tácku"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po posledním kole sečti oblasti. Každá Fox má body jako tvá nejhorší oblast.",
+        "videt": "liška"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; ostatní rámečky jsou bez šipek",
+    "poznamka": "Kolo končí, až byl každý jednou active player."
+  }
+}

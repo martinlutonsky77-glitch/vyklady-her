@@ -1,0 +1,60 @@
+{
+  "hra": "Paladinové západního království",
+  "styl": "raně středověké franské město, tlumená zelená, okrová a vínová, kamenné hradby, výrazná kreslená ilustrace s hranatými postavami",
+  "rekvizity": "šlechtic s plnovousem ve vínovém plášti (vždy stejný); dřevěné figurky dělníků: červený bojovník, modrý obchodník, černý duchovní a zelený zvěd; karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Paladinové západního království – pět kroků přípravy, akce, pas a konec po 7. kole",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Rozkaz a hostinec",
+        "text": "Odkryj rozkaz nebo přízeň a karty hostince.",
+        "videt": "svitek a hostinec"
+      },
+      {
+        "nadpis": "2 Paladin a dělníci",
+        "text": "Lízni 3 paladiny, 1 si nech. Vezmi dělníky.",
+        "videt": "rytíř"
+      },
+      {
+        "nadpis": "3 Akce",
+        "text": "Střídejte se po jedné akci.",
+        "videt": "figurky dělníků"
+      },
+      {
+        "nadpis": "4 Pas",
+        "text": "Vyčisti desku. Nech si až 3 dělníky.",
+        "videt": "tři figurky"
+      },
+      {
+        "nadpis": "Levé akce",
+        "text": "Rozvoj, nábor, lov, obchod, modlitba a spiknutí.",
+        "videt": "luk a měšec"
+      },
+      {
+        "nadpis": "Pravé akce",
+        "text": "Chtějí 3 dělníky, platbu a dost vysoký atribut.",
+        "videt": "hradba"
+      },
+      {
+        "nadpis": "Podezření",
+        "text": "Poslední stříbro daně spustí inkvizici.",
+        "videt": "truhla s mincemi"
+      },
+      {
+        "nadpis": "Dluh",
+        "text": "Nezaplacený bere 3 body, zaplacený 1 bod přidá.",
+        "videt": "pečeť"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 7. kole sečtěte body. Vyhraje nejvíc bodů.",
+        "videt": "město s hradbami"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Každé pole akce smíš za kolo použít jen jednou."
+  }
+}

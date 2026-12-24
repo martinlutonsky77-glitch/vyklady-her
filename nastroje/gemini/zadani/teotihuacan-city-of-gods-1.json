@@ -1,0 +1,38 @@
+{
+  "hra": "Teotihuacan: City of Gods",
+  "styl": "starověké mezoamerické město, stupňovitá pyramida, teplé slunce, terakota, tyrkysová a zlatá, bohatý malovaný styl",
+  "rekvizity": "stavitelka s tyrkysovým náhrdelníkem a černým copem (vždy stejná); workers jsou šestistěnné kostky, její jsou červené a soupeřovy modré, kreslené zepředu jako ploché čtverce, vidět je jen jedna stěna s puntíky; cocoa jsou hnědé kakaové boby",
+  "alt": "Komiks Teotihuacan – první tah: výběr workera, posun na další desku, počítání barev, Collect Cocoa, Main action a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Tvoji workers",
+      "videt": "Stavitelka stojí nad stolem, před ní jsou v řadě přesně tři červené kostky.",
+      "veta": "Na začátku máš na deskách 3 workers."
+    },
+    {
+      "nadpis": "Posun",
+      "videt": "Stavitelka posouvá jednu červenou kostku z desky s lesem na sousední desku s kamenolomem.",
+      "veta": "Posuň 1 worker o 1 až 3 desky po směru hodin."
+    },
+    {
+      "nadpis": "Spočítej barvy",
+      "videt": "Na desce s kamenolomem leží vedle sebe jedna modrá kostka a kousek od ní jedna červená. Stavitelka ukazuje na modrou.",
+      "veta": "Spočítej barvy, které už na desce stály. Tady je 1."
+    },
+    {
+      "nadpis": "Collect Cocoa",
+      "videt": "Stavitelka drží v dlani přesně dva velké kakaové boby.",
+      "veta": "Za Collect Cocoa dostaneš 1 + 1 = 2 cocoa."
+    },
+    {
+      "nadpis": "Nebo Main action",
+      "videt": "Stavitelka podává jeden kakaový bob a dělník jí přiváží na saních kamenný kvádr.",
+      "veta": "Main action by stála 1 cocoa a dala by ti kámen."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Stavitelka odchází od stolu a druhý hráč v modrém plášti sahá po modré kostce.",
+      "veta": "Tvůj tah končí a hraje druhý hráč."
+    }
+  ]
+}

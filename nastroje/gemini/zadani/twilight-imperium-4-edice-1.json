@@ -1,0 +1,38 @@
+{
+  "hra": "Twilight Imperium: 4. edice",
+  "styl": "velkolepá vesmírná sci-fi, temné nebe s fialovou mlhovinou, zlaté a modré světlo, malovaný filmový styl",
+  "rekvizity": "velitelka vesmírné flotily v bílé uniformě se zlatým límcem (vždy stejná); modré vesmírné lodě s oblými tvary; šestiúhelníkové dílky mapy",
+  "alt": "Komiks Twilight Imperium – jedna taktická akce: aktivace, pohyb, vesmírný boj, invaze, výroba a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Aktivace",
+      "videt": "Velitelka pokládá jeden modrý žeton na šestiúhelníkový dílek mapy s jednou planetou.",
+      "veta": "Polož žeton z taktické zásoby a aktivuj systém."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Přesně dvě modré lodě letí k jedné zelené planetě.",
+      "veta": "Přesuň tam lodě, které na to mají dosah."
+    },
+    {
+      "nadpis": "Vesmírný boj",
+      "videt": "Modrá loď stojí ve vesmíru proti jedné červené lodi, mezi nimi září barevné paprsky štítů.",
+      "veta": "Jsou-li tam cizí lodě, hoď za své lodě kostkami."
+    },
+    {
+      "nadpis": "Invaze",
+      "videt": "Z modrého výsadkového člunu vystupují na zelenou louku průzkumníci v bílých skafandrech a staví modrou vlajku.",
+      "veta": "Vysaď pozemní jednotky. Prázdná planeta je hned tvoje."
+    },
+    {
+      "nadpis": "Výroba",
+      "videt": "Ve vesmírném doku na oběžné dráze se staví jedna nová modrá loď.",
+      "veta": "Máš-li v systému dok, vyrob nové jednotky."
+    },
+    {
+      "nadpis": "Další hráč",
+      "videt": "Velitelka se opírá v křesle a ukazuje na soupeře v červené uniformě na druhé straně mapy.",
+      "veta": "Tím akce končí a hraje další frakce."
+    }
+  ]
+}

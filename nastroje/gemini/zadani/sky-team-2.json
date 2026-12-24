@@ -1,0 +1,59 @@
+{
+  "hra": "Sky Team",
+  "styl": "kokpit dopravního letadla za zlatavého podvečera, modrá a oranžová, čistý retro plakátový styl",
+  "rekvizity": "pilotka v modré uniformě sedí vlevo (vždy stejná), kopilot v oranžové uniformě sedí vpravo (vždy stejný); modré a oranžové šestistěnné kostky kreslené zepředu jako ploché čtverce, vidět je jen jedna stěna s puntíky",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Sky Team – porada, hod, pokládání kostek, konec kola, kontrola okének a přistání",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Přistání bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Porada",
+        "text": "Domluvte se, ale neříkejte čísla.",
+        "videt": "dva piloti"
+      },
+      {
+        "nadpis": "2 Hod",
+        "text": "Každý hodí 4 kostkami za zástěnou.",
+        "videt": "kostky a zástěna"
+      },
+      {
+        "nadpis": "3 Kostky",
+        "text": "Mlčky střídavě pokládejte po 1 kostce.",
+        "videt": "ruka s kostkou"
+      },
+      {
+        "nadpis": "4 Konec kola",
+        "text": "Výška klesne o 1000. Zkontrolujte okénka.",
+        "videt": "výškoměr bez čísel"
+      },
+      {
+        "nadpis": "Letiště i letadlo",
+        "text": "Příští kolo je poslední.",
+        "videt": "letadlo nad dráhou"
+      },
+      {
+        "nadpis": "Jen letiště",
+        "text": "Kroužíte a hrajete dál.",
+        "videt": "kroužící letadlo"
+      },
+      {
+        "nadpis": "Jen letadlo",
+        "text": "Nestihli jste to a prohráli jste.",
+        "videt": "smutný pilot"
+      },
+      {
+        "nadpis": "Povinně",
+        "text": "Každý dá 1 kostku na Náklon a 1 na Motory.",
+        "videt": "dvě kostky"
+      },
+      {
+        "nadpis": "Přistání",
+        "text": "Žádná letadla v cestě, klapky a podvozek zeleně, letadlo vodorovně, rychlost menší než brzdy.",
+        "videt": "přistávající letadlo"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

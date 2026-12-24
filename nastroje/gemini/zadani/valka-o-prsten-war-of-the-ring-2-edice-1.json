@@ -1,0 +1,38 @@
+{
+  "hra": "Válka o Prsten",
+  "styl": "epická fantasy krajina, zelené kopce na jedné straně a temné hory s rudou oblohou na druhé, starý pergamen, malovaný styl; všechny postavy jsou vlastní, obecné",
+  "rekvizity": "skupinka přesně čtyř poutníků v šedých pláštích s kapucí (vždy stejná); hráčka v modrém svetru hraje za Svobodné národy, hráč v červeném svetru za Stín; modré a červené šestistěnné kostky kreslené zepředu jako ploché čtverce, vidět je jen jedna stěna",
+  "alt": "Komiks Válka o Prsten – kostky, pole pátrání, pohyb Společenstva, hod na pátrání, žeton a kostka do pole",
+  "komiks": [
+    {
+      "nadpis": "Kostky",
+      "videt": "Hráčka v modrém svetru hází modrými kostkami, hráč v červeném svetru hází červenými kostkami, mezi nimi leží velká mapa.",
+      "veta": "Svobodné národy hodí 4 akčními kostkami, Stín 7."
+    },
+    {
+      "nadpis": "Pole pátrání",
+      "videt": "Hráč v červeném svetru posouvá jednu červenou kostku se symbolem oka na kulaté pole na mapě.",
+      "veta": "Každé hozené Oko jde hned do pole pátrání."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Čtyři poutníci v šedých pláštích jdou po úzké stezce mezi kopci.",
+      "veta": "Kostkou s postavou posuneš Společenstvo o krok."
+    },
+    {
+      "nadpis": "Hod na pátrání",
+      "videt": "Hráč v červeném svetru hází, před ním leží jedna velká červená kostka s šesti puntíky.",
+      "veta": "Stín hodí za kostky v poli pátrání. Úspěch je 6."
+    },
+    {
+      "nadpis": "Žeton",
+      "videt": "Hráč v červeném svetru vytahuje ze sáčku jeden kulatý žeton, čtyři poutníci se v dálce krčí za skálou.",
+      "veta": "Při úspěchu Stín vylosuje žeton a ten způsobí poškození."
+    },
+    {
+      "nadpis": "Kostka do pole",
+      "videt": "Hráčka v modrém svetru pokládá jednu modrou kostku na kulaté pole vedle červené kostky.",
+      "veta": "Použitá kostka jde do pole pátrání. Další hledání bude snazší."
+    }
+  ]
+}

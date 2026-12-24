@@ -1,0 +1,38 @@
+{
+  "hra": "Raiders of the North Sea",
+  "styl": "severská osada u fjordu, studená modrá a šedá, teplé světlo ohňů, dřevěné domy, výrazná kreslená ilustrace s hranatými postavami",
+  "rekvizity": "náčelnice s rusými copy v zeleném plášti (vždy stejná); dřevěné figurky dělníků: černá, šedá a bílá; dlouhá loď s pruhovanou plachtou",
+  "alt": "Komiks Raiders of the North Sea – polož dělníka, zvedni jiného, najmi posádku, naber zásoby, vypluj a vezmi kořist",
+  "komiks": [
+    {
+      "nadpis": "Polož dělníka",
+      "videt": "Náčelnice pokládá jednu černou figurku dělníka před kovárnu stříbrotepce, vedle leží stříbrné mince.",
+      "veta": "Polož dělníka na budovu a proveď její akci."
+    },
+    {
+      "nadpis": "Zvedni jiného",
+      "videt": "Náčelnice zvedá jednu černou figurku dělníka od dřevěné brány osady.",
+      "veta": "Zvedni jiného dělníka a proveď akci i jeho budovy."
+    },
+    {
+      "nadpis": "Najmi posádku",
+      "videt": "Náčelnice si podává ruku s vousatým mořeplavcem, na stole leží stříbrné mince.",
+      "veta": "V kasárně najmeš za stříbro posádku."
+    },
+    {
+      "nadpis": "Naber zásoby",
+      "videt": "Náčelnice nakládá pytle s moukou u mlýna na vozík.",
+      "veta": "Ve mlýně získáš zásoby na cestu."
+    },
+    {
+      "nadpis": "Vypluj",
+      "videt": "Dlouhá loď s pruhovanou plachtou pluje k přístavu, náčelnice stojí na přídi.",
+      "veta": "S posádkou a zásobami vypluješ na nájezd do přístavu."
+    },
+    {
+      "nadpis": "Vezmi kořist",
+      "videt": "Náčelnice stojí v přístavu u truhly se zlatem. V levé ruce drží jednu šedou figurku, na molu stojí jedna černá.",
+      "veta": "Tvůj dělník zůstane. Vezmeš si jiného dělníka a kořist."
+    }
+  ]
+}

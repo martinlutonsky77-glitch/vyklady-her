@@ -1,0 +1,55 @@
+{
+  "hra": "Teotihuacan: City of Gods",
+  "styl": "starověké mezoamerické město, stupňovitá pyramida, teplé slunce, terakota, tyrkysová a zlatá, bohatý malovaný styl",
+  "rekvizity": "stavitelka s tyrkysovým náhrdelníkem a černým copem (vždy stejná); workers jsou šestistěnné kostky, její jsou červené a soupeřovy modré, kreslené zepředu jako ploché čtverce, vidět je jen jedna stěna s puntíky; cocoa jsou hnědé kakaové boby",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Teotihuacan – posun workera, tři možné akce, Calendar, Eclipse a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře dva rámečky vedle sebe, pod nimi tři rámečky v řadě, pod nimi další tři rámečky v řadě; žádný rámeček nemá číslo",
+    "ramecky": [
+      {
+        "nadpis": "Posun",
+        "text": "Posuň 1 odemčený worker o 1 až 3 desky.",
+        "videt": "červená kostka"
+      },
+      {
+        "nadpis": "Vyber akci",
+        "text": "Na nové desce uděláš jednu ze tří akcí.",
+        "videt": "ruka"
+      },
+      {
+        "nadpis": "Collect Cocoa",
+        "text": "Vezmi 1 cocoa a další 1 za každou barvu na desce.",
+        "videt": "kakaové boby"
+      },
+      {
+        "nadpis": "Main action",
+        "text": "Zaplať 1 cocoa za barvu, proveď akci a zvyš sílu.",
+        "videt": "kamenný kvádr"
+      },
+      {
+        "nadpis": "Worship",
+        "text": "Zamkni worker a vezmi schopnost nebo Discovery tile.",
+        "videt": "chrám"
+      },
+      {
+        "nadpis": "Calendar",
+        "text": "Po tahu Last Playera se světlý disc posune o 1.",
+        "videt": "světlý kotouč"
+      },
+      {
+        "nadpis": "Eclipse",
+        "text": "Boduje se Avenue of the Dead, Pyramid a masks, pak se platí cocoa.",
+        "videt": "zatmění slunce"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 3. Eclipse, nebo když je hotová Pyramid.",
+        "videt": "pyramida"
+      }
+    ],
+    "sipky": "přesně jedna šipka: Posun → Vyber akci; ostatní rámečky jsou bez šipek",
+    "poznamka": "Místo tahu smíš zdarma odemknout všechny své workers."
+  }
+}

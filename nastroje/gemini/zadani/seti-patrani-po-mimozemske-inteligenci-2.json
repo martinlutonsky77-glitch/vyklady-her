@@ -1,0 +1,60 @@
+{
+  "hra": "SETI: Pátrání po mimozemské inteligenci",
+  "styl": "moderní vesmírná agentura, tmavě modré noční nebe, bílé radioteleskopy, oranžové a tyrkysové doplňky, čistá realistická ilustrace",
+  "rekvizity": "vědkyně s krátkými černými vlasy v tyrkysové bundě (vždy stejná); malá stříbrná sonda se dvěma solárními panely (vždy stejná); karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola SETI – tahy s jednou hlavní akcí, pasování, příjem, další kolo a konec po 5 kolech",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Tahy",
+        "text": "V tahu uděláš právě 1 hlavní akci.",
+        "videt": "sonda"
+      },
+      {
+        "nadpis": "2 Pasování",
+        "text": "Odhoď na 4 karty a vezmi 1 z pasovacího balíčku.",
+        "videt": "ruka s kartami"
+      },
+      {
+        "nadpis": "3 Příjem",
+        "text": "Až pasují všichni, dostanete příjem.",
+        "videt": "mince a blesk"
+      },
+      {
+        "nadpis": "4 Další kolo",
+        "text": "Žeton začínajícího hráče se posune.",
+        "videt": "žeton"
+      },
+      {
+        "nadpis": "Hlavní akce",
+        "text": "Start, oběžná dráha, přistání, signály, data, karta nebo technologie.",
+        "videt": "radioteleskop"
+      },
+      {
+        "nadpis": "Volné akce",
+        "text": "Smíš jich udělat libovolně mnoho.",
+        "videt": "karta a blesk"
+      },
+      {
+        "nadpis": "Po hlavní akci",
+        "text": "Vyhodnoťte uzavřené sektory.",
+        "videt": "hvězdná mapa"
+      },
+      {
+        "nadpis": "Po tahu",
+        "text": "Vyhodnoťte milníky a objevený život.",
+        "videt": "zelená buňka"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 5. kole sečtěte body. Vyhraje nejvíc bodů.",
+        "videt": "Sluneční soustava"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Kdo pasuje v kole první, otočí Sluneční soustavou."
+  }
+}
