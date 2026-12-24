@@ -60,4 +60,3 @@ Hotová hra = obrázky v `diagramy/`; co chybí, ukáže `node nastroje/obrazky.
 56. kaskadie-cascadia-2 – překresleno 23. 12. 2026 („destička“)
 57. fallout-1, fallout-2 – překreslit (česká pravidla mají „střetnutí“, „boj“, „táboření“ a „moc“; zadání už je opravené)
 
-Před kreslením west-story-a-town-building-game počkat na přepsaný a zkontrolovaný výklad (23. 12. 2026).
