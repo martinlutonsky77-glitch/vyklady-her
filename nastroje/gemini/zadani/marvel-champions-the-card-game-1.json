@@ -1,12 +1,12 @@
 {
-  "hra": "Marvel Champions: Karetní hra",
-  "styl": "dynamický superhrdinský komiks, noční velkoměsto, silné obrysy, červená, modrá a zlatá",
-  "rekvizity": "hrdinka s krátkými blond vlasy v modročerveném přiléhavém obleku se zlatými pruhy, bez masky (vždy stejná); padouch je obrovský muž v šedém pancíři s jedním rohem na helmě (vždy stejný); karty s obrázky bez textu",
-  "alt": "Komiks Marvel Champions – první tah: Change form, zahrání karty, Basic attack, konec tahu, Villain phase a obrana",
+  "hra": "superhrdinská karetní hra",
+  "styl": "veselý komiks s vlastními, nově vymyšlenými hrdiny, noční velkoměsto, silné obrysy, tyrkysová, fialová a žlutá",
+  "rekvizity": "nově vymyšlená hrdinka s dlouhým tmavým copem, v tyrkysovém obleku s krátkým žlutým pláštěm, bez znaku a bez masky (vždy stejná); nově vymyšlený padouch, obrovský kamenný obr s mechem na ramenou (vždy stejný); karty s obrázky bez textu; žádné postavy ani znaky ze skutečných komiksů",
+  "alt": "Komiks Marvel Champions – první tah: Change form, zahrání karty, Basic attack, konec tahu, Villain phase a obrana; postavy jsou obecné",
   "komiks": [
     {
       "nadpis": "Change form",
-      "videt": "Žena v pilotní bundě s krátkými blond vlasy se v záři mění v hrdinku v modročerveném obleku.",
+      "videt": "Žena s dlouhým tmavým copem v civilní mikině se v záři mění v hrdinku v tyrkysovém obleku.",
       "veta": "Začínáš jako Alter-Ego a změníš podobu na Hero."
     },
     {
@@ -16,8 +16,8 @@
     },
     {
       "nadpis": "Basic attack",
-      "videt": "Hrdinka letí a pěstí se zlatou září naráží do pancíře rohatého padoucha.",
-      "veta": "Captain Marvel se vyčerpá a dá Rhinovi 2 Damage."
+      "videt": "Hrdinka skáče a žlutě zářící pěstí zasahuje rameno kamenného obra.",
+      "veta": "Hrdinka se vyčerpá a dá padouchovi 2 Damage."
     },
     {
       "nadpis": "Konec tahu",
@@ -26,13 +26,13 @@
     },
     {
       "nadpis": "Villain phase",
-      "videt": "Rohatý padouch v šedém pancíři dupe do ulice, nad městem se stahují temné mraky.",
+      "videt": "Kamenný obr dupe ulicí, nad městem se stahují temné mraky.",
       "veta": "Na Main Scheme přibude Threat a padouch se aktivuje."
     },
     {
       "nadpis": "Obrana",
-      "videt": "Hrdinka drží zkřížené zářící paže a zastavuje rozběhnutého rohatého padoucha.",
-      "veta": "Jsi Hero, tak Rhino útočí. Můžeš se bránit."
+      "videt": "Hrdinka se žlutě zářícím štítem ze světla zastavuje kamenného obra.",
+      "veta": "Jsi Hero, tak padouch útočí. Můžeš se bránit."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "hra": "Marvel Champions: Karetní hra",
-  "styl": "dynamický superhrdinský komiks, noční velkoměsto, silné obrysy, červená, modrá a zlatá",
-  "rekvizity": "hrdinka s krátkými blond vlasy v modročerveném přiléhavém obleku se zlatými pruhy, bez masky (vždy stejná); padouch je obrovský muž v šedém pancíři s jedním rohem na helmě (vždy stejný); karty s obrázky bez textu",
+  "hra": "superhrdinská karetní hra",
+  "styl": "veselý komiks s vlastními, nově vymyšlenými hrdiny, noční velkoměsto, silné obrysy, tyrkysová, fialová a žlutá",
+  "rekvizity": "nově vymyšlená hrdinka s dlouhým tmavým copem, v tyrkysovém obleku s krátkým žlutým pláštěm, bez znaku a bez masky (vždy stejná); nově vymyšlený padouch, obrovský kamenný obr s mechem na ramenou (vždy stejný); karty s obrázky bez textu; žádné postavy ani znaky ze skutečných komiksů",
   "povolene": "čísla uvedená v textech",
   "alt": "Schéma kola Marvel Champions – Player phase, Villain phase, výhra a prohra",
   "schema": {
@@ -11,7 +11,7 @@
       {
         "nadpis": "Player phase",
         "text": "Každý hráč odehraje tah: hraje karty, útočí, maří plány. Pak všichni doberou a obnoví karty.",
-        "videt": "hrdinka v letu"
+        "videt": "hrdinka ve skoku"
       },
       {
         "nadpis": "1 Threat",
@@ -21,7 +21,7 @@
       {
         "nadpis": "2 Aktivace",
         "text": "Na Hero padouch útočí, proti Alter-Ego spřádá plán.",
-        "videt": "rohatý padouch"
+        "videt": "kamenný obr"
       },
       {
         "nadpis": "3 Rozdej",
@@ -41,7 +41,7 @@
       {
         "nadpis": "Výhra",
         "text": "Padouchovi dojdou životy v poslední Stage.",
-        "videt": "poražený padouch"
+        "videt": "ležící kamenný obr"
       },
       {
         "nadpis": "Prohra",
