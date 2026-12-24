@@ -11,6 +11,7 @@ altar-quest: koop, hrdinove, karty
 among-cultists: tajne, rodinne
 archa-nova-ark-nova: euro, karty
 architects-of-the-west-kingdom: euro, delnici
+argent-the-consortium: delnici, tajne
 avalon-the-riven-veil: uzemi
 azul: dlazdice, rodinne
 beyond-the-sun: euro, delnici

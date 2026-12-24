@@ -13,7 +13,7 @@ odkaz „Převzato z Claude Docs“ na začátku souboru je jen historie.
   Počet hráčů bere web z řádku `**Hráči:** …` na první stránce výkladu.
 - `typy.txt`: typy každé hry (`slug: koop, kostky`, 1 až 4). Z nich je na webu výběr „Na co máte chuť?“ a „Podobné hry“.
   Seznam typů, popisky a výpočet podobnosti jsou v `nastroje/typy.mjs`. Výběr je v adrese (`#hraci=4&typ=koop`).
-- `navaznosti/<slug>.txt` (nepovinné, zatím jen Root): na čem které pravidlo stojí. Vznikne z něj záložka `Krok za krokem`;
+- `navaznosti/<slug>.txt` (nepovinné, zatím Root a Argent): na čem které pravidlo stojí. Vznikne z něj záložka `Krok za krokem`;
   texty si bere ze záložky Výklad (oddíl `###`, odrážka `- **Název:** …`, řádek tabulky). Když se pravidlo ve výkladu přejmenuje,
   sestavení skončí chybou a je potřeba opravit i název tady. Vazby kontroluje Martin.
 - Tlačítko „Umím“ je u oddílů záložek Výklad, Krok za krokem a Učíme se hrát, stav je jen v prohlížeči čtenáře (`kv-umim`, podle názvu oddílu).
