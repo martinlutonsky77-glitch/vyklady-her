@@ -1,0 +1,38 @@
+{
+  "hra": "Hledání Eldoráda",
+  "styl": "dobrodružná výprava do jihoamerické džungle, sytě zelená, modrá řeka a zlaté chrámy, veselý malovaný styl",
+  "rekvizity": "cestovatelka s hnědým copem v pískové košili a hnědém klobouku (vždy stejná); šestiúhelníková políčka krajiny; karty jen s obrázkem: mačeta, pádlo nebo zlatá mince",
+  "alt": "Komiks Hledání Eldoráda – první tah: ruka čtyř karet, džungle, řeka, nákup, odhoz a dobrání",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Cestovatelka stojí na kraji džungle a drží vějíř přesně čtyř karet: dvě mačety, jedno pádlo, jedna mince.",
+      "veta": "Na začátku tahu máš v ruce 4 karty."
+    },
+    {
+      "nadpis": "Džungle",
+      "videt": "Cestovatelka si mačetou prosekává cestu zelenou džunglí.",
+      "veta": "Za kartu s mačetou vstoupíš na zelené políčko."
+    },
+    {
+      "nadpis": "Řeka",
+      "videt": "Cestovatelka pádluje v malé kánoi po modré řece.",
+      "veta": "Za kartu s pádlem vstoupíš na modré políčko."
+    },
+    {
+      "nadpis": "Nákup",
+      "videt": "Cestovatelka u stánku v džungli podává jednu zlatou minci, na pultu leží karta s obrázkem kompasu.",
+      "veta": "Mincí a dalšími kartami zaplatíš nejvýš 1 novou kartu."
+    },
+    {
+      "nadpis": "Odhoz",
+      "videt": "Cestovatelka pokládá karty na jednu hromádku na dřevěné bedně.",
+      "veta": "Zahrané i koupené karty jdou na odhazovací hromádku."
+    },
+    {
+      "nadpis": "Dobrání",
+      "videt": "Cestovatelka sedí u stanu a drží vějíř přesně čtyř karet, za džunglí září zlatý chrám.",
+      "veta": "Dobereš zpátky na 4 karty a hraje další hráč."
+    }
+  ]
+}

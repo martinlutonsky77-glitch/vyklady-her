@@ -1,0 +1,38 @@
+{
+  "hra": "Lords of Waterdeep",
+  "styl": "renesanční fantasy přístavní město, kamenné věže a krčmy, vínově červená, zlatá a pergamenová, malovaný styl",
+  "rekvizity": "tajemná vládkyně města s černými vlasy ve vínově červeném plášti a zlaté polomasce (vždy stejná); jedna dřevěná figurka Agent vínové barvy; malé dřevěné kostky: černé kostky jsou Rogues; zlaté mince; karty s obrázky bez textu",
+  "alt": "Komiks Lords of Waterdeep – první tah: cíl, chybějící Rogues, vyslání Agent, Tavern, Quest a odměna",
+  "komiks": [
+    {
+      "nadpis": "Cíl",
+      "videt": "Vládkyně stojí na balkoně nad přístavním městem a v ruce drží jednu kartu rubem k nám.",
+      "veta": "Chceš nejvíc VP po 8 kolech. Lord card drž v tajnosti."
+    },
+    {
+      "nadpis": "Co chybí?",
+      "videt": "Vládkyně sedí u stolu nad jednou kartou s obrázkem zlodějky na střeše, vedle leží hromádka mincí.",
+      "veta": "Ukázkový Quest chce 2 Rogues a ty zatím žádné nemáš."
+    },
+    {
+      "nadpis": "Agent",
+      "videt": "Vládkyně pokládá vínovou dřevěnou figurku na mapu města k obrázku krčmy.",
+      "veta": "Pošleš 1 Agent na volné pole The Grinning Lion Tavern."
+    },
+    {
+      "nadpis": "Tavern",
+      "videt": "Na dřevěném stole v krčmě leží vedle sebe přesně dvě velké černé kostky, vládkyně po nich sahá.",
+      "veta": "Z krčmy si vezmeš 2 Rogues, tedy černé kostky."
+    },
+    {
+      "nadpis": "Quest",
+      "videt": "Vládkyně odevzdává dvě černé kostky, položené na kartě s obrázkem zlodějky na střeše.",
+      "veta": "Máš vše, tak Quest hned splníš a kostky vrátíš."
+    },
+    {
+      "nadpis": "Odměna",
+      "videt": "Vládkyně se usmívá a zvedá pohár, ve městě za ní září ohňostroj.",
+      "veta": "Získáš odměnu z karty, hlavně VP. Za tah jen 1 Quest."
+    }
+  ]
+}

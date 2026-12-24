@@ -1,0 +1,60 @@
+{
+  "hra": "Hledání Eldoráda",
+  "styl": "dobrodružná výprava do jihoamerické džungle, sytě zelená, modrá řeka a zlaté chrámy, veselý malovaný styl",
+  "rekvizity": "cestovatelka s hnědým copem v pískové košili a hnědém klobouku (vždy stejná); šestiúhelníková políčka krajiny; karty jen s obrázkem: mačeta, pádlo nebo zlatá mince",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Hledání Eldoráda – zahraj, odhoď, dober, čím se platí políčka a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře tři velké očíslované rámečky v řadě, pod nimi pět menších rámečků v řadě s barvou políčka, dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Zahraj karty",
+        "text": "Hýbej se a kup nejvýš 1 kartu.",
+        "videt": "cestovatelka na cestě"
+      },
+      {
+        "nadpis": "2 Odhoď",
+        "text": "Zahrané karty dej na odhazovací hromádku.",
+        "videt": "hromádka karet"
+      },
+      {
+        "nadpis": "3 Dober",
+        "text": "Doplň ruku na 4 karty.",
+        "videt": "vějíř čtyř karet"
+      },
+      {
+        "nadpis": "Džungle",
+        "text": "Jedna karta s mačetou.",
+        "videt": "mačeta na zeleném šestiúhelníku"
+      },
+      {
+        "nadpis": "Řeka",
+        "text": "Jedna karta s pádlem.",
+        "videt": "pádlo na modrém šestiúhelníku"
+      },
+      {
+        "nadpis": "Vesnice",
+        "text": "Jedna karta s mincí.",
+        "videt": "mince na žlutém šestiúhelníku"
+      },
+      {
+        "nadpis": "Štěrk",
+        "text": "Odhoď libovolné karty.",
+        "videt": "kameny na šedém šestiúhelníku"
+      },
+      {
+        "nadpis": "Tábor",
+        "text": "Odstraň libovolné karty ze hry.",
+        "videt": "stan na červeném šestiúhelníku"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Kdo vstoupí na cílové políčko, spustí poslední kolo.",
+        "videt": "zlatý chrám"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Karta musí mít sílu aspoň jako políčko. Karty se na něm nesčítají."
+  }
+}

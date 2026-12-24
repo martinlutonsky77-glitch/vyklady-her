@@ -1,0 +1,38 @@
+{
+  "hra": "Nidavellir",
+  "styl": "podzemní trpasličí království, kamenné síně, svit loučí a zlata, tmavě modrá, měděná a zlatá, malovaný styl",
+  "rekvizity": "trpasličí vládkyně se dvěma světlými copy a zlatou korunkou ve vínových šatech (vždy stejná); soupeř je trpaslík s dlouhým černým vousem v modré tunice (vždy stejný); karty trpaslíků s obrázky bez textu; velké zlaté mince bez čísel; dřevěné vývěsní štíty krčem bez nápisů",
+  "alt": "Komiks Nidavellir – jedno kolo: příchod trpaslíků, nabídky, odkrytí, výběr karty, hrdina a výměna zlaťáku",
+  "komiks": [
+    {
+      "nadpis": "Příchod",
+      "videt": "Pod třemi dřevěnými vývěsními štíty krčem stojí skupinky trpaslíků, vládkyně je zdraví.",
+      "veta": "Pod každou krčmu vyložíte karty, ve dvou hráčích 3."
+    },
+    {
+      "nadpis": "Nabídky",
+      "videt": "Vládkyně zakrývá dlaní zlaté mince položené pod štíty krčem, vedle má kožený měšec.",
+      "veta": "Na každou krčmu dáš tajně 1 zlaťák, zbylé 2 do měšce."
+    },
+    {
+      "nadpis": "Odkrytí",
+      "videt": "Vládkyně a trpaslík s černým vousem zároveň otáčejí na stole po jedné velké zlaté minci.",
+      "veta": "Zlaťáky odkryjete. Vyšší nabídka vybírá první."
+    },
+    {
+      "nadpis": "Výběr karty",
+      "videt": "Vládkyně podává ruku trpasličímu kováři s kladivem, soupeř závistivě přihlíží.",
+      "veta": "Vezmeš kartu a dáš ji do sloupku podle povolání."
+    },
+    {
+      "nadpis": "Hrdina",
+      "videt": "Síní vstupuje hrdinka v zářivé zbroji, vládkyně rozpřahuje ruce.",
+      "veta": "Za řadu 5 různých praporků hned povoláš hrdinu."
+    },
+    {
+      "nadpis": "Výměna zlaťáku",
+      "videt": "Vládkyně u pokladny mění malou minci za jednu velkou zářivou minci.",
+      "veta": "Nabídl-li jsi zlaťák 0, vylepšíš si jeden z měšce."
+    }
+  ]
+}

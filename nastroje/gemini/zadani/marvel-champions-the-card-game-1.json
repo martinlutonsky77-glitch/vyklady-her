@@ -1,0 +1,38 @@
+{
+  "hra": "Marvel Champions: Karetní hra",
+  "styl": "dynamický superhrdinský komiks, noční velkoměsto, silné obrysy, červená, modrá a zlatá",
+  "rekvizity": "hrdinka s krátkými blond vlasy v modročerveném přiléhavém obleku se zlatými pruhy, bez masky (vždy stejná); padouch je obrovský muž v šedém pancíři s jedním rohem na helmě (vždy stejný); karty s obrázky bez textu",
+  "alt": "Komiks Marvel Champions – první tah: Change form, zahrání karty, Basic attack, konec tahu, Villain phase a obrana",
+  "komiks": [
+    {
+      "nadpis": "Change form",
+      "videt": "Žena v pilotní bundě s krátkými blond vlasy se v záři mění v hrdinku v modročerveném obleku.",
+      "veta": "Začínáš jako Alter-Ego a změníš podobu na Hero."
+    },
+    {
+      "nadpis": "Zahraj kartu",
+      "videt": "Hrdinka pokládá jednu kartu na stůl a druhou odhazuje na hromádku.",
+      "veta": "Kartu z ruky zaplatíš odhozením jiných karet."
+    },
+    {
+      "nadpis": "Basic attack",
+      "videt": "Hrdinka letí a pěstí se zlatou září naráží do pancíře rohatého padoucha.",
+      "veta": "Captain Marvel se vyčerpá a dá Rhinovi 2 Damage."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Hrdinka stojí na střeše a drží vějíř přesně pěti karet.",
+      "veta": "Dobereš do 5 karet a všechny vyčerpané karty se obnoví."
+    },
+    {
+      "nadpis": "Villain phase",
+      "videt": "Rohatý padouch v šedém pancíři dupe do ulice, nad městem se stahují temné mraky.",
+      "veta": "Na Main Scheme přibude Threat a padouch se aktivuje."
+    },
+    {
+      "nadpis": "Obrana",
+      "videt": "Hrdinka drží zkřížené zářící paže a zastavuje rozběhnutého rohatého padoucha.",
+      "veta": "Jsi Hero, tak Rhino útočí. Můžeš se bránit."
+    }
+  ]
+}

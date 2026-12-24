@@ -1,0 +1,50 @@
+{
+  "hra": "Small World",
+  "styl": "humorná fantasy, malý barevný svět s kopci, lesy a horami, veselé karikatury, sytá zelená, žlutá a fialová",
+  "rekvizity": "rozježený malý skřet se zelenou kůží, velkýma ušima a hnědou vestou (vždy stejný) a jeho stejně oblečení kamarádi; čtvercové žetony s obrázkem skřeta bez textu; velké zlaté mince",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Small World – rozšířit říši ve čtyřech krocích, nebo Vstup do Úpadku",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře dva velké rámečky vedle sebe se slovem nebo mezi nimi, pod nimi čtyři očíslované rámečky v řadě, dole široký rámeček Vítězné Mince",
+    "ramecky": [
+      {
+        "nadpis": "Rozšířit říši",
+        "text": "Projdi kroky 1 až 4.",
+        "videt": "skřeti s praporem"
+      },
+      {
+        "nadpis": "Vstup do Úpadku",
+        "text": "Otoč Standartu a na každém území nech 1 žeton. Nedobýváš.",
+        "videt": "zešedlý skřet na lavičce"
+      },
+      {
+        "nadpis": "1 Příprava",
+        "text": "Vezmi žetony do ruky, v každém území nech 1.",
+        "videt": "hrst žetonů"
+      },
+      {
+        "nadpis": "2 Dobývání",
+        "text": "Plať 2 žetony a 1 za každou překážku.",
+        "videt": "kopec s praporem"
+      },
+      {
+        "nadpis": "3 Poslední pokus",
+        "text": "Hoď Kostkou Posil, chybí-li nejvýš 3 žetony.",
+        "videt": "jedna kostka"
+      },
+      {
+        "nadpis": "4 Přeskupování",
+        "text": "Rozmísti žetony po svých územích.",
+        "videt": "žetony na mapě"
+      },
+      {
+        "nadpis": "Vítězné Mince",
+        "text": "V obou případech dostaneš 1 Minci za území a bonusy.",
+        "videt": "zlaté mince"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Po Úpadku si novou Rasu vybereš až v dalším tahu."
+  }
+}

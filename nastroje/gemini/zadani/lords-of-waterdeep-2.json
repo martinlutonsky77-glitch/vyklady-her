@@ -1,0 +1,65 @@
+{
+  "hra": "Lords of Waterdeep",
+  "styl": "renesanční fantasy přístavní město, kamenné věže a krčmy, vínově červená, zlatá a pergamenová, malovaný styl",
+  "rekvizity": "tajemná vládkyně města s černými vlasy ve vínově červeném plášti a zlaté polomasce (vždy stejná); jedna dřevěná figurka Agent vínové barvy; malé dřevěné kostky: černé kostky jsou Rogues; zlaté mince; karty s obrázky bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Lords of Waterdeep – 4 kroky a cesta od Agent k VP",
+  "schema": {
+    "nadpis": "Kolo a cesta k bodům",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě (kolo), pod nimi čtyři rámečky v řadě (cesta k bodům), dole dva rámečky vedle sebe",
+    "ramecky": [
+      {
+        "nadpis": "1 Začátek",
+        "text": "Na každou Building v Builder’s Hall dej 1 VP.",
+        "videt": "domek a žeton"
+      },
+      {
+        "nadpis": "2 Tahy",
+        "text": "Polož 1 Agent, pak můžeš splnit 1 Quest.",
+        "videt": "figurka na mapě"
+      },
+      {
+        "nadpis": "3 Reassign",
+        "text": "Agents z Waterdeep Harbor přesuň na volná pole.",
+        "videt": "přístav s lodí"
+      },
+      {
+        "nadpis": "4 Konec kola",
+        "text": "Všichni Agents se vrátí k hráčům.",
+        "videt": "řada figurek"
+      },
+      {
+        "nadpis": "Agent",
+        "text": "Obsadí akční pole.",
+        "videt": "jedna figurka"
+      },
+      {
+        "nadpis": "Suroviny",
+        "text": "Dostaneš Adventurers a Gold.",
+        "videt": "barevné kostky a mince"
+      },
+      {
+        "nadpis": "Quest",
+        "text": "Zaplatíš jimi jeden Quest.",
+        "videt": "svitek"
+      },
+      {
+        "nadpis": "VP",
+        "text": "Quest ti dá body.",
+        "videt": "zlatá koruna"
+      },
+      {
+        "nadpis": "Buildings",
+        "text": "Hraje-li na tvé Building soupeř, máš odměnu majitele.",
+        "videt": "kamenný dům"
+      },
+      {
+        "nadpis": "Intrigue cards",
+        "text": "Zahraješ je ve Waterdeep Harbor.",
+        "videt": "karta s dýkou"
+      }
+    ],
+    "sipky": "přesně šest šipek: 1 → 2, 2 → 3, 3 → 4 v horní řadě a Agent → Suroviny, Suroviny → Quest, Quest → VP v prostřední řadě; mezi řadami žádná šipka není",
+    "poznamka": "V Round 5 dostane každý 1 Agent navíc."
+  }
+}
