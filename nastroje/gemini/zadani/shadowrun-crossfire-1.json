@@ -11,12 +11,12 @@
     },
     {
       "nadpis": "Karta",
-      "videt": "Samuraj pokládá černou kartu ke strážnému, dvě černá políčka zleva se rozsvítí jako splněná, modré zůstává prázdné.",
+      "videt": "Samuraj pokládá černou kartu ke strážnému, obě černá políčka zleva jsou odškrtnutá stejnou bílou fajfkou, modré zůstává prázdné, žádný křížek.",
       "veta": "Černé zranění smaže jen černá nebo šedá políčka."
     },
     {
       "nadpis": "Assist",
-      "videt": "Mágyně se souhlasem samuraje přikládá jednu modrou kartu; modré políčko se rozsvítí a první strážný padá.",
+      "videt": "Mágyně přikládá jednu modrou kartu; všechna tři políčka jsou odškrtnutá stejnou bílou fajfkou a první strážný padá. Samuraj stojí vedle a přikyvuje.",
       "veta": "Spoluhráčova karta Assist jde zahrát i v tvém tahu."
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "nadpis": "Black Market",
-      "videt": "Samuraj u stánku se šesti kartami odevzdává zlaté žetony a bere si jednu kartu do ruky.",
+      "videt": "Samuraj s kybernetickou rukou stojí před stánkem, podává zlaté žetony a bere si jednu kartu. Za pultem je prodavačka se šedými vlasy a brýlemi v zeleném plášti, na pultu leží šest karet.",
       "veta": "Za nuyeny koupíš na Black Market karty rovnou do ruky."
     }
   ]

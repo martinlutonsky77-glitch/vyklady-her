@@ -1,18 +1,18 @@
 {
   "hra": "Three Sisters",
   "styl": "slunná zahrádka za domem, jemný akvarel, svěží zelená, máslově žlutá a terakota, dřevěné záhony a včelí úly",
-  "rekvizity": "zahradnice se slaměným kloboukem a zelenou zástěrou (vždy stejná); starší farmářka Edith s šedým drdolem a červeným šátkem (vždy stejná); bílé šestistěnné kostky s tečkami; kulatý dřevěný rondel s políčky; list zahrady se zaškrtávacími políčky bez textu; tužka; kukuřice a dýně",
+  "rekvizity": "zahradnice se slaměným kloboukem a zelenou zástěrou (vždy stejná); starší farmářka Edith s šedým drdolem a červeným šátkem (vždy stejná); bílé šestistěnné kostky s tečkami; kulatý dřevěný rondel s políčky; list zahrady se zaškrtávacími políčky bez textu; tužka; kukuřice a dýně; kostky vždy velké, kreslené zepředu jako ploché bílé čtverce, vidět je jen jedna stěna s tečkami",
   "povolene": "číslo 3 uvedené v textech a tečky na kostkách",
   "alt": "Komiks Three Sisters – první kolo v sólu: hod na rondel, vlastní kostka, akce políčka, Edith, nejnižší zbylá kostka a událost",
   "komiks": [
     {
       "nadpis": "Hod",
-      "videt": "Zahradnice hodila čtyři kostky: jedničku, trojku a dvě pětky. Skládá je po skupinách na rondel, obě pětky leží spolu.",
+      "videt": "Zahradnice se dívá na kulatý dřevěný rondel, na něm leží přesně čtyři velké ploché kostky: jedna s jednou tečkou, vedle ní jedna se třemi tečkami a na dalším políčku spolu dvě s pěti tečkami. Žádné jiné kostky.",
       "veta": "Hodíš kostky a seskupené je rozložíš na rondel od nejnižší."
     },
     {
       "nadpis": "Tvoje kostka",
-      "videt": "Zahradnice bere kostku s třemi tečkami a na listu zahrady zakreslí v jednom záhonu kukuřici a dýni.",
+      "videt": "Zahradnice drží v ruce jednu velkou plochou kostku se třemi tečkami a tužkou kreslí na list zahrady do jednoho záhonu kukuřici a dýni.",
       "veta": "Vezmeš trojku a v záhonu 3 zasadíš kukuřici a dýni."
     },
     {
@@ -22,12 +22,12 @@
     },
     {
       "nadpis": "Edith",
-      "videt": "Farmářka Edith bere z rondelu jednu kostku s pěti tečkami a tužkou něco škrtá na listu zahradnice.",
+      "videt": "Farmářka Edith drží jednu velkou plochou kostku s pěti tečkami a tužkou škrtá políčka na listu zahradnice.",
       "veta": "Edith vezme kostku a škrtne ti políčka na listu."
     },
     {
       "nadpis": "Nejnižší kostka",
-      "videt": "Zahradnice bere kostku s jednou tečkou, na rondelu zůstává už jen jedna pětka.",
+      "videt": "Zahradnice drží jednu velkou plochou kostku s jednou tečkou, na rondelu zůstává už jen jedna plochá kostka s pěti tečkami.",
       "veta": "Když jsi začínal, bereš pak nejnižší zbylou kostku."
     },
     {
