@@ -1,0 +1,38 @@
+{
+  "hra": "Harry Potter: Obrana proti černé magii",
+  "styl": "soubojový klub v kouzelnické škole, dlouhý sál se svíčkami, barevné jiskry z hůlek, vínová, zelená a zlatá, malovaný knižní styl",
+  "rekvizity": "studentka s blond copem a vínovou šálou (vždy stejná); soupeř je student s černými vlasy a zelenou šálou (vždy stejný); oba v černých hábitech s hůlkami; karty s obrázky bez textu; dvě malé figurky, vínová a zelená, na dlouhé dráze z polí",
+  "alt": "Komiks Harry Potter: Obrana proti černé magii – karty, útok, nákup, konec tahu, omráčení a nové kolo",
+  "komiks": [
+    {
+      "nadpis": "Karty",
+      "videt": "Studentka drží vějíř přesně pěti karet a vykládá kartu s kouzelnou hůlkou.",
+      "veta": "Alohomora! ti dá vliv, hůlka útok."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Z hůlky studentky letí jiskry, student se zelenou šálou couvá.",
+      "veta": "Za 1 útok couvne soupeřova figurka o 1 pole."
+    },
+    {
+      "nadpis": "Nákup",
+      "videt": "Studentka si bere jednu kartu z řady vyložených karet a dává ji na hromádku.",
+      "veta": "Za vliv koupíš kartu ze třídy. Jde do odhazovacího balíčku."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Studentka odkládá karty na hromádku a bere nové, vedle ní zůstává sedět sova.",
+      "veta": "Karty odhodíš, spojenci zůstanou, a dobereš 5 nových."
+    },
+    {
+      "nadpis": "Omráčení",
+      "videt": "Student se zelenou šálou sedí omámeně na podlaze a kolem hlavy mu krouží hvězdičky.",
+      "veta": "Dojde-li figurka soupeře na pole omráčení, dostane žeton omráčení."
+    },
+    {
+      "nadpis": "Nové kolo",
+      "videt": "Oba studenti stojí znovu proti sobě a zdvořile se klaní s hůlkami u těla.",
+      "veta": "Karty zamícháte, figurky se vrátí na START. Vyhrává, kdo dá 3 omráčení."
+    }
+  ]
+}

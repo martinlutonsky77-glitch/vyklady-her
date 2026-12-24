@@ -1,0 +1,38 @@
+{
+  "hra": "Concordia Venus",
+  "styl": "antický Řím, slunečné Středomoří, mapa s cestami a přístavy, mramor, okrová, terakotová a modrá, klidný malovaný styl",
+  "rekvizity": "římská obchodnice s hnědým drdolem v bílé tunice s modrým pláštěm (vždy stejná); karty s obrázky bez textu; modré dřevěné figurky kolonistů; modrý dřevěný domek; stříbrné mince; cihly a pytle obilí",
+  "alt": "Komiks Concordia Venus – první tah: ruka, Architekt, pohyb kolonisty, výběr města, stavba domu a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Ruka a sklad",
+      "videt": "Obchodnice drží vějíř karet, vedle ní je dřevěný sklad se zbožím a modrými figurkami.",
+      "veta": "Máš v ruce 8 karet a ve skladu zboží i kolonisty."
+    },
+    {
+      "nadpis": "Architekt",
+      "videt": "Obchodnice pokládá před sebe jednu kartu s obrázkem stavitele s kružítkem.",
+      "veta": "Zahraješ Architekta. Se 2 kolonisty na plánu máš 2 kroky."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Na mapě se modrá figurka posouvá z velkého města na cestu hned vedle.",
+      "veta": "Kolonista vyjde z hlavního města na sousední cestu."
+    },
+    {
+      "nadpis": "Výběr města",
+      "videt": "Modrá figurka stojí na cestě mezi městy, obchodnice ukazuje na městečko obklopené obilnými poli.",
+      "veta": "Vybereš město u svého kolonisty, třeba město s jídlem."
+    },
+    {
+      "nadpis": "Stavba domu",
+      "videt": "Na městečku u obilných polí stojí nový modrý domek, obchodnice podává jednu cihlu, jeden pytel obilí a dvě stříbrné mince.",
+      "veta": "Zaplatíš 1 cihlu, 1 jídlo a 2 sestercie a postavíš dům."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Karta stavitele leží na stole, hráč v zeleném plášti vedle obchodnice právě vybírá svou kartu.",
+      "veta": "Architekt zůstane na hromádce a hraje další hráč."
+    }
+  ]
+}

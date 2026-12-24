@@ -1,0 +1,40 @@
+{
+  "hra": "Hegemonie",
+  "styl": "moderní město s továrnami, úřady a obchody, plakátový styl poloviny 20. století, červená, modrá, žlutá a krémová, bez politických symbolů a vlajek",
+  "rekvizity": "dělnice s červeným šátkem ve vlasech a v modrých montérkách (vždy stejná); podnikatel v šedém obleku s modrou kravatou (vždy stejný); karty s obrázky bez textu; červené dřevěné figurky dělníků",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Hegemonie – příprava, akce, produkce, hlasování a bodování",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "pět očíslovaných rámečků, tři v horní řadě a dva v dolní řadě, vše se čte zleva doprava",
+    "ramecky": [
+      {
+        "nadpis": "1 Příprava",
+        "text": "Od 2. kola: úroky, pokles blahobytu, karty do 7, noví dělníci a firmy.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "2 Akce",
+        "text": "Každý 5 tahů: karta nebo základní akce a k tomu 1 volná akce.",
+        "videt": "ruka s kartou"
+      },
+      {
+        "nadpis": "3 Produkce",
+        "text": "Mzdy a výroba, pokrytí potřeb, kontrola MMF a daně.",
+        "videt": "továrna"
+      },
+      {
+        "nadpis": "4 Hlasování",
+        "text": "O každém navrženém zákonu se hlasuje zvlášť.",
+        "videt": "hlasovací urna a sáček s kostičkami"
+      },
+      {
+        "nadpis": "5 Bodování",
+        "text": "Každá třída boduje jinak. Po 5. kole hra končí.",
+        "videt": "žebříček se třemi stupni"
+      }
+    ],
+    "sipky": "přesně dvě šipky v horní řadě: 1 → 2, 2 → 3 a jedna šipka v dolní řadě: 4 → 5; mezi řadami žádná šipka není, pořadí ukazují čísla",
+    "poznamka": "Hraje se 5 kol. Nenavrhl-li nikdo zákon, hlasování se vynechá."
+  }
+}

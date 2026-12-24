@@ -1,0 +1,38 @@
+{
+  "hra": "Harry Potter: Boj o Bradavice",
+  "styl": "kouzelnická škola ve starém hradě, svíčky, kamenné chodby a pergamen, teplá vínová, zlatá a tmavě modrá, malovaný knižní styl",
+  "rekvizity": "studentka kouzelnické školy s hnědými kudrnatými vlasy v černém hábitu s vínovou šálou (vždy stejná); karty s obrázky bez textu; červené žetony blesku pro útok; zlaté mince pro vliv; padouch je bledý čaroděj v tmavém plášti",
+  "alt": "Komiks Harry Potter: Boj o Bradavice – první tah: Černá magie, padouši, karty, útok, nákup a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Černá magie",
+      "videt": "Studentka odkrývá jednu kartu z tmavého balíčku, stoupá z ní zelený dým.",
+      "veta": "Odkryješ událost podle lokace a vyhodnotíš ji."
+    },
+    {
+      "nadpis": "Padouši",
+      "videt": "Padouch v tmavém plášti hrozivě zvedá hůlku, studentka ho ostražitě sleduje.",
+      "veta": "Padouši použijí své schopnosti."
+    },
+    {
+      "nadpis": "Karty",
+      "videt": "Studentka vykládá karty na stůl, nad nimi se vznášejí červený blesk a zlaté mince.",
+      "veta": "Zahraješ karty z ruky a sečteš útok a vliv."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Studentka posílá červený žeton blesku na kartu padoucha ležící na stole, padouch ustupuje.",
+      "veta": "Útok přiřadíš padouchovi."
+    },
+    {
+      "nadpis": "Nákup",
+      "videt": "Studentka platí zlatými mincemi, bere si jednu kartu z řady vyložených karet a pokládá ji na hromádku odložených karet.",
+      "veta": "Za vliv koupíš kartu z trhu a dáš ji do odhazovacího balíčku."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Studentka odkládá karty na hromádku a drží vějíř přesně pěti nových karet.",
+      "veta": "Doplníš trh, všechno odhodíš a dobereš 5 karet."
+    }
+  ]
+}

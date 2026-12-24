@@ -1,0 +1,50 @@
+{
+  "hra": "Hero Realms",
+  "styl": "epická fantasy, tržiště a hradby středověkého města, sytá zlatá, modrá, zelená a červená, malovaný styl sběratelských karet",
+  "rekvizity": "dobrodružka s černým copem v modrém plášti (vždy stejná); soupeř je vousatý válečník v červeném plášti (vždy stejný); karty s obrázky bez textu; zlaté mince",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Hero Realms – Main Phase, Discard Phase, Draw Phase a cesta koupené karty zpět do ruky",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře tři očíslované velké rámečky v řadě, pod nimi řada čtyř menších rámečků s cestou karty",
+    "ramecky": [
+      {
+        "nadpis": "1 Main Phase",
+        "text": "Hraj karty, používej schopnosti, kupuj za Gold a útoč za Combat.",
+        "videt": "mince a meč"
+      },
+      {
+        "nadpis": "2 Discard Phase",
+        "text": "Zbylé Gold a Combat propadnou, zahrané karty i ruku odhoď. Championi zůstávají.",
+        "videt": "hromádka karet"
+      },
+      {
+        "nadpis": "3 Draw Phase",
+        "text": "Dober 5 karet.",
+        "videt": "vějíř pěti karet"
+      },
+      {
+        "nadpis": "Market",
+        "text": "Kartu koupíš za Gold.",
+        "videt": "tržní stánek"
+      },
+      {
+        "nadpis": "Odhazovací balíček",
+        "text": "Sem jde koupená karta.",
+        "videt": "hromádka karet lícem nahoru"
+      },
+      {
+        "nadpis": "Dobírací balíček",
+        "text": "Když dojde, zamíchej do něj odhozené karty.",
+        "videt": "balíček karet rubem nahoru"
+      },
+      {
+        "nadpis": "Ruka",
+        "text": "Teprve teď můžeš novou kartu zahrát.",
+        "videt": "ruka s kartami"
+      }
+    ],
+    "sipky": "přesně pět šipek: 1 → 2, 2 → 3, Market → Odhazovací balíček, Odhazovací balíček → Dobírací balíček, Dobírací balíček → Ruka; mezi horní a dolní řadou žádná šipka není",
+    "poznamka": "Karta po Sacrifice zmizí z balíčku navždy."
+  }
+}

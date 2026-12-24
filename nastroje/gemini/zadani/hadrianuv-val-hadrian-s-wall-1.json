@@ -1,0 +1,38 @@
+{
+  "hra": "Hadriánův val",
+  "styl": "římská Británie, zelené kopce, kamenný val a pevnost, mlha, kamenná šedá, mechová zelená a římská červená, klidný malovaný styl",
+  "rekvizity": "římský velitel s krátkými šedivými vlasy v červeném plášti (vždy stejný); karty s obrázky bez textu; malé dřevěné figurky pracovníků; dřevěné kostky surovin; list papíru s řadami prázdných čtverečků a tužka",
+  "alt": "Komiks Hadriánův val – první rok: karta osudu, dvě karty, stavba, symboly, obrana a útok Piktů",
+  "komiks": [
+    {
+      "nadpis": "Karta osudu",
+      "videt": "Velitel otáčí kartu, vedle stojí dřevěné figurky pracovníků a kostky surovin.",
+      "veta": "Karta osudu ti dá pracovníky a suroviny na celý rok."
+    },
+    {
+      "nadpis": "Dvě karty",
+      "videt": "Velitel drží přesně dvě karty, jednu zasouvá pod okraj desky, druhou pokládá vpravo vedle ní.",
+      "veta": "Lízneš 2 karty: jedna bude cíl, druhá vyhlídka."
+    },
+    {
+      "nadpis": "Stavba",
+      "videt": "Velitel pokládá figurku stavitele a tužkou vyplňuje čtvereček na listu, za ním roste kamenná pevnost.",
+      "veta": "Zaplatíš pracovníkem a vyplníš políčko pevnosti."
+    },
+    {
+      "nadpis": "Symboly",
+      "videt": "Velitel vyplnil další čtvereček na listu a dostává za něj novou figurku pracovníka.",
+      "veta": "Vyplníš-li políčko se symbolem, hned ho využiješ. Pak hraješ dál."
+    },
+    {
+      "nadpis": "Obrana",
+      "videt": "Na kamenném valu stojí řada římských strážných se štíty, velitel ukazuje na mapu.",
+      "veta": "Vojáky dáš do hlídek a posílíš kohorty."
+    },
+    {
+      "nadpis": "Útok Piktů",
+      "videt": "Z mlhy běží k valu Piktové s modrým malováním na tváři, strážní stojí pevně za štíty.",
+      "veta": "Na konci roku porovnáš šipky útoku s kohortami."
+    }
+  ]
+}

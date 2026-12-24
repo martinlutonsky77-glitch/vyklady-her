@@ -1,0 +1,50 @@
+{
+  "hra": "Cthulhu: I smrt může zemřít",
+  "styl": "dobrodružný horor 20. let, staré sídlo s knihami, lampami a mlhou, tmavě zelená, petrolejová a jantarová, komiksový styl bez krve",
+  "rekvizity": "vyšetřovatelka s krátkými tmavými vlasy v hnědém plášti a s baterkou (vždy stejná); záhadná postava ve fialové kápi (vždy stejná); karty s obrázky bez textu; černé a zelené šestistěnné kostky se symboly místo teček",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Cthulhu: I smrt může zemřít – tři akce, karta mýtů, prohledávání nebo boj, konec tahu a stupnice příchodu",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "vlevo čtyři očíslované rámečky pod sebou, vpravo sloupec tří rámečků o příchodu Prastarého",
+    "ramecky": [
+      {
+        "nadpis": "1 Tři akce",
+        "text": "Pohyb, Útok, Oddech, Směna nebo zvláštní akce kapitoly. Smíš je opakovat.",
+        "videt": "boty a baterka"
+      },
+      {
+        "nadpis": "2 Karta mýtů",
+        "text": "Vyhodnoť událost a přivolej nepřátele na bránu.",
+        "videt": "kamenná brána"
+      },
+      {
+        "nadpis": "3 Prohledávání nebo boj",
+        "text": "Bez nepřátel dober kartu nálezů, jinak na tebe zaútočí.",
+        "videt": "truhla"
+      },
+      {
+        "nadpis": "4 Konec tahu",
+        "text": "Efekty, Hoří!, kontrola symbolů a příchodu, efekty Prastarého.",
+        "videt": "plamen"
+      },
+      {
+        "nadpis": "Tři symboly",
+        "text": "Tři symboly v odkládacím balíčku posunou Prastarého a balíček se zamíchá.",
+        "videt": "tři stejné zelené znaky"
+      },
+      {
+        "nadpis": "Příchod",
+        "text": "Prastarý přijde na červeném poli nebo po přerušení rituálu.",
+        "videt": "obrovský stín s chapadly"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Žeton postupu došel na poslední pole stupnice.",
+        "videt": "zhasnutá lampa"
+      }
+    ],
+    "sipky": "přesně pět šipek: 1 → 2, 2 → 3, 3 → 4 v levém sloupci shora dolů; Tři symboly → Příchod, Příchod → Prohra v pravém sloupci shora dolů; mezi sloupci žádná šipka není",
+    "poznamka": "Vyhrajete, když přerušíte rituál a porazíte poslední fázi Prastarého."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "hra": "Cthulhu: Temné časy",
+  "styl": "viktoriánské město v mlze, plynové lampy, tajné spolky a stíny chapadel, tmavě zelená, sépiová a zlatá, detailní kresba perem, bez krve",
+  "rekvizity": "detektiv s plnovousem v zeleném kabátu a buřince (vždy stejný); soupeřka v tmavě fialových šatech s kloboukem (vždy stejná); karty s obrázky bez textu; zelené dřevěné kostky detektiva; fialové dřevěné kostky soupeřky",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Cthulhu: Temné časy – dvě akce, odhození, dobrání do pěti, další hráč a volné akce",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod nimi tři samostatné rámečky v řadě",
+    "ramecky": [
+      {
+        "nadpis": "1 První akce",
+        "text": "Uplatni nárok, nebo proveď jinou akci.",
+        "videt": "ruka beroucí kartu"
+      },
+      {
+        "nadpis": "2 Druhá akce",
+        "text": "Jakákoli akce kromě nároku.",
+        "videt": "kostky vlivu"
+      },
+      {
+        "nadpis": "3 Odhoď",
+        "text": "Zahrané karty dej na odhazovací hromádku.",
+        "videt": "hromádka karet"
+      },
+      {
+        "nadpis": "4 Dober",
+        "text": "Doplň ruku do 5 karet.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "5 Další hráč",
+        "text": "Na řadě je další hráč.",
+        "videt": "dáma s kloboukem"
+      },
+      {
+        "nadpis": "Volné akce",
+        "text": "Smíš je zahrát kdykoli ve svém tahu.",
+        "videt": "kapesní hodinky"
+      },
+      {
+        "nadpis": "Nárok",
+        "text": "Máš na kartě nebo ve městě nejvíc vlivu a není tam zámek.",
+        "videt": "visací zámek"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Hlídej ho po každé akci: body, šílenství, stupnice.",
+        "videt": "stín s chapadly"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; spodní tři rámečky jsou bez šipek",
+    "poznamka": "Každou kartu použij jen k jednomu účelu."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Ethnos",
+  "styl": "fantasy svět mnoha národů, mapa šesti barevných království, tlumené zemité barvy s barevnými akcenty, malovaný styl staré kroniky",
+  "rekvizity": "tři hráči u stolu: žena se zrzavými vlasy v oranžové tunice, muž s plešatou hlavou v modré tunice, žena s černými vlasy v zelené tunice (vždy stejní); karty s portréty bytostí bez textu; mapa království",
+  "alt": "Komiks Ethnos – první tahy: ruka, dvě možnosti, najmutí spojence, karta z balíčku, zmenšující se nabídka a příští skupina",
+  "komiks": [
+    {
+      "nadpis": "Začátek Věku",
+      "videt": "Zrzavá žena drží přesně jednu kartu, vedle mapy leží v řadě přesně šest karet lícem nahoru.",
+      "veta": "Každý má 1 kartu a na stole leží nabídka."
+    },
+    {
+      "nadpis": "Dvě možnosti",
+      "videt": "Zrzavá žena se rozmýšlí, jednou rukou ukazuje na řadu karet a druhou drží svou kartu nad stolem.",
+      "veta": "V tahu najmeš 1 spojence, nebo vyložíš skupinu."
+    },
+    {
+      "nadpis": "Najmutí",
+      "videt": "Zrzavá žena bere z řady kartu s trpaslíkem ve fialovém, v řadě zbývá přesně pět karet.",
+      "veta": "Vezmeš kartu z nabídky. Nová místo ní nepřijde."
+    },
+    {
+      "nadpis": "Z balíčku",
+      "videt": "Plešatý muž bere kartu rubem nahoru z vrchu balíčku.",
+      "veta": "Nehodí-li se ti nabídka, vezmeš vrchní kartu balíčku."
+    },
+    {
+      "nadpis": "Nabídka mizí",
+      "videt": "Černovlasá žena bere kartu z řady, v řadě zbývají přesně čtyři karty.",
+      "veta": "Další hráč si vybírá z menší nabídky."
+    },
+    {
+      "nadpis": "Příští skupina",
+      "videt": "Zrzavá žena se usmívá a drží vějíř karet, všechny mají portréty trpaslíků v různých barvách.",
+      "veta": "Sbírej stejný národ nebo stejnou barvu a vylož velkou skupinu."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "hra": "Hadriánův val",
+  "styl": "římská Británie, zelené kopce, kamenný val a pevnost, mlha, kamenná šedá, mechová zelená a římská červená, klidný malovaný styl",
+  "rekvizity": "římský velitel s krátkými šedivými vlasy v červeném plášti (vždy stejný); karty s obrázky bez textu; malé dřevěné figurky pracovníků; dřevěné kostky surovin; list papíru s řadami prázdných čtverečků a tužka",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma roku Hadriánův val – začátek roku, akce, konec roku, příjem, body a nevole",
+  "schema": {
+    "nadpis": "Rok v jednom obrázku",
+    "usporadani": "nahoře tři očíslované velké rámečky v řadě, pod nimi tři samostatné rámečky v řadě",
+    "ramecky": [
+      {
+        "nadpis": "1 Začátek roku",
+        "text": "Karta osudu, 2 karty hráče (cíl a vyhlídka) a příjem z listů.",
+        "videt": "karty a figurky"
+      },
+      {
+        "nadpis": "2 Akce",
+        "text": "Zaplať, vyplň políčko a využij symbol. Opakuj, dokud máš čím platit.",
+        "videt": "tužka a list s políčky"
+      },
+      {
+        "nadpis": "3 Konec roku",
+        "text": "Vrať zbytky a vyhodnoť útok Piktů.",
+        "videt": "val a štíty"
+      },
+      {
+        "nadpis": "Příjem",
+        "text": "Produkce, hotel, dílna a cesta dávají zisk každý další rok.",
+        "videt": "dílna"
+      },
+      {
+        "nadpis": "Body",
+        "text": "Sláva, zbožnost, udatnost, disciplína a splněné cíle.",
+        "videt": "vavřínový věnec"
+      },
+      {
+        "nadpis": "Nevole",
+        "text": "Každý průlom přidá nevoli, ta na konci bere body.",
+        "videt": "prasklý štít"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; spodní tři rámečky jsou bez šipek",
+    "poznamka": "Hraje se 6 let."
+  }
+}

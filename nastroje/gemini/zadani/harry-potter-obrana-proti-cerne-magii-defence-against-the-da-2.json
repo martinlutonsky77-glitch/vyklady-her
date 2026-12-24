@@ -1,0 +1,60 @@
+{
+  "hra": "Harry Potter: Obrana proti černé magii",
+  "styl": "soubojový klub v kouzelnické škole, dlouhý sál se svíčkami, barevné jiskry z hůlek, vínová, zelená a zlatá, malovaný knižní styl",
+  "rekvizity": "studentka s blond copem a vínovou šálou (vždy stejná); soupeř je student s černými vlasy a zelenou šálou (vždy stejný); oba v černých hábitech s hůlkami; karty s obrázky bez textu; dvě malé figurky, vínová a zelená, na dlouhé dráze z polí",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Harry Potter: Obrana proti černé magii – tah v pěti krocích, útok, zdraví, omráčení a výhra",
+  "schema": {
+    "nadpis": "Souboj v jednom obrázku",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod nimi čtyři samostatné rámečky v řadě",
+    "ramecky": [
+      {
+        "nadpis": "1 Kletby",
+        "text": "Vyhodnoť kletby.",
+        "videt": "zelený dým"
+      },
+      {
+        "nadpis": "2 Karty",
+        "text": "Zahraj karty z ruky.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "3 Nákupy",
+        "text": "Za vliv kup karty ze třídy nebo z knihovny.",
+        "videt": "police s knihami"
+      },
+      {
+        "nadpis": "4 Odhoď",
+        "text": "Odhoď karty, spojenci zůstávají.",
+        "videt": "hromádka karet"
+      },
+      {
+        "nadpis": "5 Dober",
+        "text": "Dober 5 karet.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "Útok",
+        "text": "Soupeř couvne o 1 pole směrem k omráčení.",
+        "videt": "červený blesk"
+      },
+      {
+        "nadpis": "Zdraví",
+        "text": "Tvoje figurka jde o 1 pole vpřed, nejdál na START.",
+        "videt": "srdce"
+      },
+      {
+        "nadpis": "Omráčení",
+        "text": "Figurka na poli omráčení ukončí kolo a začne nové.",
+        "videt": "hvězdičky"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Dej soupeři 3 omráčení.",
+        "videt": "zlatý pohár"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; spodní čtyři rámečky jsou bez šipek",
+    "poznamka": "Poražený volí, kdo začne nové kolo."
+  }
+}

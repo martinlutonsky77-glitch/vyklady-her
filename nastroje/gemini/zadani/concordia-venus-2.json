@@ -1,0 +1,45 @@
+{
+  "hra": "Concordia Venus",
+  "styl": "antický Řím, slunečné Středomoří, mapa s cestami a přístavy, mramor, okrová, terakotová a modrá, klidný malovaný styl",
+  "rekvizity": "římská obchodnice s hnědým drdolem v bílé tunice s modrým pláštěm (vždy stejná); karty s obrázky bez textu; modré dřevěné figurky kolonistů; modrý dřevěný domek; stříbrné mince; cihly a pytle obilí",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Concordia Venus – zahraj kartu, proveď akci, další hráč, Tribun, konec hry a bodování",
+  "schema": {
+    "nadpis": "Hra v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi rámeček Tribun, dole dva rámečky vedle sebe: Konec hry a Bodování",
+    "ramecky": [
+      {
+        "nadpis": "1 Zahraj kartu",
+        "text": "Vyber 1 kartu z ruky a polož ji na hromádku.",
+        "videt": "ruka s kartou"
+      },
+      {
+        "nadpis": "2 Proveď akci",
+        "text": "Postav domy, vyrob zboží, obchoduj nebo kup kartu z nabídky.",
+        "videt": "domek a amfora"
+      },
+      {
+        "nadpis": "3 Další hráč",
+        "text": "Hraje stejně. Karet v ruce ubývá.",
+        "videt": "hráč v zeleném plášti"
+      },
+      {
+        "nadpis": "Tribun",
+        "text": "Vezmi si zahrané karty zpět. Za 1 jídlo a 1 nástroj smíš postavit kolonistu.",
+        "videt": "římský tribun"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Poslední karta z nabídky je koupená, nebo někdo postavil 15 domů. Ostatní mají ještě 1 tah.",
+        "videt": "vavřínový věnec"
+      },
+      {
+        "nadpis": "Bodování",
+        "text": "Body dávají bohové na tvých kartách a karta Concordia (7).",
+        "videt": "socha bohyně"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, Konec hry → Bodování; rámeček Tribun je bez šipek",
+    "poznamka": "Tribuna zahraj, když ti v ruce docházejí karty."
+  }
+}

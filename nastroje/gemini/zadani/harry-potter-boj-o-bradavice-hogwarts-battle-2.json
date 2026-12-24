@@ -1,0 +1,55 @@
+{
+  "hra": "Harry Potter: Boj o Bradavice",
+  "styl": "kouzelnická škola ve starém hradě, svíčky, kamenné chodby a pergamen, teplá vínová, zlatá a tmavě modrá, malovaný knižní styl",
+  "rekvizity": "studentka kouzelnické školy s hnědými kudrnatými vlasy v černém hábitu s vínovou šálou (vždy stejná); karty s obrázky bez textu; červené žetony blesku pro útok; zlaté mince pro vliv; padouch je bledý čaroděj v tmavém plášti",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Harry Potter: Boj o Bradavice – čtyři kroky, plná lokace, omráčení, výhra a prohra",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři samostatné rámečky v řadě",
+    "ramecky": [
+      {
+        "nadpis": "1 Černá magie",
+        "text": "Odkryj tolik událostí, kolik uvádí lokace.",
+        "videt": "tmavá karta se zeleným dýmem"
+      },
+      {
+        "nadpis": "2 Padouši",
+        "text": "Proveď schopnosti padouchů.",
+        "videt": "padouch v plášti"
+      },
+      {
+        "nadpis": "3 Hraj karty",
+        "text": "Útok dej padouchům, za vliv kupuj karty z trhu.",
+        "videt": "červený blesk a zlaté mince"
+      },
+      {
+        "nadpis": "4 Konec tahu",
+        "text": "Doplň trh a padouchy, odhoď vše a dober 5 karet.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "Lokace",
+        "text": "Je-li na konci tahu plná žetonů nadvlády, padne.",
+        "videt": "hradní nádvoří"
+      },
+      {
+        "nadpis": "Omráčení",
+        "text": "Na 0 životech přijdeš o žetony a půl ruky, lokace dostane 1 žeton nadvlády.",
+        "videt": "zlomené srdce"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Porazili jste všechny padouchy.",
+        "videt": "zlatý pohár"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Padouši ovládli všechny lokace.",
+        "videt": "temný hrad"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; spodní čtyři rámečky jsou bez šipek",
+    "poznamka": "Koupená karta jde do odhazovacího balíčku."
+  }
+}
