@@ -118,9 +118,9 @@ Prohlédni si ho před prvním kolem. Obrázky 3 a 4 jsou jeden útok – stejn�
 1. **Time Phase (fáze času).** V prvním kole skoro nic – jen si projdi kroky: účinky, štíty, síly, Soulrank.
 2. **Hrdina 1.** Pohyb k nepříteli, bojová akce = útok. Hod červenými a modrými podle zbraně, utrať speciály, sečti Hits (zásahy).
 3. **Obrana nepřítele.** Zbroj z karty nepřítele, pak hod modrými. Zbylé Hits = zranění.
-4. **Hrdina 2.** Podpoř prvního – převaha v oblasti dává +1 Hit.
-5. **Tah nepřátel.** Aktivní hrdina táhne Encounter card (kartu střetnutí). Kdo se aktivuje? Každý jedná podle Enemy Scroll.
-6. **Obrana hrdiny.** Zbroj, magické štíty, modré kostky. Zbylé Hits = zranění.
+4. **Tah nepřátel po hrdinovi 1.** Je-li na mapě nepřítel, hrdina 1 táhne Encounter card (kartu střetnutí). Kdo se aktivuje? Každý jedná podle Enemy Scroll.
+5. **Obrana hrdiny.** Zbroj, magické štíty, modré kostky. Zbylé Hits = zranění.
+6. **Hrdina 2 a po něm znovu tah nepřátel.** Podpoř prvního – převaha v oblasti dává +1 Hit. Po tahu táhne novou Encounter card hrdina 2.
 7. **Event Phase (fáze událostí).** Odhal událost a vyhodnoť ji.
 
 Kontrola po kole 1: přišly Soul Points (body duší) za poraženého nepřítele? Ty jsou společné.
@@ -155,7 +155,7 @@ Kontrola po kole 3: kolik událostí zbývá? Tolik máte zhruba dvojic kol na c
 | Fáze | Co se děje |
 | --- | --- |
 | Time (čas) | účinky (oheň, jed) → štíty → obnova a vychládnutí sil → Soulrank (hodnost duše) nebo vzkříšení |
-| Battle (boj) | tah každého hrdiny + 1 tah nepřátel, pořadí libovolné |
+| Battle (boj) | pro každého hrdinu: jeho tah a hned potom 1 tah nepřátel; pořadí hrdinů libovolné |
 | Event (události) | neodhalená → odhal a vyhodnoť; odhalená → odhoď |
 
 - **Tah hrdiny:** 1 pohyb + bojové akce a akce podle Soulrank; volné akce neomezeně.
@@ -169,7 +169,7 @@ Kontrola po kole 3: kolik událostí zbývá? Tolik máte zhruba dvojic kol na c
 
 1. 🗣️ „Kolo: čas, boj, událost.“
 2. 🗣️ „Každý hrdina má pohyb a akce podle Soulrank.“
-3. 🗣️ „Nepřátelé jednají jednou za kolo přes Encounter card (kartu střetnutí) a svůj Enemy Scroll (svitek).“
+3. 🗣️ „Nepřátelé jednají po tahu každého hrdiny přes Encounter card (kartu střetnutí) a svůj Enemy Scroll (svitek).“
 4. 🗣️ „Hits mínus Shields (štíty) = zranění. Lethal (smrtelné zásahy) jdou přes zbroj.“
 5. 🗣️ „Soul Points jsou společné – na sílu i na vzkříšení.“
 6. 🗣️ „Když dojdou události, Quest (výprava) je prohraný.“
@@ -216,9 +216,9 @@ Výklad na 12–15 minut pro Immortal Souls. Styl: cíl Questu (výpravy) a proh
 **2. Cíl a kostra (blok 1)**
 
 - **Cíl a prohru** určí Quest. Vždy prohráváte, když se odhodí poslední karta události, nebo když jsou všichni hrdinové Ghost Souls.
-- Kolo: **Time Phase (fáze času) → Battle Phase (fáze boje: tahy hrdinů + tah nepřátel) → Event Phase (fáze událostí).**
+- Kolo: **Time Phase (fáze času) → Battle Phase (fáze boje: po tahu každého hrdiny tah nepřátel) → Event Phase (fáze událostí).**
 - **Time Phase:** účinky (oheň, jed), obnova štítů, obnova a vychládnutí sil, posun Soulrank nebo vzkříšení za Soul Points.
-- **Battle Phase:** každý hrdina odehraje tah, jednou za kolo i tah nepřátel – pořadí si volíte.
+- **Battle Phase:** každý hrdina odehraje svůj tah a hned po něm přijde jeden tah nepřátel. Při dvou hrdinech tedy nepřátelé hrají dvakrát za kolo. Pořadí hrdinů si volíte. Ghost Soul (duch) svůj tah nepřátel přeskakuje.
 - **Event Phase:** není-li vrchní událost odhalená, odhal a vyhodnoť; je-li, odhoď. Zhruba jedna událost za 2 kola.
 
 ⏸️ *Pauza na otázky.*
@@ -240,7 +240,7 @@ Výklad na 12–15 minut pro Immortal Souls. Styl: cíl Questu (výpravy) a proh
 - **Útok:** hod → utrať výsledky na efekty → sečti Hits. Převaha v oblasti cíle = +1 Hit.
 - **Obrana:** slabiny a odolnosti → zbroj → magické štíty → hod modrými → účinky zbroje → sečti Shields. Každý zbylý Hit = 1 zranění.
 - **Lethal (smrtelné zásahy)** obcházejí zbroj i modré kostky.
-- **Tah nepřátel:** aktivní hrdina táhne **Encounter card (kartu střetnutí)**; ta aktivuje nepřátele podle stylu boje nebo barvy. Nepřátelé jednají podle svého **Enemy Scroll (svitku nepřítele)**.
+- **Tah nepřátel** (po tahu každého hrdiny, je-li na mapě nepřítel): aktivní hrdina táhne **Encounter card (kartu střetnutí)**; ta aktivuje nepřátele podle stylu boje nebo barvy. Nepřátelé jednají podle svého **Enemy Scroll (svitku nepřítele)**.
 - **Jak nepřítel jedná:** shora dolů najde první pravidlo chování, ve kterém má hrdinu v dosahu a na dohled, a provede jen to. Cíl vybírá podle ikony oblíbené oběti; při shodě nejzraněnějšího, pak s nejméně zdravím, pak nejbližšího. Když nesedí žádné pravidlo, platí poslední, se symbolem +, které dohled nepotřebuje.
 - 🔴 **Častá chyba:** přeházet kostku dvakrát. Každou kostku jde přeházet nejvýš jednou.
 
@@ -267,7 +267,7 @@ Výklad na 12–15 minut pro Immortal Souls. Styl: cíl Questu (výpravy) a proh
 
 **Shrnutí (20 s)**
 
-🗣️ „Kolo: čas, boj, událost. Každý hrdina má pohyb a akce podle Soulrank, nepřátelé jednají přes Encounter card. Soul Points jsou společné na sílu i vzkříšení. Nezapomeňte: odchod od nepřátel spouští reakční útoky, Dash a Focus jen jednou za kolo a když dojdou události, prohráváte. Otázky?“
+🗣️ „Kolo: čas, boj, událost. Každý hrdina má pohyb a akce podle Soulrank, po každém tahu hrdiny jednají nepřátelé přes Encounter card. Soul Points jsou společné na sílu i vzkříšení. Nezapomeňte: odchod od nepřátel spouští reakční útoky, Dash a Focus jen jednou za kolo a když dojdou události, prohráváte. Otázky?“
 
 **Až během hry**
 

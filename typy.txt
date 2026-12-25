@@ -4,6 +4,7 @@
 7-wonders-duel-7-divu-sveta-duel: karty, euro
 abyss: karty, rodinne
 adventure-tactics-domianne-s-tower: koop, pribeh, hrdinove
+aeon-trespass-odyssey: koop, pribeh, hrdinove, kostky
 after-the-empire: euro, delnici
 agemonia: koop, pribeh, hrdinove
 alchymiste-alchemists: euro, delnici, dedukce
@@ -12,6 +13,7 @@ among-cultists: tajne, rodinne
 archa-nova-ark-nova: euro, karty
 architects-of-the-west-kingdom: euro, delnici
 argent-the-consortium: delnici, tajne
+arydia-the-paths-we-dare-tread: koop, pribeh, hrdinove
 avalon-the-riven-veil: uzemi
 azul: dlazdice, rodinne
 beyond-the-sun: euro, delnici
@@ -50,6 +52,7 @@ dead-reckoning: uzemi, balicek
 deckers: koop, karty
 deep-rock-galactic: koop, hrdinove, kostky
 dejiste-divoky-hvozd-storyfold-wildwoods: pribeh, hrdinove, karty
+descent-legends-of-the-dark: koop, pribeh, hrdinove, kostky
 descent-vypravy-do-temnot-2-edice: hrdinove, pribeh, kostky
 destinies: pribeh
 detektiv-po-stopach-zlocinu: koop, pribeh, dedukce
@@ -131,6 +134,7 @@ ministry-of-lost-things-case-2-finders-keypers: koop, pribeh, dedukce
 monkey-palace: dlazdice, rodinne
 moon-colony-bloodbath: karty, rodinne
 mystic-vale-essential-edition: balicek, rodinne
+mythwind: koop, euro, pribeh
 na-ploutvich: rodinne, karty, euro
 na-vlnach-neznama-forgotten-waters: koop, pribeh, tajne, rodinne
 nanolith: koop, pribeh, hrdinove
@@ -202,9 +206,11 @@ stonespine-architects-architekti-skalisteho-hrbetu: karty, dlazdice, rodinne
 strazci-nove-zeme-earthborne-rangers: koop, pribeh, karty
 its-a-wonderful-world-svet-divu: karty, euro
 sword-sorcery: koop, pribeh, hrdinove, kostky
+sword-sorcery-ancient-chronicles: koop, hrdinove, pribeh, kostky
 tainted-grail-pad-avalonu-the-fall-of-avalon: koop, pribeh, hrdinove, karty
 tajuplne-rise-fantasy-realms: karty, rodinne
 teotihuacan-city-of-gods: euro, delnici, kostky
+the-7th-citadel: koop, pribeh
 the-adventures-of-conan: hrdinove, kostky
 the-bad-karmas-and-the-curse-of-the-zodiac: koop, pribeh, hrdinove
 the-elder-scrolls-zrada-v-druhem-veku: koop, pribeh, hrdinove, kostky
