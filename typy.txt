@@ -27,6 +27,7 @@ castle-combo-hradni-devatero: karty, rodinne
 caverna: euro, delnici, dlazdice
 champions-of-midgard: euro, delnici, kostky
 chronicles-of-drunagor-age-of-darkness: koop, pribeh, hrdinove
+circadians-first-light: delnici, kostky, euro
 cirkus-scout: karty, rodinne
 clank-brink-v-katakombach: balicek, dlazdice, rodinne
 clank-brink-velka-podzemni-loupez: balicek, rodinne
@@ -43,6 +44,7 @@ cthulhu-i-smrt-muze-zemrit: koop, hrdinove, kostky
 cthulhu-temne-casy: tajne, rodinne
 cyclades: uzemi
 carodejnice: karty
+darkest-night: koop, hrdinove, kostky
 darklight-memento-mori: koop, pribeh, hrdinove
 dead-reckoning: uzemi, balicek
 deckers: koop, karty
@@ -63,9 +65,11 @@ dropolter: rodinne
 duna-imperium-dune-imperium: euro, delnici, balicek
 dungeon-drop: kostky, rodinne
 dwellings-of-eldervale: euro, delnici, uzemi, kostky
+edge-of-darkness: delnici, balicek, euro
 empyreal-spells-steam: euro
 eternal-decks: koop, karty
 ethnos: karty, uzemi, rodinne
+euphoria-cestou-k-lepsi-dystopii: delnici, euro, kostky
 everdell-divukraj: euro, delnici, karty
 everrain: koop, pribeh, hrdinove
 fallout: pribeh, hrdinove, tajne
@@ -101,6 +105,7 @@ isofarian-guard: koop, pribeh, hrdinove
 iss-vanguard: koop, pribeh, kostky
 kaskadie-cascadia: dlazdice, rodinne
 key-enigma-kalinasu-adventure: koop, pribeh, dedukce
+kingdom-rush-trhlina-v-case: koop, pribeh, dlazdice, hrdinove
 kingdoms-forlorn-dragons-devils-and-kings: koop, pribeh, hrdinove
 kralovstvi-valerie: euro, karty, kostky, rodinne
 kryci-jmena-duet-codenames-duet: koop, dedukce, rodinne
