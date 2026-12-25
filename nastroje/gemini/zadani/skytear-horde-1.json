@@ -1,0 +1,38 @@
+{
+  "hra": "Skytear Horde",
+  "styl": "barevné fantasy s létajícími ostrovy, tyrkysová, fialová a zlatá, komiksový styl bez krve",
+  "rekvizity": "strážkyně s krátkými zrzavými vlasy v bílé zbroji (vždy stejná); zářící fialový kamenný portál; kamenní obři; modrý krystal many; karty bez textu",
+  "alt": "Komiks Skytear Horde – příprava many, příchod hordy, spojenci, zrada, boj a otočení portálu",
+  "komiks": [
+    {
+      "nadpis": "Mana",
+      "videt": "Strážkyně posouvá zářící modrý krystal po kamenné stupnici bez číslic.",
+      "veta": "Nastav manu podle čísla na portálu."
+    },
+    {
+      "nadpis": "Horda",
+      "videt": "Z fialového portálu vycházejí dva kamenní obři.",
+      "veta": "Portál ukáže, kolik karet hordy přijde."
+    },
+    {
+      "nadpis": "Spojenci",
+      "videt": "Strážkyně posílá proti obrům lučištnici a medvěda ve zbroji.",
+      "veta": "Zahraj spojence do drah proti příšerám."
+    },
+    {
+      "nadpis": "Zrada",
+      "videt": "Strážkyně otáčí kartu a jeden kamenný obr začíná fialově zářit.",
+      "veta": "Otoč kartu hordy. Jednu příšeru posílí."
+    },
+    {
+      "nadpis": "Boj",
+      "videt": "Medvěd ve zbroji a kamenný obr do sebe narážejí, létají jiskry.",
+      "veta": "Bojuje se po drahách zleva doprava."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Strážkyně otáčí velký kamenný portál, kolem něj je kruhová šipka.",
+      "veta": "Otoč portál o čtvrt otáčky. Začíná nový tah."
+    }
+  ]
+}

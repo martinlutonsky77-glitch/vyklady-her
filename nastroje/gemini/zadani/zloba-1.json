@@ -1,0 +1,38 @@
+{
+  "hra": "Zloba (Wroth)",
+  "styl": "temné fantasy království, tmavě zelená, bronzová a fialová, malovaný styl bez krve",
+  "rekvizity": "velitelka s bílým copem v zelené zbroji (vždy stejná) u stolu; mapa rozdělená na oblasti; zelení dřevění vojáci hráčky a fialoví dřevění vojáci soupeře; tmavé kostky se symboly bez číslic",
+  "alt": "Komiks Zloba – příprava, údržba soupeře, přípravné práce, výběr kostek, akce a vítězné body",
+  "komiks": [
+    {
+      "nadpis": "Příprava",
+      "videt": "Na pobřeží mapy stojí přesně čtyři zelení vojáci, velitelka si mapu prohlíží.",
+      "veta": "Hraješ sama proti AI. Tvoji vojáci čekají na pobřeží."
+    },
+    {
+      "nadpis": "Údržba",
+      "videt": "Velitelka posouvá fialovou věž soupeře na jinou oblast mapy.",
+      "veta": "Posuň základnu AI a vyhodnoť Kostku chaosu."
+    },
+    {
+      "nadpis": "Přípravné práce",
+      "videt": "Velitelka přidává na pobřeží jednoho zeleného vojáka a hází jednou kostkou.",
+      "veta": "Přidej vojáka, hoď Vševidoucí kostkou a vezmi 1 Corra."
+    },
+    {
+      "nadpis": "Výběr kostek",
+      "videt": "Velitelka si z přesně čtyř kostek bere tři, čtvrtá zůstává u fialové věže.",
+      "veta": "Ze 4 kostek si vezmi 3. Poslední dostane AI."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Velitelka přesouvá dva zelené vojáky z pobřeží do vnitrozemí.",
+      "veta": "Kostka Manévr přesune 2 vojáky. Pak hraje AI."
+    },
+    {
+      "nadpis": "Vítězné body",
+      "videt": "V oblasti stojí přesně tři zelení vojáci a jeden fialový, velitelka se usmívá.",
+      "veta": "Máš v oblasti nejvíc vojáků? Získáš její body."
+    }
+  ]
+}

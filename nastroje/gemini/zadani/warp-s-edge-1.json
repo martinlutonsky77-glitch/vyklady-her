@@ -1,0 +1,38 @@
+{
+  "hra": "Warp's Edge",
+  "styl": "vesmírná bitva, tmavě modrá, neonově fialová a tyrkysová, komiksový styl",
+  "rekvizity": "pilotka s krátkými modrými vlasy ve stříbrné kombinéze (vždy stejná); bílá stíhačka; červené nepřátelské lodě; látkový pytlík; kulaté žetony s obrázkem laseru, křídla nebo blesku",
+  "alt": "Komiks Warp's Edge – tažení žetonů, řada nepřátel, omráčení, zničení, odměna a útok nepřátel",
+  "komiks": [
+    {
+      "nadpis": "Žetony",
+      "videt": "Pilotka má před sebou vysypaných přesně pět kulatých žetonů a v ruce látkový pytlík.",
+      "veta": "Z pytlíku si vytáhni 5 žetonů."
+    },
+    {
+      "nadpis": "Nepřátelé",
+      "videt": "Proti bílé stíhačce letí přesně čtyři červené lodě v řadě.",
+      "veta": "V řadě čekají 4 nepřátelé. Koho zastavíš?"
+    },
+    {
+      "nadpis": "Omráčení",
+      "videt": "Jedna červená loď se točí v modrých výbojích, je omráčená.",
+      "veta": "Žeton pod nepřítelem ho v tomto tahu omráčí."
+    },
+    {
+      "nadpis": "Zničení",
+      "videt": "Bílá stíhačka zasahuje laserem červenou loď, ta se rozpadá na kousky.",
+      "veta": "Dost laserů nepřítele zničí."
+    },
+    {
+      "nadpis": "Odměna",
+      "videt": "Pilotka vkládá do látkového pytlíku nový zářící žeton.",
+      "veta": "Za zničenou loď přidej do pytlíku nové žetony."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Červená loď střílí a bílou stíhačku chrání modrý štít.",
+      "veta": "Neomráčení nepřátelé střílejí. Nejdřív ubývá štít."
+    }
+  ]
+}

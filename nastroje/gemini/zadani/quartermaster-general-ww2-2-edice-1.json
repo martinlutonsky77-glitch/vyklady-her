@@ -1,0 +1,38 @@
+{
+  "hra": "Quartermaster General WW2 (2. edice)",
+  "styl": "stará vojenská mapa na dřevěném stole, olivová, béžová a tlumená modrá, střízlivý ilustrovaný styl bez vlajek, symbolů a násilí",
+  "rekvizity": "generálka v olivové uniformě bez odznaků s hnědým drdolem (vždy stejná) nad mapou; zelené dřevěné figurky vojáků a lodí; šedá dřevěná figurka soupeře; zlaté hvězdy na mapě; karty bez textu",
+  "alt": "Komiks Quartermaster General WW2 – domácí hvězda, stavba, řetěz zásobování, loďstvo, přerušení a body",
+  "komiks": [
+    {
+      "nadpis": "Domácí hvězda",
+      "videt": "Na mapě stojí jedna zelená figurka vojáka na poli se zlatou hvězdou.",
+      "veta": "Zásoby proudí z hvězdy, na které stojí tvoje armáda."
+    },
+    {
+      "nadpis": "Stavba",
+      "videt": "Generálka pokládá druhou zelenou figurku vojáka na sousední pole.",
+      "veta": "Zahraj 1 kartu. Třeba postav armádu na sousední pole."
+    },
+    {
+      "nadpis": "Řetěz",
+      "videt": "Na mapě stojí vedle sebe přesně tři zelené figurky vojáků, první je na poli s hvězdou.",
+      "veta": "Dokud řada navazuje na hvězdu, je v zásobování."
+    },
+    {
+      "nadpis": "Loďstvo",
+      "videt": "Zelená dřevěná loď stojí na moři těsně vedle pobřeží se zelenou figurkou vojáka.",
+      "veta": "Loďstvo potřebuje vedle na pevnině armádu svého týmu."
+    },
+    {
+      "nadpis": "Přerušení",
+      "videt": "Mezi zelenou figurkou u hvězdy a osamocenou zelenou figurkou v dálce stojí šedá figurka soupeře.",
+      "veta": "Přerušená řada? Odříznutá jednotka ve tvém tahu zmizí."
+    },
+    {
+      "nadpis": "Body",
+      "videt": "Generálka ukazuje na dvě zlaté hvězdy se zelenými figurkami.",
+      "veta": "Za obsazené hvězdy dostaneš body."
+    }
+  ]
+}

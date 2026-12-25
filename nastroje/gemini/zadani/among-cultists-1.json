@@ -1,0 +1,38 @@
+{
+  "hra": "Among Cultists",
+  "styl": "tajemné sídlo dvacátých let, tmavě zelená, fialová a světlo lucerny, napínavý komiks bez krve",
+  "rekvizity": "vyšetřovatelka v béžovém kabátě a zeleném klobouku (vždy stejná); staré sídlo s mnoha dveřmi; karty bez textu; látkový pytlík; velké hodiny",
+  "alt": "Komiks Among Cultists – tajná role, trasa, pohyb, setkání, událost a akce",
+  "komiks": [
+    {
+      "nadpis": "Tajná role",
+      "videt": "Vyšetřovatelka tajně nakukuje do obálky u svíčky.",
+      "veta": "Podívej se na svou roli. Nikomu ji neukazuj."
+    },
+    {
+      "nadpis": "Trasa",
+      "videt": "Vyšetřovatelka si prohlíží kartu s malým plánkem místností.",
+      "veta": "Karta Route ukáže, které místnosti smíš použít."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Vyšetřovatelka s lucernou prochází dveřmi na chodbu.",
+      "veta": "Projdi až 3 dveře. Skonči jinde, než jsi začala."
+    },
+    {
+      "nadpis": "Setkání",
+      "videt": "Vyšetřovatelka a muž v hnědém saku si v knihovně podávají každý jednu kartu rubem nahoru.",
+      "veta": "Jste v místnosti dva? Každý dá druhému 1 kartu."
+    },
+    {
+      "nadpis": "Událost",
+      "videt": "Ruka vytahuje z látkového pytlíku jeden kulatý žeton, za ní stojí velké hodiny.",
+      "veta": "Vytáhněte žeton události a vyhodnoťte ho."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Vyšetřovatelka pokládá kartu na hromádku uprostřed místnosti.",
+      "veta": "Udělej 1 akci. Třeba přidej kartu k místnosti."
+    }
+  ]
+}

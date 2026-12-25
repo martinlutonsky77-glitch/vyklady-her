@@ -1,0 +1,60 @@
+{
+  "hra": "Quartermaster General WW2 (2. edice)",
+  "styl": "stará vojenská mapa na dřevěném stole, olivová, béžová a tlumená modrá, střízlivý ilustrovaný styl bez vlajek, symbolů a násilí",
+  "rekvizity": "generálka v olivové uniformě bez odznaků s hnědým drdolem (vždy stejná) nad mapou; zelené dřevěné figurky vojáků a lodí; šedá dřevěná figurka soupeře; zlaté hvězdy na mapě; karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu země Quartermaster General WW2 – pět kroků, pořadí zemí a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod nimi tři rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Karta",
+        "text": "Zahraj 1 kartu.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "2 Zásoby",
+        "text": "Odstraň odříznuté jednotky.",
+        "videt": "bedna"
+      },
+      {
+        "nadpis": "3 Body",
+        "text": "Sečti body za hvězdy.",
+        "videt": "zlatá hvězda"
+      },
+      {
+        "nadpis": "4 Odhození",
+        "text": "Odhoď, co nechceš.",
+        "videt": "odložená karta"
+      },
+      {
+        "nadpis": "5 Dobrání",
+        "text": "Dober do 7 karet.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "Pořadí zemí",
+        "text": "Německo, Británie, Japonsko, SSSR, Itálie, USA.",
+        "videt": "zeměkoule"
+      },
+      {
+        "nadpis": "Bitva",
+        "text": "Odstraní nepřítele na sousedním poli.",
+        "videt": "dvě figurky"
+      },
+      {
+        "nadpis": "Reakce a status",
+        "text": "Reakci otočíš jednou, status platí trvale.",
+        "videt": "dvě karty"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Tým vyhraje náskokem 30 bodů po kole, nebo když má víc po 20. kole.",
+        "videt": "stupně vítězů"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; ostatní rámečky jsou bez šipek",
+    "poznamka": "Zásobování kontroluješ jen ve svém tahu."
+  }
+}

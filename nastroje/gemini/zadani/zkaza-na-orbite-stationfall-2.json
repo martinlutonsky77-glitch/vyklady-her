@@ -1,0 +1,59 @@
+{
+  "hra": "Zkáza na orbitě (Stationfall)",
+  "styl": "vesmírná stanice nad Zemí, tmavě modrá, oranžová a bílá, komiksový styl s humorem",
+  "rekvizity": "hráč s černými vlasy v oranžové mikině (vždy stejný) u stolu; šimpanz v bílém skafandru (vždy stejný); chodby a místnosti stanice; malé modré kostky; karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Zkáza na orbitě – čtyři kroky minuty, aktivace, vyjednávání a pád stanice",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Pád stanice bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Odhalení",
+        "text": "Jestli chceš, odhal svou identitu.",
+        "videt": "karta postavy"
+      },
+      {
+        "nadpis": "2 Ovlivnění",
+        "text": "Dej kostky na 1 postavu.",
+        "videt": "modré kostky"
+      },
+      {
+        "nadpis": "3 Aktivace",
+        "text": "Použij postavu, nebo vyjednávej.",
+        "videt": "kulatý disk"
+      },
+      {
+        "nadpis": "4 Vyhodnocení",
+        "text": "Zkontroluj žetony času.",
+        "videt": "stopky"
+      },
+      {
+        "nadpis": "Kdo mě poslouchá?",
+        "text": "Postava, kde nikdo nemá víc kostek než ty.",
+        "videt": "šimpanz"
+      },
+      {
+        "nadpis": "Unavená postava",
+        "text": "Už má disk? Udělá jen 1 akci.",
+        "videt": "unavený šimpanz"
+      },
+      {
+        "nadpis": "Vyjednávání",
+        "text": "Vezmi si zpět disk a 1 kostku.",
+        "videt": "podání rukou"
+      },
+      {
+        "nadpis": "Konec minuty",
+        "text": "Po všech hráčích posuň ukazatel.",
+        "videt": "ukazatel bez čísel"
+      },
+      {
+        "nadpis": "Pád stanice",
+        "text": "Odhalte se a sečtěte body. Vyhraje nejvíc bodů, ale viník ne.",
+        "videt": "padající stanice"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

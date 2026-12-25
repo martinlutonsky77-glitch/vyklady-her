@@ -1,0 +1,50 @@
+{
+  "hra": "Rumble in the Dungeon",
+  "styl": "veselé kreslené podzemí, kamenná šedá, zelená a žlutá, humorný styl bez krve",
+  "rekvizity": "rytíř v baňaté helmě, zelený skřet, kostlivec v čepici a čarodějka se špičatým kloboukem (vždy stejní); čtvercové kamenné místnosti viděné shora; truhla s pokladem",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu a bodů Rumble in the Dungeon – pohyb, rvačka, truhla a konec dobrodružství",
+  "schema": {
+    "nadpis": "Tah a body v jednom obrázku",
+    "usporadani": "nahoře dva rámečky vedle sebe bez čísel, pod nimi tři rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "Pohyb",
+        "text": "Posuň postavu, která je v místnosti sama.",
+        "videt": "rytíř ve dveřích"
+      },
+      {
+        "nadpis": "Rvačka",
+        "text": "Z místnosti se 2 a více postavami jednu vyhoď.",
+        "videt": "oblak prachu"
+      },
+      {
+        "nadpis": "Truhla",
+        "text": "Postava u truhly smí odejít i ze skupiny.",
+        "videt": "truhla"
+      },
+      {
+        "nadpis": "Řada",
+        "text": "Čím později tě vyhodí, tím víc bodů.",
+        "videt": "řada postav"
+      },
+      {
+        "nadpis": "Favorité",
+        "text": "Počítá se jen lepší ze dvou.",
+        "videt": "dva žetony"
+      },
+      {
+        "nadpis": "Konec dobrodružství",
+        "text": "Zbude jedna postava, nebo někdo vynese truhlu.",
+        "videt": "vchod do kobky"
+      },
+      {
+        "nadpis": "Body",
+        "text": "Poslední postava má 10. S truhlou má 10 její nositel a poslední v kobce 9.",
+        "videt": "medaile bez čísla"
+      }
+    ],
+    "sipky": "žádné šipky",
+    "poznamka": "V tahu uděláš 1 akci. Po 3 dobrodružstvích vyhraje nejvíc bodů."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Moon Colony Bloodbath",
+  "styl": "retro sci-fi plakát z padesátých let, měsíční základna, krémová, oranžová a tmavě modrá, černý humor bez krve",
+  "rekvizity": "velitelka kolonie v oranžovém skafandru s krátkými šedými vlasy (vždy stejná); měsíční kopule; karty bez textu; malé dřevěné figurky lidí",
+  "alt": "Komiks Moon Colony Bloodbath – otočení karty, volba akce, platba, efekt budovy, osobní karta a žeton do středu",
+  "komiks": [
+    {
+      "nadpis": "Otoč kartu",
+      "videt": "Velitelka otáčí vrchní kartu společného balíčku.",
+      "veta": "Otoč vrchní kartu. Platí pro všechny najednou."
+    },
+    {
+      "nadpis": "Vyber akci",
+      "videt": "Velitelka pokládá kulatý žeton na svou desku a drží jednu kartu rubem nahoru.",
+      "veta": "Padla práce? Polož žeton na akci BUILD."
+    },
+    {
+      "nadpis": "Zaplať",
+      "videt": "Velitelka platí mincemi za kartu s obrázkem dolu na železo.",
+      "veta": "Odhal budovu, zaplať ji a polož před sebe."
+    },
+    {
+      "nadpis": "Efekt PLAY",
+      "videt": "Na povrchu Měsíce vyrůstá nový důl s vozíkem.",
+      "veta": "Hned po zahrání vyhodnoť efekt PLAY."
+    },
+    {
+      "nadpis": "Perk",
+      "videt": "Velitelka pokládá jednu kartu navrch společného balíčku.",
+      "veta": "Tady přidáš svou kartu Perk navrch balíčku."
+    },
+    {
+      "nadpis": "Žeton",
+      "videt": "Velitelka posouvá kulatý žeton doprostřed stolu.",
+      "veta": "Žeton přesuň do středu. Otáčí se další karta."
+    }
+  ]
+}

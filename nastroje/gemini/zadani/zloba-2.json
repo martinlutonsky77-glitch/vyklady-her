@@ -1,0 +1,60 @@
+{
+  "hra": "Zloba (Wroth)",
+  "styl": "temné fantasy království, tmavě zelená, bronzová a fialová, malovaný styl bez krve",
+  "rekvizity": "velitelka s bílým copem v zelené zbroji (vždy stejná) u stolu; mapa rozdělená na oblasti; zelení dřevění vojáci hráčky a fialoví dřevění vojáci soupeře; tmavé kostky se symboly bez číslic",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Zloba – šest fází, akce, body a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi další tři očíslované rámečky v řadě, pod nimi dva širší rámečky vedle sebe bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Údržba",
+        "text": "Předejte žeton prvního hráče.",
+        "videt": "žeton"
+      },
+      {
+        "nadpis": "2 Kořist",
+        "text": "Kdo vede v oblasti se symbolem, provede akci.",
+        "videt": "truhla"
+      },
+      {
+        "nadpis": "3 Přípravné práce",
+        "text": "Každý dostane 2 vojáky, hod a 1 Corra.",
+        "videt": "dřevění vojáci"
+      },
+      {
+        "nadpis": "4 Výběr kostek",
+        "text": "Berte si po jedné kostce.",
+        "videt": "tmavé kostky"
+      },
+      {
+        "nadpis": "5 Akce",
+        "text": "V tahu utrať 1 kostku.",
+        "videt": "ruka s kostkou"
+      },
+      {
+        "nadpis": "6 Body",
+        "text": "Boduje, kdo má v oblasti nejvíc vojáků.",
+        "videt": "zelená vlajka bez znaku"
+      },
+      {
+        "nadpis": "Akce kostek",
+        "text": "Těžba, Rozšíření, Manévr a Bitva. Za 2 kostky Exodus.",
+        "videt": "kostky"
+      },
+      {
+        "nadpis": "Jsi tam sám?",
+        "text": "Za oblast bez soupeřů máš 1 bod navíc.",
+        "videt": "jeden voják"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Má někdo po kole 30 bodů? Vyhraje nejvíc bodů.",
+        "videt": "koruna"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 4 → 5, 5 → 6; ostatní rámečky jsou bez šipek a mezi řadami šipka není",
+    "poznamka": "Elity a schopnosti kupuješ za Corra kdykoli ve svém tahu."
+  }
+}

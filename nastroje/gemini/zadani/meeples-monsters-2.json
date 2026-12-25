@@ -1,0 +1,60 @@
+{
+  "hra": "Meeples & Monsters",
+  "styl": "veselé fantasy městečko, teplá žlutá, zelená a fialová, roztomilý ilustrovaný styl",
+  "rekvizity": "starostka s blond copy ve fialových šatech (vždy stejná) u stolu; malé dřevěné figurky: hnědí rolníci, červení válečníci; látkový pytlík; roztomilé příšery; malé domečky",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma koloběhu figurek Meeples & Monsters – pytlík, hospoda, město a ubytovna",
+  "schema": {
+    "nadpis": "Koloběh figurek",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Pytlík",
+        "text": "Vytáhni 4 figurky.",
+        "videt": "látkový pytlík"
+      },
+      {
+        "nadpis": "2 Hospoda",
+        "text": "Tady čekají na svůj úkol.",
+        "videt": "hospoda"
+      },
+      {
+        "nadpis": "3 Město",
+        "text": "Staví, cvičí se a bojují.",
+        "videt": "domečky"
+      },
+      {
+        "nadpis": "4 Ubytovna",
+        "text": "Sem jdou použité i nové figurky.",
+        "videt": "postýlky"
+      },
+      {
+        "nadpis": "Capitol",
+        "text": "Postav budovu a zvyš úroveň jednotek.",
+        "videt": "radnice"
+      },
+      {
+        "nadpis": "Budovy",
+        "text": "Každou použij jednou za tah.",
+        "videt": "domeček"
+      },
+      {
+        "nadpis": "Souboj",
+        "text": "Sečti sílu jednotek. Přeplatit smíš.",
+        "videt": "roztomilá příšera"
+      },
+      {
+        "nadpis": "Dark Council",
+        "text": "Když přijde potřetí, blíží se konec.",
+        "videt": "postava v kápi"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Každý má ještě 2 tahy a boj s vládci. Vyhraje nejvíc bodů.",
+        "videt": "koruna"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Prázdný pytlík naplníš figurkami z ubytovny."
+  }
+}

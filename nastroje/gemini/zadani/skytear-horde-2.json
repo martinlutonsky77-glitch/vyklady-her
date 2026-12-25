@@ -1,0 +1,59 @@
+{
+  "hra": "Skytear Horde",
+  "styl": "barevné fantasy s létajícími ostrovy, tyrkysová, fialová a zlatá, komiksový styl bez krve",
+  "rekvizity": "strážkyně s krátkými zrzavými vlasy v bílé zbroji (vždy stejná); zářící fialový kamenný portál; kamenní obři; modrý krystal many; karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Skytear Horde – sedm fází a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi tři očíslované rámečky v řadě, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Refresh",
+        "text": "Nastav manu a obnov karty.",
+        "videt": "modrý krystal"
+      },
+      {
+        "nadpis": "2 Horde",
+        "text": "Přijdou nové příšery.",
+        "videt": "fialový portál"
+      },
+      {
+        "nadpis": "3 Alliance",
+        "text": "Zahraj a přesuň spojence.",
+        "videt": "lučištnice"
+      },
+      {
+        "nadpis": "4 Treachery",
+        "text": "Otoč kartu, která posílí příšeru.",
+        "videt": "otočená karta"
+      },
+      {
+        "nadpis": "5 Fight",
+        "text": "Bojujte po drahách zleva doprava.",
+        "videt": "zkřížené meče"
+      },
+      {
+        "nadpis": "6 Pillage",
+        "text": "Za životy minionů vzadu odhoď karty z balíčku.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "7 End",
+        "text": "Otoč portál a odhoď karty nad 7.",
+        "videt": "kruhová šipka"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Zničte posledního outsidera.",
+        "videt": "zlatá koruna"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Padne hrad, nebo někomu dojde balíček spojenců.",
+        "videt": "rozbitý hrad"
+      }
+    ],
+    "sipky": "přesně pět šipek: 1 → 2, 2 → 3, 3 → 4, 5 → 6, 6 → 7; ostatní rámečky jsou bez šipek a mezi řadami šipka není"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Rumble in the Dungeon",
+  "styl": "veselé kreslené podzemí, kamenná šedá, zelená a žlutá, humorný styl bez krve",
+  "rekvizity": "rytíř v baňaté helmě, zelený skřet, kostlivec v čepici a čarodějka se špičatým kloboukem (vždy stejní); čtvercové kamenné místnosti viděné shora; truhla s pokladem",
+  "alt": "Komiks Rumble in the Dungeon – tajní favorité, pohyb, rvačka, řada vyhozených, truhla a body",
+  "komiks": [
+    {
+      "nadpis": "Tajní favorité",
+      "videt": "Hráčka v červeném svetru tajně nakukuje na přesně dva kulaté žetony v dlani.",
+      "veta": "Tajně fandíš 2 postavám. Nikomu je neprozraď."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Rytíř jde sám dveřmi do vedlejší místnosti, kde stojí skřet.",
+      "veta": "Hýbat smíš postavou, která je v místnosti sama."
+    },
+    {
+      "nadpis": "Rvačka",
+      "videt": "Rytíř a skřet se kutálejí v oblaku prachu, skřet vylétá dveřmi ven.",
+      "veta": "Jsou v místnosti dvě? Jednu z nich vyhoď."
+    },
+    {
+      "nadpis": "Řada vyhozených",
+      "videt": "Skřet a kostlivec stojí uraženě vedle sebe v řadě před vchodem do kobky.",
+      "veta": "Vyhozené postavy stavte do řady vedle hry."
+    },
+    {
+      "nadpis": "Truhla",
+      "videt": "Čarodějka táhne truhlu s pokladem ke vchodu.",
+      "veta": "Kdo vynese truhlu vchodem, ukončí dobrodružství."
+    },
+    {
+      "nadpis": "Body",
+      "videt": "Hráčka v červeném svetru radostně ukazuje žeton s čarodějkou.",
+      "veta": "Bodovat bude jen lepší z tvých dvou postav."
+    }
+  ]
+}

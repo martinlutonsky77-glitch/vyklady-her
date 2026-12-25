@@ -1,0 +1,60 @@
+{
+  "hra": "Warp's Edge",
+  "styl": "vesmírná bitva, tmavě modrá, neonově fialová a tyrkysová, komiksový styl",
+  "rekvizity": "pilotka s krátkými modrými vlasy ve stříbrné kombinéze (vždy stejná); bílá stíhačka; červené nepřátelské lodě; látkový pytlík; kulaté žetony s obrázkem laseru, křídla nebo blesku",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Warp's Edge – čtyři kroky tahu, konec warpu, výhra a prohra",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi tři rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Příchod",
+        "text": "Doplň řadu na 4 nepřátele.",
+        "videt": "červené lodě"
+      },
+      {
+        "nadpis": "2 Akce pilota",
+        "text": "Střílej, manévruj, opravuj a nakupuj.",
+        "videt": "pilotka"
+      },
+      {
+        "nadpis": "3 Útoky",
+        "text": "Nepřátelé střílejí zleva doprava.",
+        "videt": "laser"
+      },
+      {
+        "nadpis": "4 Plány",
+        "text": "Vytáhni 5 žetonů.",
+        "videt": "látkový pytlík"
+      },
+      {
+        "nadpis": "Laser",
+        "text": "Zničí loď, když stačí na její trup.",
+        "videt": "žeton laseru"
+      },
+      {
+        "nadpis": "Manévr",
+        "text": "Vyhne se lodi, když stačí na její rychlost.",
+        "videt": "žeton křídla"
+      },
+      {
+        "nadpis": "Konec warpu",
+        "text": "V pytlíku je méně než 5 žetonů. Všechno zamíchej a začni znovu.",
+        "videt": "modrý vír"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Znič všechny části mateřské lodi.",
+        "videt": "velká mateřská loď"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Skončí poslední warp, nebo máš trup na nule.",
+        "videt": "rozbitá stíhačka"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Do pytlíku se dívat nesmíš."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "hra": "Piráti z Maracaiba",
+  "styl": "karibské moře za zlaté éry pirátů, tyrkysová, písková a rudá, dobrodružný malovaný styl",
+  "rekvizity": "pirátka s rudým šátkem a zlatou náušnicí (vždy stejná); dřevěná plachetnice; zlaté dublony; karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Piráti z Maracaiba – pohyb, akce karty, konec kola a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře dva široké očíslované rámečky vedle sebe, pod nimi čtyři menší rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Pohyb",
+        "text": "Popluj o 1 až 3 pole. Skonči ve sloupci dál vpravo.",
+        "videt": "plachetnice"
+      },
+      {
+        "nadpis": "2 Akce",
+        "text": "Proveď akci karty, na které stojíš.",
+        "videt": "karta bez textu"
+      },
+      {
+        "nadpis": "Vylepšení",
+        "text": "Kup ho, nebo si vezmi 5 dublonů.",
+        "videt": "kormidlo"
+      },
+      {
+        "nadpis": "Rezidence",
+        "text": "Postav ji, nebo si vezmi 5 dublonů.",
+        "videt": "dům u moře"
+      },
+      {
+        "nadpis": "Lokace",
+        "text": "Zakopej poklad, vylepši loď, vydej se na nájezd nebo na průzkum.",
+        "videt": "truhla s lopatou"
+      },
+      {
+        "nadpis": "Záliv",
+        "text": "Tady pohyb končí. Čeká silnější akce.",
+        "videt": "zátoka"
+      },
+      {
+        "nadpis": "Konec kola",
+        "text": "Kdo dopluje do Maracaiba, získá 6 bodů a vylepší loď. Všichni mají příjem.",
+        "videt": "přístav"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 3. kole sečtěte body za poklady, vylepšení, rezidence a úkoly.",
+        "videt": "mapa ostrova"
+      }
+    ],
+    "sipky": "přesně jedna šipka: 1 → 2; ostatní rámečky jsou bez šipek",
+    "poznamka": "Za cizí loď na kartě dostane každý její majitel 1 dublon."
+  }
+}
