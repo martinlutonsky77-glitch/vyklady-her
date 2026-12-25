@@ -256,7 +256,7 @@ Lze ji měnit kdykoli během kampaně.
 
 ### Rozšíření a doplňky
 
-V soupisu máš jen základní hru. Existuje:
+Výklad popisuje jen základní hru. Existuje ještě:
 
 - **Epic Hunt** (podle Quick Start Guide přidává alternativní schopnosti postav, má vlastní kartu pravidel),
 - **Small Bodies Miniature Pack** (menší těla miniatur, jen vzhled),

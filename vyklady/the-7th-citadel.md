@@ -203,7 +203,7 @@ Hra se dá hrát sólo s jednou postavou proti stejnému **Threat**, pravidla zv
 
 ## Rozšíření
 
-V soupisu máš jen základní krabici. Ta obsahuje úvodní scenario a hrozby *Dadachaem's awakening* a *Drums of desolation*. FAQ doporučuje začít *Dadachaem's awakening*, pak *Drums of desolation*.
+Výklad popisuje jen základní krabici. Ta obsahuje úvodní scenario a hrozby *Dadachaem's awakening* a *Drums of desolation*. FAQ doporučuje začít *Dadachaem's awakening*, pak *Drums of desolation*.
 
 Co existuje (podle pravidel rozšíření):
 
