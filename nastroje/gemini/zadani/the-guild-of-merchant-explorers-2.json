@@ -1,0 +1,38 @@
+{
+  "hra": "The Guild of Merchant Explorers",
+  "styl": "stará mapa s plachetnicemi a kompasem, pergamenová, tyrkysová, zelená a písková, dobrodružný malovaný styl",
+  "rekvizity": "kartografka s hnědým copem v modrém kabátě (vždy stejná); mapa ze šestiúhelníkových polí: louky, moře, hory a poušť; malé modré dřevěné kostky jako průzkumníci; dřevěné domečky a věže",
+  "alt": "Komiks The Guild of Merchant Explorers – jedna éra na mapě: karta, průzkumníci, vesnice, věž, obchodní cesta a konec éry",
+  "komiks": [
+    {
+      "nadpis": "Karta",
+      "videt": "Kartografka otáčí jednu kartu s obrázkem zelené louky, vedle leží mapa.",
+      "veta": "Otočí se karta průzkumu a všichni ji hrají najednou."
+    },
+    {
+      "nadpis": "Průzkumníci",
+      "videt": "Kartografka pokládá na dvě sousední louky přesně dvě modré kostky, vedle stojí hlavní město.",
+      "veta": "Pokládej průzkumníky vždy vedle těch, které už máš."
+    },
+    {
+      "nadpis": "Vesnice",
+      "videt": "Kartografka staví dřevěný domeček na louku, kde jsou modré kostky na všech polích.",
+      "veta": "Za celý prozkoumaný region postav vesnici a vezmi mince."
+    },
+    {
+      "nadpis": "Věž",
+      "videt": "Kartografka staví dřevěnou věž na skalnaté pole na okraji mapy.",
+      "veta": "Na poli objevu postav věž a vezmi mince."
+    },
+    {
+      "nadpis": "Obchodní cesta",
+      "videt": "Mezi dvěma městy na mapě vede souvislá řada modrých kostek, kartografka po ní jede prstem.",
+      "veta": "Propoj 2 města a vynásob jejich hodnoty."
+    },
+    {
+      "nadpis": "Konec éry",
+      "videt": "Kartografka sbírá modré kostky do ruky, domeček a věž na mapě zůstávají stát.",
+      "veta": "Průzkumníci zmizí. Vesnice a věže zůstanou."
+    }
+  ]
+}

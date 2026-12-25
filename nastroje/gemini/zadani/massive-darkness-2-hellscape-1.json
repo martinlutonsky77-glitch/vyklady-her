@@ -1,0 +1,38 @@
+{
+  "hra": "Massive Darkness 2: Hellscape",
+  "styl": "temné fantasy podzemí osvětlené pochodněmi, tmavě fialová, oranžová a šedá, dobrodružný komiksový styl bez krve",
+  "rekvizity": "válečnice se stříbrným brněním a rudým pláštěm (vždy stejná); malí rohatí skřeti a jejich větší vůdce s kostěnou helmou; kamenné chodby rozdělené na čtvercová pole",
+  "alt": "Komiks Massive Darkness 2: Hellscape – pohyb, dveře, útok ze stínu, nepřátelé, úroveň a temnota",
+  "komiks": [
+    {
+      "nadpis": "Pohyb",
+      "videt": "Válečnice kráčí kamennou chodbou s pochodní.",
+      "veta": "Pohyb dá 2 body: na další pole nebo na otevření dveří."
+    },
+    {
+      "nadpis": "Dveře",
+      "videt": "Válečnice otevírá těžké dveře, za nimi stojí skřeti s vůdcem a truhla.",
+      "veta": "Lízni kartu dveří. Objeví se nepřátelé a poklad."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Válečnice útočí ze stínu za sloupem, vedle ní letí jedna fialová kostka a dvě oranžové kostky.",
+      "veta": "Ve stínu přidej k útoku fialovou kostku."
+    },
+    {
+      "nadpis": "Nepřátelé",
+      "videt": "Skřeti s vůdcem útočí, válečnice se kryje štítem.",
+      "veta": "Pak jednají nepřátelé. Ty házíš na obranu."
+    },
+    {
+      "nadpis": "Úroveň",
+      "videt": "Válečnice září zlatým světlem a zvedá meč.",
+      "veta": "Za zkušenosti postup na vyšší úroveň."
+    },
+    {
+      "nadpis": "Temnota",
+      "videt": "Chodbou se plíží fialová mlha, válečnice ustupuje s pochodní.",
+      "veta": "Temnota postoupí o 1 pole. Pak začne nové kolo."
+    }
+  ]
+}

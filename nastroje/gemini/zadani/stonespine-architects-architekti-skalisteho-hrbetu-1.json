@@ -1,0 +1,38 @@
+{
+  "hra": "Stonespine Architects: Architekti Skalistého hřbetu",
+  "styl": "stavební plány fantasy podzemí, okrová, tmavě modrá a kamenná šedá, laskavý ilustrovaný styl",
+  "rekvizity": "trpasličí architektka s oranžovými copy a svitkem za pasem (vždy stejná); čtvercové karty s půdorysem podzemní komnaty s chodbami; zlaté mince; malé dřevěné žetony",
+  "alt": "Komiks Stonespine Architects – karta, předání, řada, zlato, trh a cesty",
+  "komiks": [
+    {
+      "nadpis": "Vyber kartu",
+      "videt": "Architektka vybírá z vějíře jednu čtvercovou kartu s komnatou.",
+      "veta": "Z 5 karet vyber 1 a polož ji do své řady."
+    },
+    {
+      "nadpis": "Pošli dál",
+      "videt": "Architektka podává zbylé karty hráči vedle sebe.",
+      "veta": "Zbylé karty pošli sousedovi. Takto položíš 4 karty."
+    },
+    {
+      "nadpis": "Hotová řada",
+      "videt": "Na stole leží vedle sebe přesně čtyři čtvercové karty s navazujícími chodbami.",
+      "veta": "Po čtyřech kartách je řada roku hotová. Poslední kartu odhoď."
+    },
+    {
+      "nadpis": "Zlato",
+      "videt": "Architektka počítá zlaté mince vedle otevřené truhly.",
+      "veta": "Sečti zlato z nové řady a přidej 1 za každou truhlu."
+    },
+    {
+      "nadpis": "Trh",
+      "videt": "Architektka kupuje na stánku malé dřevěné žetony.",
+      "veta": "Na trhu hraje vždy ten, kdo má nejvíc zlata."
+    },
+    {
+      "nadpis": "Cesty",
+      "videt": "Architektka jede prstem po souvislé chodbě přes několik karet od vchodu.",
+      "veta": "Na konci boduj komnaty spojené se vchodem a východem."
+    }
+  ]
+}

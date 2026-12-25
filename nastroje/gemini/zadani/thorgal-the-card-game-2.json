@@ -1,0 +1,64 @@
+{
+  "hra": "Thorgal: The Card Game",
+  "styl": "severské ságy, zasněžené fjordy a runové kameny, ledově modrá, hnědá a zlatá, malovaný komiksový styl s vlastními obecnými postavami",
+  "rekvizity": "hráčka s hnědým copem v modrém svetru (vždy stejná) a hráč s plavým plnovousem v zeleném svetru (vždy stejný) u stolu; karty s obecnými severskými hrdiny bez textu; malý zlatý roh",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Thorgal: The Card Game – čtyři fáze, role hráčů a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Gods Fate",
+        "text": "Rozděl 7 karet: ruka, nebo zásoba.",
+        "videt": "runový kámen"
+      },
+      {
+        "nadpis": "2 Dawn",
+        "text": "Vylož společníky a podporu.",
+        "videt": "východ slunce"
+      },
+      {
+        "nadpis": "3 Journey",
+        "text": "Vydej se do jedné země.",
+        "videt": "loď na moři"
+      },
+      {
+        "nadpis": "4 Dusk",
+        "text": "Zaplať za společníky a ukliď ruku.",
+        "videt": "západ slunce"
+      },
+      {
+        "nadpis": "Destiny player",
+        "text": "Vede družinu na výpravu.",
+        "videt": "kompas"
+      },
+      {
+        "nadpis": "Bane player",
+        "text": "Klade překážky.",
+        "videt": "bouřkový mrak"
+      },
+      {
+        "nadpis": "Platba",
+        "text": "Platí se jen kartami ze zásoby.",
+        "videt": "hromádka karet"
+      },
+      {
+        "nadpis": "Výměna rolí",
+        "text": "Po každém kole si role prohodíte.",
+        "videt": "dvě kruhové šipky"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Ve 2 hráčích stačí 3 vítězné rohy.",
+        "videt": "zlatý roh"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Dostaneš zranění a nemáš dost karet ke zničení.",
+        "videt": "prasklý štít"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

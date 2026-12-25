@@ -1,0 +1,38 @@
+{
+  "hra": "Octocube",
+  "styl": "podmořský svět, tyrkysová a tmavě modrá, korály a poklady, veselý malovaný styl",
+  "rekvizity": "potápěčka v oranžovém neoprenu s maskou na čele (vždy stejná) u stolu; velká fialová kostka s obrázkem chobotnice; čtvercové dlaždice s hvězdicí, perlou, amforou a mincí ležící na hromádkách v mřížce",
+  "alt": "Komiks Octocube – vyložení kostky, další hráči, Roll, Pivot, Score a konec hry",
+  "komiks": [
+    {
+      "nadpis": "Vylož kostku",
+      "videt": "Potápěčka pokládá fialovou kostku na okrajovou dlaždici mřížky.",
+      "veta": "V prvním tahu postav kostku na okraj herní plochy."
+    },
+    {
+      "nadpis": "Další hráči",
+      "videt": "Chlapec v zeleném tričku pokládá na jiný okraj mřížky svou zelenou kostku.",
+      "veta": "Ostatní udělají totéž."
+    },
+    {
+      "nadpis": "Roll",
+      "videt": "Fialová kostka se překlápí na sousední pole a na její boční stěně drží jedna dlaždice s perlou.",
+      "veta": "Roll: překul kostku a odnes dlaždici, na které stála."
+    },
+    {
+      "nadpis": "Pivot",
+      "videt": "Potápěčka otáčí fialovou kostku na místě, kolem ní je kruhová šipka.",
+      "veta": "Pivot: otoč kostku na místě. Horní stěna zůstane nahoře."
+    },
+    {
+      "nadpis": "Score",
+      "videt": "Potápěčka sundává z fialové kostky dlaždice a skládá je vedle sebe.",
+      "veta": "Score: vrať kostku na desku a vezmi si z ní dlaždice."
+    },
+    {
+      "nadpis": "Konec hry",
+      "videt": "Na mřížce leží několik temně modrých dlaždic s vírem, potápěčka počítá poklady.",
+      "veta": "Až leží všechny Abyss tiles, hra se chýlí ke konci."
+    }
+  ]
+}

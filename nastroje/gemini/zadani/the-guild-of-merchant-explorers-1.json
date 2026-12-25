@@ -1,0 +1,59 @@
+{
+  "hra": "The Guild of Merchant Explorers",
+  "styl": "stará mapa s plachetnicemi a kompasem, pergamenová, tyrkysová, zelená a písková, dobrodružný malovaný styl",
+  "rekvizity": "kartografka s hnědým copem v modrém kabátě (vždy stejná); mapa ze šestiúhelníkových polí: louky, moře, hory a poušť; malé modré dřevěné kostky jako průzkumníci; dřevěné domečky a věže",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma The Guild of Merchant Explorers – čtyři éry se 6, 7, 8 a 9 kartami, co přináší body a konec hry",
+  "schema": {
+    "nadpis": "Čtyři éry v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 První éra",
+        "text": "Zahrajete 6 karet průzkumu.",
+        "videt": "prázdná mapa"
+      },
+      {
+        "nadpis": "2 Druhá éra",
+        "text": "Zahrajete 7 karet průzkumu.",
+        "videt": "mapa s jednou vesnicí"
+      },
+      {
+        "nadpis": "3 Třetí éra",
+        "text": "Zahrajete 8 karet průzkumu.",
+        "videt": "mapa se dvěma vesnicemi"
+      },
+      {
+        "nadpis": "4 Čtvrtá éra",
+        "text": "Zahrajete 9 karet průzkumu.",
+        "videt": "mapa plná vesnic"
+      },
+      {
+        "nadpis": "Era card",
+        "text": "Napoprvé si ze 2 karet Investigate 1 nech a proveď ji.",
+        "videt": "karta s kompasem"
+      },
+      {
+        "nadpis": "Znovu Era card",
+        "text": "Zahraj stejnou kartu Investigate ještě jednou.",
+        "videt": "kruhová šipka"
+      },
+      {
+        "nadpis": "Mince",
+        "text": "Dostaneš je hned a v další éře znovu.",
+        "videt": "zlaté mince"
+      },
+      {
+        "nadpis": "Mezi érami",
+        "text": "Průzkumníci pryč, vesnice a věže zůstávají.",
+        "videt": "domeček a věž"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 4. éře vyhraje hráč s nejvíc mincemi.",
+        "videt": "truhla s mincemi"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

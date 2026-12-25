@@ -1,0 +1,60 @@
+{
+  "hra": "Tribes of the Wind",
+  "styl": "svěží fantasy krajina po obnově přírody, tyrkysová, zelená a teplá oranžová, vzdušný malovaný styl",
+  "rekvizity": "větroplavkyně s fialovým šátkem ve vlasech a dřevěným kluzákem na zádech (vždy stejná); karty bez textu s barevným rubem: modrým, zeleným, červeným a žlutým; lesní dílky krajiny",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Tribes of the Wind – tři akce, doplnění ruky, stavba vesnice a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře tři rámečky v řadě bez čísel, pod nimi široký rámeček Doplň ruku bez čísla, pod ním čtyři očíslované rámečky v řadě, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "Zahraj kartu",
+        "text": "Splň podmínku a proveď efekt.",
+        "videt": "karta s kapkou"
+      },
+      {
+        "nadpis": "Postav chrám",
+        "text": "Odhoď 3 karty a získej efekt chrámu.",
+        "videt": "malý chrám"
+      },
+      {
+        "nadpis": "Postav vesnici",
+        "text": "Potřebuješ větroplavce na všech místech dílku.",
+        "videt": "domky v lese"
+      },
+      {
+        "nadpis": "Doplň ruku",
+        "text": "Po každé akci dober do 5 karet.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "1 Voda",
+        "text": "Získej ji z karet.",
+        "videt": "kapka vody"
+      },
+      {
+        "nadpis": "2 Les",
+        "text": "Kup za vodu lesní dílek.",
+        "videt": "stromy"
+      },
+      {
+        "nadpis": "3 Větroplavci",
+        "text": "Přesuň je na dílek.",
+        "videt": "kluzák"
+      },
+      {
+        "nadpis": "4 Vesnice",
+        "text": "Otoč dílek a vezmi si kartu vesnice.",
+        "videt": "domky"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Pátá vesnice spustí konec. Dohrajte kolo a zahrajte ještě jedno.",
+        "videt": "vlajka"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "V tahu uděláš právě 1 akci z horní řady."
+  }
+}

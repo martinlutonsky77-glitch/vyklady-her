@@ -1,0 +1,60 @@
+{
+  "hra": "Obludárium",
+  "styl": "viktoriánský zvěřinec fantastických tvorů, tmavě zelená, vínová a zlatá, hravý starosvětský styl",
+  "rekvizity": "badatelka v cylindru a vínovém fraku (vždy stejná) a její soupeř s monoklem v zeleném saku (vždy stejný); roztomilé obludy; karty s obrázky bez textu; zlaté tolary",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma sezóny Obludárium – odhalení, výběr a hraní, krocení, závěr a konec hry",
+  "schema": {
+    "nadpis": "Sezóna v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Odhalení",
+        "text": "Otočte kartu sezóny.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "2 Karty",
+        "text": "Osmkrát vyber kartu, zbytek pošli a kartu zahraj.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "3 Krocení",
+        "text": "Hoďte 3 kostkami lovců.",
+        "videt": "tři kostky"
+      },
+      {
+        "nadpis": "4 Závěr",
+        "text": "Udělte trofej a obludy dejte do zvěřince.",
+        "videt": "pohár"
+      },
+      {
+        "nadpis": "Kraj",
+        "text": "Zdarma. Dává body průzkumu.",
+        "videt": "lesní krajina"
+      },
+      {
+        "nadpis": "Obluda",
+        "text": "Platíš ji body průzkumu jejího kraje.",
+        "videt": "chlupatá obluda"
+      },
+      {
+        "nadpis": "Chybí lovec?",
+        "text": "Za každého zaplať 3 tolary.",
+        "videt": "mince"
+      },
+      {
+        "nadpis": "Půjčka",
+        "text": "Dá 3 tolary, na konci vezme 5 bodů.",
+        "videt": "listina bez textu"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 4. sezóně sečtěte body. Počítají se obludy, úkoly, trofeje i tolary.",
+        "videt": "zvěřinec"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Kraje a personál zůstávají ve hře i do další sezóny."
+  }
+}

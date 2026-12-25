@@ -1,0 +1,65 @@
+{
+  "hra": "Massive Darkness 2: Hellscape",
+  "styl": "temné fantasy podzemí osvětlené pochodněmi, tmavě fialová, oranžová a šedá, dobrodružný komiksový styl bez krve",
+  "rekvizity": "válečnice se stříbrným brněním a rudým pláštěm (vždy stejná); malí rohatí skřeti a jejich větší vůdce s kostěnou helmou; kamenné chodby rozdělené na čtvercová pole",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Massive Darkness 2: Hellscape – čtyři fáze, akce a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Hrdinové",
+        "text": "Každý má 3 akce, v sólu 4.",
+        "videt": "válečnice"
+      },
+      {
+        "nadpis": "2 Nepřátelé",
+        "text": "Pohnou se a útočí.",
+        "videt": "rohatý skřet"
+      },
+      {
+        "nadpis": "3 Úrovně",
+        "text": "Utrať zkušenosti za postup.",
+        "videt": "zlatá hvězda"
+      },
+      {
+        "nadpis": "4 Temnota",
+        "text": "Posuň ukazatel a vyhodnoť pole.",
+        "videt": "fialová mlha"
+      },
+      {
+        "nadpis": "Pohyb",
+        "text": "2 body na pole, dveře nebo sebrání věci.",
+        "videt": "bota"
+      },
+      {
+        "nadpis": "Útok",
+        "text": "Nejdřív padají přisluhovači, pak vůdce.",
+        "videt": "meč"
+      },
+      {
+        "nadpis": "Odpočinek",
+        "text": "Obnov si zdraví a manu.",
+        "videt": "lektvar"
+      },
+      {
+        "nadpis": "Stín",
+        "text": "Přidá fialovou kostku a zvláštní schopnost.",
+        "videt": "fialová kostka"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Společně splňte úkol výpravy.",
+        "videt": "truhla s pokladem"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Hrdina padne a nemáte žeton Lifebringer.",
+        "videt": "zhasnutá pochodeň"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Odchod z pole s nepřáteli stojí zranění."
+  }
+}

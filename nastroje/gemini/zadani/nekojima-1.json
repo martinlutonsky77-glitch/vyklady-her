@@ -1,0 +1,38 @@
+{
+  "hra": "Nekojima",
+  "styl": "japonský ostrov koček, pastelové nebe, dřevěné sloupy a barevné provázky, něžný ilustrovaný styl",
+  "rekvizity": "dívka s krátkými černými vlasy v červeném tričku (vždy stejná) a chlapec v modrém tričku (vždy stejný); kulatá herní deska se čtyřmi barevnými čtvrtinami; dřevěné sloupky spojené vždy po dvou jedním barevným provázkem; malé dřevěné černé kočičky",
+  "alt": "Komiks Nekojima – hod kostkami, kostička ze sáčku, stavba sloupů, kočka, kontrola a předání tahu",
+  "komiks": [
+    {
+      "nadpis": "Hod",
+      "videt": "Dívka hází na stůl přesně dvěma kostkami s obrázky.",
+      "veta": "2 kostky určí, do kterých čtvrtí budeš stavět."
+    },
+    {
+      "nadpis": "Kostička",
+      "videt": "Dívka vytahuje z látkového sáčku jednu modrou kostičku.",
+      "veta": "Barva kostičky určí délku kabelu. Modrý je dlouhý."
+    },
+    {
+      "nadpis": "Denchuu",
+      "videt": "Dívka opatrně staví dva dřevěné sloupky spojené jedním modrým provázkem, drží jen sloupky.",
+      "veta": "Každý sloupek postav do jedné čtvrti. Kabelu se nedotýkej."
+    },
+    {
+      "nadpis": "Kočka",
+      "videt": "Dívka věší malou černou kočičku na modrý provázek mezi dvěma sloupky.",
+      "veta": "Za černou kostičku pověs na kabel kočku."
+    },
+    {
+      "nadpis": "Kontrola",
+      "videt": "Dívka a chlapec si zblízka prohlížejí stavbu.",
+      "veta": "Kabel se nesmí dotýkat desky, sloupků ani jiného kabelu."
+    },
+    {
+      "nadpis": "Další hráč",
+      "videt": "Chlapec bere do ruky kostky, dívka si oddechla a usmívá se.",
+      "veta": "Stojí to? Hraje další hráč."
+    }
+  ]
+}

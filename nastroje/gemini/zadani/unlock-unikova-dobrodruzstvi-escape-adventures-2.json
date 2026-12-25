@@ -1,0 +1,60 @@
+{
+  "hra": "Unlock! Úniková dobrodružství",
+  "styl": "napínavá detektivní místnost, tmavě modrá a teplá žlutá, světlo lampy, komiksový styl",
+  "rekvizity": "badatelka s brýlemi a krátkými černými vlasy v hořčicovém svetru (vždy stejná) a její kamarád ve vínové mikině (vždy stejný); velké karty s číslem na rubu; mobil s odpočtem bez číslic",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma hry Unlock! – smyčka karet, čtyři typy karet, zaseknutí a únik",
+  "schema": {
+    "nadpis": "Hra v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Hledejte",
+        "text": "Najděte na kartách čísla a písmena.",
+        "videt": "lupa"
+      },
+      {
+        "nadpis": "2 Otočte",
+        "text": "Vezměte kartu se stejným číslem na rubu.",
+        "videt": "karta zezadu"
+      },
+      {
+        "nadpis": "3 Přemýšlejte",
+        "text": "Nová karta přinese nové stopy.",
+        "videt": "žárovka"
+      },
+      {
+        "nadpis": "Předmět",
+        "text": "Červené a modré číslo sečtěte.",
+        "videt": "klíč a zámek"
+      },
+      {
+        "nadpis": "Stroj",
+        "text": "Zelená karta: najděte správné nastavení.",
+        "videt": "ozubená kola"
+      },
+      {
+        "nadpis": "Kód",
+        "text": "Žlutá karta: zadejte 4 číslice do aplikace.",
+        "videt": "číselný zámek"
+      },
+      {
+        "nadpis": "Šedá karta",
+        "text": "Je to místo, výsledek, nebo penalizace.",
+        "videt": "dveře"
+      },
+      {
+        "nadpis": "Nevíte dál?",
+        "text": "Zadejte do aplikace číslo karty a dostanete nápovědu.",
+        "videt": "mobil s otazníkem"
+      },
+      {
+        "nadpis": "Únik",
+        "text": "Poslední kód zastaví čas. Máte na to 60 minut.",
+        "videt": "otevřené dveře"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Kroky 1 až 3 opakujte, dokud neuniknete."
+  }
+}

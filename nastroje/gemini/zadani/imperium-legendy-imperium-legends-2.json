@@ -1,0 +1,55 @@
+{
+  "hra": "Imperium: Legendy",
+  "styl": "starověké civilizace, kamenné reliéfy a svitky, terakotová, zlatá a tmavě modrá, malovaný styl",
+  "rekvizity": "náčelnice s tmavým copem, kožešinovým pláštěm a zlatou čelenkou (vždy stejná); karty s obrázky bez textu; malé kulaté žetony",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Imperium: Legendy – tři možnosti, úklid, slunovrat a konec hry",
+  "schema": {
+    "nadpis": "Tah a kolo v jednom obrázku",
+    "usporadani": "nahoře tři rámečky v řadě bez čísel, pod nimi široký rámeček Úklid bez čísla, pod ním tři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "Aktivace",
+        "text": "Až 3 akce a až 5 vyčerpání.",
+        "videt": "karta a žetony"
+      },
+      {
+        "nadpis": "Inovace",
+        "text": "Odhoď ruku a získej kartu průlomem.",
+        "videt": "žárovka z bronzu"
+      },
+      {
+        "nadpis": "Vzpoura",
+        "text": "Vrať z ruky karty nepokoje.",
+        "videt": "pochodeň"
+      },
+      {
+        "nadpis": "Úklid",
+        "text": "Pokrok na trh, vrať si žetony, odhoď nechtěné karty a dober do 5.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "Prázdný balíček",
+        "text": "Za žeton vyčerpání přidej kartu a zamíchej.",
+        "videt": "míchání karet"
+      },
+      {
+        "nadpis": "Slunovrat",
+        "text": "Vyhodnoťte ho na konci kola.",
+        "videt": "slunce"
+      },
+      {
+        "nadpis": "Zhroucení",
+        "text": "Dojdou karty nepokoje? Vyhraje, kdo jich má nejméně.",
+        "videt": "prasklý sloup"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Dohrajte kolo a zahrajte ještě jedno. Vyhraje nejvíc bodů.",
+        "videt": "zlatá koruna"
+      }
+    ],
+    "sipky": "přesně tři šipky: z rámečků Aktivace, Inovace a Vzpoura dolů do rámečku Úklid; ostatní rámečky jsou bez šipek",
+    "poznamka": "V tahu si vybereš jednu ze tří možností."
+  }
+}

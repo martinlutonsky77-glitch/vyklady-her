@@ -1,0 +1,60 @@
+{
+  "hra": "Stonespine Architects: Architekti Skalistého hřbetu",
+  "styl": "stavební plány fantasy podzemí, okrová, tmavě modrá a kamenná šedá, laskavý ilustrovaný styl",
+  "rekvizity": "trpasličí architektka s oranžovými copy a svitkem za pasem (vždy stejná); čtvercové karty s půdorysem podzemní komnaty s chodbami; zlaté mince; malé dřevěné žetony",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma roku Stonespine Architects – stavba, zlato, trh, úklid a závěrečné body",
+  "schema": {
+    "nadpis": "Rok v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Stavba",
+        "text": "Polož 4 karty do řady, pátou odhoď.",
+        "videt": "čtvercové karty"
+      },
+      {
+        "nadpis": "2 Zlato",
+        "text": "Sečti zlato řady a truhly.",
+        "videt": "mince"
+      },
+      {
+        "nadpis": "3 Trh",
+        "text": "Kup sadu, nebo pasuj.",
+        "videt": "stánek"
+      },
+      {
+        "nadpis": "4 Úklid",
+        "text": "Připravte nový rok.",
+        "videt": "koště"
+      },
+      {
+        "nadpis": "Směr karet",
+        "text": "Roky 1 a 3 doleva, roky 2 a 4 doprava.",
+        "videt": "dvě šipky"
+      },
+      {
+        "nadpis": "Žetony",
+        "text": "Doplň prvky do prázdných míst komnat.",
+        "videt": "dřevěné žetony"
+      },
+      {
+        "nadpis": "Pas",
+        "text": "Přijdeš o zlato, ale vezmeš si výzvu.",
+        "videt": "svitek bez textu"
+      },
+      {
+        "nadpis": "Cesty",
+        "text": "Spojuj dveře se dveřmi.",
+        "videt": "chodba"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 4 letech sečtěte body za cíle, výzvy, plán i cesty.",
+        "videt": "hotové podzemí"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Ve 4. roce už se výzva za pas nebere."
+  }
+}

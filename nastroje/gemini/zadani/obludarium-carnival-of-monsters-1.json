@@ -1,0 +1,38 @@
+{
+  "hra": "Obludárium",
+  "styl": "viktoriánský zvěřinec fantastických tvorů, tmavě zelená, vínová a zlatá, hravý starosvětský styl",
+  "rekvizity": "badatelka v cylindru a vínovém fraku (vždy stejná) a její soupeř s monoklem v zeleném saku (vždy stejný); roztomilé obludy; karty s obrázky bez textu; zlaté tolary",
+  "alt": "Komiks Obludárium – výběr karty, předání, kraj, obluda, uložení a krocení",
+  "komiks": [
+    {
+      "nadpis": "Vyber kartu",
+      "videt": "Badatelka drží vějíř karet a jednu z nich pokládá na stůl.",
+      "veta": "Z karet v ruce si vyber 1."
+    },
+    {
+      "nadpis": "Pošli dál",
+      "videt": "Badatelka podává zbylé karty soupeři s monoklem.",
+      "veta": "Zbylé karty pošli sousedovi."
+    },
+    {
+      "nadpis": "Kraj",
+      "videt": "Badatelka vykládá kartu s mlžným lesem k jiné kartě s lesem.",
+      "veta": "Kraj zahraješ zdarma. Dává body průzkumu."
+    },
+    {
+      "nadpis": "Obluda",
+      "videt": "Z karty na stole vykukuje chlupatá obluda s rohy, badatelka ji láká na sušenku.",
+      "veta": "S dost body průzkumu chytíš obludu z téhož kraje."
+    },
+    {
+      "nadpis": "Ulož na později",
+      "videt": "Badatelka schovává kartu pod těžítko a platí jednu zlatou minci.",
+      "veta": "Kartu, kterou nemůžeš zahrát, ulož za 1 tolar."
+    },
+    {
+      "nadpis": "Krocení",
+      "videt": "Badatelka s laskavým lovcem v klobouku uklidňuje rozdivočelou obludu, na stole leží tři kostky.",
+      "veta": "Na konci sezóny lovci zkrotí běsnící obludy."
+    }
+  ]
+}
