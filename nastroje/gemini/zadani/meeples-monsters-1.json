@@ -1,0 +1,38 @@
+{
+  "hra": "Meeples & Monsters",
+  "styl": "veselé fantasy městečko, teplá žlutá, zelená a fialová, roztomilý ilustrovaný styl",
+  "rekvizity": "starostka s blond copy ve fialových šatech (vždy stejná) u stolu; malé dřevěné figurky: hnědí rolníci, červení válečníci; látkový pytlík; roztomilé příšery; malé domečky",
+  "alt": "Komiks Meeples & Monsters – hospoda, stavba, výcvik, ubytovna, dobírání a příšera",
+  "komiks": [
+    {
+      "nadpis": "Hospoda",
+      "videt": "Před starostkou stojí přesně čtyři dřevěné figurky.",
+      "veta": "Na začátku tahu máš 4 figurky."
+    },
+    {
+      "nadpis": "Stavba",
+      "videt": "Starostka staví malý domeček na prázdný pozemek, vedle stojí dva hnědí rolníci.",
+      "veta": "Pošli rolníky do Capitolu a postav budovu."
+    },
+    {
+      "nadpis": "Výcvik",
+      "videt": "Hnědý rolník stojí u budovy s terčem, vedle září nový červený válečník.",
+      "veta": "V budově vyměň figurky za lepší jednotku."
+    },
+    {
+      "nadpis": "Ubytovna",
+      "videt": "Starostka ukládá použité figurky do postýlek v malé ubytovně.",
+      "veta": "Použité i nové figurky jdou do ubytovny."
+    },
+    {
+      "nadpis": "Dobírání",
+      "videt": "Starostka vytahuje figurku z látkového pytlíku.",
+      "veta": "Vytáhni z pytlíku 4 nové figurky."
+    },
+    {
+      "nadpis": "Příšera",
+      "videt": "Tři červení válečníci stojí proti roztomilé fialové příšeře.",
+      "veta": "Síla jednotek musí stačit na sílu příšery."
+    }
+  ]
+}

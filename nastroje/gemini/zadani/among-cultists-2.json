@@ -1,0 +1,55 @@
+{
+  "hra": "Among Cultists",
+  "styl": "tajemné sídlo dvacátých let, tmavě zelená, fialová a světlo lucerny, napínavý komiks bez krve",
+  "rekvizity": "vyšetřovatelka v béžovém kabátě a zeleném klobouku (vždy stejná); staré sídlo s mnoha dveřmi; karty bez textu; látkový pytlík; velké hodiny",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Among Cultists – čtyři fáze, setkání, hlasování a duch",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Pohyb",
+        "text": "Každý projde až 3 dveře.",
+        "videt": "dveře"
+      },
+      {
+        "nadpis": "2 Událost",
+        "text": "Vytáhněte 1 žeton a vyhodnoťte ho.",
+        "videt": "látkový pytlík"
+      },
+      {
+        "nadpis": "3 Akce",
+        "text": "Každý udělá 1 akci, nebo pasuje.",
+        "videt": "lucerna"
+      },
+      {
+        "nadpis": "4 Úklid",
+        "text": "Předejte nůž a posuňte hodiny.",
+        "videt": "velké hodiny"
+      },
+      {
+        "nadpis": "Setkání",
+        "text": "Vyměňte si karty. Bez proudu i ve více lidech.",
+        "videt": "dvě karty"
+      },
+      {
+        "nadpis": "Hlasování",
+        "text": "Ukažte na podezřelého. Kdo má nejvíc hlasů, je vyřazen.",
+        "videt": "ukazující ruka"
+      },
+      {
+        "nadpis": "Duch",
+        "text": "Vyřazený hraje dál jako duch.",
+        "videt": "průsvitný duch"
+      },
+      {
+        "nadpis": "Kultisté",
+        "text": "Smějí do všech místností bez omezení.",
+        "videt": "postava v kápi"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "O své roli smíš lhát, ale karty ukázat nesmíš."
+  }
+}

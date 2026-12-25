@@ -1,0 +1,39 @@
+{
+  "hra": "Eternal Decks",
+  "styl": "snová fantasy krajina s hvězdami, tmavě modrá, zlatá a perleťová, jemný malovaný styl",
+  "rekvizity": "poutnice se stříbrnými vlasy v modrém plášti (vždy stejná) a poutník v červeném plášti (vždy stejný); čtyři barvy karet: červená, modrá, zelená a žlutá; karty s jednou číslicí",
+  "povolene": "čísla 2 a 5 jen na kartách tam, kde to panel popisuje",
+  "alt": "Komiks Eternal Decks – ruka, pravidlo řady, zahrání karty, spoluhráč, doplnění ruky a další hráč",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Poutnice drží přesně tři karty otočené rubem k nám, před ní jsou na stole tři řady prázdných míst.",
+      "veta": "Máš 3 karty. Čísla a barvy ostatním neříkej."
+    },
+    {
+      "nadpis": "Pravidlo řady",
+      "videt": "Poutnice ukazuje na kartu s obrázkem hory na začátku horní řady.",
+      "veta": "Každá řada má pravidlo. Hora chce rostoucí čísla."
+    },
+    {
+      "nadpis": "Zahraj kartu",
+      "videt": "Poutnice pokládá modrou kartu s číslem 2 do horní řady.",
+      "veta": "Polož kartu na první volné místo zleva."
+    },
+    {
+      "nadpis": "Spoluhráč",
+      "videt": "Poutník pokládá vedle modré karty s číslem 2 červenou kartu s číslem 5.",
+      "veta": "Sousední karty se liší barvou i číslem."
+    },
+    {
+      "nadpis": "Doplnění",
+      "videt": "Poutnice bere kartu z balíčku.",
+      "veta": "Po akci doplň ruku na 3 karty."
+    },
+    {
+      "nadpis": "Další hráč",
+      "videt": "Poutnice i poutník se dívají na zlatou hvězdu nad stolem.",
+      "veta": "Hraje další. Společně sbíráte 4 hvězdy."
+    }
+  ]
+}

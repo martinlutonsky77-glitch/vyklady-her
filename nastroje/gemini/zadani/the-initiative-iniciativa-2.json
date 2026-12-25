@@ -1,0 +1,55 @@
+{
+  "hra": "Iniciativa",
+  "styl": "špionážní devadesátky, teplá oranžová, tmavě modrá a béžová, komiksový styl",
+  "rekvizity": "dívka s kudrnatými hnědými vlasy v džínové bundě (vždy stejná) a její kamarád v zeleném svetru (vždy stejný); herní plán s místnostmi; karty s číslem; malé čtvercové žetony; přístroj s řadou okének",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Iniciativa – akce, doplnění ruky, akční karty a dva konce hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře dva široké očíslované rámečky vedle sebe, pod nimi čtyři menší rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Akce",
+        "text": "Zahraj 1 nebo 2 karty. Každá musí být vyšší než vrchní karta na hromádce.",
+        "videt": "karta na hromádce"
+      },
+      {
+        "nadpis": "2 Ruka",
+        "text": "Doplň ruku na 4 karty.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "Přesun",
+        "text": "Jdi až o 3 místnosti.",
+        "videt": "bota"
+      },
+      {
+        "nadpis": "Zjišťování",
+        "text": "Odhal až 2 žetony v jedné místnosti.",
+        "videt": "lupa"
+      },
+      {
+        "nadpis": "Sběr",
+        "text": "Vezmi až 2 žetony ze své místnosti.",
+        "videt": "ruka s žetonem"
+      },
+      {
+        "nadpis": "Přeskupení",
+        "text": "Vyčisti jinou hromádku.",
+        "videt": "koště"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Shodněte se a řekněte správnou odpověď.",
+        "videt": "otevřený trezor"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Špatná odpověď, nebo tři odhozené karty času.",
+        "videt": "přesýpací hodiny"
+      }
+    ],
+    "sipky": "přesně jedna šipka: 1 → 2; ostatní rámečky jsou bez šipek",
+    "poznamka": "Přesné hodnoty karet si neprozrazujte."
+  }
+}

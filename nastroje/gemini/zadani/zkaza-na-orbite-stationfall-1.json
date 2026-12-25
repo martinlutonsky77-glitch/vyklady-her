@@ -1,0 +1,39 @@
+{
+  "hra": "Zkáza na orbitě (Stationfall)",
+  "styl": "vesmírná stanice nad Zemí, tmavě modrá, oranžová a bílá, komiksový styl s humorem",
+  "rekvizity": "hráč s černými vlasy v oranžové mikině (vždy stejný) u stolu; šimpanz v bílém skafandru (vždy stejný); chodby a místnosti stanice; malé modré kostky; karty bez textu",
+  "povolene": "čísla 13 a 12 jen na ukazateli v panelu 6",
+  "alt": "Komiks Zkáza na orbitě – tajná identita, kostka vlivu, aktivace, pohyb, zvednutí a konec minuty",
+  "komiks": [
+    {
+      "nadpis": "Tajná identita",
+      "videt": "Hráč si prohlíží přesně dvě karty postav, které drží tak, že jejich líc nevidíme.",
+      "veta": "Jednu kartu zvol jako svou tajnou identitu."
+    },
+    {
+      "nadpis": "Vliv",
+      "videt": "Hráč pokládá jednu malou modrou kostku na kartu se šimpanzem.",
+      "veta": "Polož kostku vlivu na postavu. Teď ji můžeš ovládat."
+    },
+    {
+      "nadpis": "Aktivace",
+      "videt": "Hráč pokládá kulatý disk na kartu se šimpanzem.",
+      "veta": "Dej na ni disk. Odpočatá postava má 2 akce."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Šimpanz ve skafandru se vznáší chodbou stanice.",
+      "veta": "První akce: přejdi do sousední sekce."
+    },
+    {
+      "nadpis": "Zvednutí",
+      "videt": "Šimpanz bere z podlahy kufřík.",
+      "veta": "Druhá akce: zvedni předmět."
+    },
+    {
+      "nadpis": "Konec minuty",
+      "videt": "Na ukazateli se šipka posouvá z čísla 13 na číslo 12, za oknem je Země.",
+      "veta": "Zahráli všichni? Do pádu zbývá o minutu méně."
+    }
+  ]
+}

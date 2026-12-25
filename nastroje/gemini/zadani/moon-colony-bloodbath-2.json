@@ -1,0 +1,60 @@
+{
+  "hra": "Moon Colony Bloodbath",
+  "styl": "retro sci-fi plakát z padesátých let, měsíční základna, krémová, oranžová a tmavě modrá, černý humor bez krve",
+  "rekvizity": "velitelka kolonie v oranžovém skafandru s krátkými šedými vlasy (vždy stejná); měsíční kopule; karty bez textu; malé dřevěné figurky lidí",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Moon Colony Bloodbath – otočení karty, společné vyhodnocení, druhy karet a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Otoč",
+        "text": "Otoč vrchní kartu balíčku.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "2 Vyhodnoť",
+        "text": "Všichni ji hrají najednou.",
+        "videt": "tři figurky lidí"
+      },
+      {
+        "nadpis": "3 Dál",
+        "text": "Otáčí se další karta.",
+        "videt": "kruhová šipka"
+      },
+      {
+        "nadpis": "Work",
+        "text": "Každý provede 1 z 5 akcí.",
+        "videt": "klíč na šrouby"
+      },
+      {
+        "nadpis": "Trouble",
+        "text": "Přidej navrch další událost.",
+        "videt": "výstražný trojúhelník"
+      },
+      {
+        "nadpis": "Robot",
+        "text": "Všichni ztratí lidi, pak platí zbytek textu.",
+        "videt": "rozbitý robot"
+      },
+      {
+        "nadpis": "Hunger",
+        "text": "Zaplať 1 jídlo za každou budovu.",
+        "videt": "prázdný talíř"
+      },
+      {
+        "nadpis": "Ztráta lidí",
+        "text": "Nejdřív ubývají z desky. Když nestačí, přijdeš o budovu.",
+        "videt": "prasklá kopule"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Jakmile padne první kolonie. Vyhraje, kdo má nejvíc přeživších.",
+        "videt": "figurky lidí"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Hra skončí i po kartě Instruction Manual."
+  }
+}

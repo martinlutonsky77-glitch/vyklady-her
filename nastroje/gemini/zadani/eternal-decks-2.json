@@ -1,0 +1,60 @@
+{
+  "hra": "Eternal Decks",
+  "styl": "snová fantasy krajina s hvězdami, tmavě modrá, zlatá a perleťová, jemný malovaný styl",
+  "rekvizity": "poutnice se stříbrnými vlasy v modrém plášti (vždy stejná) a poutník v červeném plášti (vždy stejný); čtyři barvy karet: červená, modrá, zelená a žlutá; karty s jednou číslicí",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Eternal Decks – tři akce, doplnění ruky, oživení, prokletí a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře tři rámečky v řadě bez čísel, pod nimi široký rámeček Doplň ruku bez čísla, pod ním tři menší rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "Zahraj kartu",
+        "text": "Do řady, nebo do řeky.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "Vytvoř Jewel",
+        "text": "Zaplať kartami podle receptu.",
+        "videt": "drahokam"
+      },
+      {
+        "nadpis": "Daruj kartu",
+        "text": "Za 1 srdce dej kartu spoluhráči.",
+        "videt": "srdce"
+      },
+      {
+        "nadpis": "Doplň ruku",
+        "text": "Po akci dober do 3 karet.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "Oživení",
+        "text": "Karta těsně před Eternals jednoho oživí. Dostaneš jeho 8 karet.",
+        "videt": "zářící postava"
+      },
+      {
+        "nadpis": "Prokletí",
+        "text": "Oživený Eternal něco zakáže.",
+        "videt": "fialový kouř"
+      },
+      {
+        "nadpis": "Jewel",
+        "text": "Dej ho oživenému a prokletí zmizí.",
+        "videt": "drahokam"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Získejte společně 4 hvězdy.",
+        "videt": "hvězdy"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Nikdo nemůže nic zahrát, nebo přijde karta Game Over.",
+        "videt": "zhasnutá svíce"
+      }
+    ],
+    "sipky": "přesně tři šipky: z rámečků Zahraj kartu, Vytvoř Jewel a Daruj kartu dolů do rámečku Doplň ruku; ostatní rámečky jsou bez šipek",
+    "poznamka": "V tahu uděláš právě 1 akci."
+  }
+}
