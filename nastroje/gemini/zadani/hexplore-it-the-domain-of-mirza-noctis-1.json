@@ -1,0 +1,38 @@
+{
+  "hra": "HEXplore It: The Domain of Mirza Noctis",
+  "styl": "gotické fantasy za měsíční noci, tmavě fialová, vínová a stříbrná, komiksový styl bez krve",
+  "rekvizity": "lovkyně s krátkými bílými vlasy v tmavě modrém kabátu (vždy stejná) a rytíř s hnědým plnovousem ve stříbrné zbroji (vždy stejný); krajina z šestiúhelníkových polí; bledý upír v rudém plášti; bílé kostky bez číslic",
+  "alt": "Komiks HEXplore It: The Domain of Mirza Noctis – den, pohyb, dovednosti, okolnost, vesnice a padouch",
+  "komiks": [
+    {
+      "nadpis": "Den, nebo noc",
+      "videt": "Lovkyně drží velkou minci se sluncem, rytíř ukazuje k obzoru.",
+      "veta": "Zvolte, jestli kolo hrajete ve dne, nebo v noci."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Lovkyně a rytíř jdou spolu přes krajinu z šestiúhelníkových polí.",
+      "veta": "Družina se pohne společně, nejvýš o 4 pole."
+    },
+    {
+      "nadpis": "Dovednosti",
+      "videt": "Lovkyně hází třemi kostkami: zelenou, žlutou a modrou.",
+      "veta": "Navigace, průzkum a přežití. Dobré je hodit nízko."
+    },
+    {
+      "nadpis": "Okolnost",
+      "videt": "Na lesní cestě stojí před družinou vlk se svítícíma očima.",
+      "veta": "Hoď kostkou. Přijde karta, nebo rovnou setkání."
+    },
+    {
+      "nadpis": "Vesnice",
+      "videt": "Lovkyně a rytíř odpočívají v hostinci u krbu.",
+      "veta": "Ve vesnici se vyléčíte a nakoupíte výbavu."
+    },
+    {
+      "nadpis": "Padouch",
+      "videt": "Bledý upír v rudém plášti stojí na balkoně hradu nad vesnicí.",
+      "veta": "Noctis sbírá sílu. Při 100 začne poslední bitva."
+    }
+  ]
+}

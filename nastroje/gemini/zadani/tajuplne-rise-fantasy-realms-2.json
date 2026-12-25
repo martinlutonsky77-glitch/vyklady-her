@@ -1,0 +1,55 @@
+{
+  "hra": "Tajuplné říše (Fantasy Realms)",
+  "styl": "pohádková kniha s iluminacemi, královská modrá, zlatá a krémová, malovaný styl",
+  "rekvizity": "královna s dlouhými černými vlasy v modrých šatech a zlaté korunce (vždy stejná) u stolu; čaroděj s bílým plnovousem ve fialovém plášti (vždy stejný); karty s obrázky bez textu a čísel",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Tajuplné říše – vzít kartu, odložit kartu, zkontrolovat konec a počítání bodů",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Vezmi",
+        "text": "Z balíčku, nebo jednu odloženou kartu.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "2 Odlož",
+        "text": "Jednu kartu polož lícem nahoru.",
+        "videt": "karta s drakem"
+      },
+      {
+        "nadpis": "3 Zkontroluj",
+        "text": "Je odložených karet dost na konec?",
+        "videt": "lupa"
+      },
+      {
+        "nadpis": "Síla",
+        "text": "Každá karta má základní body.",
+        "videt": "meč"
+      },
+      {
+        "nadpis": "Bonus",
+        "text": "Přidá body za správné karty.",
+        "videt": "zlatá hvězda"
+      },
+      {
+        "nadpis": "Postih",
+        "text": "Ubere body za nevhodné karty.",
+        "videt": "bouřkový mrak"
+      },
+      {
+        "nadpis": "Vymazaná karta",
+        "text": "Nemá sílu, bonus ani postih.",
+        "videt": "průsvitná karta"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Při 10 odložených kartách, ve dvou hráčích při 12. Vyhraje nejvíc bodů.",
+        "videt": "královská koruna"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Na konci tahu máš v ruce vždy 7 karet."
+  }
+}

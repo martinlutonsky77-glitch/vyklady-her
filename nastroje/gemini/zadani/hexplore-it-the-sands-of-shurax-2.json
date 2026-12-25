@@ -1,0 +1,64 @@
+{
+  "hra": "HEXplore It: The Sands of Shurax",
+  "styl": "fantasy poušť s krystalovými věžemi, písková, tyrkysová a karmínová, komiksový styl",
+  "rekvizity": "poutnice s tmavou pletí a tyrkysovým šátkem (vždy stejná) a mohutný válečník s holou hlavou a bronzovou zbrojí (vždy stejný); krajina z šestiúhelníkových polí; obří písečná příšera s krystaly na hřbetě; bílé kostky bez číslic",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola HEXplore It: The Sands of Shurax – pět fází, čtyři cesty k výhře a prohra",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Prohra bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Pohyb",
+        "text": "Až 4 pole, v poušti o 1 méně.",
+        "videt": "šlépěje v písku"
+      },
+      {
+        "nadpis": "2 Dovednosti",
+        "text": "Každý hodí 3 kostkami.",
+        "videt": "kompas"
+      },
+      {
+        "nadpis": "3 Okolnost",
+        "text": "Zahrajte kartu.",
+        "videt": "písečná bouře"
+      },
+      {
+        "nadpis": "4 Událost",
+        "text": "Vyřešte místo.",
+        "videt": "oáza"
+      },
+      {
+        "nadpis": "5 Padouch",
+        "text": "Jedná Ravager.",
+        "videt": "příšera s krystaly"
+      },
+      {
+        "nadpis": "Phorora",
+        "text": "Srazte Ravagerovi energii a výdrž na nulu.",
+        "videt": "modrý krystal"
+      },
+      {
+        "nadpis": "Dria",
+        "text": "Získejte 100 platiny.",
+        "videt": "hromada mincí"
+      },
+      {
+        "nadpis": "Tarri",
+        "text": "Poražte jejího bosse a zničte ostatní 3 města Ravagerem.",
+        "videt": "pobořené věže"
+      },
+      {
+        "nadpis": "Nemsynet",
+        "text": "Srazte Ravagerovi všechny životy na nulu.",
+        "videt": "meč"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Zemřou všichni hrdinové. K výhře stačí splnit cíl jednoho města.",
+        "videt": "prázdná poušť"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; ostatní rámečky jsou bez šipek"
+  }
+}

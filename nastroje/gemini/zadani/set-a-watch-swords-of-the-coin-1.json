@@ -1,0 +1,60 @@
+{
+  "hra": "Set a Watch: Swords of the Coin",
+  "styl": "noční tábor u pouštního města, tmavě fialová, písková a teplé světlo ohně, malovaný fantasy styl",
+  "rekvizity": "žoldnéřka s rudým šátkem, šermíř v kožené zbroji, alchymistka s lahvičkami a mnich s holí (vždy stejní); táborový oheň; měšec se zlatými mincemi; pouštní příšery ve stínu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Set a Watch: Swords of the Coin – hod, tábor, obchodník, hlídka a poslední kolo",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Poslední kolo bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Hod",
+        "text": "Hoďte kostkami a pošlete 1 hrdinu do tábora.",
+        "videt": "kostky"
+      },
+      {
+        "nadpis": "2 Tábor",
+        "text": "Plať kostkami za akce.",
+        "videt": "táborový oheň"
+      },
+      {
+        "nadpis": "3 Obchodník",
+        "text": "Kupte předměty za mince.",
+        "videt": "stánek"
+      },
+      {
+        "nadpis": "4 Hlídka",
+        "text": "Ostatní bojují se stvůrami.",
+        "videt": "šermíř"
+      },
+      {
+        "nadpis": "Oheň",
+        "text": "Čím větší oheň, tím víc stvůr odhalíte.",
+        "videt": "polena"
+      },
+      {
+        "nadpis": "Mince",
+        "text": "Dej kostku na pole s mincí a získáš peníze.",
+        "videt": "měšec"
+      },
+      {
+        "nadpis": "Boj",
+        "text": "Součet kostek musí stačit na zdraví stvůry.",
+        "videt": "meč"
+      },
+      {
+        "nadpis": "Zbylá stvůra",
+        "text": "Stojí vás karty a jde do hordy.",
+        "videt": "stín příšery"
+      },
+      {
+        "nadpis": "Poslední kolo",
+        "text": "V 9. kole hlídají všichni a přijde celá horda. Poražte ji a mějte aspoň 1 nevyčerpanou kartu.",
+        "videt": "příšery za úsvitu"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "V kolech 1 až 8 jde každý do tábora přesně dvakrát."
+  }
+}

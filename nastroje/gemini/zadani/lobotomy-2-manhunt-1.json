@@ -1,0 +1,38 @@
+{
+  "hra": "Lobotomy 2: Manhunt",
+  "styl": "temně groteskní opuštěná léčebna, zelenošedá, žlutá a fialová, komiksový styl bez krve",
+  "rekvizity": "mladá žena s rozcuchanými hnědými vlasy ve žlutém svetru (vždy stejná); zelenošedé chodby; kovová skříňka; stínový přízrak s bílýma očima; vysoký lovec v kabátu a klobouku; zelené a modré kostky bez číslic",
+  "alt": "Komiks Lobotomy 2: Manhunt – tři akce, pohyb, hledání, výbava, útok a šílenství",
+  "komiks": [
+    {
+      "nadpis": "Tvůj tah",
+      "videt": "Žena ve žlutém svetru stojí v chodbě, na konci je stínový přízrak.",
+      "veta": "Máš 3 akční body. Rozmysli si, co uděláš."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Žena běží chodbou ke kovové skříňce.",
+      "veta": "Za 1 akční bod získáš 2 body pohybu."
+    },
+    {
+      "nadpis": "Hledání",
+      "videt": "Žena otevírá skříňku, před ní leží modré kostky.",
+      "veta": "U skříňky hoď modrými kostkami podle představivosti."
+    },
+    {
+      "nadpis": "Výbava",
+      "videt": "Žena drží baseballovou pálku a krabičku se šroubky.",
+      "veta": "Za úspěchy kup zbraň. Haraburdí dostaneš vždy."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Žena se rozmachuje pálkou, stínový přízrak ustupuje.",
+      "veta": "Hoď zelenými kostkami. Štíty nepřítele ruší zásahy."
+    },
+    {
+      "nadpis": "Šílenství",
+      "videt": "Přízrak mizí v dýmu, ženě kolem hlavy krouží fialové spirály.",
+      "veta": "Symboly na kostkách i výhra ti přidají šílenství."
+    }
+  ]
+}

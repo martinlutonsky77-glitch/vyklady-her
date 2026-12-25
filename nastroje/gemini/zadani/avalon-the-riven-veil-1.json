@@ -1,0 +1,38 @@
+{
+  "hra": "Avalon: The Riven Veil",
+  "styl": "keltský mýtus v mlze, smaragdová, stříbrná a tmavě modrá, malovaný styl",
+  "rekvizity": "rytířka s dlouhými blond vlasy ve stříbrné zbroji a zeleném plášti (vždy stejná) u stolu; karty s obrázky bez textu; zelení dřevění bojovníci; mapa zahalená mlhou",
+  "alt": "Komiks Avalon: The Riven Veil – výběr karty, platba, odhalení, tah, dobrání a limit jednotek",
+  "komiks": [
+    {
+      "nadpis": "Vyber kartu",
+      "videt": "Rytířka vybírá jednu kartu z vějíře v ruce.",
+      "veta": "Všichni naráz vyberou kartu, kterou zahrají."
+    },
+    {
+      "nadpis": "Platba",
+      "videt": "Rytířka zasouvá za vybranou kartu dvě další karty rubem nahoru.",
+      "veta": "Za ni přidej karty, kterými ji zaplatíš."
+    },
+    {
+      "nadpis": "Odhalení",
+      "videt": "Rytířka a dva další hráči naráz ukazují každý jednu kartu.",
+      "veta": "Odhalte karty. Kdo má vyšší iniciativu, hraje dřív."
+    },
+    {
+      "nadpis": "Tah",
+      "videt": "Rytířka staví na mapu zelené dřevěné bojovníky.",
+      "veta": "Vyhodnoť kartu, nebo udělej standardní akci."
+    },
+    {
+      "nadpis": "Dobrání",
+      "videt": "Rytířka bere dvě karty ze dvou balíčků.",
+      "veta": "Odhoď kartu i platbu a lízni 2 nové."
+    },
+    {
+      "nadpis": "Limit",
+      "videt": "Rytířka odebírá z přeplněné oblasti na mapě jednoho zeleného bojovníka.",
+      "veta": "V jedné oblasti smíš mít nejvýš 5 jednotek."
+    }
+  ]
+}

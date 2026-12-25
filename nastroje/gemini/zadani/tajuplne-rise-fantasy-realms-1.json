@@ -1,0 +1,38 @@
+{
+  "hra": "Tajuplné říše (Fantasy Realms)",
+  "styl": "pohádková kniha s iluminacemi, královská modrá, zlatá a krémová, malovaný styl",
+  "rekvizity": "královna s dlouhými černými vlasy v modrých šatech a zlaté korunce (vždy stejná) u stolu; čaroděj s bílým plnovousem ve fialovém plášti (vždy stejný); karty s obrázky bez textu a čísel",
+  "alt": "Komiks Tajuplné říše – sedm karet, braní z balíčku, odložení, další hráč, konec hry a body",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Královna drží v ruce vějíř přesně sedmi karet otočených rubem k nám.",
+      "veta": "Každý má 7 karet. Hledej ty, které si pomáhají."
+    },
+    {
+      "nadpis": "Vezmi",
+      "videt": "Královna bere vrchní kartu z balíčku.",
+      "veta": "Začínající hráč bere z balíčku. Teď má 8 karet."
+    },
+    {
+      "nadpis": "Odlož",
+      "videt": "Královna pokládá na prázdnou plochu stolu jednu kartu lícem nahoru.",
+      "veta": "Kartu, která ti pomáhá nejméně, odlož lícem nahoru."
+    },
+    {
+      "nadpis": "Další hráč",
+      "videt": "Čaroděj sahá po jedné odložené kartě ležící lícem nahoru.",
+      "veta": "Další hráč smí vzít i kartu, kterou někdo odložil."
+    },
+    {
+      "nadpis": "Konec",
+      "videt": "Na stole leží ve dvou řadách mnoho odložených karet lícem nahoru, královna a čaroděj se tváří napjatě.",
+      "veta": "Leží tu 10 karet? Hra hned končí. Ve dvou až při 12."
+    },
+    {
+      "nadpis": "Body",
+      "videt": "Královna vykládá svých sedm karet na stůl a usmívá se.",
+      "veta": "Sečti síly karet, přičti bonusy a odečti postihy."
+    }
+  ]
+}

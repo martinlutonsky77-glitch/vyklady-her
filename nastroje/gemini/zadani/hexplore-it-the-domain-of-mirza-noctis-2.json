@@ -1,0 +1,64 @@
+{
+  "hra": "HEXplore It: The Domain of Mirza Noctis",
+  "styl": "gotické fantasy za měsíční noci, tmavě fialová, vínová a stříbrná, komiksový styl bez krve",
+  "rekvizity": "lovkyně s krátkými bílými vlasy v tmavě modrém kabátu (vždy stejná) a rytíř s hnědým plnovousem ve stříbrné zbroji (vždy stejný); krajina z šestiúhelníkových polí; bledý upír v rudém plášti; bílé kostky bez číslic",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola HEXplore It: The Domain of Mirza Noctis – pět fází, runy a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod nimi tři rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Pohyb",
+        "text": "Nejvýš 4 pole.",
+        "videt": "šlépěje"
+      },
+      {
+        "nadpis": "2 Dovednosti",
+        "text": "Každý hodí 3 kostkami.",
+        "videt": "kompas"
+      },
+      {
+        "nadpis": "3 Okolnost",
+        "text": "Karta, nebo setkání.",
+        "videt": "vlk"
+      },
+      {
+        "nadpis": "4 Událost",
+        "text": "Vyřešte místo, kde stojíte.",
+        "videt": "vesnice"
+      },
+      {
+        "nadpis": "5 Padouch",
+        "text": "Noctis sbírá sílu.",
+        "videt": "upír"
+      },
+      {
+        "nadpis": "Runy",
+        "text": "V klášteře nebo kryptě za ně zesílíte.",
+        "videt": "svítící kámen"
+      },
+      {
+        "nadpis": "Zlato",
+        "text": "Kupuje jídlo, léčení a výbavu.",
+        "videt": "měšec"
+      },
+      {
+        "nadpis": "Souboj",
+        "text": "Útok, obrana, nebo mistrovství za energii.",
+        "videt": "meč"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Porazíte Mirzu Noctise.",
+        "videt": "východ slunce nad hradem"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Zemřou všichni hrdinové.",
+        "videt": "náhrobek bez nápisu"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; ostatní rámečky jsou bez šipek"
+  }
+}

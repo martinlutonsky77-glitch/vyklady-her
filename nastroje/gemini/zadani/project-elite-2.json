@@ -1,0 +1,64 @@
+{
+  "hra": "Project: ELITE",
+  "styl": "akční sci-fi, ocelově modrá, oranžová a kyselá zelená, dynamický komiksový styl bez krve",
+  "rekvizity": "vojačka s krátkými černými vlasy v oranžové zbroji (vždy stejná); zelení hmyzí mimozemšťané; kovová základna; bílé kostky se symboly bez číslic; přesýpací hodiny",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Project: ELITE – pět fází, kostky, výhra a prohra",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod nimi tři rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Událost",
+        "text": "Otočte kartu.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "2 Příchod",
+        "text": "Přibudou nepřátelé.",
+        "videt": "tunel"
+      },
+      {
+        "nadpis": "3 Akce",
+        "text": "Házejte 2 minuty.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "4 Nepřátelé",
+        "text": "Jednají a pohnou se.",
+        "videt": "zelený mimozemšťan"
+      },
+      {
+        "nadpis": "5 Konec",
+        "text": "Zkontrolujte misi.",
+        "videt": "seznam bez textu"
+      },
+      {
+        "nadpis": "Symbol nepřítele",
+        "text": "Vyřeš ho vždy jako první.",
+        "videt": "výstražný trojúhelník"
+      },
+      {
+        "nadpis": "Ostatní kostky",
+        "text": "Použij je a hoď znovu, nebo je dej na výbavu.",
+        "videt": "bílé kostky"
+      },
+      {
+        "nadpis": "Zranění",
+        "text": "Moc zranění ti zamkne kostku.",
+        "videt": "zámek"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Splněná mise a všichni zpět na startu do 8. kola.",
+        "videt": "přistávací loď"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Hrdina padne, nepřítel vejde na start, nebo dojde čas.",
+        "videt": "rozbitá brána"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; ostatní rámečky jsou bez šipek"
+  }
+}

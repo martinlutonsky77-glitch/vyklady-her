@@ -1,0 +1,38 @@
+{
+  "hra": "The 7th Citadel",
+  "styl": "dobrodružná průzkumná výprava v troskách světa, okrová, kamenná šedá a tmavě zelená, komiksový styl",
+  "rekvizity": "mohutný muž s krátkým hnědým plnovousem v zelené vestě s řemdihem u pasu (vždy stejný); velký kulatý balvan v kamenné chodbě; karty bez textu",
+  "alt": "Komiks The 7th Citadel – akce, vybavení, líznutí, výsledek, ikony tříd a následek",
+  "komiks": [
+    {
+      "nadpis": "Akce",
+      "videt": "Muž v zelené vestě stojí před velkým balvanem a prohlíží si ho.",
+      "veta": "Vyber jednu akci. Bruno chce odtlačit balvan."
+    },
+    {
+      "nadpis": "Vybavení",
+      "videt": "Muž si odepíná řemdih od pasu.",
+      "veta": "Připrav věci, které pomohou. Bruno bere cep."
+    },
+    {
+      "nadpis": "Líznutí",
+      "videt": "Ruka muže drží přesně tři karty otočené rubem k nám.",
+      "veta": "Akce stojí 5 karet. S cepem stačí líznout 3."
+    },
+    {
+      "nadpis": "Výsledek",
+      "videt": "Na kameni leží přesně tři karty: na první je celá zlatá hvězda, na druhé a třetí po jedné půlce hvězdy.",
+      "veta": "Celá hvězda a dvě půlky jsou 2 úspěchy."
+    },
+    {
+      "nadpis": "Ikony tříd",
+      "videt": "Řemdih zlatě září a nad ním svítí jedna celá zlatá hvězda.",
+      "veta": "Cep přidá třetí úspěch. Obtížnost 3 je splněná."
+    },
+    {
+      "nadpis": "Následek",
+      "videt": "Balvan se odvalil, za ním se otevírá osvětlená chodba.",
+      "veta": "Proveď následek a odhoď odhalené karty."
+    }
+  ]
+}

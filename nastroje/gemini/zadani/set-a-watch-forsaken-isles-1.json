@@ -1,0 +1,60 @@
+{
+  "hra": "Set a Watch: Forsaken Isles",
+  "styl": "noční tábor na ztracených ostrovech, tmavě modrá, tyrkysová a teplé světlo ohně, malovaný fantasy styl",
+  "rekvizity": "hraničářka v zelené kápi, rytířka se štítem, kouzelník s holí a zloděj v masce (vždy stejní); táborový oheň; mořské příšery ve stínu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Set a Watch: Forsaken Isles – tábor, obchodník, hlídka a poslední noc",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Poslední noc bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Hod",
+        "text": "Hoďte kostkami a pošlete 1 hrdinu do tábora.",
+        "videt": "kostky"
+      },
+      {
+        "nadpis": "2 Tábor",
+        "text": "Utrať 3 kostky za akce.",
+        "videt": "táborový oheň"
+      },
+      {
+        "nadpis": "3 Obchodník",
+        "text": "Nakupte za mince předměty.",
+        "videt": "stánek"
+      },
+      {
+        "nadpis": "4 Hlídka",
+        "text": "Ostatní bojují s příšerami.",
+        "videt": "rytířka se štítem"
+      },
+      {
+        "nadpis": "Dříví",
+        "text": "Čím víc dříví, tím víc příšer vidíte.",
+        "videt": "polena"
+      },
+      {
+        "nadpis": "Boj",
+        "text": "Součet kostek musí stačit na zdraví příšery.",
+        "videt": "meč"
+      },
+      {
+        "nadpis": "Neporažený tvor",
+        "text": "Stojí vás karty a vrátí se v hordě.",
+        "videt": "stín příšery"
+      },
+      {
+        "nadpis": "Zkáza",
+        "text": "Čtvrtý žeton zkázy přivolá Neposvěceného.",
+        "videt": "lebka"
+      },
+      {
+        "nadpis": "Poslední noc",
+        "text": "V 9. kole hlídají všichni a přijde celá horda. Poražte ji a mějte aspoň 1 nevyčerpanou kartu.",
+        "videt": "příšery za úsvitu"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "V kolech 1 až 8 jde každý do tábora přesně dvakrát."
+  }
+}

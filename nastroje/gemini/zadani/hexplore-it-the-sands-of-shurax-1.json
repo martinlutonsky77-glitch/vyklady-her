@@ -1,0 +1,38 @@
+{
+  "hra": "HEXplore It: The Sands of Shurax",
+  "styl": "fantasy poušť s krystalovými věžemi, písková, tyrkysová a karmínová, komiksový styl",
+  "rekvizity": "poutnice s tmavou pletí a tyrkysovým šátkem (vždy stejná) a mohutný válečník s holou hlavou a bronzovou zbrojí (vždy stejný); krajina z šestiúhelníkových polí; obří písečná příšera s krystaly na hřbetě; bílé kostky bez číslic",
+  "alt": "Komiks HEXplore It: The Sands of Shurax – hrdina, pohyb, dovednosti, okolnost, oáza a Ravager",
+  "komiks": [
+    {
+      "nadpis": "Hrdina",
+      "videt": "Poutnice si zavazuje šátek, válečník si zapíná zbroj na okraji pouště.",
+      "veta": "Připravte si hrdiny. Cestujete vždy společně."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Poutnice a válečník kráčejí přes písečné duny po šestiúhelníkových polích.",
+      "veta": "Běžně až 4 pole. V poušti o 1 pole méně."
+    },
+    {
+      "nadpis": "Dovednosti",
+      "videt": "Poutnice hází přesně třemi kostkami do písku.",
+      "veta": "Navigace, průzkum a přežití. Dobré je hodit nízko."
+    },
+    {
+      "nadpis": "Okolnost",
+      "videt": "Proti družině se valí písečná bouře.",
+      "veta": "Hoď kostkou a zahraj kartu, kterou určí."
+    },
+    {
+      "nadpis": "Oáza",
+      "videt": "Poutnice nabírá vodu u jezírka s palmami, válečník odpočívá.",
+      "veta": "Vyřešte místo, na kterém jste skončili."
+    },
+    {
+      "nadpis": "Ravager",
+      "videt": "Z písku se na obzoru zvedá obří příšera s krystaly na hřbetě.",
+      "veta": "Nakonec hoďte za Ravagera. Může se probudit."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "hra": "HEXplore It: The Mountains of Godai",
+  "styl": "fantasy hory s mlhou a chrámy, nefritová, oranžová a krémová, komiksový styl",
+  "rekvizity": "dračí bojovnice s černým drdolem v oranžové zbroji (vždy stejná) a horský mnich s šedým plnovousem v zeleném rouchu (vždy stejný); krajina z šestiúhelníkových polí; bílé hradby městského státu; bílé kostky bez číslic",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma hry HEXplore It: The Mountains of Godai – fáze tahu, sklizeň, obléhání a konec hry",
+  "schema": {
+    "nadpis": "Hra v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi dva široké rámečky vedle sebe bez čísel, dole tři rámečky v řadě bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Pohyb",
+        "text": "Celá družina jde spolu.",
+        "videt": "šlépěje"
+      },
+      {
+        "nadpis": "2 Dovednosti",
+        "text": "Každý hodí 3 kostkami.",
+        "videt": "kompas"
+      },
+      {
+        "nadpis": "3 Událost",
+        "text": "Sklízejte, vyřešte místo, posilte obránce.",
+        "videt": "ruda a dřevo"
+      },
+      {
+        "nadpis": "4 Padouch",
+        "text": "Jaethi chystá nebo vede útok.",
+        "videt": "tmavý prapor"
+      },
+      {
+        "nadpis": "Sklizeň",
+        "text": "Hrajte tahy a sbírejte, dokud karta nespustí obléhání.",
+        "videt": "horská pole"
+      },
+      {
+        "nadpis": "Obléhání",
+        "text": "Armády útočí na města, obránci se brání. Nesklízí se.",
+        "videt": "bílé hradby"
+      },
+      {
+        "nadpis": "Výhra v boji",
+        "text": "Jaethi klesne odolnost na nulu.",
+        "videt": "zkřížené meče"
+      },
+      {
+        "nadpis": "Výhra obranou",
+        "text": "Po poslední vlně stojí aspoň 1 město.",
+        "videt": "bílé město"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Padnou obě města.",
+        "videt": "pobořené hradby"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, Sklizeň → Obléhání; ostatní rámečky jsou bez šipek"
+  }
+}

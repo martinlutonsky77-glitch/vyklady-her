@@ -1,0 +1,59 @@
+{
+  "hra": "Arydia: The Paths We Dare Tread",
+  "styl": "barevné dobrodružné fantasy, tyrkysová, okrová a tmavě modrá, malovaný komiksový styl bez krve",
+  "rekvizity": "válečník s krátkými tmavými vlasy v modrém kabátci s mečem (vždy stejný); slaměná cvičná figurína s dřevěným štítem na kůlu; karty bez textu; kulaté žetony bez nápisu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola boje Arydia – karta hrozby, nepřítel, tvé akce a další hráč",
+  "schema": {
+    "nadpis": "Kolo boje v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Mimo boj bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Hrozba",
+        "text": "Otoč kartu hrozby.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "2 Nepřítel",
+        "text": "Je-li spuštěný, jde a zaútočí.",
+        "videt": "slaměná figurína"
+      },
+      {
+        "nadpis": "3 Tvůj tah",
+        "text": "2 běžné akce a 1 malá, v libovolném pořadí.",
+        "videt": "válečník"
+      },
+      {
+        "nadpis": "4 Další hráč",
+        "text": "Pokračuje soused vlevo, zase od hrozby.",
+        "videt": "kruhová šipka"
+      },
+      {
+        "nadpis": "Pohyb",
+        "text": "Malá nebo běžná akce.",
+        "videt": "bota"
+      },
+      {
+        "nadpis": "Útok",
+        "text": "Jen běžná akce.",
+        "videt": "meč"
+      },
+      {
+        "nadpis": "Dovednost",
+        "text": "Zvláštní schopnost postavy.",
+        "videt": "zářící hvězda"
+      },
+      {
+        "nadpis": "Výbava",
+        "text": "Předměty, přezbrojení a výměna.",
+        "videt": "batoh"
+      },
+      {
+        "nadpis": "Mimo boj",
+        "text": "Cestujte, zkoumejte, mluvte s lidmi, odpočívejte a zlepšujte postavy.",
+        "videt": "mapa krajiny"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

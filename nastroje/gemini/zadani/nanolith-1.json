@@ -1,0 +1,38 @@
+{
+  "hra": "Nanolith",
+  "styl": "neonový kyberpunk v megaměstě, tmavě modrá, azurová a purpurová, komiksový styl bez krve",
+  "rekvizity": "hackerka s azurovým mikádem v černé bundě (vždy stejná) a tři její společníci: velký muž s kovovou paží, žena s dlouhým bílým copem a štíhlý muž s brýlemi; hranatí červení roboti; kostky s tečkami",
+  "alt": "Komiks Nanolith – příprava, hod kostkami, aktivace, pohyb, útok a poslední kostka",
+  "komiks": [
+    {
+      "nadpis": "Příprava",
+      "videt": "Hackerka a její tři společníci stojí v neonové ulici.",
+      "veta": "Postavte 4 hrdiny na startovní pole."
+    },
+    {
+      "nadpis": "Kostky",
+      "videt": "Ruka hackerky hází přesně pěti kostkami.",
+      "veta": "Každý hrdina hodí 5 kostek. Každá jednička je stres."
+    },
+    {
+      "nadpis": "Aktivace",
+      "videt": "Hackerka vkládá kostku do svítící přihrádky na panelu.",
+      "veta": "Vlož kostku na panel a zaplať jí akci."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Hackerka běží neonovou ulicí za roh.",
+      "veta": "Jdi nejvýš tolik polí, kolik je na kostce teček."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Hackerka vysílá azurový výboj na červeného robota.",
+      "veta": "Hoď na útok. Každá dost vysoká kostka zraní."
+    },
+    {
+      "nadpis": "Poslední kostka",
+      "videt": "Hackerka vkládá poslední kostku, v pozadí přilétá červený robot.",
+      "veta": "Poslední kostka hrdiny přivolá nepřátelům posilu."
+    }
+  ]
+}

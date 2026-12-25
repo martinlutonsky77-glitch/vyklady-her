@@ -1,0 +1,38 @@
+{
+  "hra": "League of Dungeoneers",
+  "styl": "klasické podzemní fantasy, kamenná šedá, teplé světlo pochodní a tmavě zelená, komiksový styl bez krve",
+  "rekvizity": "válečnice se zrzavým copem a kulatým štítem (vždy stejná), trpaslík s černým plnovousem a sekerou (vždy stejný); kamenné chodby s dřevěnými dveřmi; goblini se zelenou kůží; kostky bez číslic",
+  "alt": "Komiks League of Dungeoneers – start, dveře, setkání, iniciativa, boj a kořist",
+  "komiks": [
+    {
+      "nadpis": "Start",
+      "videt": "Válečnice a trpaslík stojí s pochodní u schodů do podzemí.",
+      "veta": "Postavte hrdiny na startovní dílek ke dveřím."
+    },
+    {
+      "nadpis": "Dveře",
+      "videt": "Válečnice otevírá těžké dřevěné dveře.",
+      "veta": "Otevření dveří stojí 1 ze 2 akčních bodů."
+    },
+    {
+      "nadpis": "Setkání",
+      "videt": "Válečnice (jen jednou) a vedle ní trpaslík, oba zády k nám, hledí do dveří, za kterými stojí přesně dva zelení goblini.",
+      "veta": "Otoč kartu průzkumu a hoď, jestli tu někdo číhá."
+    },
+    {
+      "nadpis": "Iniciativa",
+      "videt": "Ruka trpaslíka vytahuje kulatý žeton z koženého pytlíku.",
+      "veta": "Tahejte žetony z pytlíku. Určí, kdo je na řadě."
+    },
+    {
+      "nadpis": "Boj",
+      "videt": "Válečnice odráží štítem jednoho goblina, trpaslík se rozmachuje sekerou proti druhému, celkem přesně dva goblini.",
+      "veta": "Hoď pod svou dovednost boje a zasáhneš."
+    },
+    {
+      "nadpis": "Kořist",
+      "videt": "Trpaslík zvedá z truhlice měšec, válečnice svítí pochodní.",
+      "veta": "Prohledejte kořist. Po boji ale vzroste hrozba."
+    }
+  ]
+}

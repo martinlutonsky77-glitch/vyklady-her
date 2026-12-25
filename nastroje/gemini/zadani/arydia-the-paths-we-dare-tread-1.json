@@ -1,0 +1,38 @@
+{
+  "hra": "Arydia: The Paths We Dare Tread",
+  "styl": "barevné dobrodružné fantasy, tyrkysová, okrová a tmavě modrá, malovaný komiksový styl bez krve",
+  "rekvizity": "válečník s krátkými tmavými vlasy v modrém kabátci s mečem (vždy stejný); slaměná cvičná figurína s dřevěným štítem na kůlu; karty bez textu; kulaté žetony bez nápisu",
+  "alt": "Komiks Arydia – karta hrozby, žetony akcí, pohyb, útok, zranění a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Nepřítel začíná",
+      "videt": "Válečník otáčí jednu kartu z balíčku, před ním stojí slaměná figurína.",
+      "veta": "Otoč kartu hrozby. Zvýší hrozbu, nebo spustí nepřítele."
+    },
+    {
+      "nadpis": "Tvůj tah",
+      "videt": "Před válečníkem leží na stole přesně dva velké modré žetony a jeden malý okrový žeton.",
+      "veta": "Máš 2 běžné akce a 1 malou akci."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Válečník kráčí po cvičišti k figuríně.",
+      "veta": "Pohyb o 3 pole stojí malou nebo běžnou akci."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Válečník švihá mečem na figurínu, létá sláma.",
+      "veta": "Hoď kostkou a přičti svou sílu."
+    },
+    {
+      "nadpis": "Zranění",
+      "videt": "Na kartě s mřížkou prázdných čtverečků leží jeden červený žeton.",
+      "veta": "Podle výsledku polož zranění na kartu nepřítele."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Válečník schovává meč, vedle něj vstává lučištnice s hnědým copem.",
+      "veta": "Využij zbylou akci. Pak hraje soused vlevo."
+    }
+  ]
+}

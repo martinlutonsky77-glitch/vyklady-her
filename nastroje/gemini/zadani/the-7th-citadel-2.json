@@ -1,0 +1,64 @@
+{
+  "hra": "The 7th Citadel",
+  "styl": "dobrodružná průzkumná výprava v troskách světa, okrová, kamenná šedá a tmavě zelená, komiksový styl",
+  "rekvizity": "mohutný muž s krátkým hnědým plnovousem v zelené vestě s řemdihem u pasu (vždy stejný); velký kulatý balvan v kamenné chodbě; karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu The 7th Citadel – volba akce, vybavení, líznutí, výsledek a následek",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod nimi tři rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Akce",
+        "text": "Aktivní hráč ji vybere.",
+        "videt": "kompas"
+      },
+      {
+        "nadpis": "2 Vybavení",
+        "text": "Přidej karty věcí.",
+        "videt": "batoh"
+      },
+      {
+        "nadpis": "3 Líznutí",
+        "text": "Aspoň tolik karet, kolik stojí akce.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "4 Výsledek",
+        "text": "Sečti úspěchy.",
+        "videt": "zlatá hvězda"
+      },
+      {
+        "nadpis": "5 Následek",
+        "text": "Úspěch, nebo neúspěch.",
+        "videt": "rozcestí"
+      },
+      {
+        "nadpis": "Pomoc",
+        "text": "Hráči na stejném místě se mohou přidat.",
+        "videt": "dvě ruce"
+      },
+      {
+        "nadpis": "Karty navíc",
+        "text": "Líznout smíš víc, než musíš.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "Dvě půlky",
+        "text": "Dvě půlky hvězdy dají 1 úspěch.",
+        "videt": "dvě půlky hvězdy"
+      },
+      {
+        "nadpis": "Prázdný balíček",
+        "text": "Karty vracíš zpět za body života.",
+        "videt": "srdce"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Všichni jsou v bezvědomí.",
+        "videt": "zhaslá pochodeň"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; ostatní rámečky jsou bez šipek"
+  }
+}

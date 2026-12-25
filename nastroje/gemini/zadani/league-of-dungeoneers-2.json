@@ -1,0 +1,59 @@
+{
+  "hra": "League of Dungeoneers",
+  "styl": "klasické podzemní fantasy, kamenná šedá, teplé světlo pochodní a tmavě zelená, komiksový styl bez krve",
+  "rekvizity": "válečnice se zrzavým copem a kulatým štítem (vždy stejná), trpaslík s černým plnovousem a sekerou (vždy stejný); kamenné chodby s dřevěnými dveřmi; goblini se zelenou kůží; kostky bez číslic",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola League of Dungeoneers – hrozba, tahy, příčetnost, morálka a odpočinek",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Odpočinek bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Kostka scénáře",
+        "text": "Zjisti, jestli udeří hrozba.",
+        "videt": "kostka"
+      },
+      {
+        "nadpis": "2 Tahy",
+        "text": "Hrají hrdinové i nepřátelé, pak bloudící netvor.",
+        "videt": "válečnice se štítem"
+      },
+      {
+        "nadpis": "3 Příčetnost",
+        "text": "Zkontrolujte mysl hrdinů.",
+        "videt": "svíčka"
+      },
+      {
+        "nadpis": "4 Morálka",
+        "text": "Zkontrolujte náladu družiny.",
+        "videt": "prapor"
+      },
+      {
+        "nadpis": "Akce",
+        "text": "Každý má 2 akční body.",
+        "videt": "sekera"
+      },
+      {
+        "nadpis": "Hrozba roste",
+        "text": "Dveře, truhly a vyhrané boje.",
+        "videt": "dřevěné dveře"
+      },
+      {
+        "nadpis": "Hrozba klesá",
+        "text": "Odpočinek nebo událost.",
+        "videt": "táborový oheň"
+      },
+      {
+        "nadpis": "Netvor",
+        "text": "Bloudí podzemím o 4 pole.",
+        "videt": "stín netvora"
+      },
+      {
+        "nadpis": "Odpočinek",
+        "text": "Stojí příděl jídla, vrátí zdraví a sníží hrozbu o 5. Jen když poblíž není nepřítel.",
+        "videt": "spící trpaslík u ohně"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

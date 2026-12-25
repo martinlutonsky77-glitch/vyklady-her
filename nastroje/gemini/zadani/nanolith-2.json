@@ -1,0 +1,54 @@
+{
+  "hra": "Nanolith",
+  "styl": "neonový kyberpunk v megaměstě, tmavě modrá, azurová a purpurová, komiksový styl bez krve",
+  "rekvizity": "hackerka s azurovým mikádem v černé bundě (vždy stejná) a tři její společníci: velký muž s kovovou paží, žena s dlouhým bílým copem a štíhlý muž s brýlemi; hranatí červení roboti; kostky s tečkami",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Nanolith – stav, akce hrdinů, posily, nepřátelé a stres",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi tři rámečky v řadě bez čísel, dole široký rámeček Cíl nepřátel bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Stav",
+        "text": "Hoďte 5 kostek za hrdinu a určete iniciativu.",
+        "videt": "kostky s tečkami"
+      },
+      {
+        "nadpis": "2 Akce hrdinů",
+        "text": "Plaťte kostkami za pohyb, útok a dovednosti.",
+        "videt": "hackerka"
+      },
+      {
+        "nadpis": "3 Posily",
+        "text": "Za žetony přijdou noví nepřátelé.",
+        "videt": "přilétající robot"
+      },
+      {
+        "nadpis": "4 Nepřátelé",
+        "text": "Nejdřív bossové, pak ostatní.",
+        "videt": "červený robot"
+      },
+      {
+        "nadpis": "Stres",
+        "text": "Roste z jedniček a z úprav kostek.",
+        "videt": "blesk"
+      },
+      {
+        "nadpis": "Nanošok",
+        "text": "Plný stres: 2 poškození, ale silná akce zdarma.",
+        "videt": "azurový výboj"
+      },
+      {
+        "nadpis": "Nové kolo",
+        "text": "Od 2. kola stres klesne o 2 a přibudou posily.",
+        "videt": "kruhová šipka"
+      },
+      {
+        "nadpis": "Cíl nepřátel",
+        "text": "Útočí na nejbližšího hrdinu. Při shodě na nejvíc zraněného.",
+        "videt": "zaměřovač"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

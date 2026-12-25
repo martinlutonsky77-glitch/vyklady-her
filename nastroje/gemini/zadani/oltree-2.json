@@ -1,0 +1,55 @@
+{
+  "hra": "Oltréé",
+  "styl": "zelené fantasy pohraničí s hradem na kopci, lesní zelená, okrová a kamenná šedá, komiksový styl",
+  "rekvizity": "hraničářka s hnědým copem v zeleném plášti (vždy stejná) a hraničář se zrzavým plnovousem v hnědém plášti (vždy stejný); kamenná pevnost; bílé kostky se symboly bez číslic",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Oltréé – nepřízeň, dvě akce, zkouška, kraje a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře dva široké očíslované rámečky vedle sebe, pod nimi čtyři menší rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Nepřízeň",
+        "text": "Hoď kostkou, posuň ukazatel a vyhodnoť pole.",
+        "videt": "bouřkový mrak"
+      },
+      {
+        "nadpis": "2 Akce",
+        "text": "Udělej 2 různé akce.",
+        "videt": "mapa a kompas"
+      },
+      {
+        "nadpis": "Kdekoli",
+        "text": "Pohyb nebo odpočinek.",
+        "videt": "táborový oheň"
+      },
+      {
+        "nadpis": "V kraji",
+        "text": "Komunita, problém nebo příhoda.",
+        "videt": "vesnice"
+      },
+      {
+        "nadpis": "V pevnosti",
+        "text": "Stavba, oprava nebo věž.",
+        "videt": "kamenná pevnost"
+      },
+      {
+        "nadpis": "Akce navíc",
+        "text": "Zaplať 2 zásoby.",
+        "videt": "pytel se zásobami"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Splňte poslední kapitolu kroniky.",
+        "videt": "otevřená kniha bez textu"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Prestiž nebo obrana klesne na nulu, nebo poslední kapitolu nesplníte.",
+        "videt": "pobořená věž"
+      }
+    ],
+    "sipky": "přesně jedna šipka: 1 → 2; ostatní rámečky jsou bez šipek",
+    "poznamka": "Kraj bez místa na další problém vás stojí 1 prestiž."
+  }
+}

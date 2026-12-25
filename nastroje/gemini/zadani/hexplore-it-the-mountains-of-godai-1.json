@@ -1,0 +1,38 @@
+{
+  "hra": "HEXplore It: The Mountains of Godai",
+  "styl": "fantasy hory s mlhou a chrámy, nefritová, oranžová a krémová, komiksový styl",
+  "rekvizity": "dračí bojovnice s černým drdolem v oranžové zbroji (vždy stejná) a horský mnich s šedým plnovousem v zeleném rouchu (vždy stejný); krajina z šestiúhelníkových polí; bílé hradby městského státu; bílé kostky bez číslic",
+  "alt": "Komiks HEXplore It: The Mountains of Godai – karty sklizně, pohyb, dovednosti, sklizeň, obránci a padouch",
+  "komiks": [
+    {
+      "nadpis": "Začátek sklizně",
+      "videt": "Dračí bojovnice otáčí na stole přesně tři karty.",
+      "veta": "Vytáhněte 3 karty sklizně a proveďte jejich účinky."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Bojovnice a mnich jdou horskou cestou po šestiúhelníkových polích.",
+      "veta": "Družina se pohne společně, běžně až o 4 pole."
+    },
+    {
+      "nadpis": "Dovednosti",
+      "videt": "Mnich hází přesně třemi kostkami na plochý kámen.",
+      "veta": "Navigace, průzkum a přežití. Dobré je hodit nízko."
+    },
+    {
+      "nadpis": "Sklizeň",
+      "videt": "Bojovnice sbírá rudu ze skály, mnich nese dřevo.",
+      "veta": "Vyber 3 různá pole v dosahu a sbírej suroviny."
+    },
+    {
+      "nadpis": "Obránci",
+      "videt": "Bojovnice a mnich stavějí kamennou věž vedle bílých hradeb.",
+      "veta": "Za suroviny postavte věž nebo zlepšete město."
+    },
+    {
+      "nadpis": "Padouch",
+      "videt": "V dálce pochoduje armáda s tmavými prapory k bílým hradbám.",
+      "veta": "Otočte kartu padouchyně. Může začít obléhání."
+    }
+  ]
+}

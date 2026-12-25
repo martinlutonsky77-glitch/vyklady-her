@@ -1,0 +1,38 @@
+{
+  "hra": "Oltréé",
+  "styl": "zelené fantasy pohraničí s hradem na kopci, lesní zelená, okrová a kamenná šedá, komiksový styl",
+  "rekvizity": "hraničářka s hnědým copem v zeleném plášti (vždy stejná) a hraničář se zrzavým plnovousem v hnědém plášti (vždy stejný); kamenná pevnost; bílé kostky se symboly bez číslic",
+  "alt": "Komiks Oltréé – nepřízeň, pohyb, příhoda, zkouška, úsilí a další hraničář",
+  "komiks": [
+    {
+      "nadpis": "Nepřízeň",
+      "videt": "Hraničářka na hradbách hází jednou kostkou, na obzoru se stahují mraky.",
+      "veta": "Začni hodem na nepřízeň. Přinese potíže, nebo posune příběh."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Hraničářka kráčí po cestě z pevnosti k vesnici v údolí.",
+      "veta": "První akce: vydej se do kraje."
+    },
+    {
+      "nadpis": "Příhoda",
+      "videt": "Hraničářka pomáhá pocestnému s rozbitým vozem.",
+      "veta": "Druhá akce: zažij příhodu. Obě akce musí být různé."
+    },
+    {
+      "nadpis": "Zkouška",
+      "videt": "Hraničářka hází několika bílými kostkami na dřevěný stůl.",
+      "veta": "Hoď kostkami profese, kterou zkouška chce."
+    },
+    {
+      "nadpis": "Úsilí",
+      "videt": "Hraničářka s vypětím sil zvedá vůz z bláta.",
+      "veta": "Padlo úsilí? Za 1 život se počítá jako úspěch."
+    },
+    {
+      "nadpis": "Další hraničář",
+      "videt": "Hraničář se zrzavým plnovousem vyráží z brány pevnosti, hraničářka mu mává.",
+      "veta": "Hraje další. Společně hlídejte prestiž a obranu."
+    }
+  ]
+}

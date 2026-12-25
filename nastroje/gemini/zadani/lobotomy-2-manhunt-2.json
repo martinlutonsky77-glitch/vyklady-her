@@ -1,0 +1,59 @@
+{
+  "hra": "Lobotomy 2: Manhunt",
+  "styl": "temně groteskní opuštěná léčebna, zelenošedá, žlutá a fialová, komiksový styl bez krve",
+  "rekvizity": "mladá žena s rozcuchanými hnědými vlasy ve žlutém svetru (vždy stejná); zelenošedé chodby; kovová skříňka; stínový přízrak s bílýma očima; vysoký lovec v kabátu a klobouku; zelené a modré kostky bez číslic",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Lobotomy 2: Manhunt – údržba, tahy postav, fáze monster a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře dva široké očíslované rámečky vedle sebe, pod nimi pět menších očíslovaných rámečků v řadě, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Údržba",
+        "text": "Předej žeton prvního hráče a zkrať čekání poruch.",
+        "videt": "hodiny bez číslic"
+      },
+      {
+        "nadpis": "2 Tahy postav",
+        "text": "Každý má 3 akční body.",
+        "videt": "žena ve žlutém svetru"
+      },
+      {
+        "nadpis": "3 Hon",
+        "text": "Lovec jde o pole dál.",
+        "videt": "lovec v klobouku"
+      },
+      {
+        "nadpis": "4 Boss",
+        "text": "Pohne se a zaútočí.",
+        "videt": "velký stín"
+      },
+      {
+        "nadpis": "5 Pohyb",
+        "text": "Monstra jdou k nejbližším.",
+        "videt": "přízrak"
+      },
+      {
+        "nadpis": "6 Příchod",
+        "text": "Každý táhne kartu.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "7 Útok",
+        "text": "Na toho, kdo má nejmíň zdraví.",
+        "videt": "drápy"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Splníte cíl scénáře včas.",
+        "videt": "otevřená brána"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Lovec dojde na konec stopy.",
+        "videt": "stín lovce ve dveřích"
+      }
+    ],
+    "sipky": "přesně šest šipek: 1 → 2, 2 → 3, 3 → 4, 4 → 5, 5 → 6, 6 → 7; rámečky Výhra a Prohra jsou bez šipek"
+  }
+}

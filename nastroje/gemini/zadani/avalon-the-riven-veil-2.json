@@ -1,0 +1,55 @@
+{
+  "hra": "Avalon: The Riven Veil",
+  "styl": "keltský mýtus v mlze, smaragdová, stříbrná a tmavě modrá, malovaný styl",
+  "rekvizity": "rytířka s dlouhými blond vlasy ve stříbrné zbroji a zeleném plášti (vždy stejná) u stolu; karty s obrázky bez textu; zelení dřevění bojovníci; mapa zahalená mlhou",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma sezóny Avalon: The Riven Veil – Mist Phase, Preparation Phase, War Phase a body",
+  "schema": {
+    "nadpis": "Sezóna v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Mist Phase",
+        "text": "Připravte oblasti, proroctví a karty v ruce.",
+        "videt": "mlha nad jezerem"
+      },
+      {
+        "nadpis": "2 Preparation Phase",
+        "text": "3 kola: vyber kartu, odhal ji a zahraj.",
+        "videt": "karty"
+      },
+      {
+        "nadpis": "3 War Phase",
+        "text": "Vyhodnoťte oblasti a rozdejte body.",
+        "videt": "zkřížené meče"
+      },
+      {
+        "nadpis": "Průzkum",
+        "text": "Lord odkryje oblast a získá odměnu.",
+        "videt": "rytířka v mlze"
+      },
+      {
+        "nadpis": "Proroctví",
+        "text": "Splň ho a hned máš body.",
+        "videt": "zářící kámen"
+      },
+      {
+        "nadpis": "Bitva o oblast",
+        "text": "První má všechny body, druhý polovinu.",
+        "videt": "zelení bojovníci"
+      },
+      {
+        "nadpis": "Zbylé karty",
+        "text": "Na konci sezóny dá každá 1 bod.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po poslední sezóně přičtěte body za osady. Vyhraje nejvíc bodů.",
+        "videt": "svatý grál"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Běžná hra má 2 sezóny, dlouhá 3."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Project: ELITE",
+  "styl": "akční sci-fi, ocelově modrá, oranžová a kyselá zelená, dynamický komiksový styl bez krve",
+  "rekvizity": "vojačka s krátkými černými vlasy v oranžové zbroji (vždy stejná); zelení hmyzí mimozemšťané; kovová základna; bílé kostky se symboly bez číslic; přesýpací hodiny",
+  "alt": "Komiks Project: ELITE – událost, příchod nepřátel, hod na čas, povinný posun, pohyb a zbraň",
+  "komiks": [
+    {
+      "nadpis": "Událost",
+      "videt": "Vojačka otáčí jednu kartu u kovového stolu na základně.",
+      "veta": "Otočte kartu události a vyhodnoťte ji."
+    },
+    {
+      "nadpis": "Mimozemšťané",
+      "videt": "Z tunelu vylézají zelení hmyzí mimozemšťané.",
+      "veta": "Karty ukážou, kde přibudou mimozemšťané."
+    },
+    {
+      "nadpis": "Čas běží",
+      "videt": "Vojačka rychle hází hrstí bílých kostek, vedle ní stojí přesýpací hodiny.",
+      "veta": "Máte 2 minuty. Všichni házejí najednou."
+    },
+    {
+      "nadpis": "Nejdřív nepřítel",
+      "videt": "Jeden zelený mimozemšťan dělá krok blíž k vojačce.",
+      "veta": "Padl symbol nepřítele? Hned jednoho posuň o pole."
+    },
+    {
+      "nadpis": "Pohyb a hledání",
+      "videt": "Vojačka běží ke kovové bedně a otevírá ji.",
+      "veta": "Ostatní kostky dají pohyb nebo hledání výbavy."
+    },
+    {
+      "nadpis": "Zbraň",
+      "videt": "Vojačka střílí oranžovým paprskem na mimozemšťana, ten odskakuje.",
+      "veta": "Zaplň místa zbraně kostkami a hoď na zásah."
+    }
+  ]
+}
