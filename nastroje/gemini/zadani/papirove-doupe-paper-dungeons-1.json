@@ -1,0 +1,38 @@
+{
+  "hra": "Papírové doupě",
+  "styl": "ručně kreslené fantasy na pergamenu, inkoustové linky s jemnou barvou, teplé světlo svíčky",
+  "rekvizity": "hráčka v zeleném svetru s tužkou a papírovým plánem podzemí (vždy stejná); šestistěnné kostky se symboly místo teček: lebka, čtyřlístek, bota, meč; malá družina čtyř hrdinů: válečník, čarodějka, klerik a zlodějka",
+  "alt": "Komiks Papírové doupě – hod, zranění, výběr tří kostek, vylepšení hrdiny, pohyb a lektvary",
+  "komiks": [
+    {
+      "nadpis": "Hod",
+      "videt": "Hráčka hází přesně šesti kostkami se symboly, jedna z nich ukazuje lebku.",
+      "veta": "Hoď všemi 6 kostkami."
+    },
+    {
+      "nadpis": "Zranění",
+      "videt": "Hráčka vybarvuje tužkou jedno malé srdce na papíru, vedle leží jedna kostka s lebkou.",
+      "veta": "Za každou lebku vyplň 1 srdce zranění."
+    },
+    {
+      "nadpis": "Tři kostky",
+      "videt": "Hráčka si k sobě přisouvá přesně tři kostky: s mečem, s botou a se čtyřlístkem.",
+      "veta": "Vyber 3 kostky. Každá ti dá 1 akci."
+    },
+    {
+      "nadpis": "Hrdina",
+      "videt": "Válečník se na papíru hrdě napřimuje a kolem něj září zlatá záře.",
+      "veta": "Kostkou s jeho symbolem a barvou vylepšíš hrdinu."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Družina čtyř hrdinů vchází s pochodní do kamenné místnosti, kde stojí truhla.",
+      "veta": "Kostkou s botou projdeš až 3 místnosti, jinak 2."
+    },
+    {
+      "nadpis": "Lektvary",
+      "videt": "Čarodějka míchá v kotlíku a drží přesně dvě lahvičky.",
+      "veta": "Libovolnou kostkou namícháš 2 lektvary."
+    }
+  ]
+}

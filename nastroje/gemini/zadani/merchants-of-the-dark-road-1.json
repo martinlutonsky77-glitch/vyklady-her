@@ -1,0 +1,38 @@
+{
+  "hra": "Merchants of the Dark Road",
+  "styl": "fantasy svět věčné noci, tmavě modrá a fialová, zlaté světlo luceren, pohádkově malovaný styl",
+  "rekvizity": "kupkyně s dlouhým stříbrným copem v tyrkysovém plášti (vždy stejná); dřevěný kupecký vůz s lucernou; tmavě modré kostky; vždy jen jeden vůz",
+  "alt": "Komiks Merchants of the Dark Road – Plan, bonus, Move, Activate, Rest a další hráč",
+  "komiks": [
+    {
+      "nadpis": "Plan",
+      "videt": "Kupkyně drží jednu modrou kostku nad deskou s přesně třemi zamčenými kostkami v řadě.",
+      "veta": "Vyměň jednu ze 3 zamčených kostek za novou."
+    },
+    {
+      "nadpis": "Bonus",
+      "videt": "Kupkyně přebírá přesně dvě zlaté mince.",
+      "veta": "Podle místa, kam jsi kostku dal, dostaneš bonus."
+    },
+    {
+      "nadpis": "Move",
+      "videt": "Kupecký vůz s lucernou jede po kamenné okružní cestě mezi domy.",
+      "veta": "Vůz pojede po směru hodin tolik polí, kolik ukáže kostka."
+    },
+    {
+      "nadpis": "Activate",
+      "videt": "Kupkyně stojí u vozu mezi tržištěm a hostincem a ukazuje na tržiště.",
+      "veta": "Vyber jednu ze dvou sousedních čtvrtí a proveď její akci."
+    },
+    {
+      "nadpis": "Rest",
+      "videt": "Kupkyně odpočívá u vozu při světle lucerny, kostka leží stranou.",
+      "veta": "Odlož použitou kostku a doplň nabídku."
+    },
+    {
+      "nadpis": "Další hráč",
+      "videt": "Kupkyně mává druhému kupci v červeném plášti.",
+      "veta": "Na tahu je další hráč po směru hodin."
+    }
+  ]
+}

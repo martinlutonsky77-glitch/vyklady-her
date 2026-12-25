@@ -1,0 +1,50 @@
+{
+  "hra": "War Chest",
+  "styl": "elegantní středověká strategie, tmavé dřevo, černá, zlatá a stříbrná, těžké pokerové žetony, klidný malovaný styl",
+  "rekvizity": "hráčka A v zlatém svetru s černými vlasy (vždy stejná) a hráč B ve stříbrošedém svetru (vždy stejný); velké kulaté žetony se symbolem jezdce, šermíře nebo koruny; šestiúhelníková deska; látkový sáček",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola War Chest – Draw Coins, Use Coins, tři způsoby použití žetonu a výhra",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi tři menší rámečky v řadě bez čísel, dole široký rámeček Výhra bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Draw Coins",
+        "text": "Každý vytáhne ze sáčku 3 žetony.",
+        "videt": "sáček"
+      },
+      {
+        "nadpis": "2 Use Coins",
+        "text": "Střídejte se. Každý žeton je 1 akce.",
+        "videt": "ruka s žetonem"
+      },
+      {
+        "nadpis": "3 Další kolo",
+        "text": "Až jsou ruce prázdné, táhněte znovu.",
+        "videt": "tři žetony"
+      },
+      {
+        "nadpis": "Na desku",
+        "text": "Deploy nasadí jednotku, Bolster ji posílí.",
+        "videt": "žeton na šestiúhelníku"
+      },
+      {
+        "nadpis": "Lícem nahoru",
+        "text": "Move, Control, Attack nebo Tactic se stejnou jednotkou.",
+        "videt": "žeton s jezdcem"
+      },
+      {
+        "nadpis": "Lícem dolů",
+        "text": "Claim Initiative, Recruit nebo Pass.",
+        "videt": "žeton zezadu"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Vyhraje hráč, který první umístí všech 6 svých Control Markers.",
+        "videt": "zlatá koruna"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Každou jednotku smíš mít na desce jen jednou."
+  }
+}

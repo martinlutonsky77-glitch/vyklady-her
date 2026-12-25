@@ -1,0 +1,55 @@
+{
+  "hra": "Rebirth (Obrození)",
+  "styl": "zelená krajina po obnově přírody, skotské kopce, hrady a katedrály, svěží zelená, zlatá a nebeská modrá, jemný malovaný styl",
+  "rekvizity": "mladá stavitelka s hnědým copem v modré tunice (vždy stejná) a její soupeř ve žluté tunice (vždy stejný); šestiúhelníkové dlaždice, její mají modrý okraj",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Rebirth – položit, obodovat, dobrat; farmy, osady, hrady, katedrály a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Polož",
+        "text": "Polož na mapu 1 dlaždici.",
+        "videt": "ruka s dlaždicí"
+      },
+      {
+        "nadpis": "2 Boduj",
+        "text": "Za farmu máš body hned.",
+        "videt": "obilí"
+      },
+      {
+        "nadpis": "3 Dober",
+        "text": "Vezmi si 1 novou dlaždici.",
+        "videt": "hromádka dlaždic"
+      },
+      {
+        "nadpis": "Farmy",
+        "text": "1 bod za každou dlaždici ve skupině stejného typu a barvy.",
+        "videt": "tři dlaždice s obilím"
+      },
+      {
+        "nadpis": "Settlement",
+        "text": "Boduje se, až je celý zaplněný.",
+        "videt": "domky"
+      },
+      {
+        "nadpis": "Hrad",
+        "text": "Převezmeš ho, jen když máš u něj převahu.",
+        "videt": "hrad"
+      },
+      {
+        "nadpis": "Katedrála",
+        "text": "První dlaždice u ní ti dá kartu Mission.",
+        "videt": "katedrála"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Hra končí, až všichni položí všechny dlaždice. Každý hrad dá 5 bodů.",
+        "videt": "krajina s hradem"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Skupiny se počítají jen ve tvé barvě."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "hra": "Papírové doupě",
+  "styl": "ručně kreslené fantasy na pergamenu, inkoustové linky s jemnou barvou, teplé světlo svíčky",
+  "rekvizity": "hráčka v zeleném svetru s tužkou a papírovým plánem podzemí (vždy stejná); šestistěnné kostky se symboly místo teček: lebka, čtyřlístek, bota, meč; malá družina čtyř hrdinů: válečník, čarodějka, klerik a zlodějka",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Papírové doupě – hod, zranění, tři akce, netvor a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Hod",
+        "text": "Hoď 6 kostkami.",
+        "videt": "kostky se symboly"
+      },
+      {
+        "nadpis": "2 Zranění",
+        "text": "Každá lebka je 1 zranění.",
+        "videt": "kostka s lebkou"
+      },
+      {
+        "nadpis": "3 Tři akce",
+        "text": "Každou akci udělej jinou kostkou.",
+        "videt": "tři kostky"
+      },
+      {
+        "nadpis": "4 Netvor",
+        "text": "Souboj je jen na konci 3., 6. a 8. kola.",
+        "videt": "drak"
+      },
+      {
+        "nadpis": "Hrdina",
+        "text": "Symbol i barva kostky musí sedět.",
+        "videt": "válečník"
+      },
+      {
+        "nadpis": "Předmět",
+        "text": "Jednou kostkou vyrobíš polovinu.",
+        "videt": "štít a kladivo"
+      },
+      {
+        "nadpis": "Lektvary",
+        "text": "Libovolná kostka dá 2 lektvary.",
+        "videt": "dvě lahvičky"
+      },
+      {
+        "nadpis": "Pohyb",
+        "text": "Projdeš 2 místnosti, s botou 3.",
+        "videt": "bota"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 8. kole sečti slávu. Zranění body ubírá.",
+        "videt": "zlatý pohár"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Čtyřlístek je žolík, ale nenahradí botu."
+  }
+}

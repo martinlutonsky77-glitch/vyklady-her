@@ -1,0 +1,38 @@
+{
+  "hra": "Odhodlání: Severní Afrika",
+  "styl": "pouštní dobrodružství ve 40. letech, písková, okrová a bledě modré nebe, retro komiks, klidné scény bez násilí",
+  "rekvizity": "hráč Giovanni s knírem v olivové košili (vždy stejný) a hráč Johny, blonďák v pískové košili (vždy stejný), sedí u stolu s mapou pouště; čtvercové dílky mapy, kulaté žetony a karty bez textu",
+  "alt": "Komiks Odhodlání: Severní Afrika – dobírání, iniciativa, tři zahrané karty a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Dobírání",
+      "videt": "Giovanni drží v ruce vějíř přesně čtyř karet, Johny také.",
+      "veta": "Každý hráč si dobere 4 karty."
+    },
+    {
+      "nadpis": "Iniciativa",
+      "videt": "Giovanni a Johny naráz otáčejí každý jednu kartu uprostřed stolu.",
+      "veta": "Oba naráz otočte 1 kartu. Vyšší iniciativa hraje první."
+    },
+    {
+      "nadpis": "Pátrač",
+      "videt": "Průzkumník s dalekohledem stojí na písečné duně a rozhlíží se po poušti.",
+      "veta": "Pátrač prozkoumá nová pole. Zahraj ho jako první."
+    },
+    {
+      "nadpis": "Řidič",
+      "videt": "Terénní vozidlo jede pouští a zvedá za sebou prach.",
+      "veta": "Řidič popojede vozidlem na prozkoumané pole."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Giovanni hází na mapu kostkami, Johny napjatě sleduje výsledek.",
+      "veta": "Při útoku stačí jedna kostka aspoň tak vysoká jako obrana."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Giovanni odkládá karty na hromádku a ukazuje na Johnyho.",
+      "veta": "Všechny karty odhoď. Teď hraje soupeř."
+    }
+  ]
+}

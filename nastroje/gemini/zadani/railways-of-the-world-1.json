@@ -1,0 +1,38 @@
+{
+  "hra": "Railways of the World",
+  "styl": "Amerika 19. století, parní lokomotivy, sépiová, tmavě zelená a mosazná, starý železniční plakát",
+  "rekvizity": "železniční podnikatelka v tmavě zeleném kabátu a malém klobouku (vždy stejná); malá zelená parní lokomotiva; barevné dřevěné kostky zboží",
+  "alt": "Komiks Railways of the World – první kolo: Bond, dražba, stavba trati, dodávka zboží, karta a příjem",
+  "komiks": [
+    {
+      "nadpis": "Bond",
+      "videt": "Podnikatelka v bance dostává od bankéře svazek bankovek a podepisuje jednu listinu.",
+      "veta": "Bond ti dá 5 000 dolarů, ale každé kolo stojí 1 000."
+    },
+    {
+      "nadpis": "Dražba",
+      "videt": "Podnikatelka zvedá ruku s bankovkami, proti ní stojí soupeř v hnědém obleku.",
+      "veta": "V dražbě se rozhodne, kdo bude hrát první."
+    },
+    {
+      "nadpis": "Stavba trati",
+      "videt": "Dělníci pokládají koleje na rovině mezi dvěma blízkými městy, podnikatelka na ně dohlíží.",
+      "veta": "Build Track: postav trať mezi dvěma blízkými městy."
+    },
+    {
+      "nadpis": "Dodávka",
+      "videt": "Zelená lokomotiva veze jednu velkou červenou kostku k městu s červenými střechami.",
+      "veta": "Deliver Goods: odvez kostku do města její barvy."
+    },
+    {
+      "nadpis": "Karta",
+      "videt": "Podnikatelka si vybírá jednu kartu s obrázkem lokomotivy z řady karet.",
+      "veta": "Jako další akci si můžeš vzít kartu, nebo znovu stavět."
+    },
+    {
+      "nadpis": "Příjem",
+      "videt": "Podnikatelka u stolu počítá bankovky, jednu bankovku podává bankéři.",
+      "veta": "Na konci kola vezmi příjem a zaplať úroky."
+    }
+  ]
+}

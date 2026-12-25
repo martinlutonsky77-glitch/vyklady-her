@@ -1,0 +1,39 @@
+{
+  "hra": "Piña Kostkáda",
+  "styl": "plážový bar za slunečného dne, ananasová žlutá, tyrkysová a korálová, veselý plochý styl",
+  "rekvizity": "barmanka s květinou ve vlasech v tyrkysové košili (vždy stejná); pět bílých šestistěnných kostek kreslených zepředu jako ploché čtverce, vidět je jen jedna stěna s puntíky; čtvercová nabídka barevných podtácků; malé figurky ve tvaru koktejlové sklenice, žluté a šedé",
+  "povolene": "hodnoty kostek jako puntíky",
+  "alt": "Komiks Piña Kostkáda – první hod, odložení šestek, druhý hod, umístění koktejlu, body za sousedy a kontrola konce",
+  "komiks": [
+    {
+      "nadpis": "První hod",
+      "videt": "Na baru leží v řadě vedle sebe přesně pět kostek s hodnotami 6, 6, 3, 2, 5.",
+      "veta": "Hoď všemi 5 kostkami."
+    },
+    {
+      "nadpis": "Odlož šestky",
+      "videt": "Barmanka si stranou odkládá přesně dvě kostky s hodnotou 6.",
+      "veta": "Kostky, které se ti hodí, si nech. Tady dvě šestky."
+    },
+    {
+      "nadpis": "Druhý hod",
+      "videt": "Na baru leží v řadě vedle sebe přesně pět kostek s hodnotami 6, 6, 6, 4, 1.",
+      "veta": "Zbytkem hoď znovu. Smíš házet nejvýš třikrát."
+    },
+    {
+      "nadpis": "Koktejl",
+      "videt": "Barmanka staví jednu žlutou figurku sklenice na červený podtácek v nabídce podtácků.",
+      "veta": "Součet je 23, a tak obsadíš podtácek 21/22/23."
+    },
+    {
+      "nadpis": "Body",
+      "videt": "Na podtáccích stojí těsně vedle sebe dvě žluté figurky a jedna šedá, barmanka ukazuje na žluté.",
+      "veta": "Máš body z podtácku a 1 za každou svou sousední figurku."
+    },
+    {
+      "nadpis": "Kontrola",
+      "videt": "Barmanka si prohlíží čtvercovou nabídku podtácků a soupeř v korálové košili si bere kostky.",
+      "veta": "Nikdo nemá 20 bodů ani 4 v řadě, hraje soupeř."
+    }
+  ]
+}

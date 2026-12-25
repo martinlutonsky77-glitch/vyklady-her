@@ -1,0 +1,38 @@
+{
+  "hra": "Monkey Palace",
+  "styl": "veselá džungle, stavebnicový palác z plastových kostek, svěží zelená, písková a zlatá, hravý kreslený styl",
+  "rekvizity": "dvě hravé hnědé opičky, první s červeným šátkem (vždy stejná) a druhá s modrým šátkem (vždy stejná); plastové stavební kostky a oblouky pískové barvy, čtvercová zelená podložka s výstupky",
+  "alt": "Komiks Monkey Palace – schodiště, ozdoba, kredity, karty, dodávky kostek a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Staircase",
+      "videt": "Opička s červeným šátkem staví z přesně dvou pískových oblouků schodiště, druhý oblouk je výš než první.",
+      "veta": "Postav schodiště. Každý oblouk musí být výš než předchozí."
+    },
+    {
+      "nadpis": "Ozdoba",
+      "videt": "Opička s červeným šátkem dává na horní konec schodiště malou světle zelenou kostku.",
+      "veta": "Na konec dej ozdobu v barvě pole, kde schodiště začíná."
+    },
+    {
+      "nadpis": "Monkey Credits",
+      "videt": "Opička s červeným šátkem počítá na prstech a ukazuje na schodiště.",
+      "veta": "Za každý oblouk máš 1 kredit. Nejvyšší ozdoba přidá 1."
+    },
+    {
+      "nadpis": "Monkey Cards",
+      "videt": "Opička s červeným šátkem si vybírá jednu světle zelenou kartu z řady karet.",
+      "veta": "Za kredity si hned kup karty. Šetřit je nejde."
+    },
+    {
+      "nadpis": "Dodávky",
+      "videt": "Opička s červeným šátkem dostává do náruče hromádku pískových kostek a oblouků.",
+      "veta": "Karty ti dají nové kostky na příští stavbu."
+    },
+    {
+      "nadpis": "Další hráč",
+      "videt": "Opička s modrým šátkem začíná stavět, opička s červeným šátkem jí tleská.",
+      "veta": "Tvůj tah končí a staví další hráč."
+    }
+  ]
+}

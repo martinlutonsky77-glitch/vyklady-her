@@ -1,0 +1,55 @@
+{
+  "hra": "Na vlnách neznáma",
+  "styl": "veselé pirátské dobrodružství, tyrkysové moře, staré mapy, teplé barvy, humorný kreslený styl",
+  "rekvizity": "pirátka s rudým šátkem a páskou přes oko (vždy stejná), její parta: vysoký pirát s knírem a malá pirátka s papouškem; velká kniha lokací s ilustrací ostrova bez textu; malé dřevěné figurky",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Na vlnách neznáma – plánování, akce, konec kola, ověření, výhra a prohra",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi tři menší rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Plánování",
+        "text": "Na čas dejte figurky na akce.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "2 Akce",
+        "text": "Vyhodnoťte je podle čísel od nejnižšího.",
+        "videt": "figurky na mapě"
+      },
+      {
+        "nadpis": "3 Konec kola",
+        "text": "Přečtěte odstavec Konec kola.",
+        "videt": "otevřená kniha"
+      },
+      {
+        "nadpis": "Ověření",
+        "text": "Hoď kostkou, přičti dovednost a čísla z karet.",
+        "videt": "dvanáctistěnná kostka"
+      },
+      {
+        "nadpis": "Poklady",
+        "text": "Smíš mít nejvýš 4.",
+        "videt": "truhla"
+      },
+      {
+        "nadpis": "Povinná akce",
+        "text": "Musí na ni jít právě jeden pirát.",
+        "videt": "jedna figurka"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Splňte cíl scénáře. Vyhraje každý, kdo má aspoň 4 události souhvězdí.",
+        "videt": "hvězdné nebe s lodí"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Potopená loď, vzpoura posádky, nebo poslední událost hrozby.",
+        "videt": "potápějící se loď"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Když vyprší čas, nespokojenost stoupne o 1."
+  }
+}

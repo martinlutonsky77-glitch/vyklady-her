@@ -1,0 +1,38 @@
+{
+  "hra": "Paint the Roses",
+  "styl": "pohádková zahrada plná růží, živé plotové keře, růžová, zelená a krémová, něžný akvarel; všechny postavy jsou vlastní, obecné",
+  "rekvizity": "zahradnice s hnědými vlasy a slaměným kloboukem v zelené zástěře (vždy stejná) a její dva kolegové zahradníci; přísná královna v červených šatech s korunou; šestiúhelníkové dílky s květinovými keři",
+  "alt": "Komiks Paint the Roses – keř, stopy, porada, tip, královna a doplnění skleníku",
+  "komiks": [
+    {
+      "nadpis": "Keř",
+      "videt": "Zahradnice pokládá do zahrady dílek s červeným keřem vedle dvou jiných keřů.",
+      "veta": "Vezmi keř ze skleníku a polož ho do zahrady."
+    },
+    {
+      "nadpis": "Stopy",
+      "videt": "Zahradnice drží tajnou kartu u těla a na nový keř dává jeden malý žeton.",
+      "veta": "Za každého souseda, který sedí s tvou kartou, dej 1 stopu."
+    },
+    {
+      "nadpis": "Porada",
+      "videt": "Dva zahradníci si prohlížejí keře a přemýšlejí s rukou na bradě.",
+      "veta": "Ostatní hádají, co máš na kartě."
+    },
+    {
+      "nadpis": "Tip",
+      "videt": "Jeden zahradník zvedá prst, zahradnice s úsměvem otáčí svou kartu.",
+      "veta": "Správný tip posune zahradníky vpřed."
+    },
+    {
+      "nadpis": "Královna",
+      "videt": "Královna v červených šatech kráčí po zahradní cestě za zahradníky.",
+      "veta": "Potom jde královna. Po špatném tipu dvojnásob."
+    },
+    {
+      "nadpis": "Doplnění",
+      "videt": "Zahradnice staví do prosklené zahradní oranžerie nový keř.",
+      "veta": "Doplň skleník a hraje další hráč."
+    }
+  ]
+}

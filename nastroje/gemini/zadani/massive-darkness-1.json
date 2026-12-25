@@ -1,0 +1,38 @@
+{
+  "hra": "Massive Darkness",
+  "styl": "temné kobky, pochodně, tmavě modré stíny a teplé oranžové světlo, dobrodružná fantasy malba bez krve",
+  "rekvizity": "hrdinka A s krátkými bílými vlasy v tmavě modrém plášti (vždy stejná); hrdina B lučištník v zelené kápi (vždy stejný); malí zelení skřeti a jejich větší náčelník",
+  "alt": "Komiks Massive Darkness – první kolo: Shadow, dveře, útok na Mob, protiútok, tah nepřátel a zkušenosti",
+  "komiks": [
+    {
+      "nadpis": "Shadow",
+      "videt": "Hrdinka A se plíží temnou modrou chodbou mimo světlo pochodně.",
+      "veta": "Hrdinka se pohne do stínu. Tam platí její schopnosti."
+    },
+    {
+      "nadpis": "Dveře",
+      "videt": "Hrdinka A otevírá těžké dřevěné dveře, za nimi stojí truhla a skupinka skřetů.",
+      "veta": "Otevři dveře a vylož, co je za nimi."
+    },
+    {
+      "nadpis": "Útok na Mob",
+      "videt": "Hrdina B míří lukem na skupinku skřetů na konci rovné chodby.",
+      "veta": "Útok i obranu hoď najednou. Štíty ruší zásahy."
+    },
+    {
+      "nadpis": "Protiútok",
+      "videt": "Jeden malý skřet s dřevěným kyjem dobíhá k hrdinovi B, ten se kryje.",
+      "veta": "Přeživší poskok hned vrátí úder."
+    },
+    {
+      "nadpis": "Tah nepřátel",
+      "videt": "Skupinka skřetů s náčelníkem postupuje chodbou k hrdinům.",
+      "veta": "Nepřátelé útočí, posunou se a udělají to ještě jednou."
+    },
+    {
+      "nadpis": "Zkušenosti",
+      "videt": "Hrdinka A si u ohně čte v kouzelné knize, z níž vychází zlatá záře.",
+      "veta": "Za zkušenosti si kup novou dovednost."
+    }
+  ]
+}

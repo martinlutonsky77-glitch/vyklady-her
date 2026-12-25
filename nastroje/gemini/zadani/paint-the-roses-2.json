@@ -1,0 +1,60 @@
+{
+  "hra": "Paint the Roses",
+  "styl": "pohádková zahrada plná růží, živé plotové keře, růžová, zelená a krémová, něžný akvarel; všechny postavy jsou vlastní, obecné",
+  "rekvizity": "zahradnice s hnědými vlasy a slaměným kloboukem v zelené zástěře (vždy stejná) a její dva kolegové zahradníci; přísná královna v červených šatech s korunou; šestiúhelníkové dílky s květinovými keři",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Paint the Roses – keř, stopy, tip, královna, doplnění, výhra a prohra",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod nimi dva menší rámečky vedle sebe bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Keř",
+        "text": "Polož keř na volné pole.",
+        "videt": "keř"
+      },
+      {
+        "nadpis": "2 Stopy",
+        "text": "Dej žetony podle své karty.",
+        "videt": "žetony"
+      },
+      {
+        "nadpis": "3 Tip",
+        "text": "Hádejte aspoň jednou.",
+        "videt": "otazník"
+      },
+      {
+        "nadpis": "4 Královna",
+        "text": "Posune se za vámi.",
+        "videt": "koruna"
+      },
+      {
+        "nadpis": "5 Doplnění",
+        "text": "Doplň skleník.",
+        "videt": "skleník"
+      },
+      {
+        "nadpis": "Správný tip",
+        "text": "Zahradníci jdou vpřed a smíte hádat dál.",
+        "videt": "zahradník"
+      },
+      {
+        "nadpis": "Špatný tip",
+        "text": "Hádání končí a královna jde dvojnásob.",
+        "videt": "přísná královna"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Zaplníte celou zahradu dřív, než vás královna dostihne.",
+        "videt": "plná zahrada"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Královna dostihne zahradníky.",
+        "videt": "královna a zahradník"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; ostatní rámečky jsou bez šipek",
+    "poznamka": "I nula stop je informace."
+  }
+}

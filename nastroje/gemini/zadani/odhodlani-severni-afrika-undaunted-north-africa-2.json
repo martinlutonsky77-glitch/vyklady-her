@@ -1,0 +1,55 @@
+{
+  "hra": "Odhodlání: Severní Afrika",
+  "styl": "pouštní dobrodružství ve 40. letech, písková, okrová a bledě modré nebe, retro komiks, klidné scény bez násilí",
+  "rekvizity": "hráč Giovanni s knírem v olivové košili (vždy stejný) a hráč Johny, blonďák v pískové košili (vždy stejný), sedí u stolu s mapou pouště; čtvercové dílky mapy, kulaté žetony a karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Odhodlání: Severní Afrika – dobírání, iniciativa, tahy, čtyři způsoby zahrání karty a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Dobírání",
+        "text": "Oba si doberou 4 karty.",
+        "videt": "čtyři karty"
+      },
+      {
+        "nadpis": "2 Iniciativa",
+        "text": "Každý obětuje 1 kartu. Vyšší hraje první.",
+        "videt": "dvě karty"
+      },
+      {
+        "nadpis": "3 Tahy",
+        "text": "Postupně zahraj karty, pak je odhoď.",
+        "videt": "ruka s kartou"
+      },
+      {
+        "nadpis": "Akce karty",
+        "text": "Proveď akci vojáka na kartě.",
+        "videt": "dalekohled"
+      },
+      {
+        "nadpis": "Akce vozidla",
+        "text": "Použij vozidlo, ve kterém sedí.",
+        "videt": "terénní vůz"
+      },
+      {
+        "nadpis": "Výměna míst",
+        "text": "Dva vojáci ve vozidle si vymění místa.",
+        "videt": "dvě šipky do kruhu"
+      },
+      {
+        "nadpis": "Do zálohy",
+        "text": "Stáhni kartu zpět do zálohy.",
+        "videt": "krabička karet"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Hra končí hned, když někdo splní cíl scénáře.",
+        "videt": "vlajka na duně"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Válečný zmatek zahraješ jen při určení iniciativy."
+  }
+}

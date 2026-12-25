@@ -1,0 +1,38 @@
+{
+  "hra": "War Chest",
+  "styl": "elegantní středověká strategie, tmavé dřevo, černá, zlatá a stříbrná, těžké pokerové žetony, klidný malovaný styl",
+  "rekvizity": "hráčka A v zlatém svetru s černými vlasy (vždy stejná) a hráč B ve stříbrošedém svetru (vždy stejný); velké kulaté žetony se symbolem jezdce, šermíře nebo koruny; šestiúhelníková deska; látkový sáček",
+  "alt": "Komiks War Chest – vytažení tří žetonů, Deploy, soupeřův Deploy, druhý Deploy, Claim Initiative a odložené žetony",
+  "komiks": [
+    {
+      "nadpis": "Draw Coins",
+      "videt": "Hráčka A vytahuje ruku z látkového sáčku, před ní leží v řadě přesně tři kulaté žetony.",
+      "veta": "Každý hráč vytáhne ze svého sáčku 3 žetony."
+    },
+    {
+      "nadpis": "Deploy",
+      "videt": "Hráčka A pokládá žeton se symbolem šermíře na šestiúhelníkovou desku.",
+      "veta": "Žetonem nasadíš jednotku na své volné místo."
+    },
+    {
+      "nadpis": "Soupeř",
+      "videt": "Hráč B pokládá na opačný okraj desky žeton se symbolem koně.",
+      "veta": "Střídáte se. Soupeř zahraje také 1 žeton."
+    },
+    {
+      "nadpis": "Druhá jednotka",
+      "videt": "Hráčka A pokládá na desku druhý žeton se symbolem kopí, první žeton se šermířem už na desce leží.",
+      "veta": "Dalším žetonem nasadíš jinou jednotku."
+    },
+    {
+      "nadpis": "Claim Initiative",
+      "videt": "Hráčka A odkládá jeden žeton rubem nahoru a bere si velký zlatý žeton.",
+      "veta": "Odlož žeton lícem dolů a příště začínáš ty."
+    },
+    {
+      "nadpis": "Odložené žetony",
+      "videt": "Hráčka A a hráč B si prohlížejí hromádku žetonů vedle desky.",
+      "veta": "Žetony lícem nahoru vidí oba. Pamatuj si je."
+    }
+  ]
+}
