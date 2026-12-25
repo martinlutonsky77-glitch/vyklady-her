@@ -1,0 +1,85 @@
+# Argent: The Consortium: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Základ
+Cíl hry: –
+Consortium Voters: Cíl hry
+Mark: Consortium Voters
+Influence Points: Cíl hry
+Kolo: Cíl hry
+
+## Tah a akce
+Errands Phase: Kolo
+Tah hráče: Errands Phase
+Place a Mage: Tah hráče
+Cast a Spell: Tah hráče
+Použití Vault card: Tah hráče
+Použití Supporter: Tah hráče
+Vzetí Bell Tower Offering: Tah hráče
+Fast Action: Tah hráče
+Reaction: Tah hráče
+Mana a Gold: Cast a Spell
+Bell Tower Offering: Vzetí Bell Tower Offering
+Konec kola: Bell Tower Offering
+Setup Phase: Kolo, Cast a Spell, Použití Vault card, Bell Tower Offering
+
+## Místnosti a sloty
+Sloty: Place a Mage
+Merit Badge: Influence Points
+Merit slot: Sloty, Merit Badge
+Shadow slot: Sloty, Merit slot
+Instant room: Sloty, Shadow slot
+
+## Zásahy do mágů
+Wound: Sloty
+Infirmary: Wound
+Sympathy Bonus: Infirmary, Influence Points, Mana a Gold
+Banish: Sloty
+Heal: Infirmary
+Move: Sloty
+Lock: Move, Cast a Spell
+
+## Barvy mágů
+Off-White Mage: Place a Mage
+Red Mage: Place a Mage, Wound, Mana a Gold
+Grey Mage: Place a Mage, Cast a Spell, Fast Action, Reaction
+Green Mage: Wound, Banish, Move
+Purple Mage: Place a Mage, Fast Action
+Blue Mage: Cast a Spell, Red Mage
+Limit Mages: Off-White Mage
+Postavení efektem: Red Mage
+
+## Stíny
+Shadow: Shadow slot
+Stínující Mage: Shadow, Red Mage, Blue Mage
+
+## Kouzla a zdroje
+Research: Cast a Spell
+Úrovně Spell: Research
+Starter Spell: Cast a Spell
+Draft a Draw: Research
+Nabídky karet: Draft a Draw, Setup Phase
+Buy: Mana a Gold, Použití Vault card, Nabídky karet
+Secret Supporter: Použití Supporter
+
+## Vyhodnocení
+Pořadí vyhodnocení: Konec kola, Sloty
+Odměna slotu: Pořadí vyhodnocení, Merit slot
+Stínový slot při vyhodnocení: Odměna slotu, Shadow
+Místo odměny 1 IP: Odměna slotu, Influence Points, Instant room
+Návrat domů: Odměna slotu, Instant room, Infirmary
+
+## Konec hry a hlasování
+Závěrečné hlasování: Consortium Voters, Návrat domů
+Voliči zdrojů: Závěrečné hlasování, Influence Points, Mark, Mana a Gold, Research
+Voliči karet: Závěrečné hlasování, Secret Supporter, Použití Vault card
+Voliči kateder: Závěrečné hlasování, Použití Supporter, Úrovně Spell, Starter Spell
+Most Research: Závěrečné hlasování, Úrovně Spell, Starter Spell
+Most Diversity: Závěrečné hlasování, Použití Supporter, Úrovně Spell
+Remíza u voliče: Závěrečné hlasování, Mark, Influence Points
+Druhý nejvíc: Remíza u voliče
+Remíza v hlasech: Závěrečné hlasování, Influence Points
+
+## Rozšíření
+Mancers of the University: Vzetí Bell Tower Offering, Voliči kateder
