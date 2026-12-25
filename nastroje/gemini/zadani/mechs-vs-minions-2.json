@@ -1,0 +1,60 @@
+{
+  "hra": "Mechs vs. Minions",
+  "styl": "veselá barevná steampunková fantasy, měděné roboty, tyrkysové krystaly, hravý kreslený styl; všechny postavy jsou vlastní, obecné",
+  "rekvizity": "malá vynálezkyně s růžovými culíky a brýlemi na čele (vždy stejná), sedí v kulatém měděném robotu Mech; malí fialoví zlobiví skřítci jako Minioni; karty jen s barevným symbolem",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Mechs vs. Minions – výběr karet, program, provedení, pohyb, příchod a útok Minionů",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "dvě řady po třech očíslovaných rámečcích, nad první řadou nápis Player Phase, nad druhou řadou nápis Minion Phase, dole tři menší rámečky v řadě bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Draft",
+        "text": "Vyberte si karty z nabídky.",
+        "videt": "karty se symboly"
+      },
+      {
+        "nadpis": "2 Program",
+        "text": "Všichni naráz vložte karty do řady.",
+        "videt": "řada pozic"
+      },
+      {
+        "nadpis": "3 Execute",
+        "text": "Mechy provedou své karty zleva doprava.",
+        "videt": "robot"
+      },
+      {
+        "nadpis": "4 Pohyb",
+        "text": "Minioni se pohnou podle mise.",
+        "videt": "běžící skřítci"
+      },
+      {
+        "nadpis": "5 Noví Minioni",
+        "text": "Přibudou na prázdná pole.",
+        "videt": "skřítek v portálu"
+      },
+      {
+        "nadpis": "6 Útok",
+        "text": "Každý Minion vedle Mecha dá 1 poškození.",
+        "videt": "skřítek u robota"
+      },
+      {
+        "nadpis": "Danger Phase",
+        "text": "Některé mise mají na konci ještě tuto fázi.",
+        "videt": "výstražný trojúhelník"
+      },
+      {
+        "nadpis": "Scrap",
+        "text": "Kartou z výběru opravíš Mecha nebo prohodíš pozice.",
+        "videt": "klíč na šrouby"
+      },
+      {
+        "nadpis": "Nové kolo",
+        "text": "First Player se posune o jednoho hráče.",
+        "videt": "kompas"
+      }
+    ],
+    "sipky": "přesně pět šipek: 1 → 2, 2 → 3, 3 → 4, 4 → 5, 5 → 6; ostatní rámečky jsou bez šipek",
+    "poznamka": "Mech vždy provede každou kartu celou."
+  }
+}

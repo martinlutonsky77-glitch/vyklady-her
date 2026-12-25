@@ -1,0 +1,39 @@
+{
+  "hra": "Small World",
+  "styl": "humorná fantasy, malý barevný svět s kopci, lesy a horami, veselé karikatury, sytá zelená, žlutá a fialová",
+  "rekvizity": "rozježený malý skřet se zelenou kůží, velkýma ušima a hnědou vestou (vždy stejný) a jeho stejně oblečení kamarádi; čtvercové žetony s obrázkem skřeta bez textu; velké zlaté mince",
+  "povolene": "6 + 2 = 8 v druhém panelu",
+  "alt": "Komiks Small World – první tah: výběr kombinace, 6 + 2 = 8 žetonů, První Dobytí, další dobývání, Kostka Posil a Mince",
+  "komiks": [
+    {
+      "nadpis": "Kombinace",
+      "videt": "Skřet ukazuje na sloupec šesti praporů s obrázky různých tvorů, sahá po horním.",
+      "veta": "Vybereš Rasu se Schopností. Horní kombinace je zdarma."
+    },
+    {
+      "nadpis": "Žetony Rasy",
+      "videt": "Nad skřetem je velký nápis 6 + 2 = 8, vedle něj stojí zástup skřetů.",
+      "veta": "Sečteš obě čísla a vezmeš si tolik žetonů."
+    },
+    {
+      "nadpis": "První Dobytí",
+      "videt": "Skřeti vystupují z okraje mapy na zelený kopec a zapichují prapor.",
+      "veta": "Začneš u okraje mapy. Prázdné území stojí 2 žetony."
+    },
+    {
+      "nadpis": "Další dobývání",
+      "videt": "Skřeti běží do sousedních kopců, odkud odchází jeden bručoun s rancem.",
+      "veta": "Kopce se Ztraceným Kmenem stojí 3 žetony."
+    },
+    {
+      "nadpis": "Kostka Posil",
+      "videt": "Skřet hází jednou velkou kostkou a drží si palce.",
+      "veta": "Když žetony nestačí, hoď při posledním pokusu kostkou."
+    },
+    {
+      "nadpis": "Vítězné Mince",
+      "videt": "Skřet sedí na kopci a objímá hromadu zlatých mincí.",
+      "veta": "Za každé své území dostaneš 1 Minci a k tomu bonusy."
+    }
+  ]
+}

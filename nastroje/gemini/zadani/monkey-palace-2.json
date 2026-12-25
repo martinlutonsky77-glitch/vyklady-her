@@ -1,0 +1,59 @@
+{
+  "hra": "Monkey Palace",
+  "styl": "veselá džungle, stavebnicový palác z plastových kostek, svěží zelená, písková a zlatá, hravý kreslený styl",
+  "rekvizity": "dvě hravé hnědé opičky, první s červeným šátkem (vždy stejná) a druhá s modrým šátkem (vždy stejná); plastové stavební kostky a oblouky pískové barvy, čtvercová zelená podložka s výstupky",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Monkey Palace – schodiště, ozdoba, kredity, karty, dodávky, bonusy a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře pět očíslovaných rámečků v řadě, pod nimi tři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Staircase",
+        "text": "Postav jedno schodiště z oblouků.",
+        "videt": "schodiště z oblouků"
+      },
+      {
+        "nadpis": "2 Ozdoba",
+        "text": "Na jeho konec dej barevnou kostku.",
+        "videt": "zelená kostka"
+      },
+      {
+        "nadpis": "3 Kredity",
+        "text": "Spočítej své Monkey Credits.",
+        "videt": "opičí mince"
+      },
+      {
+        "nadpis": "4 Karty",
+        "text": "Kup si za kredity Monkey Cards.",
+        "videt": "karty s opičkou"
+      },
+      {
+        "nadpis": "5 Dodávky",
+        "text": "Vezmi si kostky podle karet.",
+        "videt": "hromádka kostek"
+      },
+      {
+        "nadpis": "Bonus Card",
+        "text": "Za výšku aspoň 5 kostek máš 4 body.",
+        "videt": "vysoká věž"
+      },
+      {
+        "nadpis": "Trophy Card",
+        "text": "Zlatá ozdoba přivede opičku a 2 body.",
+        "videt": "zlatá kostka"
+      },
+      {
+        "nadpis": "Zakázáno",
+        "text": "Oblouk nesmí stát přímo na oblouku.",
+        "videt": "dva oblouky a křížek"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Když dojde jeden druh kostek, dohrajte kolo a sečtěte banánové body.",
+        "videt": "banány"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; ostatní rámečky jsou bez šipek"
+  }
+}

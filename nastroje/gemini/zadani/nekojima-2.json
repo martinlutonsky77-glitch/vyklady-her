@@ -1,0 +1,50 @@
+{
+  "hra": "Nekojima",
+  "styl": "japonský ostrov koček, pastelové nebe, dřevěné sloupy a barevné provázky, něžný ilustrovaný styl",
+  "rekvizity": "dívka s krátkými černými vlasy v červeném tričku (vždy stejná) a chlapec v modrém tričku (vždy stejný); kulatá herní deska se čtyřmi barevnými čtvrtinami; dřevěné sloupky spojené vždy po dvou jedním barevným provázkem; malé dřevěné černé kočičky",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Nekojima – hod, stavba, kontrola a rozhodnutí, jestli hra končí",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi široký rámeček s otázkou bez čísla, dole tři menší rámečky v řadě bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Hod",
+        "text": "Kostky určí 2 čtvrti.",
+        "videt": "dvě kostky"
+      },
+      {
+        "nadpis": "2 Stavba",
+        "text": "Vytáhni kostičku, postav denchuu a pověs kočky.",
+        "videt": "dva sloupky s provázkem"
+      },
+      {
+        "nadpis": "3 Kontrola",
+        "text": "Nic se nesmí dotýkat a přesahovat.",
+        "videt": "lupa"
+      },
+      {
+        "nadpis": "Spadlo něco?",
+        "text": "Ano: hra končí. Ne: hraje další hráč.",
+        "videt": "nakloněný sloupek"
+      },
+      {
+        "nadpis": "Kabely",
+        "text": "Růžový je krátký, bílý střední a modrý dlouhý.",
+        "videt": "tři provázky různé délky"
+      },
+      {
+        "nadpis": "Černá kostička",
+        "text": "Nech si ji a táhni dál. Přinese kočku.",
+        "videt": "černá kostička a kočka"
+      },
+      {
+        "nadpis": "Spolu, nebo proti sobě",
+        "text": "Spolu plníte 7 úrovní, proti sobě prohraje ten, kdo stavbu shodí.",
+        "videt": "dvě děti"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → rámeček s otázkou; ostatní rámečky jsou bez šipek",
+    "poznamka": "Sahej jen na sloupky, nikdy na kabel."
+  }
+}

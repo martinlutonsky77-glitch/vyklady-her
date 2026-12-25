@@ -1,0 +1,38 @@
+{
+  "hra": "superhrdinská karetní hra",
+  "styl": "veselý komiks s vlastními, nově vymyšlenými hrdiny, noční velkoměsto, silné obrysy, tyrkysová, fialová a žlutá",
+  "rekvizity": "nově vymyšlená hrdinka s dlouhým tmavým copem, v tyrkysovém obleku s krátkým žlutým pláštěm, bez znaku a bez masky (vždy stejná); nově vymyšlený padouch, obrovský kamenný obr s mechem na ramenou (vždy stejný); karty s obrázky bez textu; žádné postavy ani znaky ze skutečných komiksů",
+  "alt": "Komiks Marvel Champions – první tah: Change form, zahrání karty, Basic attack, konec tahu, Villain phase a obrana; postavy jsou obecné",
+  "komiks": [
+    {
+      "nadpis": "Change form",
+      "videt": "Žena s dlouhým tmavým copem v civilní mikině se v záři mění v hrdinku v tyrkysovém obleku.",
+      "veta": "Začínáš jako Alter-Ego a změníš podobu na Hero."
+    },
+    {
+      "nadpis": "Zahraj kartu",
+      "videt": "Hrdinka pokládá jednu kartu na stůl a druhou odhazuje na hromádku.",
+      "veta": "Kartu z ruky zaplatíš odhozením jiných karet."
+    },
+    {
+      "nadpis": "Basic attack",
+      "videt": "Hrdinka skáče a žlutě zářící pěstí zasahuje rameno kamenného obra.",
+      "veta": "Hrdinka se vyčerpá a dá padouchovi 2 Damage."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Hrdinka stojí na střeše a drží vějíř přesně pěti karet.",
+      "veta": "Dobereš do 5 karet a všechny vyčerpané karty se obnoví."
+    },
+    {
+      "nadpis": "Villain phase",
+      "videt": "Kamenný obr dupe ulicí, nad městem se stahují temné mraky.",
+      "veta": "Na Main Scheme přibude Threat a padouch se aktivuje."
+    },
+    {
+      "nadpis": "Obrana",
+      "videt": "Hrdinka se žlutě zářícím štítem ze světla zastavuje kamenného obra.",
+      "veta": "Jsi Hero, tak padouch útočí. Můžeš se bránit."
+    }
+  ]
+}

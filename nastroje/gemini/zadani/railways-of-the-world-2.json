@@ -1,0 +1,55 @@
+{
+  "hra": "Railways of the World",
+  "styl": "Amerika 19. století, parní lokomotivy, sépiová, tmavě zelená a mosazná, starý železniční plakát",
+  "rekvizity": "železniční podnikatelka v tmavě zeleném kabátu a malém klobouku (vždy stejná); malá zelená parní lokomotiva; barevné dřevěné kostky zboží",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Railways of the World – dražba, tři kola akcí, příjem a úroky, ekonomika a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Dražba",
+        "text": "Vydražte, kdo bude hrát první.",
+        "videt": "kladívko"
+      },
+      {
+        "nadpis": "2 Akce",
+        "text": "Hrajte 3 kola akcí. V každém má každý 1 akci.",
+        "videt": "lokomotiva"
+      },
+      {
+        "nadpis": "3 Příjem a úroky",
+        "text": "Vezmi příjem a zaplať 1 000 za každý Bond.",
+        "videt": "bankovky"
+      },
+      {
+        "nadpis": "Bond",
+        "text": "Dá ti 5 000. Splatit nejde a na konci bere 1 bod.",
+        "videt": "listina"
+      },
+      {
+        "nadpis": "Build Track",
+        "text": "Postav až 4 dílky trati.",
+        "videt": "koleje"
+      },
+      {
+        "nadpis": "Deliver Goods",
+        "text": "Odvez kostku do města její barvy.",
+        "videt": "červená kostka"
+      },
+      {
+        "nadpis": "Upgrade Engine",
+        "text": "Lepší lokomotiva uveze zboží dál.",
+        "videt": "lokomotiva"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Až dojdou žetony prázdných měst, dohrajte kolo a zahrajte ještě jedno celé.",
+        "videt": "nádraží"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Za každý svůj Link v dodávce získáš 1 bod."
+  }
+}

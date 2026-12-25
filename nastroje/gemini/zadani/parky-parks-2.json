@@ -1,0 +1,50 @@
+{
+  "hra": "Parky",
+  "styl": "plakáty národních parků, klidná krajina, hory, lesy a jezera, teplá oranžová, borovicová zelená a nebeská modrá, plochý retro styl",
+  "rekvizity": "turistka s krátkými rezavými vlasy, zeleným batohem a žlutou bundou (vždy stejná); dřevěné žetony tvaru stromu, hory, slunce a kapky vody; karty parků s obrázky krajiny bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma období ve hře Parky – 6 kroků od sestavení stezky po další období",
+  "schema": {
+    "nadpis": "Období v jednom obrázku",
+    "usporadani": "dvě řady po třech očíslovaných rámečcích, dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Stezka",
+        "text": "Odkryj kartu období, postav stezku a rozlož počasí.",
+        "videt": "řada dílků stezky"
+      },
+      {
+        "nadpis": "2 Tahy",
+        "text": "Posuň turistu doprava a proveď akci lokace.",
+        "videt": "turistka na cestě"
+      },
+      {
+        "nadpis": "3 Cíl",
+        "text": "Vyber jedno: rezervace, vybavení, nebo návštěva parku.",
+        "videt": "vyhlídka"
+      },
+      {
+        "nadpis": "4 Poslední turista",
+        "text": "Jde rovnou do cíle a období končí.",
+        "videt": "osamělá postava s batohem"
+      },
+      {
+        "nadpis": "5 Úklid",
+        "text": "Vyfoť za 1 žeton, máš-li fotoaparát. Čutory se vyprázdní.",
+        "videt": "fotoaparát a čutora"
+      },
+      {
+        "nadpis": "6 Další období",
+        "text": "Turisté jdou na start. Nová stezka je o 1 lokaci delší.",
+        "videt": "východ slunce"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 4. období sečti parky, fotky, kartu roku a žeton prvního turisty.",
+        "videt": "hory při západu slunce"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3 v horní řadě a 4 → 5, 5 → 6 v dolní řadě; mezi řadami žádná šipka není",
+    "poznamka": "Na konci tahu smíš mít nejvýš 12 žetonů."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "hra": "Krycí jména: Duet",
+  "styl": "elegantní špionážní retro 60. let, noční město, tyrkysová, béžová a zelená, čistý plakátový styl",
+  "rekvizity": "agentka s hnědým mikádem v béžovém trenčkotu (vždy stejná, napovídá); agent s černým knírkem v tmavě zeleném klobouku a saku (vždy stejný, hádá); béžové karty se slovy na stole; zelené karty agentů s obrázkem postavy; kulatý žeton času",
+  "povolene": "slova KARKULKA a CIHLA na kartách na stole; bublina „červená: 3“ v prvním panelu",
+  "alt": "Komiks Krycí jména: Duet – nápověda červená: 3, správný tip Karkulka, chybný tip Cihla, žeton času a druhé kolo",
+  "komiks": [
+    {
+      "nadpis": "Nápověda",
+      "videt": "Agentka sedí naproti agentovi a říká bublinu „červená: 3“. Na stole leží karty KARKULKA a CIHLA.",
+      "veta": "Řekneš jedno slovo a číslo, na kolik slov míříš."
+    },
+    {
+      "nadpis": "První tip",
+      "videt": "Agent se dotýká prstem karty KARKULKA.",
+      "veta": "Spoluhráč se dotkne slova. Na tvé straně je zelené."
+    },
+    {
+      "nadpis": "Agent nalezen",
+      "videt": "Na stole leží zelená karta s obrázkem tajného agenta, vedle ní karta CIHLA. Agentka se usmívá.",
+      "veta": "Slovo zakryješ kartou agenta a spoluhráč hádá dál."
+    },
+    {
+      "nadpis": "Chybný tip",
+      "videt": "Na kartě CIHLA leží jeden kulatý béžový žeton s obrázkem chodce, agent se plácá do čela.",
+      "veta": "Cihla je kolemjdoucí. Žeton času jde na ni a kolo končí."
+    },
+    {
+      "nadpis": "Role se střídají",
+      "videt": "Agent v zeleném klobouku teď ukazuje jeden prst nahoru a agentka přemýšlí nad kartami.",
+      "veta": "Ve druhém kole napovídá spoluhráč a hádáš ty."
+    },
+    {
+      "nadpis": "Dost tipů",
+      "videt": "Agentka si bere k sobě jeden kulatý žeton s obrázkem složky.",
+      "veta": "Po správném tipu smíš skončit a vzít si žeton času."
+    }
+  ]
+}

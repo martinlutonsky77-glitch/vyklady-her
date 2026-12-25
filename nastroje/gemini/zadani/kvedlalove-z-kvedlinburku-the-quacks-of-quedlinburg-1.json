@@ -1,0 +1,38 @@
+{
+  "hra": "Kvedlalové z Kvedlinburku",
+  "styl": "veselá středověká pouť, pestré stany, bublající kotlíky, zelená, fialová a teplá oranžová, humorný malovaný styl",
+  "rekvizity": "obtloustlý šarlatán s kudrnatým zrzavým knírem ve fialovém klobouku a zeleném kabátě (vždy stejný); velký černý kotlík se spirálou políček uvnitř; plátěný sáček; kulaté barevné žetony přísad bez textu",
+  "alt": "Komiks Kvedlalové z Kvedlinburku – první tah: karta jasnozření, losování žetonu, položení, rozhodnutí, výbuch a konec vaření",
+  "komiks": [
+    {
+      "nadpis": "Karta jasnozření",
+      "videt": "Šarlatán otáčí jednu kartu s obrázkem křišťálové koule, za ním jsou stany pouti.",
+      "veta": "Začínající hráč otočí kartu a přečte ji všem."
+    },
+    {
+      "nadpis": "Losuj žeton",
+      "videt": "Šarlatán má ruku zabořenou v plátěném sáčku a zavírá oči.",
+      "veta": "Naslepo vytáhneš ze sáčku jeden žeton."
+    },
+    {
+      "nadpis": "Polož ho",
+      "videt": "Šarlatán pokládá jeden oranžový kulatý žeton na spirálu políček v kotlíku.",
+      "veta": "Posuneš ho o tolik polí, kolik je jeho hodnota."
+    },
+    {
+      "nadpis": "Dál, nebo dost?",
+      "videt": "Šarlatán si mne bradu, v jedné ruce drží sáček, kotlík před ním bublá.",
+      "veta": "Po každém žetonu se rozhodneš, jestli losuješ dál."
+    },
+    {
+      "nadpis": "Pozor na výbuch",
+      "videt": "Z kotlíku stříká zelená pěna a kouř, šarlatán uskakuje a drží si klobouk.",
+      "veta": "Bílé žetony v součtu 8 a víc znamenají výbuch."
+    },
+    {
+      "nadpis": "Konec vaření",
+      "videt": "Šarlatán spokojeně ukazuje na klidný kotlík plný barevných žetonů.",
+      "veta": "Skončíš včas a vyhodnotíš první volné pole."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Mechs vs. Minions",
+  "styl": "veselá barevná steampunková fantasy, měděné roboty, tyrkysové krystaly, hravý kreslený styl; všechny postavy jsou vlastní, obecné",
+  "rekvizity": "malá vynálezkyně s růžovými culíky a brýlemi na čele (vždy stejná), sedí v kulatém měděném robotu Mech; malí fialoví zlobiví skřítci jako Minioni; karty jen s barevným symbolem",
+  "alt": "Komiks Mechs vs. Minions – tutoriál: Draft, Program, Execute, krystaly, výbuch a karta poškození",
+  "komiks": [
+    {
+      "nadpis": "Draft",
+      "videt": "Kolem stolu se vybírá z řady přesně pěti karet, vynálezkyně bere jednu z nich.",
+      "veta": "Z 5 karet si postupně vyberete 4."
+    },
+    {
+      "nadpis": "Program",
+      "videt": "Vynálezkyně vkládá kartu se symbolem plamene do dlouhé řady prázdných pozic.",
+      "veta": "Vlož karty do své Command Line."
+    },
+    {
+      "nadpis": "Execute",
+      "videt": "Měděný Mech s vynálezkyní dělá velký krok vpřed, za ním se zvedá pára.",
+      "veta": "Mech provede všechny karty popořadě zleva doprava."
+    },
+    {
+      "nadpis": "Krystaly",
+      "videt": "Mech šlape na malý tyrkysový krystal, který se rozpadá na střípky.",
+      "veta": "Rozbijte všechny 4 krystaly."
+    },
+    {
+      "nadpis": "Výbuch",
+      "videt": "Oblak barevného kouře a jisker, Mech se kutálí po zemi a vynálezkyně má rozčepýřené culíky.",
+      "veta": "Po posledním krystalu přijde velký výbuch."
+    },
+    {
+      "nadpis": "Damage Card",
+      "videt": "Mechovi od nohy odlétá jeden šroubek, vynálezkyně drží jednu kartu a mračí se.",
+      "veta": "Za poškození si lízni Damage Card."
+    }
+  ]
+}

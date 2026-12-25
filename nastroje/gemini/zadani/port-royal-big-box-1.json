@@ -1,0 +1,38 @@
+{
+  "hra": "Port Royal: Big Box",
+  "styl": "karibský přístav v 17. století, tyrkysové moře, teplé slunce, dřevěná mola, veselý malovaný styl",
+  "rekvizity": "obchodnice v červeném šátku a bílé halence (vždy stejná) a její soupeř v modrém kabátě (vždy stejný); karty s obrázky lodí a postav bez textu; zlaté mince",
+  "alt": "Komiks Port Royal – první tah: otáčení karet, dvě stejné barvy lodí, šavle, braní karty, pasivní hráč a úklid",
+  "komiks": [
+    {
+      "nadpis": "Otáčej karty",
+      "videt": "Obchodnice otáčí z balíčku kartu a pokládá ji do řady, kde už leží karta s modrou lodí a karta se žlutou lodí.",
+      "veta": "Otáčej karty do přístavu, dokud chceš."
+    },
+    {
+      "nadpis": "Bez šavlí",
+      "videt": "Na stole leží dvě karty se stejnou modrou lodí. Obchodnice se chytá za hlavu.",
+      "veta": "Druhá loď stejné barvy? Přijdeš o celý přístav."
+    },
+    {
+      "nadpis": "Se šavlemi",
+      "videt": "Vedle obchodnice stojí usměvavý námořník se šavlí u pasu a jedna modrá loď odplouvá z přístavu pryč.",
+      "veta": "Máš-li dost šavlí, loď odeženeš a pokračuješ."
+    },
+    {
+      "nadpis": "Vezmi kartu",
+      "videt": "Obchodnice si bere z řady jednu kartu se žlutou lodí a vedle ní leží dvě zlaté mince.",
+      "veta": "Vezmi 1 kartu. Loď ti dá mince, postavu zaplatíš."
+    },
+    {
+      "nadpis": "Pasivní hráč",
+      "videt": "Soupeř v modrém kabátě si bere jednu kartu a podává obchodnici jednu zlatou minci.",
+      "veta": "Soupeř si smí vzít 1 kartu a dá ti za ni 1 minci."
+    },
+    {
+      "nadpis": "Úklid",
+      "videt": "Obchodnice odkládá zbylé karty na hromádku a ukazuje na soupeře.",
+      "veta": "Zbylé karty odhoď. Na tahu je další hráč."
+    }
+  ]
+}

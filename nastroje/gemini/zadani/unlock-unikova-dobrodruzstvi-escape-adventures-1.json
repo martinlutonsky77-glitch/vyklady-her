@@ -1,0 +1,39 @@
+{
+  "hra": "Unlock! Úniková dobrodružství",
+  "styl": "napínavá detektivní místnost, tmavě modrá a teplá žlutá, světlo lampy, komiksový styl",
+  "rekvizity": "badatelka s brýlemi a krátkými černými vlasy v hořčicovém svetru (vždy stejná) a její kamarád ve vínové mikině (vždy stejný); velké karty s číslem na rubu; mobil s odpočtem bez číslic",
+  "povolene": "čísla 11, 35 a 46 jen na kartách tam, kde to panel popisuje",
+  "alt": "Komiks Unlock! – start, prohlídka místnosti, spojení předmětů, odhození, stroj a kód",
+  "komiks": [
+    {
+      "nadpis": "Start",
+      "videt": "Badatelka spouští aplikaci na mobilu, kamarád otáčí první velkou kartu.",
+      "veta": "Přečtěte první kartu, spusťte čas a kartu otočte."
+    },
+    {
+      "nadpis": "Místnost",
+      "videt": "Oba si prohlížejí velkou kartu s obrázkem tajemné místnosti s komodou a obrazem.",
+      "veta": "Hledejte v obrázku čísla a berte karty se stejným číslem."
+    },
+    {
+      "nadpis": "Spojení",
+      "videt": "Badatelka drží vedle sebe dvě karty: vlevo klíč s číslem 11, vpravo zamčená skříňka s číslem 35.",
+      "veta": "Červené a modré číslo sečtěte: 11 + 35 = 46."
+    },
+    {
+      "nadpis": "Nová karta",
+      "videt": "Kamarád otáčí kartu s číslem 46, na druhé straně je otevřená skříňka. Badatelka odkládá klíč.",
+      "veta": "Vezměte kartu 46. Přeškrtnuté karty odhoďte."
+    },
+    {
+      "nadpis": "Stroj",
+      "videt": "Na kartě je starý stroj s pákami a budíky, oba nad ním přemýšlejí.",
+      "veta": "U stroje najděte správná čísla, nebo použijte aplikaci."
+    },
+    {
+      "nadpis": "Kód",
+      "videt": "Badatelka zadává na mobilu kód a za nimi se otevírají dveře do světla.",
+      "veta": "Zadejte poslední kód. Zastaví čas a jste venku."
+    }
+  ]
+}

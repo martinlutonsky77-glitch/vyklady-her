@@ -1,0 +1,38 @@
+{
+  "hra": "Obsession (Posedlost)",
+  "styl": "viktoriánské anglické sídlo, tlumená zelená, krémová a starorůžová, jemný akvarel",
+  "rekvizity": "paní domu v tmavě zelených šatech s hnědým drdolem (vždy stejná); komorník v černém fraku a komorná v černých šatech s bílou zástěrou; čtvercové dlaždice s obrázky pokojů a zahrad bez textu",
+  "alt": "Komiks Obsession – první tah: výběr akce, hosté, obsluha, přízně, nákup dlaždice a úklid",
+  "komiks": [
+    {
+      "nadpis": "Vyber akci",
+      "videt": "Paní domu si vybírá jednu dlaždici s růžovou zahradou z řady pěti dlaždic.",
+      "veta": "Vyber dlaždici, na kterou ti stačí pověst."
+    },
+    {
+      "nadpis": "Pozvi hosty",
+      "videt": "Paní domu vítá u dveří sídla elegantní dámu a pána v cylindru.",
+      "veta": "Z ruky zahraj hosty, které dlaždice žádá."
+    },
+    {
+      "nadpis": "Obsluha",
+      "videt": "Komorník nese stříbrný tác s čajem a komorná stojí vedle něj u stolku.",
+      "veta": "Na dlaždici i ke každému hostovi dej správného sluhu."
+    },
+    {
+      "nadpis": "Přízně",
+      "videt": "Paní domu dostává od pána v cylindru měšec, dáma se uctivě usmívá.",
+      "veta": "Vezmi si přízně: nejdřív libry, potom pověst a nové hosty."
+    },
+    {
+      "nadpis": "Nákup",
+      "videt": "Paní domu ukazuje staviteli s plánem na jednu novou dlaždici s hudebním salonem.",
+      "veta": "Potom smíš koupit 1 dlaždici na stavitelském trhu."
+    },
+    {
+      "nadpis": "Úklid",
+      "videt": "Komorník a komorná odpočívají na lavici v kuchyni, na stole leží dlaždice s růží.",
+      "veta": "Sluhové odpočívají a dlaždici poprvé otočíš na růži."
+    }
+  ]
+}

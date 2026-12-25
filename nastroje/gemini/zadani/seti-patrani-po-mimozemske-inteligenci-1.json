@@ -1,0 +1,38 @@
+{
+  "hra": "SETI: Pátrání po mimozemské inteligenci",
+  "styl": "moderní vesmírná agentura, tmavě modré noční nebe, bílé radioteleskopy, oranžové a tyrkysové doplňky, čistá realistická ilustrace",
+  "rekvizity": "vědkyně s krátkými černými vlasy v tyrkysové bundě (vždy stejná); malá stříbrná sonda se dvěma solárními panely (vždy stejná); karty bez textu",
+  "alt": "Komiks SETI – první tah: příjem, start sondy, pohyb, karta za bonus, konec tahu a pasování",
+  "komiks": [
+    {
+      "nadpis": "Začátek",
+      "videt": "Vědkyně sedí u stolu s kartami a zasouvá jednu kartu pod okraj své desky.",
+      "veta": "Jednu kartu zasuneš pod základní příjem."
+    },
+    {
+      "nadpis": "Start sondy",
+      "videt": "Raketa startuje od modré Země, na špičce nese stříbrnou sondu.",
+      "veta": "Zaplatíš 2 kredity a položíš sondu na Zemi."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Sonda letí temným vesmírem a Země zůstává kousek za ní.",
+      "veta": "Za 1 energii posuneš sondu na sousední pole."
+    },
+    {
+      "nadpis": "Karta za bonus",
+      "videt": "Vědkyně odhazuje jednu kartu a z jejího levého horního rohu vychází malá záře.",
+      "veta": "Smíš odhodit kartu a získat bonus z jejího rohu."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Vědkyně se opírá v křesle a na druhé straně stolu otáčí jednu kartu bílý robot, její rival.",
+      "veta": "Zkontroluješ milníky a rival odhalí svou akční kartu."
+    },
+    {
+      "nadpis": "Pasování",
+      "videt": "Vědkyně drží v ruce čtyři karty a před ní se otáčí kulatý model Sluneční soustavy.",
+      "veta": "Pasuješ a necháš si 4 karty. První otočí Sluneční soustavou."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "hra": "Nidavellir",
+  "styl": "podzemní trpasličí království, kamenné síně, svit loučí a zlata, tmavě modrá, měděná a zlatá, malovaný styl",
+  "rekvizity": "trpasličí vládkyně se dvěma světlými copy a zlatou korunkou ve vínových šatech (vždy stejná); soupeř je trpaslík s dlouhým černým vousem v modré tunice (vždy stejný); karty trpaslíků s obrázky bez textu; velké zlaté mince bez čísel; dřevěné vývěsní štíty krčem bez nápisů",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Nidavellir – příchod, nabídky, tři krčmy a konec kola",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě s nadpisem V každé krčmě, dole dva rámečky vedle sebe",
+    "ramecky": [
+      {
+        "nadpis": "1 Příchod",
+        "text": "Vyložte karty pod tři krčmy.",
+        "videt": "tři vývěsní štíty"
+      },
+      {
+        "nadpis": "2 Nabídky",
+        "text": "Na každou krčmu 1 zlaťák lícem dolů, 2 do měšce.",
+        "videt": "mince a měšec"
+      },
+      {
+        "nadpis": "3 Tři krčmy",
+        "text": "Vyhodnoťte je jednu po druhé.",
+        "videt": "dveře krčmy"
+      },
+      {
+        "nadpis": "4 Konec kola",
+        "text": "Vezměte si zlaťáky zpět.",
+        "videt": "hromádka mincí"
+      },
+      {
+        "nadpis": "Odkryj",
+        "text": "Nejvyšší nabídka hraje první, shodu řeší drahokam.",
+        "videt": "mince a drahokam"
+      },
+      {
+        "nadpis": "Vyber",
+        "text": "Vezmi 1 kartu do svého sloupku.",
+        "videt": "karta trpaslíka"
+      },
+      {
+        "nadpis": "Hrdina",
+        "text": "Za řadu 5 různých praporků.",
+        "videt": "hrdinka ve zbroji"
+      },
+      {
+        "nadpis": "Zlaťák 0",
+        "text": "Vylepši zlaťák z měšce.",
+        "videt": "zářivá mince"
+      },
+      {
+        "nadpis": "Po 1. věku",
+        "text": "Kdo má v povolání nejvíc praporků, získá vyznamenání.",
+        "videt": "medaile"
+      },
+      {
+        "nadpis": "Po 2. věku",
+        "text": "Sečtěte statečnost. Nejvyšší vyhrává.",
+        "videt": "zlatá koruna"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Po shodě nabídek si hráči vymění drahokamy."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "hra": "Nemesis: Retaliation",
+  "styl": "temná vesmírná základna, ocelově modrá, zelené světlo a oranžové výstrahy, napínavý sci-fi komiks bez krve",
+  "rekvizity": "průzkumnice v šedém skafandru s oranžovými pruhy a krátkými světlými vlasy (vždy stejná); šestiúhelníkové místnosti spojené chodbami; karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Nemesis: Retaliation – čtyři fáze, akce a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Hráči",
+        "text": "V tahu máš 2 akce, pak ubývá kyslík.",
+        "videt": "průzkumnice"
+      },
+      {
+        "nadpis": "2 Vetřelci",
+        "text": "Hoří? Dostanou zásah. Pak útočí.",
+        "videt": "stín s drápy"
+      },
+      {
+        "nadpis": "3 Události",
+        "text": "Otočte kartu a vytáhněte žeton ze sáčku.",
+        "videt": "výstražné světlo"
+      },
+      {
+        "nadpis": "4 Úklid",
+        "text": "Doberte do 5 karet a posuňte kolo.",
+        "videt": "karty"
+      },
+      {
+        "nadpis": "Pohyb",
+        "text": "Stojí 1 kartu a pak házíš na hluk.",
+        "videt": "chodba"
+      },
+      {
+        "nadpis": "Opatrný pohyb",
+        "text": "Stojí 2 karty.",
+        "videt": "tichá bota"
+      },
+      {
+        "nadpis": "Hluk podruhé",
+        "text": "Kde už značka hluku je, objeví se vetřelci.",
+        "videt": "zvuková vlna"
+      },
+      {
+        "nadpis": "Kolo 10",
+        "text": "Přiletí záchranný modul.",
+        "videt": "přistávací loď"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Nejpozději po 14. kole. Splň svůj cíl, dostaň se do bezpečí a přežij kontrolu nákazy.",
+        "videt": "loď odlétá"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Kyslík ubývá jen tam, kde nefunguje podpora života."
+  }
+}

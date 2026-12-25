@@ -1,0 +1,55 @@
+{
+  "hra": "Pustina (Outlive)",
+  "styl": "postapokalyptická krajina, rezavá, šedozelená a oranžový západ slunce, opuštěný lunapark, komiksový styl bez násilí",
+  "rekvizity": "hrdinka se zrzavým copem a batohem v zelené bundě (vždy stejná) a soupeřův hrdina v modré bundě s čepicí (vždy stejný); podzemní kryt s místnostmi",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Pustina – úsvit, den, noc a závěrečné body",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Úsvit",
+        "text": "Doplňte místa, loď i města.",
+        "videt": "východ slunce"
+      },
+      {
+        "nadpis": "2 Den",
+        "text": "Událost, pak hýbej hrdiny po jednom.",
+        "videt": "kráčející hrdinka"
+      },
+      {
+        "nadpis": "3 Noc",
+        "text": "Vyhodnoťte 7 kroků noci.",
+        "videt": "měsíc nad krytem"
+      },
+      {
+        "nadpis": "Hrdina",
+        "text": "Pohyb, nátlak a akce podle síly.",
+        "videt": "batoh"
+      },
+      {
+        "nadpis": "Krmení a radiace",
+        "text": "Zaplať jídlo a ustůj radiaci.",
+        "videt": "konzervy"
+      },
+      {
+        "nadpis": "Nábor a stavba",
+        "text": "Přijmi přeživší a stavěj místnosti.",
+        "videt": "kladivo"
+      },
+      {
+        "nadpis": "Oprava a zkažení",
+        "text": "Oprav vybavení. Maso se zkazí.",
+        "videt": "klíč na šrouby"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 6. noci sečtěte body přežití. Vyhraje nejvíc bodů.",
+        "videt": "kryt s rodinou"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Na jednom místě smíš mít jen 1 svého hrdinu."
+  }
+}

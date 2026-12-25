@@ -1,0 +1,38 @@
+{
+  "hra": "Pustina (Outlive)",
+  "styl": "postapokalyptická krajina, rezavá, šedozelená a oranžový západ slunce, opuštěný lunapark, komiksový styl bez násilí",
+  "rekvizity": "hrdinka se zrzavým copem a batohem v zelené bundě (vždy stejná) a soupeřův hrdina v modré bundě s čepicí (vždy stejný); podzemní kryt s místnostmi",
+  "alt": "Komiks Pustina – úsvit, událost, pohyb, nátlak, akce a noc",
+  "komiks": [
+    {
+      "nadpis": "Úsvit",
+      "videt": "Východ slunce nad lesem, na mapě leží kousky dřeva, konzervy a kanystry vody.",
+      "veta": "Doplňte suroviny na všechna místa."
+    },
+    {
+      "nadpis": "Událost",
+      "videt": "Hrdinka otáčí jednu kartu, v dálce za ní hoří kus lesa.",
+      "veta": "Otočte kartu události. Platí, dokud ji někdo nezažehná."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Hrdinka s batohem kráčí po staré silnici k lesu.",
+      "veta": "Pošli hrdinu o 1 až 2 místa dál."
+    },
+    {
+      "nadpis": "Nátlak",
+      "videt": "Hrdinka stojí v lese naproti hrdinovi v modré bundě, ten jí neochotně podává jedno poleno.",
+      "veta": "Slabšího hrdinu přitlač. Zaplatí ti za rozdíl sil."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Hrdinka nese v náručí přesně čtyři polena.",
+      "veta": "Máš tolik akcí, jakou má hrdina sílu. Síla 4 dá 4 dřeva."
+    },
+    {
+      "nadpis": "Noc",
+      "videt": "Rodina přeživších večeří v podzemním krytu u lampy.",
+      "veta": "V noci nakrm přeživší a ustůj radiaci."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "hra": "Raiders of the North Sea",
+  "styl": "severská osada u fjordu, studená modrá a šedá, teplé světlo ohňů, dřevěné domy, výrazná kreslená ilustrace s hranatými postavami",
+  "rekvizity": "náčelnice s rusými copy v zeleném plášti (vždy stejná); dřevěné figurky dělníků: černá, šedá a bílá; dlouhá loď s pruhovanou plachtou",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Raiders of the North Sea – ve vesnici položit a zvednout dělníka, nebo nájezd",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "dva sloupce vedle sebe: vlevo sloupec Vesnice se dvěma rámečky pod sebou, vpravo sloupec Nájezd se třemi rámečky pod sebou; pod nimi řada tří menších rámečků; žádný rámeček nemá číslo",
+    "ramecky": [
+      {
+        "nadpis": "Vesnice: polož",
+        "text": "Polož dělníka na volnou budovu a proveď akci.",
+        "videt": "figurka u domu"
+      },
+      {
+        "nadpis": "Vesnice: zvedni",
+        "text": "Zvedni jiného dělníka a proveď jeho akci.",
+        "videt": "ruka s figurkou"
+      },
+      {
+        "nadpis": "Nájezd: zaplať",
+        "text": "Potřebuješ posádku, zásoby a správného dělníka.",
+        "videt": "loď a pytle"
+      },
+      {
+        "nadpis": "Nájezd: síla",
+        "text": "Sečti kostky, posádku a zbroj. Podle síly máš body.",
+        "videt": "dvě kostky a helma"
+      },
+      {
+        "nadpis": "Nájezd: kořist",
+        "text": "Vezmi kořist a dělníka z místa. Svého tam necháš.",
+        "videt": "truhla"
+      },
+      {
+        "nadpis": "Valkýra",
+        "text": "Jeden člen posádky zemře a ty postoupíš na stopě.",
+        "videt": "okřídlená helma"
+      },
+      {
+        "nadpis": "Limity",
+        "text": "Na konci tahu smíš mít nejvýš 8 stříbra, zásob i karet.",
+        "videt": "mince a karty"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Zbude 1 pevnost, nebo dojdou Valkýry či oběti. Každý má ještě 1 tah.",
+        "videt": "pevnost"
+      }
+    ],
+    "sipky": "přesně tři šipky: Vesnice: polož → Vesnice: zvedni, Nájezd: zaplať → Nájezd: síla, Nájezd: síla → Nájezd: kořist; mezi sloupci žádná šipka",
+    "poznamka": "V tahu uděláš buď práci ve vesnici, nebo nájezd."
+  }
+}

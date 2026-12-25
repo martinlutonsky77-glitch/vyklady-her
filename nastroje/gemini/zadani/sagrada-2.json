@@ -1,0 +1,60 @@
+{
+  "hra": "Sagrada",
+  "styl": "barevné vitráže v barcelonské bazilice, světlo dopadající sklem, červená, modrá, zelená, žlutá a fialová, čistý malovaný styl",
+  "rekvizity": "sklářka s hnědým drdolem v modré zástěře (vždy stejná); průhledné barevné šestistěnné kostky; okenní rám s mřížkou políček, pět sloupců a čtyři řady",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Sagrada – hod, výběr, položení, zbytek na počítadlo, 10 kol a bodování",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě, dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "1 Hod",
+        "text": "Hoď 2 kostkami za hráče a 1 navíc, v sólu 4.",
+        "videt": "kostky a sáček"
+      },
+      {
+        "nadpis": "2 Vyber",
+        "text": "Vezmi si 1 kostku. V kole máš 2 tahy.",
+        "videt": "ruka s kostkou"
+      },
+      {
+        "nadpis": "3 Polož",
+        "text": "Vedle jiné kostky, stranou nebo rohem.",
+        "videt": "okenní rám"
+      },
+      {
+        "nadpis": "4 Konec kola",
+        "text": "Zbytek dej na počítadlo kol.",
+        "videt": "lišta s kostkami"
+      },
+      {
+        "nadpis": "Políčko",
+        "text": "Barevné chce svou barvu, číselné svou hodnotu, bílé cokoli.",
+        "videt": "tři políčka"
+      },
+      {
+        "nadpis": "Zlaté pravidlo",
+        "text": "Stejná barva ani hodnota nesmí sousedit stranou.",
+        "videt": "dvě různé kostky"
+      },
+      {
+        "nadpis": "Nářadí",
+        "text": "V tahu smíš použít 1 kartu nářadí.",
+        "videt": "kleště a kladívko"
+      },
+      {
+        "nadpis": "Body",
+        "text": "Přinesou je společné úkoly a tvůj osobní úkol.",
+        "videt": "svitek"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 10. kole sečti body. Každé prázdné políčko body ubírá.",
+        "videt": "hotová vitráž"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Hraje se 10 kol."
+  }
+}

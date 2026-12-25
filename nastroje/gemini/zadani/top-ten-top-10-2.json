@@ -1,0 +1,55 @@
+{
+  "hra": "TOP 10",
+  "styl": "veselá párty hra, sytá růžová, žlutá a tyrkysová, hravý kreslený styl s tlustými obrysy",
+  "rekvizity": "kapitánka s blond culíkem ve žlutém tričku (vždy stejná) a její čtyři kamarádi; kulaté žetony s jednorožcem na jedné straně; podložka se dvěma částmi, vlevo jednorožec a vpravo usměvavý hnědý bobek",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola TOP 10 – téma, čísla, odpovědi, řazení, ztráta žetonu a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi široký rámeček s otázkou bez čísla, dole tři menší rámečky v řadě bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Téma",
+        "text": "Kapitán přečte jedno téma.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "2 Číslo",
+        "text": "Každý dostane tajné číslo od 1 do 10.",
+        "videt": "karta s otazníkem"
+      },
+      {
+        "nadpis": "3 Odpověď",
+        "text": "Každý odpoví podle svého čísla.",
+        "videt": "bublina bez textu"
+      },
+      {
+        "nadpis": "4 Řazení",
+        "text": "Kapitán vyvolává hráče od nejnižšího.",
+        "videt": "řada karet zezadu"
+      },
+      {
+        "nadpis": "Je nová karta nižší než předchozí?",
+        "text": "Ano: 1 žeton jde k bobku. Ne: nic se neděje.",
+        "videt": "žeton"
+      },
+      {
+        "nadpis": "Další kolo",
+        "text": "Kapitánem je hráč vlevo. Žetony zůstávají.",
+        "videt": "kapitánská čepice"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Prohrajete hned, když jsou všechny žetony u bobku.",
+        "videt": "bobek"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Vyhrajete, když po 5. kole zbude žeton u jednorožců.",
+        "videt": "jednorožec"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → rámeček s otázkou; ostatní rámečky jsou bez šipek",
+    "poznamka": "Číslo nesmíte říct ani naznačit."
+  }
+}

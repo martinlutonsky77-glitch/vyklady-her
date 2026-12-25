@@ -1,0 +1,38 @@
+{
+  "hra": "Parky",
+  "styl": "plakáty národních parků, klidná krajina, hory, lesy a jezera, teplá oranžová, borovicová zelená a nebeská modrá, plochý retro styl",
+  "rekvizity": "turistka s krátkými rezavými vlasy, zeleným batohem a žlutou bundou (vždy stejná); dřevěné žetony tvaru stromu, hory, slunce a kapky vody; karty parků s obrázky krajiny bez textu",
+  "alt": "Komiks Parky – jeden tah: výběr lokace, přesun, žeton počasí, akce, obsazená lokace a cíl",
+  "komiks": [
+    {
+      "nadpis": "Co potřebuji?",
+      "videt": "Turistka si prohlíží kartu s obrázkem zasněžené hory a přemýšlí.",
+      "veta": "Vybereš si park a zjistíš, který žeton ti chybí."
+    },
+    {
+      "nadpis": "Přesun",
+      "videt": "Turistka kráčí po stezce doprava, kolem jsou borovice.",
+      "veta": "Posuneš turistu doprava na lokaci, kterou chceš."
+    },
+    {
+      "nadpis": "Počasí",
+      "videt": "Turistka zvedá ze stezky jeden dřevěný žeton ve tvaru slunce.",
+      "veta": "Kdo přijde na lokaci první, vezme si žeton počasí."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Turistka stojí pod horou a drží jeden dřevěný žeton ve tvaru hory.",
+      "veta": "Provedeš akci lokace, třeba získáš žeton hory."
+    },
+    {
+      "nadpis": "Obsazeno?",
+      "videt": "U ohniště na louce už sedí muž v modré bundě, turistka přichází a její malá lucerna zhasíná.",
+      "veta": "Na obsazenou lokaci smíš, když zhasneš svůj táborák."
+    },
+    {
+      "nadpis": "Cíl stezky",
+      "videt": "Turistka stojí na vyhlídce nad údolím s jezerem a vedle ní hoří táborák.",
+      "veta": "V cíli si vybereš park, rezervaci nebo vybavení."
+    }
+  ]
+}

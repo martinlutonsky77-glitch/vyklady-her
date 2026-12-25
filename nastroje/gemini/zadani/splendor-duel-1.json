@@ -1,0 +1,38 @@
+{
+  "hra": "Splendor Duel",
+  "styl": "renesanční zlatnická dílna, hluboká modrá a zlatá, lesklé drahokamy, teplé světlo svíček, elegantní malovaný styl",
+  "rekvizity": "klenotnice v tmavě modrých šatech (vždy stejná) a její soupeř klenotník v červeném kabátci (vždy stejný); kulaté barevné žetony drahokamů; malý svitek výsad převázaný stužkou",
+  "alt": "Komiks Splendor Duel – první tahy: pyramida karet, tři žetony v řadě, konec tahu, soupeřův svitek, koupě karty a doplnění pyramidy",
+  "komiks": [
+    {
+      "nadpis": "Rozhlédni se",
+      "videt": "Klenotnice si prohlíží tři řady karet s drahokamy vyložené do pyramidy, vedle leží čtvercový plán se žetony.",
+      "veta": "Podívej se na karty a na jejich ceny."
+    },
+    {
+      "nadpis": "Vezmi žetony",
+      "videt": "Klenotnice bere z plánu přesně tři žetony ležící vedle sebe v řadě: modrý, zelený a červený.",
+      "veta": "Vezmi až 3 žetony v jedné řadě, bez mezery a bez zlata."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Klenotnice má před sebou v řadě tři žetony: modrý, zelený a červený. Ukazuje rukou na soupeře.",
+      "veta": "Smíš mít nejvýš 10 žetonů. Teď hraje soupeř."
+    },
+    {
+      "nadpis": "Soupeřův svitek",
+      "videt": "Klenotník v červeném kabátci odkládá jeden svitek a druhou rukou bere jednu bílou perlu.",
+      "veta": "Soupeř vrátí svitek a vezme si 1 drahokam nebo perlu."
+    },
+    {
+      "nadpis": "Koupě karty",
+      "videt": "Klenotnice sype žetony do plátěného sáčku a druhou rukou si bere jednu kartu s modrým drahokamem.",
+      "veta": "Kartu zaplatíš žetony. Dávají se do sáčku."
+    },
+    {
+      "nadpis": "Doplň pyramidu",
+      "videt": "Klenotnice pokládá novou kartu na prázdné místo v pyramidě, před sebou má svou kartu s modrým drahokamem.",
+      "veta": "Doplň novou kartu. Tvoje karta ti příště zlevní nákup."
+    }
+  ]
+}

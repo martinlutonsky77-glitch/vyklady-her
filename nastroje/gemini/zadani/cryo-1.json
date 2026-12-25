@@ -1,0 +1,38 @@
+{
+  "hra": "Cryo",
+  "styl": "sci-fi na zamrzlé planetě, havarovaná kosmická loď ve sněhu, ledově modrá, bílá a oranžová světla, čistý malovaný styl",
+  "rekvizity": "velitelka s krátkými černými vlasy v oranžovém skafandru bez přilby (vždy stejná); přesně tři malé oranžové létající drony; šestiúhelníkové destičky surovin bez textu; karty s obrázky bez textu",
+  "alt": "Komiks Cryo – první tah: platforma, vyslání Drone, Resource tile, volba, Scrap a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Tvoje platforma",
+      "videt": "Velitelka stojí u kovové plošiny, na které v řadě stojí přesně tři oranžové drony.",
+      "veta": "Na začátku máš 3 Drones, materiály a karty v ruce."
+    },
+    {
+      "nadpis": "Deploy",
+      "videt": "Jeden oranžový dron letí k vraku kosmické lodi ve sněhu, velitelka na něj ukazuje.",
+      "veta": "Pošleš 1 Drone na otevřený Dock."
+    },
+    {
+      "nadpis": "Resource tile",
+      "videt": "Dron zvedá z hromádky u vraku vrchní šestiúhelníkovou destičku.",
+      "veta": "Provedeš sousední akci, třeba vezmeš horní Resource tile."
+    },
+    {
+      "nadpis": "Volba",
+      "videt": "Velitelka drží šestiúhelníkovou destičku a rozhoduje se mezi krabicí a prázdným místem v plošině.",
+      "veta": "Vrátíš ji za bonus, nebo ji vložíš do slotu na platformě."
+    },
+    {
+      "nadpis": "Scrap",
+      "videt": "Velitelka hází jednu kartu do svítícího recyklačního stroje, ze stroje vypadne modrý krystal.",
+      "veta": "Jednou za tah smíš odhodit kartu nebo tile za bonus."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Velitelka drží pět karet, vedle ní vysílá svůj dron muž v zeleném skafandru.",
+      "veta": "Necháš si nejvýš 5 karet a hraje další hráč."
+    }
+  ]
+}

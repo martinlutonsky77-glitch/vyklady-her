@@ -1,0 +1,38 @@
+{
+  "hra": "Gloom of Kilforth",
+  "styl": "temná pohádková fantasy, mlžné lesy, staré město a hrad, tlumená modrošedá, fialová a teplé světlo lucerny, malovaný styl",
+  "rekvizity": "poutnice s hnědými vlasy v šedém plášti s kápí a s lucernou (vždy stejná); karty s obrázky bez textu; zlaté mince; šestistěnné kostky",
+  "alt": "Komiks Gloom of Kilforth – první dny: cesta z města, setkání, test, odměna, noc a sága",
+  "komiks": [
+    {
+      "nadpis": "Cesta",
+      "videt": "Poutnice vychází branou starého města na lesní cestu.",
+      "veta": "Ráno máš tolik akcí, kolik máš životů. Vyjdeš ze Sprawl City."
+    },
+    {
+      "nadpis": "Setkání",
+      "videt": "Poutnice svítí lucernou na tajemné kamenné ruiny v lese.",
+      "veta": "V nové lokaci odhalíš setkání: místo, úkol, cizince nebo nepřítele."
+    },
+    {
+      "nadpis": "Test",
+      "videt": "Poutnice hází kostkami na plochý kámen, ruiny vedle ní září.",
+      "veta": "Hodíš kostkami podle vlastnosti. 5 a 6 je úspěch."
+    },
+    {
+      "nadpis": "Odměna",
+      "videt": "Poutnice drží jednu kartu a u nohou jí leží zlaté mince.",
+      "veta": "Získáš zlato nebo kořist, kartu si necháš jako zvěst."
+    },
+    {
+      "nadpis": "Noc",
+      "videt": "Poutnice sedí u tábořiště, část lesa za ní halí hustá fialová mlha.",
+      "veta": "Když dojdou akce, přijde noc a další lokace potemní."
+    },
+    {
+      "nadpis": "Sága",
+      "videt": "Poutnice vypráví u ohně, nad ohněm se z kouře tvoří obraz hradu a velkého stínu.",
+      "veta": "Za 5 zlatých a zvěsti dokončíš kapitolu. Po čtvrté přijde finále."
+    }
+  ]
+}

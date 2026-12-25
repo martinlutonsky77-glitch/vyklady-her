@@ -1,0 +1,45 @@
+{
+  "hra": "Cryo",
+  "styl": "sci-fi na zamrzlé planetě, havarovaná kosmická loď ve sněhu, ledově modrá, bílá a oranžová světla, čistý malovaný styl",
+  "rekvizity": "velitelka s krátkými černými vlasy v oranžovém skafandru bez přilby (vždy stejná); přesně tři malé oranžové létající drony; šestiúhelníkové destičky surovin bez textu; karty s obrázky bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Cryo – Deploy nebo Recall, probuzení posádky, cesta do Caverns a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře dva velké rámečky vedle sebe Deploy a Recall, uprostřed tři očíslované rámečky v řadě, dole široký rámeček Konec hry",
+    "ramecky": [
+      {
+        "nadpis": "Deploy",
+        "text": "Pošli 1 Drone na otevřený Dock a proveď 1 sousední akci.",
+        "videt": "letící dron"
+      },
+      {
+        "nadpis": "Recall",
+        "text": "Vrať všechny Drones: vyzvedni Salvage, vyřeš Incident a proveď akce platformy.",
+        "videt": "tři drony nad plošinou"
+      },
+      {
+        "nadpis": "1 Probuď",
+        "text": "Za Organics probudíš Crew pod na platformu.",
+        "videt": "kapsle se spícím člověkem"
+      },
+      {
+        "nadpis": "2 Nalož",
+        "text": "Crew pod dej na Vehicle.",
+        "videt": "sněžné vozidlo"
+      },
+      {
+        "nadpis": "3 Launch",
+        "text": "Za Energy doveze Vehicle posádku do Cavern.",
+        "videt": "ledová jeskyně"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Přijde Sunset, nebo má někdo všechny Crew pods v Caverns. Pak se sčítají body.",
+        "videt": "zapadající slunce nad ledem"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; rámečky Deploy, Recall a Konec hry jsou bez šipek, mezi Deploy a Recall je jen slovo nebo",
+    "poznamka": "V tahu si vybereš buď Deploy, nebo Recall."
+  }
+}

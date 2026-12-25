@@ -1,0 +1,38 @@
+{
+  "hra": "Imperium: Legendy",
+  "styl": "starověké civilizace, kamenné reliéfy a svitky, terakotová, zlatá a tmavě modrá, malovaný styl",
+  "rekvizity": "náčelnice s tmavým copem, kožešinovým pláštěm a zlatou čelenkou (vždy stejná); karty s obrázky bez textu; malé kulaté žetony",
+  "alt": "Komiks Imperium: Legendy – ruka, akce, vyčerpání, trh, úklid a prázdný balíček",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Náčelnice drží vějíř přesně pěti karet.",
+      "veta": "Začínáš s 5 kartami svého národa."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Náčelnice vykládá na stůl jednu kartu s obrázkem lovce a vrací jeden žeton.",
+      "veta": "Při Aktivaci zahraj až 3 karty. Každá stojí žeton akce."
+    },
+    {
+      "nadpis": "Vyčerpání",
+      "videt": "Náčelnice pokládá malý kulatý žeton na vyloženou kartu.",
+      "veta": "Schopnost Vyčerpej použiješ za žeton vyčerpání."
+    },
+    {
+      "nadpis": "Trh",
+      "videt": "Náčelnice si bere z řady pěti karet jednu s obrázkem hor.",
+      "veta": "Některé karty ti dovolí vzít si kartu z trhu."
+    },
+    {
+      "nadpis": "Úklid",
+      "videt": "Náčelnice dobírá karty z balíčku.",
+      "veta": "Dej pokrok na kartu trhu a dober do 5 karet."
+    },
+    {
+      "nadpis": "Prázdný balíček",
+      "videt": "Náčelnice míchá balíček a přidává do něj jednu zářící kartu.",
+      "veta": "Když dojde balíček, můžeš přidat novou kartu národa."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "hra": "Twice as Clever!",
+  "styl": "veselý čistý plochý styl, tmavě šedé pozadí, svěží barvy žlutá, modrá, zelená, růžová, stříbrná a bílá",
+  "rekvizity": "hráčka s krátkými zrzavými vlasy v šedé mikině (vždy stejná); šest kostek: žlutá, modrá, zelená, růžová, stříbrná a bílá, kreslené zepředu jako ploché čtverce, vidět je jen jedna stěna s puntíky; kulatý stříbrný tácek",
+  "povolene": "hodnoty kostek jako puntíky",
+  "alt": "Komiks Twice as Clever – první tah: začátek kola, hod, výběr kostky, Silver Platter, další hody a passive players",
+  "komiks": [
+    {
+      "nadpis": "Začátek kola",
+      "videt": "Hráčka drží fixu nad popisovacím blokem s barevnými políčky bez čísel.",
+      "veta": "Škrtni číslo kola a vezmi si bonus pod ním."
+    },
+    {
+      "nadpis": "První hod",
+      "videt": "Hráčka hází šesti kostkami: žlutou, modrou, zelenou, růžovou, stříbrnou a bílou.",
+      "veta": "Active player hodí všemi 6 kostkami."
+    },
+    {
+      "nadpis": "Vyber kostku",
+      "videt": "Hráčka drží jednu velkou růžovou kostku se čtyřmi puntíky a druhou rukou píše do bloku.",
+      "veta": "Vyber 1 kostku a zapiš ji do oblasti její barvy."
+    },
+    {
+      "nadpis": "Silver Platter",
+      "videt": "Na stříbrném tácku leží vedle sebe přesně dvě kostky: žlutá s jedním puntíkem a modrá se dvěma puntíky.",
+      "veta": "Kostky s nižší hodnotou odlož na Silver Platter."
+    },
+    {
+      "nadpis": "Další hody",
+      "videt": "Hráčka hází třemi kostkami: zelenou, stříbrnou a bílou.",
+      "veta": "Zbylými kostkami hoď znovu, celkem nejvýš třikrát."
+    },
+    {
+      "nadpis": "Passive players",
+      "videt": "Dva spoluhráči se naklánějí nad stříbrný tácek s kostkami a píší do svých bloků.",
+      "veta": "Ostatní si vyberou 1 kostku ze Silver Platter a zapíší ji."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "hra": "Merchants of the Dark Road",
+  "styl": "fantasy svět věčné noci, tmavě modrá a fialová, zlaté světlo luceren, pohádkově malovaný styl",
+  "rekvizity": "kupkyně s dlouhým stříbrným copem v tyrkysovém plášti (vždy stejná); dřevěný kupecký vůz s lucernou; tmavě modré kostky; vždy jen jeden vůz",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Merchants of the Dark Road – Plan, Move, Activate, Rest, karavana, body a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Plan",
+        "text": "Vyměň jednu zamčenou kostku a vezmi bonus.",
+        "videt": "kostka a zámek"
+      },
+      {
+        "nadpis": "2 Move",
+        "text": "Popojeď o hodnotu jedné kostky.",
+        "videt": "kupecký vůz"
+      },
+      {
+        "nadpis": "3 Activate",
+        "text": "Proveď akci jedné ze dvou sousedních čtvrtí.",
+        "videt": "tržiště"
+      },
+      {
+        "nadpis": "4 Rest",
+        "text": "Odlož kostku a doplň nabídku.",
+        "videt": "lucerna"
+      },
+      {
+        "nadpis": "Illuminated die",
+        "text": "S ní použiješ obě čtvrti i budovu mezi nimi.",
+        "videt": "zářící kostka"
+      },
+      {
+        "nadpis": "Karavana",
+        "text": "Vedoucí jede do města a ostatní se smí připojit.",
+        "videt": "dva vozy na cestě"
+      },
+      {
+        "nadpis": "Mince a prestige",
+        "text": "Na konci platí ta nižší hodnota.",
+        "videt": "mince a váhy"
+      },
+      {
+        "nadpis": "Deeds",
+        "text": "Splněné osobní cíle dají body navíc.",
+        "videt": "svitek"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 13. kole každý ještě jednou jede do města. Vyhraje nejvíc bodů.",
+        "videt": "město v noci"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

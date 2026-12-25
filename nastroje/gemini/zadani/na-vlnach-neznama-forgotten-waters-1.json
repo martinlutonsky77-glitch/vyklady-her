@@ -1,0 +1,38 @@
+{
+  "hra": "Na vlnách neznáma",
+  "styl": "veselé pirátské dobrodružství, tyrkysové moře, staré mapy, teplé barvy, humorný kreslený styl",
+  "rekvizity": "pirátka s rudým šátkem a páskou přes oko (vždy stejná), její parta: vysoký pirát s knírem a malá pirátka s papouškem; velká kniha lokací s ilustrací ostrova bez textu; malé dřevěné figurky",
+  "alt": "Komiks Na vlnách neznáma – aplikace, plánování, akce, ověření, souhvězdí a konec kola",
+  "komiks": [
+    {
+      "nadpis": "Aplikace",
+      "videt": "Pirátská parta se sklání u stolu nad svítícím tabletem a otevřenou knihou s ostrovem.",
+      "veta": "Aplikace řekne, kterou stránku otevřete."
+    },
+    {
+      "nadpis": "Plánování",
+      "videt": "Pirátka rychle staví svou figurku na stránku knihy, vedle stojí přesýpací hodiny.",
+      "veta": "Než dojde čas, dejte své figurky na akce."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Vysoký pirát s knírem prohledává truhlu na pláži ostrova.",
+      "veta": "Vyhodnoťte akce od nejnižšího čísla."
+    },
+    {
+      "nadpis": "Ověření",
+      "videt": "Pirátka hází jednou velkou dvanáctistěnnou kostkou.",
+      "veta": "Hoď kostkou a přičti svou dovednost."
+    },
+    {
+      "nadpis": "Souhvězdí",
+      "videt": "Pirátka na palubě ukazuje na noční nebe, kde hvězdy tvoří tvar lodi.",
+      "veta": "Za hvězdu si vybarvíš kousek svého souhvězdí."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Parta na palubě čte z knihy, na obzoru se zvedá bouřka.",
+      "veta": "Přečtěte odstavec Konec kola a hrajte dál."
+    }
+  ]
+}

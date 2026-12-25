@@ -1,0 +1,39 @@
+{
+  "hra": "TOP 10",
+  "styl": "veselá párty hra, sytá růžová, žlutá a tyrkysová, hravý kreslený styl s tlustými obrysy",
+  "rekvizity": "kapitánka s blond culíkem ve žlutém tričku (vždy stejná) a její čtyři kamarádi; kulaté žetony s jednorožcem na jedné straně; podložka se dvěma částmi, vlevo jednorožec a vpravo usměvavý hnědý bobek",
+  "povolene": "čísla 3, 5 a 8 jen na kartách tam, kde to panel popisuje",
+  "alt": "Komiks TOP 10 – téma, tajné číslo, odpovědi, řazení, chyba a konec kola",
+  "komiks": [
+    {
+      "nadpis": "Téma",
+      "videt": "Kapitánka čte nahlas z jedné karty, čtyři kamarádi kolem stolu poslouchají.",
+      "veta": "Kapitánka přečte jedno téma se stupnicí od 1 do 10."
+    },
+    {
+      "nadpis": "Tajné číslo",
+      "videt": "Chlapec v tyrkysovém tričku se dívá na svou kartu, kterou ostatní vidí jen zezadu.",
+      "veta": "Každý dostane tajnou kartu s číslem od 1 do 10."
+    },
+    {
+      "nadpis": "Odpovědi",
+      "videt": "Chlapec v tyrkysovém tričku předvádí rukama obrovského medvěda, ostatní se smějí.",
+      "veta": "Každý odpoví tak, aby to sedělo k jeho číslu."
+    },
+    {
+      "nadpis": "Řazení",
+      "videt": "Kapitánka ukazuje na dívku v růžovém tričku a ta otáčí kartu s číslem 3.",
+      "veta": "Kapitánka vyvolává hráče od nejnižšího čísla."
+    },
+    {
+      "nadpis": "Chyba",
+      "videt": "Na stole leží vedle sebe dvě otočené karty, vlevo 8 a vpravo 5. Kapitánka se plácá do čela.",
+      "veta": "Pětka po osmičce je chyba, protože je nižší."
+    },
+    {
+      "nadpis": "Žeton",
+      "videt": "Kapitánka posouvá jeden kulatý žeton z části s jednorožcem do části s bobkem.",
+      "veta": "Za každou chybu jde 1 žeton od jednorožců k bobku."
+    }
+  ]
+}

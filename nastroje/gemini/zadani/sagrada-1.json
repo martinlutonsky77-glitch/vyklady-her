@@ -1,0 +1,38 @@
+{
+  "hra": "Sagrada",
+  "styl": "barevné vitráže v barcelonské bazilice, světlo dopadající sklem, červená, modrá, zelená, žlutá a fialová, čistý malovaný styl",
+  "rekvizity": "sklářka s hnědým drdolem v modré zástěře (vždy stejná); průhledné barevné šestistěnné kostky; okenní rám s mřížkou políček, pět sloupců a čtyři řady",
+  "alt": "Komiks Sagrada – první kolo v sólu: výběr vzoru, hod 4 kostkami, první kostka na okraj, druhá vedle ní, zlaté pravidlo a konec kola",
+  "komiks": [
+    {
+      "nadpis": "Vzor okna",
+      "videt": "Sklářka drží prázdný okenní rám s mřížkou a prohlíží si ho proti světlu.",
+      "veta": "Vybereš si vzor okna. Pro začátek vezmi lehčí."
+    },
+    {
+      "nadpis": "Hod",
+      "videt": "Na dřevěném stole leží v řadě vedle sebe přesně čtyři velké kostky: červená, modrá, žlutá a zelená. Sklářka drží plátěný sáček.",
+      "veta": "V sólu vytáhneš ze sáčku 4 kostky a hodíš jimi."
+    },
+    {
+      "nadpis": "První kostka",
+      "videt": "Sklářka vkládá jednu modrou kostku do rohového políčka jinak prázdného rámu.",
+      "veta": "První kostku položíš na políčko na okraji okna."
+    },
+    {
+      "nadpis": "Druhá kostka",
+      "videt": "V rámu je v rohu modrá kostka a sklářka vkládá žlutou kostku hned vedle ní.",
+      "veta": "Další kostka musí sousedit stranou nebo rohem."
+    },
+    {
+      "nadpis": "Zlaté pravidlo",
+      "videt": "Sklářka zvedá varovně prst, před ní leží těsně vedle sebe dvě stejné červené kostky.",
+      "veta": "Stejná barva ani hodnota nesmí ležet vedle sebe stranou."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Sklářka pokládá na dlouhou dřevěnou lištu přesně dvě kostky: červenou a zelenou.",
+      "veta": "Zbylé 2 kostky dáš na počítadlo kol."
+    }
+  ]
+}

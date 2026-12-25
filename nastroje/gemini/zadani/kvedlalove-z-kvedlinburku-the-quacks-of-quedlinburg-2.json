@@ -1,0 +1,60 @@
+{
+  "hra": "Kvedlalové z Kvedlinburku",
+  "styl": "veselá středověká pouť, pestré stany, bublající kotlíky, zelená, fialová a teplá oranžová, humorný malovaný styl",
+  "rekvizity": "obtloustlý šarlatán s kudrnatým zrzavým knírem ve fialovém klobouku a zeleném kabátě (vždy stejný); velký černý kotlík se spirálou políček uvnitř; plátěný sáček; kulaté barevné žetony přísad bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Kvedlalové z Kvedlinburku – karta, vaření a vyhodnocení A až F",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře tři velké očíslované rámečky v řadě, pod nimi šest menších rámečků A až F v řadě; rámeček D je zvýrazněný zlatým okrajem",
+    "ramecky": [
+      {
+        "nadpis": "1 Karta",
+        "text": "Přečtěte kartu jasnozření.",
+        "videt": "karta s křišťálovou koulí"
+      },
+      {
+        "nadpis": "2 Vaření",
+        "text": "Všichni zároveň losují žetony do kotlíku.",
+        "videt": "bublající kotlík"
+      },
+      {
+        "nadpis": "3 Vyhodnocení",
+        "text": "Projděte kroky A až F.",
+        "videt": "pergamen"
+      },
+      {
+        "nadpis": "A Kostka",
+        "text": "Hází, kdo došel nejdál bez výbuchu.",
+        "videt": "šestistěnná kostka"
+      },
+      {
+        "nadpis": "B Efekty",
+        "text": "Vyhodnoť černé, zelené a fialové žetony.",
+        "videt": "tři žetony: černý, zelený a fialový"
+      },
+      {
+        "nadpis": "C Rubín",
+        "text": "Je-li na poli, vezmi si 1.",
+        "videt": "jeden rubín"
+      },
+      {
+        "nadpis": "D Body",
+        "text": "Získáš body z pergamenu.",
+        "videt": "pergamen"
+      },
+      {
+        "nadpis": "E Nákup",
+        "text": "Kup 1 nebo 2 žetony různých barev.",
+        "videt": "dva žetony různých barev"
+      },
+      {
+        "nadpis": "F Rubíny",
+        "text": "Za 2 rubíny posuň kapku nebo naplň flakón.",
+        "videt": "kapka a flakón"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; rámečky A až F jsou bez šipek",
+    "poznamka": "Po výbuchu vyber jen D, nebo E. Hra končí po 9. kole."
+  }
+}

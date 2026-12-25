@@ -1,0 +1,39 @@
+{
+  "hra": "Sky Team",
+  "styl": "kokpit dopravního letadla za zlatavého podvečera, modrá a oranžová, čistý retro plakátový styl",
+  "rekvizity": "pilotka v modré uniformě sedí vlevo (vždy stejná), kopilot v oranžové uniformě sedí vpravo (vždy stejný); modré a oranžové šestistěnné kostky kreslené zepředu jako ploché čtverce, vidět je jen jedna stěna s puntíky",
+  "povolene": "hodnoty kostek jako puntíky",
+  "alt": "Komiks Sky Team – první kolo: hod, náklon, rádio, motory, soustředění a konec kola",
+  "komiks": [
+    {
+      "nadpis": "Hod kostkami",
+      "videt": "Pilotka a kopilot sedí vedle sebe, každý hází kostkami za vlastní malou zástěnou, mlčí a mají prst na rtech.",
+      "veta": "Po poradě hodíte za zástěnou a dál už mlčíte."
+    },
+    {
+      "nadpis": "Náklon",
+      "videt": "Letadlo zvenku se mírně naklání. Pod ním jsou vedle sebe dvě velké kostky: modrá s pěti puntíky a oranžová se čtyřmi puntíky.",
+      "veta": "Kostky 5 a 4 se liší o 1. Letadlo se nakloní o 1 dílek k pilotovi."
+    },
+    {
+      "nadpis": "Rádio",
+      "videt": "Pilotka mluví do vysílačky a za oknem odlétá pryč jedno malé letadlo.",
+      "veta": "Rádiem pilot odstraní jiné letadlo z cesty."
+    },
+    {
+      "nadpis": "Motory",
+      "videt": "Dvě velké kostky vedle sebe: oranžová se třemi puntíky a modrá se čtyřmi puntíky, za nimi běžící motor letadla.",
+      "veta": "Motory dají rychlost 3 + 4 = 7. Letadlo postoupí o 1 pole."
+    },
+    {
+      "nadpis": "Soustředění",
+      "videt": "Kopilot pokládá oranžovou kostku se šesti puntíky a usmívá se na jeden hrnek kávy.",
+      "veta": "Za kostku na soustředění získáte žeton kávy."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Letadlo klesá mezi mraky, pilotka a kopilot si berou kostky zpět.",
+      "veta": "Výška klesne o 1000 a vezmete si kostky zpět."
+    }
+  ]
+}

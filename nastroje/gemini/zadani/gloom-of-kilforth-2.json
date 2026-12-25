@@ -1,0 +1,45 @@
+{
+  "hra": "Gloom of Kilforth",
+  "styl": "temná pohádková fantasy, mlžné lesy, staré město a hrad, tlumená modrošedá, fialová a teplé světlo lucerny, malovaný styl",
+  "rekvizity": "poutnice s hnědými vlasy v šedém plášti s kápí a s lucernou (vždy stejná); karty s obrázky bez textu; zlaté mince; šestistěnné kostky",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Gloom of Kilforth – den, noc, kapitoly ságy, finále a Prastarý",
+  "schema": {
+    "nadpis": "Hra v jednom obrázku",
+    "usporadani": "nahoře dva rámečky vedle sebe Den a Noc, pod nimi čtyři očíslované rámečky v řadě",
+    "ramecky": [
+      {
+        "nadpis": "Den",
+        "text": "Pohyb, hledání, setkání, odpočinek, trh nebo vyprávění, dokud máš akce.",
+        "videt": "slunce nad lesem"
+      },
+      {
+        "nadpis": "Noc",
+        "text": "Další lokace potemní. V temné lokaci přicházíš o životy.",
+        "videt": "měsíc a fialová mlha"
+      },
+      {
+        "nadpis": "1 Zvěsti",
+        "text": "Sbírej karty s klíčovými slovy kapitoly. V ruce smíš mít 6.",
+        "videt": "karty"
+      },
+      {
+        "nadpis": "2 Kapitola",
+        "text": "Zaplať 5 zlatých a zvěsti. Přibude ti 1 život.",
+        "videt": "kniha a mince"
+      },
+      {
+        "nadpis": "3 Finále",
+        "text": "Po 4 kapitolách ho sehraj na určené lokaci.",
+        "videt": "hrad"
+      },
+      {
+        "nadpis": "4 Prastarý",
+        "text": "Poraz ho do 25. dne.",
+        "videt": "obrovský stín s korunou"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: Den → Noc v horní řadě a 1 → 2, 2 → 3, 3 → 4 v dolní řadě; mezi řadami žádná šipka není",
+    "poznamka": "Po noci začíná další den."
+  }
+}

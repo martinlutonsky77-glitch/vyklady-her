@@ -1,0 +1,38 @@
+{
+  "hra": "Cthulhu: Temné časy",
+  "styl": "viktoriánské město v mlze, plynové lampy, tajné spolky a stíny chapadel, tmavě zelená, sépiová a zlatá, detailní kresba perem, bez krve",
+  "rekvizity": "detektiv s plnovousem v zeleném kabátu a buřince (vždy stejný); soupeřka v tmavě fialových šatech s kloboukem (vždy stejná); karty s obrázky bez textu; zelené dřevěné kostky detektiva; fialové dřevěné kostky soupeřky",
+  "alt": "Komiks Cthulhu: Temné časy – první tah: příprava, přidání vlivu, druhá akce, konec tahu, soupeř a nárok v dalším tahu",
+  "komiks": [
+    {
+      "nadpis": "Příprava",
+      "videt": "Detektiv stojí nad mapou města a drží vějíř přesně pěti karet, vedle leží zelené kostky.",
+      "veta": "Začínáš s 5 kartami, 7 kostkami vlivu a agentem ve městě."
+    },
+    {
+      "nadpis": "První akce",
+      "videt": "Detektiv vykládá dvě karty a na jinou kartu na desce pokládá přesně tři zelené kostky v řadě.",
+      "veta": "Zahraješ karty se 3 vlivu a dáš 3 kostky na jednu kartu."
+    },
+    {
+      "nadpis": "Druhá akce",
+      "videt": "Detektiv nastupuje do vlaku na nádraží v mlze.",
+      "veta": "Druhou akcí přidáš vliv jinam, nebo pošleš agenta do jiného města."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Detektiv odkládá zahrané karty na hromádku a bere nové z balíčku.",
+      "veta": "Zahrané karty odhodíš a dobereš do 5."
+    },
+    {
+      "nadpis": "Soupeř",
+      "videt": "Soupeřka pokládá fialové kostky na kartu, kde leží přesně tři zelené, a tajemně se usmívá.",
+      "veta": "Soupeř přidá vliv na stejnou kartu. Při remíze nemá nárok nikdo."
+    },
+    {
+      "nadpis": "Nárok",
+      "videt": "Detektiv si vítězně bere kartu z desky, zelených kostek u ní bylo víc než fialových.",
+      "veta": "Máš-li příště nejvíc vlivu, první akcí si kartu vezmeš."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "hra": "Nemesis: Retaliation",
+  "styl": "temná vesmírná základna, ocelově modrá, zelené světlo a oranžové výstrahy, napínavý sci-fi komiks bez krve",
+  "rekvizity": "průzkumnice v šedém skafandru s oranžovými pruhy a krátkými světlými vlasy (vždy stejná); šestiúhelníkové místnosti spojené chodbami; karty bez textu",
+  "povolene": "číslo 3 jen na kostce v panelu 6",
+  "alt": "Komiks Nemesis: Retaliation – ruka, platba, výběr chodby, průzkum, přesun a hod na hluk",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Průzkumnice stojí v přistávací místnosti, vede z ní několik chodeb. Drží v ruce karty.",
+      "veta": "Začínáš s 5 kartami akcí."
+    },
+    {
+      "nadpis": "Platba",
+      "videt": "Průzkumnice odhazuje jednu kartu na hromádku.",
+      "veta": "Pohyb stojí 1 kartu z ruky."
+    },
+    {
+      "nadpis": "Výběr chodby",
+      "videt": "Průzkumnice ukazuje na horní tmavou chodbu a svítí do ní baterkou.",
+      "veta": "Vyber si chodbu, kterou půjdeš."
+    },
+    {
+      "nadpis": "Průzkum",
+      "videt": "Na konci chodby se objevuje nová šestiúhelníková místnost, vedle leží jedna karta.",
+      "veta": "Karta průzkumu ukáže, jaká místnost tam je."
+    },
+    {
+      "nadpis": "Přesun",
+      "videt": "Průzkumnice opatrně vstupuje do nové místnosti plné trubek.",
+      "veta": "Přesuň figurku do nové místnosti."
+    },
+    {
+      "nadpis": "Hluk",
+      "videt": "Průzkumnice hází jednou kostkou, na které je číslo 3, a poslouchá zvuk z chodby.",
+      "veta": "Hoď na hluk. Do chodby s tím číslem dej značku hluku."
+    }
+  ]
+}

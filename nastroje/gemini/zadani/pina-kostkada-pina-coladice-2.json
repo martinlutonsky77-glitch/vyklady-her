@@ -1,0 +1,55 @@
+{
+  "hra": "Piña Kostkáda",
+  "styl": "plážový bar za slunečného dne, ananasová žlutá, tyrkysová a korálová, veselý plochý styl",
+  "rekvizity": "barmanka s květinou ve vlasech v tyrkysové košili (vždy stejná); pět bílých šestistěnných kostek kreslených zepředu jako ploché čtverce, vidět je jen jedna stěna s puntíky; čtvercová nabídka barevných podtácků; malé figurky ve tvaru koktejlové sklenice, žluté a šedé",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Piña Kostkáda – hod, umístění, kontrola, tři výsledky a body",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi tři rámečky v řadě bez čísel, dole dva menší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Hod",
+        "text": "Hoď až třikrát, kostky si smíš nechat.",
+        "videt": "kostky"
+      },
+      {
+        "nadpis": "2 Koktejl",
+        "text": "Postav figurku na podtácek, který ti vyšel.",
+        "videt": "žlutá sklenice"
+      },
+      {
+        "nadpis": "3 Kontrola",
+        "text": "Podívej se, jestli hra končí.",
+        "videt": "lupa"
+      },
+      {
+        "nadpis": "4 v řadě",
+        "text": "Vyhráváš hned, i šikmo.",
+        "videt": "čtyři sklenice v řadě"
+      },
+      {
+        "nadpis": "20 bodů",
+        "text": "Nebo poslední figurka: dohrajte kolo.",
+        "videt": "prapor v cíli"
+      },
+      {
+        "nadpis": "Nic z toho",
+        "text": "Hraje další hráč.",
+        "videt": "dvě ruce s kostkou"
+      },
+      {
+        "nadpis": "Body",
+        "text": "Číslo podtácku a 1 za každou svou sousední figurku.",
+        "videt": "dvě sklenice"
+      },
+      {
+        "nadpis": "Nic nevyšlo?",
+        "text": "Tah končí bez figurky.",
+        "videt": "prázdný podtácek"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Na jednom podtácku smíš mít jen 1 svou figurku."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "hra": "Octocube",
+  "styl": "podmořský svět, tyrkysová a tmavě modrá, korály a poklady, veselý malovaný styl",
+  "rekvizity": "potápěčka v oranžovém neoprenu s maskou na čele (vždy stejná) u stolu; velká fialová kostka s obrázkem chobotnice; čtvercové dlaždice s hvězdicí, perlou, amforou a mincí ležící na hromádkách v mřížce",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Octocube – čtyři akce, body a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře široký rámeček Vyber 1 akci bez čísla, pod ním čtyři rámečky v řadě bez čísel, pod nimi dva rámečky vedle sebe bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "Vyber 1 akci",
+        "text": "V tahu uděláš právě jednu. Kostku mimo plochu nejdřív vylož na okraj.",
+        "videt": "fialová kostka"
+      },
+      {
+        "nadpis": "Roll",
+        "text": "Překul se na sousední volné pole a vezmi dlaždici.",
+        "videt": "kostka se šipkou"
+      },
+      {
+        "nadpis": "Pivot",
+        "text": "Otoč se na místě.",
+        "videt": "kruhová šipka"
+      },
+      {
+        "nadpis": "Score",
+        "text": "Vezmi dlaždice z kostky a vrať ji na desku.",
+        "videt": "hromádka dlaždic"
+      },
+      {
+        "nadpis": "Pass",
+        "text": "Vynech tah.",
+        "videt": "zvednutá dlaň"
+      },
+      {
+        "nadpis": "Sady",
+        "text": "Čím víc stejných předmětů při Score, tím víc bodů.",
+        "videt": "tři perly"
+      },
+      {
+        "nadpis": "Mince",
+        "text": "Na konci máš za každou 3 body.",
+        "videt": "mince"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Až leží všechny Abyss tiles, dohrajte kolo a každý udělá poslední Score.",
+        "videt": "temný vír"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: z rámečku Vyber 1 akci do rámečků Roll, Pivot, Score a Pass; ostatní rámečky jsou bez šipek",
+    "poznamka": "Na každou stěnu kostky patří jen 1 dlaždice."
+  }
+}

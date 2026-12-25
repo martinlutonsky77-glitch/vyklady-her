@@ -1,0 +1,38 @@
+{
+  "hra": "Tribes of the Wind",
+  "styl": "svěží fantasy krajina po obnově přírody, tyrkysová, zelená a teplá oranžová, vzdušný malovaný styl",
+  "rekvizity": "větroplavkyně s fialovým šátkem ve vlasech a dřevěným kluzákem na zádech (vždy stejná); karty bez textu s barevným rubem: modrým, zeleným, červeným a žlutým; lesní dílky krajiny",
+  "alt": "Komiks Tribes of the Wind – ruka, podmínka, počítání rubů, efekt, odhoz a doplnění ruky",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Větroplavkyně drží přesně pět karet rubem k nám, ruby mají různé barvy.",
+      "veta": "Máš 5 karet. Jejich ruby vidí i sousedé."
+    },
+    {
+      "nadpis": "Podmínka",
+      "videt": "Větroplavkyně si zblízka prohlíží jednu kartu s kresbou vodní kapky.",
+      "veta": "Vyber kartu a přečti si její podmínku."
+    },
+    {
+      "nadpis": "Počítání",
+      "videt": "Větroplavkyně se dívá na ruby karet, které drží soused vlevo a soused vpravo.",
+      "veta": "Počítej ruby karet u sebe i u obou sousedů."
+    },
+    {
+      "nadpis": "Efekt",
+      "videt": "Větroplavkyně dostává do dlaní modré kapky vody.",
+      "veta": "Splněná podmínka spustí efekt, třeba zisk vody."
+    },
+    {
+      "nadpis": "Odhoz",
+      "videt": "Větroplavkyně pokládá kartu s kresbou kapky na hromádku.",
+      "veta": "Zahranou kartu odlož lícem nahoru."
+    },
+    {
+      "nadpis": "Doplnění",
+      "videt": "Větroplavkyně si bere jednu kartu z řady přesně čtyř karet na stole.",
+      "veta": "Doplň ruku na 5 karet a hraje další hráč."
+    }
+  ]
+}

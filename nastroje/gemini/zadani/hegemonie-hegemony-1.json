@@ -1,0 +1,38 @@
+{
+  "hra": "Hegemonie",
+  "styl": "moderní město s továrnami, úřady a obchody, plakátový styl poloviny 20. století, červená, modrá, žlutá a krémová, bez politických symbolů a vlajek",
+  "rekvizity": "dělnice s červeným šátkem ve vlasech a v modrých montérkách (vždy stejná); podnikatel v šedém obleku s modrou kravatou (vždy stejný); karty s obrázky bez textu; červené dřevěné figurky dělníků",
+  "alt": "Komiks Hegemonie – první tah pracující třídy: ruka, výběr karty, přidělení dělníků, nákup, volná akce a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Stůl a ruka",
+      "videt": "Dělnice sedí u stolu s plánem města a drží vějíř karet.",
+      "veta": "Pracující třída má na začátku 7 karet a 30 peněz."
+    },
+    {
+      "nadpis": "Vyber kartu",
+      "videt": "Dělnice zvedá jednu kartu a rozmýšlí se.",
+      "veta": "Kartu zahraješ pro účinek, nebo ji odhodíš za základní akci."
+    },
+    {
+      "nadpis": "Přidělení dělníků",
+      "videt": "Dělnice pokládá přesně tři červené figurky na kartu továrny.",
+      "veta": "Základní akcí přidělíš až 3 dělníky. Firmu musíš obsadit celou."
+    },
+    {
+      "nadpis": "Nákup",
+      "videt": "Dělnice v obchodě nakupuje bednu s jídlem a platí bankovkami bez nápisů.",
+      "veta": "Jinou základní akcí nakoupíš 1 druh zboží nejvýš od 2 dodavatelů."
+    },
+    {
+      "nadpis": "Volná akce",
+      "videt": "Dělnice odchází s úsměvem z ordinace, lékař jí mává.",
+      "veta": "K tomu smíš provést 1 volnou akci, třeba využít zdravotní péči."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Dělnice odkládá kartu, podnikatel naproti právě vybírá svou.",
+      "veta": "Hraje další třída. Každá má za kolo 5 tahů."
+    }
+  ]
+}

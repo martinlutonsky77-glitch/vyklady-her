@@ -1,0 +1,60 @@
+{
+  "hra": "Twilight Imperium: 4. edice",
+  "styl": "velkolepá vesmírná sci-fi, temné nebe s fialovou mlhovinou, zlaté a modré světlo, malovaný filmový styl",
+  "rekvizity": "velitelka vesmírné flotily v bílé uniformě se zlatým límcem (vždy stejná); modré vesmírné lodě s oblými tvary; šestiúhelníkové dílky mapy",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Twilight Imperium – strategie, akce, stav, agenda a výhra s 10 body",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Výhra bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Strategie",
+        "text": "Vyberte si strategické karty.",
+        "videt": "karty bez textu"
+      },
+      {
+        "nadpis": "2 Akce",
+        "text": "Hrajte po 1 akci, dokud všichni nepasují.",
+        "videt": "vesmírná loď"
+      },
+      {
+        "nadpis": "3 Stav",
+        "text": "Bodujte cíle, vezměte žetony a připravte planety.",
+        "videt": "žetony a planeta"
+      },
+      {
+        "nadpis": "4 Agenda",
+        "text": "Hlasujte. Hraje se až po obsazení Mecatol Rexu.",
+        "videt": "hlasovací sál"
+      },
+      {
+        "nadpis": "Taktická akce",
+        "text": "Aktivace, pohyb, boj, invaze a výroba.",
+        "videt": "šestiúhelník s planetou"
+      },
+      {
+        "nadpis": "Strategická akce",
+        "text": "Použij svou strategickou kartu.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "Komponentová akce",
+        "text": "Použij kartu nebo schopnost s akcí.",
+        "videt": "ozubené kolo"
+      },
+      {
+        "nadpis": "Pas",
+        "text": "Smíš až po zahrání své strategické karty.",
+        "videt": "zvednutá dlaň"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Vyhraje první hráč s 10 vítěznými body.",
+        "videt": "zlatý trůn"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Ve fázi stavu smíš splnit 1 veřejný a 1 tajný cíl."
+  }
+}

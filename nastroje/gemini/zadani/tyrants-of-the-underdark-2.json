@@ -1,0 +1,60 @@
+{
+  "hra": "Tyrants of the Underdark",
+  "styl": "temné podzemní město v obří jeskyni, fialová a tyrkysová záře krystalů a hub, dramatická fantasy malba; všechny postavy jsou vlastní, obecné",
+  "rekvizity": "vládkyně podzemního rodu s dlouhými bílými vlasy ve fialovém plášti (vždy stejná); malé dřevěné štítky jako jednotky: její jsou fialové, neutrální bílé; karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Tyrants of the Underdark – karty, Influence na trh, Power na mapu, konec tahu a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, pod nimi tři menší rámečky v řadě bez čísel, pod nimi další dva rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Karty",
+        "text": "Zahraj karty a sečti Influence a Power.",
+        "videt": "karty bez textu"
+      },
+      {
+        "nadpis": "2 Utrácej",
+        "text": "Influence dej na trh a Power na mapu.",
+        "videt": "dvě zářící koule"
+      },
+      {
+        "nadpis": "3 Konec tahu",
+        "text": "Povyš označené karty, odhoď vše a dober 5.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "Recruit",
+        "text": "Zaplať Influence a vezmi kartu z trhu.",
+        "videt": "řada karet"
+      },
+      {
+        "nadpis": "Deploy",
+        "text": "Za 1 Power nasaď svou jednotku.",
+        "videt": "fialový štítek"
+      },
+      {
+        "nadpis": "Assassinate",
+        "text": "Za 3 Power odstraň cizí jednotku.",
+        "videt": "bílý štítek"
+      },
+      {
+        "nadpis": "Presence",
+        "text": "Jednáš jen tam, kde máš jednotku nebo Spy, či v sousedství jednotky.",
+        "videt": "mapa jeskyní"
+      },
+      {
+        "nadpis": "Control",
+        "text": "Místo ovládá hráč s nejvíc jednotkami.",
+        "videt": "věž"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Hra skončí po kole, kdy dojdou něčí jednotky nebo balíček trhu.",
+        "videt": "kamenný trůn"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Co v tahu neutratíš, propadne."
+  }
+}

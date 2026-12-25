@@ -1,0 +1,38 @@
+{
+  "hra": "Deep Rock Galactic",
+  "styl": "sci-fi jeskyně hluboko v planetě, svítící krystaly, baterky a robustní stroje, tmavě modrá, oranžová a žlutá, hranatý komiksový styl",
+  "rekvizity": "trpaslík se zrzavým plnovousem, v oranžové přilbě se svítilnou a v oranžové kombinéze, s krumpáčem (vždy stejný); malý létající robot BOSCO s jedním světlem; velké jeskynní brouky podobné pavoukům; červené a modré nerosty",
+  "alt": "Komiks Deep Rock Galactic – první tah: Drop pod, Move, Pickaxe, Attack, pomoc robota BOSCO a Event phase",
+  "komiks": [
+    {
+      "nadpis": "Action phase",
+      "videt": "Trpaslík vychází z kovové přistávací kapsle v temné jeskyni.",
+      "veta": "Na začátku tahu máš až 3 akce."
+    },
+    {
+      "nadpis": "Move",
+      "videt": "Trpaslík kráčí jeskyní a svítí si přilbou na cestu.",
+      "veta": "Akcí Move dojdeš až o 3 pole."
+    },
+    {
+      "nadpis": "Pickaxe",
+      "videt": "Trpaslík vylamuje krumpáčem červený nerost ze skalní stěny.",
+      "veta": "Akcí Pickaxe vytěžíš minerál a dáš ho na společnou hromadu."
+    },
+    {
+      "nadpis": "Attack",
+      "videt": "Z tunelu vylézá jeden velký brouk, trpaslík na něj svítí a vysílá k němu oranžový paprsek.",
+      "veta": "Attack stojí 1 ammo a cíl musí být v dosahu a na dohled."
+    },
+    {
+      "nadpis": "BOSCO",
+      "videt": "Malý létající robot osvětluje jeskyni a vrtákem těží modrý nerost, trpaslík vedle odpočívá.",
+      "veta": "Hraješ-li sám, BOSCO má po tobě ještě 2 akce."
+    },
+    {
+      "nadpis": "Event phase",
+      "videt": "Trpaslík otáčí jednu kartu z balíčku, v pozadí ze tmy září několik párů očí.",
+      "veta": "Nakonec otočíš kartu Event a vyhodnotíš ji."
+    }
+  ]
+}

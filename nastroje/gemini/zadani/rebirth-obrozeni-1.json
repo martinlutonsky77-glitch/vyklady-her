@@ -1,0 +1,38 @@
+{
+  "hra": "Rebirth (Obrození)",
+  "styl": "zelená krajina po obnově přírody, skotské kopce, hrady a katedrály, svěží zelená, zlatá a nebeská modrá, jemný malovaný styl",
+  "rekvizity": "mladá stavitelka s hnědým copem v modré tunice (vždy stejná) a její soupeř ve žluté tunice (vždy stejný); šestiúhelníkové dlaždice, její mají modrý okraj",
+  "alt": "Komiks Rebirth – farma, skupina farem, osada, hrad, katedrála a dobrání dlaždice",
+  "komiks": [
+    {
+      "nadpis": "Farma",
+      "videt": "Stavitelka pokládá na mapu jednu šestiúhelníkovou dlaždici s polem obilí a modrým okrajem.",
+      "veta": "Polož farmu na její symbol nebo na prázdné pole."
+    },
+    {
+      "nadpis": "Body hned",
+      "videt": "Na mapě leží těsně vedle sebe přesně tři stejné dlaždice s obilím a modrým okrajem, stavitelka se raduje.",
+      "veta": "Za každou dlaždici ve skupině máš 1 bod. Tady 3 body."
+    },
+    {
+      "nadpis": "Osada",
+      "videt": "Stavitelka pokládá dlaždici s domky a modrým okrajem vedle jiných domků.",
+      "veta": "Settlement patří na svůj symbol. Boduje, až je plný."
+    },
+    {
+      "nadpis": "Hrad",
+      "videt": "Na kopci stojí hrad s modrou vlajkou, vedle něj leží dlaždice s modrým okrajem.",
+      "veta": "Kdo první položí dlaždici k hradu, ovládne ho."
+    },
+    {
+      "nadpis": "Katedrála",
+      "videt": "Stavitelka u velké katedrály bere jednu kartu, kterou vidíme jen zezadu.",
+      "veta": "První dlaždice u katedrály ti dá tajnou kartu Mission."
+    },
+    {
+      "nadpis": "Dober",
+      "videt": "Stavitelka si bere novou dlaždici z hromádky a ukazuje na soupeře ve žluté tunice.",
+      "veta": "Dober si 1 dlaždici. Hraje další hráč."
+    }
+  ]
+}

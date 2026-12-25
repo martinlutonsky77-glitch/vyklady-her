@@ -1,0 +1,38 @@
+{
+  "hra": "Hero Realms",
+  "styl": "epická fantasy, tržiště a hradby středověkého města, sytá zlatá, modrá, zelená a červená, malovaný styl sběratelských karet",
+  "rekvizity": "dobrodružka s černým copem v modrém plášti (vždy stejná); soupeř je vousatý válečník v červeném plášti (vždy stejný); karty s obrázky bez textu; zlaté mince",
+  "alt": "Komiks Hero Realms – první tah: ruka tří karet, zahrání, nákup, odhazovací balíček, útok a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Dobrodružka drží vějíř přesně tří karet, naproti sedí soupeř.",
+      "veta": "Začínající hráč má v prvním tahu jen 3 karty."
+    },
+    {
+      "nadpis": "Zahrání",
+      "videt": "Na stole leží vedle sebe přesně tři karty: na dvou je zlatá mince, na třetí dýka.",
+      "veta": "Zahraješ 2× Gold a Dagger: máš 2 Gold a 1 Combat."
+    },
+    {
+      "nadpis": "Nákup",
+      "videt": "Dobrodružka platí přesně dvěma zlatými mincemi a bere si kartu z řady pěti vyložených karet.",
+      "veta": "Za 2 Gold získáš kartu z Marketu."
+    },
+    {
+      "nadpis": "Odhazovací balíček",
+      "videt": "Dobrodružka pokládá novou kartu na hromádku odložených karet vedle sebe.",
+      "veta": "Koupená karta jde na odhazovací balíček, ne do ruky."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Od dobrodružky letí k soupeři zářivá jiskra ve tvaru dýky, soupeř se kryje štítem.",
+      "veta": "Soupeř nemá Championy, tvůj 1 Combat mu sníží Health na 49."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Dobrodružka odložila zahrané karty a drží vějíř přesně pěti nových karet.",
+      "veta": "Zahrané karty odhodíš a dobereš 5 nových."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Thorgal: The Card Game",
+  "styl": "severské ságy, zasněžené fjordy a runové kameny, ledově modrá, hnědá a zlatá, malovaný komiksový styl s vlastními obecnými postavami",
+  "rekvizity": "hráčka s hnědým copem v modrém svetru (vždy stejná) a hráč s plavým plnovousem v zeleném svetru (vždy stejný) u stolu; karty s obecnými severskými hrdiny bez textu; malý zlatý roh",
+  "alt": "Komiks Thorgal: The Card Game – body osudu, družina, výběr země, zásahy, porovnání sil a vítězný roh",
+  "komiks": [
+    {
+      "nadpis": "Osud",
+      "videt": "Hráčka i hráč si rozdělují karty na dvě části: do ruky a na hromádku na stole.",
+      "veta": "Každý rozdělí 7 karet mezi ruku a zásobu."
+    },
+    {
+      "nadpis": "Úsvit",
+      "videt": "Hráčka vykládá před sebe kartu s bojovnicí a kartu s loveckým psem.",
+      "veta": "Vylož společníky a zaplať je kartami ze zásoby."
+    },
+    {
+      "nadpis": "Výprava",
+      "videt": "Hráčka pokládá dřevěnou značku na kartu se zasněženým fjordem.",
+      "veta": "Vyber zemi, kam se vydáš."
+    },
+    {
+      "nadpis": "Zásahy",
+      "videt": "Hráč s plnovousem přikládá k zemi kartu s bouří, hráčka přikládá kartu s pochodní.",
+      "veta": "Střídejte se: jeden pomáhá, druhý škodí."
+    },
+    {
+      "nadpis": "Síla družiny",
+      "videt": "Hráčka porovnává své karty s kartou země, hráč zvědavě přihlíží.",
+      "veta": "Družina musí obstát v každé ze tří vlastností."
+    },
+    {
+      "nadpis": "Vítězný roh",
+      "videt": "Hráčka radostně drží malý zlatý roh, karta země je otočená.",
+      "veta": "Uspěl jsi? Získáš vítězný roh a otočíš zemi."
+    }
+  ]
+}

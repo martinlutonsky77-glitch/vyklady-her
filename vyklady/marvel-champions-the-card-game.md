@@ -105,7 +105,7 @@ Nauč se hru sám, v pořadí, jak ji plánuje Learn to Play. První hru hraj po
 
 [[obrázek marvel-champions-the-card-game-1: komiks · první tah, šest panelů]]
 
-Komiks ukazuje tah Captain Marvel proti Rhinovi, od začátku Player phase po útok padoucha ve Villain phase.
+Komiks ukazuje tah hrdinky proti padouchovi, od začátku Player phase po útok padoucha ve Villain phase. Postavy jsou jen ilustrační, v první hře jde o Captain Marvel a Rhina.
 
 ## Kolo 1 krok za krokem
 

@@ -1,0 +1,38 @@
+{
+  "hra": "Cthulhu: I smrt může zemřít",
+  "styl": "dobrodružný horor 20. let, staré sídlo s knihami, lampami a mlhou, tmavě zelená, petrolejová a jantarová, komiksový styl bez krve",
+  "rekvizity": "vyšetřovatelka s krátkými tmavými vlasy v hnědém plášti a s baterkou (vždy stejná); záhadná postava ve fialové kápi (vždy stejná); karty s obrázky bez textu; černé a zelené šestistěnné kostky se symboly místo teček",
+  "alt": "Komiks Cthulhu: I smrt může zemřít – první tah: pohyb, útok, přehození, karta mýtů, prohledávání a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Pohyb",
+      "videt": "Vyšetřovatelka jde chodbou z jedné místnosti do druhé, postava v kápi jde za ní.",
+      "veta": "Akcí Pohyb ujdeš až 3 pole. Nepřátelé z opuštěného pole jdou za tebou."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Vyšetřovatelka hází na stůl přesně tři černé kostky a jednu zelenou, proti ní stojí postava v kápi.",
+      "veta": "Na útok hodíš 3 základní kostky a k nim vylepšené."
+    },
+    {
+      "nadpis": "Přehození",
+      "videt": "Vyšetřovatelka si otírá čelo a znovu hází jednu černou kostku.",
+      "veta": "Za 1 stres smíš přehodit 1 kostku."
+    },
+    {
+      "nadpis": "Karta mýtů",
+      "videt": "Vyšetřovatelka otáčí kartu z balíčku, v kamenné bráně se zeleně zableskne a objeví se stín.",
+      "veta": "Po třech akcích dobereš kartu mýtů a vyhodnotíš ji."
+    },
+    {
+      "nadpis": "Prohledávání",
+      "videt": "Vyšetřovatelka sama v knihovně svítí baterkou do otevřené truhly a drží kartu.",
+      "veta": "Na poli bez nepřátel dobereš kartu nálezů a přečteš ji nahlas."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Vyšetřovatelka kontroluje hromádku odložených karet, vedle stojí připravený kolega v klobouku.",
+      "veta": "Vyhodnotíš konec tahu, zkontroluješ symboly příchodu a hraje další."
+    }
+  ]
+}

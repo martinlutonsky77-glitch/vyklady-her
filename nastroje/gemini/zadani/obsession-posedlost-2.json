@@ -1,0 +1,65 @@
+{
+  "hra": "Obsession (Posedlost)",
+  "styl": "viktoriánské anglické sídlo, tlumená zelená, krémová a starorůžová, jemný akvarel",
+  "rekvizity": "paní domu v tmavě zelených šatech s hnědým drdolem (vždy stejná); komorník v černém fraku a komorná v černých šatech s bílou zástěrou; čtvercové dlaždice s obrázky pokojů a zahrad bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Obsession – šest kroků, přízně, námluvy a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře šest očíslovaných rámečků ve dvou řadách po třech, pod nimi tři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Služebnictvo",
+        "text": "Vrať odpočaté sluhy do služby.",
+        "videt": "komorník"
+      },
+      {
+        "nadpis": "2 Akce",
+        "text": "Vyber dlaždici podle své pověsti.",
+        "videt": "dlaždice se zahradou"
+      },
+      {
+        "nadpis": "3 Hosté",
+        "text": "Pozvi hosty, které dlaždice žádá.",
+        "videt": "dáma a pán"
+      },
+      {
+        "nadpis": "4 Obsluha",
+        "text": "Každý host musí mít svého sluhu.",
+        "videt": "tác s čajem"
+      },
+      {
+        "nadpis": "5 Přízně a nákup",
+        "text": "Vezmi přízně a kup nejvýš 1 dlaždici.",
+        "videt": "měšec"
+      },
+      {
+        "nadpis": "6 Úklid",
+        "text": "Hosty odhoď a sluhy nech odpočívat.",
+        "videt": "prázdný stůl"
+      },
+      {
+        "nadpis": "Libry",
+        "text": "Koupíš za ně nové dlaždice.",
+        "videt": "mince"
+      },
+      {
+        "nadpis": "Pověst",
+        "text": "Otevře ti lepší akce a hosty.",
+        "videt": "věnec"
+      },
+      {
+        "nadpis": "Noví hosté",
+        "text": "Přijdou rovnou do tvé ruky.",
+        "videt": "karty bez textu"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 16. kole sečtěte body. Námluvy jsou v kolech 4, 8, 12 a 16.",
+        "videt": "viktoriánské sídlo"
+      }
+    ],
+    "sipky": "přesně pět šipek: 1 → 2, 2 → 3, 3 → 4, 4 → 5, 5 → 6; ostatní rámečky jsou bez šipek",
+    "poznamka": "Místo akce smíš pasovat a obnovit ruku i sluhy."
+  }
+}

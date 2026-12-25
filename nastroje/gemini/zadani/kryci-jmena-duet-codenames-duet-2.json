@@ -1,0 +1,50 @@
+{
+  "hra": "Krycí jména: Duet",
+  "styl": "elegantní špionážní retro 60. let, noční město, tyrkysová, béžová a zelená, čistý plakátový styl",
+  "rekvizity": "agentka s hnědým mikádem v béžovém trenčkotu (vždy stejná, napovídá); agent s černým knírkem v tmavě zeleném klobouku a saku (vždy stejný, hádá); béžové karty se slovy na stole; zelené karty agentů s obrázkem postavy; kulatý žeton času",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Krycí jména: Duet – nápověda, tip, tři výsledky a žeton času",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře dva očíslované rámečky vedle sebe, pod nimi tři barevné rámečky v řadě (zelený, béžový, černý), dole dva rámečky vedle sebe",
+    "ramecky": [
+      {
+        "nadpis": "1 Nápověda",
+        "text": "Řekni jedno slovo a jedno číslo.",
+        "videt": "agentka mluví"
+      },
+      {
+        "nadpis": "2 Tip",
+        "text": "Spoluhráč se dotkne slova. Rozhoduje strana klíče toho, kdo napovídá.",
+        "videt": "ruka nad kartou"
+      },
+      {
+        "nadpis": "Zelená",
+        "text": "Našli jste agenta. Hádej dál, nebo skonči a vezmi si žeton.",
+        "videt": "zelená karta agenta"
+      },
+      {
+        "nadpis": "Béžová",
+        "text": "Žeton času jde na slovo a kolo končí.",
+        "videt": "chodec s deštníkem"
+      },
+      {
+        "nadpis": "Černá",
+        "text": "Nájemný vrah, prohráli jste.",
+        "videt": "černá silueta v klobouku"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Najdete všech 15 agentů.",
+        "videt": "zelená karta agenta"
+      },
+      {
+        "nadpis": "Náhlá smrt",
+        "text": "Dojdou-li žetony, hádáte bez nápověd a chyba znamená prohru.",
+        "videt": "prázdné přesýpací hodiny"
+      }
+    ],
+    "sipky": "přesně jedna šipka: 1 → 2; ostatní rámečky jsou bez šipek",
+    "poznamka": "Každé kolo stojí 1 žeton času. Napovídání se střídá."
+  }
+}

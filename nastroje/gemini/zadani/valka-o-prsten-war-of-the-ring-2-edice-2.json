@@ -1,0 +1,65 @@
+{
+  "hra": "Válka o Prsten",
+  "styl": "epická fantasy krajina, zelené kopce na jedné straně a temné hory s rudou oblohou na druhé, starý pergamen, malovaný styl; všechny postavy jsou vlastní, obecné",
+  "rekvizity": "skupinka přesně čtyř poutníků v šedých pláštích s kapucí (vždy stejná); hráčka v modrém svetru hraje za Svobodné národy, hráč v červeném svetru za Stín; modré a červené šestistěnné kostky kreslené zepředu jako ploché čtverce, vidět je jen jedna stěna",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Války o Prsten – šest fází a čtyři podmínky vítězství",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře šest očíslovaných rámečků ve dvou řadách po třech, pod nimi čtyři menší rámečky v řadě bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Karty",
+        "text": "Vezmi kostky zpět a dober 2 karty.",
+        "videt": "dvě karty"
+      },
+      {
+        "nadpis": "2 Společenstvo",
+        "text": "Smíš ukázat jeho polohu nebo vyměnit průvodce.",
+        "videt": "poutníci v pláštích"
+      },
+      {
+        "nadpis": "3 Pátrání",
+        "text": "Stín dá kostky do pole pátrání.",
+        "videt": "červená kostka"
+      },
+      {
+        "nadpis": "4 Hod",
+        "text": "Hoďte akčními kostkami. Oka jdou do pole pátrání.",
+        "videt": "modré a červené kostky"
+      },
+      {
+        "nadpis": "5 Akce",
+        "text": "Střídejte se po 1 kostce. Začínají Svobodné národy.",
+        "videt": "mapa"
+      },
+      {
+        "nadpis": "6 Kontrola",
+        "text": "Spočítejte vítězné body.",
+        "videt": "pohár"
+      },
+      {
+        "nadpis": "Stín a Prsten",
+        "text": "Vyhraje hned s 12 body podmanění.",
+        "videt": "prsten"
+      },
+      {
+        "nadpis": "Národy a Prsten",
+        "text": "Vyhrají hned, když Nositelé dojdou do Puklin osudu.",
+        "videt": "sopka"
+      },
+      {
+        "nadpis": "Stín a válka",
+        "text": "Vyhraje s 10 vítěznými body.",
+        "videt": "červený prapor"
+      },
+      {
+        "nadpis": "Národy a válka",
+        "text": "Vyhrají se 4 vítěznými body.",
+        "videt": "modrý prapor"
+      }
+    ],
+    "sipky": "přesně pět šipek: 1 → 2, 2 → 3, 3 → 4, 4 → 5, 5 → 6; ostatní rámečky jsou bez šipek",
+    "poznamka": "Vítězství ve válce se kontroluje až ve fázi 6."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "hra": "Splendor Duel",
+  "styl": "renesanční zlatnická dílna, hluboká modrá a zlatá, lesklé drahokamy, teplé světlo svíček, elegantní malovaný styl",
+  "rekvizity": "klenotnice v tmavě modrých šatech (vždy stejná) a její soupeř klenotník v červeném kabátci (vždy stejný); kulaté barevné žetony drahokamů; malý svitek výsad převázaný stužkou",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Splendor Duel – dvě volitelné akce, jedna povinná, nová karta, konec tahu a tři cesty k výhře",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi tři menší rámečky v řadě bez čísel, dole široký rámeček Výhra bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Smíš",
+        "text": "Použij svitek. Potom smíš doplnit herní plán.",
+        "videt": "svitek a sáček"
+      },
+      {
+        "nadpis": "2 Musíš",
+        "text": "Udělej právě jednu ze tří povinných akcí.",
+        "videt": "ruka nad plánem"
+      },
+      {
+        "nadpis": "3 Nová karta",
+        "text": "Vyhodnoť její schopnost a korunky.",
+        "videt": "karta s korunkou"
+      },
+      {
+        "nadpis": "4 Konec tahu",
+        "text": "Nech si nejvýš 10 žetonů, přebytek dej do sáčku.",
+        "videt": "žetony a sáček"
+      },
+      {
+        "nadpis": "Žetony",
+        "text": "Vezmi až 3 v řadě, bez zlata.",
+        "videt": "tři žetony v řadě"
+      },
+      {
+        "nadpis": "Rezervace",
+        "text": "Vezmi 1 zlato a rezervuj 1 kartu.",
+        "videt": "zlatý žeton a karta"
+      },
+      {
+        "nadpis": "Koupě",
+        "text": "Kup 1 kartu z pyramidy nebo z rezervy.",
+        "videt": "karta s drahokamem"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Vyhraješ s 20 body, s 10 korunkami, nebo s 10 body na kartách jedné barvy.",
+        "videt": "koruna"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Za 3 stejné žetony nebo 2 perly dostane soupeř svitek."
+  }
+}

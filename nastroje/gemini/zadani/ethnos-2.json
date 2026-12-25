@@ -1,0 +1,45 @@
+{
+  "hra": "Ethnos",
+  "styl": "fantasy svět mnoha národů, mapa šesti barevných království, tlumené zemité barvy s barevnými akcenty, malovaný styl staré kroniky",
+  "rekvizity": "tři hráči u stolu: žena se zrzavými vlasy v oranžové tunice, muž s plešatou hlavou v modré tunice, žena s černými vlasy v zelené tunice (vždy stejní); karty s portréty bytostí bez textu; mapa království",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Věku v Ethnos – začátek, tahy, vyložení skupiny, třetí drak, bodování a další Věk nebo konec hry",
+  "schema": {
+    "nadpis": "Věk v jednom obrázku",
+    "usporadani": "šest očíslovaných rámečků ve dvou řadách po třech, vše se čte zleva doprava",
+    "ramecky": [
+      {
+        "nadpis": "1 Začátek Věku",
+        "text": "Dober 1 kartu, vylož nabídku a zamíchej 3 draky do spodní půlky balíčku.",
+        "videt": "balíček a drak"
+      },
+      {
+        "nadpis": "2 Tahy",
+        "text": "Najmi 1 spojence, nebo vylož skupinu.",
+        "videt": "ruka s kartou"
+      },
+      {
+        "nadpis": "3 Skupina",
+        "text": "Urči vůdce, případně dej žeton do království a zbytek ruky odlož do nabídky.",
+        "videt": "skupina bytostí s vůdcem vpředu"
+      },
+      {
+        "nadpis": "4 Třetí drak",
+        "text": "Věk hned končí a všichni odhodí ruce.",
+        "videt": "velký drak"
+      },
+      {
+        "nadpis": "5 Bodování",
+        "text": "Sláva za království, potom za skupiny.",
+        "videt": "zlatá koruna"
+      },
+      {
+        "nadpis": "6 Další Věk, nebo konec",
+        "text": "Hrají se 3 Věky, ve 2 až 3 hráčích jen 2. Vyhrává nejvíc slávy.",
+        "videt": "svitek kroniky"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3 v horní řadě a 4 → 5, 5 → 6 v dolní řadě; mezi řadami žádná šipka není, pořadí ukazují čísla",
+    "poznamka": "Žeton položíš, jen když je ve skupině víc karet, než tam máš žetonů."
+  }
+}

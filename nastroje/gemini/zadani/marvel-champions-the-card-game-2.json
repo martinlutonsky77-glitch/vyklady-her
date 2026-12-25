@@ -1,0 +1,55 @@
+{
+  "hra": "superhrdinská karetní hra",
+  "styl": "veselý komiks s vlastními, nově vymyšlenými hrdiny, noční velkoměsto, silné obrysy, tyrkysová, fialová a žlutá",
+  "rekvizity": "nově vymyšlená hrdinka s dlouhým tmavým copem, v tyrkysovém obleku s krátkým žlutým pláštěm, bez znaku a bez masky (vždy stejná); nově vymyšlený padouch, obrovský kamenný obr s mechem na ramenou (vždy stejný); karty s obrázky bez textu; žádné postavy ani znaky ze skutečných komiksů",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Marvel Champions – Player phase, Villain phase, výhra a prohra",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře široký rámeček Player phase, pod ním pět očíslovaných rámečků v řadě, dole dva rámečky vedle sebe",
+    "ramecky": [
+      {
+        "nadpis": "Player phase",
+        "text": "Každý hráč odehraje tah: hraje karty, útočí, maří plány. Pak všichni doberou a obnoví karty.",
+        "videt": "hrdinka ve skoku"
+      },
+      {
+        "nadpis": "1 Threat",
+        "text": "Na Main Scheme přibude Threat.",
+        "videt": "temný mrak nad městem"
+      },
+      {
+        "nadpis": "2 Aktivace",
+        "text": "Na Hero padouch útočí, proti Alter-Ego spřádá plán.",
+        "videt": "kamenný obr"
+      },
+      {
+        "nadpis": "3 Rozdej",
+        "text": "Každý dostane Encounter kartu lícem dolů.",
+        "videt": "karta rubem nahoru"
+      },
+      {
+        "nadpis": "4 Odhal",
+        "text": "Karty odhalte a vyřešte.",
+        "videt": "otočená karta"
+      },
+      {
+        "nadpis": "5 Další kolo",
+        "text": "First player token jde k dalšímu hráči.",
+        "videt": "kulatý žeton"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Padouchovi dojdou životy v poslední Stage.",
+        "videt": "ležící kamenný obr"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Padouch dokončí poslední Main Scheme, nebo jsou vyřazeni všichni hrdinové.",
+        "videt": "město v temnotě"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 3 → 4, 4 → 5; rámečky Player phase, Výhra a Prohra jsou bez šipek",
+    "poznamka": "Kroky 1 až 5 jsou Villain phase."
+  }
+}
