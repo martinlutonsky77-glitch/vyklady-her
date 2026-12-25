@@ -420,7 +420,6 @@ Schopnost a počáteční hodnoty určuje druhá strana desky. Postavy podle ang
 | Rozkvět řemesel | Český název a 1–6 hráčů ([HRAS](https://www.hras.cz/strategicke-hry/rozkvet-remesel-architekti-zapadniho-kralovstvi/)). | Jazyk pravidel a komponent, prodejce ho neuvádí. Přesné české pojmy. |
 | Paladinové: promo balíček | Balíček je česky a vyprodaný ([TLAMA games](https://tlamagames.com/en/board-games/paladinove-zapadniho-kralovstvi--promo-pack)). | České názvy 3 karet pro Architekty a způsob zapojení. |
 | Sběratelská krabice | Český název ([Zatrolené hry](https://www.zatrolene-hry.cz/spolecenska-hra/architekti-zapadniho-kralovstvi-7866/)). | Přesný obsah a jazyk. |
-| Letopisy Západního království | Český název (Zatrolené hry). | Jestli vůbec jde o rozšíření Architektů. |
 | King Dan, Christ the Redeemer Wonder, Suzerain card set | Existují, Zatrolené hry je vedou pod anglickými názvy. | České vydání. |
 
 ### Rozkvět řemesel (Age of Artisans) ❓
@@ -447,5 +446,5 @@ Schopnost a počáteční hodnoty určuje druhá strana desky. Postavy podle ang
 
 - **Paladinové Západního království: promo balíček** (česky, vyprodáno): obsahuje i 3 karty navíc pro Architekty (Obchodník, Ministrant, Opat). ❓ České názvy karet a způsob zapojení ověřit v krabici.
 - **Sběratelská krabice** (insert, dvě rozšíření a promo karty) a samostatný insert nabízejí čeští prodejci. ❓ Přesný obsah neověřen.
-- **Letopisy Západního království** (2020, 2–6 hráčů) vedou Zatrolené hry mezi rozšířeními. Podle úryvku z databáze Analog Games je to ale český název hry The West Kingdom Tomesaga, stránku se nepodařilo otevřít. ❓ Proto zde nejsou popsané.
+- **Letopisy Západního království** (The West Kingdom Tomesaga, česky TLAMA games 2020) jsou doplněk k celé trilogii, ne samostatná hra. Přinášejí kampaň přes Architekty, Paladiny a Vikomty pro 2–4 hráče a kooperativní scénář pro každou z her; ten pro Architekty je pro 2–5 hráčů, s Rozkvětem řemesel až pro 6. Popisuje je [samostatný výklad](letopisy-zapadniho-kralovstvi.md).
 - Drobná promo (King Dan, Christ the Redeemer Wonder, Suzerain card set) jsou v databázi uvedená, české vydání ❓ nepotvrzeno.

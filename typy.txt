@@ -105,10 +105,12 @@ kralovstvi-valerie: euro, karty, kostky, rodinne
 kryci-jmena-duet-codenames-duet: koop, dedukce, rodinne
 kvedlalove-z-kvedlinburku-the-quacks-of-quedlinburg: rodinne
 league-of-dungeoneers: koop, pribeh, hrdinove, kostky
+letopisy-zapadniho-kralovstvi: euro, delnici, koop, pribeh
 lobotomy-2-manhunt: koop, hrdinove, kostky
 lords-of-waterdeep: euro, delnici, rodinne
 mage-knight-ultimatni-edice-ultimate-edition: hrdinove, balicek
 mars-teraformace-terraforming-mars: euro, karty
+mars-teraformace-expedice-ares: karty, euro
 marvel-champions-the-card-game: koop, hrdinove, karty
 massive-darkness: koop, hrdinove, kostky
 massive-darkness-2-hellscape: koop, hrdinove, kostky
@@ -123,6 +125,7 @@ ministry-of-lost-things-case-2-finders-keypers: koop, pribeh, dedukce
 monkey-palace: dlazdice, rodinne
 moon-colony-bloodbath: karty, rodinne
 mystic-vale-essential-edition: balicek, rodinne
+na-ploutvich: rodinne, karty, euro
 na-vlnach-neznama-forgotten-waters: koop, pribeh, tajne, rodinne
 nanolith: koop, pribeh, hrdinove
 nekojima: rodinne
@@ -170,6 +173,7 @@ set-a-watch-swords-of-the-coin: koop, hrdinove, kostky
 seti-patrani-po-mimozemske-inteligenci: euro, karty
 shadow-kingdoms-of-valeria: euro, kostky
 shadowrun-crossfire: koop, balicek
+shadows-of-kilforth: koop, hrdinove, karty
 shiver-me-timbers: pribeh, tajne
 skull-tales-full-sail: koop, pribeh, hrdinove, kostky
 sky-team: koop, kostky, rodinne
@@ -177,6 +181,7 @@ skytear-horde: koop, hrdinove, karty
 slay-the-spire-deskova-hra: koop, hrdinove, balicek
 small-world: uzemi, rodinne
 spici-bohove-sleeping-gods: koop, pribeh
+spici-bohove-pod-neznamym-nebem: koop, pribeh
 spirit-island: koop, uzemi, karty
 splendor-duel: karty, rodinne
 star-trek-captain-s-chair: balicek, karty

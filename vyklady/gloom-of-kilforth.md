@@ -232,7 +232,7 @@ Pravidla se nemění, karty se jen zamíchají do příslušných balíčků.
 - Sólo = kooperativní pravidla, 1–4 hrdinové pod jedním hráčem.
 - Každý hrdina si při přípravě táhne jednoho Prastarého: kolik hrdinů, tolik Prastarých.
 - Výhra: porazit **všechny** Prastaré do konce 25. dne.
-- Na Prastaré smí útočit až po dokončení **všech** finále. Společně vyprávět finále lze jen na stejné lokaci.
+- Na Prastaré smí útočit až po dokončení **všech** finále. Setkání všech hrdinů na lokaci finále záleží na verzi pravidel: starší v2 (září 2018) ho vyžaduje k dokončení každého finále, novější [v2.97](https://drive.google.com/drive/folders/1mf2Fy1LV12aTWnMJ-iDaCkhaavIwGQXZ) ho uvádí už jen jako variantu. Domluvte se před hrou.
 - Body pro hodnocení: zlato + hodnota majetku všech hrdinů, děleno počtem hrdinů.
 
 💡 Napovídej: „Sólo s jedním hrdinou je nejkratší a nejpřehlednější; dva hrdinové jsou zajímavější.“
