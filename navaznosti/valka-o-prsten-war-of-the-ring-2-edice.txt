@@ -1,0 +1,126 @@
+# Válka o Prsten: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Základ
+Vítězné body: –
+Jak vyhraje Stín = Stín: Vítězné body
+Jak vyhrají Svobodné národy = Svobodné národy: Vítězné body
+Kolo: –
+Víc podmínek naráz: Jak vyhraje Stín, Jak vyhrají Svobodné národy
+Akční kostky: Kolo
+Pasování: Akční kostky
+Karty událostí: Kolo, Akční kostky
+
+## Symboly na kostkách
+Symbol postava (meč): Akční kostky, Karty událostí
+Symbol armáda (prapor): Akční kostky, Karty událostí
+Dvě různé armády: Symbol armáda (prapor)
+Symbol shromáždění (přilba): Akční kostky, Karty událostí
+Symbol shromáždění/armáda: Symbol armáda (prapor), Symbol shromáždění (přilba)
+Symbol událost (palantír): Akční kostky, Karty událostí
+Vůle Západu: Akční kostky
+Oko: Akční kostky
+
+## Politika
+Národ ve válce: Symbol shromáždění (přilba)
+Národ mimo válku: Národ ve válce
+Pasivní národ: Národ ve válce
+Posun k válce: Národ ve válce
+Posily: Symbol shromáždění (přilba), Národ ve válce
+Posily z karty: Posily, Karty událostí
+
+## Bitva
+Bojový hod: Národ ve válce, Symbol armáda (prapor)
+Bojový efekt karty: Karty událostí
+Bojová karta: Bojový hod, Bojový efekt karty
+Zásahy a oběti: Bojový hod
+Vůdci a postavy v bitvě: Zásahy a oběti
+Padlí: Zásahy a oběti, Posily
+Konec bitvy: Zásahy a oběti
+Bitva o sídlo: Zásahy a oběti, Konec bitvy
+
+## Společenstvo a pátrání
+Poloha Společenstva: Jak vyhrají Svobodné národy
+Společníci: Symbol postava (meč), Pasivní národ, Bojový hod
+Pohyb Společenstva: Poloha Společenstva, Symbol postava (meč)
+Kostky na pátrání: Kolo, Oko, Společníci
+Povinná kostka na pátrání: Kostky na pátrání, Pohyb Společenstva
+Hod na pátrání: Pohyb Společenstva, Kostky na pátrání
+Žeton pátrání: Hod na pátrání
+Poškození: Žeton pátrání, Společníci, Jak vyhraje Stín
+Odhalení: Žeton pátrání
+Skrytí: Odhalení, Pohyb Společenstva
+Ukázání polohy: Poloha Společenstva, Pasivní národ, Poškození
+Mordor: Ukázání polohy, Žeton pátrání, Skrytí
+Zvláštní žetony pátrání: Mordor
+Glum: Společníci
+
+## Postavy a prsteny
+Služebníci a nové postavy: Symbol shromáždění (přilba), Vůle Západu
+Elfí prsteny: Akční kostky, Vůle Západu
+
+## Hra ve třech a ve čtyřech
+Dva týmy: Akční kostky
+Vedoucí hráč: Dva týmy, Kostky na pátrání, Ukázání polohy
+Karty v týmu: Dva týmy, Karty událostí
+Pořadí akcí: Vedoucí hráč
+Vlastní národy: Dva týmy
+Hra ve třech: Vlastní národy
+Smíšená armáda: Vlastní národy, Bojový hod
+Kdo vyhrál osobně: Dva týmy, Vítězné body
+
+## Páni Středozemě
+Příprava s Pány: Karty událostí, Elfí prsteny, Žeton pátrání
+Speciální akční kostky: Akční kostky, Oko, Povinná kostka na pátrání, Služebníci a nové postavy
+Elrond a Galadriel: Symbol shromáždění (přilba), Národ ve válce, Speciální akční kostky
+Gandalf Šedý jako Strážce = Gandalf Šedý, Strážce Narji: Speciální akční kostky, Pohyb Společenstva
+Elfí prsteny se Strážci: Elfí prsteny, Elrond a Galadriel, Gandalf Šedý jako Strážce, Žeton pátrání
+Sméagol: Žeton pátrání, Společníci, Glum
+Morijský balrog: Speciální akční kostky, Posun k válce, Odhalení, Ukázání polohy
+Další Služebníci = Gothmog, Ústa Sauronova (Černý Númenorejec), Černokněžný král (Náčelník Prstenových přízraků): Služebníci a nové postavy
+Roklinská rada = Roklinská rada (volitelná): Společníci
+Páni ve 3–4 hráčích: Vedoucí hráč, Elrond a Galadriel, Morijský balrog
+
+## Králové Středozemě
+Příprava s Králi: Karty událostí, Žeton pátrání
+Panovníci: Příprava s Králi
+Probuzení: Panovníci, Symbol shromáždění (přilba), Společníci
+Podmanění: Panovníci, Oko, Žeton pátrání
+Odebrání podmanění: Podmanění, Pasivní národ, Společníci
+Temní náčelníci: Služebníci a nové postavy
+Kostky Vládců: Akční kostky, Probuzení, Temní náčelníci, Elfí prsteny
+Žeton Vládce: Kostky Vládců, Probuzení, Elfí prsteny
+Bojové schopnosti: Bojová karta, Panovníci, Temní náčelníci
+Králové ve 3–4 hráčích: Vlastní národy, Probuzení, Podmanění
+
+## Válečníci Středozemě
+Příprava s Válečníky: Karty událostí
+Figurky frakcí: Příprava s Válečníky, Padlí
+Karty událostí frakcí: Příprava s Válečníky, Symbol událost (palantír)
+Vstup frakcí do hry: Figurky frakcí, Symbol shromáždění (přilba)
+Kostka frakcí: Vstup frakcí do hry, Karty událostí frakcí, Pasování, Oko
+Volání do bitvy: Vstup frakcí do hry, Bojová karta
+Mrtví muži: Vstup frakcí do hry, Karty událostí frakcí, Společníci
+Orli: Vstup frakcí do hry, Volání do bitvy
+Enti: Mrtví muži, Služebníci a nové postavy
+Korzáři: Vstup frakcí do hry
+Vrchovci: Vstup frakcí do hry
+Pavouci: Vstup frakcí do hry
+Válečníci ve více hráčích: Vedoucí hráč, Karty událostí frakcí
+
+## Osud Ereboru
+Příprava Osudu Ereboru: Karty událostí
+Rozestavení armád: Příprava Osudu Ereboru, Pasivní národ
+Změny mapy: Příprava Osudu Ereboru, Vítězné body
+Nová města = Nová města (volitelné): Příprava Osudu Ereboru
+
+## Kombinování rozšíření
+Páni + Králové: Speciální akční kostky, Sméagol, Kostky Vládců, Podmanění
+Roklinská rada + Králové: Roklinská rada, Temní náčelníci, Odebrání podmanění
+Žetony vyděšení = Žetony vyděšení (volitelné, doporučené s Pány nebo Válečníky): Žeton Vládce
+Králové + Osud Ereboru: Panovníci, Příprava Osudu Ereboru
+Válečníci + Páni: Kostka frakcí, Speciální akční kostky, Elfí prsteny
+Válečníci + Králové: Kostka frakcí, Kostky Vládců, Bojové schopnosti, Volání do bitvy, Žetony vyděšení
+Osud Ereboru + Páni: Roklinská rada, Rozestavení armád
