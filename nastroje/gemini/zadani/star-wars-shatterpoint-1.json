@@ -1,0 +1,39 @@
+{
+  "hra": "Star Wars: Shatterpoint",
+  "styl": "dynamické sci-fi s vlastními obecnými postavami, tyrkysová, purpurová a tmavě šedá, hranatý komiksový styl bez krve",
+  "rekvizity": "šermířka s bílými krátkými vlasy v modrém plášti se zářící tyčí (vlastní postava, vždy stejná); robotický soupeř ve fialovém brnění (vlastní postava, vždy stejný); karty bez textu; zářící kruhová základna na zemi",
+  "povolene": "na kostkách jen modrý kruh, červený kosočtverec a zelený čtverec",
+  "alt": "Komiks Star Wars: Shatterpoint – karta rozkazu, pohyb, útok, bloky, strom útoku a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Order Card",
+      "videt": "Ruka otáčí jednu kartu s portrétem bělovlasé šermířky.",
+      "veta": "Otoč kartu rozkazu. Ukáže, která jednotka jde na řadu."
+    },
+    {
+      "nadpis": "Move",
+      "videt": "Šermířka běží přes plošinu k zářící kruhové základně.",
+      "veta": "Jednotka má až 2 různé akce. První je pohyb."
+    },
+    {
+      "nadpis": "Combat",
+      "videt": "Šermířka mává zářící tyčí proti robotickému soupeři.",
+      "veta": "Druhá akce je boj. Každá postava útočí jednou."
+    },
+    {
+      "nadpis": "Blocks",
+      "videt": "Tři velké kostky vedle sebe: modrý kruh, červený kosočtverec, zelený čtverec.",
+      "veta": "Block ruší Strike, ale Critical ne."
+    },
+    {
+      "nadpis": "Combat Tree",
+      "videt": "Karta s jednoduchým stromem prázdných koleček spojených čarami, prst jede zleva doprava.",
+      "veta": "Za každý zbylý úspěch udělej krok ve stromu útoku."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Šermířka stojí na zářící základně, robotický soupeř ustupuje.",
+      "veta": "Za každou svou základnu posuň žeton Struggle o 1 k sobě."
+    }
+  ]
+}

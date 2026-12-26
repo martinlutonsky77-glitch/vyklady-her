@@ -1,0 +1,64 @@
+{
+  "hra": "Aeon Trespass: Odyssey",
+  "styl": "temná řecká mytologie, bronzová, tyrkysová a pískově hnědá, malovaný komiksový styl bez krve",
+  "rekvizity": "kamenný obr s bronzovou přilbou a kopím (Titan, vždy stejný); obrovský býk z kamene a zlatých prasklin (nestvůra, vždy stejná); karty bez textu; šestistěnné kostky s tečkami",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Aeon Trespass: Odyssey – devět kroků dne kampaně a kolo bitvy",
+  "schema": {
+    "nadpis": "Den kampaně a kolo bitvy",
+    "usporadani": "nahoře devět malých očíslovaných rámečků ve dvou řadách (1 až 5 v první řadě, 6 až 9 ve druhé), dole jeden široký rámeček Kolo bitvy bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Plavba",
+        "text": "Argo popluje o 1 dílek.",
+        "videt": "antická loď"
+      },
+      {
+        "nadpis": "2 Čas",
+        "text": "Odškrtni den.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "3 Průzkum",
+        "text": "Přinese suroviny i hrozby.",
+        "videt": "dalekohled"
+      },
+      {
+        "nadpis": "4 Výprava",
+        "text": "Možná vás čeká dobrodružství.",
+        "videt": "svitek mapy"
+      },
+      {
+        "nadpis": "5 Bitva",
+        "text": "Jen když je na ten den zapsaná.",
+        "videt": "zkřížené meče"
+      },
+      {
+        "nadpis": "6 Pokrok",
+        "text": "Zkoumejte, vyrábějte, chovejte Titany.",
+        "videt": "kovadlina"
+      },
+      {
+        "nadpis": "7 Příběh",
+        "text": "Posuňte svůj příběh.",
+        "videt": "otevřená kniha bez textu"
+      },
+      {
+        "nadpis": "8 Zkáza",
+        "text": "Nepřítel posune své plány.",
+        "videt": "temný mrak"
+      },
+      {
+        "nadpis": "9 Konec",
+        "text": "Označte dílek a začněte další den.",
+        "videt": "vycházející slunce"
+      },
+      {
+        "nadpis": "Kolo bitvy",
+        "text": "Nejdřív útočí nestvůra, pak každý Titan. Kola běží, dokud jedna strana nepadne.",
+        "videt": "kamenný býk proti kamennému obrovi s kopím"
+      }
+    ],
+    "sipky": "žádné šipky, pořadí určují čísla"
+  }
+}

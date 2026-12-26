@@ -1,0 +1,54 @@
+{
+  "hra": "Na ploutvích (Finspan)",
+  "styl": "jemná přírodovědná ilustrace oceánu, tyrkysová, tmavě modrá a korálová, komiksový styl",
+  "rekvizity": "potápěčka se žlutou kapucí a žlutými ploutvemi (vždy stejná); malá kulatá hnědá rybka s velkou hlavou (Hlavoun); karty bez textu s obrázkem ryby",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma týdne Na ploutvích – vyložení ryby, ponor, konec týdne a konec hry",
+  "schema": {
+    "nadpis": "Týden v jednom obrázku",
+    "usporadani": "nahoře široký rámeček Tvůj tah bez čísla, pod ním dva velké rámečky vedle sebe bez čísel (vlevo Vyložení ryby, vpravo Ponor), pod nimi tři menší rámečky v řadě bez čísel, dole dva širší rámečky bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "Tvůj tah",
+        "text": "Pošli 1 potápěče a zvol jednu ze dvou akcí.",
+        "videt": "potápěčka"
+      },
+      {
+        "nadpis": "Vyložení ryby",
+        "text": "Zaplať náklady, polož rybu do její zóny a proveď efekt VYLOŽENÍ.",
+        "videt": "ryba na kartě"
+      },
+      {
+        "nadpis": "Ponor",
+        "text": "Projdi sloupec shora dolů a proveď vstupní efekty, PONOR a dno.",
+        "videt": "klesající potápěčka"
+      },
+      {
+        "nadpis": "Modrý sloupec",
+        "text": "Dává karty.",
+        "videt": "karty"
+      },
+      {
+        "nadpis": "Fialový sloupec",
+        "text": "Dává vajíčka.",
+        "videt": "rybí vajíčka"
+      },
+      {
+        "nadpis": "Zelený sloupec",
+        "text": "Líhne a přesouvá potěr.",
+        "videt": "malé rybky"
+      },
+      {
+        "nadpis": "Konec týdne",
+        "text": "Po 6 tazích zapiš body za úkol a vrať potápěče.",
+        "videt": "loď"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 4. týdnu proveď efekty KONEC HRY a sečti body.",
+        "videt": "perla v mušli"
+      }
+    ],
+    "sipky": "přesně dvě šipky: Tvůj tah → Vyložení ryby, Tvůj tah → Ponor; ostatní rámečky jsou bez šipek"
+  }
+}

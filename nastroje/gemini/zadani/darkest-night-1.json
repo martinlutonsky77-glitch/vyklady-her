@@ -1,0 +1,38 @@
+{
+  "hra": "Darkest Night (Second Edition)",
+  "styl": "temné fantasy s teplým světlem luceren, tmavě modrá, šedá a zlatá, komiksový styl bez krve",
+  "rekvizity": "rytíř s krátkými světlými vlasy ve stříbrné zbroji s modrým pláštěm (vždy stejný); příšera ze stínu se žlutýma očima; kamenný klášter; šestistěnné kostky s tečkami",
+  "alt": "Komiks Darkest Night – klášter, cesta do vesnice, příšera, hod a výsledek",
+  "komiks": [
+    {
+      "nadpis": "Start",
+      "videt": "Rytíř stojí v bráně kamenného kláštera, v dálce temné zříceniny.",
+      "veta": "Jsi v klášteře, nekromant ve zříceninách. Nic neztrácíš."
+    },
+    {
+      "nadpis": "Event",
+      "videt": "Rytíř klidně sedí u svíčky, vedle leží zavřený balíček karet rubem nahoru.",
+      "veta": "V klášteře se karta události neotáčí."
+    },
+    {
+      "nadpis": "Action",
+      "videt": "Rytíř kráčí po cestě k vesnici, nad střechami visí žlutý stín.",
+      "veta": "Jdi do sousední vesnice. Získáš 1 Secrecy, nejvýš do 5."
+    },
+    {
+      "nadpis": "End",
+      "videt": "Ve vesnici proti rytíři vystupuje stínová příšera se žlutýma očima.",
+      "veta": "Žlutý blight pošle příšeru. Zvol boj, nebo únik."
+    },
+    {
+      "nadpis": "Hod",
+      "videt": "Rytíř se kryje štítem před příšerou, vpředu letí přesně dvě kostky.",
+      "veta": "Hoď podle své taktiky. Stačí jeden úspěch."
+    },
+    {
+      "nadpis": "Výsledek",
+      "videt": "Příšera se rozplynula v dým, rytíř stojí a hledí na žlutý stín, který dál visí nad vesnicí.",
+      "veta": "Vyhrál jsi, ale blight zůstává. Zničíš ho jen útokem."
+    }
+  ]
+}

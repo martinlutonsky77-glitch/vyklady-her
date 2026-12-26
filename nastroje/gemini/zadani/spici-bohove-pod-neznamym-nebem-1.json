@@ -1,0 +1,38 @@
+{
+  "hra": "Spící bohové: Pod neznámým nebem",
+  "styl": "dobrodružství 30. let ve stylu ligne claire, azurová, písková a cihlově červená",
+  "rekvizity": "pilotka Claire s krátkými kaštanovými vlasy v hnědé kožené bundě (vždy stejná); mechanik s tmavou pletí a kulatými brýlemi v modré kombinéze (vždy stejný); červené dvoumotorové letadlo; karty bez textu",
+  "alt": "Komiks Spící bohové: Pod neznámým nebem – karty, událost, cestování, průzkum, zkouška a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Karty",
+      "videt": "Claire bere z balíčku přesně dvě karty.",
+      "veta": "Na začátku tahu si dober 2 karty schopností."
+    },
+    {
+      "nadpis": "Událost",
+      "videt": "Claire čte mechanikovi jednu kartu, za nimi se žene písečná bouře.",
+      "veta": "Odhal kartu události a hned ji vyřešte."
+    },
+    {
+      "nadpis": "Cestování",
+      "videt": "Claire a mechanik jdou pouští kolem kamenných soch.",
+      "veta": "Každé pole stojí 1 čas. Dvě pole tedy 2 časy."
+    },
+    {
+      "nadpis": "Průzkum",
+      "videt": "Claire s lucernou otevírá kamenné dveře starého chrámu.",
+      "veta": "Průzkum stojí 2 časy. Přečtěte příběh z knihy."
+    },
+    {
+      "nadpis": "Zkouška",
+      "videt": "Claire a mechanik společně tlačí těžký kamenný kvádr.",
+      "veta": "Zaplaťte výdrž, přičtěte osud a dosáhněte čísla."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Claire podává mechanikovi malý kompas, vedle stojí červené letadlo.",
+      "veta": "Proveď efekty konce tahu a předej žeton vlevo."
+    }
+  ]
+}

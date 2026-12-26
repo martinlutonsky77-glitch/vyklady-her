@@ -1,0 +1,38 @@
+{
+  "hra": "Sword & Sorcery: Ancient Chronicles",
+  "styl": "hrdinské fantasy, tyrkysová, purpurová a zlatá, komiksový styl bez krve",
+  "rekvizity": "trpaslík Thorgren s dlouhým rezavým plnovousem v ocelové zbroji se sekerou a modrým drahokamem na hrudi (vždy stejný); goblin v kožené zbroji se štítem (vždy stejný); karty bez textu; šestistěnné kostky bez nápisů",
+  "alt": "Komiks Sword & Sorcery: Ancient Chronicles – fáze času, pohyb, stín, útok, obrana a tah nepřátel",
+  "komiks": [
+    {
+      "nadpis": "Time Phase",
+      "videt": "Thorgrenovi na hrudi jasně září modrý drahokam.",
+      "veta": "Kolo začíná. Thorgren si dobíjí použité síly."
+    },
+    {
+      "nadpis": "Movement",
+      "videt": "Thorgren jde kamennou chodbou s pochodní, vpředu v šeru stojí temná silueta.",
+      "veta": "Za každý bod pohybu jdi o 1 oblast. Rozhlédni se."
+    },
+    {
+      "nadpis": "Shadow",
+      "videt": "Z temné siluety vystupuje goblin se štítem.",
+      "veta": "Vidíš stín? Odhal ho a postav nepřítele na mapu."
+    },
+    {
+      "nadpis": "Combat",
+      "videt": "Thorgren máchá sekerou na goblina se štítem.",
+      "veta": "Zaútoč zbraní. Akce Focus přidá 1 zásah."
+    },
+    {
+      "nadpis": "Obrana",
+      "videt": "Goblin se kryje štítem, od kterého létají jiskry, vedle letí modré kostky.",
+      "veta": "Odečti štíty a zbroj. Zbytek jsou zranění."
+    },
+    {
+      "nadpis": "Tah nepřátel",
+      "videt": "Ruka otáčí jednu kartu bez textu, za ní se goblin rozbíhá proti Thorgrenovi.",
+      "veta": "Otoč Encounter card. Určí, kdo z nepřátel jedná."
+    }
+  ]
+}

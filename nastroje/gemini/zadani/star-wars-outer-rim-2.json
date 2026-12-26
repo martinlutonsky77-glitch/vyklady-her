@@ -1,0 +1,49 @@
+{
+  "hra": "Star Wars: Outer Rim",
+  "styl": "retro vesmírný western s vlastními obecnými postavami, písková, tyrkysová a oranžová, komiksový styl",
+  "rekvizity": "pilotka s krátkými černými vlasy v hnědé vestě (vlastní postava, vždy stejná); malá oválná nákladní raketa se žlutým pruhem (vždy stejná); karty bez textu; kulaté mince bez nápisu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Star Wars: Outer Rim – plánování, akce, setkání a konec hry",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře tři velké očíslované rámečky v řadě, uprostřed tři rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Planning",
+        "text": "Leť, oprav se, nebo vezmi 2 000 kreditů.",
+        "videt": "hvězdná mapa"
+      },
+      {
+        "nadpis": "2 Action",
+        "text": "Obchoduj, nakupuj a doruč náklad.",
+        "videt": "bedna"
+      },
+      {
+        "nadpis": "3 Encounter",
+        "text": "Vyber jedno setkání.",
+        "videt": "postava v kápi"
+      },
+      {
+        "nadpis": "Let",
+        "text": "Hlídka tě zastaví, nemáš-li u ní dobrou pověst.",
+        "videt": "nákladní raketa"
+      },
+      {
+        "nadpis": "Každá akce",
+        "text": "Smíš ji udělat jen jednou za tah.",
+        "videt": "mince"
+      },
+      {
+        "nadpis": "Hlídka",
+        "text": "Máš-li u ní zápornou pověst, musíš bojovat.",
+        "videt": "modrá stíhačka"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Vyhrává, kdo první získá 10 slávy. V první hře stačí 8.",
+        "videt": "zlatá hvězda"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek"
+  }
+}

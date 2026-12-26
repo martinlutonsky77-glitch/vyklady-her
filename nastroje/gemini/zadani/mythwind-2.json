@@ -1,0 +1,49 @@
+{
+  "hra": "Mythwind",
+  "styl": "útulné pohádkové fantasy, mechově zelená, medová a světle modrá, měkký malovaný komiksový styl",
+  "rekvizity": "farmářka se slaměným kloboukem a hnědým copem v zelené zástěře (vždy stejná); malý lesní skřítek s listovou čapkou (vždy stejný); kostky zepředu jako ploché čtverce s tečkami; zlaté mince bez nápisu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma dne Mythwind – svítání, den, soumrak a konec období",
+  "schema": {
+    "nadpis": "Den v jednom obrázku",
+    "usporadani": "nahoře tři velké očíslované rámečky v řadě, uprostřed tři menší rámečky v řadě bez čísel, dole široký rámeček Konec období bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Dawn",
+        "text": "Otoč počasí, vyhodnoť efekty a udělej ranní krok.",
+        "videt": "východ slunce"
+      },
+      {
+        "nadpis": "2 Daytime",
+        "text": "Jdi do města, udělej svou práci a pošli pomocníky.",
+        "videt": "slunce v poledne"
+      },
+      {
+        "nadpis": "3 Dusk",
+        "text": "Vrať figurku i kostky a udělej večerní krok.",
+        "videt": "západ slunce"
+      },
+      {
+        "nadpis": "Město",
+        "text": "Najímej, stavěj, obchoduj, nebo jdi za dobrodružstvím.",
+        "videt": "domky na náměstí"
+      },
+      {
+        "nadpis": "Tvá práce",
+        "text": "Každá postava má vlastní.",
+        "videt": "farmářka"
+      },
+      {
+        "nadpis": "Pomocníci",
+        "text": "Každá kostka udělá jednu akci.",
+        "videt": "lesní skřítek"
+      },
+      {
+        "nadpis": "Konec období",
+        "text": "Došly karty počasí? Vyhodnoťte budovy a cíl. Hru si pak můžete uložit.",
+        "videt": "padající listí"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "hra": "Sword & Sorcery: Ancient Chronicles",
+  "styl": "hrdinské fantasy, tyrkysová, purpurová a zlatá, komiksový styl bez krve",
+  "rekvizity": "trpaslík Thorgren s dlouhým rezavým plnovousem v ocelové zbroji se sekerou a modrým drahokamem na hrudi (vždy stejný); goblin v kožené zbroji se štítem (vždy stejný); karty bez textu; šestistěnné kostky bez nápisů",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Sword & Sorcery: Ancient Chronicles – fáze času, tah hrdiny, tah nepřátel a fáze událostí",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi tři menší rámečky v řadě bez čísel, dole dva širší rámečky bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Time Phase",
+        "text": "Vyhodnoť účinky a dobij síly.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "2 Tah hrdiny",
+        "text": "Jeden hrdina jde, bojuje a jedná.",
+        "videt": "trpaslík se sekerou"
+      },
+      {
+        "nadpis": "3 Tah nepřátel",
+        "text": "Otoč Encounter card a proveď je.",
+        "videt": "goblin"
+      },
+      {
+        "nadpis": "4 Event Phase",
+        "text": "Zakrytou kartu otoč, odkrytou odhoď.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "Movement",
+        "text": "Jednou za tah.",
+        "videt": "bota"
+      },
+      {
+        "nadpis": "Combat a Action",
+        "text": "Kolik jich máš, určí Soul Gem.",
+        "videt": "modrý drahokam"
+      },
+      {
+        "nadpis": "Free Actions",
+        "text": "Kolikrát chceš.",
+        "videt": "otevřené dveře"
+      },
+      {
+        "nadpis": "Soul Points",
+        "text": "Dostaneš je za poražené nepřátele.",
+        "videt": "zářící plamínek duše"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Obvykle po odhození poslední karty událostí.",
+        "videt": "zhaslá pochodeň"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek",
+    "poznamka": "Kroky 2 a 3 opakujte za každého hrdinu."
+  }
+}

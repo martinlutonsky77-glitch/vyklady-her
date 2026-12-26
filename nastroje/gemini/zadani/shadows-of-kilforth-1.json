@@ -1,0 +1,38 @@
+{
+  "hra": "Shadows of Kilforth",
+  "styl": "temné fantasy inspirované starou Asií, tmavě modrá, rudá a zlatá, malovaný komiksový styl bez krve",
+  "rekvizity": "samuraj s černým drdolem v tmavě rudé zbroji s modrou šerpou (vždy stejný); karty bez textu; zlaté mince bez nápisu",
+  "alt": "Komiks Shadows of Kilforth – ráno, cesta, mistr boje, odměna, bylinková zahrada a přízrak",
+  "komiks": [
+    {
+      "nadpis": "Ráno",
+      "videt": "Samuraj se plíží ve stínu bambusů.",
+      "veta": "Samuraj má 4 HP, a tak i 4 AP. První AP dá na Hide."
+    },
+    {
+      "nadpis": "Move",
+      "videt": "Samuraj přichází k vysokým kamenným věžím, před nimi stojí starý mistr boje v bílém rouchu.",
+      "veta": "Za druhý AP jde k věžím a lízne kartu. Je to Stranger."
+    },
+    {
+      "nadpis": "Overcome",
+      "videt": "Samuraj a starý mistr boje si se sepjatýma rukama klaní.",
+      "veta": "Zná jeho slabinu, a tak uspěje bez hodu."
+    },
+    {
+      "nadpis": "Odměna",
+      "videt": "Samuraj drží nefritovou sošku draka, u nohou má jednu kartu.",
+      "veta": "Místo 1 zlatého si bere Loot. Kartu si nechá jako rumour."
+    },
+    {
+      "nadpis": "Herb Garden",
+      "videt": "Samuraj stojí u zahrady plné svítících bylin v lese.",
+      "veta": "Třetí AP: v lese najde zahradu. Zatím ji nechá být."
+    },
+    {
+      "nadpis": "Wraith",
+      "videt": "Na zakouřené náhorní plošině se proti samuraji vynořuje průsvitný modrý přízrak.",
+      "veta": "Čtvrtý AP: přízrak ho překvapí a boj začíná hned."
+    }
+  ]
+}

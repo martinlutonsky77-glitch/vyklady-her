@@ -1,0 +1,38 @@
+{
+  "hra": "Descent: Legends of the Dark",
+  "styl": "epické barevné fantasy, tmavě fialová, oranžová záře pochodní a tyrkysová, komiksový styl bez krve",
+  "rekvizity": "bojovnice se zrzavým copem v ocelové zbroji se štítem (Brynn, vždy stejná); elf s dlouhými tmavými vlasy v zeleném plášti s lukem (Galaden, vždy stejný); tablet bez textu; dřevěná truhla",
+  "alt": "Komiks Descent: Legends of the Dark – pořadí, pohyb, dohled, průzkum, útok a konec fáze",
+  "komiks": [
+    {
+      "nadpis": "Pořadí",
+      "videt": "Brynn a Galaden stojí v kamenné chodbě s pochodněmi.",
+      "veta": "Hrdinové se domluví. Začne Brynn, pak Galaden."
+    },
+    {
+      "nadpis": "Maneuver",
+      "videt": "Brynn běží po dlážděné podlaze s vyznačenými čtverci.",
+      "veta": "Brynn má rychlost 3, posune se tedy o 3 pole."
+    },
+    {
+      "nadpis": "Dohled",
+      "videt": "Ruka přetahuje na tabletu portrét zrzavé bojovnice k zářícímu kruhu.",
+      "veta": "Vedle žetonu dohledu přetáhni portrét. Akci to nestojí."
+    },
+    {
+      "nadpis": "Explore",
+      "videt": "Brynn otevírá dřevěnou truhlu, ze které září světlo.",
+      "veta": "U truhly udělej průzkum. Aplikace řekne, co se stane."
+    },
+    {
+      "nadpis": "Fight",
+      "videt": "Galaden střílí z luku na kostlivce se štítem, vedle letí jedna kostka.",
+      "veta": "Galaden útočí. Hodí kostkou a zadá počet úspěchů."
+    },
+    {
+      "nadpis": "Konec fáze",
+      "videt": "Ruka se dotýká tabletu, za ním se chodba noří do fialového stínu.",
+      "veta": "Všichni dohráli. Začíná Darkness Phase."
+    }
+  ]
+}

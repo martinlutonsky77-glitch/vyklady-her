@@ -1,0 +1,38 @@
+{
+  "hra": "Star Wars Villainous: Power of the Dark Side",
+  "styl": "dramatické vesmírné divadlo s vlastními obecnými postavami, černá, rudá a stříbrná, komiksový styl",
+  "rekvizity": "padouška s vysokým límcem, stříbrnými vlasy a rudým pláštěm (vlastní postava, vždy stejná); robotický pomocník s kulatou hlavou; mladý hrdina v bílé tunice (vlastní postava); karty bez textu; mince bez nápisu",
+  "alt": "Komiks Star Wars Villainous – ambice, přesun, kredity, karta, líznutí a osud od soupeře",
+  "komiks": [
+    {
+      "nadpis": "Ambition",
+      "videt": "Padouška drží na dlani jeden rudý krystal.",
+      "veta": "Na začátku tahu si vezmi 1 Ambition."
+    },
+    {
+      "nadpis": "Move",
+      "videt": "Padouška kráčí z trůnního sálu na můstek vesmírné lodi.",
+      "veta": "Přesuň se na jiné místo. Akce určí jeho symboly."
+    },
+    {
+      "nadpis": "Collect Credits",
+      "videt": "Padouška přebírá od robotického pomocníka hromádku mincí.",
+      "veta": "Je tu symbol kreditů? Vezmi si je."
+    },
+    {
+      "nadpis": "Play a Card",
+      "videt": "Padouška vykládá jednu kartu, za ní nastupuje robotický pomocník.",
+      "veta": "Zaplať kredity a zahraj z ruky spojence."
+    },
+    {
+      "nadpis": "Draw",
+      "videt": "Ruka drží vějíř přesně čtyř karet rubem k nám.",
+      "veta": "Na konci tahu doplň ruku na 4 karty."
+    },
+    {
+      "nadpis": "Fate",
+      "videt": "Mladý hrdina v bílé tunice stojí padoušce v cestě s rozpaženýma rukama.",
+      "veta": "Soupeř ti pošle hrdinu, který zakryje symbol akce."
+    }
+  ]
+}

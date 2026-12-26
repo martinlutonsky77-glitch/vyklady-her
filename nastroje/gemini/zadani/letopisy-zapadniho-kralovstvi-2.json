@@ -1,0 +1,60 @@
+{
+  "hra": "Letopisy Západního království (West Kingdom Tomesaga)",
+  "styl": "raně středověké království, pergamen, cihlově červená, modrá a zlatá, komiksový styl s výraznými obrysy",
+  "rekvizity": "kronikářka s hnědými vlasy v modrém rouchu (vždy stejná); stavitel se zrzavým plnovousem v červené tunice (vždy stejný); červené karty letopisů s obrázkem knihy, bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kampaně Letopisy Západního království – kroky kapitoly, tři kapitoly a vítězství",
+  "schema": {
+    "nadpis": "Kampaň v jednom obrázku",
+    "usporadani": "nahoře tři velké očíslované rámečky v řadě, uprostřed čtyři menší rámečky v řadě bez čísel pod společným pruhem bez textu, dole dva širší rámečky bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Architekti",
+        "text": "První kapitola.",
+        "videt": "rozestavěná katedrála"
+      },
+      {
+        "nadpis": "2 Paladinové",
+        "text": "Druhá kapitola.",
+        "videt": "rytíř se štítem"
+      },
+      {
+        "nadpis": "3 Vikomti",
+        "text": "Třetí kapitola.",
+        "videt": "hrad"
+      },
+      {
+        "nadpis": "Příprava",
+        "text": "Připrav hru.",
+        "videt": "plán města"
+      },
+      {
+        "nadpis": "Úkoly",
+        "text": "Vylož 3 letopisy.",
+        "videt": "tři červené karty"
+      },
+      {
+        "nadpis": "Hra",
+        "text": "Kdo úkol splní první, bere letopis.",
+        "videt": "dřevěná figurka"
+      },
+      {
+        "nadpis": "Vyhodnocení",
+        "text": "Rozdej vítězné letopisy a žetony erbu.",
+        "videt": "štít"
+      },
+      {
+        "nadpis": "Před 2. a 3. kapitolou",
+        "text": "Vítěz hraje poslední, kdo ztrácí, dostane mince.",
+        "videt": "mince"
+      },
+      {
+        "nadpis": "Konec kampaně",
+        "text": "Vyhrává nejvíc letopisů.",
+        "videt": "otevřená kniha bez textu"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek",
+    "poznamka": "Každá kapitola má stejné čtyři kroky."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "hra": "Circadians: First Light",
+  "styl": "optimistické sci-fi na cizí planetě, oranžová, tyrkysová a fialová, čistý komiksový styl",
+  "rekvizity": "kosmonautka s krátkými zrzavými vlasy v bílo-oranžovém skafandru bez helmy (vždy stejná); šestihranné pole planety; oranžový sklízecí vůz se šesti koly; kostky zepředu jako ploché čtverce s tečkami",
+  "povolene": "tečky na kostkách",
+  "alt": "Komiks Circadians: First Light – hod, rozmístění kostek, řídicí středisko, důl, sklizeň a odpočinek",
+  "komiks": [
+    {
+      "nadpis": "Plán",
+      "videt": "Kosmonautka za zástěnou, před ní přesně tři velké kostky vedle sebe: s 2 tečkami, s 5 tečkami a se 3 tečkami.",
+      "veta": "Za zástěnou hoď kostkami. Padne ti 2, 5 a 3."
+    },
+    {
+      "nadpis": "Rozmístění",
+      "videt": "Zleva dvě garáže vedle sebe a vpravo zelená farma. V první garáži kostka s 2 tečkami, ve druhé s 5 tečkami, na farmě kostka se 3 tečkami.",
+      "veta": "Dvojku a pětku dej do garáží, trojku na farmu."
+    },
+    {
+      "nadpis": "Řídicí středisko",
+      "videt": "Oranžový sklízecí vůz jede po planetě o jedno šestihranné pole doprava.",
+      "veta": "Pošli dvojku, zaplať 10 vody a posuň Harvester."
+    },
+    {
+      "nadpis": "Důl",
+      "videt": "Kosmonautka v jeskyni drží jeden velký fialový drahokam, vedle ní kostka s 5 tečkami.",
+      "veta": "Za druhou garáž dej 1 řasu. V dole doplať 1 vodu a vezmi drahokam."
+    },
+    {
+      "nadpis": "Sklizeň",
+      "videt": "Zelená farma s kostkou se 3 tečkami, tryská voda do nádrže.",
+      "veta": "Farma ti dá 5 vody. Harvester přidá zisk ze svého pole."
+    },
+    {
+      "nadpis": "Odpočinek",
+      "videt": "Kosmonautka podává vysílačku muži s šedým plnovousem v modrém skafandru, na stole před ní leží tři kostky.",
+      "veta": "Kostky se vrátí domů a vysílačka jde doleva."
+    }
+  ]
+}

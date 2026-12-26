@@ -1,0 +1,38 @@
+{
+  "hra": "Mars: Teraformace – Expedice Ares",
+  "styl": "realistické sci-fi, rezavě oranžová, tyrkysová a bílá; Mars je celá rezavá pouštní krajina bez kontinentů",
+  "rekvizity": "inženýrka s tmavým culíkem v bílo-oranžovém skafandru bez helmy (vždy stejná); karty bez textu; zlaté mince bez nápisu",
+  "alt": "Komiks Mars: Teraformace – Expedice Ares – start, volba fáze, soupeř, rozvoj, peníze a produkce",
+  "komiks": [
+    {
+      "nadpis": "Start",
+      "videt": "Inženýrka stojí na základně na Marsu a drží v ruce vějíř karet bez textu.",
+      "veta": "Vyber si korporaci a vezmi 8 karet zdarma."
+    },
+    {
+      "nadpis": "Volba",
+      "videt": "Ruka pokládá na stůl jednu kartu rubem nahoru.",
+      "veta": "Tajně vyber fázi Rozvoj. Zelenou kartu pak máš se slevou."
+    },
+    {
+      "nadpis": "Soupeř",
+      "videt": "Robot s kulatou hlavou otáčí jednu kartu s obrázkem továrny.",
+      "veta": "Virtuální soupeř otočí Produkci. Hrají se dvě fáze."
+    },
+    {
+      "nadpis": "I. Rozvoj",
+      "videt": "Inženýrka drží jednu zelenou kartu, za ní roste skleník.",
+      "veta": "Zahraj zelenou kartu o 3 € levněji a zvyš produkci."
+    },
+    {
+      "nadpis": "Peníze",
+      "videt": "Inženýrka odevzdává jednu kartu a dostává přesně tři mince.",
+      "veta": "Chybí ti peníze? Prodej karty z ruky po 3 €."
+    },
+    {
+      "nadpis": "IV. Produkce",
+      "videt": "Továrna na Marsu, z pásu sjíždějí mince, zelené listy a bedny.",
+      "veta": "Vezmi peníze za TR a produkci. Nech si nejvýš 10 karet."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "hra": "Kingdom Rush: Trhlina v čase",
+  "styl": "veselé kreslené fantasy, sytě zelená, modrá a zlatá, výrazné obrysy, vlastní postavy",
+  "rekvizity": "mladá velitelka s hnědým copem v modrém kabátci (vždy stejná); hrdina s hnědým plnovousem a kladivem; zelení skřeti; kamenné obranné věže; krystaly růžové barvy",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Kingdom Rush: Trhlina v čase – šest fází kola, výhra a prohra",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "dvě řady po třech očíslovaných rámečcích (1 až 3 nahoře, 4 až 6 dole) čtené zleva doprava, pod nimi dva širší rámečky bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Nové hordy",
+        "text": "Přijdou nové karty. V 1. kole se vynechá.",
+        "videt": "zelený skřet"
+      },
+      {
+        "nadpis": "2 Hraní karet",
+        "text": "Všichni najednou staví, vylepšují a hrají hrdiny.",
+        "videt": "kamenná věž"
+      },
+      {
+        "nadpis": "3 Poražení",
+        "text": "Celé zakryté hordy zmizí a dají krystaly.",
+        "videt": "růžový krystal"
+      },
+      {
+        "nadpis": "4 Pohyb hord",
+        "text": "Zbylé hordy jdou k východu.",
+        "videt": "pochodující skřeti"
+      },
+      {
+        "nadpis": "5 Karty zpět",
+        "text": "Věže a hrdinu vezmi do ruky.",
+        "videt": "ruka s kartami"
+      },
+      {
+        "nadpis": "6 Nákup",
+        "text": "Věž 1. úrovně stojí 2 krystaly, 2. úrovně 3.",
+        "videt": "krystaly na pultu"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Podle scénáře, většinou zničte všechny portály.",
+        "videt": "rozbitý portál"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "Království přijde o všechno zdraví.",
+        "videt": "zlomené srdce"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 4 → 5, 5 → 6; jinde žádné šipky nejsou"
+  }
+}

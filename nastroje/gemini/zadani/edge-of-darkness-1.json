@@ -1,0 +1,38 @@
+{
+  "hra": "Edge of Darkness",
+  "styl": "fantasy město v obležení, teplá zlatá, tmavě zelená a ocelově modrá, komiksový styl bez krve",
+  "rekvizity": "cechmistryně s tmavým drdolem v zeleném plášti (vždy stejná); malé dřevěné krychličky různých barev bez teček; dřevěná věž, do které se krychličky házejí shora, dole má tři přihrádky; karty bez textu",
+  "alt": "Komiks Edge of Darkness – začátek, výběr karet, krychličky, věž, vylepšení a odhození ruky",
+  "komiks": [
+    {
+      "nadpis": "Začátek",
+      "videt": "Cechmistryně zvedá jednu kartu, na které leží přesně dvě velké krychličky.",
+      "veta": "Vezmi kartu ze sídla a polož na ni 2 krychličky hrozby."
+    },
+    {
+      "nadpis": "Výběr karet",
+      "videt": "Na stole řada pěti karet. Na kartě úplně vpravo leží jeden modrý žeton. Ruka bere druhou kartu zprava.",
+      "veta": "První kartu přeskoč za 1 vliv. Vezmi další dvě."
+    },
+    {
+      "nadpis": "Nové krychličky",
+      "videt": "Cechmistryně tahá krychličky z plátěného pytlíku.",
+      "veta": "Vytáhni tolik krychliček, kolik ukazují karty v ruce."
+    },
+    {
+      "nadpis": "Věž",
+      "videt": "Do horního otvoru dřevěné věže padají přesně dvě krychličky.",
+      "veta": "Hoď 2 krychličky z karty do věže. Zatím nikdo neútočí."
+    },
+    {
+      "nadpis": "Vylepšení",
+      "videt": "Cechmistryně zasouvá průhledný proužek do karty, za ní strážný stojí na hradební věži.",
+      "veta": "Zasuň do karty 1 vylepšení a pošli agenta na hradby."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Cechmistryně odkládá přesně tři karty na jednu hromádku.",
+      "veta": "Použij ostatní efekty a odhoď ruku."
+    }
+  ]
+}

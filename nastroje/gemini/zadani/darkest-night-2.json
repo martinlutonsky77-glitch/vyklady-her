@@ -1,0 +1,65 @@
+{
+  "hra": "Darkest Night (Second Edition)",
+  "styl": "temné fantasy s teplým světlem luceren, tmavě modrá, šedá a zlatá, komiksový styl bez krve",
+  "rekvizity": "rytíř s krátkými světlými vlasy ve stříbrné zbroji s modrým pláštěm (vždy stejný); příšera ze stínu se žlutýma očima; kamenný klášter; šestistěnné kostky s tečkami",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Darkest Night – tah hrdiny, tah nekromanta a konec hry",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře řada Hrdinové se čtyřmi očíslovanými rámečky, uprostřed řada Nekromant se čtyřmi rámečky 5 až 8, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Start",
+        "text": "U nekromanta nebo s relikvií ztratíš 1 Secrecy.",
+        "videt": "plášť s kapucí"
+      },
+      {
+        "nadpis": "2 Event",
+        "text": "Otoč kartu události. V klášteře ne.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "3 Action",
+        "text": "Udělej jednu akci.",
+        "videt": "meč"
+      },
+      {
+        "nadpis": "4 End",
+        "text": "Každý žlutý blight tady pošle příšeru.",
+        "videt": "stínová příšera"
+      },
+      {
+        "nadpis": "5 Darkness",
+        "text": "Temnota stoupne o 1.",
+        "videt": "černé slunce"
+      },
+      {
+        "nadpis": "6 Quest Timers",
+        "text": "Ubíhá čas úkolů.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "7 Movement",
+        "text": "Nekromant se pohne a pátrá po hrdinech.",
+        "videt": "postava s lebkovou holí"
+      },
+      {
+        "nadpis": "8 Blight",
+        "text": "Tam, kde skončil, přibude blight.",
+        "videt": "temný mrak"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Zabijte nekromanta, nebo přineste do kláštera 3 relikvie.",
+        "videt": "zářící kalich"
+      },
+      {
+        "nadpis": "Prohra",
+        "text": "V klášteře má vzniknout pátý blight.",
+        "videt": "pobořený klášter"
+      }
+    ],
+    "sipky": "přesně šest šipek: 1 → 2, 2 → 3, 3 → 4, 5 → 6, 6 → 7, 7 → 8; jinde žádné šipky nejsou",
+    "poznamka": "Nejdřív odehrají všichni hrdinové, potom nekromant."
+  }
+}

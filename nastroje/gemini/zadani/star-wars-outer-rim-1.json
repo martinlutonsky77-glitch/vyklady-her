@@ -1,0 +1,38 @@
+{
+  "hra": "Star Wars: Outer Rim",
+  "styl": "retro vesmírný western s vlastními obecnými postavami, písková, tyrkysová a oranžová, komiksový styl",
+  "rekvizity": "pilotka s krátkými černými vlasy v hnědé vestě (vlastní postava, vždy stejná); malá oválná nákladní raketa se žlutým pruhem (vždy stejná); karty bez textu; kulaté mince bez nápisu",
+  "alt": "Komiks Star Wars: Outer Rim – plán, let, trh, koupě, setkání a další hráč",
+  "komiks": [
+    {
+      "nadpis": "Planning Step",
+      "videt": "Pilotka v kokpitu ukazuje na hvězdnou mapu.",
+      "veta": "Vyber jedno: leť, oprav se, nebo vezmi 2 000 kreditů."
+    },
+    {
+      "nadpis": "Let",
+      "videt": "Nákladní raketa letí mezi hvězdami k pouštní planetě.",
+      "veta": "Leť nejvýš o tolik polí, kolik ukazuje hyperdrive."
+    },
+    {
+      "nadpis": "Action Step",
+      "videt": "Pilotka na pouštním tržišti si prohlíží bednu u obchodníka s dlouhýma ušima.",
+      "veta": "Na planetě smíš na trh. Můžeš zahodit 1 vrchní kartu."
+    },
+    {
+      "nadpis": "Koupě",
+      "videt": "Pilotka podává obchodníkovi mince a bere si bednu.",
+      "veta": "Kup 1 vrchní kartu a odkryj místo ní novou."
+    },
+    {
+      "nadpis": "Encounter Step",
+      "videt": "Pilotka mluví u stolu v přístavní hospodě s tajemnou postavou v kápi.",
+      "veta": "Čeká tě jedno setkání. Přečti jen svou část karty."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Raketa stojí v přístavu, kolem ní prolétá modrá stíhačka jiného hráče.",
+      "veta": "Hotovo. Teď hraje další hráč."
+    }
+  ]
+}

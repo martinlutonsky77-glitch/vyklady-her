@@ -1,0 +1,39 @@
+{
+  "hra": "Euphoria: Cestou k lepší dystopii",
+  "styl": "stylizovaná retro dystopie ve stylu art deco, tlumená oranžová, tyrkysová a šedá, komiksový styl",
+  "rekvizity": "dělnice s krátkými hnědými vlasy v šedé kombinéze (vždy stejná); dělník s knírem v šedé kombinéze a čepici (vždy stejný); kostky zepředu jako ploché čtverce s tečkami; energie jako žlutý blesk, voda jako modrá kapka",
+  "povolene": "tečky na kostkách",
+  "alt": "Komiks Euphoria – hod, rekrut, Generátor, zisk energie, Studna a stažení dělníků",
+  "komiks": [
+    {
+      "nadpis": "Hod",
+      "videt": "Dělnice a dělník stojí vedle sebe, před nimi přesně dvě velké kostky: s 2 tečkami a se 3 tečkami.",
+      "veta": "Padne ti 2 a 3. To jsou znalosti tvých dělníků."
+    },
+    {
+      "nadpis": "Rekrut",
+      "videt": "Ruka drží jednu kartu s portrétem ženy v klobouku, bez textu.",
+      "veta": "Přečti si svého rekruta. Poradí ti, kam jít."
+    },
+    {
+      "nadpis": "Generátor",
+      "videt": "Dělnice vchází do haly s velkým generátorem, vedle ní kostka se 3 tečkami.",
+      "veta": "Pošli trojku do Generátoru, kde nikdo nestojí."
+    },
+    {
+      "nadpis": "Zisk",
+      "videt": "Dělnice drží jeden velký žlutý blesk.",
+      "veta": "Součet je 3. Vezmi 1 energii a posuň vliv Euforie o 1."
+    },
+    {
+      "nadpis": "Studna",
+      "videt": "Dělník s knírem u podzemní studny drží jednu velkou modrou kapku, vedle něj kostka s 2 tečkami.",
+      "veta": "Dvojku pošli do Studny. Vezmi 1 vodu a posuň vliv Subterry."
+    },
+    {
+      "nadpis": "Stažení",
+      "videt": "Dělnice a dělník se vracejí domů, před nimi letí přesně dvě kostky.",
+      "veta": "Oba dělníky stáhni zdarma, hoď a zkontroluj znalosti."
+    }
+  ]
+}

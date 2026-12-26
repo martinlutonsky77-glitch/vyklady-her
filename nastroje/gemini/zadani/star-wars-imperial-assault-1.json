@@ -1,0 +1,38 @@
+{
+  "hra": "Star Wars: Imperial Assault",
+  "styl": "dobrodružné retro sci-fi s vlastními obecnými postavami, modrošedá, oranžová a písková, komiksový styl bez krve",
+  "rekvizity": "hrdinka s hnědým copem v oranžové kombinéze (vlastní postava, vždy stejná); robotický strážný v šedém brnění s jedním kulatým červeným okem (vlastní postava, vždy stejný); kostky bez nápisů",
+  "alt": "Komiks Star Wars: Imperial Assault – pohyb, viditelnost, útok, obrana, tah Impéria a fáze stavu",
+  "komiks": [
+    {
+      "nadpis": "Pohyb",
+      "videt": "Hrdinka běží chodbou kovové základny k rohu.",
+      "veta": "Hrdinka má 2 akce. První využije na pohyb."
+    },
+    {
+      "nadpis": "Viditelnost",
+      "videt": "Hrdinka vykukuje zpoza rohu na robotického strážného na konci chodby.",
+      "veta": "Druhou akcí útočí. Cíl musí vidět."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Hrdinka vrhá zářivou modrou kouli světla na robotického strážného, vedle letí barevné kostky.",
+      "veta": "Hoď útok. Accuracy musí být aspoň jako vzdálenost."
+    },
+    {
+      "nadpis": "Obrana",
+      "videt": "Robotický strážný zvedá štít, od něj odlétají jiskry.",
+      "veta": "Obránce hodí také. Block ruší zranění, Evade ruší Surge."
+    },
+    {
+      "nadpis": "Tah Impéria",
+      "videt": "Přesně dva robotičtí strážní kráčejí chodbou vpřed.",
+      "veta": "Teď aktivuje jednu skupinu Impérium. Pak další hrdina."
+    },
+    {
+      "nadpis": "Status Phase",
+      "videt": "U otevřených vrat základny vystupuje z výtahu nový robotický strážný, hrdinka si odpočívá za bednou.",
+      "veta": "Až odehrají všichni, Impérium přivede posily."
+    }
+  ]
+}

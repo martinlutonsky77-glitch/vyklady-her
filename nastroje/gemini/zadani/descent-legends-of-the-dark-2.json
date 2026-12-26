@@ -1,0 +1,64 @@
+{
+  "hra": "Descent: Legends of the Dark",
+  "styl": "epické barevné fantasy, tmavě fialová, oranžová záře pochodní a tyrkysová, komiksový styl bez krve",
+  "rekvizity": "bojovnice se zrzavým copem v ocelové zbroji se štítem (Brynn, vždy stejná); elf s dlouhými tmavými vlasy v zeleném plášti s lukem (Galaden, vždy stejný); tablet bez textu; dřevěná truhla",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Descent: Legends of the Dark – fáze hrdinů, fáze temnoty a konec",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře řada Hero Phase: vlevo široký rámeček Tvůj tah a vedle něj čtyři malé rámečky akcí, vše bez čísel; uprostřed řada Darkness Phase se čtyřmi očíslovanými rámečky; dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "Tvůj tah",
+        "text": "1 pohyb a 2 akce v libovolném pořadí. Akcí může být i další pohyb.",
+        "videt": "bojovnice"
+      },
+      {
+        "nadpis": "Fight",
+        "text": "Útok na nepřítele.",
+        "videt": "meč"
+      },
+      {
+        "nadpis": "Explore",
+        "text": "Průzkum vedle tebe.",
+        "videt": "truhla"
+      },
+      {
+        "nadpis": "Ready",
+        "text": "Otoč svou kartu.",
+        "videt": "karta s kruhovou šipkou"
+      },
+      {
+        "nadpis": "Unique action",
+        "text": "Akce z karty.",
+        "videt": "hvězda"
+      },
+      {
+        "nadpis": "1 Čas",
+        "text": "Každý smí zahodit 1 únavu.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "2 Nepřátelé",
+        "text": "Útočí, hrdinové se brání.",
+        "videt": "kostlivec"
+      },
+      {
+        "nadpis": "3 Události",
+        "text": "Oznámí je aplikace.",
+        "videt": "tablet bez textu"
+      },
+      {
+        "nadpis": "4 Taktiky",
+        "text": "Varování na příští kolo.",
+        "videt": "oko ve stínu"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Vyhrajete splněním posledního cíle. Prohrajete, když už splnit nejde, nebo padne těžce zraněný hrdina.",
+        "videt": "vlajka"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

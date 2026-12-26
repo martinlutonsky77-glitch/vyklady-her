@@ -1,0 +1,59 @@
+{
+  "hra": "Edge of Darkness",
+  "styl": "fantasy město v obležení, teplá zlatá, tmavě zelená a ocelově modrá, komiksový styl bez krve",
+  "rekvizity": "cechmistryně s tmavým drdolem v zeleném plášti (vždy stejná); malé dřevěné krychličky různých barev bez teček; dřevěná věž, do které se krychličky házejí shora, dole má tři přihrádky; karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Edge of Darkness – skládání ruky, věž, útok, vylepšení a konec kola",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "dvě řady po třech očíslovaných rámečcích (1 až 3 nahoře, 4 až 6 dole) čtené zleva doprava, pod nimi tři menší rámečky v řadě bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Sídlo",
+        "text": "Všichni vezmou své karty a dají na ně krychličky hrozby.",
+        "videt": "dům cechu"
+      },
+      {
+        "nadpis": "2 Výběr",
+        "text": "Dober ruku do 3 karet a vytáhni nové krychličky.",
+        "videt": "tři karty"
+      },
+      {
+        "nadpis": "3 Věž",
+        "text": "Hoď krychličky z ruky do věže.",
+        "videt": "dřevěná věž"
+      },
+      {
+        "nadpis": "4 Útok",
+        "text": "Plná přihrádka spustí útok. Napadený se brání.",
+        "videt": "štít"
+      },
+      {
+        "nadpis": "5 Akce",
+        "text": "Zasuň 1 vylepšení a použij efekty.",
+        "videt": "ozubené kolo"
+      },
+      {
+        "nadpis": "6 Konec tahu",
+        "text": "Odhoď ruku.",
+        "videt": "hromádka karet"
+      },
+      {
+        "nadpis": "Cizí karta",
+        "text": "Za každý efekt zaplať majiteli 1 minci.",
+        "videt": "mince"
+      },
+      {
+        "nadpis": "Další kolo",
+        "text": "Žeton začínajícího jde doprava.",
+        "videt": "žeton s korunou"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 8. kole vyhrává nejvíc bodů.",
+        "videt": "pohár"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3, 4 → 5, 5 → 6; jinde žádné šipky nejsou"
+  }
+}

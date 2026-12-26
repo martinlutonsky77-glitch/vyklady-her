@@ -1,0 +1,38 @@
+{
+  "hra": "Aeon Trespass: Odyssey",
+  "styl": "temná řecká mytologie, bronzová, tyrkysová a pískově hnědá, malovaný komiksový styl bez krve",
+  "rekvizity": "kamenný obr s bronzovou přilbou a kopím (Titan, vždy stejný); obrovský býk z kamene a zlatých prasklin (nestvůra, vždy stejná); karty bez textu; šestistěnné kostky s tečkami",
+  "alt": "Komiks Aeon Trespass: Odyssey – karta nestvůry, výběr cíle, úhyb, pohyb a útok Titana, zranění",
+  "komiks": [
+    {
+      "nadpis": "Nestvůra začíná",
+      "videt": "Na stole leží herní deska s poli, na ní figurka kamenného býka. Ruka otáčí jednu kartu bez textu.",
+      "veta": "Otoč vrchní AI card nestvůry."
+    },
+    {
+      "nadpis": "Výběr cíle",
+      "videt": "Kamenný býk se otáčí a běží k Titanovi s bronzovou přilbou.",
+      "veta": "Karta určí cíl. Nestvůra k němu dojde."
+    },
+    {
+      "nadpis": "Úhyb",
+      "videt": "Titan uskakuje před rohy býka, vedle letí přesně dvě kostky.",
+      "veta": "Hoď Evasion Roll. Co neuhne, zvedne Danger a dá Trauma."
+    },
+    {
+      "nadpis": "Tah Titana",
+      "videt": "Titan kráčí s kopím a zastavuje vedle býka.",
+      "veta": "Teď hrají Titani. První dojde k nestvůře."
+    },
+    {
+      "nadpis": "Útok",
+      "videt": "Titan s rudě zářícíma očima napřahuje kopí na býka, vedle letí přesně dvě kostky.",
+      "veta": "Zvedni Rage o 1 a hoď Attack Roll."
+    },
+    {
+      "nadpis": "Zranění",
+      "videt": "Býkovi se na boku objevila zářivá zlatá prasklina, zuří a dupe. Vedle leží jedna karta bez textu.",
+      "veta": "Lízni BP card a hoď na sílu. Zraněná nestvůra zesílí."
+    }
+  ]
+}

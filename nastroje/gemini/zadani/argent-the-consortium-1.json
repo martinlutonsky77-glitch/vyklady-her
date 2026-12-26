@@ -1,0 +1,38 @@
+{
+  "hra": "Argent: The Consortium",
+  "styl": "magická univerzita v stylu barevného anime komiksu, fialová, zlatá a tmavě modrá",
+  "rekvizity": "studentka s krátkými černými vlasy a brýlemi ve fialovém plášti (hlavní hráčka, vždy stejná); mladý mág v krémově bílém plášti (její mág); mladá čarodějka v červeném plášti (soupeřka); zlaté mince bez nápisu",
+  "alt": "Komiks Argent – tajný volič, volný slot, mág, útok soupeře, cena útěchy a další tah",
+  "komiks": [
+    {
+      "nadpis": "Volič",
+      "videt": "Studentka ve fialovém plášti nahlíží na jednu kartu s obrázkem hromádky zlatých mincí.",
+      "veta": "Můj volič chce nejvíc zlata."
+    },
+    {
+      "nadpis": "Volné místo",
+      "videt": "Studentka ukazuje na prázdné křeslo v cechovní síni plné zlata.",
+      "veta": "Slot v Guilds dá na konci kola 6 zlatých nebo 3 many."
+    },
+    {
+      "nadpis": "Můj mág",
+      "videt": "Mág v krémovém plášti usedá do křesla.",
+      "veta": "Stavím tam mága. Odměnu dostanu až při vyhodnocení."
+    },
+    {
+      "nadpis": "Útok soupeře",
+      "videt": "Čarodějka v červeném plášti sesílá rudou jiskru, mág v krémovém plášti padá z křesla.",
+      "veta": "Červený mág zaplatí 1 manu, zraní mého a vezme mu místo."
+    },
+    {
+      "nadpis": "Cena útěchy",
+      "videt": "Mág v krémovém plášti leží na lůžku s obvazem na hlavě, studentka drží přesně dvě zlaté mince.",
+      "veta": "Můj mág jde na ošetřovnu. Hned beru 2 zlaté."
+    },
+    {
+      "nadpis": "Další tah",
+      "videt": "Studentka posílá mladíka v zeleném plášti dveřmi do knihovny.",
+      "veta": "Příště pošlu zeleného mága. Toho zranit nejde."
+    }
+  ]
+}

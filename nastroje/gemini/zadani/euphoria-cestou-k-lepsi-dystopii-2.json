@@ -1,0 +1,54 @@
+{
+  "hra": "Euphoria: Cestou k lepší dystopii",
+  "styl": "stylizovaná retro dystopie ve stylu art deco, tlumená oranžová, tyrkysová a šedá, komiksový styl",
+  "rekvizity": "dělnice s krátkými hnědými vlasy v šedé kombinéze (vždy stejná); dělník s knírem v šedé kombinéze a čepici (vždy stejný); kostky zepředu jako ploché čtverce s tečkami; energie jako žlutý blesk, voda jako modrá kapka",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Euphoria – umístit dělníka, stáhnout dělníky, nebo splnit dilema",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře široký rámeček Začátek tahu bez čísla, pod ním tři stejné sloupce vedle sebe bez čísel a každý sloupec má dva rámečky pod sebou, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "Začátek tahu",
+        "text": "Vyber právě jednu ze tří možností.",
+        "videt": "rozcestí"
+      },
+      {
+        "nadpis": "Umístit dělníka",
+        "text": "Polož kostku, zaplať cenu a vezmi zisk.",
+        "videt": "dělnice v kombinéze"
+      },
+      {
+        "nadpis": "Stáhnout dělníky",
+        "text": "Zaplať jídlem či blažeností, nebo jdi zdarma.",
+        "videt": "dělník jde domů"
+      },
+      {
+        "nadpis": "Splnit dilema",
+        "text": "Jen jednou za hru odhoď artefakt.",
+        "videt": "miska vah"
+      },
+      {
+        "nadpis": "Co získáš",
+        "text": "Komodity měníš za suroviny, artefakty a autoritu.",
+        "videt": "blesk a kapka"
+      },
+      {
+        "nadpis": "Znalosti",
+        "text": "Hoď kostkami. Při součtu 16 a víc jeden uteče.",
+        "videt": "kniha bez textu"
+      },
+      {
+        "nadpis": "Odměna",
+        "text": "Vezmi rekruta, nebo polož autoritu.",
+        "videt": "hvězda"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Kdo první položí desátou autoritu, vyhrál.",
+        "videt": "jeden pohár"
+      }
+    ],
+    "sipky": "přesně tři šipky: Umístit dělníka → Co získáš, Stáhnout dělníky → Znalosti, Splnit dilema → Odměna; ostatní rámečky jsou bez šipek"
+  }
+}

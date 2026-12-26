@@ -1,0 +1,38 @@
+{
+  "hra": "Letopisy Západního království (West Kingdom Tomesaga)",
+  "styl": "raně středověké království, pergamen, cihlově červená, modrá a zlatá, komiksový styl s výraznými obrysy",
+  "rekvizity": "kronikářka s hnědými vlasy v modrém rouchu (vždy stejná); stavitel se zrzavým plnovousem v červené tunice (vždy stejný); červené karty letopisů s obrázkem knihy, bez textu",
+  "alt": "Komiks Letopisy Západního království – deska letopisů, Architekti, učedníci, úkoly, první tah a letopis",
+  "komiks": [
+    {
+      "nadpis": "Příprava",
+      "videt": "Na stole leží dřevěná deska a na ní vedle sebe přesně tři velké kulaté žetony se štítem, pod deskou přesně tři karty.",
+      "veta": "Polož desku letopisů, 3 žetony erbu a 3 erbovní letopisy."
+    },
+    {
+      "nadpis": "Architekti",
+      "videt": "Kronikářka a stavitel rozkládají na stůl plán středověkého města.",
+      "veta": "Připrav Architekty běžným způsobem."
+    },
+    {
+      "nadpis": "Učedníci",
+      "videt": "Stavitel si podává ruku s mladým učedníkem v zelené čapce.",
+      "veta": "Každý zdarma najme 1 učedníka, začínající hráč poslední."
+    },
+    {
+      "nadpis": "Úkoly",
+      "videt": "Na stole leží v řadě přesně tři červené karty lícem s obrázkem knihy, vedle jedna hromádka karet rubem.",
+      "veta": "Vylož 3 červené letopisy s úkoly, zbylé 3 polož lícem dolů."
+    },
+    {
+      "nadpis": "První tah",
+      "videt": "Stavitel staví dřevěnou figurku na plán města.",
+      "veta": "Umísti služebníka a zkontroluj úkoly."
+    },
+    {
+      "nadpis": "Letopis",
+      "videt": "Kronikářka hrdě drží jednu červenou kartu s obrázkem knihy.",
+      "veta": "Kdo úkol splní první, vezme si letopis."
+    }
+  ]
+}

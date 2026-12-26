@@ -1,0 +1,64 @@
+{
+  "hra": "Star Wars: Shatterpoint",
+  "styl": "dynamické sci-fi s vlastními obecnými postavami, tyrkysová, purpurová a tmavě šedá, hranatý komiksový styl bez krve",
+  "rekvizity": "šermířka s bílými krátkými vlasy v modrém plášti se zářící tyčí (vlastní postava, vždy stejná); robotický soupeř ve fialovém brnění (vlastní postava, vždy stejný); karty bez textu; zářící kruhová základna na zemi",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Star Wars: Shatterpoint – tah, posun žetonu Struggle, Momentum a výhra",
+  "schema": {
+    "nadpis": "Tah a výhra v jednom obrázku",
+    "usporadani": "nahoře tři očíslované rámečky v řadě, uprostřed čtyři menší rámečky v řadě bez čísel, dole tři rámečky v řadě bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Order Card",
+        "text": "Otoč kartu, ta určí jednotku.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "2 Akce",
+        "text": "Udělej až 2 různé.",
+        "videt": "šermířka"
+      },
+      {
+        "nadpis": "3 Struggle",
+        "text": "Posuň žeton k sobě za každou svou základnu.",
+        "videt": "zářící základna"
+      },
+      {
+        "nadpis": "Move",
+        "text": "Pohyb.",
+        "videt": "bota"
+      },
+      {
+        "nadpis": "Combat",
+        "text": "Útok každé postavy.",
+        "videt": "zářící tyč"
+      },
+      {
+        "nadpis": "Focus",
+        "text": "Kostka navíc.",
+        "videt": "oko"
+      },
+      {
+        "nadpis": "Recover",
+        "text": "Léčení.",
+        "videt": "srdce"
+      },
+      {
+        "nadpis": "Základna",
+        "text": "Patří tomu, kdo má v dosahu víc postav.",
+        "videt": "kruhová základna"
+      },
+      {
+        "nadpis": "Momentum",
+        "text": "Zraň soupeře a máš k výhře blíž.",
+        "videt": "blesk"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Vyhraj 2 boje o Struggle.",
+        "videt": "pohár"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek"
+  }
+}

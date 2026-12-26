@@ -1,0 +1,64 @@
+{
+  "hra": "Spící bohové: Pod neznámým nebem",
+  "styl": "dobrodružství 30. let ve stylu ligne claire, azurová, písková a cihlově červená",
+  "rekvizity": "pilotka Claire s krátkými kaštanovými vlasy v hnědé kožené bundě (vždy stejná); mechanik s tmavou pletí a kulatými brýlemi v modré kombinéze (vždy stejný); červené dvoumotorové letadlo; karty bez textu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Spící bohové: Pod neznámým nebem – čtyři kroky a pět akcí",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi pět menších rámečků v řadě bez čísel, dole široký rámeček Tábory bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Karty",
+        "text": "Dober si 2 karty schopností.",
+        "videt": "dvě karty"
+      },
+      {
+        "nadpis": "2 Událost",
+        "text": "Odhal ji a hned vyřeš.",
+        "videt": "bouřkový mrak"
+      },
+      {
+        "nadpis": "3 Akce",
+        "text": "Máš na ně 5 času.",
+        "videt": "kapesní hodinky bez číslic"
+      },
+      {
+        "nadpis": "4 Konec tahu",
+        "text": "Proveď efekty a předej žeton vlevo.",
+        "videt": "kompas"
+      },
+      {
+        "nadpis": "Cestování",
+        "text": "1 čas za pole.",
+        "videt": "boty"
+      },
+      {
+        "nadpis": "Průzkum",
+        "text": "2 časy.",
+        "videt": "lucerna"
+      },
+      {
+        "nadpis": "Let",
+        "text": "2 časy a 1 palivo.",
+        "videt": "červené letadlo"
+      },
+      {
+        "nadpis": "Oprava",
+        "text": "1 čas.",
+        "videt": "klíč na matice"
+      },
+      {
+        "nadpis": "Táboření",
+        "text": "0 času, škrtni tábor.",
+        "videt": "stan"
+      },
+      {
+        "nadpis": "Tábory",
+        "text": "Jak ubývají, blíží se závěr kampaně.",
+        "videt": "táborák"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

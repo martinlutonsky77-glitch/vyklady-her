@@ -1,0 +1,39 @@
+{
+  "hra": "Mythwind",
+  "styl": "útulné pohádkové fantasy, mechově zelená, medová a světle modrá, měkký malovaný komiksový styl",
+  "rekvizity": "farmářka se slaměným kloboukem a hnědým copem v zelené zástěře (vždy stejná); malý lesní skřítek s listovou čapkou (vždy stejný); kostky zepředu jako ploché čtverce s tečkami; zlaté mince bez nápisu",
+  "povolene": "tečky na kostce",
+  "alt": "Komiks Mythwind – počasí, najmutí skřítka, sázení, pomoc skřítka, večer a doplnění trhu",
+  "komiks": [
+    {
+      "nadpis": "Svítání",
+      "videt": "Farmářka otáčí jednu kartu s obrázkem mraků, nad polem je zataženo.",
+      "veta": "Otoč kartu počasí. Dnes je oblačno, bez akce navíc."
+    },
+    {
+      "nadpis": "Hire",
+      "videt": "Farmářka na náměstí podává skřítkovi přesně dvě mince.",
+      "veta": "Jdi do města, zaplať 2 mince a najmi skřítka."
+    },
+    {
+      "nadpis": "Plant",
+      "videt": "Farmářka sází do záhonu mladou sazenici mrkve.",
+      "veta": "Vezmi z trhu plodinu zdarma a zasaď ji."
+    },
+    {
+      "nadpis": "Tend",
+      "videt": "Skřítek zalévá mrkev konvičkou, vedle něj jedna kostka se 3 tečkami.",
+      "veta": "Uber kostce 1 tečku. Skřítek plodinu ošetří."
+    },
+    {
+      "nadpis": "Soumrak",
+      "videt": "Farmářka a skřítek jdou za západu slunce domů k chalupě.",
+      "veta": "Vrať figurku i kostku. Kostka bez teček jde do věže."
+    },
+    {
+      "nadpis": "Trh",
+      "videt": "Farmářka doplňuje na stánek zeleninu z plátěného sáčku.",
+      "veta": "Posuň plodiny na trhu a doplň nové ze sáčku."
+    }
+  ]
+}

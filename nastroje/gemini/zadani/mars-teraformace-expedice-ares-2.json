@@ -1,0 +1,55 @@
+{
+  "hra": "Mars: Teraformace – Expedice Ares",
+  "styl": "realistické sci-fi, rezavě oranžová, tyrkysová a bílá; Mars je celá rezavá pouštní krajina bez kontinentů",
+  "rekvizity": "inženýrka s tmavým culíkem v bílo-oranžovém skafandru bez helmy (vždy stejná); karty bez textu; zlaté mince bez nápisu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Mars: Teraformace – Expedice Ares – plánování, pět fází a konec kola",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře široký rámeček Plánování bez čísla, pod ním pět rámečků v řadě s římskými číslicemi, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "Plánování",
+        "text": "Tajně vyber fázi, jinou než minule.",
+        "videt": "karta rubem"
+      },
+      {
+        "nadpis": "I. Rozvoj",
+        "text": "Zahraj zelenou kartu. Tvoje fáze: sleva 3 €.",
+        "videt": "skleník"
+      },
+      {
+        "nadpis": "II. Budování",
+        "text": "Zahraj modrou nebo červenou. Tvoje fáze: karta navíc.",
+        "videt": "jeřáb"
+      },
+      {
+        "nadpis": "III. Akce",
+        "text": "Standardní akce a akce karet. Tvoje fáze: 1 navíc.",
+        "videt": "ozubené kolo"
+      },
+      {
+        "nadpis": "IV. Produkce",
+        "text": "Vezmi zdroje a peníze. Tvoje fáze: 4 € navíc.",
+        "videt": "továrna"
+      },
+      {
+        "nadpis": "V. Výzkum",
+        "text": "Nech si 1 ze 2 karet. Tvoje fáze: 2 z 5.",
+        "videt": "mikroskop"
+      },
+      {
+        "nadpis": "Konec kola",
+        "text": "V ruce nech nejvýš 10 karet.",
+        "videt": "ruka s kartami"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Teplota, kyslík i oceány jsou na maximu.",
+        "videt": "zelenající se Mars"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: I. → II., II. → III., III. → IV., IV. → V.; ostatní rámečky jsou bez šipek",
+    "poznamka": "Hrají se jen vybrané fáze."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "hra": "Star Wars Villainous: Power of the Dark Side",
+  "styl": "dramatické vesmírné divadlo s vlastními obecnými postavami, černá, rudá a stříbrná, komiksový styl",
+  "rekvizity": "padouška s vysokým límcem, stříbrnými vlasy a rudým pláštěm (vlastní postava, vždy stejná); robotický pomocník s kulatou hlavou; mladý hrdina v bílé tunice (vlastní postava); karty bez textu; mince bez nápisu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma tahu Star Wars Villainous – ambice, přesun, akce, líznutí a výhra",
+  "schema": {
+    "nadpis": "Tah v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, uprostřed čtyři menší rámečky v řadě bez čísel, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Ambition",
+        "text": "Vezmi si 1.",
+        "videt": "rudý krystal"
+      },
+      {
+        "nadpis": "2 Move",
+        "text": "Přesuň se vždy na jiné místo.",
+        "videt": "můstek lodi"
+      },
+      {
+        "nadpis": "3 Actions",
+        "text": "Použij symboly svého místa.",
+        "videt": "ozubené kolo"
+      },
+      {
+        "nadpis": "4 Draw",
+        "text": "Doplň ruku na 4 karty.",
+        "videt": "čtyři karty"
+      },
+      {
+        "nadpis": "Collect Credits",
+        "text": "Vezmi kredity.",
+        "videt": "mince"
+      },
+      {
+        "nadpis": "Play a Card",
+        "text": "Zaplať a zahraj kartu.",
+        "videt": "karta"
+      },
+      {
+        "nadpis": "Vanquish",
+        "text": "Spojenci porazí hrdinu.",
+        "videt": "robotický pomocník"
+      },
+      {
+        "nadpis": "Fate",
+        "text": "Pošli soupeři hrdinu.",
+        "videt": "hrdina v bílé tunice"
+      },
+      {
+        "nadpis": "Zakrytý symbol",
+        "text": "Hrdina blokuje akci, dokud ho neodstraníš.",
+        "videt": "zámek"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Kdo první splní svůj cíl, hned vyhrává.",
+        "videt": "koruna"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "hra": "Star Wars: Imperial Assault",
+  "styl": "dobrodružné retro sci-fi s vlastními obecnými postavami, modrošedá, oranžová a písková, komiksový styl bez krve",
+  "rekvizity": "hrdinka s hnědým copem v oranžové kombinéze (vlastní postava, vždy stejná); robotický strážný v šedém brnění s jedním kulatým červeným okem (vlastní postava, vždy stejný); kostky bez nápisů",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Star Wars: Imperial Assault – střídání aktivací a fáze stavu",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře dva velké očíslované rámečky vedle sebe, uprostřed čtyři menší rámečky v řadě bez čísel, dole tři rámečky v řadě bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Activation Phase",
+        "text": "Střídá se jeden hrdina a jedna skupina Impéria.",
+        "videt": "hrdinka proti robotickému strážnému"
+      },
+      {
+        "nadpis": "2 Status Phase",
+        "text": "Impérium získá Threat, obnoví se karty a přijdou posily.",
+        "videt": "robot vystupuje z výtahu"
+      },
+      {
+        "nadpis": "2 akce",
+        "text": "Tolik jich má každá figurka.",
+        "videt": "dvě boty"
+      },
+      {
+        "nadpis": "Pohyb",
+        "text": "Tolik bodů, kolik je Speed.",
+        "videt": "bota s křídly"
+      },
+      {
+        "nadpis": "Útok",
+        "text": "Dvakrát smí útočit jen hrdina.",
+        "videt": "zářivá modrá koule"
+      },
+      {
+        "nadpis": "Interakce",
+        "text": "Dveře, terminály a bedny.",
+        "videt": "posuvné dveře"
+      },
+      {
+        "nadpis": "Zraněný hrdina",
+        "text": "Po první porážce otočí kartu.",
+        "videt": "obvaz"
+      },
+      {
+        "nadpis": "Vyřazený hrdina",
+        "text": "Po druhé porážce odchází z mise.",
+        "videt": "otevřený východ"
+      },
+      {
+        "nadpis": "Výhra",
+        "text": "Kdo dřív splní cíl mise.",
+        "videt": "vlajka bez znaku"
+      }
+    ],
+    "sipky": "přesně jedna šipka: 1 → 2; ostatní rámečky jsou bez šipek"
+  }
+}

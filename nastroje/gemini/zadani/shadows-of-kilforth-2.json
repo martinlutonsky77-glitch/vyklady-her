@@ -1,0 +1,64 @@
+{
+  "hra": "Shadows of Kilforth",
+  "styl": "temné fantasy inspirované starou Asií, tmavě modrá, rudá a zlatá, malovaný komiksový styl bez krve",
+  "rekvizity": "samuraj s černým drdolem v tmavě rudé zbroji s modrou šerpou (vždy stejný); karty bez textu; zlaté mince bez nápisu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma dne Shadows of Kilforth – ráno, den, noc, svítání a cesta k vítězství",
+  "schema": {
+    "nadpis": "Den v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi tři menší rámečky v řadě bez čísel, dole tři rámečky v řadě bez čísel jako cesta k vítězství",
+    "ramecky": [
+      {
+        "nadpis": "1 Ráno",
+        "text": "Vezmi tolik AP, kolik máš HP.",
+        "videt": "vycházející slunce"
+      },
+      {
+        "nadpis": "2 Daylight",
+        "text": "Hrdinové se střídají po jedné akci.",
+        "videt": "samuraj na cestě"
+      },
+      {
+        "nadpis": "3 Night",
+        "text": "Gloom ubírá HP. Karta noci zahalí další místo.",
+        "videt": "měsíc v mracích"
+      },
+      {
+        "nadpis": "4 Dawn",
+        "text": "Karty se odkryjí a začne nový den.",
+        "videt": "kohout na střeše"
+      },
+      {
+        "nadpis": "Nepřítel",
+        "text": "Stojíš u něj? Musíš bojovat.",
+        "videt": "přízrak"
+      },
+      {
+        "nadpis": "Odměna",
+        "text": "Zlato, nebo kořist. Karta pomůže jako rumour.",
+        "videt": "truhla"
+      },
+      {
+        "nadpis": "Čas",
+        "text": "Karty noci odpočítávají konec.",
+        "videt": "přesýpací hodiny"
+      },
+      {
+        "nadpis": "Chapter",
+        "text": "Dokonči 4 kapitoly.",
+        "videt": "svitek bez textu"
+      },
+      {
+        "nadpis": "Finale",
+        "text": "Splň finále své ságy.",
+        "videt": "chrámová brána"
+      },
+      {
+        "nadpis": "Assault",
+        "text": "Poraž Prastarého.",
+        "videt": "obrovský stín s rudýma očima"
+      }
+    ],
+    "sipky": "přesně pět šipek: 1 → 2, 2 → 3, 3 → 4, Chapter → Finale, Finale → Assault; jinde žádné šipky nejsou"
+  }
+}

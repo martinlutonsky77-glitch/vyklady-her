@@ -1,0 +1,64 @@
+{
+  "hra": "Argent: The Consortium",
+  "styl": "magická univerzita v stylu barevného anime komiksu, fialová, zlatá a tmavě modrá",
+  "rekvizity": "studentka s krátkými černými vlasy a brýlemi ve fialovém plášti (hlavní hráčka, vždy stejná); mladý mág v krémově bílém plášti (její mág); mladá čarodějka v červeném plášti (soupeřka); zlaté mince bez nápisu",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma Argent – příprava, pochůzky, vyhodnocení a závěrečné hlasování",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře tři velké očíslované rámečky v řadě, pod nimi pět menších rámečků v řadě bez čísel, dole dva širší rámečky bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "1 Příprava",
+        "text": "Obnov karty a nabídky. V 1. kole se přeskakuje.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "2 Pochůzky",
+        "text": "Smíš 1 rychlou akci a musíš 1 běžnou.",
+        "videt": "kráčející mág"
+      },
+      {
+        "nadpis": "3 Vyhodnocení",
+        "text": "Místnosti vyplácejí zleva doprava a shora dolů.",
+        "videt": "truhla s mincemi"
+      },
+      {
+        "nadpis": "Mág",
+        "text": "Postav ho na slot.",
+        "videt": "čarodějnický klobouk"
+      },
+      {
+        "nadpis": "Kouzlo",
+        "text": "Sešli ho za manu.",
+        "videt": "zářící kniha bez textu"
+      },
+      {
+        "nadpis": "Trezor",
+        "text": "Použij kartu z trezoru.",
+        "videt": "dveře trezoru"
+      },
+      {
+        "nadpis": "Podporovatel",
+        "text": "Použij jeho schopnost.",
+        "videt": "podaná ruka"
+      },
+      {
+        "nadpis": "Zvonice",
+        "text": "Vezmi si odměnu.",
+        "videt": "zvon"
+      },
+      {
+        "nadpis": "Konec pochůzek",
+        "text": "Někdo vzal poslední odměnu ze zvonice.",
+        "videt": "zvonice"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 5. kole vyhrává nejvíc hlasů voličů.",
+        "videt": "kancléřský řetěz"
+      }
+    ],
+    "sipky": "přesně dvě šipky: 1 → 2, 2 → 3; ostatní rámečky jsou bez šipek"
+  }
+}

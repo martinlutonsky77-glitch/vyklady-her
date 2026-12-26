@@ -1,0 +1,59 @@
+{
+  "hra": "Circadians: First Light",
+  "styl": "optimistické sci-fi na cizí planetě, oranžová, tyrkysová a fialová, čistý komiksový styl",
+  "rekvizity": "kosmonautka s krátkými zrzavými vlasy v bílo-oranžovém skafandru bez helmy (vždy stejná); šestihranné pole planety; oranžový sklízecí vůz se šesti koly; kostky zepředu jako ploché čtverce s tečkami",
+  "povolene": "čísla uvedená v textech",
+  "alt": "Schéma kola Circadians: First Light – plánování, provedení, sklizeň, odpočinek a body",
+  "schema": {
+    "nadpis": "Kolo v jednom obrázku",
+    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Konec hry bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Plan",
+        "text": "Otoč událost, hoď a rozděl kostky do garáží a na farmy.",
+        "videt": "tři kostky"
+      },
+      {
+        "nadpis": "2 Execute",
+        "text": "Hráči posílají po jedné kostce na akce.",
+        "videt": "garáž s vozidlem"
+      },
+      {
+        "nadpis": "3 Harvest",
+        "text": "Harvester a farmy dají suroviny.",
+        "videt": "sklízecí vůz"
+      },
+      {
+        "nadpis": "4 Rest",
+        "text": "Kostky domů. Limit je 5 kostek a 8 karet.",
+        "videt": "měsíc nad základnou"
+      },
+      {
+        "nadpis": "Stavby",
+        "text": "Laboratoř dá farmu, slévárna díl lodi.",
+        "videt": "klíč a ozubené kolo"
+      },
+      {
+        "nadpis": "Kostky",
+        "text": "Nové získáš v akademii.",
+        "videt": "dvě kostky"
+      },
+      {
+        "nadpis": "Vyjednávání",
+        "text": "Za suroviny získáš body.",
+        "videt": "podaná ruka"
+      },
+      {
+        "nadpis": "Zakázky",
+        "text": "Splň je v depozitáři.",
+        "videt": "listina bez textu"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Po 7. kole vyhrává nejvíc bodů.",
+        "videt": "vlajka na planetě"
+      }
+    ],
+    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "hra": "Na ploutvích (Finspan)",
+  "styl": "jemná přírodovědná ilustrace oceánu, tyrkysová, tmavě modrá a korálová, komiksový styl",
+  "rekvizity": "potápěčka se žlutou kapucí a žlutými ploutvemi (vždy stejná); malá kulatá hnědá rybka s velkou hlavou (Hlavoun); karty bez textu s obrázkem ryby",
+  "alt": "Komiks Na ploutvích – karty, ponor, prázdné zóny, Hlavoun, dno a konec tahu",
+  "komiks": [
+    {
+      "nadpis": "Začátek",
+      "videt": "Ruka drží vějíř přesně pěti karet s obrázky ryb.",
+      "veta": "Začínáš s 5 kartami. Na desce už máš 3 ryby."
+    },
+    {
+      "nadpis": "Ponor",
+      "videt": "Potápěčka skáče z lodi do modré vody.",
+      "veta": "Pošli potápěče do modrého sloupce. Ten dává karty."
+    },
+    {
+      "nadpis": "Horní zóny",
+      "videt": "Potápěčka klesá prosluněnou prázdnou vodou bez ryb.",
+      "veta": "V Osluněné a Soumračné zóně tu rybu nemáš, zisk není."
+    },
+    {
+      "nadpis": "Půlnoční zóna",
+      "videt": "Potápěčka v temné vodě svítí baterkou na malou hnědou rybku s velkou hlavou.",
+      "veta": "Tady plave Hlavoun. Vezmi 1 kartu z balíčku."
+    },
+    {
+      "nadpis": "Dno",
+      "videt": "Potápěčka stojí na písečném dně a drží jednu kartu s obrázkem ryby.",
+      "veta": "Jsi tu první v tomto týdnu. Vezmi další kartu."
+    },
+    {
+      "nadpis": "Konec tahu",
+      "videt": "Potápěčka odpočívá na dně, nahoře na hladině čeká přesně pět potápěčů v řadě.",
+      "veta": "Máš 7 karet a zbývá ti 5 potápěčů."
+    }
+  ]
+}

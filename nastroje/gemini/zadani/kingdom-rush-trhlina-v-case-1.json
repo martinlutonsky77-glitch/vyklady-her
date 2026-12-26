@@ -1,0 +1,38 @@
+{
+  "hra": "Kingdom Rush: Trhlina v čase",
+  "styl": "veselé kreslené fantasy, sytě zelená, modrá a zlatá, výrazné obrysy, vlastní postavy",
+  "rekvizity": "mladá velitelka s hnědým copem v modrém kabátci (vždy stejná); hrdina s hnědým plnovousem a kladivem; zelení skřeti; kamenné obranné věže; krystaly růžové barvy",
+  "alt": "Komiks Kingdom Rush – hordy, předání věže, útok věže, hrdina, poražení a pohyb hordy",
+  "komiks": [
+    {
+      "nadpis": "Situace",
+      "videt": "Na cestě k hradu stojí za sebou přesně tři čtvercové karty se zelenými skřety, velitelka drží v ruce karty bez textu.",
+      "veta": "Na cestě stojí 3 hordy a ty držíš v ruce věže."
+    },
+    {
+      "nadpis": "Předání",
+      "videt": "Velitelka podává kartu s obrázkem věže spoluhráči s brýlemi.",
+      "veta": "Věž předej spoluhráči, tím ji vylepšíš o úroveň."
+    },
+    {
+      "nadpis": "Věž",
+      "videt": "Kamenná věž u cesty střílí šíp na zelené skřety.",
+      "veta": "Jinou věž polož na místo její barvy a zakryj nepřátele."
+    },
+    {
+      "nadpis": "Hrdina",
+      "videt": "Hrdina s kladivem běží po cestě mezi zelené skřety.",
+      "veta": "Zahraj hrdinu. Dojde na hordu a zaútočí."
+    },
+    {
+      "nadpis": "Poražení",
+      "videt": "Hrdina stojí sám na prázdném poli cesty, kolem leží růžové krystaly.",
+      "veta": "Celá zakrytá horda zmizí. Vezmi krystaly, hrdina má 1 zranění."
+    },
+    {
+      "nadpis": "Pohyb",
+      "videt": "Zbylá skupina zelených skřetů pochoduje po cestě k bráně hradu.",
+      "veta": "Zbylé hordy popojdou. Karty vezmi zpět a kup věž."
+    }
+  ]
+}
