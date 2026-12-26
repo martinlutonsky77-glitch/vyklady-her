@@ -60,3 +60,4 @@
 | 26. 12. 2026 | 2edcdac | Vydání č. 55: obrázky u 2 her (Star Wars: Outer Rim, Star Wars: Imperial Assault – vlastní kresby) |
 | 26. 12. 2026 | c618038 | Vydání č. 56: Válka o Prsten – záložka Krok za krokem (98 pravidel včetně čtyř rozšíření); pravidla ve výkladu rozdělená a pojmenovaná, doplněný přehled fází kola a posily z pomocné karty. |
 | 26. 12. 2026 | 71bd068 | Vydání č. 57 (zkušební, zatím jen ve větvi): Válka o Prsten, Root a Argent – záložka Kostka pravidel (fáze, čím, strana, pravidlo; rozšíření jdou zapnout). Štítky v kostky/, kreslení v kostka.js. |
+| 26. 12. 2026 | 797b1b9 | Vydání č. 58: Hegemonie, Duna: Impérium, Zloba a Mage Knight – záložky Krok za krokem a Kostka pravidel (61, 67, 67 a 62 pravidel); pravidla ve výkladech pojmenovaná, znění beze změny. Texty se nově berou i z číslovaných bodů. |
