@@ -175,6 +175,37 @@ header, .d-head { padding-right: 48px; }
   .toc summary { display: list-item; cursor: pointer; font-weight: 700; color: var(--felt); }
   .d-body .md { padding: 14px 14px 20px; }
 }
+.k-radek { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 12px; font-size: 14px; }
+.k-radek .search input { padding: 7px 12px; }
+.k-zaklad { cursor: default; background: var(--felt-soft); border-color: var(--felt-soft); }
+.k-nalez { line-height: 1.8; }
+.k-vyber { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; min-height: 54px; font-size: 15px; margin-bottom: 8px; }
+.k-vyber > span { flex: 1 1 300px; }
+.k-okna { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.k-okna:has(.siroke:nth-child(3)) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.7fr); }
+.k-okno { min-width: 0; }
+.k-okno select { width: 100%; font: inherit; font-weight: 700; padding: 7px 8px; margin-bottom: 6px; color: var(--felt); background: var(--felt-soft); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+.k-seznam { max-height: 460px; overflow-y: auto; border: 1px solid var(--line); border-radius: 8px; }
+.k-pol { border-bottom: 1px solid var(--line); border-left: 3px solid transparent; }
+.k-pol:last-child { border-bottom: 0; }
+.k-pol > button { width: 100%; display: flex; flex-wrap: wrap; gap: 2px 8px; justify-content: space-between; align-items: baseline; padding: 8px; font: inherit; font-size: 15px; line-height: 1.3; text-align: left; color: inherit; background: none; border: 0; cursor: pointer; }
+.k-pol > button:hover { background: var(--bg); }
+.k-cislo { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.k-pruh { flex: 1 1 100%; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; }
+.k-pruh i { display: block; height: 100%; background: var(--felt); }
+.k-pol.je { border-left-color: var(--accent); background: var(--accent-soft); }
+.k-pol.je .k-nazev { font-weight: 700; }
+.k-pol.seda > button:not(:hover) { color: var(--muted); }
+.k-pol.seda > button:not(:hover) .k-pruh i { background: var(--muted); opacity: .5; }
+.k-text { padding: 4px 10px 12px; font-size: 15px; background: var(--surface); }
+.md .k-pozn { font-size: 14px; color: var(--muted); padding: 0 8px; }
+.k-tab { margin-top: 16px; }
+.k-tab summary { cursor: pointer; font-weight: 700; color: var(--felt); width: fit-content; }
+.k-tab .odkaz { font-variant-numeric: tabular-nums; padding: 4px; }
+.k-tab .odkaz.je { background: var(--accent-soft); font-weight: 700; }
+.k-okno select:focus-visible, .k-tab summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.k-pol > button:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+@media (max-width: 760px) { .k-okna, .k-okna:has(.siroke:nth-child(3)) { grid-template-columns: minmax(0, 1fr); } .k-seznam { max-height: 300px; } }
 .none { padding: 24px 4px; color: var(--muted); }
 footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
 @media (prefers-reduced-motion: no-preference) {
@@ -216,6 +247,7 @@ footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
   <main id="detail" hidden></main>
 </div>
 
+<script src="kostka.js"></script>
 <script>
 let HRY = [], NOVINKY = [], TYPY = {}, POSLEDNI = 0;
 const obsahy = new Map();
@@ -284,6 +316,11 @@ function renderDetail() {
   document.title = g.hra + ' · Knihovna výkladů her';
   const toc = el.querySelector('#toc');
   if (!toc) return;
+  const kostka = el.querySelector('.kostka');
+  if (kostka) {
+    toc.remove(); el.querySelector('.d-body').classList.add('bez-osnovy');
+    return pripravKostku(kostka, g.slug, obsahy.get(g.slug).zalozky.find(z => z.nazev === 'Krok za krokem').html);
+  }
   const nadpisy = [...el.querySelectorAll('.md h2, .md h3')];
   if (nadpisy.length < 2) { toc.remove(); el.querySelector('.d-body').classList.add('bez-osnovy'); return; }
   nadpisy.forEach((h, i) => { h.id = 'o-' + i; });

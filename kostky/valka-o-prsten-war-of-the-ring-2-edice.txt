@@ -1,0 +1,136 @@
+# Válka o Prsten: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená)
+
+## Kdy: Fáze kola
+0 = Příprava hry
+1 = 1 · Kostky a karty
+2 = 2 · Společenstvo
+3 = 3 · Kostky na pátrání
+4 = 4 · Hod kostkami
+5 = 5 · Akce
+B = 5 · Bitva
+P = 5 · Hod na pátrání
+6 = 6 · Kontrola vítězství
+
+## Čím: Čím to udělám
+M = Meč (postava)
+A = Prapor (armáda)
+S = Přilba (shromáždění)
+U = Palantír (událost)
+V = Vůle Západu
+O = Oko
+K = Karta události
+R = Elfí prsten
+X = Kostka z rozšíření
+- = Platí samo
+
+## Kdo: Strana
+N = Svobodné národy
+T = Stín
+
+## Rozšíření
+VH = Hra ve 3–4
+PA = Páni
+KR = Králové
+VA = Válečníci
+ER = Osud Ereboru
+
+## Pravidla
+Vítězné body: 6 | - | N T
+Jak vyhraje Stín: P 6 | - | T
+Jak vyhrají Svobodné národy: 5 6 | - | N
+Kolo: 1 2 3 4 5 6 | - | N T
+Víc podmínek naráz: 6 | - | N T
+Akční kostky: 4 5 | - | N T
+Pasování: 5 | - | N T
+Karty událostí: 1 5 | U K | N T
+Symbol postava (meč): 5 | M | N T
+Symbol armáda (prapor): 5 | A | N T
+Dvě různé armády: 5 | A | N T
+Symbol shromáždění (přilba): 5 | S | N T
+Symbol shromáždění/armáda: 5 | A S | N T
+Symbol událost (palantír): 5 | U | N T
+Vůle Západu: 5 | V | N
+Oko: 4 | O | T
+Národ ve válce: 5 | S A | N T
+Národ mimo válku: 5 | M A | N T
+Pasivní národ: 2 5 | S - | N
+Posun k válce: 5 B | - | N T
+Posily: 5 | S | N T
+Posily z karty: 5 | K | N T
+Bojový hod: B | M A | N T
+Bojový efekt karty: B | K | N T
+Bojová karta: B | K | N T
+Zásahy a oběti: B | - | N T
+Vůdci a postavy v bitvě: B | - | N T
+Padlí: B | - | N T
+Konec bitvy: B | - | N T
+Bitva o sídlo: B | - | N T
+Poloha Společenstva: 2 5 | - | N T
+Společníci: 5 P | M | N
+Pohyb Společenstva: 5 | M | N
+Kostky na pátrání: 3 | O - | T
+Povinná kostka na pátrání: 3 | - | T
+Hod na pátrání: P | O - | T
+Žeton pátrání: P | - | N T
+Poškození: P | K - | N
+Odhalení: P | - | N T
+Skrytí: 5 | M | N
+Ukázání polohy: 2 | - | N
+Mordor: 2 5 P | M | N T
+Zvláštní žetony pátrání: 2 | - | N T
+Glum: P | - | N
+Služebníci a nové postavy: 5 | S V | N T
+Elfí prsteny: 5 | R | N T
+Dva týmy: 0 | - | N T | VH
+Vedoucí hráč: 2 3 4 | - | N T | VH
+Karty v týmu: 1 | K | N T | VH
+Pořadí akcí: 5 | - | N T | VH
+Vlastní národy: 5 | - | N T | VH
+Hra ve třech: 5 | - | N | VH
+Smíšená armáda: 5 B | M A | N T | VH
+Kdo vyhrál osobně: 6 | - | N T | VH
+Příprava s Pány: 0 | - | N T | PA
+Speciální akční kostky: 4 5 | X | N T | PA
+Elrond a Galadriel: 5 | S | N | PA
+Gandalf Šedý jako Strážce: 0 4 | X | N | PA
+Elfí prsteny se Strážci: 5 P | R | N | PA
+Sméagol: P | - | N T | PA
+Morijský balrog: 2 5 P | M S V X | N T | PA
+Další Služebníci: 5 | S | T | PA
+Roklinská rada: 0 | - | N T | PA
+Páni ve 3–4 hráčích: 4 5 | X | N T | PA VH
+Příprava s Králi: 0 | - | N T | KR
+Panovníci: 5 | - | N T | KR
+Probuzení: 5 | S X | N | KR
+Podmanění: 5 | O | T | KR
+Odebrání podmanění: 5 | M S | N | KR
+Temní náčelníci: 5 | - | T | KR
+Kostky Vládců: 4 | X | N T | KR
+Žeton Vládce: 5 | X | N | KR
+Bojové schopnosti: B | K | N T | KR
+Králové ve 3–4 hráčích: 5 | - | N T | KR VH
+Příprava s Válečníky: 0 | - | N T | VA
+Figurky frakcí: 5 B | - | N T | VA
+Karty událostí frakcí: 1 5 | U K | N T | VA
+Vstup frakcí do hry: 5 | S X | N T | VA
+Kostka frakcí: 4 5 | X | N T | VA
+Volání do bitvy: B | K | N T | VA
+Mrtví muži: 5 | K | N | VA
+Orli: B | - | N | VA
+Enti: 5 | K | N | VA
+Korzáři: 5 | - | T | VA
+Vrchovci: 5 | - | T | VA
+Pavouci: 5 | - | T | VA
+Válečníci ve více hráčích: 1 | K | N T | VA VH
+Příprava Osudu Ereboru: 0 | - | N T | ER
+Rozestavení armád: 0 | - | N T | ER
+Změny mapy: 0 6 | - | N T | ER
+Nová města: 0 | - | N T | ER
+Páni + Králové: 4 5 P | O X | N T | PA KR
+Roklinská rada + Králové: 5 | - | N T | PA KR
+Žetony vyděšení: 4 | X | N T | KR
+Králové + Osud Ereboru: 0 | - | N T | KR ER
+Válečníci + Páni: 0 5 | R X | N T | VA PA
+Válečníci + Králové: 4 B | K X | N T | VA KR
+Osud Ereboru + Páni: 0 | - | N | ER PA

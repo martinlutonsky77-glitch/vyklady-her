@@ -8,7 +8,8 @@ import path from 'node:path';
 import http from 'node:http';
 import { fileURLToPath } from 'node:url';
 import { rozeberKnihovnu, rozdelNaZalozky, sestavHru, porovnej, proTisk } from './prevod.mjs';
-import { krokZaKrokem } from './navaznosti.mjs';
+import { krokZaKrokem, rozeberNavaznosti } from './navaznosti.mjs';
+import { kostka } from './kostka.mjs';
 import { TYPY, rozeberTypy, pocty, podobne } from './typy.mjs';
 
 const KOREN = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -31,6 +32,11 @@ function nactiHry() {
       const vyklad = rozdelNaZalozky(md).find(z => z.nazev === 'Výklad').md;
       try { hra.zalozky.splice(hra.zalozky.findIndex(z => z.nazev === 'Výklad') + 1, 0, krokZaKrokem(fs.readFileSync(vazby, 'utf8'), vyklad, obrazky)); }
       catch (e) { throw new Error(`navaznosti/${r.slug}.txt: ${e.message}`); }
+      const stitky = path.join(KOREN, 'kostky', r.slug + '.txt');
+      if (fs.existsSync(stitky)) {
+        try { hra.zalozky.splice(hra.zalozky.findIndex(z => z.nazev === 'Krok za krokem') + 1, 0, kostka(fs.readFileSync(stitky, 'utf8'), rozeberNavaznosti(fs.readFileSync(vazby, 'utf8')).map(p => p.nazev))); }
+        catch (e) { throw new Error(`kostky/${r.slug}.txt: ${e.message}`); }
+      }
     }
     return hra;
   });
@@ -84,7 +90,7 @@ function sestav(zapsat, popis, technicke) {
 }
 
 function nahled(port = 8123) {
-  const typy = { '.html': 'text/html; charset=utf-8', '.json': 'application/json; charset=utf-8' };
+  const typy = { '.html': 'text/html; charset=utf-8', '.json': 'application/json; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };
   http.createServer((q, s) => {
     const cesta = decodeURIComponent(q.url.split('?')[0]);
     const f = path.join(KOREN, cesta === '/' ? 'index.html' : cesta);

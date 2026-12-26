@@ -1,7 +1,7 @@
 // Čisté funkce převodu textů výkladů na data webu. Bez práce se soubory, aby šly rychle testovat.
 import { marked } from 'marked';
 
-export const PORADI_ZALOZEK = ['Pro hráče', 'Výklad', 'Krok za krokem', 'Učíme se hrát', 'Příprava', 'Pomocná karta'];
+export const PORADI_ZALOZEK = ['Pro hráče', 'Výklad', 'Krok za krokem', 'Kostka pravidel', 'Učíme se hrát', 'Příprava', 'Pomocná karta'];
 
 export const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
