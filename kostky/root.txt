@@ -1,0 +1,60 @@
+# Root: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze tahu
+0 = Příprava hry
+R = Rozbřesk
+D = Bílý den
+V = Večer
+S = Když je na tahu soupeř
+
+## Čím: Co řeším
+V = Výroba
+P = Pohyb
+B = Bitva
+O = Ovládání mýtin
+S = Stavby a žetony
+K = Karty v ruce
+D = Body a vítězství
+
+## Kdo: Frakce | Moje frakce
+M = Markýza z Kocourova
+O = Rody Orlího hnízda
+A = Lesní aliance
+T = Tulák
+J = Ještěří kult | RL
+L = Společnost Říčního lidu | RL
+H = Podzemní hrabství | PR
+C = Krkavčí spiknutí | PR
+Z = Vůdce zástupů | PL
+I = Ochránci ve zbroji | PL
+
+## Rozšíření
+RL = Říční lid
+PR = Podzemní říše
+PL = Plenitelé
+PO = Pomocníci
+DO = Dominanty
+
+## Pravidla
+Cíl hry: R D V | D | *
+Fáze tahu: R D V | K D | *
+Mapa: 0 | P O S | *
+Ovládání mýtiny: R D | O P | *
+Karty: D V | K V | *
+Výroba: R D V | V K D | *
+Pohyb: D | P | *
+Bitva: D S | B K D | *
+Dominance: R D | D O K | *
+Markýza z Kocourova: R D V | V S D | M
+Rody Orlího hnízda: R D V | V P B S O D | O
+Lesní aliance: R D V S | V B S K D | A
+Tulák: R D V | V P B D | T
+Ještěří kult: R D V S | V P B O S K D | J | RL
+Společnost Říčního lidu: R D V S | P S K D | L | RL
+Podzemní hrabství: R D V S | V O S K D | H | PR
+Krkavčí spiknutí: R D V S | V P B S K D | C | PR
+Vůdce zástupů: R D V | V B O D | Z | PL
+Ochránci ve zbroji: R D V S | V K D | I | PL
+Pomocníci: 0 V | O B D | * | PO
+Dominanty: 0 D | P B | * | DO

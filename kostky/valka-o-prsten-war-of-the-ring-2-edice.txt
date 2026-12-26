@@ -24,7 +24,7 @@ R = Elfí prsten
 X = Kostka z rozšíření
 - = Platí samo
 
-## Kdo: Strana
+## Kdo: Strana | Moje strana
 N = Svobodné národy
 T = Stín
 

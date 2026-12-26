@@ -7,11 +7,12 @@ const KOSTKA_POHLEDY = [['U stolu', [0, 1, PRAVIDLO]], ['Moje strana', [2, 0, PR
 const kostkaPlati = (d, zapnute) => Object.keys(d.pravidla).filter(n => d.pravidla[n][3].every(m => zapnute.includes(m)));
 const kostkaSedi = (d, n, [s, kod]) => s === PRAVIDLO ? n === kod : d.pravidla[n][s].includes(kod);
 const kostkaFiltr = (d, pravidla, vyber, krome) => pravidla.filter(n => vyber.every(v => v[0] === krome || kostkaSedi(d, n, v)));
-function kostkaSloupec(d, pravidla, vyber, s, umi) {
+const kostkaPolozky = (d, s, zapnute) => d.strany[s].polozky.filter(p => p[2].every(m => zapnute.includes(m)));
+function kostkaSloupec(d, pravidla, vyber, s, umi, zapnute) {
   const souvisi = kostkaFiltr(d, pravidla, vyber, s);
   // U vybraného pravidla by počty byly vždy „z 1“, proto se počítají ze všech pravidel položky.
   const zaklad = vyber.some(v => v[0] === PRAVIDLO) ? pravidla : souvisi;
-  return d.strany[s].polozky.filter(([k]) => souvisi.some(n => kostkaSedi(d, n, [s, k]))).map(([kod, nazev]) => {
+  return kostkaPolozky(d, s, zapnute).filter(([k]) => souvisi.some(n => kostkaSedi(d, n, [s, k]))).map(([kod, nazev]) => {
     const jeho = zaklad.filter(n => kostkaSedi(d, n, [s, kod]));
     return { kod, nazev, celkem: jeho.length, umim: jeho.filter(n => umi.has(n)).length };
   });
@@ -60,7 +61,7 @@ function pripravKostku(el, slug, krokHtml) {
       if (doucit) seznam.sort((a, b) => umi.has(a) - umi.has(b));
       radky = seznam.map(n => radek(n, n, [chyba(n) && '🔴 častá chyba', umi.has(n) && '✓ umím'].filter(Boolean).join(' · '), '', jeVybrane(s, n) ? textPravidla(n) : ''));
     } else {
-      const polozky = kostkaSloupec(d, plati, st.vyber, s, umi);
+      const polozky = kostkaSloupec(d, plati, st.vyber, s, umi, st.zapnute);
       if (doucit) polozky.sort((a, b) => (b.celkem - b.umim) - (a.celkem - a.umim));
       radky = polozky.map(p => radek(p.kod, p.nazev, `umím ${p.umim} z ${p.celkem}`, `<span class="k-pruh"><i style="width:${100 * p.umim / p.celkem}%"></i></span>`));
     }
@@ -69,14 +70,14 @@ function pripravKostku(el, slug, krokHtml) {
   }
 
   function tabulka(plati) {
-    const [a, b] = st.okna.filter(s => s !== PRAVIDLO).slice(-2), sloupce = kostkaSloupec(d, plati, [], b, umi);
+    const [a, b] = st.okna.filter(s => s !== PRAVIDLO).slice(-2), sloupce = kostkaSloupec(d, plati, [], b, umi, st.zapnute);
     const bunka = (r, p) => {
       const x = kostkaFiltr(d, plati, [[a, r.kod], [b, p.kod]]), je = jeVybrane(a, r.kod) && jeVybrane(b, p.kod);
       return x.length ? `<button class="odkaz${je ? ' je' : ''}" type="button" aria-pressed="${je}" data-dvojice="${esc(JSON.stringify([[a, r.kod], [b, p.kod]]))}" aria-label="${esc(r.nazev)} a ${esc(p.nazev)}: umím ${kolikUmi(x)} z ${x.length}">${kolikUmi(x)}/${x.length}</button>` : '';
     };
     return `<details class="k-tab"${st.tabulka ? ' open' : ''}><summary>Tabulka: ${esc(nazevStrany(a))} × ${esc(nazevStrany(b))}</summary>
       <p class="k-pozn">Kolik pravidel umím z kolika. Klik na číslo vybere obojí najednou. Pravidlo může být ve více políčkách, proto se čísla nesčítají.</p>
-      <div class="tbl"><table><thead><tr><th></th>${sloupce.map(p => `<th>${esc(p.nazev)}</th>`).join('')}</tr></thead><tbody>${kostkaSloupec(d, plati, [], a, umi).map(r =>
+      <div class="tbl"><table><thead><tr><th></th>${sloupce.map(p => `<th>${esc(p.nazev)}</th>`).join('')}</tr></thead><tbody>${kostkaSloupec(d, plati, [], a, umi, st.zapnute).map(r =>
         `<tr><td>${esc(r.nazev)}</td>${sloupce.map(p => `<td>${bunka(r, p)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
   }
 
@@ -85,7 +86,7 @@ function pripravKostku(el, slug, krokHtml) {
     if (!q) { dil('nalez').innerHTML = ''; return; }
     const sedi = Object.keys(d.pravidla).filter(n => fold(n + ' ' + texty[n].replace(/<[^>]+>/g, '')).includes(q)).sort((a, b) => fold(b).includes(q) - fold(a).includes(q));
     const videt = sedi.filter(n => plati.includes(n));
-    const vse = [...[0, 1, 2].flatMap(s => kostkaSloupec(d, plati, [], s, umi).filter(p => fold(p.nazev).includes(q)).map(p => [s, p.kod])), ...videt.map(n => [PRAVIDLO, n])];
+    const vse = [...[0, 1, 2].flatMap(s => kostkaSloupec(d, plati, [], s, umi, st.zapnute).filter(p => fold(p.nazev).includes(q)).map(p => [s, p.kod])), ...videt.map(n => [PRAVIDLO, n])];
     dil('nalez').innerHTML = `<div class="note k-nalez">${vse.slice(0, 12).map(([s, k]) => `<button class="odkaz" type="button" data-s="${s}" data-kod="${esc(k)}" data-nalez>${esc(nazevPolozky([s, k]))}</button> <small>${esc(nazevStrany(s))}</small>`).join('<br>') || 'Mezi zapnutými pravidly nic takového není.'}` +
       `${vse.length > 12 ? `<br><small>A dalších ${vse.length - 12}, zkuste delší slovo.</small>` : ''}${sedi.length > videt.length ? `<br><small>Ve vypnutých rozšířeních je shod: ${sedi.length - videt.length}. Zapnete je u „S čím hrajete?“.</small>` : ''}</div>`;
   }
@@ -93,18 +94,20 @@ function pripravKostku(el, slug, krokHtml) {
   // drzet: true = nech posun všech sloupců, číslo = jen sloupec té strany, false = všechny od začátku.
   function kresli(drzet) {
     const plati = kostkaPlati(d, st.zapnute);
-    if (st.vyber.length && !kostkaFiltr(d, plati, st.vyber).length) { st.vyber = []; st.zpet = null; } // výběr z rozšíření, které se vypnulo
+    const jeTu = ([s, k]) => s === PRAVIDLO || kostkaPolozky(d, s, st.zapnute).some(p => p[0] === k);
+    if (st.zpet && !st.zpet.every(jeTu)) st.zpet = null;
+    if (st.vyber.length && !(st.vyber.every(jeTu) && kostkaFiltr(d, plati, st.vyber).length)) { st.vyber = []; st.zpet = null; } // výběr z rozšíření, které se vypnulo
     const posun = {}, bokem = el.querySelector('.k-tab .tbl')?.scrollLeft || 0;
     el.querySelectorAll('[data-seznam]').forEach(x => { posun[x.dataset.seznam] = x.scrollTop; });
-    dil('pohledy').innerHTML = KOSTKA_POHLEDY.map(([n], i) => `<button class="chip" type="button" data-pohled="${i}" aria-pressed="${st.pohled === i}">${n}</button>`).join('');
+    dil('pohledy').innerHTML = KOSTKA_POHLEDY.map(([n], i) => `<button class="chip" type="button" data-pohled="${i}" aria-pressed="${st.pohled === i}">${esc(i === 1 && d.strany[2].pohled || n)}</button>`).join('');
     dil('moduly').innerHTML = d.moduly.length ? `<strong>S čím hrajete?</strong><div class="chips" role="group" aria-label="S čím hrajete?"><span class="chip k-zaklad">Základní hra</span>${d.moduly.map(([k, n]) =>
       `<button class="chip" type="button" data-modul="${esc(k)}" aria-pressed="${st.zapnute.includes(k)}">${esc(n)}</button>`).join('')}</div>` : '';
     const dal = plati.find(n => !umi.has(n) && potrebuje[n].every(p => umi.has(p) || !plati.includes(p)));
-    dil('souhrn').innerHTML = `<span><strong>Umíte ${kolikUmi(plati)} z ${plati.length}</strong> pravidel</span><span>🔴 Častých chyb k doučení: ${plati.filter(n => chyba(n) && !umi.has(n)).length}</span>` +
+    dil('souhrn').innerHTML = `<span><strong>Umíte ${kolikUmi(plati)} z ${plati.length}</strong> pravidel</span>${Object.keys(d.pravidla).some(chyba) ? `<span>🔴 Častých chyb k doučení: ${plati.filter(n => chyba(n) && !umi.has(n)).length}</span>` : ''}` + // bez značek v textu nevíme, 0 by mátla
       (dal ? `<span>Na řadě: <button class="odkaz" type="button" data-s="${PRAVIDLO}" data-kod="${esc(dal)}" data-nalez>${esc(dal)}</button></span>` : '<strong>Hotovo.</strong>');
     const [prvni] = st.vyber, otevrene = prvni && prvni[0] === PRAVIDLO ? prvni[1] : null, r = kostkaFiltr(d, plati, st.vyber);
     dil('vyber').innerHTML = !prvni ? '<span>Klikněte na cokoli, co znáte. Ostatní sloupce ukážou, co k tomu patří.</span>' :
-      `<span><strong>${esc(jmenuj(st.vyber))}.</strong> ${otevrene ? esc([0, 1, 2].map(s => `${nazevStrany(s)}: ${d.pravidla[otevrene][s].map(k => nazevPolozky([s, k])).join(', ')}`).join('. ')) : `${r.length} ${pravidel(r.length)}, umíte ${kolikUmi(r)}`}.</span>` +
+      `<span><strong>${esc(jmenuj(st.vyber))}.</strong> ${otevrene ? esc([0, 1, 2].map(s => `${nazevStrany(s)}: ${d.pravidla[otevrene][s].filter(k => jeTu([s, k])).map(k => nazevPolozky([s, k])).join(', ')}`).join('. ')) : `${r.length} ${pravidel(r.length)}, umíte ${kolikUmi(r)}`}.</span>` +
       `${st.zpet ? `<button class="chip" type="button" data-zpet>← Zpět na: ${esc(jmenuj(st.zpet))}</button>` : ''}<button class="chip" type="button" data-zrus>Zrušit výběr</button>`;
     dil('okna').innerHTML = st.okna.map((s, i) => okno(s, i, plati)).join('');
     dil('text').innerHTML = otevrene && !st.okna.includes(PRAVIDLO) ? textPravidla(otevrene) : '';

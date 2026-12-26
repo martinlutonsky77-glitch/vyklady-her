@@ -1,0 +1,97 @@
+# Argent: The Consortium: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+0 = Setup Phase (příprava kola)
+T = Errands Phase: můj tah
+R = Errands Phase: soupeřův tah
+V = Resolution Phase (vyhodnocení)
+K = Konec hry
+
+## Čím: Co řeším
+P = Postavení Mage
+S = Spell (kouzlo)
+C = Vault card
+U = Supporter
+B = Bell Tower
+E = Zásah do Mage
+Z = Zdroje a odznaky
+H = Hlasování
+- = Průběh hry
+
+## Kdo: Barva mága | Barvy mágů
+0 = Společné pro všechny
+W = Off-White Mage
+R = Red Mage
+Y = Grey Mage
+G = Green Mage
+P = Purple Mage
+B = Blue Mage
+O = Oranžový Mage (Technomancy) | MA
+
+## Rozšíření
+MA = Mancers of the University
+
+## Pravidla
+Cíl hry: K | H | 0
+Consortium Voters: K | H | 0
+Mark: T K | H | 0
+Influence Points: T V K | Z | 0
+Kolo: 0 T V | - | 0
+Errands Phase: T R | - | 0
+Tah hráče: T | - | 0
+Place a Mage: T | P | 0
+Cast a Spell: T | S | 0 Y
+Použití Vault card: T | C | 0
+Použití Supporter: T | U | 0
+Vzetí Bell Tower Offering: T | B | 0
+Fast Action: T | - | 0 P
+Reaction: R | - | 0
+Mana a Gold: T | Z S | 0 R
+Bell Tower Offering: T | B | 0
+Konec kola: T R | B | 0
+Setup Phase: 0 | S C B Z U | 0
+Sloty: T | P | 0
+Merit Badge: 0 T V | Z P | 0
+Merit slot: T V | P Z | 0
+Shadow slot: T | P Z | 0
+Instant room: T | P | 0
+Wound: T R | E | 0 R G
+Infirmary: T R V | E | 0
+Sympathy Bonus: R | E Z | 0
+Banish: T R | E | 0 G
+Heal: T | E | 0
+Move: T R | E | 0 G
+Lock: T R V | E S | 0
+Off-White Mage: T | P | W
+Red Mage: T | P E Z | R
+Grey Mage: T | P S | Y
+Green Mage: T R | E | G
+Purple Mage: T | P | P
+Blue Mage: T R | S E | B
+Limit Mages: T | P | 0 W
+Postavení efektem: T | P E | 0 R
+Shadow: T | P E | 0
+Stínující Mage: T R | P E S | 0 R B
+Research: T | S Z | 0
+Úrovně Spell: T | S Z | 0
+Starter Spell: T K | S H | 0
+Draft a Draw: T | S C U | 0
+Nabídky karet: 0 T | S C U | 0
+Buy: T | C Z | 0
+Secret Supporter: T K | U H | 0
+Pořadí vyhodnocení: V | - | 0
+Odměna slotu: V | Z | 0
+Stínový slot při vyhodnocení: V | Z | 0
+Místo odměny 1 IP: T V | Z | 0
+Návrat domů: V | - | 0
+Závěrečné hlasování: K | H | 0
+Voliči zdrojů: K | H Z | 0
+Voliči karet: K | H C U | 0
+Voliči kateder: K | H S U | 0
+Most Research: K | H S | 0
+Most Diversity: K | H S U | 0
+Remíza u voliče: K | H | 0
+Druhý nejvíc: K | H | 0
+Remíza v hlasech: K | H Z | 0
+Mancers of the University: T | - | O | MA

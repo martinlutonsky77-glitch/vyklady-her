@@ -16,7 +16,7 @@ odkaz „Převzato z Claude Docs“ na začátku souboru je jen historie.
 - `navaznosti/<slug>.txt` (nepovinné, zatím Root, Argent a Válka o Prsten): na čem které pravidlo stojí. Vznikne z něj záložka `Krok za krokem`;
   texty si bere ze záložky Výklad (oddíl `###`, odrážka `- **Název:** …`, řádek tabulky). Když se pravidlo ve výkladu přejmenuje,
   sestavení skončí chybou a je potřeba opravit i název tady. Vazby kontroluje Martin.
-- `kostky/<slug>.txt` (nepovinné, zatím jen Válka o Prsten): štítky kdy / čím / kdo / rozšíření ke každému pravidlu z `navaznosti/<slug>.txt`.
+- `kostky/<slug>.txt` (nepovinné, zatím Válka o Prsten, Root a Argent): štítky kdy / čím / kdo / rozšíření ke každému pravidlu z `navaznosti/<slug>.txt`.
   Vznikne z nich záložka `Kostka pravidel` (`kostka.js`, návrh v `docs/superpowers/specs/2026-12-26-kostka-pravidel-design.md`).
   Nové nebo přejmenované pravidlo musí být v obou souborech, jinak sestavení skončí chybou. Štítky kontroluje Martin.
 - Tlačítko „Umím“ je u oddílů záložek Výklad, Krok za krokem a Učíme se hrát, stav je jen v prohlížeči čtenáře (`kv-umim`, podle názvu oddílu).
