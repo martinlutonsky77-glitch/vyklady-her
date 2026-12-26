@@ -1,0 +1,91 @@
+# Duna: Impérium: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Základ
+Cíl hry: –
+Kdo vyhrává: Cíl hry
+Kolo: –
+Karty a agenti: –
+Zahájení kola: Kolo
+Tah: Kolo, Karty a agenti
+
+## Tah agentem
+Zahrání karty: Tah
+Ikona a volné pole: Zahrání karty
+Karta bez ikony: Ikona a volné pole
+Cena pole: Ikona a volné pole
+Volné pole a šipka: Ikona a volné pole, Cena pole
+Efekt pole a karty: Cena pole
+Pole frakce: Efekt pole a karty
+Vliv 2 u frakce: Pole frakce, Kdo vyhrává
+Aliance: Vliv 2 u frakce
+Bojové pole: Efekt pole a karty
+
+## Tah odhalení
+Tah odhalení: Tah
+Sekce odhalení: Tah odhalení
+Přízeň a nákup: Sekce odhalení
+Přízeň nejde šetřit: Přízeň a nákup
+Síla pro střet: Sekce odhalení, Bojové pole
+Úklid: Tah odhalení
+Koupená karta: Přízeň a nákup, Úklid
+
+## Boj a konec kola
+Boj: Síla pro střet
+Odměny za střet: Boj
+Body za střety: Odměny za střet, Kdo vyhrává
+Remíza ve střetu: Odměny za střet
+Ovládnutí města: Odměny za střet
+Po boji: Boj
+Tvůrci: Kolo, Efekt pole a karty
+Vyhodnocení kola: Kolo
+Konec hry: Kdo vyhrává, Vyhodnocení kola
+
+## Zvláštní pole a karty
+Karty intrik: Tah, Boj, Konec hry
+Mentat: Cena pole, Vyhodnocení kola
+Mistr meče: Cena pole
+Nejvyšší rada: Cena pole, Přízeň a nákup
+Zničení karty: Úklid
+Pečetní prsten: Efekt pole a karty
+
+## Hra dvou s rodem Hagal
+Příprava rodu Hagal: Kolo
+Kdy hraje rod Hagal: Příprava rodu Hagal, Tah
+Tah rodu Hagal: Kdy hraje rod Hagal, Aliance, Bojové pole
+Karta Těžba koření: Tah rodu Hagal, Tvůrci
+Boj rodu Hagal: Tah rodu Hagal, Boj
+Omezení rodu Hagal: Boj rodu Hagal, Ovládnutí města
+
+## Sólo
+Prohra v sólu: Kdo vyhrává
+Příprava sóla: Prohra v sólu
+Obtížnost: Příprava sóla, Mentat
+Tahy protivníků: Příprava sóla, Tah, Bojové pole, Tvůrci
+Boj protivníků: Tahy protivníků, Odměny za střet
+Utrácení zdrojů: Boj protivníků
+Mistr meče protivníků a další: Tahy protivníků, Mistr meče
+
+## Vzestup Iksu
+Příprava Vzestupu Iksu: Kolo
+Technologie: Efekt pole a karty
+Počítadlo přepravy: Technologie, Pole frakce
+Bitevní lodě: Síla pro střet, Po boji, Ovládnutí města
+Nové ikony a pole: Počítadlo přepravy, Bitevní lodě, Vliv 2 u frakce
+Epická varianta: Příprava Vzestupu Iksu, Konec hry
+
+## Nesmrtelnost
+Příprava Nesmrtelnosti: Kolo
+Karty Tleilaxu: Přízeň a nákup
+Počítadlo výzkumu: Příprava Nesmrtelnosti
+Implantát: Zahrání karty, Ikona a volné pole
+Rodová atomová zbraň: Přízeň a nákup
+Hra do 11 bodů: Konec hry
+
+## Rodové linie
+Příprava Rodových linií: Kolo
+Sardaukarský velitel: Příprava Rodových linií, Bojové pole, Síla pro střet
+Modul technologie: Nejvyšší rada
+Novinky Rodových linií: Tah odhalení

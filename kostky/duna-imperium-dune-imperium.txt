@@ -1,0 +1,104 @@
+# Duna: Impérium: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+0 = Příprava hry
+1 = 1 · Zahájení kola
+A = 2 · Tah agentem
+O = 2 · Tah odhalení
+B = 3 · Boj
+T = 4 · Tvůrci
+V = 5 · Vyhodnocení kola
+K = Konec hry
+
+## Čím: Co řeším
+A = Agenti a pole
+K = Karty a balíček
+F = Frakce a vliv
+J = Jednotky a střet
+Z = Soláry, koření a voda
+I = Karty intrik
+T = Technologie a přeprava
+M = Vítězné body
+- = Průběh hry
+
+## Kdo: Kdo hraje | Kdo hraje
+H = Hráč
+R = Rod Hagal | D2
+P = Protivníci | D1
+
+## Rozšíření
+D1 = Sólo
+D2 = Hra dvou
+IX = Vzestup Iksu
+NE = Nesmrtelnost
+RO = Rodové linie
+
+## Pravidla
+Cíl hry: K | M | H P
+Kdo vyhrává: V K | M | H P
+Kolo: 1 A O B T V | - | H R P
+Karty a agenti: A | A K | H
+Zahájení kola: 1 | K J | H
+Tah: A O | A K | H
+Zahrání karty: A | K | H
+Ikona a volné pole: A | A K | H
+Karta bez ikony: A O | K | H
+Cena pole: A | A Z | H
+Volné pole a šipka: A | A Z | H
+Efekt pole a karty: A | A K | H
+Pole frakce: A | A F | H
+Vliv 2 u frakce: A | F M | H P
+Aliance: A | F M | H R P
+Bojové pole: A | A J | H
+Tah odhalení: O | K | H
+Sekce odhalení: O | K | H
+Přízeň a nákup: O | K | H
+Přízeň nejde šetřit: O | K | H
+Síla pro střet: O | J K | H
+Úklid: O | K | H
+Koupená karta: O | K | H
+Boj: B | J I | H
+Odměny za střet: B | J | H P
+Body za střety: B | J M | H P
+Remíza ve střetu: B | J | H
+Ovládnutí města: A B | J A Z | H P
+Po boji: B | J | H R P
+Tvůrci: A T | Z A | H
+Vyhodnocení kola: V | A | H R P
+Konec hry: V K | M I Z | H P
+Karty intrik: A O B K | I | H
+Mentat: A V | A Z | H
+Mistr meče: A | A Z | H
+Nejvyšší rada: A O | A K Z | H
+Zničení karty: A O | K | H
+Pečetní prsten: A | K | H
+Příprava rodu Hagal: 0 | F J | R | D2
+Kdy hraje rod Hagal: A | A | R | D2
+Tah rodu Hagal: A | A F J | R | D2
+Karta Těžba koření: A | Z A | R | D2
+Boj rodu Hagal: B | J | R | D2
+Omezení rodu Hagal: B | J | R | D2
+Prohra v sólu: K | M | H P | D1
+Příprava sóla: 0 | F J Z | H P | D1
+Obtížnost: 0 | J Z | H P | D1
+Tahy protivníků: A | A Z | P | D1
+Boj protivníků: B | J M F Z | P | D1
+Utrácení zdrojů: A B | Z I M | P | D1
+Mistr meče protivníků a další: 1 A | A I J | P | D1
+Příprava Vzestupu Iksu: 0 | T K J | H | IX
+Technologie: A | T Z | H | IX
+Počítadlo přepravy: A | T Z J F | H | IX
+Bitevní lodě: A O B | J | H | IX
+Nové ikony a pole: A | A F | H | IX
+Epická varianta: 0 K | M K J | H | IX
+Příprava Nesmrtelnosti: 0 | K | H | NE
+Karty Tleilaxu: O | K J | H | NE
+Počítadlo výzkumu: A O | K M | H | NE
+Implantát: A | K A | H | NE
+Rodová atomová zbraň: O | K | H | NE
+Hra do 11 bodů: 0 K | M | H | NE
+Příprava Rodových linií: 0 | J K | H | RO
+Sardaukarský velitel: A B | J Z A | H | RO
+Modul technologie: A | T Z | H | RO
+Novinky Rodových linií: A O | A K | H | RO

@@ -230,34 +230,32 @@ Komiks ukazuje první kolo sólo hry proti AI frakci. Panely: (1) Stůl je přip
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Každý z vás vede jedno bojovné plemeno, které chce ovládnout poloostrov Drudgeon. Máte základní vojáky, kterých je dost, a elitní jednotky, které jsou silnější, ale musíte je kupovat. Hra jde o **oblasti** na mapě: každá je každé kolo za určitý počet bodů. Kdo má v oblasti nejvíc vojáků, ty body bere. Když je v ní sám, dostane ještě jeden bonus. Hra končí po kole, ve kterém někdo dosáhne třiceti bodů.“
+- **Cíl hry:** 🗣️ „Každý z vás vede jedno bojovné plemeno, které chce ovládnout poloostrov Drudgeon. Máte základní vojáky, kterých je dost, a elitní jednotky, které jsou silnější, ale musíte je kupovat. Hra jde o **oblasti** na mapě: každá je každé kolo za určitý počet bodů. Kdo má v oblasti nejvíc vojáků, ty body bere. Když je v ní sám, dostane ještě jeden bonus. Hra končí po kole, ve kterém někdo dosáhne třiceti bodů.“
 
 Z čeho jsou body:
 
 - **Kontrola oblasti:** nejvíc vojáků v oblasti = hodnota jejího žetonu (každé kolo). Remíza = nikdo.
 - **Nadvláda:** kdo oblast kontroluje a je v ní jediný, dostane +1.
 - **Bonusy elit:** některé elitní jednotky dají body za oblast, kterou **kontroluješ** (jednou za typ jednotky v oblasti).
-
-🔧 **Prohlídka mapy:** oblasti 1–8 se vyhodnocují v tomto pořadí a číslo oblasti **není** její hodnota. Okolo mapy leží **Pobřeží** se čtyřmi nasazovacími zónami. Z Pobřeží se jde do oblastí 1–6; zpátky se nevrací. Na Pobřeží nelze útočit. Sousedí oblasti, které mají společnou hranici, nebo které spojuje zemní most se šipkou. Oblast 7 sousedí s 5, 6 a 8; oblast 8 jen se 7 (❓ **[ověřit na mapě]**, pravidla sousedství oblastí nevypisují).
-
-🗣️ „Nikdo nevypadne: i bez vojáků si vezmete kostku a koupíte nové.“
+- **Mapa:** 🔧 oblasti 1–8 se vyhodnocují v tomto pořadí a číslo oblasti **není** její hodnota. Okolo mapy leží **Pobřeží** se čtyřmi nasazovacími zónami. Z Pobřeží se jde do oblastí 1–6; zpátky se nevrací. Na Pobřeží nelze útočit. Sousedí oblasti, které mají společnou hranici, nebo které spojuje zemní most se šipkou. Oblast 7 sousedí s 5, 6 a 8; oblast 8 jen se 7 (❓ **[ověřit na mapě]**, pravidla sousedství oblastí nevypisují).
+- **Nikdo nevypadne:** 🗣️ „Nikdo nevypadne: i bez vojáků si vezmete kostku a koupíte nové.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Kolo: fáze 1 až 4
 
-🗣️ „Každé kolo má šest fází, vždy ve stejném pořadí. První čtyři jsou rychlé.“
+- **Kolo:** 🗣️ „Každé kolo má šest fází, vždy ve stejném pořadí. První čtyři jsou rychlé.“
 
 1. **Údržba:** nastav Kostku kol na číslo kola. Žeton prvního hráče jde dál po směru hodin (v prvním kole ne).
 2. **Kořist:** některé žetony VP mají symbol: Těžba, Rozšíření, Manévr nebo Bitva. V pořadí oblastí 1–8 provede tu akci hráč, který má v oblasti nejvíc vojáků. Při shodě nikdo.
-3. **Přípravné práce** (všichni najednou): **Posily**: 2 základní vojáci do nasazovací zóny. **Věštba**: hoď Vševidoucí kostkou, i když jsi ji minule nepoužil. **Příděl**: vezmi 1 Corra.
+3. **Přípravné práce:** (všichni najednou) **Posily**: 2 základní vojáci do nasazovací zóny. **Věštba**: hoď Vševidoucí kostkou, i když jsi ji minule nepoužil. **Příděl**: vezmi 1 Corra.
 4. **Výběr kostek:** hoď všechny kostky akcí do společné zásoby. Od prvního hráče po směru hodin si každý bere jednu kostku (bez změny strany), dokud nemá každý dvě. Poslední kostku dostane hráč s nejméně VP, při shodě ji nedostane nikdo. 🔴 Ve hře dvou hráčů si každý vezme **tři** kostky.
 
-🗣️ „Kdo vede, dostane míň kostek. Proto se vyplatí vést, ale ne příliš.“
+- **Kdo vede:** 🗣️ „Kdo vede, dostane míň kostek. Proto se vyplatí vést, ale ne příliš.“
 
 ### Blok 3 · Fáze 5: tvůj tah
 
-🗣️ „V tahu utratíte jednu kostku a vrátíte ji doprostřed. Pak je na řadě další hráč. Střídáte se, dokud někdo má kostku.“
+- **Tah:** 🗣️ „V tahu utratíte jednu kostku a vrátíte ji doprostřed. Pak je na řadě další hráč. Střídáte se, dokud někdo má kostku.“
 
 Čtyři akce kostek:
 
@@ -268,14 +266,12 @@ Z čeho jsou body:
 
 Co smíš navíc kdykoli v tahu:
 
-- **Koupit** elitní jednotky nebo schopnosti frakce za Corra. Cena je na ploše. Nasadí se do nasazovací zóny, pokud schopnost neříká jinak. Koupit lze jen to, co lze legálně položit. Není to akce.
-- **Vševidoucí kostka** navíc k akci: Těžba (1 Corra), Úder (zaútoč kamkoli: 1 poškození), Útok (jako Bitva: 2 poškození), Zdvojení (zopakuj akci, kterou jsi právě provedl; nemusí být stejně).
+- **Nákup:** koupit elitní jednotky nebo schopnosti frakce za Corra. Cena je na ploše. Nasadí se do nasazovací zóny, pokud schopnost neříká jinak. Koupit lze jen to, co lze legálně položit. Není to akce.
+- **Vševidoucí kostka:** navíc k akci: Těžba (1 Corra), Úder (zaútoč kamkoli: 1 poškození), Útok (jako Bitva: 2 poškození), Zdvojení (zopakuj akci, kterou jsi právě provedl; nemusí být stejně).
 - **Karta činu:** jen ve svém tahu.
 - **Exodus:** místo akce utratíš **dvě** kostky (i Vševidoucí, na stranách nezáleží) a přesuneš libovolně mnoho jednotek z jedné oblasti do sousedních. Počítá se jako akce.
-
-Nechceš akci kostky? Můžeš ji zahodit. Nemáš kostku? Tah se přeskočí, i bez nákupů a Vševidoucí kostky. Fáze končí, když nikdo nemá kostku.
-
-🔴 **Častá chyba:** Rozšíření je jen tam, kde už máš vojáka. Na Pobřeží (nasazovací zóna) smíš, pokud tam už jeden voják je. Zahazovat vlastní vojáky nelze.
+- **Bez kostky:** Nechceš akci kostky? Můžeš ji zahodit. Nemáš kostku? Tah se přeskočí, i bez nákupů a Vševidoucí kostky. Fáze končí, když nikdo nemá kostku.
+- **Kde smí být Rozšíření:** 🔴 **Častá chyba:** Rozšíření je jen tam, kde už máš vojáka. Na Pobřeží (nasazovací zóna) smíš, pokud tam už jeden voják je. Zahazovat vlastní vojáky nelze.
 
 💡 Napovídej: „Co tě dnes nejvíc bolí: málo Corra, málo vojáků u oblasti, nebo soupeř, který tě před body přebije?“
 
@@ -286,9 +282,8 @@ Nechceš akci kostky? Můžeš ji zahodit. Nemáš kostku? Tah se přeskočí, i
 - **Útok:** vždy na **jednu oblast** a **jednu frakci** v ní. Poškození rozděl mezi její jednotky v oblasti, jak chceš. Co přebývá po porážce všech, propadne. Vlastní frakci poškodit nelze.
 - **Vitalita:** základní voják má 1 a po poškození odchází na odkládací hromádku vedle plochy. Odtud se vrací jen schopnostmi, které vojáky „shromažďují“ (gather) nebo berou z odkládací hromádky (❓ **[ověřit]** jiný návrat pravidla nepopisují). Elitní kostka se pokládá s největším číslem nahoru a každé poškození ho snižuje o 1. Na nule se jednotka vrací na plochu a lze ji znovu koupit.
 - **Fáze 6, Vítězné body:** v pořadí oblastí 1–8: kontrola, nadvláda, bonusy elit. Symbol na žetonu se tu ignoruje (je jen pro Kořist).
-- Pak zkontrolujte 30 VP. Dosáhl-li ho víc hráčů, vyhrává nejvíc bodů, pak víc oblastí (bez Pobřeží), pak kámen-nůžky-papír (nebo sdílené vítězství).
-
-🔴 **Častá chyba:** bonus elit se počítá jen v oblastech, které **kontroluješ** (errata).
+- **Konec hry:** Pak zkontrolujte 30 VP. Dosáhl-li ho víc hráčů, vyhrává nejvíc bodů, pak víc oblastí (bez Pobřeží), pak kámen-nůžky-papír (nebo sdílené vítězství).
+- **Bonus jen při kontrole:** 🔴 **Častá chyba:** bonus elit se počítá jen v oblastech, které **kontroluješ** (errata).
 
 💡 Napovídej: „Nejde o armádu, jde o to, kdo drží oblasti na konci kola.“
 
@@ -311,22 +306,21 @@ Boj ani přesuny nejsou zvláštní fáze: dějí se v páté fázi, v akcích. 
 
 ## Sólo a kooperativní režim
 
-🗣️ „Teď hrajeme proti jedné nepřátelské frakci, kterou vede hra podle pokynů. Všichni hráči sdílejí body a vyhrají, když splní misi na kartě scénáře.“
-
+- **Mise v sólu a koopu:** 🗣️ „Teď hrajeme proti jedné nepřátelské frakci, kterou vede hra podle pokynů. Všichni hráči sdílejí body a vyhrají, když splní misi na kartě scénáře.“
 - **Nepřítel:** AI frakce se vybírá volně. Má vlastní oboustrannou plochu (strana AI s písmeny A, B, C u elit) a **tři scénáře** (karty) pro jakýkoli počet hráčů 1–4. AI nemá kartu činu a má 25 vojáků.
-- **Příprava:** kostek akcí **4** (1 hráč), **5** (2), **7** (3), **9** (4). Kostka kol na 1. Hoď Kostkou chaosu a polož žeton základny AI na odpovídající oblast; hoď ji znovu a nech ji ukázanou. Karta scénáře může toto změnit a určuje rozmístění žetonů VP. Lidští hráči si vezmou tolik základních vojáků: 1 hráč 20, 2 hráči 15, 3 hráči 12, 4 hráči 10 (jeden sdílený ukazatel bodů). V přípravě nasadí 4 / 3 / 2 / 1 vojáků každý, v každém kole 1. AI dá na základnu 4 vojáky.
+- **Příprava sóla a koopu:** kostek akcí **4** (1 hráč), **5** (2), **7** (3), **9** (4). Kostka kol na 1. Hoď Kostkou chaosu a polož žeton základny AI na odpovídající oblast; hoď ji znovu a nech ji ukázanou. Karta scénáře může toto změnit a určuje rozmístění žetonů VP. Lidští hráči si vezmou tolik základních vojáků: 1 hráč 20, 2 hráči 15, 3 hráči 12, 4 hráči 10 (jeden sdílený ukazatel bodů). V přípravě nasadí 4 / 3 / 2 / 1 vojáků každý, v každém kole 1. AI dá na základnu 4 vojáky.
 - **Kolo:**
   1. **Údržba AI:** kromě kola 1 zvyš Kostku kol (nad 6 zůstane 6) a předej žeton prvního hráče dál. AI posune základnu na další číslo (po 8 na 1), pokud scénář neříká jinak. Pak **tolikrát, kolikáté je kolo**, proveď účinek Kostky chaosu z karty scénáře a posuň kostku o 1 (po 8 na 1).
-  2. **Kořist:** v kole 1 se přeskakuje. Získá-li později AI bonusovou akci, provede ji jako stejnou akci ze své kostky.
-  3. **Přípravné práce:** lidé jako obvykle (jen počet vojáků podle tabulky). AI dá na základnu tolik vojáků, kolik je hráčů, hodí Vševidoucí kostkou a vezme 1 Corra.
-  4. **Výběr kostek:** lidé berou kostky podle pořadí; **poslední kostku dostane AI**, ne hráč s nejméně body.
-  5. **Akce:** po tahu každého hráče hraje AI tolik tahů, kolik je hráčů; vždy po všech lidech. Celkem 3 tahy v sólu, 2 série v koopu.
-  6. **Vítězné body:** hráči mají jedno společné skóre. Kontrola: sečtou se vojáci všech lidí proti AI. Nadvláda: každý člověk se bere zvlášť, takže při dvou lidských frakcích v oblasti nadvláda není. Na konci fáze se ověří mise. Ve scénáři s body prohráváš, když AI dosáhne cíle před tebou; při shodě na bodech vyhrává ten, kdo má víc.
+  2. **Kořist AI:** v kole 1 se přeskakuje. Získá-li později AI bonusovou akci, provede ji jako stejnou akci ze své kostky.
+  3. **Přípravné práce AI:** lidé jako obvykle (jen počet vojáků podle tabulky). AI dá na základnu tolik vojáků, kolik je hráčů, hodí Vševidoucí kostkou a vezme 1 Corra.
+  4. **Výběr kostek AI:** lidé berou kostky podle pořadí; **poslední kostku dostane AI**, ne hráč s nejméně body.
+  5. **Kdy hraje AI:** po tahu každého hráče hraje AI tolik tahů, kolik je hráčů; vždy po všech lidech. Celkem 3 tahy v sólu, 2 série v koopu.
+  6. **Body v sólu a koopu:** hráči mají jedno společné skóre. Kontrola: sečtou se vojáci všech lidí proti AI. Nadvláda: každý člověk se bere zvlášť, takže při dvou lidských frakcích v oblasti nadvláda není. Na konci fáze se ověří mise. Ve scénáři s body prohráváš, když AI dosáhne cíle před tebou; při shodě na bodech vyhrává ten, kdo má víc.
 - **Tah AI:** nejdřív koupí elity, na které má Corra (nejdřív elity s písmenem A, pak B, pak C; v rámci písmene zleva doprava; nasazuje je na základnu; nikdy ne schopnosti bez písmene, ty se spouštějí jen Kostkou chaosu). Pak provede akci ze své kostky. První akce je z kostky, kterou při výběru dostala, další pokaždé hodí.
-  - **Těžba:** vezme 2 Corra a ihned je utratí.
-  - **Rozšíření:** 4 vojáci do oblasti s nejvyšší hrozbou, kde už má vojáka.
-  - **Manévr:** rozptýlí oblast, kde má nejvíc vojáků.
-  - **Bitva:** zaútočí 1 poškození na oblast s nejvyšší hrozbou, kde je nebo sousedí s oblastí, kde je; pak ještě jednou (hrozbu přepočítá).
+  - **Těžba AI:** vezme 2 Corra a ihned je utratí.
+  - **Rozšíření AI:** 4 vojáci do oblasti s nejvyšší hrozbou, kde už má vojáka.
+  - **Manévr AI:** rozptýlí oblast, kde má nejvíc vojáků.
+  - **Bitva AI:** zaútočí 1 poškození na oblast s nejvyšší hrozbou, kde je nebo sousedí s oblastí, kde je; pak ještě jednou (hrozbu přepočítá).
   - **Vševidoucí kostka AI:** hned po první akci kola. Těžba 2 Corra; Úder dvakrát 1 poškození na nejvyšší hrozbu; Útok dvakrát 2 poškození; Zdvojení zopakuje první akci kola.
 - **Hrozba:** pro oblast: 1 za každého základního vojáka a 3 za každou elitu všech lidských frakcí. Shoda: nižší číslo oblasti.
 - **Rozptýlení:** elity jdou do sousední oblasti s nejvyšší hrozbou; základní vojáci se rovnoměrně rozdělí do sousedních oblastí od nejnižšího čísla; jeden základní voják zůstane. Rozptýlí se i tehdy, když v oblasti nezbude žádný voják AI.
@@ -343,14 +337,14 @@ Každé rozšíření přidává **jednu frakci**: oboustrannou plochu (strana p
 
 **Paldeynové** (ušlechtilí jezdci a štítová pěchota):
 
-- **Elity:** Lyon, Ryder, Ironwill (původní názvy; ❓ české vydání je mohlo přejmenovat). Každý typ má asi 3 kostky ❓ **[ověřit]**.
+- **Elity Paldeynů:** Lyon, Ryder, Ironwill (původní názvy; ❓ české vydání je mohlo přejmenovat). Každý typ má asi 3 kostky ❓ **[ověřit]**.
 - **Lyon:** na začátku každého kola se každý Lyon uzdraví o 1 vitalitu (FAQ).
 - **Ryder:** po přesunu se smí přesunout znovu; při druhém přesunu způsobí 1 poškození soupeřově jednotce v oblasti, ze které se přesunul (FAQ).
 - **Karta činu Vanguard Reinforcements:** kdykoli by Paldeynové získali Corra, smějí místo toho okamžitě nasadit Lyona, Rydera nebo Ironwilla. ❓ **[ověřit podle karty]** údaj z recenze.
 
 **Vennové** (vyhnanci ze severských lesů, kouzla a temné síly):
 
-- **Elity:** Hag, Acolyte, Cauldron (původní názvy ❓). Základní voják se jmenuje Tyro ❓ **[ověřit]**.
+- **Elity Vennů:** Hag, Acolyte, Cauldron (původní názvy ❓). Základní voják se jmenuje Tyro ❓ **[ověřit]**.
 - **Hag:** pokud je frakce Venna poškozena útokem v oblasti, kde je Hag, způsobí 1 poškození útočníkovi v té oblasti (FAQ).
 - **Acolyte:** pokud je frakce Venna poškozena útokem v oblasti, kde je Acolyte, nasadí 1 Tyro (do nasazovací zóny) (FAQ).
 - **Cauldron:** nasazuje se do oblasti, kterou obsazuješ. Nemůže se hýbat ani být přesunut. Když je napaden, poškození dostane naposledy. Na začátku každého kola přidej 1 Tyro z odkládací hromádky do oblastí s Cauldronem (FAQ).

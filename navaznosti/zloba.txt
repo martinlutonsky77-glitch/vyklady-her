@@ -1,0 +1,91 @@
+# Zloba: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Základ
+Cíl hry: –
+Mapa: Cíl hry
+Kontrola oblasti: Cíl hry, Mapa
+Nadvláda: Kontrola oblasti
+Bonusy elit: Kontrola oblasti
+Bonus jen při kontrole: Bonusy elit
+Kolo: –
+
+## Fáze 1 až 4
+Údržba: Kolo
+Kořist: Kolo, Mapa
+Přípravné práce: Kolo, Mapa
+Výběr kostek: Kolo
+Kdo vede: Výběr kostek
+
+## Fáze 5: tah
+Tah: Výběr kostek
+Těžba: Tah
+Rozšíření: Tah, Mapa
+Kde smí být Rozšíření: Rozšíření
+Manévr: Tah, Mapa
+Bitva: Tah, Mapa
+Nákup: Tah, Přípravné práce
+Nikdo nevypadne: Nákup
+Vševidoucí kostka: Přípravné práce, Těžba, Bitva
+Karta činu: Tah
+Exodus: Manévr, Vševidoucí kostka
+Bez kostky: Tah, Nákup
+
+## Boj
+Útok: Bitva
+Vitalita: Útok, Nákup
+
+## Body a konec
+Vyhodnocení bodů = Fáze 6, Vítězné body: Nadvláda, Bonusy elit, Kořist
+Konec hry: Vyhodnocení bodů
+
+## Až během hry
+Corra dochází: Těžba
+Nasazení není přesun: Rozšíření, Manévr
+Pasivní schopnosti: Nákup
+Přesun o víc oblastí: Manévr
+Shromáždění: Vitalita
+Nováčci: Karta činu
+
+## Základní frakce
+Aldané: Kontrola oblasti, Karta činu, Vitalita
+Cech: Útok, Nákup
+Kodové: Útok, Nákup, Manévr
+Ooglané: Vitalita, Nákup
+Runenové: Kořist, Útok, Manévr
+
+## Paldeynové
+Elity Paldeynů: Nákup
+Lyon: Elity Paldeynů, Vitalita
+Ryder: Elity Paldeynů, Manévr, Útok
+Karta činu Vanguard Reinforcements: Elity Paldeynů, Karta činu, Těžba
+
+## Vennové
+Elity Vennů: Nákup
+Hag: Elity Vennů, Útok
+Acolyte: Elity Vennů, Útok
+Cauldron: Elity Vennů, Vitalita
+
+## Sólo a koop
+Mise v sólu a koopu: Cíl hry
+Nepřítel: Mise v sólu a koopu
+Příprava sóla a koopu: Nepřítel, Kolo
+Údržba AI: Údržba, Příprava sóla a koopu
+Kořist AI: Kořist
+Přípravné práce AI: Přípravné práce
+Výběr kostek AI: Výběr kostek
+Kdy hraje AI: Tah, Výběr kostek AI
+Hrozba: Mapa, Nepřítel
+Tah AI: Kdy hraje AI, Nákup
+Těžba AI: Tah AI
+Rozšíření AI: Tah AI, Hrozba
+Rozptýlení: Hrozba
+Manévr AI: Tah AI, Rozptýlení
+Bitva AI: Tah AI, Hrozba, Útok
+Vševidoucí kostka AI: Vševidoucí kostka, Tah AI, Hrozba
+Poškození od AI: Bitva AI, Vitalita
+Sbírání vojáků u AI: Shromáždění, Nepřítel
+Exodus v sólu: Exodus, Kdy hraje AI
+Body v sólu a koopu: Vyhodnocení bodů, Mise v sólu a koopu

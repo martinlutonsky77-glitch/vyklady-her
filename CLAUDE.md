@@ -13,10 +13,10 @@ odkaz „Převzato z Claude Docs“ na začátku souboru je jen historie.
   Počet hráčů bere web z řádku `**Hráči:** …` na první stránce výkladu.
 - `typy.txt`: typy každé hry (`slug: koop, kostky`, 1 až 4). Z nich je na webu výběr „Na co máte chuť?“ a „Podobné hry“.
   Seznam typů, popisky a výpočet podobnosti jsou v `nastroje/typy.mjs`. Výběr je v adrese (`#hraci=4&typ=koop`).
-- `navaznosti/<slug>.txt` (nepovinné, zatím Root, Argent a Válka o Prsten): na čem které pravidlo stojí. Vznikne z něj záložka `Krok za krokem`;
-  texty si bere ze záložky Výklad (oddíl `###`, odrážka `- **Název:** …`, řádek tabulky). Když se pravidlo ve výkladu přejmenuje,
+- `navaznosti/<slug>.txt` (nepovinné, mají ho hry se souborem v této složce): na čem které pravidlo stojí. Vznikne z něj záložka `Krok za krokem`;
+  texty si bere ze záložky Výklad (oddíl `###`, odrážka `- **Název:** …`, bod `1. **Název:** …`, řádek tabulky). Když se pravidlo ve výkladu přejmenuje,
   sestavení skončí chybou a je potřeba opravit i název tady. Vazby kontroluje Martin.
-- `kostky/<slug>.txt` (nepovinné, zatím Válka o Prsten, Root a Argent): štítky kdy / čím / kdo / rozšíření ke každému pravidlu z `navaznosti/<slug>.txt`.
+- `kostky/<slug>.txt` (nepovinné, mají ho hry se souborem v této složce): štítky kdy / čím / kdo / rozšíření ke každému pravidlu z `navaznosti/<slug>.txt`.
   Vznikne z nich záložka `Kostka pravidel` (`kostka.js`, návrh v `docs/superpowers/specs/2026-12-26-kostka-pravidel-design.md`).
   Nové nebo přejmenované pravidlo musí být v obou souborech, jinak sestavení skončí chybou. Štítky kontroluje Martin.
 - Tlačítko „Umím“ je u oddílů záložek Výklad, Krok za krokem a Učíme se hrát, stav je jen v prohlížeči čtenáře (`kv-umim`, podle názvu oddílu).

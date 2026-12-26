@@ -1,0 +1,104 @@
+# Mage Knight: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Část kola
+Z = Začátek kola
+D = Kdykoli v tahu
+P = Pohyb
+J = Akce: jednání
+B = Akce: boj
+O = Odpočinek místo tahu
+T = Konec tahu
+E = Konec kola
+K = Konec hry
+
+## Čím: Co řeším
+K = Karty a balíček
+M = Mana a krystaly
+H = Pohyb a mapa
+V = Vliv a Pověst
+J = Jednotky
+B = Boj
+Z = Zranění a léčení
+S = Sláva a úrovně
+
+## Kdo: Koho se to týká | Koho se to týká
+R = Můj hrdina
+J = Moje Jednotky
+N = Nepřátelé na mapě
+S = Ostatní hráči
+A = Atrapa hráče | KO
+
+## Rozšíření
+SH = Souboj hráčů
+TY = Týmová hra
+KO = Kooperace a sólo
+VS = Velmi soupeřivé scénáře
+ZL = Ztracená legie
+KR = Krang
+ST = Stíny Tezly
+UE = Nové karty
+
+## Pravidla
+Cíl hry: K | S | R
+První scénář: K | S H | R S
+Kolo: Z | K | R S
+Taktika: Z | K | R S
+Konec kola: E | K | R S
+Prázdný balíček: E | K | R
+Karta a její efekt: D | K M | R
+Zdroj a krystaly: D | M | R
+Kostka ze Zdroje: D T | M | R
+Karta bokem: D | K | R
+Zlatá a černá mana: D | M | R
+Tah a pohyb: P | H | R
+Odkrytí dílku: P | H | R
+Sláva za objevování: P | S H | R
+Řádící nepřátelé: P | H B | R N
+Nevyužité body: P J B | H V | R
+Portál: T | H | R
+Noc: P B | H M | R N
+Jednání: J | V | R
+Pověst a nákup: J | V J Z | R J
+Stupnice Pověsti: J | V | R
+Jedna akce za tah: J B | H | R
+Nábor Jednotky: J | J V | R J
+Žeton Velení: J | J | R J
+Aktivace Jednotky: D | J | J
+Nabídka Jednotek: Z J | J | J S
+Plenění vesnice: J | V K | R
+Žeton nepřítele: B | B | N
+Fáze střelby a obléhání: B | B | R J N
+Fáze blokování: B | B | R J N
+Částečný blok: B | B | R J
+Zranění: D B | Z K | R
+Fáze zranění: B | B Z | R J N
+Zranění Jednotky a hrdiny: B | Z J | R J
+Vyřazení: B | Z K | R
+Fáze útoku: B | B | R J N
+Nedostatečný útok: B | B K | R
+Sláva za nepřítele: B | S B | R N
+Schopnosti nepřátel: B | B | N
+Pevnost: P B | B H V J | R N
+Magická věž: J B | K V M B | R N
+Léčení: D | Z J | R J
+Odpočinek: O | Z K | R
+Odpočinek není Léčení: O | Z | R
+Úklid po tahu: T | M | R S
+Bezpečné pole: T | H Z | R
+Karty a mana po tahu: T | K M | R
+Výhoda pole: T | H M Z | R
+Odměny za boj: T | B K | R
+Postup úrovně: T | S | R
+Co dá úroveň: T | S K J | R
+Úroveň až po tahu: T | S K | R
+Dobrání karet: T | K | R
+Body na konci hry: K | S | R
+Souboj hráčů: P B | B H | R S | SH
+Týmová hra: K | S | R S | TY
+Kooperace a sólo: Z K | S K | R S A | KO
+Velmi soupeřivé scénáře: K | S | R S | VS
+Ztracená legie: Z | K J H B | R J N | ZL
+Krang: Z D O | K | R | KR
+Stíny Tezly: Z B | K B H | R N | ST
+Nové karty: D | K M | R | UE

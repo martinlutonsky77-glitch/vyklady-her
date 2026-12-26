@@ -22,15 +22,18 @@ export function rozeberNavaznosti(txt) {
   return pravidla;
 }
 
-// Text jednoho pravidla ze záložky Výklad: oddíl ###, odrážka, nebo řádek tabulky (sloupce se změní na odrážky).
+// Text jednoho pravidla ze záložky Výklad: oddíl ###, odrážka či číslovaný bod („- **Název:** …“, „1. **Název** …“), nebo řádek tabulky (sloupce se změní na odrážky).
 export function textPravidla(md, nazev) {
   const radky = md.split(/\r?\n/), od = radky.findIndex(l => l.trim() === `### ${nazev}`);
   if (od >= 0) {
     const kolik = radky.slice(od + 1).findIndex(l => /^#{1,3} /.test(l));
     return radky.slice(od + 1, kolik < 0 ? undefined : od + 1 + kolik).filter(l => !l.startsWith('⏸️')).join('\n').trim();
   }
-  const zacatek = `- **${nazev}:** `, odrazka = radky.find(l => l.startsWith(zacatek));
-  if (odrazka) return odrazka.slice(zacatek.length);
+  const bod = l => l.replace(/^\s*(-|\d+\.) /, '- ');
+  for (const zacatek of [`- **${nazev}:** `, `- **${nazev}** `]) { // tvar s dvojtečkou má přednost
+    const odrazka = radky.map(bod).find(l => l.startsWith(zacatek));
+    if (odrazka) return odrazka.slice(zacatek.length);
+  }
   const r = radky.findIndex(l => l.startsWith(`| **${nazev}**`));
   if (r < 0) throw new Error(`pravidlo „${nazev}“ ve výkladu není.`);
   let h = r;

@@ -10,7 +10,10 @@ const VYKLAD = `### Blok 1 · Cíl
 
 ### Blok 2
 
+- **Karty** zamíchej.
 - **Mapa:** mýtiny a cesty.
+  2. **Karty:** hraj.
+- **Pták** je žolík.
 
 | Frakce | Body | Tah |
 | --- | --- | --- |
@@ -30,6 +33,8 @@ test('rozeberNavaznosti: ohlásí neznámé nebo pozdější pravidlo, zdvojení
 test('textPravidla: oddíl bez pauzy, odrážka, řádek tabulky a chybějící pravidlo', () => {
   assert.equal(textPravidla(VYKLAD, 'Blok 1 · Cíl'), '🗣️ „Sbíráte body.“');
   assert.equal(textPravidla(VYKLAD, 'Mapa'), 'mýtiny a cesty.');
+  assert.equal(textPravidla(VYKLAD, 'Karty'), 'hraj.');
+  assert.equal(textPravidla(VYKLAD, 'Pták'), 'je žolík.');
   assert.equal(textPravidla(VYKLAD, 'Orli'), '- **Body:** za hřady\n- **Tah:** výnos');
   assert.throws(() => textPravidla(VYKLAD, 'Bitva'), /„Bitva“ ve výkladu není/);
 });

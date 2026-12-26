@@ -1,0 +1,106 @@
+# Zloba: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+0 = Příprava hry
+1 = 1 · Údržba
+2 = 2 · Kořist
+3 = 3 · Přípravné práce
+4 = 4 · Výběr kostek
+5 = 5 · Akce
+6 = 6 · Vítězné body
+K = Konec hry
+
+## Čím: Co řeším
+K = Kostky akcí
+S = Vševidoucí kostka a karta činu
+V = Vojáci a přesuny
+E = Elitní jednotky
+B = Útok a poškození
+C = Corra a nákup
+O = Oblasti a body
+- = Průběh hry
+
+## Kdo: Frakce | Moje frakce
+A = Aldané
+C = Cech
+K = Kodové
+O = Ooglané
+R = Runenové
+P = Paldeynové | PA
+V = Vennové | VE
+I = Nepřítel (AI) | SO
+
+## Rozšíření
+SO = Sólo a koop
+PA = Paldeynové
+VE = Vennové
+
+## Pravidla
+Cíl hry: 6 K | O | A C K O R P V
+Mapa: 0 5 6 | O V | *
+Kontrola oblasti: 6 | O | *
+Nadvláda: 6 | O | *
+Bonusy elit: 6 | O E | *
+Bonus jen při kontrole: 6 | O E | *
+Kolo: 1 2 3 4 5 6 | - | *
+Údržba: 1 | - | A C K O R P V
+Kořist: 2 | O K | A C K O R P V
+Přípravné práce: 3 | V S C | A C K O R P V
+Výběr kostek: 4 | K | A C K O R P V
+Kdo vede: 4 | K O | A C K O R P V
+Tah: 5 | K | A C K O R P V
+Těžba: 5 | K C | A C K O R P V
+Rozšíření: 5 | K V | A C K O R P V
+Kde smí být Rozšíření: 5 | V O | A C K O R P V
+Manévr: 5 | K V | A C K O R P V
+Bitva: 5 | K B | A C K O R P V
+Nákup: 5 | C E | A C K O R P V
+Nikdo nevypadne: 5 | K C V | A C K O R P V
+Vševidoucí kostka: 5 | S B C | A C K O R P V
+Karta činu: 5 | S | A C K O R P V
+Exodus: 5 | K S V | A C K O R P V
+Bez kostky: 5 | K | A C K O R P V
+Útok: 5 | B | *
+Vitalita: 5 | B V E | *
+Vyhodnocení bodů: 6 | O | *
+Konec hry: K | O | A C K O R P V
+Corra dochází: 3 5 | C | A C K O R P V
+Nasazení není přesun: 5 | V E | *
+Pasivní schopnosti: 5 6 | E | *
+Přesun o víc oblastí: 5 | V | *
+Shromáždění: 5 | V | A C K O R P V
+Nováčci: 0 | S | A C K O R P V
+Aldané: 5 6 | E S O B | A
+Cech: 5 | E B C | C
+Kodové: 5 | E B V | K
+Ooglané: 5 | E B V | O
+Runenové: 2 5 | E B C V | R
+Elity Paldeynů: 5 | E | P | PA
+Lyon: 1 | E B | P | PA
+Ryder: 5 | E V B | P | PA
+Karta činu Vanguard Reinforcements: 3 5 | S C E | P | PA
+Elity Vennů: 5 | E | V | VE
+Hag: 5 | E B | V | VE
+Acolyte: 5 | E B V | V | VE
+Cauldron: 1 5 | E B V | V | VE
+Mise v sólu a koopu: 6 K | O | * | SO
+Nepřítel: 0 | - | I | SO
+Příprava sóla a koopu: 0 | K V | * | SO
+Údržba AI: 1 | - | I | SO
+Kořist AI: 2 | O K | * | SO
+Přípravné práce AI: 3 | V S C | * | SO
+Výběr kostek AI: 4 | K | * | SO
+Kdy hraje AI: 5 | K | I | SO
+Hrozba: 5 | O V E | I | SO
+Tah AI: 5 | K C E | I | SO
+Těžba AI: 5 | K C | I | SO
+Rozšíření AI: 5 | K V | I | SO
+Rozptýlení: 5 | V E O | I | SO
+Manévr AI: 5 | K V | I | SO
+Bitva AI: 5 | K B | I | SO
+Vševidoucí kostka AI: 5 | S B C | I | SO
+Poškození od AI: 5 | B | * | SO
+Sbírání vojáků u AI: 5 | V | I | SO
+Exodus v sólu: 5 | K V | * | SO
+Body v sólu a koopu: 6 K | O | * | SO

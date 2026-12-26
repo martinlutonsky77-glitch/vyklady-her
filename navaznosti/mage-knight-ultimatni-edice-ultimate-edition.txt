@@ -1,0 +1,84 @@
+# Mage Knight: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Základ
+Cíl hry: –
+První scénář: Cíl hry
+Kolo: –
+Taktika: Kolo
+Konec kola: Kolo
+Prázdný balíček: Konec kola
+
+## Karty a mana
+Karta a její efekt: Kolo
+Zdroj a krystaly: Karta a její efekt
+Kostka ze Zdroje: Zdroj a krystaly
+Karta bokem: Karta a její efekt
+Zlatá a černá mana: Zdroj a krystaly
+
+## Pohyb a mapa
+Tah a pohyb: Karta a její efekt
+Odkrytí dílku: Tah a pohyb
+Sláva za objevování: Odkrytí dílku, První scénář
+Řádící nepřátelé: Tah a pohyb
+Nevyužité body: Tah a pohyb
+Portál: Tah a pohyb
+Noc: Tah a pohyb, Zlatá a černá mana
+
+## Jednání a Jednotky
+Jednání: Tah a pohyb
+Pověst a nákup: Jednání
+Stupnice Pověsti: Pověst a nákup
+Jedna akce za tah: Jednání
+Nábor Jednotky: Pověst a nákup
+Žeton Velení: Nábor Jednotky
+Aktivace Jednotky: Žeton Velení
+Nabídka Jednotek: Nábor Jednotky, Kolo
+Plenění vesnice: Stupnice Pověsti
+
+## Boj
+Žeton nepřítele: Tah a pohyb
+Fáze střelby a obléhání: Žeton nepřítele, Karta a její efekt
+Fáze blokování: Fáze střelby a obléhání
+Částečný blok: Fáze blokování
+Zranění: Karta a její efekt
+Fáze zranění: Fáze blokování, Zranění
+Zranění Jednotky a hrdiny: Fáze zranění, Žeton Velení
+Vyřazení: Fáze zranění
+Fáze útoku: Fáze zranění, Karta bokem
+Nedostatečný útok: Fáze útoku
+Sláva za nepřítele: Fáze útoku, Cíl hry
+Schopnosti nepřátel: Fáze blokování, Fáze zranění
+Pevnost: Fáze střelby a obléhání, Stupnice Pověsti, Nábor Jednotky
+Magická věž: Pověst a nákup, Fáze útoku
+
+## Léčení a odpočinek
+Léčení: Zranění, Pověst a nákup
+Odpočinek: Zranění
+Odpočinek není Léčení: Odpočinek, Léčení
+
+## Konec tahu
+Úklid po tahu: Zdroj a krystaly
+Bezpečné pole: Úklid po tahu, Zranění
+Karty a mana po tahu: Úklid po tahu
+Výhoda pole: Úklid po tahu
+Odměny za boj: Úklid po tahu, Fáze útoku
+Postup úrovně: Úklid po tahu, Cíl hry
+Co dá úroveň: Postup úrovně, Žeton Velení
+Úroveň až po tahu: Postup úrovně, Odměny za boj
+Dobrání karet: Úklid po tahu
+Body na konci hry: Cíl hry, Zranění, Nábor Jednotky
+
+## Režimy hry
+Souboj hráčů: Tah a pohyb, Fáze útoku
+Týmová hra = Týmová hra (4 hráči): Body na konci hry
+Kooperace a sólo: Body na konci hry, Taktika
+Velmi soupeřivé scénáře: Cíl hry
+
+## Rozšíření
+Ztracená legie: Fáze útoku, Nábor Jednotky
+Krang: Co dá úroveň
+Stíny Tezly: Schopnosti nepřátel
+Nové karty = Nové karty Ultimate Edition: Karta a její efekt

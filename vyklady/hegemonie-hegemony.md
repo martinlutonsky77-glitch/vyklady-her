@@ -259,17 +259,15 @@ Komiks ukazuje jeden tah. Hráč v něm volí mezi účinkem karty a základní 
 
 ### Blok 0 · O čem to je a jak se vyhrává
 
-🗣️ „Země je v krizi. Každý z vás je jedna společenská třída. Pracující mají dělníky a chtějí, aby jim bylo dobře. Střední třída má dělníky i vlastní malé firmy. Kapitalisté mají firmy a chtějí zisk. Stát chce, aby nikdo nezbankrotoval a lidé mu věřili. Hrajeme 5 kol a vyhrává ten, kdo má nejvíc **vítězných bodů, VB**.“
-
-🗣️ „Body jsou pokaždé z něčeho jiného, ale vždycky z tří věcí: z toho, co se vám daří (blahobyt, majetek, legitimita), z **přijatých zákonů** (3 VB, když zákon navrhnete a projde, 1 VB, když ho podpoříte) a na konci z toho, že **politiky 1–5 jsou ve vaší sekci**. Pracující chtějí sekci A, střední třída B, kapitalisté C.“
+- **Cíl hry:** 🗣️ „Země je v krizi. Každý z vás je jedna společenská třída. Pracující mají dělníky a chtějí, aby jim bylo dobře. Střední třída má dělníky i vlastní malé firmy. Kapitalisté mají firmy a chtějí zisk. Stát chce, aby nikdo nezbankrotoval a lidé mu věřili. Hrajeme 5 kol a vyhrává ten, kdo má nejvíc **vítězných bodů, VB**.“
+- **Vítězné body:** 🗣️ „Body jsou pokaždé z něčeho jiného, ale vždycky z tří věcí: z toho, co se vám daří (blahobyt, majetek, legitimita), z **přijatých zákonů** (3 VB, když zákon navrhnete a projde, 1 VB, když ho podpoříte) a na konci z toho, že **politiky 1–5 jsou ve vaší sekci**. Pracující chtějí sekci A, střední třída B, kapitalisté C.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 1 · Mapa: kolo a sedm politik
 
-🗣️ „Hra má 5 kol a každé kolo má 5 fází: **příprava, akce, produkce, hlasování, bodování**. Ve fázi akcí táhne každý 5krát, vždycky v pořadí pracující, střední, kapitalisté, stát. Ve fázi produkce se hraje obráceně.“
-
-- Na plánu je **7 státních politik**, každá má sekce **A, B, C** (A je socialistická, C neoliberální; u politik 6 a 7 je A nacionalismus a C globalismus). Měnit smíte jen na **sousední** sekci.
+- **Kolo:** 🗣️ „Hra má 5 kol a každé kolo má 5 fází: **příprava, akce, produkce, hlasování, bodování**. Ve fázi akcí táhne každý 5krát, vždycky v pořadí pracující, střední, kapitalisté, stát. Ve fázi produkce se hraje obráceně.“
+- **Politiky:** Na plánu je **7 státních politik**, každá má sekce **A, B, C** (A je socialistická, C neoliberální; u politik 6 a 7 je A nacionalismus a C globalismus). Měnit smíte jen na **sousední** sekci.
   1. **Fiskální politika:** kolik je státních firem (A 9, B 6, C 3) a kolik úvěrů stát vydrží, než zasáhne MMF (v A a B zasáhne při 2 nesplacených úvěrech, v C už při 1).
   2. **Trh práce:** minimální mzda (A jen nejvyšší Ú3, B Ú2–Ú3, C všechny).
   3. **Zdanění:** výše daní a daňový multiplikátor.
@@ -281,14 +279,14 @@ Komiks ukazuje jeden tah. Hráč v něm volí mezi účinkem karty a základní 
 
 ### Blok 2 · Hlasování
 
-🗣️ „Zákon navrhnete základní akcí **Návrh zákona**: položíte svůj ukazatel na sousední sekci. Můžete zaplatit 1 kostičku vlivu a hlasuje se hned; jinak se hlasuje až ve fázi hlasování. Každý řekne **pro, nebo proti**, zdržet se nejde; navrhovatel je vždy pro.“
+- **Návrh zákona:** 🗣️ „Zákon navrhnete základní akcí **Návrh zákona**: položíte svůj ukazatel na sousední sekci. Můžete zaplatit 1 kostičku vlivu a hlasuje se hned; jinak se hlasuje až ve fázi hlasování. Každý řekne **pro, nebo proti**, zdržet se nejde; navrhovatel je vždy pro.“
 
-1. Do sáčku se doplní kostičky: pracující polovinu počtu obyvatel, kapitalisté polovinu provozuschopných firem, střední třída to z obojího, co je víc (vždy zaokrouhleno nahoru). Stát kostičky nemá, místo toho dostává soukromý vliv podle nejnižší legitimity.
-2. Vylosuje se **5 kostiček** a každá je jeden hlas pro, nebo proti, podle toho, jak se její barva rozhodla.
-3. Pak **tajně utrácíte kostičky vlivu**: každá je jeden hlas pro vaši stranu. Všichni odkryjí naráz.
-4. **Pro ≥ proti** = zákon platí. Navrhovatel 3 VB, ostatní podporovatelé, kteří aspoň 1 hlasem přispěli, po 1 VB. Prohrála-li strana, její kostičky se vrátí do sáčku, vítězné a utracený vliv se odhodí.
+1. **Doplnění sáčku:** Do sáčku se doplní kostičky: pracující polovinu počtu obyvatel, kapitalisté polovinu provozuschopných firem, střední třída to z obojího, co je víc (vždy zaokrouhleno nahoru). Stát kostičky nemá, místo toho dostává soukromý vliv podle nejnižší legitimity.
+2. **Losování hlasů:** Vylosuje se **5 kostiček** a každá je jeden hlas pro, nebo proti, podle toho, jak se její barva rozhodla.
+3. **Utrácení vlivu:** Pak **tajně utrácíte kostičky vlivu**: každá je jeden hlas pro vaši stranu. Všichni odkryjí naráz.
+4. **Výsledek hlasování:** **Pro ≥ proti** = zákon platí. Navrhovatel 3 VB, ostatní podporovatelé, kteří aspoň 1 hlasem přispěli, po 1 VB. Prohrála-li strana, její kostičky se vrátí do sáčku, vítězné a utracený vliv se odhodí.
 
-🔴 **Častá chyba:** body za podporu dostane jen ten, kdo aspoň jednou přispěl hlasem. Kdo „jen souhlasil“, ale jeho kostička nepadla, nedostane nic.
+- **Body za podporu zákona:** 🔴 **Častá chyba:** body za podporu dostane jen ten, kdo aspoň jednou přispěl hlasem. Kdo „jen souhlasil“, ale jeho kostička nepadla, nedostane nic.
 
 💡 Napovídej: „Zeptejte se, kdo vás podpoří. Bez toho vám zákon nejspíš neprojde. Vlivu je málo, utraťte ho, až když se vyplatí.“
 
@@ -296,52 +294,44 @@ Komiks ukazuje jeden tah. Hráč v něm volí mezi účinkem karty a základní 
 
 ### Blok 3 · Pracující třída
 
-🗣️ „Máte dělníky. Posíláte je do firem a firmy vám platí mzdu. Z peněz kupujete jídlo, zdraví, vzdělání a luxus, a tím roste váš **blahobyt**. Každé zvýšení blahobytu vám rovnou dá VB podle nové hodnoty.“
-
-- **Základní akce:** Návrh zákona · **Přidělení dělníků** (až 3 dělníky na celé firmy) · **Nákup zboží nebo služeb** (jeden druh zboží, nejvýš od 2 dodavatelů, nejvýš tolik jednotek, kolik máte obyvatel) · **Stávka** · **Demonstrace** · **Uplatnění politického nátlaku** (3 hlasovací kostičky do sáčku).
-- **Volné akce:** **Využití zdravotní péče** (spotřebuj zdraví = počet obyvatel → +1 blahobyt, +2 VB, nový dělník) · **Využití vzdělání** (+1 blahobyt, vylepšíš dělníka) · **Využití luxusních výrobků** (+1 blahobyt) · Výměna dělníků.
+- **Úloha pracujících:** 🗣️ „Máte dělníky. Posíláte je do firem a firmy vám platí mzdu. Z peněz kupujete jídlo, zdraví, vzdělání a luxus, a tím roste váš **blahobyt**. Každé zvýšení blahobytu vám rovnou dá VB podle nové hodnoty.“
+- **Základní akce pracujících:** Návrh zákona · **Přidělení dělníků** (až 3 dělníky na celé firmy) · **Nákup zboží nebo služeb** (jeden druh zboží, nejvýš od 2 dodavatelů, nejvýš tolik jednotek, kolik máte obyvatel) · **Stávka** · **Demonstrace** · **Uplatnění politického nátlaku** (3 hlasovací kostičky do sáčku).
+- **Volné akce pracujících:** **Využití zdravotní péče** (spotřebuj zdraví = počet obyvatel → +1 blahobyt, +2 VB, nový dělník) · **Využití vzdělání** (+1 blahobyt, vylepšíš dělníka) · **Využití luxusních výrobků** (+1 blahobyt) · Výměna dělníků.
 - **Odborové organizace:** vyžadují aspoň 4 další dělníky ve firmách daného odvětví; dávají 1 vliv za kolo a 2 VB v bodování.
-- **Konec hry:** za socialistické politiky (sekce A v politikách 1–5) 1 / 4 / 8 / 12 / 18 VB, plus 1 VB za každých 10 peněz (nejvýš 15).
+- **Konec hry pracujících:** za socialistické politiky (sekce A v politikách 1–5) 1 / 4 / 8 / 12 / 18 VB, plus 1 VB za každých 10 peněz (nejvýš 15).
 - **Cesty k bodům:** (1) blahobyt přes zdraví/vzdělání/luxus, (2) odbory a stávky, (3) zákony v sekci A.
-
-🔴 **Častá chyba:** zapomenout, že dělníci musí mít na konci kola dost jídla (potraviny = počet obyvatel). Jinak vezmete úvěr.
+- **Jídlo pro dělníky:** 🔴 **Častá chyba:** zapomenout, že dělníci musí mít na konci kola dost jídla (potraviny = počet obyvatel). Jinak vezmete úvěr.
 
 ### Blok 4 · Kapitalistická třída
 
-🗣️ „Máte firmy, ale dělníky si musíte vzít od ostatních. Platíte mzdy, prodáváte zboží a služby a chcete mít co nejvíc peněz. Na konci každého kola se všechny vaše výnosy přesunou do kapitálu a podle něj dostanete VB.“
-
-- **Základní akce:** Návrh zákona · **Založení firmy** (nabídka 4 karet, platíte z výnosů, nastavíte mzdu) · Prodej firmy · **Prodej na zahraničním trhu** (podle karty vývozu) · **Uzavření obchodní dohody** (levné zboží zvenku, bezcelní zóna) · **Lobbování** (30 z kapitálu → 3 vliv) · Uplatnění politického nátlaku.
-- **Volné akce:** Úprava cen · Úprava mezd · Vyplacení prémií · Nákup skladovacích prostorů.
+- **Úloha kapitalistů:** 🗣️ „Máte firmy, ale dělníky si musíte vzít od ostatních. Platíte mzdy, prodáváte zboží a služby a chcete mít co nejvíc peněz. Na konci každého kola se všechny vaše výnosy přesunou do kapitálu a podle něj dostanete VB.“
+- **Základní akce kapitalistů:** Návrh zákona · **Založení firmy** (nabídka 4 karet, platíte z výnosů, nastavíte mzdu) · Prodej firmy · **Prodej na zahraničním trhu** (podle karty vývozu) · **Uzavření obchodní dohody** (levné zboží zvenku, bezcelní zóna) · **Lobbování** (30 z kapitálu → 3 vliv) · Uplatnění politického nátlaku.
+- **Volné akce kapitalistů:** Úprava cen · Úprava mezd · Vyplacení prémií · Nákup skladovacích prostorů.
 - **Daně:** daň z práce (provozuschopné firmy × daňový multiplikátor) a daň z příjmů právnických osob podle výnosů.
-- **Konec hry:** neoliberální politiky (sekce C) 1 / 4 / 8 / 12 / 18 VB; 1 VB za každé 2 potraviny / 3 ostatní zdroje; **−5 VB za každý nesplacený úvěr**.
+- **Konec hry kapitalistů:** neoliberální politiky (sekce C) 1 / 4 / 8 / 12 / 18 VB; 1 VB za každé 2 potraviny / 3 ostatní zdroje; **−5 VB za každý nesplacený úvěr**.
 - **Cesty k bodům:** (1) velký kapitál každé kolo (posun ukazatele majetku dává 3 VB za pole), (2) levné daně a mzdy (politiky 2, 3), (3) zákony v sekci C.
-
-🔴 **Častá chyba:** zapomenout, že po změně politiky Trh práce musíte hned upravit všechny mzdy, které by byly nižší než nová minimální mzda. Dělníkům s vázanou mzdou ji snížit nesmíte.
+- **Minimální mzda:** 🔴 **Častá chyba:** zapomenout, že po změně politiky Trh práce musíte hned upravit všechny mzdy, které by byly nižší než nová minimální mzda. Dělníkům s vázanou mzdou ji snížit nesmíte.
 
 ### Blok 5 · Střední třída
 
-🗣️ „Jste něco mezi. Vaši dělníci pracují u cizích firem, ale máte i vlastní malé firmy. Chcete mít blahobyt jako pracující i obchod jako kapitalisté. Jste hodně roztržení.“
-
-- **Základní akce:** Návrh zákona · Přidělení dělníků · **Založení firmy** (vlastní firmy s 1 nebo 2 dělníky střední třídy) · Prodej firmy · Prodej na zahraničním trhu (+1 VB za každou transakci) · **Nákup zboží nebo služeb** (smíte „nakupovat“ i od sebe) · **Mimořádná směna** (firma vyrobí hned, dělníci se vážou) · Uplatnění politického nátlaku.
-- **Volné akce:** Využití zdravotní péče / vzdělání / luxusních výrobků (jako pracující) · Úprava cen · Úprava mezd · Výměna dělníků.
-- **Příprava:** blahobyt klesá o 2. Ve fázi bodování získáš 1 blahobyt zdarma, je-li blahobyt nižší než počet plně provozuschopných firem.
-- **Konec hry:** politiky v sekci B 1 / 3 / 6 / 10 / 15 VB, 1 VB za každé 2 potraviny / 3 luxusní výrobky / 3 zdraví / 3 vzdělání ve skladovacích prostorech (zdroje na poli zboží a služeb se nepočítají), 1 VB za každých 15 peněz (česká pravidla s. 25).
+- **Úloha střední třídy:** 🗣️ „Jste něco mezi. Vaši dělníci pracují u cizích firem, ale máte i vlastní malé firmy. Chcete mít blahobyt jako pracující i obchod jako kapitalisté. Jste hodně roztržení.“
+- **Základní akce střední třídy:** Návrh zákona · Přidělení dělníků · **Založení firmy** (vlastní firmy s 1 nebo 2 dělníky střední třídy) · Prodej firmy · Prodej na zahraničním trhu (+1 VB za každou transakci) · **Nákup zboží nebo služeb** (smíte „nakupovat“ i od sebe) · **Mimořádná směna** (firma vyrobí hned, dělníci se vážou) · Uplatnění politického nátlaku.
+- **Volné akce střední třídy:** Využití zdravotní péče / vzdělání / luxusních výrobků (jako pracující) · Úprava cen · Úprava mezd · Výměna dělníků.
+- **Blahobyt střední třídy:** v přípravě blahobyt klesá o 2. Ve fázi bodování získáš 1 blahobyt zdarma, je-li blahobyt nižší než počet plně provozuschopných firem.
+- **Konec hry střední třídy:** politiky v sekci B 1 / 3 / 6 / 10 / 15 VB, 1 VB za každé 2 potraviny / 3 luxusní výrobky / 3 zdraví / 3 vzdělání ve skladovacích prostorech (zdroje na poli zboží a služeb se nepočítají), 1 VB za každých 15 peněz (česká pravidla s. 25).
 - **Cesty k bodům:** (1) blahobyt (menší než pracující, ale s vlastní výrobou), (2) prodej na zahraničním trhu, (3) zákony v sekci B.
-
-🔴 **Častá chyba:** střední třída může pro dělníky použít vlastní zdroje, ale musí je nejdřív „nakoupit“ akcí; neplatí se při tom peníze.
+- **Nákup od sebe:** 🔴 **Častá chyba:** střední třída může pro dělníky použít vlastní zdroje, ale musí je nejdřív „nakoupit“ akcí; neplatí se při tom peníze.
 
 ### Blok 6 · Stát (jen ve 4 hráčích)
 
-🗣️ „Vy nemáte žádné kostičky, ale máte všechny státní firmy a vybíráte daně. Chcete, aby vám třídy věřily. To měříte **legitimitou**: u každé třídy zvlášť. Body dostanete za dvě nejnižší hodnoty.“
-
-- **Základní akce:** Návrh zákona · **Vyřešení události** · Prodej na zahraničním trhu · **Setkání s poslanci** (dáš jedné třídě 2 kostičky soukromého vlivu a získáš u ní +1 legitimitu) · **Mimořádná daň** (10 od ostatních, −1 legitimita u 2 nejnižších tříd) · **Mediální kampaň** (až 3 mediální vliv → soukromý vliv).
-- **Volné akce:** Úprava mezd · Splacení úvěru.
+- **Úloha státu:** 🗣️ „Vy nemáte žádné kostičky, ale máte všechny státní firmy a vybíráte daně. Chcete, aby vám třídy věřily. To měříte **legitimitou**: u každé třídy zvlášť. Body dostanete za dvě nejnižší hodnoty.“
+- **Základní akce státu:** Návrh zákona · **Vyřešení události** · Prodej na zahraničním trhu · **Setkání s poslanci** (dáš jedné třídě 2 kostičky soukromého vlivu a získáš u ní +1 legitimitu) · **Mimořádná daň** (10 od ostatních, −1 legitimita u 2 nejnižších tříd) · **Mediální kampaň** (až 3 mediální vliv → soukromý vliv).
+- **Volné akce státu:** Úprava mezd · Splacení úvěru.
 - **Legitimita:** roste, když pomáháte třídám (karty, události, zdraví a vzdělání zdarma za každé 3 jednotky). Padá, když jim škodíte. Ve fázi bodování získáte VB rovné **součtu dvou nejnižších** hodnot a pak všechny tři zmenšíte na polovinu (nahoru).
 - **Události:** na plánu jsou 2; neřešené trestají legitimitou. **Politická agenda:** 1 VB za každou politiku, která sedí na kartě.
-- **Konec hry:** 1 VB za každé 2 potraviny / 3 ostatní zdroje / 3 mediální vlivy a 1 VB za každých 30 ve státní pokladně.
+- **Konec hry státu:** 1 VB za každé 2 potraviny / 3 ostatní zdroje / 3 mediální vlivy a 1 VB za každých 30 ve státní pokladně.
 - **Cesty k bodům:** (1) vyrovnaná legitimita u všech tříd, (2) splněná agenda, (3) plná státní pokladna.
-
-🔴 **Častá chyba:** stát si myslí, že může hlasovat sám. Nemá kostičky v sáčku, takže potřebuje podporu hráčů nebo hodně vlivu.
+- **Stát při hlasování:** 🔴 **Častá chyba:** stát si myslí, že může hlasovat sám. Nemá kostičky v sáčku, takže potřebuje podporu hráčů nebo hodně vlivu.
 
 ⏸️ Pauza na otázky.
 
@@ -351,12 +341,11 @@ Komiks ukazuje jeden tah. Hráč v něm volí mezi účinkem karty a základní 
 - **Pokrytí potřeb:** pracující a střední třída spotřebují potraviny rovné počtu obyvatel (nakoupí chybějící; nemají-li peníze, vezmou úvěr).
 - **Kontrola MMF:** má-li stát víc úvěrů, než dovoluje fiskální politika, a nesplatí je, zasáhne MMF: stáhne navržené zákony, nastaví politiky na 1C, 2C, 3A, 4B, 5C, 6B, 7B (mzdy klesnou na Ú1), stát splatí úvěry po 55 a jeho legitimita klesne na polovinu.
 - **Placení daní:** pracující a střední třída daň z příjmů (podle politik 2 a 3), střední a kapitalisté daň z práce, kapitalisté daň z příjmů právnických osob.
-
-🗣️ „Když nemáte na povinnou platbu, vezmete **úvěr** (dostanete 50, každé kolo úrok 5). Dobrovolně úvěr vzít nejde.“
+- **Úvěr:** 🗣️ „Když nemáte na povinnou platbu, vezmete **úvěr** (dostanete 50, každé kolo úrok 5). Dobrovolně úvěr vzít nejde.“
 
 ### Blok 8 · Konec hry
 
-- Po 5. kole: **kontrola úvěrů**. Kapitalisté ztrácí 5 VB za úvěr; ostatní zaplatí 55 za úvěr, a co nezaplatí, stojí 1 VB za každých 5.
+- **Kontrola úvěrů:** Po 5. kole: **kontrola úvěrů**. Kapitalisté ztrácí 5 VB za úvěr; ostatní zaplatí 55 za úvěr, a co nezaplatí, stojí 1 VB za každých 5.
 - Pak závěrečné bodování každé třídy (viz bloky výše).
 - **Remíza:** víc politik 1–5 ve vaší sekci → stát → víc kostiček v sáčku → sdílené vítězství.
 
@@ -367,24 +356,20 @@ Komiks ukazuje jeden tah. Hráč v něm volí mezi účinkem karty a základní 
 - Žetony legitimity (stát) a jejich trvalý bonus.
 - Zemědělská družstva (pracující; speciální karty).
 - Žeton automatizace a automatizované firmy (produkují bez dělníků).
-- Bezcelní zóna (kapitalisté): zboží smí jen na zahraniční trh.
+- **Bezcelní zóna:** (kapitalisté) zboží smí jen na zahraniční trh.
 - Státní příspěvky a čerpání příspěvků (jen ve 4), když stát dává ostatním.
 - Stávka a demonstrace v detailu.
-- Limit zdrojů ve skladech: kapitalisté 8 potravin a po 12 jednotkách každého dalšího zdroje (přebytek potravin a luxusu smí na dílek bezcelní zóny), střední třída 8 jednotek na každém poli, vliv střední třídy bez limitu; státní veřejné služby = celková produkce + 6. Co se nevejde, přijde nazmar. Kapitalisté si mohou za 20 dokoupit dílek skladovacího prostoru. (Česká pravidla s. 20, 25, 28.)
+- **Limity skladů:** Limit zdrojů ve skladech: kapitalisté 8 potravin a po 12 jednotkách každého dalšího zdroje (přebytek potravin a luxusu smí na dílek bezcelní zóny), střední třída 8 jednotek na každém poli, vliv střední třídy bez limitu; státní veřejné služby = celková produkce + 6. Co se nevejde, přijde nazmar. Kapitalisté si mohou za 20 dokoupit dílek skladovacího prostoru. (Česká pravidla s. 20, 25, 28.)
 
 ### Tah/kolo v jednom obrázku
 
 [[obrázek hegemonie-hegemony-2: kolo · pět fází a co se v nich děje]]
 
-**Fáze 1, Příprava (od 2. kola):** posune se ukazatel kola. Každá třída zaplatí úroky z úvěrů, sníží blahobyt (pracující o 1, střední o 2), doplní karty do 7, noví dělníci přijdou na pole nezaměstnaných a kapitalisté a střední třída obnoví nabídku firem. Kapitalisté odhalí obchodní dohody a novou kartu vývozu. Stát odhalí události a politickou agendu.
-
-**Fáze 2, Akce:** každý odehraje 5 tahů v pořadí pracující → střední → kapitalisté → stát. V tahu zahraje kartu nebo ji odhodí na základní akci a k tomu provede jednu volnou akci. Dvě karty mu zůstanou na další kolo.
-
-**Fáze 3, Produkce (obrácené pořadí):** firmy zaplatí mzdy a vyrobí zboží a služby. Pracující a střední třída pokryjí potřeby potravinami. Stát zkontroluje MMF. Všichni zaplatí daně do státní pokladny.
-
-**Fáze 4, Hlasování:** doplní se sáček, pak se po jednom hlasuje o každém navrženém zákonu, od politiky č. 1. Hlasování se vynechá, nebyl-li navržen žádný zákon.
-
-**Fáze 5, Bodování:** pracující za odborové organizace, střední třída získá 1 blahobyt zdarma, je-li blahobyt nižší než počet plně provozuschopných firem, kapitalisté podle majetku, stát za legitimitu a agendu. Po 5. kole přijde konec hry.
+- **Fáze 1, Příprava (od 2. kola):** posune se ukazatel kola. Každá třída zaplatí úroky z úvěrů, sníží blahobyt (pracující o 1, střední o 2), doplní karty do 7, noví dělníci přijdou na pole nezaměstnaných a kapitalisté a střední třída obnoví nabídku firem. Kapitalisté odhalí obchodní dohody a novou kartu vývozu. Stát odhalí události a politickou agendu.
+- **Fáze 2, Akce:** každý odehraje 5 tahů v pořadí pracující → střední → kapitalisté → stát. V tahu zahraje kartu nebo ji odhodí na základní akci a k tomu provede jednu volnou akci. Dvě karty mu zůstanou na další kolo.
+- **Fáze 3, Produkce (obrácené pořadí):** firmy zaplatí mzdy a vyrobí zboží a služby. Pracující a střední třída pokryjí potřeby potravinami. Stát zkontroluje MMF. Všichni zaplatí daně do státní pokladny.
+- **Fáze 4, Hlasování:** doplní se sáček, pak se po jednom hlasuje o každém navrženém zákonu, od politiky č. 1. Hlasování se vynechá, nebyl-li navržen žádný zákon.
+- **Fáze 5, Bodování:** pracující za odborové organizace, střední třída získá 1 blahobyt zdarma, je-li blahobyt nižší než počet plně provozuschopných firem, kapitalisté podle majetku, stát za legitimitu a agendu. Po 5. kole přijde konec hry.
 
 Kolo se opakuje 5krát. Zákony vydané v jednom kole platí v dalších, a proto se vyplatí navrhovat včas.
 

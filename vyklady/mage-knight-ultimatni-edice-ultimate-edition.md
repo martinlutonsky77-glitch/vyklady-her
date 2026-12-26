@@ -258,15 +258,14 @@ Mage Knight je těžká fantasy hra pro 1 až 5 hráčů: každý je rytíř-má
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Jste rytíři-mágové. Rada Prázdnoty vás poslala do neznámé části atlantské říše. Každý jede sám za sebe a sbírá **Slávu**: za objevování, boje, jednotky, kouzla a poklady. Kdo má na konci nejvíc Slávy, vyhrává.“
-
-🗣️ „První scénář je krátký: tři kola, Den, Noc, Den. Končí, když někdo odkryje město. Pak má každý ještě jeden tah, spočítáme body a je hotovo.“
+- **Cíl hry:** 🗣️ „Jste rytíři-mágové. Rada Prázdnoty vás poslala do neznámé části atlantské říše. Každý jede sám za sebe a sbírá **Slávu**: za objevování, boje, jednotky, kouzla a poklady. Kdo má na konci nejvíc Slávy, vyhrává.“
+- **První scénář:** 🗣️ „První scénář je krátký: tři kola, Den, Noc, Den. Končí, když někdo odkryje město. Pak má každý ještě jeden tah, spočítáme body a je hotovo.“
 
 Z čeho jsou body v prvním scénáři:
 
-- 1 Sláva za každý dílek mapy, který odkryješ (jen v tomto scénáři).
-- Sláva za každého poraženého nepřítele, tolik, kolik je číslo dole na žetonu.
-- Na konci hry body za úspěchy: Největší znalosti (kouzla a Pokročilé akce v balíčku), Největší velitel (úrovně Jednotek), Největší dobrodruh (štíty na dobrodružných místech), Největší kořist (artefakty a krystaly), Největší dobyvatel (pevnosti, věže, kláštery). Kdo je v kategorii nejlepší, dostane +3 Slávy navíc. Naopak za každé Zranění v balíčku se ztrácí 2 Slávy a nejvíc zbitý ztratí ještě 3.
+- **Sláva za objevování:** 1 Sláva za každý dílek mapy, který odkryješ (jen v tomto scénáři).
+- **Sláva za nepřítele:** Sláva za každého poraženého nepřítele, tolik, kolik je číslo dole na žetonu.
+- **Body na konci hry:** Na konci hry body za úspěchy: Největší znalosti (kouzla a Pokročilé akce v balíčku), Největší velitel (úrovně Jednotek), Největší dobrodruh (štíty na dobrodružných místech), Největší kořist (artefakty a krystaly), Největší dobyvatel (pevnosti, věže, kláštery). Kdo je v kategorii nejlepší, dostane +3 Slávy navíc. Naopak za každé Zranění v balíčku se ztrácí 2 Slávy a nejvíc zbitý ztratí ještě 3.
 
 💡 Kategorie nevysvětluj naplno hned. Pravidla bodování řekni v době druhého kola, kdy hráči již vědí, co v balíčku mají (pravidla to doporučují).
 
@@ -274,73 +273,56 @@ Z čeho jsou body v prvním scénáři:
 
 ### Blok 2 · Kolo: Den a Noc, Taktiky
 
-🗣️ „Hra se hraje v **kolech**. Jedno kolo je jeden Den nebo jedna Noc. Na začátku kola každý zamíchá svůj balíček a vezme do ruky 5 karet.“
-
-🗣️ „Každý si pak vybere jednu **Taktiku**. Číslo na ní určí pořadí hráčů v tomto kole a taktika dává ještě výhodu. V prvním kole vybírá první ten, kdo si vzal hrdinu jako poslední. V dalších kolech vybírá první ten, kdo má nejméně Slávy.“
-
-🗣️ „Kolo končí takto: kdo na začátku svého tahu nemá v balíčku žádnou kartu, může místo tahu **ohlásit konec kola**. Všichni ostatní pak zahrají ještě jeden tah a kolo končí.“
-
-🔴 **Častá chyba:** konec kola nejde ohlásit s plným balíčkem. Kdo má prázdný balíček i ruku, musí ho ohlásit.
+- **Kolo:** 🗣️ „Hra se hraje v **kolech**. Jedno kolo je jeden Den nebo jedna Noc. Na začátku kola každý zamíchá svůj balíček a vezme do ruky 5 karet.“
+- **Taktika:** 🗣️ „Každý si pak vybere jednu **Taktiku**. Číslo na ní určí pořadí hráčů v tomto kole a taktika dává ještě výhodu. V prvním kole vybírá první ten, kdo si vzal hrdinu jako poslední. V dalších kolech vybírá první ten, kdo má nejméně Slávy.“
+- **Konec kola:** 🗣️ „Kolo končí takto: kdo na začátku svého tahu nemá v balíčku žádnou kartu, může místo tahu **ohlásit konec kola**. Všichni ostatní pak zahrají ještě jeden tah a kolo končí.“
+- **Prázdný balíček:** 🔴 **Častá chyba:** konec kola nejde ohlásit s plným balíčkem. Kdo má prázdný balíček i ruku, musí ho ohlásit.
 
 ⏸️ Pauza: „Kdo hraje první a kdy kolo končí?“
 
 ### Blok 3 · Karty a mana
 
-🗣️ „V tahu hraješ karty z ruky. Každá má základní efekt. Chceš-li silnější efekt, zaplatíš **manu** barvy karty.“
-
-🗣️ „Mana je v **Zdroji**, to jsou kostky na desce. Za tah smíš použít jednu kostku. Po tahu ji přehodíš a vrátíš. Další zdroj many jsou **krystaly** v tvém Inventáři: do tří od každé základní barvy. Krystal můžeš kdykoli v tahu změnit na manu.“
-
-🗣️ „Jakoukoli kartu kromě Zranění smíš zahrát **bokem** jako Pohyb 1, Vliv 1, Útok 1 nebo Blok 1. Bokem ji ale nezesílíš manou.“
-
-🔴 **Častá chyba:** kostku ze Zdroje, kterou vezmeš, musíš opravdu použít. Many z kostek a žetonů na konci tahu zmizí, jen krystaly zůstávají.
-
-💡 Zlatá mana funguje ve dne jako libovolná barva. Černá mana se používá jen v noci a samotná nic nedělá. Toto řekni až v noci. Ve dne jsou černé kostky ve Zdroji prostě vyčerpané.
+- **Karta a její efekt:** 🗣️ „V tahu hraješ karty z ruky. Každá má základní efekt. Chceš-li silnější efekt, zaplatíš **manu** barvy karty.“
+- **Zdroj a krystaly:** 🗣️ „Mana je v **Zdroji**, to jsou kostky na desce. Za tah smíš použít jednu kostku. Po tahu ji přehodíš a vrátíš. Další zdroj many jsou **krystaly** v tvém Inventáři: do tří od každé základní barvy. Krystal můžeš kdykoli v tahu změnit na manu.“
+- **Karta bokem:** 🗣️ „Jakoukoli kartu kromě Zranění smíš zahrát **bokem** jako Pohyb 1, Vliv 1, Útok 1 nebo Blok 1. Bokem ji ale nezesílíš manou.“
+- **Kostka ze Zdroje:** 🔴 **Častá chyba:** kostku ze Zdroje, kterou vezmeš, musíš opravdu použít. Many z kostek a žetonů na konci tahu zmizí, jen krystaly zůstávají.
+- **Zlatá a černá mana:** 💡 Zlatá mana funguje ve dne jako libovolná barva. Černá mana se používá jen v noci a samotná nic nedělá. Toto řekni až v noci. Ve dne jsou černé kostky ve Zdroji prostě vyčerpané.
 
 ### Blok 4 · Pohyb a odkrývání mapy
 
-🗣️ „Tah má dvě části. Nejdřív se můžeš pohnout, pak uděláš nejvýše jednu **akci**. Pohyb: zahraješ karty s Pohybem a body utratíš za vstup na sousední pole. Platíš cenu pole, na které vstupuješ. Ceny jsou na desce Den/Noc.“
-
-🗣️ „Když stojíš u prázdného místa na mapě, můžeš za 2 body Pohybu odkrýt nový dílek. Dílky se vždy otáčejí stejným směrem jako startovní.“
-
-🗣️ „Řádící nepřátelé (zelení orkové a Draconum) hlídají okolí. Na jejich pole nevstoupíš. A když se pohneš z pole vedle nich na jiné pole vedle nich, napadnou tě a tvůj pohyb okamžitě končí.“
-
-🔴 **Častá chyba:** nevyužité body Pohybu a Vlivu propadnou ve chvíli, kdy zahájíš akci. Po akci se už hýbat ani odkrývat dílky nedá.
-
-💡 Figurka nesmí po konci tahu zůstat na poli portálu. Skončí-li tam tvůj tah, sundej ji z mapy a polož ji před sebe.
+- **Tah a pohyb:** 🗣️ „Tah má dvě části. Nejdřív se můžeš pohnout, pak uděláš nejvýše jednu **akci**. Pohyb: zahraješ karty s Pohybem a body utratíš za vstup na sousední pole. Platíš cenu pole, na které vstupuješ. Ceny jsou na desce Den/Noc.“
+- **Odkrytí dílku:** 🗣️ „Když stojíš u prázdného místa na mapě, můžeš za 2 body Pohybu odkrýt nový dílek. Dílky se vždy otáčejí stejným směrem jako startovní.“
+- **Řádící nepřátelé:** 🗣️ „Řádící nepřátelé (zelení orkové a Draconum) hlídají okolí. Na jejich pole nevstoupíš. A když se pohneš z pole vedle nich na jiné pole vedle nich, napadnou tě a tvůj pohyb okamžitě končí.“
+- **Nevyužité body:** 🔴 **Častá chyba:** nevyužité body Pohybu a Vlivu propadnou ve chvíli, kdy zahájíš akci. Po akci se už hýbat ani odkrývat dílky nedá.
+- **Portál:** 💡 Figurka nesmí po konci tahu zůstat na poli portálu. Skončí-li tam tvůj tah, sundej ji z mapy a polož ji před sebe.
 
 ⏸️ Pauza: „Počítám dobře: nejdřív pohyb, pak jedna akce? Co když se nechci hnout?“
 
 ### Blok 5 · Akce: jednání s místními
 
-🗣️ „Druhou částí tahu je akce. Nejjednodušší je **jednat** v obydleném místě, například ve vesnici. Zahraješ karty s Vlivem a body Vlivu utratíš za to, co místo nabízí.“
-
-🗣️ „K Vlivu se přičte nebo odečte tvoje **Pověst**. Ve vesnici si můžeš koupit **Jednotku** z nabídky nebo Léčení: bod Léčení stojí ve vesnici 3 Vlivu.“
-
-- Jednotku můžeš koupit, jen když ikona místa na její kartě sedí s ikonou na popisu místa. Cena je vlevo nahoře.
-- Každá Jednotka obsadí jeden žeton Velení. Na začátku máš jeden, další získáš s lichými úrovněmi. Bez volného žetonu musíš starou Jednotku rozpustit.
-- Jednotku aktivuješ položením žetonu Velení na kartu. Pak je vyčerpaná do konce kola.
-- Nabídka Jednotek se po koupi nedoplňuje. Doplní se na začátku dalšího kola.
-
-🔴 **Častá chyba:** každá akce je jen jedna. Kdo bojoval nebo jednal, už nemůže druhou, a nejdřív se hýbe, pak jedná.
-
-💡 Pověst má stupnici s bonusy a postihy. Je-li štít na „X“, místní s tebou nepromluví vůbec.
+- **Jednání:** 🗣️ „Druhou částí tahu je akce. Nejjednodušší je **jednat** v obydleném místě, například ve vesnici. Zahraješ karty s Vlivem a body Vlivu utratíš za to, co místo nabízí.“
+- **Pověst a nákup:** 🗣️ „K Vlivu se přičte nebo odečte tvoje **Pověst**. Ve vesnici si můžeš koupit **Jednotku** z nabídky nebo Léčení: bod Léčení stojí ve vesnici 3 Vlivu.“
+- **Nábor Jednotky:** Jednotku můžeš koupit, jen když ikona místa na její kartě sedí s ikonou na popisu místa. Cena je vlevo nahoře.
+- **Žeton Velení:** Každá Jednotka obsadí jeden žeton Velení. Na začátku máš jeden, další získáš s lichými úrovněmi. Bez volného žetonu musíš starou Jednotku rozpustit.
+- **Aktivace Jednotky:** Jednotku aktivuješ položením žetonu Velení na kartu. Pak je vyčerpaná do konce kola.
+- **Nabídka Jednotek:** Nabídka Jednotek se po koupi nedoplňuje. Doplní se na začátku dalšího kola.
+- **Jedna akce za tah:** 🔴 **Častá chyba:** každá akce je jen jedna. Kdo bojoval nebo jednal, už nemůže druhou, a nejdřív se hýbe, pak jedná.
+- **Stupnice Pověsti:** 💡 Pověst má stupnici s bonusy a postihy. Je-li štít na „X“, místní s tebou nepromluví vůbec.
 
 ⏸️ Pauza: „Co je to Vliv a co Jednotka?“
 
 ### Blok 6 · Akce: boj s nepřáteli
 
-🗣️ „Boj má čtyři fáze a probíhá stejně, ať potkáš jakéhokoli nepřítele. Na žetonu je nahoře **Zbroj**, vlevo **Útok** a dole Sláva za jeho porážku.“
+- **Žeton nepřítele:** 🗣️ „Boj má čtyři fáze a probíhá stejně, ať potkáš jakéhokoli nepřítele. Na žetonu je nahoře **Zbroj**, vlevo **Útok** a dole Sláva za jeho porážku.“
 
 1. **Fáze střelby a obléhání:** zahraješ jen Střelbu nebo Obléhací útok. Je-li součet aspoň tak velký jako Zbroj, nepřítel padne dřív, než na tebe zaútočí. Proti opevněnému pomůže jen Obléhací útok.
 2. **Fáze blokování:** zbylí nepřátelé útočí. Blokuješ je po jednom. Blok musí být aspoň tak velký jako Útok, jinak nepomůže vůbec.
 3. **Fáze zranění:** nezablokovaný nepřítel udělí zranění rovné svému Útoku. Ty ho rozdělíš mezi své Jednotky a hrdinu.
 4. **Fáze útoku:** zahraješ libovolné útoky, i Střelbu, Obléhací útok a karty bokem. Součet aspoň jako Zbroj nepřítele ho poraží a dostaneš Slávu.
 
-🗣️ „Když máš málo Útoku, neplýtvej kartami. Útok, který nestačí, prostě propadne a zahrané karty jsou zbytečně pryč.“
-
-🔴 **Častá chyba:** Blok funguje na „všechno nebo nic“. Částečný blok Útok nezmírní.
-
-🔴 **Častá chyba:** když přiřadíš zranění Jednotce, je zraněná vždy, i když je zranění malé (výjimka: Jednotka odolná proti tomuto druhu útoku zraněná není, pokud zranění nepřesáhne její Zbroj). Zbroj Jednotky určuje jen to, o kolik se zranění sníží. Také hrdina vezme Zranění do ruky, ať je zranění jakkoli malé.
+- **Nedostatečný útok:** 🗣️ „Když máš málo Útoku, neplýtvej kartami. Útok, který nestačí, prostě propadne a zahrané karty jsou zbytečně pryč.“
+- **Částečný blok:** 🔴 **Častá chyba:** Blok funguje na „všechno nebo nic“. Částečný blok Útok nezmírní.
+- **Zranění Jednotky a hrdiny:** 🔴 **Častá chyba:** když přiřadíš zranění Jednotce, je zraněná vždy, i když je zranění malé (výjimka: Jednotka odolná proti tomuto druhu útoku zraněná není, pokud zranění nepřesáhne její Zbroj). Zbroj Jednotky určuje jen to, o kolik se zranění sníží. Také hrdina vezme Zranění do ruky, ať je zranění jakkoli malé.
 
 💡 Mocné schopnosti nepřátel (rychlý, brutální, jedovatý, paralyzující, odolnosti) nevysvětluj předem. Ukaž je, až se na žetonu poprvé objeví. Hráčům řekni jen o jedu a paralýze při prvním jedovatém nepříteli.
 
@@ -348,43 +330,38 @@ Z čeho jsou body v prvním scénáři:
 
 ### Blok 7 · Zranění, léčení, odpočinek
 
-🗣️ „**Zranění** jsou karty, které nejdou zahrát ani zahodit. Zahlcují ti ruku. Na konci kola se zamíchají zpět do balíčku.“
-
-🗣️ „Zranění se zbavíš **Léčením**: jeden bod zahodí jedno Zranění z ruky. Zraněná Jednotka stojí tolik bodů, jaká je její úroveň. Léčit se dá kdykoli v tahu, jen ne v boji.“
-
-🗣️ „Místo běžného tahu můžeš **odpočívat**. Nehýbeš se a nic neděláš. Zahodíš jednu kartu bez Zranění a libovolně mnoho Zranění. Jsou ale v odhozu a zase se k tobě vrátí. Nemáš-li v ruce nic kromě Zranění, zahodíš jedno Zranění.“
-
-🔴 **Častá chyba:** odpočinek není Léčení. Zranění v odhozu se v dalším kole vrátí do ruky.
-
-💡 Vyřazení: když v jednom boji vezmeš do ruky tolik Zranění, kolik je tvůj základní limit karet v ruce, zahodíš všechny karty bez Zranění. Ukaž to u prvního nepřítele, který dává hodně zranění (Průvodce hrou ukazuje Minotaura).
+- **Zranění:** 🗣️ „**Zranění** jsou karty, které nejdou zahrát ani zahodit. Zahlcují ti ruku. Na konci kola se zamíchají zpět do balíčku.“
+- **Léčení:** 🗣️ „Zranění se zbavíš **Léčením**: jeden bod zahodí jedno Zranění z ruky. Zraněná Jednotka stojí tolik bodů, jaká je její úroveň. Léčit se dá kdykoli v tahu, jen ne v boji.“
+- **Odpočinek:** 🗣️ „Místo běžného tahu můžeš **odpočívat**. Nehýbeš se a nic neděláš. Zahodíš jednu kartu bez Zranění a libovolně mnoho Zranění. Jsou ale v odhozu a zase se k tobě vrátí. Nemáš-li v ruce nic kromě Zranění, zahodíš jedno Zranění.“
+- **Odpočinek není Léčení:** 🔴 **Častá chyba:** odpočinek není Léčení. Zranění v odhozu se v dalším kole vrátí do ruky.
+- **Vyřazení:** 💡 když v jednom boji vezmeš do ruky tolik Zranění, kolik je tvůj základní limit karet v ruce, zahodíš všechny karty bez Zranění. Ukaž to u prvního nepřítele, který dává hodně zranění (Průvodce hrou ukazuje Minotaura).
 
 ### Blok 8 · Konec tahu a postup úrovně
 
-🗣️ „Když skončíš tah, nejdřív vrať použité kostky do Zdroje a přehodíš je. Řekni dalšímu hráči, že může začít. Zbytek doděláš během jeho tahu.“
+- **Úklid po tahu:** 🗣️ „Když skončíš tah, nejdřív vrať použité kostky do Zdroje a přehodíš je. Řekni dalšímu hráči, že může začít. Zbytek doděláš během jeho tahu.“
 
 Zbytek v tomto pořadí:
 
-1. Pokud nejsi na bezpečném poli, ustoup zpátky a za každé pole vezmi Zranění.
-2. Zahrané karty zahoď. Žetony many vrať do zásoby, krystaly zůstávají.
-3. Využij výhodu pole (krystalový důl dá krystal, magický palouk dovolí zahodit Zranění).
-4. Vezmi odměny za boj.
-5. Vyřeš postup úrovně za každou čáru, kterou tvůj štít na dráze Slávy překročil.
-6. Volitelně zahoď libovolné karty z ruky a dober do limitu (na začátku 5).
+1. **Bezpečné pole:** Pokud nejsi na bezpečném poli, ustoup zpátky a za každé pole vezmi Zranění.
+2. **Karty a mana po tahu:** Zahrané karty zahoď. Žetony many vrať do zásoby, krystaly zůstávají.
+3. **Výhoda pole:** Využij výhodu pole (krystalový důl dá krystal, magický palouk dovolí zahodit Zranění).
+4. **Odměny za boj:** Vezmi odměny za boj.
+5. **Postup úrovně:** Vyřeš postup úrovně za každou čáru, kterou tvůj štít na dráze Slávy překročil.
+6. **Dobrání karet:** Volitelně zahoď libovolné karty z ruky a dober do limitu (na začátku 5).
 
-🗣️ „Úroveň 2 získáš po 3 Slávách, Úroveň 3 po 8 Slávách. Na sudých úrovních získáš **Dovednost** a **Pokročilou akci**, na lichých žeton Velení navíc a vyšší Zbroj nebo limit karet (ukáže je nový žeton Úrovně).“
-
-🔴 **Častá chyba:** k postupu úrovně dojde až na konci tahu, ne hned. Karty z odměn také dostaneš až na konci tahu.
+- **Co dá úroveň:** 🗣️ „Úroveň 2 získáš po 3 Slávách, Úroveň 3 po 8 Slávách. Na sudých úrovních získáš **Dovednost** a **Pokročilou akci**, na lichých žeton Velení navíc a vyšší Zbroj nebo limit karet (ukáže je nový žeton Úrovně).“
+- **Úroveň až po tahu:** 🔴 **Častá chyba:** k postupu úrovně dojde až na konci tahu, ne hned. Karty z odměn také dostaneš až na konci tahu.
 
 ⏸️ Pauza: „Rozumíme, co se děje po tahu? Jdeme na první kolo.“
 
 ### Co vysvětlit až během hry
 
-- Odkrytí první pevnosti: vstup na její pole je útok na opevněné obránce a stojí 1 Pověst. Dobytá pevnost je tvoje: nabíráš tam Jednotky a roste ti limit karet.
-- Odkrytí magické věže: odkryje se nabídka Kouzel a Kouzlo koupíš za 7 Vlivu a manu barvy kouzla. Za dobytí věže dostaneš Kouzlo zdarma.
-- Noc: les je dražší, poušť levnější, žetony v ruinách a obránci pevností a věží zůstávají lícem dolů, platí černá mana místo zlaté.
-- Schopnosti nepřátel: rychlý (blok dvojnásobný), brutální (dvojnásobné zranění), jedovatý, paralyzující, svolávání, odolnosti, opevnění.
+- **Pevnost:** vstup na její pole je útok na opevněné obránce a stojí 1 Pověst. Dobytá pevnost je tvoje: nabíráš tam Jednotky a roste ti limit karet.
+- **Magická věž:** odkryje se nabídka Kouzel a Kouzlo koupíš za 7 Vlivu a manu barvy kouzla. Za dobytí věže dostaneš Kouzlo zdarma.
+- **Noc:** les je dražší, poušť levnější, žetony v ruinách a obránci pevností a věží zůstávají lícem dolů, platí černá mana místo zlaté.
+- **Schopnosti nepřátel:** rychlý (blok dvojnásobný), brutální (dvojnásobné zranění), jedovatý, paralyzující, svolávání, odolnosti, opevnění.
 - Postup úrovně a Dovednosti, společná nabídka Dovedností.
-- Plenění vesnice: -1 Pověst, dvě karty z balíčku navíc.
+- **Plenění vesnice:** -1 Pověst, dvě karty z balíčku navíc.
 - Souboj hráčů, města a společný útok na město: až od druhé hry.
 
 ## Režimy a scénáře

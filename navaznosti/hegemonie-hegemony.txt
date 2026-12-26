@@ -1,0 +1,85 @@
+# Hegemonie: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Základ
+Cíl hry: –
+Vítězné body: Cíl hry
+Kolo: –
+Fáze přípravy = Fáze 1, Příprava (od 2. kola): Kolo
+Fáze akcí = Fáze 2, Akce: Kolo
+Fáze produkce = Fáze 3, Produkce (obrácené pořadí): Kolo
+Fáze hlasování = Fáze 4, Hlasování: Kolo
+Fáze bodování = Fáze 5, Bodování: Kolo, Vítězné body
+
+## Sedm politik
+Politiky: Vítězné body
+Fiskální politika: Politiky
+Trh práce: Politiky
+Zdanění: Politiky
+Zdravotní péče = Sociální stát: zdravotní péče: Politiky
+Vzdělávání = Sociální stát: vzdělávání: Politiky
+Zahraniční obchod: Politiky
+Imigrace: Politiky
+
+## Zákony a hlasování
+Návrh zákona: Fáze akcí, Politiky
+Doplnění sáčku: Fáze hlasování
+Losování hlasů: Návrh zákona, Doplnění sáčku
+Utrácení vlivu: Losování hlasů
+Výsledek hlasování: Utrácení vlivu, Vítězné body
+Body za podporu zákona: Výsledek hlasování
+
+## Produkce, daně a úvěry
+Produkce zboží a služeb: Fáze produkce
+Úvěr: Kolo
+Pokrytí potřeb: Fáze produkce, Úvěr
+Placení daní: Fáze produkce, Trh práce, Zdanění, Úvěr
+Kontrola MMF: Fiskální politika, Úvěr
+Limity skladů: Produkce zboží a služeb
+
+## Pracující třída
+Úloha pracujících: Cíl hry
+Základní akce pracujících: Fáze akcí, Úloha pracujících, Návrh zákona
+Volné akce pracujících: Fáze akcí, Úloha pracujících, Zdravotní péče, Vzdělávání
+Odborové organizace: Základní akce pracujících
+Jídlo pro dělníky: Pokrytí potřeb
+Konec hry pracujících: Politiky, Úloha pracujících
+
+## Kapitalistická třída
+Úloha kapitalistů: Cíl hry
+Základní akce kapitalistů: Fáze akcí, Úloha kapitalistů, Návrh zákona
+Volné akce kapitalistů: Fáze akcí, Úloha kapitalistů
+Minimální mzda: Trh práce, Volné akce kapitalistů
+Bezcelní zóna: Základní akce kapitalistů, Zahraniční obchod
+Daně kapitalistů = Daně: Placení daní, Úloha kapitalistů
+Konec hry kapitalistů: Politiky, Úvěr, Úloha kapitalistů
+
+## Střední třída
+Úloha střední třídy: Úloha pracujících, Úloha kapitalistů
+Základní akce střední třídy: Fáze akcí, Úloha střední třídy, Návrh zákona
+Volné akce střední třídy: Úloha střední třídy, Volné akce pracujících
+Nákup od sebe: Základní akce střední třídy
+Blahobyt střední třídy: Úloha střední třídy, Fáze přípravy, Fáze bodování
+Konec hry střední třídy: Politiky, Úloha střední třídy
+
+## Stát
+Úloha státu: Cíl hry
+Legitimita: Úloha státu, Fáze bodování
+Základní akce státu: Fáze akcí, Legitimita, Návrh zákona
+Volné akce státu: Fáze akcí, Úvěr
+Události: Legitimita, Základní akce státu
+Stát při hlasování: Doplnění sáčku, Utrácení vlivu
+Konec hry státu: Úloha státu
+
+## Konec hry
+Kontrola úvěrů: Úvěr
+Remíza: Politiky, Doplnění sáčku, Kontrola úvěrů
+
+## Zkrocení krize
+Automatizovaní protivníci = Automatizovaní protivníci (AP): Fáze akcí
+Krizový plán: Kontrola MMF
+Alternativní události: Události
+Skrytá agenda: Vítězné body
+Akční karty: Fáze akcí

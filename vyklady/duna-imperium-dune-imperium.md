@@ -251,77 +251,66 @@ Nov 2, 2026 · @Promens
 
 ### Blok 1 · O čem hra je a jak se vyhrává
 
-🗣️ „Každý z vás je vůdcem jednoho velkorodu v impériu. Všichni chtějí **koření** z pouštní planety Arrakis, a tak se snažíte získat podporu čtyř **frakcí** (imperátor, Kosmická gilda, Bene Gesserit a fremeni) a vyhrát boje na Důně.“
-
-🗣️ „Vyhrává ten, kdo má na konci nejvíc **vítězných bodů**. Konec hry přijde ve chvíli, kdy má někdo 10 bodů, nebo když dojde balíček střetu.“
+- **Cíl hry:** 🗣️ „Každý z vás je vůdcem jednoho velkorodu v impériu. Všichni chtějí **koření** z pouštní planety Arrakis, a tak se snažíte získat podporu čtyř **frakcí** (imperátor, Kosmická gilda, Bene Gesserit a fremeni) a vyhrát boje na Důně.“
+- **Kdo vyhrává:** 🗣️ „Vyhrává ten, kdo má na konci nejvíc **vítězných bodů**. Konec hry přijde ve chvíli, kdy má někdo 10 bodů, nebo když dojde balíček střetu.“
 
 Vítězné body se berou:
 
-- za **vliv 2** u frakce (bod ztratíš, když ti vliv klesne pod 2),
-- za **žeton aliance**: kdo jako první dosáhne u frakce vlivu 4, vezme si její žeton (a body na něm), a když ho někdo předběhne, žeton i body mu přebere,
-- za **výhry ve střetech** (odměny na kartách střetu),
+- **Vliv 2 u frakce:** za **vliv 2** u frakce (bod ztratíš, když ti vliv klesne pod 2),
+- **Aliance:** za **žeton aliance**: kdo jako první dosáhne u frakce vlivu 4, vezme si její žeton (a body na něm), a když ho někdo předběhne, žeton i body mu přebere,
+- **Body za střety:** za **výhry ve střetech** (odměny na kartách střetu),
 - z efektů některých karet a polí.
-
-🗣️ „Hra je mix dvou věcí: **stavíš si balíček karet**, a zároveň **umisťuješ agenty** na pole plánu. Kartu zahraješ jen tehdy, když ti dovolí poslat agenta.“
+- **Karty a agenti:** 🗣️ „Hra je mix dvou věcí: **stavíš si balíček karet**, a zároveň **umisťuješ agenty** na pole plánu. Kartu zahraješ jen tehdy, když ti dovolí poslat agenta.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Kolo a tah agentem
 
-🗣️ „Každé kolo má pět fází: **zahájení kola**, **tahy hráčů**, **boj**, **tvůrci** a **vyhodnocení kola**. Největší část je ve druhé fázi, kde se střídáme po jednom tahu.“
-
-🗣️ „Na začátku kola otočím novou kartu střetu: o tu se bude bojovat. Každý si dobere pět karet z vlastního balíčku.“
-
-🗣️ „Ve svém tahu uděláš **jedno ze dvou**: buď **tah agentem**, nebo **tah odhalení**. Nejdřív hraješ tahy agentem, dokud máš agenty. Potom jednou odhalíš a pro toto kolo končíš.“
+- **Kolo:** 🗣️ „Každé kolo má pět fází: **zahájení kola**, **tahy hráčů**, **boj**, **tvůrci** a **vyhodnocení kola**. Největší část je ve druhé fázi, kde se střídáme po jednom tahu.“
+- **Zahájení kola:** 🗣️ „Na začátku kola otočím novou kartu střetu: o tu se bude bojovat. Každý si dobere pět karet z vlastního balíčku.“
+- **Tah:** 🗣️ „Ve svém tahu uděláš **jedno ze dvou**: buď **tah agentem**, nebo **tah odhalení**. Nejdřív hraješ tahy agentem, dokud máš agenty. Potom jednou odhalíš a pro toto kolo končíš.“
 
 **Tah agentem** v krocích:
 
-1. Zahraj **jednu kartu** z ruky lícem nahoru před sebe.
-2. Na kartě vyber **jednu ikonu agenta**. Pošli agenta na **volné pole** plánu, které má v levém horním rohu stejnou ikonu. Na obsazené pole poslat agenta nelze.
-3. **Zaplať cenu pole** (pokud ji má). Nemůžeš-li zaplatit hned, na pole nejdeš.
-4. Dostaneš efekt pole i efekt v **sekci agenta** na zahrané kartě, v libovolném pořadí. Sekci odhalení karty teď ignoruješ.
-5. Je-li pole frakce, posuneš si navíc kostku o **1 vliv** nahoru.
-6. Je-li pole **bojové** (poušť a zkřížené meče), můžeš poslat jednotky do **střetu**: všechny, které jsi v tomto tahu získal, a ještě **až 2 z pevnosti**. Ostatní jednotky jdou do pevnosti.
+1. **Zahrání karty:** Zahraj **jednu kartu** z ruky lícem nahoru před sebe.
+2. **Ikona a volné pole:** Na kartě vyber **jednu ikonu agenta**. Pošli agenta na **volné pole** plánu, které má v levém horním rohu stejnou ikonu. Na obsazené pole poslat agenta nelze.
+3. **Cena pole:** **Zaplať cenu pole** (pokud ji má). Nemůžeš-li zaplatit hned, na pole nejdeš.
+4. **Efekt pole a karty:** Dostaneš efekt pole i efekt v **sekci agenta** na zahrané kartě, v libovolném pořadí. Sekci odhalení karty teď ignoruješ.
+5. **Pole frakce:** Je-li pole frakce, posuneš si navíc kostku o **1 vliv** nahoru.
+6. **Bojové pole:** Je-li pole **bojové** (poušť a zkřížené meče), můžeš poslat jednotky do **střetu**: všechny, které jsi v tomto tahu získal, a ještě **až 2 z pevnosti**. Ostatní jednotky jdou do pevnosti.
 
-🗣️ „Karta bez ikony agenta se v tahu agentem zahrát nedá, jde jen odhalit.“
-
-🔴 **Častá chyba:** zapomenout, že pole musí být **volné** a že ikona karty musí **sedět s ikonou pole**. Šipka na kartě nebo poli znamená **cenu**: nemusíš ji platit, ale pak nedostaneš ani efekt za šipkou.
+- **Karta bez ikony:** 🗣️ „Karta bez ikony agenta se v tahu agentem zahrát nedá, jde jen odhalit.“
+- **Volné pole a šipka:** 🔴 **Častá chyba:** zapomenout, že pole musí být **volné** a že ikona karty musí **sedět s ikonou pole**. Šipka na kartě nebo poli znamená **cenu**: nemusíš ji platit, ale pak nedostaneš ani efekt za šipkou.
 
 💡 Ukaž hned jedno pole s cenou, například Konspirace (4 koření za 1 vliv u imperátora, 5 solárů, 2 jednotky a kartu intrik).
 
 ### Blok 3 · Tah odhalení a nákup karet
 
-🗣️ „Až nemáš agenty (nebo už nechceš žádného poslat), **odhalíš**. Všechny karty, které ti zůstaly v ruce, položíš lícem nahoru před sebe.“
+- **Tah odhalení:** 🗣️ „Až nemáš agenty (nebo už nechceš žádného poslat), **odhalíš**. Všechny karty, které ti zůstaly v ruce, položíš lícem nahoru před sebe.“
 
 **Tah odhalení** v krocích:
 
 1. **Odhal** všechny zbývající karty z ruky.
-2. Vyhodnoť jejich **sekce odhalení**, v libovolném pořadí.
-3. Počítej **přízeň** (nahoře na kartách): za ni **kupuješ nové karty** do svého balíčku z imperiální řady nebo ze stálé zásoby (Spojenci z Arrakisu, Koření musí proudit). Cena karty je vpravo nahoře. Můžeš koupit kolik chceš, přízeň ale neuložíš: co neutratíš, propadne.
-4. Spočítej **sílu pro střet**: každá tvá jednotka ve střetu má sílu 2 a každý **meč** na odhalených kartách přidá 1. Aby měl hráč nějakou sílu, musí mít ve střetu **aspoň jednu jednotku**. Ukazatel boje posuň na součet.
+2. **Sekce odhalení:** Vyhodnoť jejich **sekce odhalení**, v libovolném pořadí.
+3. **Přízeň a nákup:** Počítej **přízeň** (nahoře na kartách): za ni **kupuješ nové karty** do svého balíčku z imperiální řady nebo ze stálé zásoby (Spojenci z Arrakisu, Koření musí proudit). Cena karty je vpravo nahoře. Můžeš koupit kolik chceš, přízeň ale neuložíš: co neutratíš, propadne.
+4. **Síla pro střet:** Spočítej **sílu pro střet**: každá tvá jednotka ve střetu má sílu 2 a každý **meč** na odhalených kartách přidá 1. Aby měl hráč nějakou sílu, musí mít ve střetu **aspoň jednu jednotku**. Ukazatel boje posuň na součet.
 5. **Úklid:** všechny zahrané i odhalené karty jdou na tvůj odkládací balíček. Nově koupené karty tam leží také. Zamíchají se až ve chvíli, kdy dojde dobírací balíček.
 
-🗣️ „Koupená karta nepůjde zahrát hned. Přijde na řadu, až se ti znovu zamíchá odkládací balíček.“
-
-🔴 **Častá chyba:** myslet si, že přízeň lze šetřit na příští kolo. Nelze. A také: odhalené karty nedávají žádné agenty, jen přízeň a meče.
+- **Koupená karta:** 🗣️ „Koupená karta nepůjde zahrát hned. Přijde na řadu, až se ti znovu zamíchá odkládací balíček.“
+- **Přízeň nejde šetřit:** 🔴 **Častá chyba:** myslet si, že přízeň lze šetřit na příští kolo. Nelze. A také: odhalené karty nedávají žádné agenty, jen přízeň a meče.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 4 · Boj, tvůrci a konec kola
 
-🗣️ „Když všichni odhalili, přijde **boj**. Postupně od prvního hráče může každý, kdo má ve střetu aspoň jednu jednotku, zahrát **karty intrik typu boj** (přidají sílu nebo mění situaci), nebo **pasovat**. Boj se vyhodnotí, až všichni pasují za sebou.“
-
-🗣️ „Kdo má nejvyšší sílu, bere horní odměnu z karty střetu, druhý bere druhou. Ve **čtyřech hráčích** dostane třetí odměnu i třetí v pořadí. Kdo má sílu 0, nedostane nic.“
-
-- Při **remíze na prvním místě** nikdo nevyhrává: remizující hráči dostanou odměnu za druhé místo. Remizující na druhém místě dostanou odměnu za třetí místo, remizující na třetím nedostanou nic.
-- Některé karty střetu dávají **ovládnutí** města (Arrakén, Kartágo, Imperiální pánev). Vítěz položí svůj **ukazatel ovládnutí** na vlajku pod polem a pak dostává bonus, kdykoli na pole někdo pošle agenta (1 solár za Arrakén a Kartágo, 1 koření za Imperiální pánev).
-- Po boji si všichni vezmou jednotky ze střetu zpět **do zásoby** (ne do pevnosti) a ukazatele boje se vrátí na 0.
-
-🗣️ „Pak se **koření rodí**: na každé z polí s ikonou **tvůrce** (Velká rovina, Pánev Hagga, Imperiální pánev), na kterém nestojí agent, přibude 1 koření z banky navíc. Kdo tam příště pošle agenta, vezme si i to.“
-
-🗣️ „Na konci kola vrátí všichni agenty a mentata, žeton prvního hráče jde po směru hodinových ručiček a začíná další kolo.“
-
-**Konec hry** nastane ve fázi vyhodnocení kola, když má někdo **10 a více bodů** nebo **došel balíček střetu**. Nejdřív se zahrají karty intrik typu konec hry, pak vyhrává nejvíc bodů. Remíza se rozhoduje v tomto pořadí: koření, soláry, voda, jednotky v pevnostech.
+- **Boj:** 🗣️ „Když všichni odhalili, přijde **boj**. Postupně od prvního hráče může každý, kdo má ve střetu aspoň jednu jednotku, zahrát **karty intrik typu boj** (přidají sílu nebo mění situaci), nebo **pasovat**. Boj se vyhodnotí, až všichni pasují za sebou.“
+- **Odměny za střet:** 🗣️ „Kdo má nejvyšší sílu, bere horní odměnu z karty střetu, druhý bere druhou. Ve **čtyřech hráčích** dostane třetí odměnu i třetí v pořadí. Kdo má sílu 0, nedostane nic.“
+- **Remíza ve střetu:** Při **remíze na prvním místě** nikdo nevyhrává: remizující hráči dostanou odměnu za druhé místo. Remizující na druhém místě dostanou odměnu za třetí místo, remizující na třetím nedostanou nic.
+- **Ovládnutí města:** Některé karty střetu dávají **ovládnutí** města (Arrakén, Kartágo, Imperiální pánev). Vítěz položí svůj **ukazatel ovládnutí** na vlajku pod polem a pak dostává bonus, kdykoli na pole někdo pošle agenta (1 solár za Arrakén a Kartágo, 1 koření za Imperiální pánev).
+- **Po boji:** Po boji si všichni vezmou jednotky ze střetu zpět **do zásoby** (ne do pevnosti) a ukazatele boje se vrátí na 0.
+- **Tvůrci:** 🗣️ „Pak se **koření rodí**: na každé z polí s ikonou **tvůrce** (Velká rovina, Pánev Hagga, Imperiální pánev), na kterém nestojí agent, přibude 1 koření z banky navíc. Kdo tam příště pošle agenta, vezme si i to.“
+- **Vyhodnocení kola:** 🗣️ „Na konci kola vrátí všichni agenty a mentata, žeton prvního hráče jde po směru hodinových ručiček a začíná další kolo.“
+- **Konec hry:** nastane ve fázi vyhodnocení kola, když má někdo **10 a více bodů** nebo **došel balíček střetu**. Nejdřív se zahrají karty intrik typu konec hry, pak vyhrává nejvíc bodů. Remíza se rozhoduje v tomto pořadí: koření, soláry, voda, jednotky v pevnostech.
 
 ⏸️ Pauza na otázky.
 
@@ -353,7 +342,7 @@ Vítězné body se berou:
 
 🗣️ „První rozšíření přidává dvě nové mocnosti: planetu Iks s technologiemi a společnost CHOAM s přepravní lodí.“
 
-- **Příprava:** desku CHOAM polož do pravého horního rohu plánu přes pole Landsraad a CHOAM, desku Iks vedle plánu. 18 dílků technologií zamíchej lícem dolů do tří sloupců po šesti a horní dílek každého otoč. Nové karty střetu zamíchej ke starým, balíček je zase 10 karet (1 × stupeň I, 5 × stupeň II, 4 × stupeň III). Nové karty intrik a impéria přimíchej do balíčků, 6 nových vůdců k ostatním. Každý hráč dostane dvě bitevní lodě do zásoby a disk přepravní lodě na spodní pole počítadla přepravy.
+- **Příprava Vzestupu Iksu:** desku CHOAM polož do pravého horního rohu plánu přes pole Landsraad a CHOAM, desku Iks vedle plánu. 18 dílků technologií zamíchej lícem dolů do tří sloupců po šesti a horní dílek každého otoč. Nové karty střetu zamíchej ke starým, balíček je zase 10 karet (1 × stupeň I, 5 × stupeň II, 4 × stupeň III). Nové karty intrik a impéria přimíchej do balíčků, 6 nových vůdců k ostatním. Každý hráč dostane dvě bitevní lodě do zásoby a disk přepravní lodě na spodní pole počítadla přepravy.
 - **Technologie:** získá se jen ikonou *Získání technologie*. Vybereš jeden otevřený dílek, zaplatíš cenu v koření a otevře se další v tom sloupci. Slevu dávají ikony -1 a -2 (nekombinují se mezi sebou) a *vyjednavači* (každý vrácený = sleva 1 koření). Některé technologie lze použít jen jednou za kolo (otočíš je lícem dolů).
 - **Počítadlo přepravy:** při ikoně přepravní lodě ji buď posuneš o pole výš, nebo se vrátíš dolů a vezmeš si odměny z pole, kde stojí, i ze všech polí pod ním: technologii se slevou 2; dvě jednotky a vliv; buď 5 solárů (a každý soupeř 1 solár z dividend), nebo 2 koření.
 - **Bitevní lodě:** síla 3, po střetu se vracejí do pevnosti (ne do zásoby), nejvýš dvě nasazené. Kdo vyhraje střet s bitevní lodí, musí jí ovládnout jedno město (Arrakén, Kartágo nebo Imperiální pánev) do konce boje v dalším kole.
@@ -365,22 +354,22 @@ Vítězné body se berou:
 
 🗣️ „Druhé rozšíření přináší Bene Tleilax: geneticky upravené bytosti, které si kupuješ za biologické vzorky.“
 
-- **Příprava:** 30 karet impéria zamíchej do balíčku před stavbou imperiální řady. Desku Bene Tleilax polož nad imperiální řadu, na čtvrté pole počítadla Tleilaxu 2 koření. Každý hráč dostane dva disky (počítadlo Tleilaxu a výzkumu, obojí na první pole), žeton rodové atomové zbraně a vymění obě karty Duna, pouštní planeta za dvě karty Experimenty. Překryvová destička Výzkumná stanice překryje původní pole. Řada Tleilaxu obsahuje dvě odhalené karty Tleilaxu a kartu stálé zásoby Obnovené jednotky.
+- **Příprava Nesmrtelnosti:** 30 karet impéria zamíchej do balíčku před stavbou imperiální řady. Desku Bene Tleilax polož nad imperiální řadu, na čtvrté pole počítadla Tleilaxu 2 koření. Každý hráč dostane dva disky (počítadlo Tleilaxu a výzkumu, obojí na první pole), žeton rodové atomové zbraně a vymění obě karty Duna, pouštní planeta za dvě karty Experimenty. Překryvová destička Výzkumná stanice překryje původní pole. Řada Tleilaxu obsahuje dvě odhalené karty Tleilaxu a kartu stálé zásoby Obnovené jednotky.
 - **Karty Tleilaxu** se kupují za **biologické vzorky** (kostky jednotek na regenerační nádrž Axolotl), ne za přízeň.
 - **Počítadlo výzkumu** (žeton se hýbe jen doprava) vede k ikonám *genetického pokroku*; počítadlo Tleilaxu dává bonusy a vítězný bod.
 - **Implantát:** kartu s tímto klíčovým slovem zahraješ společně s druhou kartou, ikonu agenta vybereš z jedné z nich a získáš efekty obou.
 - **Rodová atomová zbraň:** jednou za hru zahodíš celou imperiální řadu a nahradíš ji novou.
-- **Varianta:** hra do **11 bodů** (ve čtyřech začnete na 0 a hrajete do 10). S epickou variantou z rozšíření Vzestup Iksu hráči nenahrazují základní karty kartou Vláda nad kořením, ale dají ji na odkládací balíček.
+- **Hra do 11 bodů:** hra do **11 bodů** (ve čtyřech začnete na 0 a hrajete do 10). S epickou variantou z rozšíření Vzestup Iksu hráči nenahrazují základní karty kartou Vláda nad kořením, ale dají ji na odkládací balíček.
 - **Sólo:** 4 nové karty rodu Hagal (tři nové Kartágo a Výzkumná stanice); pravidla se nevztahují na hru dvou hráčů.
 
 ### Rodové linie (Bloodlines)
 
 🗣️ „Třetí rozšíření přidává imperiální sardaukary a iksanské technologie.“
 
-- **Se základní hrou** se použije jen část: pět sardaukarských velitelů položíš na pole Konspirace, Bohatství, Zakřivený prostor, Nejvyšší rada a Povolání záloh, odložíš dvě dovednosti „Zuřivý“, nové karty střetu přeskočíš a odložíš všechny komponenty modulu CHOAM a karty určené jen pro Povstání (viz rámeček na s. 3 pravidel). Odkládá se 5 karet intrik, 7 karet impéria a 3 vůdci (jmenovitě v rámečku). Ve čtyřech hráčích dej šestého velitele do Řečnické síně.
+- **Příprava Rodových linií:** se základní hrou se použije jen část: pět sardaukarských velitelů položíš na pole Konspirace, Bohatství, Zakřivený prostor, Nejvyšší rada a Povolání záloh, odložíš dvě dovednosti „Zuřivý“, nové karty střetu přeskočíš a odložíš všechny komponenty modulu CHOAM a karty určené jen pro Povstání (viz rámeček na s. 3 pravidel). Odkládá se 5 karet intrik, 7 karet impéria a 3 vůdci (jmenovitě v rámečku). Ve čtyřech hráčích dej šestého velitele do Řečnické síně.
 - **Sardaukarský velitel:** když pošleš agenta na pole se sardaukarem, můžeš zaplatit 2 soláry, najmout ho a vzít si jednu *dovednost velitele*. Je to jednotka se silou 2; po boji se vrací do zásoby. Dovednosti platí jen tehdy, když máš ve střetu aspoň jednoho velitele, a každou lze použít jednou za kolo.
 - **Modul technologie:** deska Iksanského velvyslanectví s 18 dílky technologií (sleva 1 koření za křeslo v Nejvyšší radě). Lze kombinovat s technologiemi z rozšíření Vzestup Iksu. Pro základní hru se odkládají dílky Pokročilá datová analýza, Zakázané zbraně, Letka ornitoptér, Věznice a Sledovací drony.
-- **Další novinky:** špión v utajení, ikona Velení (6+) pro tah odhalení, upřesněné pravidlo univerzální ikony bitvy na konci hry, noví vůdci.
+- **Novinky Rodových linií:** špión v utajení, ikona Velení (6+) pro tah odhalení, upřesněné pravidlo univerzální ikony bitvy na konci hry, noví vůdci.
 - **Pro 1 a 2 hráče:** nové karty rodu Hagal a rivalové; ve hře dvou rival technologie ignoruje.
 
 ### Povstání (Uprising) jen jako související hra
@@ -402,25 +391,24 @@ Základní pravidla jsou pro 3 až 4 hráče. Pro 1 nebo 2 hráče slouží **ka
 
 🗣️ „Rod Hagal je třetí soupeř, který nestaví balíček a nesbírá body. Jen vysílá agenty na pole a bojuje ve střetech, aby vám komplikoval život.“
 
-- **Příprava:** vyberte rodu Hagal barvu a dejte po jedné kostce na spodní políčko každého počítadla vlivu, zbytek kostek do zásoby. Rod Hagal začíná **bez jednotek** v pevnosti. Z balíčku rodu Hagal vyřaďte tři karty označené „1H“ vpravo nahoře, zbytek zamíchejte a položte ho k jeho zásobě i s agenty.
-- **Průběh:** rod Hagal hraje **po každém tahu agentem prvního hráče**, dokud mu zbývají agenti. Počet jeho tahů v kole se tak může lišit podle toho, kolik tahů agentem zahraje první hráč (třeba když má jen jeden z lidí mistra meče).
-- **Jeho tah agentem:** otoč horní kartu balíčku rodu Hagal. Karta určí pole, na které pošle agenta. Je-li obsazené, kartu ignoruj a otoč další. Cenu ani efekt pole **ignoruj**, vyhodnoť jen to, co je na kartě: posun na počítadle vlivu dané frakce (bez bonusu, ale může vytvořit alianci), a za každých zobrazených jednotek jednu jednotku ze zásoby (na bojovém poli jdou do střetu, jinak do pevnosti). Kdykoli pošle agenta na bojové pole, pošle do střetu **dvě jednotky z pevnosti** (nebo kolik má).
+- **Příprava rodu Hagal:** vyberte rodu Hagal barvu a dejte po jedné kostce na spodní políčko každého počítadla vlivu, zbytek kostek do zásoby. Rod Hagal začíná **bez jednotek** v pevnosti. Z balíčku rodu Hagal vyřaďte tři karty označené „1H“ vpravo nahoře, zbytek zamíchejte a položte ho k jeho zásobě i s agenty.
+- **Kdy hraje rod Hagal:** rod Hagal hraje **po každém tahu agentem prvního hráče**, dokud mu zbývají agenti. Počet jeho tahů v kole se tak může lišit podle toho, kolik tahů agentem zahraje první hráč (třeba když má jen jeden z lidí mistra meče).
+- **Tah rodu Hagal:** otoč horní kartu balíčku rodu Hagal. Karta určí pole, na které pošle agenta. Je-li obsazené, kartu ignoruj a otoč další. Cenu ani efekt pole **ignoruj**, vyhodnoť jen to, co je na kartě: posun na počítadle vlivu dané frakce (bez bonusu, ale může vytvořit alianci), a za každých zobrazených jednotek jednu jednotku ze zásoby (na bojovém poli jdou do střetu, jinak do pevnosti). Kdykoli pošle agenta na bojové pole, pošle do střetu **dvě jednotky z pevnosti** (nebo kolik má).
 - **Karta Těžba koření:** postupuj podle karty. Poslal-li agenta těžit, odstraň vše nahromaděné koření z pole (ve hře dvou ho vrať do banky).
-- **Boj:** na začátku fáze Boj otoč za rod Hagal horní kartu balíčku a přičti k jeho síle **jen ikony mečů** z karty. Pak mohou lidé zahrát karty boje.
-- **Omezení:** rod Hagal nikdy nezíská ovládnutí pole, ale když vyhraje střet o pole, které ovládá někdo jiný, jeho ukazatel ovládnutí se odstraní.
+- **Boj rodu Hagal:** na začátku fáze Boj otoč za rod Hagal horní kartu balíčku a přičti k jeho síle **jen ikony mečů** z karty. Pak mohou lidé zahrát karty boje.
+- **Omezení rodu Hagal:** rod Hagal nikdy nezíská ovládnutí pole, ale když vyhraje střet o pole, které ovládá někdo jiný, jeho ukazatel ovládnutí se odstraní.
 
 Karty rodu Hagal se zamíchají, kdykoli dojdou nebo se otevře karta Zamíchání. Vítěz je ten ze dvou lidí, kdo má nejvíc bodů.
 
 ### Hra jednoho hráče (sólo)
 
-🗣️ „Tři rody, jeden vítěz. Ty a dva automatickí protivníci chcete totéž: podporu frakcí a koření. Jakmile kdokoli z vás má 10 bodů, hra končí. A ty můžeš prohrát.“
-
-- **Příprava:** vyber dva vůdce pro protivníky (u nich platí jen schopnost pečetního prstenu; protivníci nesmějí hrát za Paula Atreida ani Helenu Richese). Pro první hru pravidla doporučují hraběte Memnona Thorvalda a Glossu „Bestii“ Rabbana. Každý protivník dostane barvu, po jedné kostce na spodek každého počítadla vlivu, dva agenty a svého mistra meče, který se vloží do balíčku střetu (počet karet střetu nad ním podle obtížnosti). Z balíčku rodu Hagal vyřaď karty označené „2H“ (kartu Zamíchání a tři karty Arrakénu). Protivník po tvé levé ruce dostane žeton prvního hráče. Ty i protivníci začínáte s 1 vodou.
+- **Prohra v sólu:** 🗣️ „Tři rody, jeden vítěz. Ty a dva automatickí protivníci chcete totéž: podporu frakcí a koření. Jakmile kdokoli z vás má 10 bodů, hra končí. A ty můžeš prohrát.“
+- **Příprava sóla:** vyber dva vůdce pro protivníky (u nich platí jen schopnost pečetního prstenu; protivníci nesmějí hrát za Paula Atreida ani Helenu Richese). Pro první hru pravidla doporučují hraběte Memnona Thorvalda a Glossu „Bestii“ Rabbana. Každý protivník dostane barvu, po jedné kostce na spodek každého počítadla vlivu, dva agenty a svého mistra meče, který se vloží do balíčku střetu (počet karet střetu nad ním podle obtížnosti). Z balíčku rodu Hagal vyřaď karty označené „2H“ (kartu Zamíchání a tři karty Arrakénu). Protivník po tvé levé ruce dostane žeton prvního hráče. Ty i protivníci začínáte s 1 vodou.
 - **Obtížnost:** „Žoldák“ (nováček), „Sardaukar“ (veterán) a „Mentat“ (expert) se liší počátečními zdroji a jednotkami protivníků, počtem karet střetu nad jejich mistrem meče a také cenou pole Mentat (u těžších úrovní 5 solárů místo 2). Žoldák: dodatečné zdroje 1 solár a 1 koření, protivníci nemají jednotky v pevnosti, nad jejich mistry meče je 5 karet střetu. Sardaukar: pole Mentat stojí 5 solárů, protivníci mají 3 jednotky v pevnosti a navíc 1 kartu intrik, nad mistry meče jsou 4 karty. Mentat: totéž, ale nad mistry meče jsou 3 karty. Nejtěžší úroveň Kwisatz Haderach (expert+) přidává: nesmíš získat mistra meče.
-- **Tahy:** ty a protivníci se střídáte v tazích agentem, dokud vám zbývají agenti. Postup protivníka je stejný jako ve hře dvou, ale pokud pošle agenta pomocí karty Těžba koření, vezme si všechno koření na poli (základní i bonusové).
-- **Boj:** protivníci dostávají odměnu za 1. i 2. místo, včetně odměn, které by si z polí jinak nevzali: vítězné body, vliv u frakcí, soláry, koření, vodu a karty intrik. Mohou také ovládnout pole a získat mentata.
+- **Tahy protivníků:** ty a protivníci se střídáte v tazích agentem, dokud vám zbývají agenti. Postup protivníka je stejný jako ve hře dvou, ale pokud pošle agenta pomocí karty Těžba koření, vezme si všechno koření na poli (základní i bonusové).
+- **Boj protivníků:** protivníci dostávají odměnu za 1. i 2. místo, včetně odměn, které by si z polí jinak nevzali: vítězné body, vliv u frakcí, soláry, koření, vodu a karty intrik. Mohou také ovládnout pole a získat mentata.
 - **Utrácení zdrojů:** kdykoli má protivník dost zdrojů, vymění je za vítězný bod: 1 bod za 3 karty intrik, 3 vody, 7 solárů nebo 7 koření.
-- **Doplňková pravidla:** mistr meče protivníků (dostanou ho hned, jakmile se otočí karta střetu nad ním); karta intrik Ovládnutí trhu (jako by měl každý protivník dvě karty Koření musí proudit); na expertní úrovni jsou opatrnější při posílání jednotek do střetu stupně I a II; při volbě frakce vybere tu, kde má nejmenší vliv.
+- **Mistr meče protivníků a další:** mistr meče protivníků (dostanou ho hned, jakmile se otočí karta střetu nad ním); karta intrik Ovládnutí trhu (jako by měl každý protivník dvě karty Koření musí proudit); na expertní úrovni jsou opatrnější při posílání jednotek do střetu stupně I a II; při volbě frakce vybere tu, kde má nejmenší vliv.
 
 ### Další režimy z rozšíření
 

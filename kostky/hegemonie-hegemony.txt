@@ -1,0 +1,99 @@
+# Hegemonie: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+1 = 1 · Příprava
+2 = 2 · Akce
+3 = 3 · Produkce
+4 = 4 · Hlasování
+5 = 5 · Bodování
+K = Konec hry
+
+## Čím: Co řeším
+Z = Zákony a politiky
+V = Vliv a hlasy
+D = Dělníci a firmy
+B = Blahobyt a potřeby
+O = Zboží a obchod
+P = Peníze, daně a úvěry
+L = Legitimita a události
+M = Vítězné body
+- = Průběh hry
+
+## Kdo: Třída | Moje třída
+P = Pracující třída
+K = Kapitalistická třída
+S = Střední třída | S3
+T = Stát | S4
+
+## Rozšíření
+S3 = Střední třída (3–4 hráči)
+S4 = Stát (4 hráči)
+AP = Automatizovaní protivníci
+KP = Krizový plán
+AU = Alternativní události
+SA = Skrytá agenda
+AK = Akční karty
+
+## Pravidla
+Cíl hry: 5 K | M | *
+Vítězné body: 4 5 K | M Z | *
+Kolo: 1 2 3 4 5 | - | *
+Fáze přípravy: 1 | D B P | *
+Fáze akcí: 2 | - | *
+Fáze produkce: 3 | D P B | *
+Fáze hlasování: 4 | Z V | *
+Fáze bodování: 5 | M | *
+Politiky: 2 4 | Z | *
+Fiskální politika: 3 | Z P D | *
+Trh práce: 2 3 | Z D | *
+Zdanění: 3 | Z P | *
+Zdravotní péče: 2 | Z B | P S
+Vzdělávání: 2 | Z B | P S
+Zahraniční obchod: 2 | Z O | *
+Imigrace: 1 | Z D | P S
+Návrh zákona: 2 4 | Z V | *
+Doplnění sáčku: 4 | V | *
+Losování hlasů: 4 | V | *
+Utrácení vlivu: 4 | V | *
+Výsledek hlasování: 4 | Z V M | *
+Body za podporu zákona: 4 | V M | *
+Produkce zboží a služeb: 3 | D O P | *
+Úvěr: 1 3 | P | *
+Pokrytí potřeb: 3 | B O P | P S
+Placení daní: 3 | P | P S K
+Kontrola MMF: 3 | P Z L | *
+Limity skladů: 2 3 | O | K S T
+Úloha pracujících: 2 | D B | P
+Základní akce pracujících: 2 | D B O V Z | P
+Volné akce pracujících: 2 | B D M | P
+Odborové organizace: 5 | D V M | P
+Jídlo pro dělníky: 3 | B | P
+Konec hry pracujících: K | Z P M | P
+Úloha kapitalistů: 2 5 | D P O | K
+Základní akce kapitalistů: 2 | D O P V Z | K
+Volné akce kapitalistů: 2 | O D P | K
+Minimální mzda: 2 4 | D Z | K S
+Bezcelní zóna: 2 | O | K
+Daně kapitalistů: 3 | P D | K
+Konec hry kapitalistů: K | Z O P M | K
+Úloha střední třídy: 2 | D B O | S | S3
+Základní akce střední třídy: 2 | D O B V Z | S | S3
+Volné akce střední třídy: 2 | B O D | S | S3
+Nákup od sebe: 2 | O B | S | S3
+Blahobyt střední třídy: 1 5 | B | S | S3
+Konec hry střední třídy: K | Z O P M | S | S3
+Úloha státu: 2 5 | D L P | T | S4
+Legitimita: 2 5 | L M | T | S4
+Základní akce státu: 2 | L V P O Z | T | S4
+Volné akce státu: 2 | D P | T | S4
+Události: 2 5 | L Z M | T | S4
+Stát při hlasování: 4 | V | T | S4
+Konec hry státu: K | O P V M | T | S4
+Kontrola úvěrů: K | P M | *
+Remíza: K | M | *
+Automatizovaní protivníci: 2 | - | P K S | AP
+Krizový plán: 3 | P Z L | * | KP
+Alternativní události: 2 | L M | * | AU S4
+Skrytá agenda: 2 4 5 K | M | * | SA
+Akční karty: 2 | - | * | AK
