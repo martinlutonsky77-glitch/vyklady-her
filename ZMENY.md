@@ -58,3 +58,4 @@
 | 26. 12. 2026 | 7642af0 | Vydání č. 53: obrázky u 12 her (The 7th Citadel, Aeon Trespass: Odyssey, Argent: The Consortium, Circadians: First Light, Darkest Night, Descent: Legends of the Dark, Edge of Darkness, Euphoria, Kingdom Rush: Trhlina v čase, Letopisy Západního království, Mars: Teraformace – Expedice Ares, Arydia – schéma) a Mythwind – zatím komiks |
 | 26. 12. 2026 | d7461d0 | Vydání č. 54: obrázky u 7 her (Mythwind – schéma, Na ploutvích, Shadows of Kilforth, Spící bohové: Pod neznámým nebem, Sword & Sorcery: Ancient Chronicles, Star Wars: Shatterpoint, Star Wars Villainous) |
 | 26. 12. 2026 | 2edcdac | Vydání č. 55: obrázky u 2 her (Star Wars: Outer Rim, Star Wars: Imperial Assault – vlastní kresby) |
+| 26. 12. 2026 | c618038 | Vydání č. 56: Válka o Prsten – záložka Krok za krokem (98 pravidel včetně čtyř rozšíření); pravidla ve výkladu rozdělená a pojmenovaná, doplněný přehled fází kola a posily z pomocné karty. |
