@@ -96,6 +96,8 @@ U každé hry z výběru:
 | obsession-posedlost | 31 → 1 | 28. 12. 2026 | česká pravidla: tah má 8 kroků, karty vítězných bodů 3/4/5, 5 karet cílů, zástupy sluhů; oba obrázky překreslit |
 | cthulhu-temne-casy | 30 → 19 | 28. 12. 2026 | česká ani celá finální pravidla nenalezena; brány se zavírají a otevírají, ikony bodů, revenant |
 | this-war-of-mine-deskova-hra | 30 → 1 | 28. 12. 2026 | český Deník, errata a pravidla rozšíření: hod za vodu, karty poslední záchrany, smrt ve skupině, boj |
+| zombicide-cerny-mor-black-plague | 37 → 1 | 28. 12. 2026 | revidovaná česká pravidla: zásah do svých, nekromanti, dorovnání skupin zombií, dračí oheň; oba obrázky mají staré pojmy |
+| tainted-grail-pad-avalonu-the-fall-of-avalon | 35 → 1 | 28. 12. 2026 | česká pravidla 1.x a errata, opravená tabulka rozdílů 1.x a 2.0; oba obrázky mají staré pojmy |
 
 Výběr k obrázkům (FRONTA) je projitý celý; Poslední holka a Břink! V katakombách se hledaly už při doplňování rozšíření.
 
