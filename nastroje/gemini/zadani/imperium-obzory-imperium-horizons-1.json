@@ -1,0 +1,38 @@
+{
+  "hra": "Imperium: Obzory (Imperium: Horizons)",
+  "styl": "starověké civilizace, teplá okrová, pískovcová a tlumená modrozelená, pergamen a dřevo",
+  "rekvizity": "jeden hráč, bojovník s hnědými copánky a kožešinou na ramenou (vždy stejný) u dřevěného stolu; karty s obrázky bez textu; bílé kulaté žetony akce a černé kulaté žetony vyčerpání",
+  "alt": "Komiks Imperium: Obzory – první tah: ruka, akce, aktivační schopnost, nabídka, úklid a prázdný balíček",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Hráč drží v ruce pět karet, před ním na stole jedna karta s žetony.",
+      "veta": "Máš 5 karet, 3 žetony akce a 5 žetonů vyčerpání."
+    },
+    {
+      "nadpis": "Akce",
+      "videt": "Hráč jednou rukou odebírá bílý žeton ze stavové karty a druhou vykládá kartu.",
+      "veta": "Za žeton akce zahraješ 1 kartu a vyhodnotíš její text."
+    },
+    {
+      "nadpis": "Aktivační schopnost",
+      "videt": "Detail ruky, která pokládá jeden černý žeton na vyloženou kartu.",
+      "veta": "Žeton vyčerpání spustí schopnost Aktivuj na kartě."
+    },
+    {
+      "nadpis": "Nabídka",
+      "videt": "Pět karet v řadě, ruka si bere jednu z nich i s mincí, která na ní leží.",
+      "veta": "Nárokováním vezmeš kartu z nabídky, žetony na ní i Nepokoje pod ní."
+    },
+    {
+      "nadpis": "Úklid",
+      "videt": "Hráč pokládá jednu minci na kartu v řadě karet a druhou rukou dobírá z balíčku.",
+      "veta": "Polož 1 rozvoj do nabídky, vrať si žetony a dober do 5 karet."
+    },
+    {
+      "nadpis": "Prázdný balíček",
+      "videt": "Hráč míchá karty z odhazovacího balíčku, vedle leží černý žeton na malém balíčku.",
+      "veta": "Barbar přidá kartu národa za žeton vyčerpání a balíček zamíchá."
+    }
+  ]
+}

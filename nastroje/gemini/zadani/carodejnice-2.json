@@ -1,0 +1,48 @@
+{
+  "hra": "Čarodějnice! (Witchcraft!)",
+  "styl": "útulný pohádkový les a dřevěná chaloupka, teplé tlumené barvy, zelená, fialová a zlatá",
+  "rekvizity": "jedna hráčka s hnědými copy ve fialovém svetru (vždy stejná) u dřevěného stolu; karty čarodějnic s fialovým rubem; karty misí s lesními obrázky",
+  "alt": "Schéma kola Čarodějnice! – šest fází od zahrání čarodějnic po úklid",
+  "schema": {
+    "nadpis": "Jedno kolo v šesti fázích",
+    "usporadani": "šest očíslovaných rámečků ve dvou řadách po třech, pod nimi jeden široký rámeček bez čísla",
+    "ramecky": [
+      {
+        "nadpis": "1 Zahrání čarodějnic",
+        "text": "Zahraj, kolik chceš. Každou odhal, nebo skryj.",
+        "videt": "karty čarodějnic"
+      },
+      {
+        "nadpis": "2 Přijetí mise",
+        "text": "Přijmi jednu misi a odkryj její výzvy.",
+        "videt": "svitek"
+      },
+      {
+        "nadpis": "3 Zbytek ruky",
+        "text": "Zahraj všechny zbylé čarodějnice.",
+        "videt": "vějíř karet"
+      },
+      {
+        "nadpis": "4 Vyhodnocení mise",
+        "text": "Zaplať silou výzvy a pak misi.",
+        "videt": "kotlík"
+      },
+      {
+        "nadpis": "5 Proces?",
+        "text": "Pokračuj, nebo se podrob procesu.",
+        "videt": "váhy"
+      },
+      {
+        "nadpis": "6 Úklid",
+        "text": "Odhalené dej do žaláře, skryté odhoď a dober 5 karet.",
+        "videt": "mříž žaláře"
+      },
+      {
+        "nadpis": "Pozor na porážku",
+        "text": "První nezvládnutá mise hru neukončí, druhá ano.",
+        "videt": "zhaslá svíčka"
+      }
+    ],
+    "sipky": "přesně čtyři šipky: 1 → 2, 2 → 3 v horní řadě a 4 → 5, 5 → 6 ve spodní řadě; mezi řadami žádná šipka není"
+  }
+}

@@ -1,38 +1,38 @@
 {
   "hra": "Obsession (Posedlost)",
   "styl": "viktoriánské anglické sídlo, tlumená zelená, krémová a starorůžová, jemný akvarel",
-  "rekvizity": "paní domu v tmavě zelených šatech s hnědým drdolem (vždy stejná); komorník v černém fraku a komorná v černých šatech s bílou zástěrou; čtvercové dlaždice s obrázky pokojů a zahrad bez textu",
-  "alt": "Komiks Obsession – první tah: výběr akce, hosté, obsluha, přízně, nákup dlaždice a úklid",
+  "rekvizity": "paní domu v tmavě zelených šatech s hnědým drdolem (vždy stejná); komorník v černém fraku a komorná v černých šatech s bílou zástěrou; čtvercové dílky s obrázky pokojů a zahrad bez textu",
+  "alt": "Komiks Obsession – první tah: aktivita, hosté, služebnictvo, přínos, nákup dílku a úklid",
   "komiks": [
     {
-      "nadpis": "Vyber akci",
-      "videt": "Paní domu si vybírá jednu dlaždici s růžovou zahradou z řady pěti dlaždic.",
-      "veta": "Vyber dlaždici, na kterou ti stačí pověst."
+      "nadpis": "Aktivita",
+      "videt": "Paní domu si vybírá jeden dílek s růžovou zahradou z řady pěti dílků.",
+      "veta": "Vyber dílek, na který ti stačí reputace."
     },
     {
-      "nadpis": "Pozvi hosty",
+      "nadpis": "Pozvání hostů",
       "videt": "Paní domu vítá u dveří sídla elegantní dámu a pána v cylindru.",
-      "veta": "Z ruky zahraj hosty, které dlaždice žádá."
+      "veta": "Z ruky zahraj přesně ty hosty, které dílek žádá."
     },
     {
-      "nadpis": "Obsluha",
+      "nadpis": "Služebnictvo",
       "videt": "Komorník nese stříbrný tác s čajem a komorná stojí vedle něj u stolku.",
-      "veta": "Na dlaždici i ke každému hostovi dej správného sluhu."
+      "veta": "Na dílek a na hosty, kteří to chtějí, dej správného sluhu."
     },
     {
-      "nadpis": "Přízně",
+      "nadpis": "Přínos",
       "videt": "Paní domu dostává od pána v cylindru měšec, dáma se uctivě usmívá.",
-      "veta": "Vezmi si přízně: nejdřív libry, potom pověst a nové hosty."
+      "veta": "Vezmi si nejdřív libry, potom reputaci a nakonec nové hosty."
     },
     {
       "nadpis": "Nákup",
-      "videt": "Paní domu ukazuje staviteli s plánem na jednu novou dlaždici s hudebním salonem.",
-      "veta": "Potom smíš koupit 1 dlaždici na stavitelském trhu."
+      "videt": "Paní domu ukazuje staviteli s plánem na jeden nový dílek s hudebním salonem.",
+      "veta": "Potom smíš koupit 1 dílek na stavebním trhu."
     },
     {
       "nadpis": "Úklid",
-      "videt": "Komorník a komorná odpočívají na lavici v kuchyni, na stole leží dlaždice s růží.",
-      "veta": "Sluhové odpočívají a dlaždici poprvé otočíš na růži."
+      "videt": "Komorník a komorná odpočívají na lavici v kuchyni, na stole leží dílek s růží.",
+      "veta": "Sluhové jsou vyčerpaní a dílek poprvé otočíš na stranu s růží."
     }
   ]
 }

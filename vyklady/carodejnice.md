@@ -174,7 +174,7 @@ Nauč se hru sám, bez sešitu příběhů a bez promo karty: ty necháš v krab
 
 ## Komiks
 
-[[obrázek carodejnice-1: komiks · první tah, od ruky po překonanou misi]]
+[[obrázek carodejnice-1: komiks · první tah, od ruky po zvládnutou misi]]
 
 Šest panelů prvního tahu:
 
@@ -285,9 +285,9 @@ Nezvládneš-li misi, otočí se a platí „Neúspěch“. Při druhé nezvlád
 
 ### Kolo v jednom obrázku
 
-[[obrázek carodejnice-2: kolo · 6 fází od zahrání čarodějnic po obnovu a soud]]
+[[obrázek carodejnice-2: kolo · 6 fází od zahrání čarodějnic po úklid]]
 
-Diagram ukáže 6 fází kola v řadě: 1 zahrání čarodějnic (odhalená / skrytá), 2 přijetí mise („Přijatá“, „Nepřijatá“), 3 zbytek ruky, 4 vyhodnocení mise (síla, výzvy, mise, neúspěch), 5 proces, nebo další kolo, 6 úklid (žalář, odhoz, nová ruka 5, nová mise). Pod ním okamžité porážky. Každá zvládnutá mise posílí přesvědčení jednoho porotce.
+Diagram ukáže 6 fází kola v řadě: 1 zahrání čarodějnic (odhalená / skrytá), 2 přijetí mise („Přijatá“, „Nepřijatá“), 3 zbytek ruky, 4 vyhodnocení mise (síla, výzvy, mise, neúspěch), 5 proces, nebo další kolo, 6 úklid (žalář, odhoz, nová ruka 5, nová mise). Pod ním je připomínka, kdy hra končí porážkou. Každá zvládnutá mise posílí přesvědčení jednoho porotce.
 
 Nezvládnutá mise není konec: po první se mise otočí a máš o misi méně. Až druhá hru ukončí.
 

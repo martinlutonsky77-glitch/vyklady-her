@@ -1,0 +1,53 @@
+{
+  "hra": "Imperium: Obzory (Imperium: Horizons)",
+  "styl": "starověké civilizace, teplá okrová, pískovcová a tlumená modrozelená, pergamen a dřevo",
+  "rekvizity": "jeden hráč, bojovník s hnědými copánky a kožešinou na ramenou (vždy stejný) u dřevěného stolu; karty s obrázky bez textu; bílé kulaté žetony akce a černé kulaté žetony vyčerpání",
+  "alt": "Schéma tahu a kola Imperium: Obzory – tři možnosti tahu, úklid, slunovrat a konec hry",
+  "schema": {
+    "nadpis": "Tah a kolo",
+    "usporadani": "nahoře tři rámečky vedle sebe bez čísel jako možnosti na výběr, pod nimi tři rámečky v řadě s čísly 1 až 3 v nadpisu, dole dva širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      {
+        "nadpis": "Aktivace",
+        "text": "Až 3 akce a 5 aktivačních schopností v libovolném pořadí.",
+        "videt": "karty"
+      },
+      {
+        "nadpis": "Inovace",
+        "text": "Odhoď celou ruku a učiň průlom.",
+        "videt": "svitek"
+      },
+      {
+        "nadpis": "Vzdor",
+        "text": "Vrať z ruky karty Nepokojů.",
+        "videt": "pochodeň"
+      },
+      {
+        "nadpis": "1 Tah",
+        "text": "Vyber si jednu ze tří možností nahoře.",
+        "videt": "ruka s kartou"
+      },
+      {
+        "nadpis": "2 Úklid",
+        "text": "Polož 1 rozvoj do nabídky, vrať žetony a dober do 5 karet.",
+        "videt": "mince"
+      },
+      {
+        "nadpis": "3 Slunovrat",
+        "text": "Po tahu posledního hráče všichni vyhodnotí účinky Slunovrat.",
+        "videt": "slunce"
+      },
+      {
+        "nadpis": "Prázdný balíček",
+        "text": "Barbar přidá kartu národa, říše smí vybudovat kartu. Stojí to žeton vyčerpání.",
+        "videt": "balíček karet"
+      },
+      {
+        "nadpis": "Konec hry",
+        "text": "Když dojde hlavní balíček, dohrajte kolo a ještě jedno.",
+        "videt": "vavřínový věnec"
+      }
+    ],
+    "sipky": "přesně dvě šipky: z rámečku 1 Tah do rámečku 2 Úklid a z rámečku 2 Úklid do rámečku 3 Slunovrat; ostatní rámečky jsou bez šipek"
+  }
+}

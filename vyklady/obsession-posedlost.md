@@ -383,6 +383,6 @@ Varianty hry popisuje glosář v krabici. Pravidla samotná zmiňují otevřené
 
 ## Tah v jednom obrázku
 
-[[obrázek obsession-posedlost-2: tah · šest kroků a tři výsledky přízní]]
+[[obrázek obsession-posedlost-2: tah · osm kroků, odpočinek a dvoření]]
 
-Obrázek ukazuje tah zhuštěně. Pravidla ho dělí na osm kroků: přesun služebnictva, počítadlo kol se skvosty a síní služebnictva, pořádání aktivity, pozvání hostů, poskytnutí služebnictva, přínos, nákup na stavebním trhu a úklid desky.
+Obrázek ukazuje osm kroků tahu podle pravidel: přesun služebnictva, počítadlo kol se skvosty a síní služebnictva, pořádání aktivity, pozvání hostů, poskytnutí služebnictva, přínos, nákup na stavebním trhu a úklid desky.

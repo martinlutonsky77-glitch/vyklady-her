@@ -1,0 +1,38 @@
+{
+  "hra": "Čarodějnice! (Witchcraft!)",
+  "styl": "útulný pohádkový les a dřevěná chaloupka, teplé tlumené barvy, zelená, fialová a zlatá",
+  "rekvizity": "jedna hráčka s hnědými copy ve fialovém svetru (vždy stejná) u dřevěného stolu; karty čarodějnic s fialovým rubem; karty misí s lesními obrázky",
+  "alt": "Komiks Čarodějnice! – první tah: ruka, odhalit nebo skrýt, přijetí mise, zbytek ruky, výzvy a zvládnutá mise",
+  "komiks": [
+    {
+      "nadpis": "Ruka",
+      "videt": "Hráčka drží v ruce vějíř pěti karet.",
+      "veta": "Hráčka drží 5 karet. Kletby zahrát nejdou."
+    },
+    {
+      "nadpis": "Odhalit, nebo skrýt",
+      "videt": "Hráčka drží jednu kartu čarodějnice; vpravo od ní leží karta lícem nahoru ve světle, vlevo od ní karta rubem nahoru ve stínu.",
+      "veta": "Odhalená čarodějnice dá víc síly, skrytá méně."
+    },
+    {
+      "nadpis": "Přijetí mise",
+      "videt": "Na stole leží tři velké karty misí vedle sebe a ruka ukazuje na jednu z nich.",
+      "veta": "Vybere jednu ze tří misí a odkryje její výzvy."
+    },
+    {
+      "nadpis": "Zbytek ruky",
+      "videt": "Hráčka vykládá na stůl poslední karty, v ruce jí nic nezůstává.",
+      "veta": "Stejně zahraje všechny zbylé čarodějnice."
+    },
+    {
+      "nadpis": "Výzvy",
+      "videt": "Hráčka soustředěně počítá na prstech, před ní řada karet čarodějnic a dvě menší karty výzev.",
+      "veta": "Sečte sílu a za každou výzvu zaplatí její obtížnost."
+    },
+    {
+      "nadpis": "Mise zvládnuta",
+      "videt": "Hráčka se raduje, karta mise zlatě září, vedle stojí spokojený porotce v paruce.",
+      "veta": "Zbylou silou zvládne misi a přesvědčuje porotce."
+    }
+  ]
+}

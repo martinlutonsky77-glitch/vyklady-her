@@ -103,7 +103,7 @@ Pravidla samy radí: vyber si jednodušší balíček národa, projdi přípravu
 
 ## Komiks
 
-[[obrázek imperium-obzory-imperium-horizons-1: komiks · ruka, akce, vyčerpání, trh, úklid, prázdný balíček]]
+[[obrázek imperium-obzory-imperium-horizons-1: komiks · ruka, akce, aktivační schopnost, nabídka, úklid, prázdný balíček]]
 
 Komiks (6 panelů) ukazuje první tah barbara s Aktivací:
 
@@ -364,7 +364,7 @@ Pravidla jsou přepsaná, ale nic zásadního se nezměnilo. Nic se odnaučovat 
 
 ## Tah a kolo v jednom obrázku
 
-[[obrázek imperium-obzory-imperium-horizons-2: tah a kolo · 3 možnosti, Úklid, protočení balíčku, Slunovrat, konec hry]]
+[[obrázek imperium-obzory-imperium-horizons-2: tah a kolo · 3 možnosti, Úklid, Slunovrat, prázdný balíček, konec hry]]
 
 Obrázek ukazuje jedno kolo a konec hry:
 
