@@ -580,7 +580,7 @@ ukazTema();
     renderNews();
     render();
     const plnych = HRY.filter(g => g.plny).length;
-    document.getElementById('foot').innerHTML = `${HRY.length} her, z toho ${plnych} s celým výkladem. Pravidla jsou souhrny pro výklad u stolu; při sporu platí pravidla v krabici. Obrázky krabic patří vydavatelům her, zdroj: <a href="https://boardgameprices.co.uk/">BoardGamePrices</a>.`;
+    document.getElementById('foot').innerHTML = `${HRY.length} her, z toho ${plnych} s celým výkladem. Pravidla jsou souhrny pro výklad u stolu; při sporu platí pravidla v krabici. Obrázky krabic patří vydavatelům her, zdroj: <a href="https://boardgameprices.co.uk/">BoardGamePrices</a>, vydavatelé a obchody.`;
     zHashe();
   } catch (e) {
     document.getElementById('list').innerHTML = '<div class="none">Seznam her se nepodařilo načíst. Zkuste stránku otevřít znovu.</div>';
