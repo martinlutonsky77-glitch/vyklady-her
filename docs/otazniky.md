@@ -94,6 +94,8 @@ U každé hry z výběru:
 | alchymiste-alchemists | 37 → 2 | 28. 12. 2026 | česká pravidla, slovníček z nich; ceny akcí pro 4 hráče, blokace lektvarů ve 3 hráčích |
 | imperium-obzory-imperium-horizons | 34 → 1 | 28. 12. 2026 | česká pravidla, výklad přepsaný podle nich; oba obrázky mají staré pojmy, stejné staré pojmy má i Imperium: Legendy |
 | obsession-posedlost | 31 → 1 | 28. 12. 2026 | česká pravidla: tah má 8 kroků, karty vítězných bodů 3/4/5, 5 karet cílů, zástupy sluhů; oba obrázky překreslit |
+| cthulhu-temne-casy | 30 → 19 | 28. 12. 2026 | česká ani celá finální pravidla nenalezena; brány se zavírají a otevírají, ikony bodů, revenant |
+| this-war-of-mine-deskova-hra | 30 → 1 | 28. 12. 2026 | český Deník, errata a pravidla rozšíření: hod za vodu, karty poslední záchrany, smrt ve skupině, boj |
 
 Výběr k obrázkům (FRONTA) je projitý celý; Poslední holka a Břink! V katakombách se hledaly už při doplňování rozšíření.
 
