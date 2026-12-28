@@ -86,6 +86,7 @@ U každé hry z výběru:
 | wonderland-s-war-valka-v-risi-divu | 5 → 2 | 23. 12. 2026 | nalezena česká pravidla, pojmy podle nich (velitel, oblast, sáček, přestřelení), konec bitvy, hra ve dvou |
 | yedo-deluxe-master-set | 8 → 7 | 23. 12. 2026 | video |
 | zerywia | 16 → 14 | 23. 12. 2026 | Herald expansions, videa; web vydavatele nefunguje |
+| mage-knight-ultimatni-edice-ultimate-edition | 52 → 6 | 28. 12. 2026 | české pojmy, scénáře a úspěchy podle českých pravidel, errata 7 karet; zbývají názvy 4 dvoubarevných karet |
 
 Výběr k obrázkům (FRONTA) je projitý celý; Poslední holka a Břink! V katakombách se hledaly už při doplňování rozšíření.
 

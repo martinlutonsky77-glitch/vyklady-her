@@ -5,7 +5,7 @@
 Z = Začátek kola
 D = Kdykoli v tahu
 P = Pohyb
-J = Akce: jednání
+J = Akce: vyjednávání
 B = Akce: boj
 O = Odpočinek místo tahu
 T = Konec tahu
@@ -27,7 +27,7 @@ R = Můj hrdina
 J = Moje Jednotky
 N = Nepřátelé na mapě
 S = Ostatní hráči
-A = Atrapa hráče | KO
+A = Automatický hráč | KO
 
 ## Rozšíření
 SH = Souboj hráčů
@@ -47,18 +47,18 @@ Taktika: Z | K | R S
 Konec kola: E | K | R S
 Prázdný balíček: E | K | R
 Karta a její efekt: D | K M | R
-Zdroj a krystaly: D | M | R
-Kostka ze Zdroje: D T | M | R
+Pramen a krystaly: D | M | R
+Kostka z Pramene: D T | M | R
 Karta bokem: D | K | R
 Zlatá a černá mana: D | M | R
 Tah a pohyb: P | H | R
 Odkrytí dílku: P | H | R
 Sláva za objevování: P | S H | R
-Řádící nepřátelé: P | H B | R N
+Drancující nepřátelé: P | H B | R N
 Nevyužité body: P J B | H V | R
 Portál: T | H | R
 Noc: P B | H M | R N
-Jednání: J | V | R
+Vyjednávání: J | V | R
 Pověst a nákup: J | V J Z | R J
 Stupnice Pověsti: J | V | R
 Jedna akce za tah: J B | H | R
@@ -66,15 +66,15 @@ Nábor Jednotky: J | J V | R J
 Žeton Velení: J | J | R J
 Aktivace Jednotky: D | J | J
 Nabídka Jednotek: Z J | J | J S
-Plenění vesnice: J | V K | R
+Vyplenění vesnice: J | V K | R
 Žeton nepřítele: B | B | N
-Fáze střelby a obléhání: B | B | R J N
-Fáze blokování: B | B | R J N
+Fáze střeleckých a obléhacích útoků: B | B | R J N
+Fáze bloku: B | B | R J N
 Částečný blok: B | B | R J
 Zranění: D B | Z K | R
-Fáze zranění: B | B Z | R J N
+Fáze přidělování zranění: B | B Z | R J N
 Zranění Jednotky a hrdiny: B | Z J | R J
-Vyřazení: B | Z K | R
+Omráčení: B | Z K | R
 Fáze útoku: B | B | R J N
 Nedostatečný útok: B | B K | R
 Sláva za nepřítele: B | S B | R N

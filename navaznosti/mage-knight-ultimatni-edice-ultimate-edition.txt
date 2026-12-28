@@ -13,45 +13,45 @@ Prázdný balíček: Konec kola
 
 ## Karty a mana
 Karta a její efekt: Kolo
-Zdroj a krystaly: Karta a její efekt
-Kostka ze Zdroje: Zdroj a krystaly
+Pramen a krystaly: Karta a její efekt
+Kostka z Pramene: Pramen a krystaly
 Karta bokem: Karta a její efekt
-Zlatá a černá mana: Zdroj a krystaly
+Zlatá a černá mana: Pramen a krystaly
 
 ## Pohyb a mapa
 Tah a pohyb: Karta a její efekt
 Odkrytí dílku: Tah a pohyb
 Sláva za objevování: Odkrytí dílku, První scénář
-Řádící nepřátelé: Tah a pohyb
+Drancující nepřátelé: Tah a pohyb
 Nevyužité body: Tah a pohyb
 Portál: Tah a pohyb
 Noc: Tah a pohyb, Zlatá a černá mana
 
-## Jednání a Jednotky
-Jednání: Tah a pohyb
-Pověst a nákup: Jednání
+## Vyjednávání a Jednotky
+Vyjednávání: Tah a pohyb
+Pověst a nákup: Vyjednávání
 Stupnice Pověsti: Pověst a nákup
-Jedna akce za tah: Jednání
+Jedna akce za tah: Vyjednávání
 Nábor Jednotky: Pověst a nákup
 Žeton Velení: Nábor Jednotky
 Aktivace Jednotky: Žeton Velení
 Nabídka Jednotek: Nábor Jednotky, Kolo
-Plenění vesnice: Stupnice Pověsti
+Vyplenění vesnice: Stupnice Pověsti
 
 ## Boj
 Žeton nepřítele: Tah a pohyb
-Fáze střelby a obléhání: Žeton nepřítele, Karta a její efekt
-Fáze blokování: Fáze střelby a obléhání
-Částečný blok: Fáze blokování
+Fáze střeleckých a obléhacích útoků: Žeton nepřítele, Karta a její efekt
+Fáze bloku: Fáze střeleckých a obléhacích útoků
+Částečný blok: Fáze bloku
 Zranění: Karta a její efekt
-Fáze zranění: Fáze blokování, Zranění
-Zranění Jednotky a hrdiny: Fáze zranění, Žeton Velení
-Vyřazení: Fáze zranění
-Fáze útoku: Fáze zranění, Karta bokem
+Fáze přidělování zranění: Fáze bloku, Zranění
+Zranění Jednotky a hrdiny: Fáze přidělování zranění, Žeton Velení
+Omráčení: Fáze přidělování zranění
+Fáze útoku: Fáze přidělování zranění, Karta bokem
 Nedostatečný útok: Fáze útoku
 Sláva za nepřítele: Fáze útoku, Cíl hry
-Schopnosti nepřátel: Fáze blokování, Fáze zranění
-Pevnost: Fáze střelby a obléhání, Stupnice Pověsti, Nábor Jednotky
+Schopnosti nepřátel: Fáze bloku, Fáze přidělování zranění
+Pevnost: Fáze střeleckých a obléhacích útoků, Stupnice Pověsti, Nábor Jednotky
 Magická věž: Pověst a nákup, Fáze útoku
 
 ## Léčení a odpočinek
@@ -60,7 +60,7 @@ Odpočinek: Zranění
 Odpočinek není Léčení: Odpočinek, Léčení
 
 ## Konec tahu
-Úklid po tahu: Zdroj a krystaly
+Úklid po tahu: Pramen a krystaly
 Bezpečné pole: Úklid po tahu, Zranění
 Karty a mana po tahu: Úklid po tahu
 Výhoda pole: Úklid po tahu
