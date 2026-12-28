@@ -65,3 +65,4 @@
 | 28. 12. 2026 | 7d9d0ae | Web: přehlednější seznam (skok na písmeno, stručnější řádky, sbalené novinky a typy, při hledání napřed shoda v názvu) a detail hry (záložky zůstávají při čtení nahoře). Bez nového vydání. |
 | 28. 12. 2026 | baa0e20 | Web: náhledy krabic v seznamu, v detailu a u podobných her (245 z 258 her, ostatní mají dlaždici s písmenem), `nastroje/krabice.py` a `krabice/cisla.txt`. |
 | 28. 12. 2026 | 76edbee | Vydání č. 60: opravy podle pravidel u 10 her (Alchymisté, Cthulhu: Temné časy, Čarodějnice!, Imperium: Obzory, Obsession, Sagrada, Sky Team, Tainted Grail, This War of Mine, Zombicide), otazníků ubylo z 2 371 na 2 040. |
+| 28. 12. 2026 | – | Web: náhledy krabic u zbylých 13 her (ze stránek vydavatelů a obchodů), náhled má teď všech 258 her. |
