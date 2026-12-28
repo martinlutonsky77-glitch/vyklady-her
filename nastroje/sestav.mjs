@@ -90,7 +90,7 @@ function sestav(zapsat, popis, technicke) {
 }
 
 function nahled(port = 8123) {
-  const typy = { '.html': 'text/html; charset=utf-8', '.json': 'application/json; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };
+  const typy = { '.html': 'text/html; charset=utf-8', '.json': 'application/json; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.webp': 'image/webp' };
   http.createServer((q, s) => {
     const cesta = decodeURIComponent(q.url.split('?')[0]);
     const f = path.join(KOREN, cesta === '/' ? 'index.html' : cesta);
