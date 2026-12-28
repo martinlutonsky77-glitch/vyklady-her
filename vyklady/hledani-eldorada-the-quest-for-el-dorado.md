@@ -9,7 +9,7 @@
 
 **Hráči:** 2–4
 
-Pomocná karta pro každého hráče a připomenutí pro ty, kdo už hráli. Každý oddíl jde vytisknout samostatně na jednu stranu A5. České pojmy jsou pracovní ❓ \[ověřit podle české krabice\].
+Pomocná karta pro každého hráče a připomenutí pro ty, kdo už hráli. Každý oddíl jde vytisknout samostatně na jednu stranu A5. České pojmy jsou podle českých pravidel Ravensburgeru.
 
 ## Česká pomocná karta
 
@@ -40,14 +40,14 @@ Pomocná karta pro každého hráče a připomenutí pro ty, kdo už hráli. Ka�
 | Karta | Co dělá |
 | --- | --- |
 | kompas | dober 3 karty, kompas jde ze hry |
-| kartograf ❓ | dober 2 karty a můžeš je zahrát v tomto tahu |
-| vědec ❓ | dober 1 kartu, pak smíš odstranit libovolnou kartu z ruky |
-| cestovní deník ❓ | dober 2 karty, odstraň až 2 karty z ruky, deník zmizí |
+| kartograf | dober 2 karty a můžeš je zahrát v tomto tahu |
+| vědkyně | dober 1 kartu, pak smíš odstranit libovolnou kartu z ruky |
+| cestovní deník | dober 2 karty, odstraň až 2 karty z ruky, deník zmizí |
 | vysílačka | vezmi libovolnou kartu zdarma, vysílačka zmizí |
-| indián | posuň se o jedno políčko bez požadavků; lze strhnout blokádu; ne na hory a obsazená políčka |
-| žolík ❓ (bílá) | při zahrání zvolíš mačetu, pádlo, nebo minci |
+| domorodec | posuň se o jedno políčko bez požadavků; lze strhnout blokádu; ne na hory a obsazená políčka |
+| žolíková karta (bílá) | při zahrání zvolíš mačetu, pádlo, nebo minci |
 
-**Slovníček (česky = anglicky):** tržiště = market board · expediční deska = expedition board · blokáda = blockade · základní tábor = base camp · štěrk = rubble · mačeta = machete · pádlo = paddle · zvěd = Explorer · námořník = Sailor · cestovatelka = Traveler · indián = Native · vysílačka = Transmitter · kompas = Compass
+**Slovníček (česky = anglicky):** tržiště = market board · expediční tabulka = expedition board · blokáda = blockade · základní tábor = base camp · štěrk = rubble · mačeta = machete · pádlo = paddle · badatel = Explorer · námořník = Sailor · cestovatelka = Traveler · domorodec = Native · vysílačka = Transmitter · kompas = Compass
 
 ## Připomenutí na 2 minuty
 
@@ -61,7 +61,7 @@ Pomocná karta pro každého hráče a připomenutí pro ty, kdo už hráli. Ka�
 **Často zapomínaná pravidla:**
 
 - Zbylá síla při pohybu jde na další políčko stejného druhu.
-- Nepoužité karty v ruce můžeš na konci tahu nechat na příště.
+- Nepoužité karty v ruce si na konci tahu můžeš nechat, nebo je odhodit, každou zvlášť.
 - Předmět, který zahraješ k jinému účelu než k jeho schopnosti, se nevyřadí ze hry.
 
 
@@ -75,11 +75,11 @@ Podklady pro vysvětlovatele: odkud jsou fakta, jak je hra postavená a co si ov
 
 ## Vydání a zdroje
 
-- **Vydání:** české, Ravensburger (Ravensburger CEE s.r.o., Praha), autor Reiner Knizia, 2 až 4 hráči. Obchody uvádějí rok 2017; recenze na Zestolu (22. 2. 2024) a Deskologu (17. 3. 2024) ale píší o české lokalizaci, která vyšla v roce 2024.
-- **Původní, nebo revidované vydání:** nové vydání Ravensburgeru existuje z roku 2023 (článek Svarog’s Den ho uvádí s většími kartami; číslo 27456). Revizi z roku 2024 jsem nenašel. Zda je česká krabice původní (2017), nebo nová (2023), z dostupných zdrojů nepoznat. ❓ \[podívat se na krabici: „©2023“ v pravidlech, velikost karet\]
-- **Pravidla:** česká pravidla jsem nenašel. Hledal jsem na webu českého zastoupení Ravensburgeru (ravensburger.cz vrátilo chybu 404), u českých obchodů (hras.cz, zbozi.cz) a ve vyhledávání. Oficiální PDF je na stránce Ravensburgeru 27456, a to dvě anglické verze o 12 stranách s „©2023“. Výklad je psán podle nich, české pojmy jsou z recenzí. Rozdíly oproti české verzi ❓ \[ověřit podle české krabice\].
-- **Obsah české krabice** (podle hras.cz): 7 dílů terénu, 2 pruhy, cílová deska, 6 blokád, 4 expediční desky, 8 figurek, klobouk, tržiště, 95 expedičních karet, 36 žetonů jeskyní. Anglická pravidla 2023 počítají 4 × 8 startovních a 54 tržních karet, tedy 86. Rozdíl 95 proti 86 ❓ \[ověřit; třeba jde o údaj ke staršímu vydání\].
-- **Sešit v NotebookLM:** ve sbírce Herní Kallax jsem neměl přístup, proto nevím. K nahrání doporučuji PDF pravidel, tenhle výklad a nápovědu k české krabici.
+- **Vydání:** české, Ravensburger (Ravensburger CEE s.r.o., Praha), číslo 22672, autor Reiner Knizia, 2 až 4 hráči. Jde o nové vydání s „©2023“: české pravidla nabízí ke stažení Ravensburger právě u čísla 22672. Obchody někde uvádějí rok 2017, to je rok původní hry.
+- **Rozdíl proti staršímu vydání:** podle prodejců a recenzí má nové vydání nové ilustrace a větší karty a rozšíření ke starému vydání se s ním kvůli velikosti karet nedají míchat. Pravidla obou vydání jsem proti sobě neporovnával.
+- **Pravidla:** výklad vychází z oficiálních českých pravidel Ravensburgeru (PDF, 12 stran, „©2023“). Pojmy jsou z nich.
+- **Obsah české krabice** (podle Ravensburgeru): 7 desek s terénem, 2 pásy s terénem, 1 cílová deska, 6 blokád, 4 expediční tabulky, 8 figurek, žeton klobouku, destička s tržištěm, 95 expedičních karet, 36 jeskynních žetonů, pravidla. Pravidla ale počítají 4 × 8 startovních a 54 tržních karet, tedy 86. Rozdíl 95 proti 86 ❓ \[spočítat karty v krabici\].
+- **Sešit v NotebookLM:** ve sbírce Herní Kallax jsem neměl přístup, proto nevím. K nahrání doporučuji česká pravidla (PDF) a tenhle výklad.
 
 ## Rozbor hry a zvolený styl výkladu
 
@@ -100,7 +100,7 @@ BGG se nepodařilo otevřít (vrátilo 403), proto níže nejsou vlákna z disku
 4. Základní tábor odstraňuje karty ze hry, štěrk je jen odhodí.
 5. Na hory ani na obsazená políčka nikdy. Pozor: ve hře ve dvou nesmíš ani na políčko, kde stojí tvoje druhá figurka.
 6. Hra končí až po dohrání kola. Kdo došel do cíle jako poslední hráč kola, ukončí hru ihned.
-7. Indián smí strhnout blokádu. Kdo blokádu překoná běžně kartami, nechá si ji. Zda ji hráč tím získá do sbírky pro případnou remízu, pravidla neuvádějí. ❓ \[ověřit\]
+7. Domorodec smí odstranit blokádu. Kdo blokádu jako první překoná, smí si ji nechat. Zda si ji nechá i ten, kdo ji odstraní Domorodcem, pravidla výslovně neříkají. ❓ \[Vyplývá to jen z toho, že Domorodcem blokádu překonává první.\]
 
 ## Jádro hry
 
@@ -116,11 +116,13 @@ BGG se nepodařilo otevřít (vrátilo 403), proto níže nejsou vlákna z disku
 
 - **Časté chyby začátečníků:** součet více karet na jedno políčko, nákup karty a její okamžité použití, zapomenutí přenosu síly, a že při nákupu počítají jiné karty než mince jen půl mince.
 - **Co koučovat:** v prvních kolech ukazuj, kde se vyplatí zahodit slabé karty. Zkušební kolo není potřeba, první tahy fungují jako zkouška.
-- **Příprava:** přečti pravidla dvakrát (příprava a tah), zahraj si sám 2 až 3 tahy, najdi si video v češtině nebo angličtině. ❓
+- **Příprava:** přečti pravidla dvakrát (příprava a tah), zahraj si sám 2 až 3 tahy, najdi si video v češtině nebo angličtině.
 - **Kontrola v NotebookLM:** až budeš mít sešit, polož dotaz „Je v tomto výkladu něco v rozporu s pravidly, nebo chybí něco podstatného?“
 
 ## Zdroje
 
+- [Česká pravidla (PDF, Ravensburger)](https://www.ravensburger.org/spielanleitungen/ecm/Spielanleitungen/241026_22672_X_low.pdf)
+- [Ravensburger: česká stránka hry 22672](https://www.ravensburger.org/cz/produkte/hry/spole%C4%8Densk%C3%A9-hry/hled%C3%A1n%C3%AD-eldor%C3%A1da-22672/index.html)
 - [Ravensburger.us: stránka hry 27456 s odkazy na pravidla](https://www.ravensburger.us/en-US/pdp/27456)
 - Pravidla (PDF, anglicky, 12 stran, 2023): [665012](https://product-files.ravensburger.cloud/manuals/665012.pdf), [665013](https://product-files.ravensburger.cloud/manuals/665013.pdf)
 - [RulesPal: souhrn pravidel](https://rulespal.com/the-quest-for-el-dorado/rulebook) (doplněk)
@@ -143,24 +145,24 @@ Tahle záložka je pro někoho, kdo se chce hru naučit sám: příprava stolu, 
 
 ## Příprava
 
-- Přečti si pravidla jednou celá a pak podruhé jen část o tahu. Anglická verze pravidel má 12 stran, česká se může lišit. ❓ \[ověřit podle české krabice\]
-- Rozlož stůl podle bodu 0 v Taháku (záložka Výklad). Pro první hru použij trasu z obrázku v pravidlech.
+- Přečti si pravidla jednou celá (12 stran) a pak podruhé jen část o tahu.
+- Rozlož stůl podle bodu 0 v Taháku (záložka Výklad). Pro první hru použij trasu z obrázku v pravidlech (strana 5).
 - Zahraj si sám dva tahy za oba hráče a sleduj, jak se platí políčka a jak se nakupuje.
-- Konkrétní video k pravidlům jsem neotevřel. ❓ \[vybrat podle chuti, např. výklad na YouTube\]
+- Chceš-li, pusť si k pravidlům video, například výklad na YouTube.
 
 ## Komiks prvního tahu
 
 [[obrázek hledani-eldorada-the-quest-for-el-dorado-1: první tah · komiks o 6 dílech]]
 
-Ukázková ruka je vymyšlená pro výklad. Každá startovní karta má sílu 1: zvěd mačetu, cestovatelka minci, námořník pádlo. Že cestovatelka platí 1 minci, potvrzuje příklad nákupu v pravidlech. ❓ \[sílu zvěda a námořníka ověř na kartách\] Kompas je jen příklad: které karty jsou na začátku na tržišti, uvidíš při přípravě.
+Ukázková ruka je vymyšlená pro výklad. Každá startovní karta má sílu 1: badatel mačetu, cestovatelka minci, námořník pádlo. Kompas je jen příklad: které karty jsou na začátku na tržišti, uvidíš při přípravě.
 
 ## Kolo 1 krok za krokem
 
 1. Po přípravě má každý 4 karty v ruce a figurku na startovním políčku.
 2. Začíná hráč s kloboukem. Podívá se na políčka před figurkou a hledá, které karty se symbolem políčka a silou aspoň 1 má.
-3. Zahraje karty, které použije na pohyb, a položí je nad expediční desku. Pak zahraje karty na nákup a vybere jednu kartu z tržiště.
-4. Odhodí zahrané karty na odhazovací hromádku a dobere ruku zpátky na čtyři karty.
-5. Pak hraje další hráč po směru hodinových ručiček. ❓ \[směr – pravidla jej neudávají, jen „hráč v pořadí“\]
+3. Zahraje karty, které použije na pohyb, a položí je nad expediční tabulku. Pak zahraje karty na nákup a vybere jednu kartu z tržiště.
+4. Odhodí zahrané karty na odhazovací hromádku (nepoužité karty v ruce si smí nechat, nebo je také odhodit) a dobere ruku zpátky na čtyři karty.
+5. Pak hraje další hráč po směru hodinových ručiček.
 
 ## Kola 2 a 3
 
@@ -187,7 +189,7 @@ Nov 5, 2026 · @Promens
 
 Hledání Eldoráda je závod s balíčkem karet: každý vede expedici džunglí a vyhrává ten, kdo první dojde k bráně Eldoráda. Body ve hře nejsou. Výklad je pro české vydání (Ravensburger), 2 až 4 hráči, jen základní hra.
 
-České pojmy jsou pracovní překlad z českých recenzí a obchodů, protože česká pravidla se nepodařilo najít. Co je označeno ❓, ověř podle české krabice.
+České pojmy jsou podle českých pravidel Ravensburgeru (vydání s „©2023“). Co je označeno ❓, ověř v krabici.
 
 ## Styl výkladu
 
@@ -199,10 +201,10 @@ Věty jsou psané tak, jak je řekneš nahlas.
 
 ### 0. Příprava stolu
 
-- Poskládej trasu z dílů terénu. Pro první hru použij trasu z pravidel. Na každé spojení dvou dílů polož náhodnou blokádu a otoč ji lícem nahoru.
-- Vedle trasy dej tržiště: 18 druhů karet po třech kusech. Šest hromádek označených značkou přípravy patří na desku tržiště, dalších dvanáct nad ni. ❓ \[ověřit podle české krabice\]
-- Každý dostane expediční desku a 8 startovních karet: 1 námořníka, 3 zvědy a 4 cestovatelky. Zamíchá je a dá lícem dolů vlevo jako dobírací balíček. Pak si vezme 4 karty do ruky. ❓ \[ověřit podle české krabice\]
-- Klobouk začínajícího hráče dostane ten, kdo si první sedl ke stolu. Figurky se dávají na startovní políčka 1, 2, 3, 4 podle pořadí hráčů.
+- Poskládej trasu z desek s terénem. Pro první hru použij trasu z pravidel. Na každé spojení dvou desek polož náhodnou blokádu a otoč ji lícem nahoru.
+- Vedle trasy dej tržiště: 18 druhů karet po třech kusech. Šest hromádek se symbolem v pravém dolním rohu patří na destičku s tržištěm, dalších dvanáct nad ni.
+- Každý dostane expediční tabulku a 8 startovních karet: 1 námořníka, 3 badatele a 4 cestovatelky. Zamíchá je a dá lícem dolů vlevo jako dobírací balíček. Pak si vezme 4 karty do ruky.
+- Klobouk začínajícího hráče dostane ten, kdo si první sedl ke stolu. Figurky se dávají na startovní políčka 1, 2, 3, 4 podle pořadí hráčů. Ve dvou má začínající hráč políčka 1 a 3, druhý 2 a 4.
 
 ### 1. Háček (do 30 sekund)
 
@@ -230,7 +232,7 @@ Věty jsou psané tak, jak je řekneš nahlas.
 
 **Nákup.** „Mince na kartě se počítají za svou hodnotu, všechny ostatní karty za půl mince. Sečteš zahrané karty a koupíš jednu kartu z tržiště, která stojí nejvýš tolik. Drobné se nevrací a za tah koupíš nejvýš jednu kartu. Koupená karta nejde do ruky, ale na odhazovací hromádku, a promíchá se do balíčku, až dojde dobírací.“
 
-⚠ **Pozor na:** „Při nákupu myslíš i na tržiště. Když se vyprodá celá hromádka, odemknou se karty nad deskou. Kdykoli je na desce volné místo, smíš koupit libovolnou kartu, na kterou máš dost mincí.“
+⚠ **Pozor na:** „Při nákupu myslíš i na tržiště. Když se vyprodá celá hromádka, odemknou se karty nad deskou. Kdykoli je na desce volné místo, smíš koupit libovolnou kartu, na kterou máš dost mincí. Když ji vezmeš z hromádky nad destičkou, zbytek té hromádky přesuň na volné místo.“
 
 **Ukázkový tah.** Na kartách ho projděte podle šestidílného komiksu v záložce Učíme se hrát.
 
@@ -246,7 +248,7 @@ Věty jsou psané tak, jak je řekneš nahlas.
 
 - **Akční karty (fialové)** jde zahrát kdykoli v tahu, při pohybu i při nákupu. Některé z nich jsou předměty se symbolem přeškrtnuté karty a po použití jdou ze hry.
 - **Předměty** (přeškrtnutý symbol karty) se použijí jen jednou za hru. Pokud je zahraješ k jinému účelu (třeba na štěrk nebo jako půl mince), vrátí se do odhozu.
-- **Žolík (bílá karta)** při zahrání nabídne symbol mačety, pádla, nebo mince.
+- **Žolíková karta (bílá)** při zahrání nabídne symbol mačety, pádla, nebo mince.
 - **Hra ve dvou:** každý má dvě figurky a vyhrává ten, kdo do Eldoráda dostane obě jako první.
 - **Jeskyně** (varianta) vysvětli až po první hře.
 

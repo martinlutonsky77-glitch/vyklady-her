@@ -9,11 +9,11 @@
 
 ## Vydání a zdroje
 
-- **Vydání:** české (čeština v krabici, pravidla česká a slovenská), 2022. Vydavatel českého vydání podle zatrolene-hry.cz: Asmodee Czech Republic (spolu s REBEL.pl a Space Cowboys). Obchod imago.cz u hry uvádí Blackfire jako výrobce. Blackfire (ADC Blackfire Entertainment) je nejspíš dřívější jméno téže české firmy ze skupiny Asmodee, takže nejde o rozpor. ❓ **\[ověřit na krabici, kdo přesně vydává\]**
+- **Vydání:** české (čeština v krabici, pravidla česká a slovenská), 2022. České vydání distribuuje Asmodee Czech Republic (hru uvádí na svém webu). Obchod imago.cz u hry píše Blackfire: jde o tutéž firmu, Blackfire CZ se v roce 2018 stal součástí Asmodee a adresa blackfire.cz dnes vede na asmodee.cz.
 - **Originál:** Space Cowboys (Asmodee Group), autoři Marc André a Bruno Cathala, ilustrace Davide Tosello.
-- **Rozšíření:** The Counterfeiters (2026) existuje anglicky. České vydání jsem nenašel. ❓ **\[ověřit\]**
+- **Rozšíření:** The Counterfeiters (2026) existuje anglicky. České vydání jsem na asmodee.cz nenašel (29. 12. 2026).
 - **NotebookLM:** nezjištěno, u této hry nemám žádný sešit. Do sešitu doporučuji nahrát česká pravidla z krabice a oficiální anglická pravidla (odkaz ve Zdrojích).
-- **Původ textů:** oficiální anglická pravidla (PDF od Space Cowboys) jsem přečetl celá. Česká pravidla online nejsou: hledal jsem na webu Space Cowboys, na zatrolene-hry.cz (u hry žádné soubory ke stažení), v obchodě imago.cz a obecným vyhledáváním „pravidla pdf“. České pojmy jsou proto z popisu obsahu krabice (imago.cz) a z českých recenzí (Gaming Professors, Hrajeme.cz, ZeStolu, Deskolog).
+- **Původ textů:** oficiální anglická pravidla (PDF od Space Cowboys) jsem přečetl celá. Česká pravidla online nejsou: hledal jsem na webu Space Cowboys, na asmodee.cz (u hry jen popis a obsah balení), na zatrolene-hry.cz (u hry žádné soubory ke stažení), na BoardGameGeek, v obchodech imago.cz a tlamagames.com a obecným vyhledáváním. České názvy komponent jsou z obsahu balení na asmodee.cz, ostatní české pojmy z popisu v obchodě a z českých recenzí (Gaming Professors, Hrajeme.cz, ZeStolu, Deskolog).
 
 ## Rozbor hry a zvolený styl výkladu
 
@@ -25,15 +25,16 @@
 
 ## Pozor na
 
-Pravidla jsou zdrojem pro všechny body níže. BoardGameGeek (fórum pravidel) vrátil 403, takže seznam nevychází z diskusí, ale z rámečků a připomínek přímo v pravidlech. ❓ **\[dohledat dotazy z BGG\]**
+Zdrojem bodů níže jsou oficiální pravidla a diskuse o pravidlech na BoardGameGeek.
 
 1. **Svitky výsad:** soupeř je dostane i při doplnění herního plánu a při třech stejných žetonech nebo dvou perlách. Není-li už žádný nahoře, vezme si ho soupeř od tebe. (Výklad: Blok 2.)
-2. **Zlato:** jen rezervací karty, ne z řady ani svitkem. Rezervace nejde bez zlata na plánu ani se 3 rezervami. (Blok 2.)
-3. **Divoký bonus:** karta se musí položit na kartu s bonusem. Bez ní ji nekoupíš. (Blok 3.)
-4. **Limit 10 žetonů** platí jen na konci tahu a počítá i zlato. (Blok 4.)
-5. **Konec hry** je okamžitý na konci tahu, kdy je podmínka splněná, bez dohrání kola. (Blok 1.)
-6. **Nemůžeš-li provést žádnou povinnou akci,** musíš nejdřív doplnit plán. (Co vysvětlit až během hry.)
-7. **Česká pravidla:** české názvy schopností karet nejsou známé (viz ❓ ve Výkladu), výklad používá pracovní překlad. Nutno ověřit podle krabice.
+2. **Barva pro 10 bodů:** šedé karty s divokým bonusem se počítají k barvě, na které leží. Tři šedé karty bez bonusu a královské karty se počítají jen do 20 bodů celkem (diskuse na BoardGameGeek; pravidla u barvy mluví jen o kartách klenotů). (Blok 4.)
+3. **Zlato:** jen rezervací karty, ne z řady ani svitkem. Rezervace nejde bez zlata na plánu ani se 3 rezervami. (Blok 2.)
+4. **Divoký bonus:** karta se musí položit na kartu s bonusem. Bez ní ji nekoupíš. (Blok 3.)
+5. **Limit 10 žetonů** platí jen na konci tahu a počítá i zlato. (Blok 4.)
+6. **Konec hry** je okamžitý na konci tahu, kdy je podmínka splněná, bez dohrání kola. (Blok 1.)
+7. **Nemůžeš-li provést žádnou povinnou akci,** musíš nejdřív doplnit plán. (Co vysvětlit až během hry.)
+8. **Česká pravidla:** české názvy schopností karet nejsou známé (viz ❓ ve Výkladu), výklad používá pracovní překlad. Nutno ověřit podle krabice.
 
 ## Jádro hry
 
@@ -47,10 +48,10 @@ Pravidla jsou zdrojem pro všechny body níže. BoardGameGeek (fórum pravidel) 
 
 ## První hra a příprava
 
-- **Časté chyby začátečníků:** zapomenout dát soupeři svitek, zapomenout na limit 10 žetonů, vzít zlato jinak než rezervací. (závěr z pravidel, ne z BGG ❓)
+- **Časté chyby začátečníků:** zapomenout dát soupeři svitek, zapomenout na limit 10 žetonů, vzít zlato jinak než rezervací. (závěr z pravidel)
 - **Co koučovat:** v prvních tazích sbírat žetony a koupit první kartu s bonusem. Pak ještě jednou ukázat, jak fungují svitky.
 - **Zkušební kolo:** ano, 2 až 3 tahy s otevřenými rezervami (vlastní doporučení).
-- **Příprava vysvětlovatele:** přečti pravidla dvakrát (jen 11 stran), zahraj sám 2 až 3 tahy za oba hráče a podívej se na některé video s pravidly (výklad ve videu jsem nenašel ani nezkoumal ❓).
+- **Příprava vysvětlovatele:** přečti pravidla dvakrát (jen 11 stran), zahraj sám 2 až 3 tahy za oba hráče a podívej se na některé video s pravidly.
 - **Kontrola v NotebookLM:** sešit nezjištěn. Mohl bys do něj nahrát česká pravidla a položit otázku: „Je v tomto výkladu něco v rozporu s pravidly nebo chybí něco podstatného?“
 
 ## Zdroje
@@ -62,15 +63,14 @@ Pravidla jsou zdrojem pro všechny body níže. BoardGameGeek (fórum pravidel) 
 - [Imago.cz: obsah krabice česky](https://www.imago.cz/splendor-duel-cesky)
 - [Recenze Gaming Professors](https://www.gamingprofessors.cz/splendor-duel-recenze/), [Hrajeme.cz](https://www.hrajeme.cz/recenze-hry-splendor-duel/), [ZeStolu](https://www.zestolu.cz/deskovky/splendor-duel-recenze-oblibene-hry-ve-verzi-pro-dva-hrace-545121), [Deskolog](https://www.deskolog.cz/l/recenze-splendor-duel/)
 - Dized: [pravidla](https://rules.dized.com/game/W-CkaRFlR36L6fiDQiWcHQ/OOCHVLvnSyqTGy2AtrcRsA/optional-actions) (index, nepoužit)
-- BoardGameGeek: 403, nepoužito.
+- [Asmodee Czech Republic: Splendor Duel (popis a obsah balení)](https://www.asmodee.cz/product/splendor-duel/)
+- [Splendor Tactics: obrázky čtyř královských karet](https://splendortactics.com/cards)
+- BoardGameGeek, fórum pravidel: [královské a šedé karty u barvy](https://boardgamegeek.com/thread/3009013), [doplnění plánu](https://boardgamegeek.com/thread/3740141)
 
 ## K ověření
 
-- ❓ Vydavatel českého vydání (Asmodee Czech Republic, nebo Blackfire?).
 - ❓ České názvy akcí, ikon schopností a pojmu pyramida/rezerva podle českých pravidel.
 - ❓ Zda a kdy vyjde The Counterfeiters česky.
-- ❓ Dotazy a chyby z diskusí BGG (nebylo dostupné).
-- ❓ Schopnosti 4 královských karet ze základní hry (jen na kartách).
 
 
 ---
@@ -99,7 +99,7 @@ Přehled bez vysvětlování, jedna strana A5. Pojmy jsou podle českého popisu
 **3 · Nová karta**
 
 - Vyhodnoť schopnost: další tah, divoký bonus, žeton barvy karty, svitek, žeton soupeři (pracovní názvy ❓).
-- Při 3. a 6. korunce vezmi 1 královskou kartu a vyhodnoť ji.
+- Při 3. a 6. korunce vezmi 1 královskou kartu a vyhodnoť ji (její body neplatí pro 10 bodů jedné barvy).
 
 **4 · Konec tahu**
 
@@ -294,9 +294,14 @@ Nov 5, 2026 · @Promens
 - **Svitek:** vezmi 1 svitek výsad, a není-li žádný nahoře, vezmi ho soupeři.
 - **Žeton soupeři:** vezmi soupeři 1 žeton drahokamu nebo perly. Zlato brát nelze a nemá-li soupeř nic, nic se neděje.
 
-🗣️ „Na některých kartách jsou korunky. Při třetí korunce si vezmete jednu z královských karet a použijete její schopnost. Při šesté korunce ještě jednu. Je to zadarmo, není to akce.“
+🗣️ „Na některých kartách jsou korunky. Při třetí korunce si vezmete jednu z královských karet a použijete její schopnost, pokud ji má. Při šesté korunce ještě jednu. Je to zadarmo, není to akce.“
 
-- Královské karty ležící vedle vašich karet klenotů dávají body prestiže a schopnost. ❓ **\[ověřit\]** Body a schopnosti čtyř královských karet pravidla jednotlivě nevypisují. Jsou jen na kartách, schopnosti v podobě stejných ikon jako u karet klenotů.
+- Královské karty si položte vedle svých karet klenotů. Ve hře jsou čtyři:
+  - 2 body prestiže a vezmi soupeři 1 žeton,
+  - 2 body prestiže a další tah,
+  - 2 body prestiže a svitek,
+  - 3 body prestiže bez schopnosti.
+- Jejich body se počítají do 20 bodů prestiže, ale ne do 10 bodů v jedné barvě (diskuse na BoardGameGeek).
 
 🔴 **Častá chyba:** u karty s divokým bonusem počítáš body a bonus pro barvu, na které leží. Když chceš vyhrát deseti body jedné barvy, rozhoduje i tohle.
 

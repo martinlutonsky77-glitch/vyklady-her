@@ -9,13 +9,11 @@
 
 ## Vydání a zdroje
 
-- **Vydání:** české, **2. edice** („7 Divů světa – Nová edice“, 2020). Vydavatel: Asmodee Czech Republic (ADC Blackfire); originál Antoine Bauza, Repos Production, ilustrace Miguel Coimbra. ❓ \[ověřit podle krabice: edice, vydavatel, rok, obsah\]
+- **Vydání:** české, **2. edice** („7 Divů světa – Nová edice“, 2020). Vydavatel: Asmodee Czech Republic (ADC Blackfire); originál Antoine Bauza, Repos Production, ilustrace Miguel Coimbra. Edici, vydavatele (ADC Blackfire a Repos Production) a rok potvrzuje [záznam českého vydání na BGG](https://boardgamegeek.com/boardgameversion/528268/czech-edition), obsah je podle českých pravidel.
 - **1. a 2. edice nejsou kompatibilní.** Rozšíření 2. edice nelze hrát se základem 1. edice; výjimkou je Edifice, které funguje s oběma edicemi. Tento výklad platí jen pro 2. edici.
 - **Počet hráčů a čas:** 3–7, asi 30 minut, od 10 let.
-- **Pravidla:** oficiální česká pravidla (PDF, 8 stran) od Repos Production, soubor „sev-cz02“. ❓ \[ověřit, že souhlasí s pravidly vytisknutými v české krabici\]
+- **Pravidla:** oficiální česká pravidla (PDF, 8 stran) od Repos Production, soubor „sev-cz02“.
 - **Co je v krabici (podle pravidel):** 7 desek divů, 148 karet věku (49 + 49 + 50), 78 mincí, 48 žetonů vojenského střetnutí, bodovací deska, 3 listy Popis efektů, seznam karet a řetězců.
-- **NotebookLM:** sešit není zadán ani nalezen. ❓ Do sešitu nahrát česká pravidla, listy Popis efektů a oficiální FAQ.
-- **BoardGameGeek:** web vrátil 403, fórum pravidel jsem neprocházel. „Pozor na“ níže vychází z pravidel, ne z diskusí. ❓
 
 ## Rozbor hry a zvolený styl výkladu
 
@@ -42,7 +40,7 @@
 6. **Směr předávání:** I. a III. věk doleva, II. věk doprava; směr je na rubu karet (s. 5).
 7. **Příprava fialových karet:** do balíčku III. jen hráči + 2 (s. 3).
 
-❓ Tyto body jsou z pravidel, ne z diskusí na BGG ani z FAQ výrobce (web 7wonders.net nebyl dostupný).
+Body jsou z pravidel. [FAQ výrobce](https://www.rprod.com/en/7-wonders/faq) (anglicky) jim neodporuje a potvrzuje, že mince získané ve vašem kole utratíte až od dalšího kola.
 
 ## Jádro hry
 
@@ -59,7 +57,7 @@
 - **První hra:** denní strana, I. věk odehrajte s odkrytými kartami nebo aspoň komentujte akce ostatních (pravidla to doporučují).
 - **Co koučovat:** v prvních kolech ukazujte, které karty lze zaplatit z vlastních surovin a kdy se hodí koupit od sousedů.
 - **Příprava:** přečtěte česká pravidla dvakrát, odehrajte sami za tři města I. věk, dejte si pozor na nákup surovin a konec kola.
-- **Doporučené video:** Watch It Played, „7 Wonders (Second Edition) – How To Play“ (anglicky, asi 22 minut) ❓ \[neověřeno, URL jsem nenašel\]; kratší přehled: Dice Tower, 2nd Edition review (asi 9 minut).
+- **Doporučené video:** Watch It Played, „7 Wonders (Second Edition) – How To Play“ [video](https://www.youtube.com/watch?v=QVLUu7qkLWI) (anglicky, asi 22 minut); kratší přehled: Dice Tower, 2nd Edition review (asi 9 minut).
 - **Do NotebookLM nahrát:** česká pravidla, listy Popis efektů (z krabice), pravidla rozšíření, FAQ výrobce.
 - **Kontrola v NotebookLM:** dotaz „Je v tomto výkladu něco v rozporu s pravidly, nebo chybí něco podstatného?“
 
@@ -69,18 +67,18 @@
 - [Anglická pravidla 2. edice (PDF)](https://cdn.svc.asmodee.net/production-rprod/storage/downloads/games/7wonders/en/sev-en02-rules-1716388903zBEZx.pdf)
 - [Repos Production: 7 Wonders (pravidla ke stažení)](https://www.rprod.com/en/games/7-wonders)
 - Pravidla rozšíření (anglicky): [Leaders](https://cdn.svc.asmodee.net/production-rprod/storage/downloads/games/7wonders-leaders/en/7le-en02-rules-159889321597WYA.pdf), [Cities](https://cdn.svc.asmodee.net/production-rprod/storage/downloads/games/7wonders-cities/en/7ci-en02-rules-1598902741Hvn9n.pdf), [Armada](https://cdn.svc.asmodee.net/production-rprod/storage/downloads/games/7wonders-armada/en/7ar-en02-rules-1598904236sa0W2.pdf), [Edifice](https://cdn.svc.asmodee.net/production-rprod/storage/downloads/games/7wonders-edifice/7wondersedifice-rules-1674052917i7Fhd.pdf)
-- Vydání a jazyk: [TLAMA games, Nová edice](https://www.tlamagames.com/en/board-games/7-divu-sveta-nova-edice/), [TLAMA games, Edifice](https://www.tlamagames.com/en/board-games/7-divu-sveta--edifice/), [Deskovky.org](https://www.deskovky.org/hra/382/7-divu-sveta-2-edice), [Deskovník](https://www.deskovehry.com/hra/7-wonders-second-edition-bgg316377/), [BGG, české vydání](https://boardgamegeek.com/boardgameversion/528268/czech-edition) (neotevřeno, 403)
+- Vydání a jazyk: [TLAMA games, Nová edice](https://www.tlamagames.com/en/board-games/7-divu-sveta-nova-edice/), [TLAMA games, Edifice](https://www.tlamagames.com/en/board-games/7-divu-sveta--edifice/), [Deskovky.org](https://www.deskovky.org/hra/382/7-divu-sveta-2-edice), [Deskovník](https://www.deskovehry.com/hra/7-wonders-second-edition-bgg316377/), [BGG, české vydání](https://boardgamegeek.com/boardgameversion/528268/czech-edition), seznamy vydání rozšíření na BGG: [Leaders](https://boardgamegeek.com/boardgameexpansion/316380/7-wonders-second-edition-leaders/versions), [Cities](https://boardgamegeek.com/boardgameexpansion/316378/7-wonders-second-edition-cities/versions), [Armada](https://boardgamegeek.com/boardgameexpansion/316382/7-wonders-second-edition-armada/versions)
 - Obchody (jazyk rozšíření): [Svět her, 2. edice](https://www.svet-her.cz/spolecenske-hry/7-wonders-second-edition), [Svět her, Cities](https://www.svet-her.cz/spolecenske-hry/7-wonders-second-edition-cities), [TLAMA, Leaders](https://www.tlamagames.com/en/board-games/7-wonders-2nd-ed--leaders/), [TLAMA, Armada](https://www.tlamagames.com/en/board-games/7-wonders-2nd-ed--armada/)
-- Videa: [Dice Tower, 7 Wonders 2nd Edition Review](https://www.dicetower.com/video/7-wonders-2nd-edition-review-claudia-bazan)
-- Česká pravidla v grafice (odkaz z TLAMA games): [Zatrolené hry](https://www.zatrolene-hry.cz/spolecenska-hra/7-divu-sveta-1376/k-stazeni/pravidla-v-grafice-1905/) ❓ \[neotevřeno\]
+- Videa: [Watch It Played, How To Play](https://www.youtube.com/watch?v=QVLUu7qkLWI), [Dice Tower, 7 Wonders 2nd Edition Review](https://www.dicetower.com/video/7-wonders-2nd-edition-review-claudia-bazan)
+- Česká pravidla v grafice (odkaz z TLAMA games): [Zatrolené hry](https://www.zatrolene-hry.cz/spolecenska-hra/7-divu-sveta-1376/k-stazeni/pravidla-v-grafice-1905/) (nahráno v roce 2010, tedy před 2. edicí, pojmy z nich nepřebírejte)
+- [Popis efektů česky v grafice, vydání 2020 (Zatrolené hry)](https://www.zatrolene-hry.cz/spolecenska-hra/7-divu-sveta-1376/k-stazeni/popis-efektu-v-grafice-vydani-2020-13036/)
+- [FAQ výrobce (anglicky)](https://www.rprod.com/en/7-wonders/faq)
 
 ## K ověření
 
-- ❓ Edice, vydavatel a rok české krabice; zda krabice obsahuje stejná pravidla jako PDF.
-- ❓ Zda Leaders, Cities a Armada vyšly česky nebo jen jako import s anglickými pravidly (zdroje: české pravidla nenalezena; Deskovky.org uvádí „CZ“).
-- ❓ Pojmy rozšíření jsou pracovní překlad.
-- ❓ Počet účastnických žetonů v Edifice je z tabulky v anglických pravidlech (s. 2: 2, 3, 3, 4, 5 pro 3 až 7 hráčů), s českými pravidly z krabice nesrovnáno.
-- ❓ Online PDF má v zápatí rok 2010 (autorská práva původní hry); obsah (denní a noční strana, 3 listy Popis efektů) a název souboru odpovídají 2. edici, ověřit podle krabice.
+- Leaders, Cities a Armada česky nevyšly: seznamy vydání na BGG českou verzi neuvádějí a výrobce k nim české PDF nenabízí.
+- ❓ Pojmy Edifice jsou pracovní překlad, českou verzi mají jen pravidla v krabici.
+- Počet účastnických žetonů v Edifice je z tabulky v anglických pravidlech (s. 2: 2, 3, 3, 4, 5 pro 3 až 7 hráčů).
 
 
 ---
@@ -205,7 +203,7 @@ K tisku, jedna strana A5. Pojmy jsou z českých pravidel 2. edice.
 | bodovací deska | score pad |
 | odhazovací balíček | discard pile |
 
-**Pojmy rozšíření (pracovní překlad ❓ \[ověřit podle české krabice\]):**
+**Pojmy rozšíření (pracovní překlad; Leaders, Cities a Armada česky nevyšly, u Edifice ❓ \[ověřit podle pravidel v krabici\]):**
 
 | Česky (pracovně) | Anglicky |
 | --- | --- |
@@ -233,7 +231,7 @@ Nov 1, 2026 · @Promens
 
 ## Tahák na stůl
 
-**Vydání:** české, **2. edice** („Nová edice“, Asmodee Czech Republic, dříve ADC Blackfire, 2020) ❓ \[ověřit podle krabice\]. 3–7 hráčů, asi 30 minut. Pojmy jsou z oficiálních českých pravidel; anglické názvy jsou jen ve slovníčku v záložce Pro hráče.
+**Vydání:** české, **2. edice** („Nová edice“, Asmodee Czech Republic, dříve ADC Blackfire, 2020). 3–7 hráčů, asi 30 minut. Pojmy jsou z oficiálních českých pravidel; anglické názvy jsou jen ve slovníčku v záložce Pro hráče.
 
 **Styl výkladu:** celý výklad najednou (kolem 5 minut), potom hrát první kolo otevřeně. Důvod: kolo má jen tři kroky a všechna tři kola věku jsou stejná. Body vysvětli hned po cíli, protože právě ony řídí rozhodnutí.
 
@@ -318,27 +316,27 @@ Základní hra má jeden režim: **každý sám za sebe, 3–7 hráčů**. Dalš
 | Základ, každý sám za sebe | 3–7 | Karty v balíčcích se vyřadí podle čísla v rohu (3+ až 7+). | česká pravidla, s. 3 |
 | Denní nebo noční strana desky | 3–7 | Divy mají denní a noční stranu se 2, 3 nebo 4 etapami výstavby. Pro první hry se doporučuje denní strana, strany lze vybrat náhodně i podle libosti. | česká pravidla, s. 3 |
 | Týmová hra (jen s rozšířením Cities nebo Armada) | 4 nebo 6 | Týmy po dvou, spoluhráči sedí vedle sebe a mohou si ukazovat karty, ale nesmějí si půjčovat mince ani měnit karty. Se spoluhráčem se nebojuje, s protějším sousedem se berou vojenské žetony dvojnásobně. Vyhrává tým s nejvyšším souhrnným skóre. | pravidla Cities a Armada (anglicky) |
-| Hra ve dvou | 2 | Základ 2. edice ji nemá, pravidla uvádějí 3–7 hráčů. Samostatná hra Duel se tu nepopisuje. ❓ \[některé obchody uvádějí 2–7, ověřit podle krabice\] | česká pravidla, TLAMA games |
+| Hra ve dvou | 2 | Základ 2. edice ji nemá, pravidla uvádějí 3–7 hráčů. Samostatná hra Duel se tu nepopisuje. | BGG, TLAMA games |
 | Soló | 1 | V pravidlech není. | česká pravidla |
 
 ## Rozšíření
 
-**Co je česky doložené a co ne.** Česky je doložené jen Edifice: podle prodejce má v krabici česká pravidla, jejich text se ale najít nepodařilo. České vydání Leaders, Cities a Armady se doložit nepodařilo. Všechny české pojmy v tomto oddíle jsou proto pracovní překlad ❓ \[ověřit podle české krabice\] z oficiálních anglických pravidel Repos Production; anglické názvy jsou ve slovníčku.
+**Co je česky doložené a co ne.** Česky je doložené jen Edifice: podle prodejce má v krabici česká pravidla, jejich text se ale najít nepodařilo. Leaders, Cities a Armada česky nevyšly (seznamy vydání na BGG českou verzi neuvádějí a výrobce k nim české PDF nenabízí). České pojmy v tomto oddíle jsou proto pracovní překlad z oficiálních anglických pravidel Repos Production (u Edifice ❓ \[ověřit podle pravidel v krabici\]); anglické názvy jsou ve slovníčku.
 
 | Rozšíření | Česky? | Co o tom víme | Doloženo |
 | --- | --- | --- | --- |
-| Edifice (2023) | **ano, podle prodejce** | Prodává Asmodee Czech Republic, v krabici jsou česká, slovenská a nizozemská pravidla, karty bez textu. Kompatibilní se starým i novým vydáním. České PDF u výrobce není. ❓ \[ověřit podle krabice\] | [TLAMA games](https://www.tlamagames.com/en/board-games/7-divu-sveta--edifice/) |
-| Leaders (2. edice, 2020) | **nedoloženo ❓** | V českých obchodech jako import (značka Repos), pravidla anglicky, české PDF u výrobce chybí. | [TLAMA games](https://www.tlamagames.com/en/board-games/7-wonders-2nd-ed--leaders/), [Repos](https://www.rprod.com/en/games/7-wonders/leaders) |
-| Cities (2. edice, 2020) | **nedoloženo ❓** | Stejně: anglická pravidla, bez českého PDF. | [Svět her](https://www.svet-her.cz/spolecenske-hry/7-wonders-second-edition-cities), [Repos](https://www.rprod.com/en/games/7-wonders/cities) |
-| Armada (2. edice, 2020) | **nedoloženo ❓** | Stejně: anglická pravidla, bez českého PDF. | [TLAMA games](https://www.tlamagames.com/en/board-games/7-wonders-2nd-ed--armada/), [Repos](https://www.rprod.com/en/games/7-wonders/armada) |
+| Edifice (2023) | **ano, podle prodejce** | Prodává Asmodee Czech Republic, v krabici jsou česká, slovenská a nizozemská pravidla, karty bez textu. Kompatibilní se starým i novým vydáním. České PDF u výrobce není. | [TLAMA games](https://www.tlamagames.com/en/board-games/7-divu-sveta--edifice/) |
+| Leaders (2. edice, 2020) | **ne** | V českých obchodech jako import (značka Repos), pravidla anglicky, české PDF u výrobce chybí. | [TLAMA games](https://www.tlamagames.com/en/board-games/7-wonders-2nd-ed--leaders/), [Repos](https://www.rprod.com/en/games/7-wonders/leaders) |
+| Cities (2. edice, 2020) | **ne** | Stejně: anglická pravidla, bez českého PDF. | [Svět her](https://www.svet-her.cz/spolecenske-hry/7-wonders-second-edition-cities), [Repos](https://www.rprod.com/en/games/7-wonders/cities) |
+| Armada (2. edice, 2020) | **ne** | Stejně: anglická pravidla, bez českého PDF. | [TLAMA games](https://www.tlamagames.com/en/board-games/7-wonders-2nd-ed--armada/), [Repos](https://www.rprod.com/en/games/7-wonders/armada) |
 | Duel, Duel Agora, Duel Panteon | samostatná hra | Nepopisuji. | zadání |
 | Modern Wonders, promo karty | fanouškovské / promo | Nepopisuji. | [Deskovky.org](https://www.deskovky.org/hra/382/7-divu-sveta-2-edice) |
 
-❓ Databáze Deskovky.org u Cities, Leaders a Armady uvádí zkratku „CZ“ a nevysvětluje ji; obchody a výrobce česká pravidla nepotvrzují. ❓ Obchodní popis Leaders u TLAMA (1 deska, 1 karta divu, 36 vůdců, 4 cechy, žeton kurtizány, celkem 42 karet) neodpovídá pravidlům 2. edice (2 desky, 55 karet vůdců). Výklad se drží pravidel; popis je zřejmě ze starší edice, obsah ověřit podle krabice.
+Databáze Deskovky.org uvádí u Cities, Leaders a Armady zkratku „CZ“ bez vysvětlení; české vydání to není (viz výše). Obchodní popis Leaders u TLAMA (1 deska, 1 karta divu, 36 vůdců, 4 cechy, žeton kurtizány, celkem 42 karet) neodpovídá pravidlům 2. edice (2 desky, 55 karet vůdců). Výklad se drží pravidel; popis je zřejmě ze starší edice.
 
 **Kdy zapojit:** nejdřív hrajte základ, dokud ho všichni neznáte (doporučení autora výkladu). Rozšíření pak přidávejte po jednom. Leaders sami doporučují začínat jen se Standardními vůdci.
 
-### Leaders (vůdci ❓)
+### Leaders (vůdci)
 
 **Co přidá:** 55 karet vůdců ve třech balíčcích (34 standardních, 15 expertních, 6 bonusových pro hru s Cities), 2 desky divu (Roma, Abu Simbel), mince hodnoty 6. Vůdci se platí **jen mincími**. Každý začíná se **6 mincími** místo 3.
 
@@ -347,7 +345,7 @@ Základní hra má jeden režim: **každý sám za sebe, 3–7 hráčů**. Dalš
 - **Zelené karty:** stejných symbolů může být až 9, body rostou jako druhá mocnina. Totéž upřesnění mají i Cities a Armada.
 - **Kdy:** až víte, jak vypadá celá hra; rozšíření nemění cíl, jen přidává dvě fáze.
 
-### Cities (města ❓)
+### Cities (města)
 
 **Co přidá:** 42 černých karet (14 na věk), 2 desky divu (Byzantium, Petra), žetony dluhu a diplomacie. Hra je agresivnější a víc ovlivňuje soupeře.
 
@@ -357,7 +355,7 @@ Základní hra má jeden režim: **každý sám za sebe, 3–7 hráčů**. Dalš
 - **Diplomacie:** s žetonem diplomacie se nejbližšího vyhodnocení vojenských střetnutí nezúčastníte a nevezmete žádné žetony střetnutí; vaši sousedé pak bojují mezi sebou.
 - **Kdy:** pro hráče, kteří chtějí víc interakce; lze hrát ve 4 nebo 6 v týmech.
 
-### Armada (loděnice ❓)
+### Armada (loděnice)
 
 **Co přidá:** 7 desek loděnic, 28 figurek flotil, 24 karet Armady, 27 karet ostrovů, 40 žetonů námořních střetnutí, 2 žetony abordáže, desku divu Siracusa.
 
@@ -370,7 +368,7 @@ Základní hra má jeden režim: **každý sám za sebe, 3–7 hráčů**. Dalš
 - **Fialová karta** dá nejvýše 10 bodů.
 - **Kdy:** přidává nejvíc nových pravidel (loděnice, ostrovy, námořní boj); lze hrát i v týmech.
 
-### Edifice (společné stavby ❓)
+### Edifice (společné stavby)
 
 **Co přidá:** 15 karet staveb, 2 desky divu (Ur, Carthage), 24 účastnických žetonů, 15 žetonů dluhu. Nemění počet karet v ruce.
 

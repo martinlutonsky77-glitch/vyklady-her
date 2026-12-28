@@ -62,7 +62,7 @@
 ## Rozšíření (jen když se s nimi hraje)
 
 - **Nové Rasy a Schopnosti** (Cursed!, Grand Dames, Be Not Afraid..., Royal Bonus): zamíchají se mezi ostatní. Při výběru kombinace si přečti text na svém žetonu. Nové žetony (Fireball, Behemoth, Pot of Gold, Catapult, Trade Pact...) se používají jen s danou Rasou nebo Schopností.
-- **Sky Islands:** dvě desky vedle sebe. Na ostrovy se vstupuje přes dva access points (přístupové body ❓) na běžné mapě. Za ostrov celý obsazený jednou tvou Rasou (Aktivní, nebo v Úpadku) máš na konci tahu 1 Minci navíc.
+- **Sky Islands:** dvě desky vedle sebe. Na ostrovy se vstupuje přes dva access points (přístupové body) na běžné mapě. Za ostrov celý obsazený jednou tvou Rasou (Aktivní, nebo v Úpadku) máš na konci tahu 1 Minci navíc.
 - **Small World Underground:** samostatná hra. Tah je stejný, ale na mapě jsou Monsters, Black Mountains, River (musí být na konci tahu prázdná) a Popular Places a Righteous Relics, které dostane ten, kdo Monsters porazí.
 - Pravidla jednotlivých Ras a Schopností najdeš v záložce Výklad → Rozšíření.
 
@@ -77,9 +77,9 @@
 
 - **Hra:** Small World (Days of Wonder, 2009), autor Philippe Keyaerts, ilustrace Miguel Coimbra. 2–5 hráčů, od 8 let, 40–80 minut.
 - **České vydání:** samostatné české vydání s českým názvem jsem nenašel. Na českém trhu se prodává krabice Days of Wonder s jazykově nezávislými komponenty a českými pravidly od distributora **Blackfire** (dnes Asmodee Czech Republic). Česká pravidla: překlad Jan Macošek, korektura Petr Šmerák, 12 stran.
-- ❓ \[ověřit podle české krabice\] zda máš česká pravidla tištěná v krabici, nebo jen jako PDF. Původní odkaz Blackfire už nefunguje, PDF je v internetovém archivu (odkaz ve Zdrojích).
-- ❓ \[ověřit\] český překlad vychází z prvních pravidel (2009). Anglická pravidla 2015 obsahují tatáž pravidla; odlišnosti jsem v porovnání nenašel.
-- **Rozšíření:** vlastníš Cursed!, Grand Dames, Be Not Afraid..., Royal Bonus, Sky Islands a Small World Underground (Days of Wonder, anglická pravidla). Oficiální české vydání jsem nenašel. Zatrolené hry evidují u Cursed!, Grand Dames, Royal Bonus a Sky Islands českou verzi jen „ke stažení“ (fanouškovské soubory, obsah jsem neotevíral; na stránce základní hry je i soubor „Národy a schopnosti – abecedně ENG s překladem CZ“ z roku 2013, stažení vyžaduje přihlášení), u Be Not Afraid... a Underground česky ne. ❓ \[ověřit podle české krabice\] Pojmy z rozšíření jsou proto ve výkladu anglicky jako pracovní názvy.
+- Jestli máš česká pravidla v krabici tištěná, nevím. Původní odkaz Blackfire už nefunguje, PDF je v internetovém archivu (odkaz ve Zdrojích).
+- Český překlad vychází z prvních pravidel (2009). Anglická pravidla 2015 obsahují tatáž pravidla; odlišnosti jsem v porovnání nenašel.
+- **Rozšíření:** vlastníš Cursed!, Grand Dames, Be Not Afraid..., Royal Bonus, Sky Islands a Small World Underground (Days of Wonder, anglická pravidla). Oficiální české vydání jsem nenašel. Zatrolené hry evidují u Cursed!, Grand Dames, Royal Bonus a Sky Islands českou verzi jen „ke stažení“ (fanouškovské soubory, obsah jsem neotevíral; na stránce základní hry je i soubor „Národy a schopnosti – abecedně ENG s překladem CZ“ z roku 2013, stažení vyžaduje přihlášení), u Be Not Afraid... a Underground česky ne. Pojmy z rozšíření jsou proto ve výkladu anglicky.
 - **NotebookLM:** sešit ke hře neznám. Do sešitu doporučuji nahrát česká pravidla Blackfire, anglická pravidla 2015, pomocnou kartu Days of Wonder a odkaz na video Watch It Played.
 - **BoardGameGeek:** [Small World (40692)](https://boardgamegeek.com/boardgame/40692/small-world). Fórum pravidel se mi nepodařilo načíst (BGG blokuje automatický přístup), seznam „Pozor na“ proto stojí na pravidlech, pomocné kartě, shrnutí Esoteric Order of Gamers a otázkách na Zatrolených hrách.
 
@@ -95,7 +95,7 @@
 
 ## Pozor na
 
-Vlákna BGG jsem nemohl otevřít. Body vycházejí z pravidel (zvýrazněné poznámky), pomocné karty a českých otázek. ❓ \[ověřit na fóru pravidel BGG\]
+Vlákna BGG jsem při psaní nemohl otevřít. Body vycházejí z pravidel (zvýrazněné poznámky), pomocné karty a českých otázek.
 
 1. **Tah Vstupu do Úpadku je bez dobývání.** Hráč jen otočí žetony a vybere Mince. Novou kombinaci si vezme až v dalším tahu. Výjimka je Speciální Schopnost Bojovnost. (pravidla, Vstup do Úpadku)
 2. **Kostka Posil jen na poslední pokus o dobytí, území před hodem.** Pravidla to výslovně zdůrazňují. Území nemusí být nejslabší, stačí, aby mu chyběly nejvýš 3 žetony. Výjimka je Berserk. (pravidla, Poslední pokus o dobytí)
@@ -150,9 +150,9 @@ Pojmy podle českých pravidel Blackfire. Anglický název je jen pro dohledán�
 | Moře a Jezera | nedobyvatelná území (kromě Námořnictví) | Seas & Lakes |
 | karta souhrnu pravidel | pomocná karta v krabici | Player Summary sheet |
 
-**Pojmy rozšíření.** Oficiální české názvy jsem nenašel. Angličtina je pracovní výjimka podle anglických pravidel, český překlad v tabulce je můj a nedoložený. ❓ \[ověřit podle české krabice\]
+**Pojmy rozšíření.** Oficiální české názvy jsem nenašel, ve výkladu jsou proto anglicky. České výrazy v tabulce jsou jen vysvětlení, ne názvy z krabice.
 
-| Anglicky | Co to je | Pracovní česky ❓ |
+| Anglicky | Co to je | Česky (jen vysvětlení) |
 | --- | --- | --- |
 | Sky Islands | druhá, nebeská mapa vedle běžné | Nebeské ostrovy |
 | access point (Magical Beanstalk, Stairway to Heaven) | žeton, který spojí území na běžné mapě s ostrovem | přístupový bod |
@@ -171,7 +171,7 @@ Pojmy podle českých pravidel Blackfire. Anglický název je jen pro dohledán�
 - Hraj na mapě pro skutečný počet hráčů. Mapy jsou dělané tak, aby bylo těsno.
 - Při výběru kombinace nech každého nahlas přečíst jeho Rasu a Schopnost z karty souhrnu pravidel. Ostatní tak poznají, čeho se bát.
 - V prvních dvou tazích počítej s hráči cenu dobytí nahlas: „2 a 1 za Horu jsou 3.“
-- V 2.–4. herním kole se každého zeptej: „Dobudeš ještě něco? Nebo je čas na Úpadek?“ Začátečníci Úpadek odkládají příliš dlouho. ❓ \[strategická rada z videa a recenzí, ne pravidlo\]
+- V 2.–4. herním kole se každého zeptej: „Dobudeš ještě něco? Nebo je čas na Úpadek?“ Začátečníci Úpadek odkládají příliš dlouho (strategická rada z videa a recenzí, ne pravidlo).
 - Hlídej tah Vstupu do Úpadku (bez dobývání) a rozmísťování ustupujících žetonů až na konci tahu.
 - Zkušební kolo není potřeba. První tah každého hráče je sám o sobě ukázkou.
 
@@ -198,7 +198,10 @@ Pojmy podle českých pravidel Blackfire. Anglický název je jen pro dohledán�
 - [Power Pack 2 (Days of Wonder)](https://www.daysofwonder.com/game/small-world-power-pack-2/) – Cursed!, Grand Dames, Royal Bonus, list Ras a Schopností [PDF](https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2024/07/720024-SWC2-Helper-EN.pdf)
 - [Power Pack 1 (Days of Wonder)](https://www.daysofwonder.com/game/small-world-power-pack-1/) – Be Not Afraid... a A Spider's Web, list Ras a Schopností [PDF](https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2024/07/sw_c1_en.pdf)
 - Zatrolené hry: [Cursed!](https://www.zatrolene-hry.cz/spolecenska-hra/small-world-cursed-1008/), [Grand Dames](https://www.zatrolene-hry.cz/spolecenska-hra/small-world-grand-dames-of-small-world-1007/), [Be Not Afraid...](https://www.zatrolene-hry.cz/spolecenska-hra/small-world-be-not-afraid-1598/), [Royal Bonus](https://www.zatrolene-hry.cz/spolecenska-hra/small-world-royal-bonus-3876/), [Underground](https://www.zatrolene-hry.cz/spolecenska-hra/small-world-underground-2087/), [Sky Islands](https://www.zatrolene-hry.cz/spolecenska-hra/small-world-sky-islands-7281/) – stav českých verzí
-- [Přepis pravidel Underground na RulesPal](https://rulespal.com/small-world-underground/rulebook) – jen konec textu Wickedest Pentacle, který v oficiálním PDF chybí
+- [Španělská pravidla Underground (PDF, Days of Wonder)](https://cdn.svc.asmodee.net/staging-daysofwonder/uploads/2024/07/7989-SWU-Rules-ES.pdf) – konec textu Wickedest Pentacle, který v anglickém PDF chybí
+- [RulesPal: FAQ, Fauns a „active region“](https://rulespal.com/small-world/faq/fauns-token-only-active-regions)
+- [Days of Wonder – Tales and Legends](https://www.daysofwonder.com/game/small-world-tales-and-legends/)
+- [Pravidla River World (PDF, Days of Wonder)](https://ncdn1.daysofwonder.com/smallworld/en/img/sw_river-world_rules.pdf)
 
 
 ---
@@ -319,7 +322,7 @@ Oct 29, 2026 · @Promens
 
 🔴 **Častá chyba:** mít dvě Rasy v Úpadku. V Úpadku smí být jen jedna. Když pošlete do Úpadku další, staré šedé žetony nejdřív zmizí z mapy (výjimka: Duchové).
 
-💡 Napovídej: „Když už skoro nic nedobudete a sousedé vás ukusují, je čas na Úpadek. Často se to vyplatí už ve 3. až 4. kole.“ ❓ \[ověřit: tip na načasování je strategická rada, ne pravidlo\]
+💡 Napovídej: „Když už skoro nic nedobudete a sousedé vás ukusují, je čas na Úpadek. Často se to vyplatí už ve 3. až 4. kole.“ (Načasování je strategická rada, ne pravidlo.)
 
 ### Konec hry a shrnutí
 
@@ -346,13 +349,13 @@ Základní výklad platí jen pro základní hru. Rozšíření zapoj až po 2�
 | Doplněk | Co přidá | Jak mění pravidla | Kdy zapojit |
 | --- | --- | --- | --- |
 | Cursed! | Goblins, Kobolds; Speciální Schopnosti Cursed, Hordes of, Marauding, Ransacking, Were- | pravidla zůstávají; některé Schopnosti přidávají vlastní pravidlo | jako první, jen zamícháš do hromádek |
-| Grand Dames of Small World | Gypsies / Nomads ❓, Priestesses, White Ladies; Speciální Schopnosti Historian, Peace Loving | pravidla zůstávají | jako první, jen zamícháš do hromádek |
+| Grand Dames of Small World | Gypsies / Nomads, Priestesses, White Ladies; Speciální Schopnosti Historian, Peace Loving | pravidla zůstávají | jako první, jen zamícháš do hromádek |
 | Be Not Afraid... | Barbarians, Homunculi, Pixies, Pygmies, Leprechauns; Speciální Schopnosti Barricade, Catapult, Corrupt, Imperial, Mercenary | pravidla zůstávají; několik Ras mění přeskupování nebo přidává žetony | po Cursed! a Grand Dames, až hráči zvládají základní tah |
 | Royal Bonus | Fauns, Igors, Shrubmen; Speciální Schopnosti Aquatic, Behemoth, Fireball | pravidla zůstávají; Behemoth a Fireball přidávají vlastní žetony | po Cursed! a Grand Dames |
 | Sky Islands | druhá, nebeská mapa; 7 Ras a 7 Speciálních Schopností; pro 3–6 hráčů | mění přípravu a vstup na mapu, přidává bonus za celý ostrov | až hráči znají základní hru a ohrají si mapy |
 | Small World Underground | samostatná hra: podzemní mapy, 15 Ras, 21 Speciálních Schopností, Monsters, Popular Places, Righteous Relics; pro 2–5 hráčů | vlastní pravidla pro mapu, viz níže; dá se částečně kombinovat se základem | jako další samostatná hra po několika partiích základní hry |
 
-Oficiální české názvy pojmů z rozšíření jsem nenašel, proto je angličtina jen pracovní výjimka podle anglických pravidel. ❓ \[ověřit podle české krabice\] Rozdělení Ras a Schopností mezi Cursed!, Grand Dames a Royal Bonus je podle popisů prodejců; Power Pack 2 je uvádí společně. ❓ \[ověřit podle krabic\]
+Oficiální české názvy pojmů z rozšíření jsem nenašel, proto jsou anglicky. Rozdělení Ras a Schopností mezi Cursed!, Grand Dames a Royal Bonus je podle popisů na Zatrolených hrách; Power Pack 2 je uvádí společně.
 
 ### Cursed!, Grand Dames, Be Not Afraid, Royal Bonus
 
@@ -365,13 +368,13 @@ Všechny čtyři jsou balíčky nových Ras a Speciálních Schopností. Standar
 | Marauding (Schopnost) | Cursed! | Po dobývání (před posledním pokusem s Kostkou Posil) vezmeš žetony do ruky, v každém území nech aspoň jeden, a dobýváš celé kolečko znovu. |
 | Hordes of (Schopnost) | Cursed! | 2 žetony navíc, které používáš jako své vlastní Aktivní žetony. Při Úpadku zmizí. |
 | Kobolds (Rasa) | Cursed! | Nesmíš obsadit ani dobýt území s méně než 2 žetony Kobolds. Při Úpadku nech v každém území jeden žeton jako obvykle. |
-| Gypsies / Nomads (Rasa) ❓ | Grand Dames | Do každého území, které opustíš, polož 1 bonusovou Minci z banku. To území v tomto tahu znovu nedobudeš, ale Mince z něj získáš na konci tahu. Stránka Power Pack 2 uvádí Gypsies, list Ras a Schopností na tomtéž místě Nomads; ostatní Rasy se shodují, jde tedy zřejmě o tutéž Rasu. ❓ \[ověřit podle krabice, jaký název máš na Standartě\] |
+| Gypsies / Nomads (Rasa) | Grand Dames | Do každého území, které opustíš, polož 1 bonusovou Minci z banku. To území v tomto tahu znovu nedobudeš, ale Mince z něj získáš na konci tahu. Stránka Power Pack 2 uvádí Gypsies, list Ras a Schopností na tomtéž místě Nomads; ostatní Rasy se shodují, jde tedy zřejmě o tutéž Rasu. ❓ \[ověřit podle krabice, jaký název máš na Standartě\] |
 | Priestesses (Rasa) | Grand Dames | Při Úpadku složíš z každého území po jednom žetonu do jedné hromádky Ivory Tower v jednom svém území, ostatní území opustíš. Každé kolo dostaneš 1 Minci za každý žeton ve věži místo běžného bodování Úpadku. Věž lze dobýt jako jiné území. |
 | White Ladies (Rasa) | Grand Dames | V Úpadku jsou imunní vůči dobývání, schopnostem Ras i Speciálním Schopnostem soupeřů. |
 | Behemoth (Schopnost) | Royal Bonus | Máš dva Behemothy; každý je hromádka žetonů o výšce počtu tvých Bažin (Swamp). Hromádku nerozdělíš ani nesmícháš; při útoku i obraně platí tolik žetonů, kolik má. Behemoth musí mít u sebe aspoň 1 běžný žeton. Když území dobyjí, přijdeš jen o ten průvodní žeton; Behemotha rozmístíš na konci tahu útočníka. |
 | Fireball (Schopnost) | Royal Bonus | Při Přeskupování vojsk dostaneš 1 Fireball za každé Magické území. Fireball platí za 2 žetony Rasy, ale jen při útoku v některém z tvých příštích tahů, pak se zahodí. Aspoň 1 žeton Rasy na obsazení potřebuješ stále. |
 | Igors (Rasa) | Royal Bonus | Sbíráš všechny žetony ztracené při dobývání (Ztracené Kmeny, Monsters, žetony všech hráčů včetně tvých). Na začátku tahu je vyměníš za nové žetony Igors v poměru podle počtu hráčů (při 4 hráčích: 4 sebrané = 1 nový). |
-| Fauns (Rasa) | Royal Bonus | Při Přeskupování vojsk dostaneš 1 nový žeton za každé Aktivní území, které jsi v tahu dobyl; poražení dostanou 1 nový žeton za každé své dobyté území. ❓ \[pravidla „active region“ nevysvětlují; nejspíš jde o území s Aktivní Rasou soupeře, ne o prázdné území, Ztracený Kmen ani Úpadek. Ověřit.\] |
+| Fauns (Rasa) | Royal Bonus | Při Přeskupování vojsk dostaneš 1 nový žeton za každé Aktivní území, které jsi v tahu dobyl; poražení dostanou 1 nový žeton za každé své dobyté území. Žeton je jen za dobyté území s Aktivní Rasou; za prázdné území nebo území v Úpadku (i s Ghouls) nic nedostaneš. Pravidla „active region“ nevysvětlují, takto ho vykládá FAQ na RulesPal podle odpovědí hráčů na BGG. |
 | Barbarians (Rasa) | Be Not Afraid | Po dobývání žetony nepřeskupuješ. Selže-li poslední pokus, nepoužité žetony zůstanou mimo mapu do začátku tvého příštího tahu. |
 | Pixies (Rasa) | Be Not Afraid | Při Přeskupování nech v každém území jediný žeton, ostatní drž mimo mapu do začátku příštího tahu. |
 | Homunculi (Rasa) | Be Not Afraid | Pokaždé, když někdo přeskočí kombinaci s Homunculi, přidá se k ní kromě Mince i žeton Homunculus ze zásobníku. Dostane je ten, kdo kombinaci nakonec vybere. |
@@ -387,10 +390,10 @@ Ostatní nové Rasy a Schopnosti (Goblins, Shrubmen, Aquatic, Historian, Peace L
 Sky Islands přidávají druhou, nebeskou mapu vedle běžné mapy (Ground). Hrají se ve 3 až 6 hráčích.
 
 - **Příprava:** vyber jednu stranu desky Sky Islands (2 nebo 3 ostrovy) a k ní běžnou desku pro o jednoho hráče méně, než hraje (pro 4 hráče mapu pro 3, pro 6 hráčů mapu pro 5, takže 6 Player Board nepotřebuješ). Obě desky polož vedle sebe.
-- **Access points (přístupové body ❓):** dva žetony (Magical Beanstalk a Stairway to Heaven) polož do dvou náhodných území na Ground. Rada pravidel: ne k okraji mapy a s aspoň dvěma prázdnými územími mezi nimi. Každé z těchto území sousedí s územím na Sky Islands se stejným symbolem.
+- **Access points (přístupové body):** dva žetony (Magical Beanstalk a Stairway to Heaven) polož do dvou náhodných území na Ground. Rada pravidel: ne k okraji mapy a s aspoň dvěma prázdnými územími mezi nimi. Každé z těchto území sousedí s územím na Sky Islands se stejným symbolem.
 - **Délka hry:** při 4 a 5 hráčích polož žeton END na poslední pole stupátka (hra je o kolo kratší). Při 3 a 6 hráčích se hraje do konce stupátka dané desky.
 - **Vstup na ostrovy:** nová Rasa nesmí začít na Sky Islands; musí tam vstoupit přes přístupový bod nebo zvláštní schopností (Storm Giants smějí začít na ostrovech). Rasa se Speciální Schopností Létající se tam dostane druhým dobytím. Plcháci musí první dobytí udělat na Ground; leží-li tam přístupový bod, druhé dobytí smí být na ostrově se stejným symbolem. Zapadlé Díry položí do obou území jako obvykle.
-- **Cloud bridges (mosty z mraků ❓):** území spojená mostem jsou při dobývání sousední.
+- **Cloud bridges (mosty z mraků):** území spojená mostem jsou při dobývání sousední.
 - **Jezero na ostrově:** funguje jako Jezero na Ground (dobývá ho Námořnictví, ovlivňuje například Tritony). Řeky a vodopády jsou jen dekorace.
 - **Bonus:** na konci tvého tahu dostaneš 1 Minci navíc za každý ostrov, který je celý obsazený jednou tvou Rasou (Aktivní, nebo v Úpadku). Ostrov rozdělený mezi tvou Aktivní Rasu a Rasu v Úpadku bonus nedá. Jezero obsadit nemusíš.
 
@@ -412,7 +415,7 @@ Escargots, Scarecrows, Khans a Goldsmith mění jen bodování; stačí je pře�
 
 ### Small World Underground
 
-Small World Underground je samostatná hra pro 2–5 hráčů, 30–90 minut, s vlastními mapami, žetony a Mincemi. Hraje se bez základní hry. Znalost základní hry pravidla nevyžadují, tah je ale velmi podobný. Oficiální české vydání jsem nenašel, proto jsou pojmy anglicky jako pracovní názvy. ❓ \[ověřit podle české krabice\]
+Small World Underground je samostatná hra pro 2–5 hráčů, 30–90 minut, s vlastními mapami, žetony a Mincemi. Hraje se bez základní hry. Znalost základní hry pravidla nevyžadují, tah je ale velmi podobný. Oficiální české vydání jsem nenašel, proto jsou pojmy anglicky.
 
 **Co je stejné:** výběr kombinace ze sloupce (horní zdarma, ostatní za Mince), 5 Mincí na začátku, součet žetonů Rasy a Schopnosti, První Dobytí z okraje, cena území 2 žetony plus obránci, ztráty soupeře (jeden žeton pryč, zbytek rozmístí na konci tahu útočníka), Kostka Posil (chybí nejvýš 3 žetony), Příprava vojsk, Přeskupování vojsk, Úpadek (jen jedna Rasa v Úpadku), konec po posledním kole a remíza rozhodnutá počtem žetonů na mapě.
 
@@ -435,7 +438,7 @@ Small World Underground je samostatná hra pro 2–5 hráčů, 30–90 minut, s 
 | Keep on the Motherland | 1 Mince navíc a +1 k obraně, i v Úpadku. |
 | Mine of the Lost Dwarf | 2 Mince navíc na konci tahu, i v Úpadku. |
 | Stonehedge | Přidá náhodnou Speciální Schopnost, kterou smíš použít (bez bonusových žetonů). |
-| Wickedest Pentacle | Balrog hned dobude sousední území, i River (obránce ztratí 2 žetony). Území s Balrogem je imunní a nikdo z něj nedostane Mince. Kdo drží území s Pentaclem, smí v dalších tazích jednou za tah přesunout Balroga do sousedního území a postup zopakovat. ❓ \[oficiální PDF se uprostřed věty useklo; zbytek je podle přepisu RulesPal, ověřit podle krabice\] |
+| Wickedest Pentacle | Balrog hned dobude sousední území, i River (obránce ztratí 2 žetony). Území s Balrogem je imunní a nikdo z něj nedostane Mince. Hráč, který drží území s Pentaclem, smí v dalších tazích jednou za tah, kdykoli během tahu, přesunout Balroga do území sousedícího s tím, kde Balrog stojí, a postup zopakovat. Konec textu v anglickém PDF chybí, je doplněný podle španělských pravidel od Days of Wonder. |
 | Flying Doormat | Jednou za tah dobudeš libovolné území, i nesousední. |
 | Froggy's Ring | Na konci tahu vezmeš 1 Minci od každého hráče, který sousedí s územím, kam prsten položíš. |
 | Stinky Troll's Socks | Jednou za tah dobudeš území, jako by bylo prázdné. |
@@ -449,7 +452,7 @@ Small World Underground je samostatná hra pro 2–5 hráčů, 30–90 minut, s 
 - Schopnosti spojené s Moři a Jezery se přenášejí na River a naopak.
 - Za rovnocenné se považují: Black Mountain a Hora, Muddy a Bažina, Mushroom Forest a Les, Mining a Důl, Mystic Crystals a Magické území.
 - Chceš-li Popular Places a Righteous Relics do základní hry, vezmi tolik žetonů Monster, kolik je 2 × počet hráčů + 2, polož po 2 do vybraných území Ztraceného Kmene (žádná dvě sousední) a do ostatních území Ztraceného Kmene dej žeton Ztraceného Kmene jako obvykle.
-- Pro podrobný převod Ras a Schopností odkazují pravidla na web smallworld-game.com. Ten dnes přesměrovává na Days of Wonder a na stránkách Small World ani Underground jsem převod nenašel. ❓ \[sporné Rasy a Schopnosti si domluvte před hrou\]
+- Pro podrobný převod Ras a Schopností odkazují pravidla na web smallworld-game.com. Ten dnes přesměrovává na Days of Wonder a na stránkách Small World ani Underground jsem převod nenašel. Sporné Rasy a Schopnosti si domluvte před hrou.
 
 ### Ostatní rozšíření (nevlastníš, jen pro přehled)
 
@@ -459,8 +462,8 @@ Seznam je podle katalogu Zatrolených her.
 | --- | --- | --- |
 | A Spider's Web (součást Power Pack 1) | nové Rasy a Speciální Schopnosti, některé s novými žetony | stejně jako balíčky výše |
 | Leaders of Small World, Necromancer Island | vůdce pro Rasy; ostrov Nekromanta, kterého hraje jeden hráč proti ostatním | až hráči znají základní tah |
-| Tales & Legends | události, které mění pravidla v každém kole ❓ \[ověřit\] | pro zkušenou skupinu, přidává chaos |
-| River World | nové mapy s vlastními pravidly ❓ \[ověřit\] | když se základní mapy ohrají |
+| Tales & Legends | 54 karet událostí, které mění průběh každého kola | pro zkušenou skupinu, přidává chaos |
+| River World | nové mapy a událost na začátku každého kola; území řeky stojí 1 žeton, ale při přeskupování se musí vyklidit, na mapě jsou piráti a přístavy | když se základní mapy ohrají |
 | Realms | díly pro stavbu vlastních map | pro scénáře a vlastní mapy |
 | 6 Player Board | mapa pro 6 hráčů a hra ve dvojicích | jen pro 6 hráčů |
 

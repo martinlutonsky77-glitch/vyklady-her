@@ -37,8 +37,8 @@ Použij jen to rozšíření, které jste si na tuto partii vybrali. Ostatní pr
 | Potopené poklady: VODNIK | Zboží za 7 zlaťáků, 5 bodů. Ruší zranění z plavání. Chodba mezi dvěma zaplavenými místnostmi stojí 2 pohyby, s VODNIKem 1. |
 | Potopené poklady: chodby a místnosti | Ikona Břink! na chodbě přidá tolik kostiček na pole BŘINK! (teleport ne). Pokladnice dá zlaťáky při vstupu. |
 | Potopené poklady: karty a poklady | Zlatá rybka se jako Skřet neodstraňuje a bojuje se s ní jen v zaplavené místnosti. Její cenu a odměnu přečti na kartě. ❓ Lektvar odvahy dá 1 pohyb, 1 boj, léčení 1 a jde do krabice. „Pokud odhodíš tuto kartu“ platí jen při odhození v tahu. |
-| Gold and Silk: Dwarven Mine (zlatý důl) | Těžba za zručnost, žílu zakryje tvoje kostička. Po těžbě ten tah nesmíš pohybem procházet chodbami. Elevator (výtah) stojí 1 zlaťák. Mining Bonus (bonus za těžbu) dá 20, 10 nebo 5 bodů. ❓ |
-| Gold and Silk: Spider Queen's Lair (pavoučí doupě) | Web token (žeton pavučiny) stojí boj nebo další pohyb a pak je chodba volná. Queen's Web Cache (zásoba v pavučině) stojí 8 zručnosti. Artefakt má 8 bodů. ❓ |
+| Gold and Silk: Dwarven Mine (zlatý důl) | Těžba za zručnost, žílu zakryje tvoje kostička. Po těžbě ten tah nesmíš pohybem procházet chodbami. Elevator (výtah) stojí 1 zlaťák. Mining Bonus (bonus za těžbu) dá za nejvíc vytěžených žil 20, 10 nebo 5 bodů. |
+| Gold and Silk: Spider Queen's Lair (pavoučí doupě) | Web token (žeton pavučiny) stojí boj nebo další pohyb a pak je chodba volná. Queen's Web Cache (zásoba v pavučině) stojí 8 zručnosti. Artefakt má 8 bodů. |
 
 ## Připomenutí na 2 minuty
 
@@ -78,7 +78,7 @@ Anglický název slouží jen k dohledání v anglických videoch a na BGG.
 | VODNIK, Zlatá rybka, Lektvar odvahy, Lektvar síly | SCUBA, Goldfish, Potion of Heroism, Potion of Strength |
 | Pokud odhodíš tuto kartu | When you discard this |
 
-Gold and Silk: český překlad jsem nenašel, pojmy (Dwarven Mine, Spider Queen's Lair, Mining Bonus, Web tokens, Webbed rooms, Queen's Web Cache, Elevators, Spider marker) zůstávají anglicky. ❓ \[ověřit podle krabice\]
+Gold and Silk: anglické pojmy zůstávají, protože hru máš anglicky. Český překlad pravidel ze Zatrolených her (Břink! Expedice: Zlato a hedvábí) jim říká takto: Dwarven Mine = Trpasličí důl, Spider Queen's Lair = Doupě Pavoučí královny, Mining Bonus = těžební bonus, Web tokens = žetony sítí, Webbed rooms = místnosti s pavučinami, Queen's Web Cache = Skrýš Pavoučí královny, Elevators = výtahy, Spider marker = figurka pavouka.
 
 
 ---
@@ -169,6 +169,7 @@ Co můžete dělat, v libovolném pořadí a kolikrát chcete:
 - **ODHOĎ** smí jen nezahranou kartu z ruky, a tak se zbavíte Klopýtnutí. **ODSTRAŇ** vyhodí kartu z balíčku do krabice.
 - **Teleport:** do sousední místnosti bez pohybu, i přes zámek a proti šipce.
 - **Léčivý pramen:** při vstupu 1 zranění pryč. Léčení vrací kostičku nejvíc vpravo.
+- **Kouzelné zřídlo** (malý poklad): česká pravidla říkají odstranit kartu na konci tahu. Novější oficiální FAQ (2025) dovoluje udělat to kdykoli do konce tahu.
 - Zranění z chodby si nesmíte vzít, kdyby vás to položilo. Bez kostiček v zásobě nepřidáváte hluk.
 - Podmínky na kartách platí bez ohledu na pořadí hraní (např. Povstalecký zvěd).
 
@@ -196,11 +197,11 @@ Bloky 1–4 popisují jen základní hru. Rozšíření zapoj až po 2–3 parti
 | --- | --- | --- |
 | **Břink! Družina dobrodruhů** (REXhry) | Hra pro 5–6 hráčů, 6 postav s vlastním základním balíčkem, přídavná deska, 5 artefaktů, plášť neviditelnosti, 35 karet do balíčku podzemí. Podrobnosti níže. | Když je vás 5–6. Postavy jdou po 2–3 partiích i ve 2–4 hráčích. |
 | **Břink! Potopené poklady** | Oboustranný herní plán, který je částečně zatopený, 35 karet do balíčku podzemí, Zlatá rybka, nové poklady a nové zboží VODNIK. Podrobnosti níže. | Jako první rozšíření, až znáte obě strany základního plánu. |
-| Clank! Expeditions: Gold and Silk (anglicky) ❓ \[český název ani české vydání jsem nedohledal, ověřit podle krabice\] | Dva herní plány na jedné desce: Dwarven Mine (zlatý důl s těžbou) a Spider Queen's Lair (pavoučí doupě se sítěmi). Každý má vlastní pravidla. Podrobnosti níže. | Až zvládáte základ i Potopené poklady. Na jednu partii vždy jen jeden plán. |
-| Clank! Expeditions: Temple of the Ape Lords; The Mummy's Curse ❓ \[vlastnictví a české vydání neověřeno\] | Každé přináší nový plán a vlastní pravidla (např. kletba mumie, opičí modly). | Až po několika partiích základu. |
+| Clank! Expeditions: Gold and Silk (anglicky; v českém překladu Břink! Expedice: Zlato a hedvábí) | Dva herní plány na jedné desce: Dwarven Mine (zlatý důl s těžbou) a Spider Queen's Lair (pavoučí doupě se sítěmi). Každý má vlastní pravidla. Podrobnosti níže. | Až zvládáte základ i Potopené poklady. Na jednu partii vždy jen jeden plán. |
+| Clank! Expeditions: Temple of the Ape Lords; The Mummy's Curse (anglicky) | Každé přináší nový plán a vlastní pravidla. Temple of the Ape Lords má například Bronze Guardian, který se počítá jako nestvůra. The Mummy's Curse přidává putující mumii, kletbu a Supreme Monkey Idol. | Až po několika partiích základu. |
 | Břink! V katakombách (REXhry, 2024) | Samostatná hra se skládacím plánem z dílků, ne rozšíření. | Má [vlastní výklad](clank-brink-v-katakombach.md). |
 
-❓ **\[ověřit\]** Popis Temple of the Ape Lords a The Mummy's Curse je jen z katalogu Zatrolených her, pravidla jsem nečetl.
+Popis Temple of the Ape Lords a The Mummy's Curse je jen stručný, z oficiálního FAQ a webu Dire Wolf. Jejich pravidla výklad nerozebírá.
 
 ### Družina dobrodruhů
 
@@ -231,7 +232,7 @@ Oficiální česká pravidla REXhry (PDF, © 2025). Jde kombinovat se všemi her
 
 💡 Napovídej: „Měj karty s REAKCÍ na paměti i v cizím tahu.“
 
-Promokarta k české Družině: Bleskové reflexy ❓ [ověřit na kartě].
+Promokarta k Družině: Bleskové reflexy (nejspíš anglická Lightning Reflexes). Co dělá, je jen na kartě ❓ [ověřit na kartě].
 
 ### Potopené poklady
 
@@ -264,24 +265,24 @@ Oficiální česká pravidla REXhry (PDF, česká verze © 2019) mají jednu dvo
 
 ### Gold and Silk
 
-❓ **\[ověřit podle pravidel v krabici\]** Oficiální PDF pravidel jsem nenašel (hledáno: stránky vydavatelů Renegade a Dire Wolf, hledání „Gold and Silk rules pdf“). Popis je z anglického přepisu pravidel na RulesPal a z recenze. České vydání nedoloženo, proto zůstávají anglické názvy.
+Popis vychází z českého překladu pravidel na Zatrolených hrách (Břink! Expedice: Zlato a hedvábí). Hru máš anglicky, proto zůstávají anglické názvy.
 
 Zapoj až po Potopených pokladech a vždy hraj jen jeden ze dvou plánů. Příprava je jako v základní hře, kromě toho, co je níže. Plán Dwarven Mine má vchod vpravo, ne vlevo nahoře.
 
-🔧 **V krabici:** oboustranný plán, Market board (deska krámku), zlaťáky 1, 5 a 10, artefakt za 8 bodů, 3 žetony Mining Bonus (bonus za těžbu; 5, 10 a 20 bodů), 12 Web tokens (žetony pavučin), volitelný Spider marker (značka pavouka) místo draka a 4 volitelné figurky.
+🔧 **V krabici:** oboustranný plán, Market board (deska krámku), zlaťáky 1, 5 a 10, artefakt za 8 bodů, 3 žetony Mining Bonus (bonus za těžbu; 5, 10 a 20 bodů), 12 Web tokens (žetony pavučin), volitelný Spider marker (figurka pavouka) místo draka a 4 volitelné figurky.
 
 **Dwarven Mine (zlatý důl):**
 
-- **Těžba:** v místnosti, která sousedí se zlatou žílou, zaplať zručností (číslo u modrého diamantu), vezmi si uvedené zlato z banku a žílu zakryj svou kostičkou hluku. Bez kostičky v zásobě netěžíš. Zakrytou žílu už nikdo netěží.
+- **Těžba:** každá zlatá žíla sousedí s 1 nebo 2 místnostmi. V takové místnosti zaplať zručností (číslo u modrého diamantu), vezmi si uvedené zlato z banku a žílu zakryj svou kostičkou hluku. Bez kostičky v zásobě netěžíš. Zakrytou žílu už nikdo netěží.
 - **Omezení:** po těžbě už v tomto tahu nesmíš pohybem procházet chodbami. Teleport smíš.
 - **Elevators:** dva výtahy na levém okraji vedou do hlubin. Každé použití stojí 1 zlaťák do banku.
-- **Mining Bonus** na konci hry (žetony polož při přípravě pod pole BŘINK!): nejvíc vytěžených žil dá 20 bodů, druhé místo 10, třetí 5. Žeton dostane jen ten, kdo vytěžil aspoň jednu žílu a boduje. Při shodě vyhrává ten, kdo vytěžil nejhlubší žílu. Kdo omdlel v hlubinách, žeton nedostane. ❓ \[ověřit\] Přepis pravidel počítá žíly, recenze píše o nejvíc zlata.
+- **Mining Bonus** na konci hry (žetony polož při přípravě pod pole BŘINK!): nejvíc vytěžených žil (na jejich hodnotě nezáleží) dá 20 bodů, druhé místo 10, třetí 5. Každý dostane nejvýš jeden žeton, a to jen když vytěžil aspoň jednu žílu a boduje. Při shodě bere cennější žeton ten, kdo vytěžil nejhlubší žílu. Kdo omdlel v hlubinách, žeton nedostane a nejlepší zbývající si vezme další v pořadí.
 
 **Spider Queen's Lair (pavoučí doupě):**
 
-- **Web tokens:** žetony Web se rozloží lícem dolů na pavučinová pole. Průchod chodbou s webem stojí boj nebo další bod pohybu. Žeton si dáš lícem dolů před sebe a chodba je už volná. Body na žetonech se přičtou na konci hry.
-- **Webbed rooms:** v místnosti zapletené do pavučiny získáš odměnu (zlato, poklad, opičí sošku), když při prvním vstupu zaplatíš bojem. Není to povinné. Jinak musíš odejít a vrátit se.
-- **Queen's Web Cache (zásoba v pavučině):** v rohu plánu je 8 možností odměny (zlaťáky, léčení, pohyb nebo boj, často i Tajemná kniha). Zaplať 8 zručnosti, vyber jednu a zakryj ji svou kostičkou. Každou možnost lze vzít jednou za hru.
+- **Web tokens:** 12 žetonů se zamíchá a lícem dolů rozloží po jednom na pole sítí v chodbách. Průchod chodbou s webem stojí boj nebo další bod pohybu. Žeton si dáš lícem dolů před sebe a chodba je už volná. Body na žetonech se přičtou na konci hry.
+- **Webbed rooms:** v místnosti zapletené do pavučiny získáš odměnu (zlato, poklad, opičí sošku), když při prvním vstupu zaplatíš bojem. Není to povinné. Když nezaplatíš, musíš pro další pokus odejít a vrátit se. Když žeton z takové sousední místnosti bereš díky kartě, boj neplatíš (oficiální FAQ).
+- **Queen's Web Cache (zásoba v pavučině):** v rohu plánu je 8 možností odměny (zlaťáky, léčení, pohyb nebo boj a Tajemná kniha ze zásoby, pokud tam ještě je). Zaplať 8 zručnosti, vyber jednu a zakryj ji svou kostičkou. Bez kostičky v zásobě si nic nevezmeš. Léčení použiješ hned, pohyb a boj v tomtéž tahu. Každou možnost lze vzít jednou za hru.
 - Artefakt za 7 bodů nahraď artefaktem za 8 bodů.
 
 💡 Napovídej: „V dole nejdřív spočítej, kolik žil stihneš vytěžit. Kdo netěží, o Mining Bonus přijde.“
@@ -326,7 +327,7 @@ Komiks ukazuje jeden obvyklý začáteční tah. Když nová karta v nabídce sy
 
 ## Kolo 1 krok za krokem
 
-1. **Prohlédni si ruku:** Loupení dává zručnost, Úkrok pohyb, Po kolenou pohyb i zručnost, Klopýtnutí jen hluk. ❓ \[ověřit podle karet\] Přesné hodnoty jsou natištěné na kartách.
+1. **Prohlédni si ruku:** Loupení dává 1 zručnost, Klopýtnutí jen hluk (+1 Břink!), Úkrok pohyb, Po kolenou pohyb i zručnost. ❓ \[ověřit podle karet\] Kolik přesně dávají Úkrok a Po kolenou, je natištěné na kartách.
 2. **Zahraj všech pět karet** a sečti zdroje. Za každé Klopýtnutí polož svou kostičku na pole BŘINK!.
 3. **Pohyb:** máš-li bod pohybu, vejdi první chodbou do podzemí. Chodba s nestvůrou by tě zranila, a proto ji na začátku raději obejdi.
 4. **Zručnost:** kup kartu z nabídky podzemí nebo ze zálohy. Průzkum přidá pohyb, Žoldák boj. Karta jde na odkládací balíček.
@@ -368,11 +369,11 @@ Komiks ukazuje jeden obvyklý začáteční tah. Když nová karta v nabídce sy
 - **Český název:** Břink! Velká podzemní loupež. **Vydavatel:** REXhry (Brno), české vydání © 2018, překlad Jan Bězina. Originál Clank! A Deck-Building Adventure (Paul Dennen, Dire Wolf Digital / Renegade Game Studios, 2016).
 - **Pravidla:** česká pravidla jsou ke stažení na stránce produktu REXhry (PDF). Výklad používá jejich pojmy. Anglická pravidla jsem použil jen ke kontrole.
 - **Rozšíření (vlastníš):** Břink! Potopené poklady (REXhry, česká pravidla © 2019, přečtena celá), Břink! Družina dobrodruhů (REXhry, česká pravidla © 2025, přečtena celá) a Clank! Expeditions: Gold and Silk (anglicky). Popis je ve Výkladu v části Rozšíření.
-- ❓ **\[ověřit\]** Oficiální PDF pravidel Gold and Silk jsem nenašel (hledáno: stránky vydavatelů Renegade a Dire Wolf, vyhledávání „Gold and Silk rules pdf“). Výklad je z přepisu na RulesPal a z recenze, takže si ho zkontroluj podle pravidel v krabici. Český název ani české vydání nejsou doloženy.
-- ❓ **\[ověřit\]** Jestli jdou karty a poklady z Potopených pokladů zapojit i při hře na plánech z Gold and Silk, česká pravidla Potopených pokladů ani přepis Gold and Silk neříkají. VODNIK a Zlatá rybka patří podle českých pravidel jen k plánu Potopených pokladů. Proto doporučuji zapojovat vždy jedno rozšíření.
+- **Gold and Silk:** pravidla jsou podle českého překladu na Zatrolených hrách (dvě strany, úplná pravidla obou plánů). České vydání od REXhry jsem nenašel.
+- **Míchání rozšíření:** oficiální FAQ nedoporučuje dávat do balíčku podzemí karty z více rozšíření najednou a radí vyřadit karty, které odkazují na prvky plánu, který nehraješ (třeba zaplavené místnosti). Zakázané to není.
 - **Sólo:** česká ani anglická pravidla základní hry sólo nemají. Oficiální sólo je v bezplatné aplikaci Dire Wolf (dnes Dire Wolf Game Room), anglicky.
-- **Sada pro NotebookLM:** česká pravidla REXhry, anglická pravidla, česká pravidla Potopených pokladů, pravidla Gold and Silk z krabice, video Watch It Played a uložená vlákna z fóra pravidel na BGG.
-- ❓ **\[ověřit\]** Schéma v pravidlech ukazuje čísla políček a ikon, která se z textu PDF nedají přečíst. Počet políček na ukazateli zdraví (10) a hodnotu opičí sošky ověř na plánu a žetonu.
+- **Sada pro NotebookLM:** česká pravidla REXhry, anglická pravidla, česká pravidla Potopených pokladů, pravidla Gold and Silk, oficiální FAQ, video Watch It Played a uložená vlákna z fóra pravidel na BGG.
+- **Z oficiálního FAQ a plných pravidel:** ukazatel zdraví má 10 políček (první kostička jde na políčko se srdcem) a opičí soška má 5 bodů.
 
 ## Rozbor a styl
 
@@ -395,9 +396,9 @@ Komiks ukazuje jeden obvyklý začáteční tah. Když nová karta v nabídce sy
 6. **Krystalová jeskyně ukončí pohyb.** Teleport platí dál. (pravidla, Za druhé, Pro pokročilé)
 7. **Zranění z chodby s nestvůrou si nesmíš vzít, kdyby tě položilo.** Bez kostiček v zásobě nemůžeš ani hlučet. (pravidla, Za čtvrté, Pro pokročilé)
 
-❓ **\[ověřit\]** Fórum pravidel na BGG jsem otevřít nemohl (přístup odepřen). Body výše jsou z pravidel a z míst, která pravidla zvýrazňují. Projdi vlákno „Official FAQ released“ a „Summary of some of the minor rules differences between different versions of Clank“ (odkazy v Zdrojích).
+Body výše jsou z pravidel a z míst, která pravidla zvýrazňují. Pozdější opravy shrnuje oficiální FAQ od Dire Wolf (aktualizace 18. 8. 2025).
 
-❓ **\[ověřit\]** Novější anglické vydání (Master Thief Edition) může mít drobně jiná pravidla. Česká krabice z roku 2018 odpovídá původnímu vydání.
+**Novější anglické vydání** (Master Thief Edition, 2026) má pravidla jiná: místo ukazatele konce hry používá kostky duchů (Ghost cubes) a upravilo některé karty a poklady. Česká krabice z roku 2018 odpovídá původnímu vydání, tento výklad platí pro ni.
 
 ## Jádro hry
 
@@ -417,7 +418,7 @@ Komiks ukazuje jeden obvyklý začáteční tah. Když nová karta v nabídce sy
 - 💡 Kolem poloviny hry: „Spočítej si cestu zpět. Kdo vyjde první, ostatním začne odpočet.“
 - Zkušební kolo není potřeba. Pomocnou kartu dej každému.
 - **Tvoje příprava:** přečti dvakrát části „Za druhé: Plán“ a „Za třetí: Překážka“. Pusť si Watch It Played „Clank! – How To Play“ (anglicky). Pak si odehraj 2–3 tahy sám podle záložky Učíme se hrát.
-- ❓ **\[ověřit\]** České video s pravidly jsem nenašel. Zkus kanál Planeta her (REXhry) na YouTube.
+- České video s pravidly jsem nenašel. Můžeš zkusit kanál Planeta her (REXhry) na YouTube.
 
 ## Zdroje
 
@@ -439,4 +440,8 @@ Komiks ukazuje jeden obvyklý začáteční tah. Když nová karta v nabídce sy
 - [RulesPal – Clank! Sunken Treasures (anglický souhrn pravidel)](https://rulespal.com/clank-sunken-treasures/rulebook)
 - [RulesPal – Clank! Expeditions: Gold and Silk (anglický souhrn pravidel, ne oficiální PDF)](https://rulespal.com/clank-expeditions-gold-and-silk/rulebook)
 - [Board Games Chronicle – Gold and Silk, first impressions](https://theboardgameschronicle.com/2020/11/06/clank-expeditions-gold-and-silk-first-impressions/)
+- [Oficiální FAQ a opravy pravidel Clank! (PDF, Dire Wolf, 18. 8. 2025)](https://d19y2ttatozxjp.cloudfront.net/pdfs/Clank_FAQ_2025-8-18.pdf)
+- [Zatrolené hry – česká pravidla Gold and Silk (Zlato a hedvábí), ke stažení po přihlášení](https://www.zatrolene-hry.cz/spolecenska-hra/clank-expeditions-gold-and-silk-8702/k-stazeni/pravidla-10233/)
+- [Pravidla Clank! Master Thief Edition (PDF)](https://d19y2ttatozxjp.cloudfront.net/pdfs/CLANK_MTE_Rulebook_with_Wandering_Monsters_sheet.pdf)
+- [Dire Wolf – Clank! The Mummy's Curse](https://direwolfdigital.com/clankmummyscurse/)
 - [Dire Wolf – New Cards and Deck-Building in Clank! Digital: Sunken Treasures (Zlatá rybka)](https://news.direwolfdigital.com/new-cards-and-deck-building-in-clank-digital-sunken-treasures/)

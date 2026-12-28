@@ -47,7 +47,7 @@ Kolo 1 je jaro: časový limit na kartě jara je 8 a ve hře se bodují výnosy 
 
 ## Kola 2 a 3
 
-- Po jaře odlož kartu jara do krabice. Odkryje se karta léta s časovým limitem 8 a bodují se výnosy B a C. Podzim má limit 7 a výnosy C a D, zima limit 6 a výnosy D a A. Dvojice výnosů jsou i v patičce mapového listu, limity jsou z anglického FAQ ❓ \[ověřit na kartách\].
+- Po jaře odlož kartu jara do krabice. Odkryje se karta léta s časovým limitem 8 a bodují se výnosy B a C. Podzim má limit 7 a výnosy C a D, zima limit 6 a výnosy D a A. Dvojice výnosů jsou i v patičce mapového listu, limity ukazují karty ročních období vyobrazené v českých pravidlech. V Hrdinech má léto limit 7.
 - Zamíchej všechny odhalené karty průzkumu zpět do balíčku a přidej do něj horní kartu přepadení. Pokud se přepadení na jaře neobjevilo, zůstalo v balíčku a přibude druhé.
 - Mapa se plní, a tak se ti čím dál častěji nevejde žádný tvar a nakreslíš čtverec 1 × 1.
 - Dbej na to, že se v každém období hodnotí jiná dvojice výnosů. Podívej se na kartu aktuálního období, neplánuj jen podle prvních dvou.
@@ -79,7 +79,7 @@ Karta se vejde na jednu stranu A5 a jde vytisknout samostatně. Platí pro Karto
 
 1. **Průzkum:** odhalí se vrchní karta průzkumu, časové hodnoty všech odhalených karet zůstanou vidět.
 2. **Zakreslení:** každý vybere jeden tvar a jeden terén, nakreslí tvar do mapy a vyplní ho.
-3. **Kontrola:** součet časových hodnot se porovná s časovým limitem na kartě ročního období (jaro 8, léto 8, podzim 7, zima 6). Součet roven limitu nebo vyšší ukončí období.
+3. **Kontrola:** součet časových hodnot se porovná s časovým limitem na kartě ročního období (jaro 8, léto 8, podzim 7, zima 6; v Hrdinech má léto 7). Součet roven limitu nebo vyšší ukončí období.
 
 **Kreslení tvarů**
 
@@ -113,7 +113,7 @@ Karta se vejde na jednu stranu A5 a jde vytisknout samostatně. Platí pro Karto
 - 🔴 Přepadení se kreslí do sousedova mapového listu, ne do vlastního.
 - 🔴 Neodhalené přepadení zůstává v balíčku a přibude další.
 
-**Slovníček (česky / anglicky v originále)** ❓ \[anglické názvy ověřit podle originálních pravidel\]
+**Slovníček (česky / anglicky v originále)**
 
 | Česky | Anglicky |
 | --- | --- |
@@ -157,9 +157,7 @@ Nejčastěji se zapomíná:
 
 **Pravidla:** výklad je psaný podle oficiálních českých pravidel z webu REXhry (soubor car.rulebook.cze\_.web\_.pdf, přečten celý, 12 stran) a českých pravidel Hrdinů (cah.rulebook.cze\_.web\_.pdf, přečten celý, 16 stran). Druhý soubor na stránce REXhry (cart\_mapy.pdf, na webu „Pravidla hry 1“) není text pravidel ani sada map, ale mapový list základní hry, obě strany A a B. Jeho patička potvrzuje dvojice výnosů A+B, B+C, C+D a D+A a počítadlo má 14 mincí.
 
-**NotebookLM:** o sešitu k této hře nemám údaj. ❓
-
-**Co jsem hledal a nenašel:** česká pravidla mapových sad (na stránce REXhry u sady map 1 odkaz chybí). BoardGameGeek vrátil 403, takže seznam „Pozor na“ vychází z textů pravidel, ne z diskusí na BGG.
+**Mapové sady a minirozšíření:** REXhry k nim na webu nemá pravidla ke stažení. Jejich popis v tomto výkladu je z českých popisů na Zatrolených hrách. BoardGameGeek vrátil při psaní 403, takže seznam „Pozor na“ vychází z textů pravidel, ne z diskusí na BGG.
 
 **Nesrovnalosti v údajích o vydání:** web REXhry uvádí 1 až 99 hráčů, 10+ a 30 minut, hras.cz 2 až 5 hráčů, 7+ a 45 a více minut. Výklad se drží údajů vydavatele, protože pravidla obsahují hru jednoho hráče i pokyn pro víc než čtyři hráče. Hras.cz navíc nabízí „druhé vydání se čtyřmi kartami přepadení navíc“, zatímco česká pravidla vyjmenovávají čtyři karty přepadení. ❓ \[ověřit podle české krabice, která verze je u vás\]
 
@@ -187,7 +185,7 @@ Zdroj každého bodu: text českých pravidel REXhry (BGG nebylo dostupné, tak�
 6. **Nepoužité přepadení nezůstává v krabici.** Zůstává v balíčku průzkumu a přibude další.
 7. **V Hrdinech zabité nestvůry neubírají body** a hrdina zabíjí i nestvůry, které se v jeho dosahu nakreslí později. Zříceniny v samotných Hrdinech nemají žádný efekt.
 
-**Nejasnosti a ❓:** na mapách A a B žádná hora na okraji neleží (ověřeno na mapovém listu), takže tento případ v základní hře nenastane. Na straně B ale hora H6 sousedí s pustinou. Pravidla to výslovně neřeší, výklad pustinu počítá jako vyplněnou, protože je obsazeným polem ❓. Mapy C a D a mapy ze sad jsem neviděl ❓. Ve větě o kontrole času je v českých pravidlech překlep „roven roven“, smysl je zřejmý. Odlišnosti českého druhého vydání ❓ viz Vydání a zdroje.
+**Nejasnosti:** na mapách A a B žádná hora na okraji neleží (ověřeno na mapovém listu), takže tento případ v základní hře nenastane. Na straně B hora H6 sousedí s pustinou; pustina se počítá jako vyplněné pole (tak odpovídá i FAQ na RulesPal). Na mapách ze sady 3 (Podměstí) hory na okraji jsou a jestli u nich stačí vyplnit jen tři sousední pole, jsem v žádném zdroji nenašel ❓. Ve větě o kontrole času je v českých pravidlech překlep „roven roven“, smysl je zřejmý.
 
 ## Jádro hry
 
@@ -205,9 +203,9 @@ Zdroj každého bodu: text českých pravidel REXhry (BGG nebylo dostupné, tak�
 
 - Hrajte na straně A (divočina) a nechte si první bodování jako „výukové“: společně na jedné mapě spočítejte dvě karty.
 - Poprvé nečekejte, že budou hráči kreslit chytře. Stačí, že pochopí, že mapa se plní a že čtverec 1 × 1 mají v záloze, když se tvar nevejde.
-- U Hrdinů pravidla doporučují pro první hru bodovací karty Bludná houština (A), Gnómská vesnice (B), Vodníkův ráj (C) a Signální ohně (D). Pro základní hru podobné doporučení v pravidlech není ❓.
+- U Hrdinů pravidla doporučují pro první hru bodovací karty Bludná houština (A), Gnómská vesnice (B), Vodníkův ráj (C) a Signální ohně (D). Pro základní hru podobné doporučení v pravidlech není.
 
-**Příprava vysvětlovače:** přečtěte česká pravidla dvakrát, odehrajte si doma dvě až tři sólové hry (jsou krátké) a všimněte si, kolik polí zbývá na konci. Video: anglický výklad Watch It Played k Cartographers (odkaz níže, ❓). České video s výkladem jsem nenašel.
+**Příprava vysvětlovače:** přečtěte česká pravidla dvakrát, odehrajte si doma dvě až tři sólové hry (jsou krátké) a všimněte si, kolik polí zbývá na konci. Video: anglický výklad Watch It Played k Cartographers (odkaz níže). České video s výkladem jsem nenašel.
 
 **Co nahrát do NotebookLM:** obě česká pravidla (Kartografové i Hrdinové), popisy mapových sad a minirozšíření a uložené stránky REXhry.
 
@@ -232,15 +230,23 @@ Zdroj každého bodu: text českých pravidel REXhry (BGG nebylo dostupné, tak�
 - [Zatu: Affril review](https://zatu.com/blogs/reviews/cartographers-heroes-map-pack-2-affril-review)
 - [Tlama Games: Map Pack 4, Frozen Expanse (EN)](https://www.tlamagames.com/en/board-games/cartographers-map-pack-4-frozen-expanse-en/)
 - [Zatu: How to play Cartographers](https://zatu.com/blogs/how-to-play/how-to-play-cartographers)
-- [Watch It Played: Cartographers (záznam na TheTVDB)](https://thetvdb.com/series/watch-it-played/episodes/9023169) ❓ \[přímý odkaz na video neověřen\]
+- [Watch It Played: Cartographers – How To Play (anglické video)](https://www.youtube.com/watch?v=yCt5JFkbOvc)
+- [RulesPal: FAQ, hory a pustina (anglicky)](https://rulespal.com/cartographers/faq/mountain-coin-surround)
+- [Anglická pravidla Hrdinů (PDF, anglické názvy)](https://cdn.shopify.com/s/files/1/0525/7753/4134/files/CartHeroes-Rulebook-Web.pdf)
+- [Zatrolené hry: Sada map 1, Nebblis](https://www.zatrolene-hry.cz/spolecenska-hra/kartografove-sada-map-1-nebblis-ohnova-zeme-10797/)
+- [Zatrolené hry: Sada map 2, Affril](https://www.zatrolene-hry.cz/spolecenska-hra/kartografove-sada-map-2-affril-zeme-vedeni-10798/)
+- [Zatrolené hry: Sada map 3, Podměstí](https://www.zatrolene-hry.cz/spolecenska-hra/kartografove-sada-map-3-podmesti-do-hlubin-sabeku-10799/)
+- [Zatrolené hry: Sada map 4, Zamrzlá pustina](https://www.zatrolene-hry.cz/spolecenska-hra/kartografove-sada-map-4-zamrzla-pustina-kralovstvi-ledovych-obru-14669/)
+- [Zatrolené hry: Sada map 5, Ketřiny pláně](https://www.zatrolene-hry.cz/spolecenska-hra/kartografove-sada-map-5-ketriny-plane-rudy-tesak-a-zlaty-vrch-15800/)
+- [Zatrolené hry: Sada map 6, Soutěska](https://www.zatrolene-hry.cz/spolecenska-hra/kartografove-sada-map-6-souteska-trziste-v-pustine-15801/)
+- [Zatrolené hry: Architekti](https://www.zatrolene-hry.cz/spolecenska-hra/kartografove-architekti-minirozsireni-17596/)
+- [Zatrolené hry: Přepadení 2](https://www.zatrolene-hry.cz/spolecenska-hra/kartografove-prepadeni-2-minirozsireni-17597/)
 
 **Co ověřit podle krabice:**
 
 - Druhé vydání a počet karet přepadení v české krabici.
-- Časové limity 8, 8, 7 a 6 na kartách základní hry (jsou z anglického FAQ) a limit léta v Hrdinech (pravidla říkají jen, že se liší).
-- Mince u hory H6 vedle pustiny (strana B) a u hor na mapách C, D a ze sad.
-- Pravidla mapových sad (česky) a účinek karty Brány světů (Hrdinové).
-- Anglické názvy ve slovníčku.
+- Mince u hor na okraji mapy v mapových sadách.
+- Pravidlové listy mapových sad z krabic (popis ve výkladu je jen z webu).
 
 
 ---
@@ -287,14 +293,14 @@ Každý tah má tři fáze:
 
 1. **Fáze průzkumu.** Jeden hráč odhalí vrchní kartu balíčku průzkumu. Další karty se pokládají na předchozí tak, aby zůstala vidět časová hodnota všech odhalených karet.
 2. **Fáze zakreslení.** Každý hráč si vybere jeden tvar a jeden typ terénu (les, vesnici, farmu nebo vodu) z odhalené karty, nakreslí tvar do své mapy a vyplní ho vybraným terénem. Na kartě bývá jeden nebo dva terény a jeden nebo dva tvary.
-3. **Fáze kontroly.** Sečtěte časové hodnoty všech odhalených karet průzkumu a porovnejte je s časovým limitem na kartě ročního období (jaro 8, léto 8, podzim 7, zima 6 ❓ \[limity mimo jaro jsou z anglického FAQ, ověřit na kartách\]). Je-li součet roven limitu nebo vyšší, roční období končí. Je-li nižší, začíná další fáze průzkumu.
+3. **Fáze kontroly.** Sečtěte časové hodnoty všech odhalených karet průzkumu a porovnejte je s časovým limitem na kartě ročního období (jaro 8, léto 8, podzim 7, zima 6; v Hrdinech má léto 7). Je-li součet roven limitu nebo vyšší, roční období končí. Je-li nižší, začíná další fáze průzkumu.
 
 Pravidla zakreslování:
 
 - Tvar nesmí překrývat obsazené pole ani přesahovat přes okraj mapy. Obsazená jsou i pole s horami a s pustinou.
 - Tvar můžeš libovolně otočit i převrátit a nemusí sousedit s dříve nakreslenými tvary.
 - Nemůžeš-li nakreslit žádný z nabízených tvarů, musíš místo toho nakreslit čtverec 1 × 1 kdekoli na mapě a vyplnit ho vybraným terénem.
-- **Mince:** každé pole s horou má čtyři sousední pole. Když vyplníš všechna, vyškrtneš další minci na počítadle. Na mapách A a B žádná hora na okraji neleží. Hora H6 na straně B sousedí s pustinou, která je obsazeným polem, takže stačí vyplnit zbylá tři pole ❓ \[pravidla tento případ výslovně neřeší\]. Další minci vyškrtneš i tehdy, když si vybereš tvar, u kterého je vytištěná mince.
+- **Mince:** každé pole s horou má čtyři sousední pole. Když vyplníš všechna, vyškrtneš další minci na počítadle. Na mapách A a B žádná hora na okraji neleží. Hora H6 na straně B sousedí s pustinou, která je obsazeným polem, takže stačí vyplnit zbylá tři pole (tak odpovídá i FAQ na RulesPal). Další minci vyškrtneš i tehdy, když si vybereš tvar, u kterého je vytištěná mince.
 
 🗣️ „Můžete kreslit kamkoli, kde to pravidla nezakazují. Nemusí to navazovat na nic, co už máte.“
 
@@ -399,7 +405,7 @@ Stejná kostra jako základní hra (průzkum, zakreslení, kontrola, čtyři ro�
 - **Přepadení:** nestvůry se vyplní uvedeným písmenem. Pokud nelze tvar zakreslit, nakreslí se čtverec 1 × 1 s nestvůrou bez písmene. Některé karty přepadení mají trvalý efekt, který se vyhodnocuje po bodování každého ročního období, v pořadí odhalení.
 - **Zničená pole:** označí se velkým křížkem. Počítají se jako zaplněná, ale nejsou vyplněna žádným terénem. Útok hrdiny na zničeném poli zůstává aktivní.
 - **Ztráta bodů za nestvůry:** prázdná pole vedle zabitých nestvůr se nepočítají.
-- **Další rozdíly:** náhradní čtverec 1 × 1 nesmí být hora, počet mincí je omezen (po vyškrtnutí všech další nezískáš) a zříceniny nemají v samotných Hrdinech žádný efekt. Na většině karet průzkumu jsou jeden nebo dva terény a jeden nebo dva tvary, karta Brány světů je výjimka. ❓ \[pravidla její účinek nevysvětlují, řiď se textem na kartě\].
+- **Další rozdíly:** náhradní čtverec 1 × 1 nesmí být hora, počet mincí je omezen (po vyškrtnutí všech další nezískáš) a zříceniny nemají v samotných Hrdinech žádný efekt. Na většině karet průzkumu jsou jeden nebo dva terény a jeden nebo dva tvary, karta Brány světů je výjimka: podle vyobrazení v českých pravidlech nabízí čtverec 1 × 1 a k němu les, vesnici, farmu, vodu nebo nestvůru.
 - Při přechodu na další období se do balíčku průzkumu přidá nová karta přepadení **i** nová karta hrdiny.
 
 ### Kombinace Kartografů a Hrdinů
@@ -410,7 +416,7 @@ Podle pravidel Hrdinů platí:
 - **Karty hrdinů:** lze je přidat k jakékoli sadě karet průzkumu. Terén s hrdiny se pro bodovací karty počítá jako libovolný terén.
 - **Karty průzkumu:** vyberte sadu z jedné hry, nemíchejte je dohromady.
 - **Karty přepadení:** použijte čtyři libovolné karty přepadení z jakékoli hry. Do balíčku průzkumu stále přidáváte jen jednu.
-- **Karty ročních období:** libovolná sada, rozdíl je jen v časovém limitu léta ❓ \[podle recenze mají Hrdinové léto o 1 kratší, tedy 7; ověřit podle karty\].
+- **Karty ročních období:** libovolná sada, rozdíl je jen v časovém limitu léta (Kartografové 8, Hrdinové 7).
 - **Karty zřícenin:** používají se vždy. Je-li hned po zřícenině odhalen hrdina, vyhodnoťte ho a efekt zříceniny použijte na následující kartu.
 - **Mapové listy:** všichni stejné, z kterékoli verze hry.
 
@@ -424,19 +430,19 @@ Pravidla obou her mají sólo variantu se stejnými změnami:
 
 ## Rozšíření a další produkty
 
-V katalogu REXhry je česky doloženo šest sad map, minirozšíření Architekti a Přepadení 2 a samostatná hra Hrdinové. Česky doložené jsou ale jen názvy a nabídka. Česká pravidla jsem na webu našel jen pro základní hru a pro Hrdiny, proto popis sad map a Architektů vychází z anglických zdrojů a v tabulce je označen „Z angličtiny“ a ❓.
+V katalogu REXhry je šest sad map, minirozšíření Architekti a Přepadení 2 a samostatná hra Hrdinové. Česká pravidla ke stažení má REXhry jen pro základní hru a pro Hrdiny. Popis sad map a minirozšíření je proto z českých popisů na Zatrolených hrách; rozhodují pravidla přiložená v krabici.
 
-| Produkt (originál) | Česky doloženo | Co přidává a odkud to je | Co ověřit |
+| Produkt (originál) | Česky doloženo | Co přidává a odkud to je | Poznámka |
 | --- | --- | --- | --- |
 | **Kartografové: Hrdinové** (Cartographers Heroes) | Ano: stránka REXhry a česká pravidla (PDF), © 2021 REXhry. Na webu REXhry je výprodané. | Z českých pravidel: samostatná hra, nové mapy C a D, 11 karet průzkumu, bodovací karty, přepadení s písmeny, karty hrdinů. Lze ji kombinovat se základní hrou. | Dostupnost v obchodě. |
-| **Sada map 1: Nebblis – Ohňová země** (Map Pack 1) | Ano: katalog REXhry (199 Kč, výprodáno) a hras.cz. Česká pravidla nenalezena. | Z angličtiny: 75 oboustranných map a 3 karty sopky, které se zamíchají do balíčku průzkumu. Při odhalení sopky hráči na mapě ničí pole. | ❓ přesné české znění pravidla sopky |
-| **Sada map 2: Affril – Země vědění** (Map Pack 2) | Ano: katalog REXhry (199 Kč). Česká pravidla nenalezena. | Z angličtiny: mapa není čtverec 11 × 11, ale souostroví. Mince lze použít k otevření nového ostrova. Přidá tři bodovací karty pro tuto mapu. | ❓ zdroj je anglická recenze; ověřit podle pravidel v krabici |
-| **Sada map 3: Podměstí – Do hlubin Sabeku** (Map Pack 3, Undercity) | Ano: česká nabídka Tlama Games a katalog REXhry. Česká pravidla nenalezena. | Z angličtiny: mapa má dělicí čáru mezi horním městem a podměstím. | ❓ přesné pravidlo ověřit, mám jen krátký anglický popis |
-| **Sada map 4: Zamrzlá pustina – Království ledových obrů** (Map Pack 4, Frozen Expanse) | Ano: katalog REXhry. Česká pravidla nenalezena. | Z angličtiny: omezení při umístění terénu a velký bonus za obklopení zamrzlého jezera (pod ním leží pradávná relíkvie). Dvě nové bodovací karty a jedna karta hrdiny. | ❓ zdroj je anglická nabídka; počty karet ověřit |
-| **Sada map 5: Ketřiny pláně – Rudý tesák a zlatý vrch** (Map Pack 5, Kethra's Steppe) | Ano: katalog REXhry. Česká pravidla nenalezena. | Z angličtiny: majáky na vrcholcích hor: obklopením hory se maják zapálí a aktivuje novou kategorii bodovacích karet. | ❓ přesné podmínky zapálení |
-| **Sada map 6: Soutěska – Tržiště v pustině** (Map Pack 6, Hornhelm) | Ano: katalog REXhry (název Soutěska: Tržiště, 299 Kč) a hras.cz (název Tržiště v pustině). Česká pravidla nenalezena. | Z angličtiny: nový typ listu s trhem, tedy předměty s trvalými efekty, šest karet obchodníků a zvláštní deníková stopa, jejíž hodnota se přičítá ke konečnému skóre. Hras.cz sadu označuje za kompatibilní s oběma hrami. | ❓ české názvy prvků a přesné pravidlo |
-| **Architekti** (minirozšíření, Stonespine Architects) | Ano: katalog REXhry (59 Kč) a nabídka Tlama Games, která uvádí české texty a rok 2024. | Z angličtiny (Tlama Games): čtyři karty, a to přepadení slizem, hrdina Hortgully (minotaur), bodovací karta s body za různé terény sousedící s horou a karta průzkumu s horou na libovolném místě. Použije se se základní hrou i s Hrdiny. | ❓ přesné znění karet; počet hráčů uvedený u produktu vypadá jako chyba webu |
-| **Přepadení 2** (minirozšíření) | Ano: hras.cz a katalog REXhry (59 Kč). | Z hras.cz: čtveřice nových karet přepadení. | ❓ efekt karet; jestli jde o stejné čtyři karty, jaké hras.cz uvádí u druhého vydání základní hry |
+| **Sada map 1: Nebblis – Ohňová země** (Map Pack 1) | Ano: katalog REXhry (199 Kč, výprodáno) a hras.cz. | Zatrolené hry: 75 oboustranných map (N1, N2) a 3 karty lávy, které se zamíchají do balíčku průzkumu: Ohnivý déšť, Seismické otřesy, Proudění lávy. Po odhalení karty hráč zakreslí zničená pole (X) vedle sopky nebo už zničených polí. Smějí překrýt prázdné pole i terén, ne sopku, horu ani dřívější lávu. Zničené pole se počítá jako vyplněné. Po zřícenině se láva vyhodnotí jako obvykle a zřícenina platí až pro další kartu. | — |
+| **Sada map 2: Affril – Země vědění** (Map Pack 2) | Ano: katalog REXhry (199 Kč). | Zatrolené hry: 75 oboustranných map (A1, A2) s ostrovy a 3 nové bodovací karty, které nahradí základní karty se stejným symbolem. Hráč si na začátku propojí dva ostrovy a kreslí jen na propojené. Další ostrov připojí za jednu minci. Nemá-li minci a nemůže nakreslit ani čtverec 1 × 1, získá jednu minci a nekreslí. Přepadení se kreslí na propojený ostrov souseda. | — |
+| **Sada map 3: Podměstí – Do hlubin Sabeku** (Map Pack 3, Undercity) | Ano: katalog REXhry a česká nabídka Tlama Games. | Zatrolené hry: 75 oboustranných map (U1, U2) a 3 nové bodovací karty (Šachta, Azemaovy kosti, Starodávná hrobka). Mapu dělí čára na nadzemí a podzemí, spojené bránou. Tvar musí být celý nad čarou, nebo celý pod ní, a sousedit s cestou k bráně; brána je vyplněné pole. Jinak se kreslí čtverec 1 × 1 na cestě k bráně. Na U2 si hráč bránu před hrou zakreslí nad čáru. | — |
+| **Sada map 4: Zamrzlá pustina – Království ledových obrů** (Map Pack 4, Frozen Expanse) | Ano: katalog REXhry. | Zatrolené hry: 75 oboustranných map a 3 karty (přepadení Smečka lítých vlků a Příchod ledových obrů, hrdina Náčelník Dreni). Obsazení všech polí kolem zamrzlého jezera dá 3 nebo 4 mince podle strany mapy. Prozkoumaná pole smějí dostat jen předepsaný terén. Některé efekty pole ničí; zničené pole je zaplněné, ale bez terénu. Obě nová přepadení se hrají se 2 kartami přepadení ze základu, hrdina (jen s Hrdiny) nahradí jednoho z původních. | — |
+| **Sada map 5: Ketřiny pláně – Rudý tesák a zlatý vrch** (Map Pack 5, Kethra's Steppe) | Ano: katalog REXhry. | Zatrolené hry: 75 oboustranných map se dvěma majáky a 3 bodovací karty majáků. Jedna se vylosuje jako pátá bodovací karta a hodnotí se po každém ročním období. Pole majáku je hora; maják se zažehne obsazením všech 4 sousedních polí. Karta body dává i bere, např. Zářící maják: 12 bodů za každý rozsvícený maják a −2 body za každé neobsazené pole v jeho dosahu. | — |
+| **Sada map 6: Soutěska – Tržiště v pustině** (Map Pack 6, Hornhelm) | Ano: katalog REXhry (název Soutěska: Tržiště, 299 Kč) a hras.cz (název Tržiště v pustině). | Zatrolené hry: 150 listů s mapou a na druhé straně 9 předmětů, k tomu 6 karet obchodníků. Na začátku léta, podzimu a zimy se odhalí karta obchodníka, která určí nabídku. Předmět se koupí za mince a za splnění jeho podmínky se získávají body deníku, které se na konci mění na vítězné body. Příklad: Inkoust dá 1 bod deníku za tvar o 5 a více polích. | — |
+| **Architekti** (minirozšíření, Stonespine Architects) | Ano: katalog REXhry (59 Kč) a nabídka Tlama Games, která uvádí české texty a rok 2024. | Zatrolené hry: čtyři karty, které se zamíchají ke kartám stejného typu. Přepadení Sliz; hrdina Hortgully (jen s Hrdiny, vedle hory dá 1 minci); bodovací karta Jaelova rada (1 bod za každý rozdílný terén sousedící s každou horou); karta průzkumu Skalistý hřbet (hora 1 × 1, časová hodnota 0, na konci období se vrací do balíčku). | — |
+| **Přepadení 2** (minirozšíření) | Ano: katalog REXhry (59 Kč) a hras.cz. | Zatrolené hry: čtyři nové karty přepadení (Baziliščí pohled, Skupina nág, Výpad entů, Líheň mykonidů), zamíchají se mezi stávající; potřeba je nejméně pět karet přepadení. Některé efekty ničí pole; zničené pole je zaplněné, ale bez terénu. | — |
 | **Doplňky:** náhradní bloček map, neoprenová podložka Hrdinové | Ano: katalog REXhry. | Pouze příslušenství. | — |
 
 **Jak a kdy mapové sady zapojit (doporučení výkladu, ne pravidlo):** teprve po dvou nebo třech hrách na základní mapu. Sada vždy nahrazuje mapový list a přidává jeden zvrat, pravidla každé sady se podle výrobce vejdou na jeden list. Pravidla Hrdinů navíc říkají, že všichni hráči musí použít stejné mapové listy. Minirozšíření (Architekti, Přepadení 2) jsou jen balíčky karet, které lze zapojit od začátku.
