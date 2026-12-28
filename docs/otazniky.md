@@ -90,6 +90,10 @@ U každé hry z výběru:
 | zloba | 25 → 5 | 28. 12. 2026 | české vydání je od Fox in the Box; pojmy, ceny, odolnost a body elit podle českých pravidel v1.1, errat v1.2 a Přehledu frakcí; zbývá posun základny AP v 1. kole |
 | sky-team | 47 → 12 | 28. 12. 2026 | česká pravidla a Letový deník, moduly přiřazené ke scénářům; komiks má staré „Rádio“ |
 | carodejnice | 47 → 4 | 28. 12. 2026 | česká pravidla, pojmy podle nich, omezující výzvy, Příběhy bez procesu; oba obrázky mají staré pojmy |
+| sagrada | 45 → 2 | 28. 12. 2026 | česká pravidla včetně Passia, Nativitas a sóla; křišťálová kostka místo výběru z nabídky, karty inspirace, věk 8+ |
+| alchymiste-alchemists | 37 → 2 | 28. 12. 2026 | česká pravidla, slovníček z nich; ceny akcí pro 4 hráče, blokace lektvarů ve 3 hráčích |
+| imperium-obzory-imperium-horizons | 34 → 1 | 28. 12. 2026 | česká pravidla, výklad přepsaný podle nich; oba obrázky mají staré pojmy, stejné staré pojmy má i Imperium: Legendy |
+| obsession-posedlost | 31 → 1 | 28. 12. 2026 | česká pravidla: tah má 8 kroků, karty vítězných bodů 3/4/5, 5 karet cílů, zástupy sluhů; oba obrázky překreslit |
 
 Výběr k obrázkům (FRONTA) je projitý celý; Poslední holka a Břink! V katakombách se hledaly už při doplňování rozšíření.
 
