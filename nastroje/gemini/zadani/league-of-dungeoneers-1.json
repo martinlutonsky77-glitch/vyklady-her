@@ -1,38 +1,38 @@
 {
   "hra": "League of Dungeoneers",
-  "styl": "klasické podzemní fantasy, kamenná šedá, teplé světlo pochodní a tmavě zelená, komiksový styl bez krve",
-  "rekvizity": "válečnice se zrzavým copem a kulatým štítem (vždy stejná), trpaslík s černým plnovousem a sekerou (vždy stejný); kamenné chodby s dřevěnými dveřmi; goblini se zelenou kůží; kostky bez číslic",
+  "styl": "klasická fantasy výprava do podzemí, šedý kámen, teplé světlo pochodní, tlumená zelená a pergamen",
+  "rekvizity": "bojovnice s rudým copem, kulatým štítem a mečem a černovousý trpaslík se sekerou (vždy stejní); kamenné podzemí s pochodněmi",
   "alt": "Komiks League of Dungeoneers – start, dveře, setkání, iniciativa, boj a kořist",
   "komiks": [
     {
       "nadpis": "Start",
-      "videt": "Válečnice a trpaslík stojí s pochodní u schodů do podzemí.",
-      "veta": "Postavte hrdiny na startovní dílek ke dveřím."
+      "videt": "Bojovnice a trpaslík stojí v kamenné místnosti před zavřenými dveřmi.",
+      "veta": "Postavte hrdiny na start tile ke dveřím."
     },
     {
       "nadpis": "Dveře",
-      "videt": "Válečnice otevírá těžké dřevěné dveře.",
-      "veta": "Otevření dveří stojí 1 ze 2 akčních bodů."
+      "videt": "Bojovnice otevírá dřevěné dveře, trpaslík stojí vedle ní.",
+      "veta": "Otevření dveří stojí 1 ze 2 Action Points."
     },
     {
       "nadpis": "Setkání",
-      "videt": "Válečnice (jen jednou) a vedle ní trpaslík, oba zády k nám, hledí do dveří, za kterými stojí přesně dva zelení goblini.",
-      "veta": "Otoč kartu průzkumu a hoď, jestli tu někdo číhá."
+      "videt": "Bojovnice drží kartu, za otevřenými dveřmi stojí dva zelení goblini.",
+      "veta": "Otoč exploration card a hoď, jestli tu někdo číhá."
     },
     {
       "nadpis": "Iniciativa",
-      "videt": "Ruka trpaslíka vytahuje kulatý žeton z koženého pytlíku.",
-      "veta": "Tahejte žetony z pytlíku. Určí, kdo je na řadě."
+      "videt": "Detail ruky, která vytahuje jeden kulatý žeton z koženého pytlíku.",
+      "veta": "Initiative token z pytlíku určí, kdo je na řadě."
     },
     {
       "nadpis": "Boj",
-      "videt": "Válečnice odráží štítem jednoho goblina, trpaslík se rozmachuje sekerou proti druhému, celkem přesně dva goblini.",
-      "veta": "Hoď pod svou dovednost boje a zasáhneš."
+      "videt": "Bojovnice a trpaslík bojují se dvěma gobliny.",
+      "veta": "Hoď nejvýš svůj Combat Skill a zasáhneš."
     },
     {
       "nadpis": "Kořist",
-      "videt": "Trpaslík zvedá z truhlice měšec, válečnice svítí pochodní.",
-      "veta": "Prohledejte kořist. Po boji ale vzroste hrozba."
+      "videt": "Trpaslík se raduje z otevřené truhly se zlatem, bojovnice svítí pochodní.",
+      "veta": "Prohledejte kořist. Po boji ale stoupne threat level."
     }
   ]
 }

@@ -102,15 +102,15 @@ Ještě: Core die / Hex die / Element dice = základní d10 / šestistěnná kos
 
 ## Vydání a zdroje
 
-- **Hra:** The Mountains of Godai (Vol. V série HEXplore It), Mariucci J. Designs, anglické vydání. České vydání se nepodařilo najít ❓ **\[ověřit\]** podle české krabice. Pravidla mají copyright 2025; vydavatel uvádí start crowdfundingu na Gamefoundu 21. 6. 2024 (stránka Vol. V u vydavatele).
+- **Hra:** The Mountains of Godai (Vol. V série HEXplore It), Mariucci J. Designs, anglické vydání. České vydání neexistuje: vydavatel v [FAQ kampaně](https://gamefound.com/en/projects/hexploreit/mog/faq) píše, že jazykové edice zatím nevydává (nejvíc žádané jsou polština, němčina, španělština a francouzština). Pravidla mají copyright 2025; vydavatel uvádí start crowdfundingu na Gamefoundu 21. 6. 2024 (stránka Vol. V u vydavatele).
 - **Obsah krabice (CRB s. 4–10):** 1 pravidla, 1 Play Styles booklet (v PDF jako Game Guide), 7 miniatur (4 Siege Banners, Jaethi, 2 figurky skupiny), 18 kostek (1 Hex die, 12 Core dice po 4 zelené, žluté, modré, 5 Element dice), 4 fixy, 7 punch boardů, 21 placardů (9 Roles, 5 Boss, 7 herních), 8 dry erase karet (Defender trackers a Short Count Calendar) a karty: 40 Power Up, 40 Encounter, 40 Commission (po 20 pro Caprakan a Ishidan), 40 Harvest, 40 Jaethi Villain, 75 Siege (po 15 pro 5 Elements), 9 Races, 4 Resource Aid, 4 Cataclysm, 10 Element Augment.
 - **Rozšíření:** Return to Caprakan Expansion, Return to Ishidan Expansion, Living Card Deck, mapové sady Ishidan a Caprakan Map Pack (viz oddíl Rozšíření ve Výkladu). Stretch Goal Pack (doplňky) znám jen z popisu u prodejce ❓ **\[ověřit\]**.
 - **Co jsem četl celé (oficiální PDF z hexploreit.com):** Core Rule Book, Game Guide, Caprakan Expansion Rule Book, Ishidan Expansion Rule Book. Soubor Volume Specific Mechanics jsem prolistoval: je jen pro Vol. I–IV. Přepsaný text pravidel (RulesPal) jsem použil jen jako doplněk.
-- **Ikony:** textová vrstva PDF nemá symboly měn a zdrojů, proto u některých čísel (náklady Build a Upgrade, odměna Explore, Final Moments) jsou ❓.
-- **BGG:** přístup byl odmítnut (403), dál jsem ho nezkoušel; fórum pravidel nebylo čteno.
-- **FAQ:** Game Guide zmiňuje FAQ pro Mountains of Godai na stránce Downloads; v seznamu souborů jsem ho nenašel ❓ **\[ověřit\]**.
-- **Videa:** výsledek hledání na YouTube nic neukázal; žádné video neuvádím ❓.
-- **NotebookLM:** sešit k této hře nemám ověřený. Do nového nahraj: 4 PDF pravidel, stránky ze sekce Zdroje a FAQ, pokud ho najdeš. První zpráva: „Odpovídej česky, jen z nahraných zdrojů, a u každého tvrzení uveď místo v pravidlech.“ Pak 12 otázek ze skillu a navíc: „Jak přesně znějí Final Moments pro každou vlnu?“, „Jaký Range má Role typu Utility?“ a „Jak se skládá Jaethi's Villain deck na 4 vlny?“.
+- **Ikony:** textová vrstva PDF nemá symboly měn a zdrojů; náklady Build a Upgrade, odměnu Explore a Final Moments jsem proto ověřil na obrazech stránek (CRB s. 28 a 56, Game Guide s. 28).
+- **BGG:** ve fóru Rules jsem četl jen vybraná vlákna (Range a Final Moments); v sekci Files žádná errata ani FAQ nejsou (29. 12. 2026).
+- **FAQ:** Game Guide zmiňuje FAQ pro Mountains of Godai na stránce Downloads; na stránce Downloads ale 29. 12. 2026 žádný FAQ k této hře není a jinde jsem ho nenašel.
+- **Videa:** vydavatel má na YouTube [playlist Volume 5](https://www.youtube.com/playlist?list=PLO7HiKbxn6HUsyimLSTiNbKct_KHW55XP) (hraní celé partie, Return to Caprakan, ukázka prototypu).
+- **NotebookLM:** nahraj do nového sešitu 4 PDF pravidel, stránky ze sekce Zdroje a FAQ, pokud ho najdeš. První zpráva: „Odpovídej česky, jen z nahraných zdrojů, a u každého tvrzení uveď místo v pravidlech.“ Pak 12 otázek ze skillu a navíc: „Jaký Range má Role typu Utility?“ a „Jak se skládá Jaethi's Villain deck na 4 vlny?“.
 
 ## Rozbor a styl
 
@@ -123,17 +123,17 @@ Ještě: Core die / Hex die / Element dice = základní d10 / šestistěnná kos
 
 ## Pozor na
 
-BGG nebylo dostupné (403), proto jde o body z pravidel a jejich rozporů, ne z diskusí. Každý bod má místo v pravidlech.
+Jde hlavně o body z pravidel a jejich rozporů. Každý bod má místo v pravidlech nebo v diskusi.
 
 1. 🔴 **Hrdinové mimo Defender doplatí.** Po pohybu a útoku Siege Opponenta dostane každý hrdina v jeho Range, který není v Defenderu a nemá Augment stejného Element, 20 Piercing Energy Drain (CRB s. 62, 74, 77; Game Guide s. 8).
 2. 🔴 **Utrácení ve Siege Stage.** Jen u Defenderu v Range a nejvýš tolik zdrojů za tah, kolik je Recruits ve Stockpile; Platinum je bez limitu (CRB s. 63; GG s. 19).
 3. 🔴 **Boss Lair.** Boj začne až zastavením na Boss Tokenu; Boss Lair bez tokenu spustí Encounter (CRB s. 62).
 4. 🔴 **Jaethi's Villain deck.** Nikdy se nemíchá. Surge dá druhou kartu na sousední slot vpravo (u 4. vlny vlevo). Karta siege! začne Siege Stage ve stejné Villain phase, není to nový tah (CRB s. 45, 64–68).
 5. 🔴 **Wave Revival.** Mrtvý hrdina se vrátí po tolika tazích, kolik je číslo vlny, ale ne v poslední vlně. Zemřou-li všichni, hraje se jen Villain phase, dokud se nikdo nevrátí (CRB s. 104–105).
-6. ❓ **Range Role typu Utility:** CRB tabulka (s. 12, 58) dává 2, příklad v Game Guide (s. 17) počítá s 3. **\[ověřit\]** na placardu Role.
-7. ❓ **Final Moments:** přesné modifikátory pro každou vlnu jsou na Battle Mat a v textu pravidel jsou jen příklady (−4 Resilience všem Defenders; zničení náhodného City-State při 3. vlně). **\[ověřit\]**
-8. ❓ **Balíček na 4 vlny:** CRB popisuje jen balíček na 3 vlny a pro delší hru odkazuje na Game Guide, kde jsem přesný postup nenašel (Jaethi má při 4 vlnách 100 Resilience). **\[ověřit\]**
-9. ❓ **Odměna za Explore a náklady staveb:** v textu PDF chybí symboly, proto Gold u Explore a čísla u Build a Upgrade (CRB s. 28: 6 a 10) berte jako pravděpodobná. **\[ověřit\]**
+6. ❓ **Range Role typu Utility:** tabulky v CRB (s. 12 a 58) dávají 2, příklad v Game Guide (s. 17) počítá s 3. **\[ověřit\]** na placardu Role. Hrdina se dvěma Role Types bere větší z obou hodnot (CRB s. 59; potvrdil to i [designér na BGG](https://boardgamegeek.com/thread/3623858)).
+7. 🔴 **Final Moments** se sčítají (Battle Mat, vyobrazený v Game Guide s. 28): po 1. vlně všichni Defenders ztratí 1 Resilience, po 2. vlně navíc 3 (dohromady 4), od 3. vlny se navíc zničí náhodné City-State. Ve hře na 4 vlny tak po 3. a 4. vlně padne po jednom městě ([vlákno na BGG](https://boardgamegeek.com/thread/3618960)).
+8. ❓ **Balíček na 4 vlny:** CRB (s. 44) u delší hry radí jen dát do hromádky 4 nebo 5 karet a odkazuje na Game Guide, kde postup pro 4 vlny není (má jen maratonský styl One Wave to Rule Them All se všemi 5 siege!). Že se pak skládají 4 hromádky, z toho jen vyplývá. **\[ověřit\]** Jaethi má při 4 vlnách 100 Resilience (CRB s. 45).
+9. **Odměna za Explore a náklady staveb:** úspěšný Explore dá 2 Gold (CRB s. 56). Build stojí 6 Platinum, Upgrade 10 Platinum a Relocate 1 Platinum (CRB s. 28).
 10. **Critical Success u Encounter:** CRB (s. 56) i příklad v Game Guide (s. 15) píší o dvojnásobné odměně. „Gain 2“ v Game Guide (s. 14) je tentýž bonus s ikonou, která v textu PDF chybí.
 
 ## Jádro hry
@@ -148,7 +148,7 @@ BGG nebylo dostupné (403), proto jde o body z pravidel a jejich rozporů, ne z 
 
 ## První hra a příprava
 
-- **Video:** nic jsem nenašel ❓ **\[ověřit\]**. Zkus na YouTube hledat „HEXplore It Mountains of Godai“.
+- **Video:** [playlist vydavatele k Volume 5](https://www.youtube.com/playlist?list=PLO7HiKbxn6HUsyimLSTiNbKct_KHW55XP): „MoG Full Play Through“ (3 díly, dohromady přes 7 hodin). Prototypové video „Game Setup and Stage Walkthroughs“ může mít starší pravidla (odhad).
 - **Přečti dvakrát:** CRB s. 49–78 (herní tah a Siege Stage), s. 25–31 (Defenders), s. 84–104 (boj); Game Guide s. 9–28 (sekvence a příklady).
 - **Zkušebně sám:** nastav hru podle záložky Učíme se hrát, zahraj 2–3 Game Turns Harvest Stage a pak nech vyjít první siege!.
 - **Před skupinou:** postav mapu a slož Jaethi's Villain deck předem, hráči si pak jen vyberou Role a Race a zapíší hodnoty. Časovou náročnost přípravy jsem neověřoval.
@@ -171,7 +171,7 @@ BGG nebylo dostupné (403), proto jde o body z pravidel a jejich rozporů, ne z 
 
 ### Další zdroje
 
-Otevřeno a přečteno 1. 11. 2026.
+Otevřeno a přečteno 1. 11. a 29. 12. 2026.
 
 - [Core Rule Book (PDF)](https://www.hexploreit.com/wp-content/uploads/2024/11/HEXplore-It-V5-Core-Rule-Book-1.pdf)
 - [Game Guide (PDF)](https://www.hexploreit.com/wp-content/uploads/2025/01/HEXplore-It-V5-Game-Guide.pdf)
@@ -180,7 +180,9 @@ Otevřeno a přečteno 1. 11. 2026.
 - [Volume Specific Mechanics (PDF, jen Vol. I–IV)](https://www.hexploreit.com/wp-content/uploads/2024/05/HEXplore-It-Volume-Specific-Mechanics_v1.0.pdf)
 - [Downloads u vydavatele](https://www.hexploreit.com/downloads/) · [Vol. V u vydavatele](https://www.hexploreit.com/vol5/)
 - [RulesPal: přepis pravidel](https://rulespal.com/hexplore-it-the-mountains-of-godai/rulebook) (jen doplněk)
-- Prodejci (počet hráčů, délka, obsah doplňků): [Noble Knight, Vol. V](https://eu.nobleknight.com/P/2148537089/Volume-5---The-Mountains-of-Godai) · [Living Card Deck](https://www.boardgamebliss.com/products/hexplore-it-the-mountains-of-godai-living-card-deck) · [Ishidan Map Pack](https://www.boardgamebliss.com/products/hexplore-it-the-mountains-of-godai-ishidan-map-pack) · [Caprakan Map Pack](https://www.boardgamebliss.com/products/hexplore-it-the-mountains-of-godai-caprakan-map-pack)
+- [Gamefound: FAQ kampaně](https://gamefound.com/en/projects/hexploreit/mog/faq) · BGG: [Range u dvou Role Types](https://boardgamegeek.com/thread/3623858), [Final Moments](https://boardgamegeek.com/thread/3618960)
+- [YouTube: playlist vydavatele k Volume 5](https://www.youtube.com/playlist?list=PLO7HiKbxn6HUsyimLSTiNbKct_KHW55XP)
+- Prodejci (obsah doplňků): [Noble Knight, Vol. V](https://eu.nobleknight.com/P/2148537089/Volume-5---The-Mountains-of-Godai) · [Living Card Deck](https://www.boardgamebliss.com/products/hexplore-it-the-mountains-of-godai-living-card-deck) · [Ishidan Map Pack](https://www.boardgamebliss.com/products/hexplore-it-the-mountains-of-godai-ishidan-map-pack) · [Caprakan Map Pack](https://www.boardgamebliss.com/products/hexplore-it-the-mountains-of-godai-caprakan-map-pack)
 - Prodejce, obsah Stretch Goal Pack: [GameNerdz](https://www.gamenerdz.com/hexplore-it-the-mountains-of-godai-stretch-goal-pack-preorder)
 - Série: výklad [Vol. I (HEXplore It)](hexplore-it-the-valley-of-the-dead-king.md).
 
@@ -208,7 +210,7 @@ Otevřeno a přečteno 1. 11. 2026.
 | Villain, Harvest | Karta z **Jaethi's Villain deck** (balíček padouchyně) → **Element die** (živlová kostka) → Siege karta lícem dolů na **Siege Slot** (místo vlny). **Surge** (výjimečný výsledek) = karta navíc. **siege!** = začíná Siege Stage. |
 | Siege Stage | Tah je jako v Harvest Stage, jen bez sklizně. Villain phase: 1 Jaethi se pohne a zaútočí · 2 **Siege Banners** (obléhací prapory) se pohnou (rychlost slotu 2, 2, 3, 4) · 3 **Siege Damage** (škoda obléhání) = Power + bonus slotu 0, +1, +2, +3 · 4 Defenders hodí Potential dice: úspěch 1, Critical Success 2 · 5 **Calendar** (kalendář) −1 |
 | Mimo Defender | Hrdina, který není v Defenderu a je v Range Siege Opponent: 20 **Piercing** Energy Drain. Ochrání **Augment** (přidělení živlu) stejného Element. |
-| Final Moments | Při Calendar 0 přijdou **Final Moments** (závěrečné okamžiky), ztráty se sčítají podle vlny. ❓ přesné hodnoty jsou na Battle Mat (bojový podklad). |
+| Final Moments | Při Calendar 0 přijdou **Final Moments** (závěrečné okamžiky), ztráty se sčítají podle vlny. Po 1. vlně Defenders −1 Resilience, po 2. celkem −4, od 3. vlny navíc padne náhodné City-State. |
 | Boj | **Declaration** (vyhlášení): Attack (útok), Defend (obrana) nebo Mastery (mistrovství) → **Opponent phase**: Hex die podle **Action Key** → **Resolution** (vyhodnocení) naráz. **Flee** (útěk): Navigate s bonusem −2. |
 | Smrt | **Wave Revival** (oživení po vlně): po tolika tazích, kolik je číslo vlny, ne v poslední vlně. Smrt hrdiny není prohra. |
 | Sólo | **One Player**: víc hrdinů jako hra pro 2+ hráče, nebo jeden hrdina s úpravami (viz Výklad). |
@@ -256,7 +258,7 @@ Nov 1, 2026 · @Promens
 
 ## Tahák na stůl
 
-**Vydání:** anglické, základní hra **The Mountains of Godai** (Vol. V série HEXplore It, Mariucci J. Designs). Kooperativní hra typu tower defense pro 1–4 hráče, hraje se asi 3–6 hodin ❓ **\[ověřit\]** počet hráčů a délku uvádí jen prodejce, pravidla je neuvádějí. Výklad je podle oficiálních pravidel Core Rule Book (CRB) a Game Guide (GG). Rozšíření jsou níže v samostatném oddílu.
+**Vydání:** anglické, základní hra **The Mountains of Godai** (Vol. V série HEXplore It, Mariucci J. Designs). Kooperativní hra typu tower defense pro 1–4 hráče, od 14 let, hraje se asi 2–4 hodiny i déle (pravidla, s. 4: 120–240+ minut). Výklad je podle oficiálních pravidel Core Rule Book (CRB) a Game Guide (GG). Rozšíření jsou níže v samostatném oddílu.
 
 **Styl výkladu:** nejdřív cíl a střídání dvou částí hry, pak tah po fázích, nakonec bránění měst a obrázek celého kola. Na výklad počítej asi 25–30 minut (odhad) v šesti blocích s pauzami; kolo 1 pak odehrajete společně. Pojmy z karet a placardů zůstávají anglicky, česky jsou jen při prvním výskytu v závorce.
 
@@ -294,7 +296,7 @@ Prohrajete, když jsou **obě** City-States zničena.
 🗣️ „Když máte hodit **Stat Test** (zkoušku hodnoty), hodíte Core die. Úspěch je výsledek **rovný nebo nižší** než hodnota. Jednička je Critical Success (kritický úspěch) a vždy se povede, desítka je Critical Failure (kritické selhání) a vždy se nepovede. Symbol hexu na kostce se počítá jako 1.“
 
 - Bonus −1 hod zlepšuje (výsledek je nižší), penalta +2 ho zhoršuje. Zkouška proti Vitals se hází proti **aktuální** hodnotě, ne proti maximu.
-- **Range** (dosah) skupiny je největší Range ze všech živých hrdinů. Podle typu Role: Striker 1, Assist 2, Healer 3, Sapper 3, Utility 2. ❓ **\[ověřit\]** CRB uvádí u Utility 2, ale příklad v GG počítá s Utility Range 3.
+- **Range** (dosah) skupiny je největší Range ze všech živých hrdinů. Podle typu Role: Striker 1, Assist 2, Healer 3, Sapper 3, Utility 2. ❓ **\[ověřit\]** CRB uvádí u Utility 2, ale příklad v GG počítá s Utility Range 3. Hrdina se dvěma Role Types bere větší hodnotu.
 - **Gear Upgrades** (vylepšení výbavy) kupujete za Gold v Emporium (obchodní seznam na placardu): zvyšují hodnotu, cena roste po kruhu kolem hodnoty (Ability od 4 Gold, Skill od 3, Vital od 2), nejvýš 6 na hodnotu.
 
 🔴 **Častá chyba:** Range skupiny se nesčítá; platí ta největší, a když tento hrdina zemře, Range se zmenší.
@@ -317,7 +319,7 @@ Mountain Ranges a Water hexes jsou Uncrossable Terrain (nepřekročitelný teré
 **Skill phase:** každý hází svými Skills najednou.
 
 - **Navigate:** aspoň polovina hrdinů (zaokrouhleno nahoru) musí uspět, jinak skupina **Wander** (zabloudí: Hex die určí směr podle kompasu na Game Baru a figurka se posune o 1 hex). Critical Success jednoho hrdiny v Navigate skupinu před Wander zachrání.
-- **Explore:** úspěch dá hrdinovi 2 Gold ❓ **\[ověřit\]** symbol v textu pravidel nelze přečíst.
+- **Explore:** úspěch dá hrdinovi 2 Gold.
 - **Survival:** úspěch znamená, že nemusíte jíst; neúspěch znamená sníst Food rovné vašemu Food Rating (jídelní hodnotě).
 - **Critical Success** dává bonus (viz placard Game Play) a skupina smí za každý vytáhnout kartu Encounter. Může se vytaženým kartám postavit v jednom boji a za poražené dostane dvojnásobnou odměnu.
 
@@ -362,7 +364,7 @@ Mountain Ranges a Water hexes jsou Uncrossable Terrain (nepřekročitelný teré
 🗣️ „Na konci Event phase můžete utratit Platinum a Resources na **Enhance Defenders** (posílení obránců). **Defenders** jsou City-States, Towers, Fortresses a Temples. Jaethi je bude ničit a oni vás ubrání, takže tohle je hlavní místo, kam vaše Resources půjdou.“
 
 - Každý Defender má čtyři čísla: **Resilience** (kolik škody vydrží), **Potential** (kolik Core dice hází), **Power** (cílové číslo těch kostek a zároveň síla, kterou udeří) a **Range**. Některé jsou **Magnetic** (přitahují nepřátele).
-- Šest akcí: **Build** (postavit Tower; skupina za to navíc získá Power Up), **Upgrade** (Tower na Fortress stejného čísla), **Rebuild** (obnovit zničenou), **Relocate** (přesunout), **Improve** (zlepšit hodnoty za Resources podle jejich placardu) a **Equip** (připojit kartu s Equip praporkem).
+- Šest akcí: **Build** (postavit Tower za 6 Platinum; skupina za to navíc získá Power Up), **Upgrade** (Tower na Fortress stejného čísla za 10 Platinum), **Rebuild** (obnovit zničenou), **Relocate** (přesunout za 1 Platinum), **Improve** (zlepšit hodnoty za Resources podle jejich placardu) a **Equip** (připojit kartu s Equip praporkem).
 - Najednou smí být na mapě nejvýš 4 Towers a 3 Fortresses.
 - V Harvest Stage smíte utrácet za libovolného Defendera kdekoli na mapě. V Siege Stage jen za ty ve vaší Range a nejvýš tolik Resources za tah, kolik máte Recruits ve Stockpile. Platinum je bez limitu.
 - **Elements** můžete spotřebovat jako **Augment** (přidělení živlu) hrdinovi nebo Defenderovi. Každý Element je silný proti jednomu jinému: Air proti Earth, Earth proti Water, Water proti Fire, Fire proti Air; Void proti všem.
@@ -392,7 +394,7 @@ Mountain Ranges a Water hexes jsou Uncrossable Terrain (nepřekročitelný teré
 4. Každý Defender hodí Potential Core dice proti své Power. Úspěch = 1 Siege Damage, Critical Success = 2. Zničený Siege Opponent dá odměnu a odhalí se další karta slotu.
 5. Calendar se zmenší o 1. Při 0 Siege Stage končí.
 
-🗣️ „Na konci Siege Stage přijdou **Final Moments** (závěrečné okamžiky): ztráty se sčítají podle čísla vlny. Zbytky armády se otočí dolů a vrátí se v další vlně. Jaethi si odolnost nechává.“ ❓ **\[ověřit\]** přesné znění Final Moments je na Battle Mat, v textu pravidel jsou jen příklady: po 2. Siege Wave všichni Defenders ztratí 4 Resilience (součet prvních dvou modifikátorů), po 3. Siege Wave se navíc zničí náhodné City-State.
+🗣️ „Na konci Siege Stage přijdou **Final Moments** (závěrečné okamžiky): ztráty se sčítají podle čísla vlny. Zbytky armády se otočí dolů a vrátí se v další vlně. Jaethi si odolnost nechává.“ Po 1. Siege Wave všichni Defenders ztratí 1 Resilience, po 2. Siege Wave 4 Resilience (1 + 3), po 3. a 4. Siege Wave navíc ještě zmizí náhodné City-State.
 
 🔴 **Častá chyba:** zapomenout, že skupina mimo Defender dostane od Siege Opponent v Range 20 Piercing Energy Drain (Piercing: Defend ani Block ji nesníží) na hrdinu. Ochrání vás, když stojíte v nezničeném Defenderu (Fortress, Tower, Temple, City-State), nebo Augment stejného Element.
 
@@ -452,7 +454,7 @@ Jen to, co doložím pravidly Vol. V (CRB) a výkladem Vol. I:
 
 **Return to Caprakan Expansion** (rozšíření i samostatný režim)
 
-- **Co přidává:** 2 HEXclusive Roles (Mycotomancer, Thread Mage), 5 Races (z toho 4 HEXclusive a 1 Rare), 5 Aspects (aspekty hrdiny), 4 nové Bosses, Blood Magic (krevní magie), 10 Power Up, 10 Encounter, 10 Commission, 10 Harvest, 20 Siege karet, 40 karet Fifth Sun deck (balíček Pátého slunce), Wellspring die (kostka d12), figurku, díl Aztlant a 4 Primordial Centers (prapůvodní centra). ❓ **\[ověřit\]** počet karet Blood Magic: pravidla uvádějí 10 i 12.
+- **Co přidává:** 2 HEXclusive Roles (Mycotomancer, Thread Mage), 5 Races (z toho 4 HEXclusive a 1 Rare), 5 Aspects (aspekty hrdiny), 4 nové Bosses, Blood Magic (krevní magie), 10 Power Up, 10 Encounter, 10 Commission, 10 Harvest, 20 Siege karet, 40 karet Fifth Sun deck (balíček Pátého slunce), Wellspring die (kostka d12), figurku, díl Aztlant a 4 Primordial Centers (prapůvodní centra). Blood Magic má v krabici 12 karet (obsah, s. 4, a s. 9); v seznamu komponent pro kteroukoli hru je uvedeno 10 Blood Magic Spells (kouzel).
 - **Kdy zapojit do základní hry:** po prvních hrách. Roles, Races, Aspects, Bosses, Blood Magic, Power Up a Encounter jdou do každé hry. Role a Race z rozšíření mají dva Role Types a jsou silnější, nemíchej je se základními.
 - **Režim Return to Caprakan:** hraje se před příchodem Jaethi. Tři City-States, **Aztlant nesmí padnout**, místo Jaethi's deck se použije Fifth Sun deck, nestaví se Towers ani Fortresses (jen Temple Fortress, pevnost z chrámů), Acquire Amount začíná na 2, start s 40 Recruits a 8 Specialists. Vyhráváte poražením Kualotekutli (Boss úrovně 10), opravou Tapestry (tapisérie) pro všech 5 Elements, nebo Dedication ke všem 5 Bosses. Prohráváte, když padne Aztlant, když Calendar dojde na 0 v poslední vlně, nebo když ve Stockpile zbyde 0 Recruits.
 
@@ -475,11 +477,11 @@ Jen to, co doložím pravidly Vol. V (CRB) a výkladem Vol. I:
 
 - Oficiální pravidla ho nepopisují; obsah je podle [popisu u prodejce GameNerdz](https://www.gamenerdz.com/hexplore-it-the-mountains-of-godai-stretch-goal-pack-preorder): šedý pytlík na kostky, holografický plakát padoucha, panoramatický plakát hrdiny, paraván pro základní krabici, mince Empire, záložky, průhledná sada kostek (1 Hex die a 3 Core dice), 8 miniatur Defenders, 5 karet Race a 19 karet spojenců. ❓ **\[ověřit\]** v krabici, jak se karty Race a spojenců zapojí do hry.
 
-**Další zmínky:** CRB zmiňuje Hero Chest (doplňkové Backpack karty a další obsah), Game Guide Companion App (zdarma) a herní styly ve Play Styles (např. One Wave to Rule Them All). Soubor Volume Specific Mechanics (verze 1.0 z roku 2022) popisuje mechaniky Vol. I až IV; Vol. V v něm ❓ **\[ověřit\]** není.
+**Další zmínky:** CRB zmiňuje Hero Chest (doplňkové Backpack karty a další obsah), Game Guide Companion App (zdarma) a herní styly ve Play Styles (např. One Wave to Rule Them All). Soubor Volume Specific Mechanics (verze 1.0 z roku 2022) popisuje mechaniky Vol. I až IV; Vol. V v něm není.
 
 ## Sólo a hra ke stolu
 
-Hra je kooperativní, pro 1–4 hráče (podle prodejců ❓ **\[ověřit\]**). Výklad výše platí pro oba režimy.
+Hra je kooperativní, pro 1–4 hráče (CRB s. 4). Výklad výše platí pro oba režimy.
 
 ### Hra ke stolu (2–4 hráči)
 
@@ -502,4 +504,4 @@ Dvě cesty:
 
 🔴 **Častá chyba:** v sólu s jedním hrdinou zapomenout, že Defend s poloviční hodnotou stojí 1 Energy a že i pak smíš použít jen jeden Item za tah.
 
-❓ **\[ověřit\]** Pravidla neříkají, který hrdina se pro sólo hodí nejlépe; Game Guide jen varuje, že ne každý se hodí.
+Pravidla neříkají, který hrdina se pro sólo hodí nejlépe; Game Guide jen varuje, že ne každý se hodí.

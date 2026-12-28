@@ -25,16 +25,16 @@
 | Cena | Akce |
 | --- | --- |
 | 0 AP | otočení, prayer (modlitba) |
-| 1 AP | pohyb, dveře, standard attack, parry stance, aim, reload, change gear, shove, stand up, obvaz, quick spell |
-| 2 AP | pick lock, power attack, charge attack, standard spell, search |
+| 1 AP | pohyb, dveře, standard attack, parry stance, aim, reload, change gear, shove, stand up, obvaz druhému, quick spell |
+| 2 AP | pick lock, power attack, charge attack, standard spell, search, obvaz sám sobě |
 
 **Dveře a truhly:** 1 AP, threat +1 ❓; hod d10 a d6 (šestka = past) ❓; d10 1 až 6 otevřeno, 7 až 0 zamčeno; vylomení 1 AP a threat +2 za pokus, jen když vedle nestojí nepřítel.
 
 **Boj:** d100 pod CS nebo RS (Combat Skill, Ranged Skill). Nepřítel má hodnotu to hit / defence, která se odčítá. Zezadu +20, power attack +20 (pak v příštím tahu bez uhýbání a parry), ležící cíl +30, aim +10, parry stance cíle -10. Poškození = DMG + DB - NA - brnění. 01 až 05 perfect roll, 00 fumble.
 
-**Threat level:** +1 dveře, truhla, vyhraný boj ❓; +2 vylomení. Klesá: Rest -5, událost z tabulky -2 až -10, přirozená 20 na d20 -5.
+**Threat level:** +1 dveře, truhla, vyhraný boj ❓; +2 vylomení. Klesá: Rest -5 (jen když ho nic nepřeruší), událost z tabulky -2 až -10, přirozená 20 na d20 -5.
 
-**Rest (odpočinek):** bez nepřátel na dlaždici a vedle, hrdinové spolu. -1 ration (příděl jídla), PM +2, každý +1d6 HP, za ztracenou Energy d6 (1 až 3 se vrátí), wizards mají všechnu Mana, wandering monster se pohne 3×, threat level -5, nakonec hod na Ambush (přepadení) ❓.
+**Rest (odpočinek):** bez nepřátel na dlaždici a vedle, hrdinové spolu. -1 ration (příděl jídla), PM +2, každý +1d6 HP, za ztracenou Energy d6 (1 až 3 se vrátí), wizards mají všechnu Mana, wandering monster se pohne 3×, threat level -5, nakonec hod na Ambush (přepadení). Podmínky ❓ (verze 1). Když odpočinek něco přeruší, proběhne jen rozmístění hrdinů, zatarasení dveří (volitelné), odečtení ration a přerovnání výbavy (QRS 2.5).
 
 **Sanity:** past -2, terror test -2, fear test -1, zásah do hlavy -1, 0 HP -1, jed -1, nemoc -1, demoni -1.
 
@@ -69,16 +69,16 @@
 
 - **Hra:** League of Dungeoneers, návrhář Michael Lundstedt, vydavatel von Braus Publishing (vonbraus.se), 1 až 4 hráči, 90 až 180 minut, od 14 let.
 - **Vydání:** anglické. Výklad vychází z Gamefound edition (2. tisk, pravidla 2.5). Kickstarter 2022 má starší pravidla.
-- **Oficiální PDF pravidel jsem nenašel.** Hledal jsem na vonbraus.se (stránka hry, Reference Material, FAQ, produkty Knave, Queen, King), na orderofgamers.com a dvěma obecnými hledáními „rules pdf“ (výsledky jen spam nebo neoficiální shrnutí). Vlákno na BoardGameGeek vrátilo 403. Podle výsledku hledání se pravidlová PDF prodávají zvlášť ❓. Výklad je proto psaný z oficiálních podkladů (QRS 2.5, Changelog 2.5, FAQ, Quest sheet, seznam součástí) a z neoficiálního shrnutí verze 1; kde se verze liší, platí 2.5. Kontrola 3. 11. 2026 hledala znovu (Reference Material, obecné hledání včetně Gamefound): kniha 2.5 veřejně jako PDF není, King set podle stránky vydavatele obsahuje Queen a The False Prophet.
-- **NotebookLM:** sešit k této hře neznám ❓. Kdyby vznikl, nahraj do něj QRS 2.5, Changelog 2.5, FAQ, Quest sheet, seznam součástí a pravidlovou knihu z krabice (jako sken). Shrnutí verze 1 jen pro srovnání.
+- **Pravidla v PDF:** aktuální knihu (verze 2.573) vydavatel prodává jako [PDF za 15 €](https://vonbraus.se/product/league-of-dungeoneers-rulebook-pdf/), volně ke stažení není. Výklad je proto psaný z oficiálních podkladů zdarma (QRS 2.5, Changelog 2.5, Change list 2.572, FAQ, Quest sheet, seznam součástí) a z neoficiálního shrnutí verze 1; kde se verze liší, platí novější. Knihu jsem neviděl.
+- **NotebookLM:** do sešitu k této hře patří QRS 2.5, Changelog 2.5, Change list 2.572, FAQ, Quest sheet, seznam součástí a pravidlová kniha (PDF nebo sken). Shrnutí verze 1 jen pro srovnání.
 
 ## Rozbor hry a zvolený styl výkladu
 
-**Styl výkladu:** výklad po vrstvách s mapou předem, a správa jako první rozhodnutí. Hra nemá body, takže těžiště není v bodování, ale v množství pravidel a v evidenci hrdinů. Nováček potřebuje nejdřív smyčku dveře, threat level, boj, odpočinek (4 bloky v Taháku), pak teprve postavu a kampaň. Mapu předem dává diagram kola, protože kolo má čtyři kroky a v nich se mění threat level. Ekonomika je řetěz zdrojů, které ubývají: HP, Energy, Mana, rations, mince, Durability, Sanity a Party Morale. ❓ Kapitoly knihy 2.5 jsem neviděl, proto je hodnocení délky odhad: výklad Taháku asi 15 minut, příprava hrdin 30 minut na jednoho, jedna výprava 2 až 4 hodiny.
+**Styl výkladu:** výklad po vrstvách s mapou předem, a správa jako první rozhodnutí. Hra nemá body, takže těžiště není v bodování, ale v množství pravidel a v evidenci hrdinů. Nováček potřebuje nejdřív smyčku dveře, threat level, boj, odpočinek (4 bloky v Taháku), pak teprve postavu a kampaň. Mapu předem dává diagram kola, protože kolo má čtyři kroky a v nich se mění threat level. Ekonomika je řetěz zdrojů, které ubývají: HP, Energy, Mana, rations, mince, Durability, Sanity a Party Morale. Kapitoly knihy 2.5 jsem neviděl, proto je hodnocení délky odhad: výklad Taháku asi 15 minut, příprava hrdin 30 minut na jednoho, jedna výprava 2 až 4 hodiny.
 
 ## Pozor na
 
-BoardGameGeek mi vrátil 403, proto seznam nevychází z diskusí, ale z oficiálního FAQ a Changelogu.
+Seznam vychází hlavně z oficiálního FAQ a Changelogu.
 
 1. **Verze pravidel.** Pravidla 2.5 přepsala a přeuspořádala celou knihu. Mění level up (cena 1 až 3, max +3 na dovednost, HP 1d2-1, mezi levely nutná výprava), dual wield (DEX 55), focus (max 2 AP), self-healing v boji a šance past v místnostech. Starší shrnutí to neznají ([Changelog 2.5](https://vonbraus.se/wp-content/uploads/2026/08/Changelog-2.5.pdf)).
 2. **Miscast.** Řeší se tabulkou, ne ztrátou 1d3 Sanity (FAQ). Starší shrnutí to uvádí jinak.
@@ -86,7 +86,7 @@ BoardGameGeek mi vrátil 403, proto seznam nevychází z diskusí, ale z oficiá
 4. **Jámy.** Slezení do jámy nevyžaduje DEX test, jen 1 AP (FAQ).
 5. **Prohledávání.** Hraje se jen na předměty v místnosti; pro doly a jeskyně vydavatel doporučuje house rule (FAQ).
 6. **Komponenty.** Wilderness event deck z TFP nahrazuje deck ze základní hry (první tisk měl karty vzhůru nohama). TFP má jen jednu trap card. „/10“ u zatížení znamená, kolik kusů se vejde do jednoho rychlého slotu (FAQ).
-7. **Kniha.** Recenzent Travelled Tales popisuje nejednotné pojmy, tiskové chyby a chyby v rejstříku; ❓ nevím, zda je 2.5 opravila.
+7. **Kniha.** Recenzent Travelled Tales popisuje nejednotné pojmy, tiskové chyby a chyby v rejstříku. Changelog 2.5 uvádí opravené příklady a lepší rejstřík slov; Change list 2.572 dodává, že rejstřík se v něm neupravoval.
 
 ## Jádro hry
 
@@ -103,21 +103,22 @@ BoardGameGeek mi vrátil 403, proto seznam nevychází z diskusí, ale z oficiá
 - **Tipy pro první hru:** hraj jednu výpravu, Streamlined looting, žádná volitelná pravidla, 2 hrdiny nebo hrdiny a žoldáky. Hrdiny vytvoř před příchodem hostů.
 - **Co koučovat:** po prvním boji se zeptej, co hráče nejvíc zdrželo, a přidávej akce až po jedné.
 - **Příprava vysvětlovače:** QRS 2.5 přečti dvakrát, pak odehraj 2 až 3 zkušební kola sám.
-- **Videa:** výukové video jsem nehledal ❓. Reference Material odkazuje jen na video o upgrade kitu.
+- **Videa:** výukové video k 2. tisku jsem nenašel. Reference Material odkazuje jen na video o upgrade kitu.
 - **Kontrola v NotebookLM:** až vznikne sešit, polož dotaz „Je v tomto výkladu něco v rozporu s pravidly nebo chybí něco podstatného?“.
 
 ## Zdroje
 
 Otevřené stránky:
 
-- [Reference Material, von Braus](https://vonbraus.se/games/league-of-dungeoneers/reference-material/) a z ní [Quick Reference Sheet 2.5](https://vonbraus.se/wp-content/uploads/2026/08/QRS-v2.5.pdf), [Changelog 2.5](https://vonbraus.se/wp-content/uploads/2026/08/Changelog-2.5.pdf), [Component list 1.3](https://vonbraus.se/wp-content/uploads/2024/09/All-components-1.3.pdf), [Quest sheet 1.0](https://vonbraus.se/wp-content/uploads/2024/11/Quest-sheet-1.0.pdf)
+- [Reference Material, von Braus](https://vonbraus.se/games/league-of-dungeoneers/reference-material/) a z ní [Quick Reference Sheet 2.5](https://vonbraus.se/wp-content/uploads/2026/08/QRS-v2.5.pdf), [Changelog 2.5](https://vonbraus.se/wp-content/uploads/2026/08/Changelog-2.5.pdf), [Change list 2.572](https://vonbraus.se/wp-content/uploads/2026/12/Change-list-version-2.572.pdf), [Component list 1.3](https://vonbraus.se/wp-content/uploads/2024/09/All-components-1.3.pdf), [Quest sheet 1.0](https://vonbraus.se/wp-content/uploads/2024/11/Quest-sheet-1.0.pdf)
 - [FAQ LoD a TFP, von Braus](https://vonbraus.se/games/league-of-dungeoneers/faq-lod-gamefound-edition-and-the-false-prophet-tfp/)
 - [Stránka hry, von Braus](https://vonbraus.se/games/league-of-dungeoneers)
 - [Knave box](https://vonbraus.se/product/league-of-dungeoneers-gamefound-edition-knave-box-english/), [Queen box](https://vonbraus.se/product/936/), [King set](https://vonbraus.se/product/league-of-dungeoneers-gamefound-edition-king-set-english/)
 - [Esoteric Order of Gamers, stránka hry](https://www.orderofgamers.com/games/league-of-dungeoneers/) a [Rules and Reference v1](https://www.orderofgamers.com/downloads/LeagueofDungeoneers_v1.pdf) (neoficiální)
 - [Recenze Travelled Tales](https://travelledtales.com/league-of-dungeoneers-review/)
 - [Kallax: Companions](https://kallax.io/boardgame/UEOXW-League-of-Dungeoneers), [I'm Board Games: Kickstarter All-In](https://shop.imboardgames.com/products/league-of-dungeoneers-kickstarter-all-in-edition), [Game Nerdz: Queen, 2nd print](https://www.gamenerdz.com/league-of-dungeoneers-2nd-print-queen-pledge)
-- Neotevřeno (403): [BGG, FAQ Gamefound edition](https://boardgamegeek.com/thread/3363932/gamefound-edition-league-of-dungeoneers-and-the-fa)
+- [Pravidla v PDF v obchodě vydavatele](https://vonbraus.se/product/league-of-dungeoneers-rulebook-pdf/) (placené, neotevřené)
+- BGG: [soubory](https://boardgamegeek.com/boardgame/336195/league-of-dungeoneers/files) (jsou tam i FAQ v1.2 a errata v1.2 k první verzi pravidel) a [fórum Rules](https://boardgamegeek.com/boardgame/336195/league-of-dungeoneers/forums/66)
 
 
 ---
@@ -130,13 +131,13 @@ Otevřené stránky:
 
 ## Než začneš
 
-Nauč se hru sám na jednu výpravu s jedním až dvěma hrdiny. Celou 268stránkovou knihu nečti naraz. ❓ Kapitoly knihy 2.5 jsem neviděl, proto neodkazuji na čísla stran.
+Nauč se hru sám na jednu výpravu s jedním až dvěma hrdiny. Celou 268stránkovou knihu nečti naraz. Kapitoly knihy 2.5 jsem neviděl, proto neodkazuji na čísla stran.
 
 🔧 Pojmy této záložky: start tile (úvodní dlaždice), Action Points (AP, akční body), scenario die (scénářová kostka), threat level (úroveň hrozby) a threat roll (hod na hrozbu), exploration card (karta průzkumu), initiative tokens (žetony iniciativy), wandering monster (bloudící netvor), Rest (odpočinek), Streamlined looting (zjednodušený loot), Combat Skill (CS, bojová dovednost), Quick Reference Sheet (QRS, rychlý přehled).
 
 - Přečti dvě strany QRS 2.5. Je oficiální, kryje kolo, dveře, hrozbu, boj, odpočinek a loot a najdeš ho v záložce Příprava, oddíl Zdroje.
 - Vytvoř 1 až 2 hrdiny. Jeden trvá asi 30 minut. Podle shrnutí verze 1: hodíš vlastnosti, rozdělíš 15 bodů, vybereš povolání a talenty, hodíš HP a začínáš se 150 mincemi ❓ (verze 2.5 mění některé ceny a limity).
-- Vyber jednu výpravu z Quest Booku I. Quest sheet radí hodit d6: 1 až 3 se hraje z tabulky vesnic, 4 až 6 ze Silver City. ❓ Nejkratší výpravu jsem nezjistil.
+- Vyber jednu výpravu z Quest Booku I. Quest sheet radí hodit d6: 1 až 3 se hraje z tabulky vesnic, 4 až 6 ze Silver City. Která výprava je nejkratší, podklady neuvádějí.
 - Rozlož stůl podle Taháku. Zvol Streamlined looting a žádná volitelná pravidla.
 
 ## Komiks
@@ -194,7 +195,7 @@ Podklad: recenzent z Travelled Tales označil evidenci za těžkou (psal si vše
 | Sanity (příčetnost, start 10) | past, strach, 0 HP, nemoc, jed | nízká až střední | Žoldáci Sanity neztrácejí |
 | Party Morale (PM, morálka družiny) | smrt hrdiny, past, poklad, odpočinek; kontrola každé kolo | střední | jeden společný čítač na dry-erase scenario sheet |
 | Threat level (úroveň hrozby) | +1 za otevřené dveře nebo truhlu a za vyhraný boj, +2 za vylamování | nízká, ale musíš na ni myslet | jeden čítač na scenario sheet |
-| Durability (DUR, odolnost výbavy) | zásah do trupu může poškodit předmět v rychlém slotu (hod d10) | střední až vysoká v boji | vlastní návrh, v pravidlech není: v první hře DUR neřeš ❓ |
+| Durability (DUR, odolnost výbavy) | zásah do trupu může poškodit předmět v rychlém slotu (hod d10) | střední až vysoká v boji | vlastní návrh, v pravidlech není: v první hře DUR neřeš |
 | Encumbrance (ENC, zátěž) a quick slots (rychlé sloty) | při každém sebrání a přesunu věcí | nízká až střední | Streamlined looting (viz níže) |
 | Mince, loot, rations (příděly jídla) | po boji a při každém odpočinku | střední | metal coins (kovové mince), Streamlined looting |
 | Stavy: otrava, nemoc, krvácení, duševní stavy | nárazově, ale s opakovanými hody | nízká až vysoká podle situace | léčení a odpočinek je řeší hromadně |
@@ -210,15 +211,15 @@ Podklad: recenzent z Travelled Tales označil evidenci za těžkou (psal si vše
 3. **Pomůcky v krabici.** Dry-erase scenario sheet pro čítače družiny, bloky character sheets a scenario sheets (po 20 listech), quick reference sheet a treasure reference sheet, acrylic initiative tokens a party token, door tokens, metal coins (jen v Queen a King).
 4. **Vynech volitelná pravidla.** Dungeon events jsou výslovně volitelné, počítání šípů také, časový limit krvácení se přidává jen když je hra příliš snadná. Darkness je v pravidlech 2.5 označeno jako pokročilé pravidlo.
 5. **Jedna výprava místo kampaně.** Hra je sandbox, kampaň můžeš začít i přerušit kdykoli, takže první večer nemusí řešit postup mezi výpravami.
-6. **Rozdělení práce u stolu (vlastní návrh, v pravidlech není).** Jeden hráč drží společné čítače (Threat level, PM, rations, mince), ostatní svůj list. ❓
+6. **Rozdělení práce u stolu (vlastní návrh, v pravidlech není).** Jeden hráč drží společné čítače (Threat level, PM, rations, mince), ostatní svůj list.
 
 💡 Jak se rozhodnout: po první výpravě se zeptej, jestli ti vedení listů dalo pocit růstu postavy, nebo tě odvádělo od hry. Pokud to druhé a ani žoldáci se Streamlined looting nepomohli, hra je pro tebe pravděpodobně moc těžká na evidenci.
 
 ## Tahák na stůl
 
-**Vydání:** anglické. Řídil jsem se Gamefound edition (2. tisk, pravidla ve verzi 2.5, modrá kniha). Původní Kickstarter z roku 2022 má starší pravidla (verze 1), rozdíly jsou v záložce Příprava. Hodnoty bez ❓ jsou z oficiálního Quick Reference Sheet 2.5, hodnoty s ❓ jen z neoficiálního shrnutí verze 1. ❓ Zkontroluj na hřbetu knihy, kterou verzi máš.
+**Vydání:** anglické. Řídil jsem se Gamefound edition (2. tisk, pravidla ve verzi 2.5, modrá kniha). Původní Kickstarter z roku 2022 má starší pravidla (verze 1), rozdíly jsou v záložce Příprava. Hodnoty bez ❓ jsou z oficiálního Quick Reference Sheet 2.5, hodnoty s ❓ jen z neoficiálního shrnutí verze 1. Vydavatel už pravidla dál upravil (dnes prodává PDF verze 2.573, drobné změny shrnuje Change list 2.572). ❓ Zkontroluj na hřbetu knihy, kterou verzi máš.
 
-🔧 **Příprava stolu:** hrdinové jsou hotoví předem (hra je vyvážená pro 4 hrdiny ❓). Polož start tile: jedna strana je s dlaždicemi a dveřmi do podzemí, druhá s trávou (ta vede na světovou mapu). Podle questu vyber exploration cards (karty průzkumu): místnosti a chodby zamíchej zvlášť, vezmi předepsaný počet, zamíchej dohromady a rozděl na dvě stejné půle ❓. Objective card (karta cíle) přidej k jedné půli, zamíchej a polož ji dole pod druhou. Balíček dá za první dveře. Do pytlíku dáš initiative tokens (žetony iniciativy). U sebe máš dry-erase scenario sheet, d100 a d10 (scenario die, scénářová kostka).
+🔧 **Příprava stolu:** hrdinové jsou hotoví předem (hra je nejlépe vyvážená pro 4 hrdiny, podle shrnutí verze 1). Polož start tile: jedna strana je s dlaždicemi a dveřmi do podzemí, druhá s trávou (ta vede na světovou mapu). Podle questu vyber exploration cards (karty průzkumu): místnosti a chodby zamíchej zvlášť, vezmi předepsaný počet, zamíchej dohromady a rozděl na dvě stejné půle ❓. Objective card (karta cíle) přidej k jedné půli, zamíchej a polož ji dole pod druhou. Balíček dá za první dveře. Do pytlíku dáš initiative tokens (žetony iniciativy). U sebe máš dry-erase scenario sheet, d100 a d10 (scenario die, scénářová kostka).
 
 ### Blok 1 · O čem hra je a jak končí
 
@@ -236,7 +237,7 @@ Otevření dveří nebo truhly po krocích:
 
 1. Stojíte vedle a utratíte 1 Action Points (AP, akční body), neboť každý model má v tahu 2. Threat level hned stoupne o 1 ❓ (verze 1, QRS 2.5 to neuvádí).
 2. Hodíte d10 a d6 najednou. Šestka na d6 znamená past: vytáhne se trap card. ❓ (verze 1; podle Changelogu 2.5 jsou pasti v místnostech častější)
-3. Dveře: d10 1 až 6 jsou otevřené, 7 až 0 zamčené (stoupá obtížnost páčení zámku 0, -10, -15, -20 %). Zamčené jde vylomit, jen když vedle nestojí nepřítel; každý pokus stojí 1 AP a threat +2 (QRS 2.5).
+3. Dveře: d10 1 až 6 jsou otevřené, 7 až 0 zamčené (stoupá obtížnost páčení zámku 0, -10, -15, -20 %). Zamčené jde vylomit, jen když vedle nestojí nepřítel; každý pokus stojí 1 AP a threat +2 (QRS 2.5). Odemčené dveře smíš nechat zavřené, takže je můžeš jen zkontrolovat a neotvírat (Change list 2.572).
 4. Otočíte kartu, položíte dlaždici. Hodíte d100 na setkání: místnost má 50 %, chodba 30 % šance na nepřátele ❓.
 
 🗣️ „Na začátku každého kola hodím scenario die. Když padne 9 nebo 0 (quest může spouštěcí hodnotu změnit ❓ verze 1), dělám threat roll: d20 proti threat level. Padne-li víc, threat level stoupne o 1. Padne-li stejně nebo méně, čtu v tabulce, co se stalo, a threat level o uvedenou hodnotu klesne. Přirozená 20 sníží threat level o 5.“
@@ -255,19 +256,19 @@ Otevření dveří nebo truhly po krocích:
 🗣️ „Na tahu má každý model dvě akce. Uděláte, co chcete, ale každou akci musíte dokončit, než začnete další.“
 
 - 0 AP: otočení, modlitba.
-- 1 AP: pohyb o M políček, otevřít dveře, standard attack (běžný útok), parry stance (obranný postoj), aim (míření), dobíjení, výměna výbavy, shove (strk), obvaz, rychlé kouzlo.
-- 2 AP: páčení zámku, power attack (silný útok, +20 CS, ale v příštím tahu nemůžeš uhýbat ani bránit a nepřátelé mají proti tobě +10 CS), charge attack (nabíhavý útok), standardní kouzlo, prohledání.
+- 1 AP: pohyb o M políček (druhý pohyb v tomtéž tahu jen o polovinu, zaokrouhleno dolů), otevřít dveře, standard attack (běžný útok), parry stance (obranný postoj), aim (míření), dobíjení, výměna výbavy, shove (strk), obvaz druhému (1 AP stojí i jeho), rychlé kouzlo.
+- 2 AP: páčení zámku, power attack (silný útok, +20 CS, ale v příštím tahu nemůžeš uhýbat ani bránit a nepřátelé mají proti tobě +10 CS), charge attack (nabíhavý útok), standardní kouzlo, prohledání, obvaz sám sobě.
 
 🗣️ „V boji nehrajeme po řadě. Z pytlíku losuji žetony: jeden za každého hrdinu a jeden za každého nepřítele. Kdo je vylosován, odehraje obě akce. Pak už nelosuje.“ Extra žeton nepřítel: +1 za pojmenovaného netvora, +1 za velkého, +2 když jste vyrazili dveře. Hrdina na overwatch (hlídce) žeton nepřidává.
 
-🗣️ „Útok je d100: musíte hodit nejvýš Combat Skill (CS) zblízka, nebo Ranged Skill (RS) na dálku. Nepřítel se nebrání hodem, má číslo to hit (obrana), které odečítám od vaší hodnoty.“ Poškození = DMG zbraně + Damage Bonus (DB) - Natural Armour (NA, přirozené brnění) - obleček ❓.
+🗣️ „Útok je d100: musíte hodit nejvýš Combat Skill (CS) zblízka, nebo Ranged Skill (RS) na dálku. Nepřítel se nebrání hodem, má číslo to hit (obrana), které odečítám od vaší hodnoty.“ Poškození = DMG zbraně + Damage Bonus (DB) - Natural Armour (NA, přirozené brnění) - brnění cíle (vzorec ze shrnutí verze 1).
 
 - Bonusy: útok zezadu +20, power attack +20, cíl leží +30, výška +10, aim +10; mínusy: parry stance nepřítele -10, polovýsoká překážka při střelbě -10.
 - Když nepřítel trefí hrdinu, hodí se d6 na místo zásahu: 1 hlava, 2 paže, 3 až 5 trup, 6 nohy. Zásah do trupu může poškodit výbavu (d10 na rychlé sloty).
-- Hrdina na 0 HP padne a začne bleeding out (krvácení): potřebuje léčení. Když krvácí všichni, quest je prohraný ❓.
-- Wounded (zraněný) je model, který ztratil aspoň polovinu HP (zaokrouhleno nahoru); smí v tahu použít jen 1 AP. ❓ (verze 1; stav wounded zná i QRS 2.5, omezení AP ověř v knize)
+- Hrdina na 0 HP padne a začne bleeding out (krvácení): potřebuje léčení. Když krvácí všichni, quest je prohraný ❓ (verze 1).
+- Wounded (zraněný) je model, který ztratil aspoň polovinu HP (zaokrouhleno nahoru); smí v tahu použít jen 1 AP. ❓ (verze 1; stav wounded zná i QRS 2.5, omezení AP i zaokrouhlení ověř v knize: Change list 2.572 na s. 88 mění zaokrouhlení nahoru na dolů, ale neříká čeho)
 
-💡 **Napovídej:** v boji se nehraje po řadě, ale losováním žetonů; mimo boj jdou nejdřív hrdinové a pak nepřátelé. ❓ (z pravidel, ne z diskusí)
+💡 **Napovídej:** v boji se nehraje po řadě, ale losováním žetonů; mimo boj jdou nejdřív hrdinové a pak nepřátelé. ❓ (verze 1)
 
 ⏸️ Pauza na otázky.
 
@@ -275,7 +276,7 @@ Otevření dveří nebo truhly po krocích:
 
 🗣️ „Když boj vyhrajete, threat level stoupá o 1. Pak si zvolíte, jak se bude lootovat: Hardcore, kdy prohledáváte mrtvé po jednom za 1 AP, nebo Streamlined, kdy se hodí na loot najednou a nic nestojí AP.“
 
-🗣️ „Rest (odpočinek) si můžete dát, když není nepřítel na dlaždici ani vedle a všichni stojíte spolu. Spotřebujete 1 ration (příděl jídla), threat level klesne o 5, Party Morale stoupne o 2, každý dostane 1d6 HP, za každý ztracený bod Energy hodím d6 (1 až 3 se vrátí), wizards dostávají Mana zpátky. Ale wandering monster se mezitím třikrát pohne. Nakonec hodím na Ambush (přepadení).“ ❓ (podmínky Rest jsou z verze 1, co dělá Ambush, uvádí jen kniha 2.5)
+🗣️ „Rest (odpočinek) si můžete dát, když není nepřítel na dlaždici ani vedle a všichni stojíte spolu. Spotřebujete 1 ration (příděl jídla), threat level klesne o 5, Party Morale stoupne o 2, každý dostane 1d6 HP, za každý ztracený bod Energy hodím d6 (1 až 3 se vrátí), wizards dostávají Mana zpátky. Ale wandering monster se mezitím třikrát pohne. Nakonec hodím na Ambush (přepadení). Když nás něco přeruší, proběhne jen rozmístění hrdinů, zatarasení dveří (volitelné), odečtení ration a přerovnání výbavy.“ ❓ (podmínky Rest jsou z verze 1; co dělá Ambush, uvádí jen kniha 2.5)
 
 🗣️ „Každé kolo kontrolujeme Sanity a Party Morale. Past -2 Sanity, strach -1, smrt hrdiny -5 PM, hrdina na 0 HP -4, nalezený poklad +1 až +3. Když Party Morale klesne pod polovinu, všichni mají -10 RES.“ ❓ (pokles pod polovinu a -10 RES jsou jen z verze 1)
 
@@ -320,7 +321,7 @@ Hra má tři rozšíření: Ancient Lands, Companions a The False Prophet (TFP).
 | Gamefound, Knave | základní hra se vším potřebným: tvrdá pravidlová kniha (268 stran, včetně Quest Book I), Bestiary, Quest Book II, Quick Reference Compendium, 52 dlaždic, 483 standees, karty (445 + 102 + 5), 9 kostek, 30 acrylic initiative tokens, party token, 18 dřevěných kostek, složitá mapa, 9 venkovních dlaždic, 20 character sheets, 20 scenario sheets, dry-erase scenario sheet, 30 door tokens, 124 tokenů | nejlevnější varianta; bez rozšíření |
 | Gamefound, Queen | Knave plus Ancient Lands (1 kniha, 22 dlaždic, 22 karet), Companions (1 kniha, 46 karet), 96 kovových mincí s pouzdrem, 71 karet kouzel a modliteb, podložka a taška na kostky, neoprenová mapa, 15 otevřených a 10 zavřených plastových dveří, 691 sleeves | seznam doplňků odpovídá stránce King setu vydavatele, kde je navíc jen The False Prophet |
 | Gamefound, King | Queen plus The False Prophet (stránka King setu vydavatele) | váha asi 19 kg |
-| Gamefound, Ace | zřejmě King se zlatou krabicí, jadeitovými kostkami, acrylic standees, vlajkou, podtácky, certifikátem a hedvábným váčkem na kostky ❓ | vychází jen ze seznamu součástí, stránku produktu jsem nenašel |
+| Gamefound, Ace | obsah jako Queen, ale se zlatou krabicí, jadeitovými kostkami místo obyčejných a acrylic standees místo papírových, navíc vlajka, 4 podtácky, certifikát a hedvábný váček na kostky | podle All components 1.3; The False Prophet tam má vlastní sloupce (i ve verzi Ace) |
 | Upgrade kit | pro Kickstarter backery: tvrdá pravidlová kniha, Bestiary, Quest Book II, Quick Reference Compendium, nové karty a tokeny | převádí Kickstarter na Gamefound edici |
 
 ### Rozšíření jednotlivě
@@ -329,7 +330,7 @@ Hra má tři rozšíření: Ancient Lands, Companions a The False Prophet (TFP).
 
 **Ancient Lands (kdy zapojit: až s postavami na vyšší úrovni).** Malá kampaň pro zkušenější postavy, kde se vydáváš z osady The Outpost. Přidá 22 dlaždic, 22 karet a knihu. Quest sheet uvádí pro Outpost pět výprav: The Pyramid of Xanthu, Tomb of the Hierophant, Temple of Despair, Halls of Amenhotep, Crypt of Khaba.
 
-**The False Prophet (TFP, kdy zapojit: až je jádro hry pod kontrolou ❓).** Samostatné pravidlové doplnky: TFP rulebook, Quest Book III, Legendary items book. Seznam součástí ❓ ukazuje 22 dlaždic, 31 karet nestvůr, 27 karet pokladů, 42 karet událostí, 10 karet invocation, 9 karet beastform, 10 squire, 13 modliteb, 12 cantrip, 29 lektvarů, 51 legendárních předmětů a 48 dungeon event cards. FAQ k TFP uvádí nové druhy Duckfolk a Half-Ogre. ❓ Podrobnosti pravidel TFP jsem neviděl.
+**The False Prophet (TFP, kdy zapojit: až je jádro hry pod kontrolou, můj návrh).** Samostatné pravidlové doplnky: TFP rulebook, Quest Book III, Legendary items book. Seznam součástí ukazuje 22 dlaždic, 31 karet nestvůr, 27 karet pokladů, 42 karet událostí, 10 karet invocation, 9 karet beastform, 10 squire, 13 modliteb, 12 cantrip, 29 lektvarů, 51 legendárních předmětů a 48 dungeon event cards. FAQ k TFP uvádí nové druhy Duckfolk a Half-Ogre. Podrobnosti pravidel TFP jsem neviděl.
 
 🔴 **Pozor (FAQ vydavatele):** Wilderness event deck z TFP nahrazuje deck ze základní hry, protože první tisk měl karty vzhůru nohama (FAQ vydavatele). Chybějící žeton C19 v krabici nehledej, číslování ho nemá.
 

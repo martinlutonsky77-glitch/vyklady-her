@@ -12,10 +12,10 @@
 ## Vydání a zdroje
 
 - **Vydání:** české od TLAMA games (2019), překlad Anna Ledecká, redakce Miroslav Tlamicha. Originál: Garphill Games (2018), autoři Shem Phillips a S J Macdonald, ilustrace Mihajlo Dimitrievski.
-- **Pravidla:** výklad je psaný podle oficiálních českých pravidel (PDF, 20 stran), která jsou ke stažení na webu vydavatele. Odkaz je dole v oddílu Zdroje.
+- **Pravidla:** výklad je psaný podle oficiálních českých pravidel (PDF, 20 stran) a u rozšíření podle českých pravidel Rozkvětu řemesel a Majestátních monumentů. Vše je ke stažení na webu vydavatele, odkazy jsou dole v oddílu Zdroje.
 - ❓ **Příloha pravidel** (variabilní příprava, sólo, „2H proti Botu“, popis učedníků a budov) v PDF není. Hledáno bylo na webu TLAMA games (adresář dokumentů, kde leží PDF pravidel, s odhadnutými názvy přílohy) a na Zatrolených hrách (6 souborů ke stažení, žádný není příloha). Co z přílohy platí, je z anglických pravidel (přepis na RulesPal) a vyznačeno ❓.
-- **BoardGameGeek:** server vrátil 403, takže diskuse a FAQ jsem nepoužil. Seznam „Pozor na“ je proto z pravidel, ne z diskusí.
-- **NotebookLM:** sešit ke hře neznám ❓. Do nového sešitu nahraj česká pravidla (PDF), fotky přílohy, stránku hry na Zatrolených hrách a odkazy na videa.
+- **Errata:** k základní hře ani k rozšířením jsem oficiální errata nenašel. Diskuse na BoardGameGeek jsem neprošel, seznam „Pozor na“ je proto z pravidel.
+- **NotebookLM:** do sešitu ke hře nahraj tři česká pravidla (PDF), stránku hry na Zatrolených hrách a odkazy na videa.
 
 ## Slovníček
 
@@ -41,8 +41,15 @@ Pojmy jsou z českých pravidel. Anglický název je z anglických pravidel a z 
 | Královský sklad | King's Storehouse |
 | Kamenolom, Les, Doly, Stříbrotepec | Quarry, Forest, Mines, Silversmith |
 | vítězné body (VB) | Victory points (VP) |
+| cechovní dům (Rozkvět řemesel, nahrazuje radnici) | Guildhall |
+| karty řemesel, ozdoba, nástroj | Adornment (ozdoba), Tool (nástroj) |
+| řemeslník (Rozkvět řemesel) | Artisan |
+| vliv, monument (Majestátní monumenty) | Influence, Monument |
+| princezna, šmelinář | Princess (šmelináře anglicky neuvádím) |
+| karty přispění a následku | Contribution / Consequence |
+| protivník, karty intrik (sólo) | Bot |
 
-❓ České názvy z rozšíření (karty řemesel, ozdoba, nástroj, řemeslník, vliv, princezna, šmelinář, monument, karty přispění a následku) jsou pracovní překlady, české vydání je může mít jinak.
+Pojmy rozšíření jsou z jejich českých pravidel. Anglické názvy rozšíření berte jen jako pomůcku k hledání.
 
 ## Rozbor hry a styl výkladu
 
@@ -57,7 +64,7 @@ Pojmy jsou z českých pravidel. Anglický název je z anglických pravidel a z 
 
 ## Pozor na
 
-Seznam je z českých pravidel, ne z diskusí BGG (nedostupné).
+Seznam je z českých pravidel, ne z diskusí.
 
 1. **Prázdná deska:** kdo nemá na desce služebníka, celý tah jen jednoho vrátí z plánu a ten se v tom tahu nemůže použít. Nesmí se vzít z radnice, černého trhu, vězení ani cizí desky.
 2. **Zajímá se skupina:** po zaplacení mincí se zajmou všichni služebníci jedné barvy z lokace, i vlastní. Ve 4–5 hráčích lze z jedné lokace, ve 2–3 ze dvou.
@@ -88,6 +95,10 @@ Seznam je z českých pravidel, ne z diskusí BGG (nedostupné).
 ## Zdroje
 
 - [Oficiální česká pravidla (PDF, TLAMA games)](https://www.tlamagames.com/user/documents/upload/Architects/ArchitectsRulebook_CZ_final.pdf), odkaz z [Hrajeme.cz](http://www.hrajeme.cz/hry/13510/)
+- [Česká pravidla Rozkvětu řemesel (PDF, TLAMA games)](https://www.tlamagames.com/user/documents/upload/Architects/AoA_Rulebook_CZ_web.pdf)
+- [Česká pravidla Majestátních monumentů (PDF, TLAMA games)](https://www.tlamagames.com/user/documents/upload/pravidla/majestatni_monumenty.pdf)
+- [Zatrolené hry: schopnosti všech postav (komunitní přehled)](https://www.zatrolene-hry.cz/spolecenska-hra/architekti-zapadniho-kralovstvi-7866/k-stazeni/desky-hrace-schopnosti-vsech-postav-19329/) a [promo karty a desky hráčů 2018](https://www.zatrolene-hry.cz/spolecenska-hra/architekti-zapadniho-kralovstvi-7866/k-stazeni/pravidla-promo-kariet-a-dosiek-hraca-10864/)
+- [Planeta her: obsah Sběratelské krabice](https://www.planetaher.cz/architekti-zapadniho-kralovstvi--sberatelska-krabice/)
 - [Zatrolené hry: Architekti Západního království](https://www.zatrolene-hry.cz/spolecenska-hra/architekti-zapadniho-kralovstvi-7866/) a [soubory ke stažení](https://www.zatrolene-hry.cz/spolecenska-hra/architekti-zapadniho-kralovstvi-7866/k-stazeni/)
 - [Imago.cz: popis českého vydání](https://www.imago.cz/architekti-zapadniho-kralovstvi)
 - [RulesPal: anglická pravidla (základ a příloha)](https://rulespal.com/architects-of-the-west-kingdom/rulebook)
@@ -381,70 +392,73 @@ Hra se dá hrát standardně pro 2–5 hráčů, s variabilní přípravou, nebo
 | --- | --- | --- |
 | Standardní hra | 2–5 hráčů | Desky hráčů standardní stranou, všichni začínají stejně: počestnost 7, 20 služebníků. Je to doporučená první hra. |
 | Variabilní příprava | 2–5 hráčů | Hráči použijí druhou stranu desek, vybranou nebo rozdanou náhodně. Každý tak získá unikátní schopnost a jiný počet mincí, jinou počestnost a další počáteční hodnoty. |
-| Sólo hra | 1 hráč | Hraješ proti byzantskému soupeři (Bot), který se řídí kartami plánů. ❓ |
-| 2H proti Botu | 2 hráči | Do hry dvou přidáte Bota jako třetí hráče, aby bylo na plánu víc nápětí. Česká pravidla pro něj mají referenční kartu. ❓ |
+| Sólo hra | 1 hráč | Hraješ proti byzantskému soupeři (Bot, česky protivník), který se řídí kartami intrik. |
+| 2H proti Botu | 2 hráči | Do hry dvou přidáte Bota jako třetího hráče, aby bylo na plánu víc napětí. Česká pravidla k tomu odkazují na přílohu a na referenční kartu „2H proti Botu“. |
 
-### Variabilní příprava (podle anglických pravidel) ❓
+### Variabilní příprava ❓
 
-Schopnost a počáteční hodnoty určuje druhá strana desky. Postavy podle anglických pravidel (jména v české příloze ❓ \[ověřit podle české přílohy\]):
+Schopnost a počáteční hodnoty určuje druhá strana desky. České názvy a schopnosti postav jsou z komunitního přehledu na Zatrolených hrách, počáteční hodnoty jen z anglických pravidel ❓ \[ověřit na desce\].
 
-- **Ada:** bez mince, počestnost 11, 1 zlato a 1 karta budovy navíc. U každé akce smí ignorovat 1 daň.
-- **Caroline:** 8 zajatých služebníků, 10 mincí, počestnost 3, 1 dluh a 1 mramor. Za každou akci na černém trhu dostane kartu budovy.
-- **Frederick:** 4 mince, počestnost 7, 1 kámen. Při práci na katedrále neodhazuje kartu budovy.
+- **Adéla:** bez mince, počestnost 11, 1 zlato a 1 karta budovy navíc. U každé akce smí ignorovat 1 daň.
+- **Karolína:** 8 zajatých služebníků, 10 mincí, počestnost 3, 1 dluh a 1 mramor. Za každou akci na černém trhu dostane kartu budovy.
+- **Bedřich:** 4 mince, počestnost 7, 1 kámen. Při práci na katedrále neodhazuje kartu budovy.
 - **Rudolf:** 3 mince, počestnost 9, 1 dřevo. Učedníky najmá o 1 minci levněji (daň se nesníží) a může jich mít až 6.
-- **Therese:** 4 zajatí služebníci, 5 mincí, počestnost 5, 1 karta budovy navíc. Mramor a zlato jsou pro ni stejná surovina.
+- **Terezie:** 4 zajatí služebníci, 5 mincí, počestnost 5, 1 karta budovy navíc. Mramor a zlato jsou pro ni stejná surovina.
 
 ### Sólo a 2H proti Botu ❓
 
-- **Cíl:** poraz byzantského soupeře, v základní obtížnosti jménem Constantine, v těžší Helena.
-- **Příprava:** jako ve hře dvou, s 5 kartami odměn. Ty začínáš se 3 mincemi a počestností 7. Vyřadíš 4 karty budov typu „trh surovin“ (pracovní překlad), rozdáš si 5 karet budov a 3 si necháš. Bot dostane desku a 20 služebníků, ale žádné mince ani budovy.
-- **Tah Bota:** vrchní karta plánů určí, kam položí služebníka. Bot nepoužívá mince, suroviny, učedníky ani budovy. Na katedrálu i černý trh může vždy, bez ohledu na počestnost. Zajaté služebníky prodává (celkem za 1 mramor), vlastní nezajímá.
+- **Cíl:** poraz byzantského protivníka, v základní obtížnosti jménem Constantine, v těžší Helena.
+- **Příprava:** jako ve hře dvou, s 5 kartami odměn. Ty začínáš se 3 mincemi a počestností 7. Vyřadíš 4 karty budov „trh“, rozdáš si 5 karet budov a 3 si necháš. Bot dostane desku a 20 služebníků, ale žádné mince ani budovy.
+- **Tah Bota:** vrchní karta intrik určí, kam položí služebníka. Bot nepoužívá mince, suroviny, učedníky ani budovy. Na katedrálu i černý trh může vždy, bez ohledu na počestnost. Zajaté služebníky prodává (celkem za 1 mramor), vlastní nezajímá.
 - **Konec hry:** po 12 postavených stavbách, stejně jako ve hře dvou. Bot dostává body za patro katedrály, počestnost, mramor a služebníky na radnici. Ztrácí za dluhy a za dvojice služebníků ve vězení.
 
 ❓ Počet 12 staveb a hodnoty bodů za radnici u Bota nejsou v českém PDF, jsou z anglických pravidel.
 
 ## Rozšíření vydaná česky
 
-Česky je potvrzené jedno velké rozšíření: Majestátní monumenty mají podle českého prodejce česká pravidla i komponenty. U Rozkvětu řemesel je potvrzený jen český název, jazyk krabice ne. Nejdřív si zahrajte základ a rozšíření zapojujte po jednom.
+Česky vyšla obě velká rozšíření od TLAMA games a obě mají česká pravidla. Popisy níže jsou z nich. Nejdřív si zahrajte základ a rozšíření zapojujte po jednom.
 
 | Český název | Anglicky | Hráči | Co přidá | Kdy zapojit |
 | --- | --- | --- | --- | --- |
-| Rozkvět řemesel (2020) | Age of Artisans | 1–6 | Šestého hráče (oranžová barva), 24 karet řemesel, dvouvrstvou desku radnice, řemeslníky a nové učedníky i budovy. | Až budete chtít hrát v šesti, nebo zpestřit hru novými způsoby, jak získávat body. |
-| Majestátní monumenty (2021) | Works of Wonder | 1–5 (až 6 s Rozkvětem) | Přídavný plán s kartami přispění a následku, novou stupnici vlivu, figurky princezny a šmelináře, závod o stavbu pěti monumentů a nový sólový režim. | Pro zkušenou skupinu, která chce dvorskou politiku a závod o pět monumentů. |
+| Rozkvět řemesel (2020) | Age of Artisans | 1–6 | Šestého hráče (oranžová barva), 24 karet řemesel, desku cechovního domu, řemeslníky a nové učedníky i budovy. | Až budete chtít hrát v šesti, nebo zpestřit hru novými způsoby, jak získávat body. |
+| Majestátní monumenty (2021) | Works of Wonder | 1–5 (až 6 s Rozkvětem) | Desku vlivu s kartami přispění a následku, figurky princezny a šmelináře, stavbu pěti monumentů a novou sólovou variantu. | Pro zkušenou skupinu, která chce dvorskou politiku a závod o pět monumentů. |
 
-❓ **\[ověřit podle české krabice\]** Česká pravidla rozšíření se nepodařilo najít. Popisy níže jsou proto z anglických pravidel (přepis na RulesPal) a české pojmy v nich jsou pracovní překlady, jen názvy krabic jsou české.
+### Rozkvět řemesel (Age of Artisans)
 
-| Položka | Co je potvrzené | Co potvrzené není |
-| --- | --- | --- |
-| Majestátní monumenty | Český název, výrobce TLAMA games ([HRAS](https://www.hras.cz/strategicke-hry/majestatni-monumenty-architekti-zapadniho-kralovstvi/)), česká pravidla i komponenty ([Czechmovie](https://czechmovie.com/products/745125875446)). | Přesné české pojmy z krabice. |
-| Rozkvět řemesel | Český název a 1–6 hráčů ([HRAS](https://www.hras.cz/strategicke-hry/rozkvet-remesel-architekti-zapadniho-kralovstvi/)). | Jazyk pravidel a komponent, prodejce ho neuvádí. Přesné české pojmy. |
-| Paladinové: promo balíček | Balíček je česky a vyprodaný ([TLAMA games](https://tlamagames.com/en/board-games/paladinove-zapadniho-kralovstvi--promo-pack)). | České názvy 3 karet pro Architekty a způsob zapojení. |
-| Sběratelská krabice | Český název ([Zatrolené hry](https://www.zatrolene-hry.cz/spolecenska-hra/architekti-zapadniho-kralovstvi-7866/)). | Přesný obsah a jazyk. |
-| King Dan, Christ the Redeemer Wonder, Suzerain card set | Existují, Zatrolené hry je vedou pod anglickými názvy. | České vydání. |
+- **Příprava:** deska cechovního domu překryje radnici, překryvná karta prostřední pole černého trhu. Nové učedníky a budovy zamíchejte do balíčků. Balíček karet řemesel položte nad cechovní dům a 4 vrchní karty do řady podél horního okraje plánu. Každý dostane navíc nápovědnou kartu a řemeslníka. Proti směru hodin pak každý zdarma najme 1 učedníka, ještě před výběrem budov.
+- **Šest hráčů:** oranžová barva. Hra končí zaplněním všech políček v cechovním domě. Použijí se všechny karty odměn.
+- **Cechovní dům:** funguje jako radnice a přidává výrobu ozdob a nástrojů. Vyrábíš tak, že položíš služebníka na svého služebníka, který tam už leží (na cizího nikdy, na políčku nejvýš dva). Kdo položí prvního služebníka na políčko se symbolem obnovy nabídky, po tahu odhodí učedníka nejvíc vlevo z obou řad a doplní nabídku.
+- **Ozdoba:** stojí 5 mincí (z toho 2 daň). Vyber jednu ze 4 karet řemesel, zasuň ji pod svou postavenou budovu (na jedné nejvýš jedna) tak, aby byla vidět horní část, a hned získej výhodu nebo postih. Na konci dá body vpravo nahoře.
+- **Nástroj:** vyrobíš ho v cechovním domě, nebo přes prostřední pole černého trhu (2 mince a 1 počestnost). Zasuneš ho pod svého učedníka (na jednom nejvýš jeden). Funguje jednou za tah nebo za obnovení černého trhu, a jen když využiješ schopnost učedníka. Na konci dávají nástroje body podle počtu: 1 nástroj 1 VB, 3 nástroje 4 VB, 5 nástrojů 9 VB.
+- **Řemeslník:** při položení se počítá za 2 služebníky, v dalších tazích za 1, a smíš při tom ignorovat ztrátu 1 počestnosti. Zajmout ho lze, do cechovního domu ho ale nikdy nepoložíš.
+- **Variabilní postavy:** Vavřinec (bez mincí, počestnost 12, 1 nástroj, 1 dluh; jeho řemeslník se při položení počítá za 3) a Gizela (2 mince, počestnost 13; při výrobě nástroje dostane nejdřív i okamžitý bonus ozdoby z téže karty). Oba začínají bez vězňů.
+- **Sólo:** příprava podle přílohy základní hry s kroky rozšíření. Kdykoli protivník položí služebníka do cechovního domu, vyrobí navíc ozdobu s nejvíce VB, bez jejího okamžitého efektu.
 
-### Rozkvět řemesel (Age of Artisans) ❓
+### Majestátní monumenty (Works of Wonder)
 
-- **Šest hráčů:** oranžová barva (2 desky, 2 ukazatele, 20 služebníků). Hra končí stejně jako v pěti, když se zaplní všechna místa na radnici. Použijí se všechny karty odměn.
-- **Karty řemesel (24):** každá má horní část (ozdoba) a dolní část (nástroj). Vyrobená karta se doplní z balíčku, a když dojde, už se nedoplňuje.
-- **Dvouvrstvá deska radnice:** položí se přes původní radnici. Vyrábíš tak, že položíš služebníka na svého vlastního služebníka, který už na radnici stojí. Na jednom místě mohou být nejvýš dva tvoji služebníci.
-- **Ozdoba:** stojí 2 mince daně a 3 mince do zásoby. Zastrčíš ji pod svou budovu (na jedné budově nejvýš jednu), hned se vyhodnotí její efekt a na konci hry dá body vytištěné vpravo nahoře.
-- **Nástroj:** vyrobíš ho stejným položením na radnici, nebo přes prostřední místo černého trhu za 2 mince a 1 počestnost. Zastrčíš ho pod svého učedníka (na jednom nejvýš jeden). Aktivuje se jednou za tah nebo za obnovení černého trhu. Na konci hry dávají nástroje body podle počtu, např. 3 nástroje 4 VB a 5 nástrojů 9 VB.
-- **Řemeslník:** po položení počítá za 2 služebníky, v dalších kolech za 1. Při položení ignoruje 1 ztrátu počestnosti a na radnici ho položit nelze.
-- **Noví učedníci a budovy:** 12 učedníků a 12 budov se zamíchají do balíčků. Na začátku se učedníci zdarma draftují před budovami.
-- **Variabilní postavy** Walaric a Gisela a úpravy pro sólo: Bot při každém položení služebníka na radnici vyrobí viditelnou ozdobu s nejvyššími body.
+- **Příprava:** desku vlivu dejte k pravému okraji plánu. Nové učedníky, budovy a karty odměn zamíchejte do balíčků. V nabídce je nově 10 učedníků a balíček odměn tvoří všechny karty odměn bez ohledu na počet hráčů. Každý začíná s vlivem 0 (pokud deska neříká jinak) a v obráceném pořadí zdarma najme 1 učedníka před výběrem budov.
+- **Vliv (0 až 12):** při posunu ze 4 na 5 a z 8 na 9 si vezmeš kartu budovy. Ztrátou 2 vlivu zaplatíš o 2 mince méně (ne u daně) nebo zabráníš ztrátě 1 počestnosti. Ztrátou 4 vlivu nahradíš 1 zlato nebo 1 mramor (ne při přispění).
+- **Princezna a šmelinář:** služebníkem na lokaci s princeznou smíš jednou přispět, služebník na lokaci se šmelinářem dá 1 vliv. Zajetí z lokace s princeznou stojí 1 počestnost, z lokace se šmelinářem 1 počestnost přinese.
+- **Přispění:** polož surovinu ze své zásoby na kartu přispění (každý druh jen jednou) a hned získej odměnu pod ní. Jakmile je na kartě všech 5 druhů, obnoví se černý trh.
+- **Obnovení černého trhu navíc:** hráči se služebníkem u šmelináře provedou následek z aktuální karty následku, hráč s nejvíce služebníky u princezny získá odměnu, suroviny z karty přispění se přesunou na monumenty a princezna se šmelinářem se přestěhují.
+- **Monumenty:** jsou to budovy. Na radnici (cechovním domě) můžeš místo budovy z ruky postavit monument ze stolu: zaplatíš suroviny, vliv a daň (každá surovina ležící na jeho kartě cenu o 1 sníží) a získáš 2 počestnosti. Jeho figurku postavíš na královský sklad, rynek, dílnu, stříbrotepec, kamenolom, les nebo strážnici (na lokaci nejvýš jeden). Když tam pak položíš služebníka, získáš 1 vliv, nebo provedeš akci, jako bys tam měl o služebníka víc.
 
-### Majestátní monumenty (Works of Wonder) ❓
+| Monument | Suroviny | Vliv | Daň |
+| --- | --- | --- | --- |
+| hliněný | 15 hlíny | 7 | 5 |
+| dřevěný | 12 dřeva | 6 | 4 |
+| kamenný | 14 kamene | 5 | 3 |
+| zlatý | 6 zlata | 4 | 2 |
+| mramorový | 8 mramoru | 3 | 3 |
 
-- **Přídavný plán** vedle hlavního: stupnice vlivu, karty přispění a následku a figurky **princezny** a **šmelináře**, které se při obnovení černého trhu přesouvají po hlavním plánu.
-- **Vliv** je nová surovina na stupnici od 0 do 12. Při dosažení 5 a 9 dostaneš kartu budovy. Lze jej místo některých plateb ztratit (místo 2 mincí nebo místo zlata). Kdo má na konci nejvíc vlivu, dostane 4 zlata.
-- **Princezna a šmelinář:** služebník na místě princezny umožní přispět zdrojem ke kartě přispění, služebník u šmelináře přináší 1 vliv. Zajetí soupeřových služebníků z místa princezny stojí 1 počestnost, z místa šmelináře naopak 1 počestnost přináší.
-- **Práce na monumentech:** pět monumentů se staví místo budovy z ruky. Každý stojí vliv, daň a surovinu a po dokončení dá 2 počestnosti. Majitel má výhodu, když na lokaci se svým monumentem položí služebníka: počítá se jako jeden služebník navíc, nebo dá 1 vliv. Na jedné lokaci smí být nejvýš jeden monument.
-- **Sólo:** šest unikátních soupeřů, každý s vlastní lokací a schopností.
-- **Kombinace:** český prodejce uvádí až 6 hráčů při použití spolu s Rozkvětem řemesel.
+- **Konec hry:** nejvíc vlivu dá 4 zlata (při shodě se co nejspravedlivěji rozdělí).
+- **Nové desky hráčů:** Arnold, Karel, Klotilda, Isabela, Ludvík a Zesiro, každý s vlastními počátečními hodnotami a schopností.
+- **Sólo:** nová varianta se šesti protivníky (Šlechtična, Vymahač, Iluzionista, Donašečka, Patron, Pouliční prodavač), kartami intrik a stupnicí surovin.
 
 ### Další věci ke hře
 
+- **Sběratelská krabice:** insert na celou hru s rozšířeními a 14 promo karet (4 karty řemesel, 6 učedníků, 3 budovy a 1 karta přispění a následku), [podle obchodu Planeta her](https://www.planetaher.cz/architekti-zapadniho-kralovstvi--sberatelska-krabice/).
+- **Promo 2018:** učedníci Vymahač, Dozorce a Pouliční prodavač, budovy Jeřáb, Hřbitov a Muzeum a desky hráčů Berta, Chlodvík, Jenovéfa, Hugo a Lothar. Český popis je na Zatrolených hrách.
 - **Paladinové Západního království: promo balíček** (česky, vyprodáno): obsahuje i 3 karty navíc pro Architekty (Obchodník, Ministrant, Opat). ❓ České názvy karet a způsob zapojení ověřit v krabici.
-- **Sběratelská krabice** (insert, dvě rozšíření a promo karty) a samostatný insert nabízejí čeští prodejci. ❓ Přesný obsah neověřen.
 - **Letopisy Západního království** (The West Kingdom Tomesaga, česky TLAMA games 2020) jsou doplněk k celé trilogii, ne samostatná hra. Přinášejí kampaň přes Architekty, Paladiny a Vikomty pro 2–4 hráče a kooperativní scénář pro každou z her; ten pro Architekty je pro 2–5 hráčů, s Rozkvětem řemesel až pro 6. Popisuje je [samostatný výklad](letopisy-zapadniho-kralovstvi.md).
 - Drobná promo (King Dan, Christ the Redeemer Wonder, Suzerain card set) jsou v databázi uvedená, české vydání ❓ nepotvrzeno.

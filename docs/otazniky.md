@@ -108,6 +108,16 @@ U každé hry z výběru:
 | small-world | 22 → 1 | 29. 12. 2026 | Fauns, Wickedest Pentacle, River World, Tales & Legends; zbývá název Gypsies / Nomads |
 | detektiv-po-stopach-zlocinu | 28 → 0 | 29. 12. 2026 | česká pravidla REXhry, pojmy podle nich, Zjistit více se rozhoduje hned; oba obrázky překreslené |
 | clank-brink-velka-podzemni-loupez | 19 → 5 | 29. 12. 2026 | FAQ 2025, Gold and Silk podle českého překladu; zbývají texty 4 karet a sólo v aplikaci |
+| league-of-dungeoneers | 45 → 30 | 29. 12. 2026 | Change list 2.572, obvaz a přerušený Rest; zbytek je jen v placené knize pravidel; oba obrázky s anglickými pojmy |
+| architects-of-the-west-kingdom | 21 → 13 | 29. 12. 2026 | rozšíření podle českých pravidel TLAMA games; zbývají hlavně počáteční hodnoty postav |
+| chronicles-of-drunagor-age-of-darkness | 29 → 0 | 29. 12. 2026 | anglická pravidla 1.5 a errata; kladení Darkness, další Move Action, rozšíření |
+| abyss | 19 → 1 | 29. 12. 2026 | pojmy a pravidla podle českých pravidel včetně rozšíření; oba obrázky opravené |
+| altar-quest | 28 → 1 | 29. 12. 2026 | anglická pravidla a Errata & FAQ 1.1; Lurker card, dveře nejsou akce; oba obrázky opravené |
+| bitoku | 24 → 2 | 29. 12. 2026 | Resutoran podle anglických pravidel; bílá jezera |
+| war-chest | 25 → 3 | 29. 12. 2026 | texty karet jednotek a dekretů, počty žetonů |
+| iss-vanguard | 23 → 6 | 29. 12. 2026 | FAQ 1.6 a errata, Deadly Space, malá rozšíření |
+| hexplore-it-the-mountains-of-godai | 23 → 8 | 29. 12. 2026 | Final Moments, ceny staveb, odměna za Explore |
+| the-witcher-old-world-zaklinac-stary-svet | 21 → 4 | 29. 12. 2026 | anglická pravidla a oficiální FAQ; ruka ve Fázi III, sólo kostka, Trophy |
 
 Výběr k obrázkům (FRONTA) je projitý celý; Poslední holka a Břink! V katakombách se hledaly už při doplňování rozšíření.
 

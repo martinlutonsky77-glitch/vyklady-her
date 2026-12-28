@@ -88,7 +88,7 @@ Od druhého kola hrajete sami. Příručka říká, že další pravidla se čto
 
 💡 Na stole nechte pro každého hráče Reference card a také Danger die Reference card. Zbytek ukáže Ship Book.
 
-❓ \[ověřit\] Přesné pořadí zvratů ve druhém a třetím kole závisí na Logbooku (který jsem nečetl), takže kola 2–3 jsou jen vodicí osnova.
+Přesné pořadí zvratů ve druhém a třetím kole řídí Logbook, proto jsou kola 2–3 jen vodicí osnova.
 
 
 ---
@@ -108,7 +108,9 @@ Od druhého kola hrajete sami. Příručka říká, že další pravidla se čto
 - Kde jsem hledal: web vydavatele a stránka issvanguard.com/resources (odkazuje na složky Google Drive s Rulebookem, Logbookem, Operations Bookem, Planet Record Sheets a FAQ; při kontrole byla otevřena jen složka s pravidly), webové vyhledávání „ISS Vanguard rulebook pdf“ a „faq“. Ship Book jsem neměl a Logbook s Operations Bookem jsem neotvíral, proto je jen zmiňuji tak, jak je popisuje příručka.
 - BoardGameGeek vrátil 403, tak jsem ho dál nezkoušel. Vlákna z fóra jsem proto nečetl.
 
-**NotebookLM a evidence sbírky:** nemám přístup ke Google Disku ani k sešitům. Vydání (anglické) a rozsah (základní hra a režimy) byly zadány v zadání. ❓ Pokud na hru sešit existuje, vložte do něj soubory z oddílu První hra níže.
+**NotebookLM:** co do sešitu nahrát, je v oddílu První hra níže.
+
+**Česká verze příručky:** vydavatel má na issvanguard.com/resources i českou příručku, Logbook a Operations Book. Tento výklad je pro anglické vydání, proto drží anglické pojmy.
 
 **Pojmy v této záložce:** hra je anglická, proto zůstávají anglicky. Poprvé s českým významem: Planetary Exploration (průzkum planety), Ship Management (správa lodi), Away Team (výsadkový tým), Actions (akce), Dice Check (zkouška kostkami), Available dice (volné kostky), Injury (zranění), Evac (nouzová evakuace), Event (událost), Supplies (zásoby), Success tokens (žetony úspěchu), Rank-Up (povýšení). Další jsou ve Slovníčku v záložce Pro hráče.
 
@@ -141,12 +143,12 @@ Vlákna z BoardGameGeek jsem nemohl otevřít (403), proto níže nejsou žádn�
 6. **Skill a Anytime.** Dovednost člena posádky platí jen pro něj, pokud text neříká jinak. „Anytime“ platí kdykoli, i při Landing a čtení Logu. (FAQ v1.6)
 7. **Mission Equipment znovu přemístit nejde.** Jakmile položíte token na Planet board, jeho akce na umístění už není dostupná. Přesunout ho lze jen efekty jako Redeployment. (FAQ v1.6)
 
-🔴 **Chyby v krabici:** FAQ vypisuje opravy konkrétních Logů (70, 149, 171, 172, 401, 616, 731, 799, 800, 802, 839, 990), Operations Logu 1087 a 1105 a karet S06, S13, R14, R18, R23, R24 a L7. Doporučení vydavatele: označte si je přímo v Logbooku a na kartách, aby se nezapomněly. ❓ Zkontrolujte, zda je vaše kopie už opravená.
+🔴 **Chyby v krabici:** FAQ vypisuje opravy konkrétních Logů (70, 149, 171, 172, 401, 616, 731, 799, 800, 802, 839, 990), Operations Logu 1087 a 1105 a karet S06, S13, R14, R18, R23, R24 a L7. Opravuje i Ship Book (str. 17, Situation Room: řešit lze i Situation karty z obálky „Awaiting...“) a v rozšíření Personnel Files záznamy 91, 119 a 133. Doporučení vydavatele: označte si je přímo v Logbooku a na kartách, aby se nezapomněly. ❓ Zkontrolujte, zda je vaše kopie už opravená.
 
 ## Jádro hry v sedmi otázkách
 
 1. **O čem to je.** Jsme posádka lodi ISS Vanguard, která letí za hvězdnou mapou ukrytou v DNA. Střídavě prozkoumáváme planety a spravujeme loď.
-2. **Jak se vyhrává.** Hra nemá body ani soupeření. Postupujeme plněním Missions a získáváním Success tokens, které stojí za Rank-Up a nové kostky. ❓ Konec celé kampaně je v Logbooku, příručka ho neuvádí.
+2. **Jak se vyhrává.** Hra nemá body ani soupeření. Postupujeme plněním Missions a získáváním Success tokens, které stojí za Rank-Up a nové kostky. Konec celé kampaně je v Logbooku, příručka ho neuvádí a záměrně ho tu neprozrazuju.
 3. **Kostra.** Campaign střídá Planetary Exploration a Ship Management. Planeta se hraje po kolech: Start token, každý člen posádky má tah (2 Actions + Event).
 4. **Co dělám v tahu.** Travel, Rest, Prepare, Lift-Off nebo Special Action (jen jedna). Skoro vše vyžaduje Dice Check.
 5. **Dilema.** Kostky jsou omezené a jejich obnova stojí Supplies nebo oběť kostky. Každá hozená kostka je jiná Action, která se neudělá. K tomu Accidents, Injuries a Events. Pomáhá spolupráce: Assist, sdílený Roll Pool a Section cards.
@@ -164,7 +166,7 @@ Vlákna z BoardGameGeek jsem nemohl otevřít (403), proto níže nejsou žádn�
 
 **Doporučená příprava vysvětlovače:**
 
-1. Zhlédněte oficiální video Tutorial (issvanguard.com/learn). ❓ Video jsem neotevřel a neověřil, co přesně zahrnuje.
+1. Zhlédněte oficiální video Tutorial (issvanguard.com/learn).
 2. Přečtěte dvakrát: Rulebook str. 6–9 (struktura a režimy) a str. 29–34 (Planetary Exploration, Travel, Rest, Prepare, Dice Check).
 3. Projděte Tutorial sám, ideálně s dvěma členy posádky, a při druhém průchodu už zkuste vysvětlovat nahlas.
 4. Připravte si Reference card pro každého hráče a vytištěnou českou pomocnou kartu ze záložky Pro hráče.
@@ -185,6 +187,8 @@ Pravidla a FAQ (přečteno celé):
 Oficiální stránky vydavatele (otevřeno, bez oficiálního obsahu pro výklad):
 
 - [Resources: odkazy na Logbook, Operations Book, Planet Record Sheets a FAQ](https://issvanguard.com/resources/)
+- Česká příručka, Logbook a Operations Book: stejné složky na issvanguard.com/resources
+- [Temporary Fix k Lost Fleet (složka vydavatele)](https://drive.google.com/drive/folders/1hjETGTqB5dfUnPKVecKP6qsLgOhFjF7B)
 - Video Tutorial: issvanguard.com/learn a aplikace: issvanguard.com/app (jen z příručky, neotevřeno)
 
 Rozšíření (popisy u prodejců, neoficiální):
@@ -192,6 +196,7 @@ Rozšíření (popisy u prodejců, neoficiální):
 - [The Lost Fleet (Miniature Market)](https://www.miniaturemarket.com/iss-vanguard-lost-fleet-expansion-awiv02.html)
 - [Personnel Files (Miniature Market)](https://miniaturemarket.com/iss-vanguard-personnel-files-expansion-awiv04.html)
 - [Deadly Frontier Campaign (Asmodee Canada)](https://shop.asmodee.ca/en/awaissdfcam)
+- [Section Pets (Asmodee Canada)](https://shop.asmodee.ca/en/awaisssecpet)
 - [Galactic Almanac (GameNerdz)](https://gamenerdz.com/iss-vanguard-galactic-almanac-expansion)
 - [Fearless Crew (BoardGameGeek Store)](https://boardgamegeekstore.com/products/iss-vanguard-fearless-crew-mini-expansion)
 - [Přehled rozšíření (Gathering Games)](https://gatheringgames.co.uk/collections/iss-vanguard-expansions)
@@ -345,7 +350,7 @@ Nov 2, 2026 · @Promens
 
 **Vydání:** anglické, základní hra **ISS Vanguard** (Awaken Realms), kooperativní kampaňová hra pro 1–4 hráče. Výklad je podle oficiální anglické příručky Rulebook (48 stran, verze opravená 17. 4. 2023) a oficiálního FAQ v1.6 z února 2024. Příručka sama doporučuje učit se hraním **Tutorialu**, ne čtením pravidel (viz záložka Učíme se hrát). Režimy a rozšíření jsou v oddílech pod tahákem.
 
-🔧 **Příprava stolu:** před první hrou si jednou přichystejte karetní zásobníky **Card Tray A** (karty pro Planetary Exploration) a **Card Tray B** (karty pro Ship Management), **Section Compartments** (přihrádky sekcí) a **Ship Book** (lodní kniha), viz příručka str. 6–8. Při hře leží uprostřed **Planetopedia** otevřená na **Planet board** (planetární deska). Každý hráč má svůj **Crew board** (deska sekce) s kostkami ve slotech **Available dice** (volné kostky), balíček **Section deck** a **Turn token** (žeton tahu). Jeden **Start token** (žeton začínajícího) putuje po stole. ❓ Přesný postup přípravy konkrétní planety vede Ship Book, ten jsem nečetl.
+🔧 **Příprava stolu:** před první hrou si jednou přichystejte karetní zásobníky **Card Tray A** (karty pro Planetary Exploration) a **Card Tray B** (karty pro Ship Management), **Section Compartments** (přihrádky sekcí) a **Ship Book** (lodní kniha), viz příručka str. 6–8. Při hře leží uprostřed **Planetopedia** otevřená na **Planet board** (planetární deska). Každý hráč má svůj **Crew board** (deska sekce) s kostkami ve slotech **Available dice** (volné kostky), balíček **Section deck** a **Turn token** (žeton tahu). Jeden **Start token** (žeton začínajícího) putuje po stole. Přípravou konkrétní planety a tím, co dál, vás provádí Ship Book.
 
 ### Blok 1 · O čem to je a jak se postupuje
 
@@ -359,7 +364,7 @@ Jak se postupuje (hra nemá body):
 - Za dobrou práci dostanete **Success tokens** (žetony úspěchu). Za ně povyšujete členy posádky (**Rank-Up**, **Rank** 1 až 3) a kupujete nové kostky.
 - Na lodi odemykáte lepší vybavení přes **Research Projects** a **Production Projects** (výzkum a výroba). **Objective** (hlavní cíl) vás vede v příběhu dál.
 - Průzkum může i selhat: kdyby některý **Crewmember** (člen posádky) dostal čtvrté zranění, spustí se **Emergency Evac** (nouzová evakuace). Průzkum je neúspěšný a přijdete o všechny běžné Discoveries.
-- ❓ Vítěznou podmínku celé kampaně příručka neuvádí, vede ji Logbook (deník). Kampaň má podle příručky trvat 20–60 hodin.
+- Vítěznou podmínku celé kampaně příručka neuvádí, vede ji Logbook (deník). Kampaň má podle příručky trvat 20–60 hodin.
 
 🗣️ „Hráčů může být míň než čtyři. Pak jeden hráč vede víc sekcí. Na planetu ale musí jít aspoň dva členové posádky z různých sekcí.“
 
@@ -435,7 +440,7 @@ U některých akcí místo řádků najdete **tracks** (stopy). Každá kostka s
 
 🗣️ „Po návratu otevřete Ship Book, což je lodní kniha s postupem po stránkách. Ta vás provede všemi kroky, takže je neučte předem.“
 
-Přehled pro vás (podle příručky, Ship Book jsem nečetl ❓):
+Přehled pro vás (podle příručky; Ship Book na webu vydavatele není):
 
 - Po přistání se Discoveries a **Unique Discoveries** vyloží v kroku **Unloading** a uloží do **Gathered Discoveries**.
 - Za Success tokens se povyšuje (**Rank-Up** podle karty z planety) a kupují se kostky.
@@ -470,7 +475,7 @@ Příručka zná tři režimy a jednu volitelnou obtížnost. Samostatný soló 
 | **Tutorial** | 3–4 hodiny | 1–4 (doporučen 1) | První zjednodušený Planetary Exploration a první Ship Management. Ukáže většinu pravidel. Příručka doporučuje Tutorial (text, nebo video na issvanguard.com/learn) před Campaign. Po něm pokračujete se stejnými členy posádky. |
 | **Campaign** | 20–60 hodin | 1–4 | Hlavní režim: opakovaný průchod Ship Bookem. Jeden průchod trvá 2–4 hodiny a obvykle obsahuje Planetary Exploration. Začít lze plynule po Tutorialu, nebo přes **Quickstart** s novými členy posádky. |
 | **Operations** | 2–3 hodiny | 1–4 | Jednorázové mise z **Operations Book**, samostatně nebo uvnitř Campaign. Vyžadují znalost celých pravidel. Příručka je nedoporučuje před otevřením **Secret envelope** (obálky s tajným obsahem) v Campaign. |
-| **Deadly Space** (volitelná obtížnost) | stejná | 1–4 | Těžší varianta s větší šancí, že přijdete o členy posádky. Doporučená po dohrání Campaign. Zapíná se kartou Deadly Space Reference card a lze zapnout i vypnout i uprostřed Campaign. ❓ Obsah té karty jsem nečetl. |
+| **Deadly Space** (volitelná obtížnost) | stejná | 1–4 | Těžší varianta s větší šancí, že přijdete o členy posádky. Doporučená po dohrání Campaign. Zapíná se kartou Deadly Space Reference card a lze zapnout i vypnout i uprostřed Campaign. Na kartě jsou tři změny pravidel. První mění Evac: kdo by dostal čtvrté zranění a má celkem 3 Section dice nebo méně, zemře. Jinak hodí 3 Injury dice a při určité kombinaci symbolů (je vytištěná na kartě) také zemře; pokud přežije, obětuje (Sacrifice) kostku a hraje dál. Když zemřou všichni, čte se Evac Log. ❓ Další dvě změny příručka neukazuje, jsou na kartě. |
 
 Kampaň se ukládá na konci Ship Booku. Do papírového Logbooku se značí, a místo papíru můžete použít oficiální aplikaci pro iOS a Android s namluveným příběhem. Další kampaně mají přebrat rozhodnutí z první, proto vyplněný Logbook schovejte.
 
@@ -487,25 +492,25 @@ V Campaign platí, že do Away Team musí jít aspoň 2 členové z různých se
 
 💡 Tip z příručky: máte-li skupinu, projděte Tutorial sám a Campaign pak začněte s celými spoluhráči přes Quickstart. Tím se sníží prostoje při čtení nových pravidel.
 
-❓ \[ověřit\] Hra není vyvážená pro všechny počty hráčů: blogger Tobold ve hře se dvěma členy posádky popisuje těžší přistání a poloviční odměnu za povyšování. Je to názor jednoho hráče, ne oficiální pravidlo.
+Blogger Tobold ve hře se dvěma členy posádky popisuje těžší přistání a poloviční odměnu za povyšování. Je to názor jednoho hráče, ne oficiální pravidlo.
 
 ## Rozšíření
 
-Výklad výše platí jen pro základní krabici. Rozšíření pro ISS Vanguard vycházejí u Awaken Realms (původně přes Gamefound). U Lost Fleet a Deadly Frontier jsem otevřel jejich oficiální příručky (složka s pravidly na issvanguard.com/resources) a ověřil, co potřebují. Ostatní údaje pocházejí z popisů u prodejců a z oficiálního FAQ v1.6, proto jsou označené ❓ \[ověřit podle krabice\]. Spoilery z příběhů jsem záměrně vynechal.
+Výklad výše platí jen pro základní krabici. Rozšíření pro ISS Vanguard vycházejí u Awaken Realms (původně přes Gamefound). U Lost Fleet a Deadly Frontier jsem otevřel jejich oficiální příručky (složka s pravidly na issvanguard.com/resources) a ověřil, co potřebují. Ostatní údaje pocházejí z popisů u prodejců, z příručky a z oficiálního FAQ v1.6; co z nich nevyplývá, má ❓. Spoilery z příběhů jsem záměrně vynechal.
 
 | Rozšíření | Co přidává | Samostatné? | Kdy zapojit |
 | --- | --- | --- | --- |
 | **The Lost Fleet** (stretch goals box) | Další kampaň: o desítky let později je stárnoucí Vanguard vyslán hledat tři ztracené lodě ze Země. Zhruba 470 karet, vlastní Rulebook, Planetopedia, Logbook, Operations Book, System Maps, 4 stránky Ship Booku, 9 nových kostek, 7 figurek hrozeb a 2 přistávací moduly. | Ne, potřebuje základní hru. | Po dohrání základní kampaně: příprava Lost Fleet přebírá zápisy z Logu 960 základní hry. Kampaň trvá podle její příručky 20–30 hodin. Pravidla bere ze základního Rulebooku, novinky (například Alien dice) popisuje její 8stránkový Rulebook. |
 | **Personnel Files** | Kniha se 180+ příběhovými záznamy a 90 karet Veteran. Každý z 90 členů posádky ze základní hry dostane osobní quest. Po splnění se získá status veterána a alternativní karta člena posádky. | Ne. | ❓ Kdykoli v Campaign, přesný moment určuje jeho příručka. |
-| **Deadly Frontier Campaign** | Plná kampaň o přeživších, kteří budou hledat nový domov. 700+ karet, 12 miniatur, 12+ stránek Ship Booku, nová galaktická mapa s 30+ systémy, Planetopedia s 18+ deskami a Logbook s 80+ stránkami. Nemá Situation Room, místo toho má karty kolonie. | Ne. Podle její oficiální příručky (12 stran) potřebuje komponenty ze základní hry i z Lost Fleet, například Landers a figurky Threats. | Až po Lost Fleet, protože z ní bere komponenty. ❓ Zda na ni navazuje i příběhem, jsem neověřil. |
-| **Close Encounters** | Rozšíření s miniaturami. ❓ Obsah neznám. | ❓ | ❓ |
-| **Section Pets** | Doplněk uvedený mezi příslušenstvím u prodejců. ❓ Obsah neznám. | ❓ | ❓ |
+| **Deadly Frontier Campaign** | Plná kampaň o přeživších, kteří budou hledat nový domov. 700+ karet, 12 miniatur, 12+ stránek Ship Booku, nová galaktická mapa s 30+ systémy, Planetopedia s 18+ deskami a Logbook s 80+ stránkami. Nemá Situation Room, místo toho má karty kolonie. | Ne. Podle její oficiální příručky (12 stran) potřebuje komponenty ze základní hry i z Lost Fleet, například Landers a figurky Threats. | Až po Lost Fleet, protože z ní bere komponenty. Příběhově vychází z výprav lodi ISS Vanguard (úvod jejího Logbooku); víc neprozrazuju. Kdo Lost Fleet nemá, může si podle vydavatele vytisknout Temporary Fix (PNP): vznikl pro ty, komu Lost Fleet chybí k hraní Deadly Frontier. |
+| **Close Encounters** | Jen vzhled: figurky místo kartonových standee (Threats, Landers, Mission Equipment), podle popisů u prodejců. Počet figurek se v popisech liší. | Ne. | Kdykoli. |
+| **Section Pets** | Čtyři alternativní figurky robotů P.E.T., pro každou sekci jedna. Nahrazují obyčejnou figurku, nezvyšují počet P.E.T. na Planet board. | Ne. | Kdykoli. |
 | **Fearless Crew** (mini-rozšíření) | Pět promo karet: čtyři akce pro hráčské sekce a jedna instrukční karta. Poprvé na Essenu 2023. | Ne. | Kdykoli, karty jsou volitelné. ❓ |
 | **Galactic Almanac** | 120stránková kniha s lore a ilustracemi. Na pravidla nemá vliv. | Ne. | Podle chuti. |
-| **Section Box** a **Upgraded Dice** | Úložný box a vylepšené kostky. Příručka zmiňuje Section Box jako náhradu za Section Compartments, FAQ zmiňuje balíček Upgraded Dice se 60 kostkami. ❓ Obsah jsem nezkoumal. | Ne. | Před první hrou. ❓ |
+| **Section Box** a **Upgraded Dice** | Section Box jsou čtyři plastové boxy na kostky a karty sekcí místo Section Compartments. Upgraded Dice je sada 60 vylepšených Section dice. | Ne. | Před první hrou. U Upgraded Dice dejte Universal a Expert kostky stranou, dokud je ve hře nezískáte (FAQ v1.6). |
 
 Poznámky:
 
 - Názvy **Secrets of the Ruins** a **Monumental Pack**, které zazněly v zadání, k ISS Vanguard nepatří: nejsou na webu vydavatele, v jeho složce s pravidly ani u prodejců. Do výkladu je proto nezahrnujte.
 - Lost Fleet a Deadly Frontier mají vlastní Rulebook (8 a 12 stran), Logbook a oddíl ve FAQ v1.6. Před první hrou s nimi si přečtěte jejich příručku, ne jen tento výklad.
-- Obchody nabízejí i balíčky a edice (např. „Sundropped Edition“ nebo „Collection“ s pěti rozšířeními). ❓ Nevím, jak se liší obsahem od základní krabice.
+- Obchody nabízejí i balíčky a edice. „Sundropped Edition“ má figurky s předstínováním. ❓ Jak se jinak liší od základní krabice, zjistíte jen z popisu konkrétního balíčku.

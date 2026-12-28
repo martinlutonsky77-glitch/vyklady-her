@@ -1,59 +1,58 @@
 {
   "hra": "League of Dungeoneers",
-  "styl": "klasické podzemní fantasy, kamenná šedá, teplé světlo pochodní a tmavě zelená, komiksový styl bez krve",
-  "rekvizity": "válečnice se zrzavým copem a kulatým štítem (vždy stejná), trpaslík s černým plnovousem a sekerou (vždy stejný); kamenné chodby s dřevěnými dveřmi; goblini se zelenou kůží; kostky bez číslic",
-  "povolene": "čísla uvedená v textech",
-  "alt": "Schéma kola League of Dungeoneers – hrozba, tahy, příčetnost, morálka a odpočinek",
+  "styl": "klasická fantasy výprava do podzemí, šedý kámen, teplé světlo pochodní, tlumená zelená a pergamen",
+  "rekvizity": "bojovnice s rudým copem, kulatým štítem a mečem a černovousý trpaslík se sekerou (vždy stejní); kamenné podzemí s pochodněmi",
+  "alt": "Schéma kola League of Dungeoneers – scenario die, tahy, Sanity, Party Morale a pod nimi Action Points, threat level, wandering monster a Rest",
   "schema": {
     "nadpis": "Kolo v jednom obrázku",
-    "usporadani": "nahoře čtyři očíslované rámečky v řadě, pod nimi čtyři menší rámečky v řadě bez čísel, dole široký rámeček Odpočinek bez čísla",
+    "usporadani": "nahoře čtyři rámečky v řadě s čísly 1 až 4 v nadpisu, pod nimi čtyři rámečky v řadě bez čísel, dole jeden široký rámeček Rest bez čísla",
     "ramecky": [
       {
-        "nadpis": "1 Kostka scénáře",
-        "text": "Zjisti, jestli udeří hrozba.",
-        "videt": "kostka"
+        "nadpis": "1 Scenario die",
+        "text": "Hoď a zjisti, jestli přijde threat roll.",
+        "videt": "kamenná kostka bez čísel"
       },
       {
         "nadpis": "2 Tahy",
-        "text": "Hrají hrdinové i nepřátelé, pak bloudící netvor.",
-        "videt": "válečnice se štítem"
+        "text": "Hrají hrdinové i nepřátelé, pak wandering monster.",
+        "videt": "meč a štít"
       },
       {
-        "nadpis": "3 Příčetnost",
-        "text": "Zkontrolujte mysl hrdinů.",
+        "nadpis": "3 Sanity",
+        "text": "Zkontrolujte Sanity hrdinů.",
         "videt": "svíčka"
       },
       {
-        "nadpis": "4 Morálka",
-        "text": "Zkontrolujte náladu družiny.",
+        "nadpis": "4 Party Morale",
+        "text": "Zkontrolujte Party Morale celé družiny.",
         "videt": "prapor"
       },
       {
         "nadpis": "Akce",
-        "text": "Každý má 2 akční body.",
+        "text": "Každý má 2 Action Points.",
         "videt": "sekera"
       },
       {
-        "nadpis": "Hrozba roste",
-        "text": "Dveře, truhly a vyhrané boje.",
-        "videt": "dřevěné dveře"
+        "nadpis": "Threat level roste",
+        "text": "Přidávají ho dveře, truhly a vyhrané boje.",
+        "videt": "dveře"
       },
       {
-        "nadpis": "Hrozba klesá",
-        "text": "Odpočinek nebo událost.",
-        "videt": "táborový oheň"
+        "nadpis": "Threat level klesá",
+        "text": "Sníží ho nerušený Rest nebo událost.",
+        "videt": "táborák"
       },
       {
-        "nadpis": "Netvor",
+        "nadpis": "Wandering monster",
         "text": "Bloudí podzemím o 4 pole.",
         "videt": "stín netvora"
       },
       {
-        "nadpis": "Odpočinek",
-        "text": "Stojí příděl jídla, vrátí zdraví a sníží hrozbu o 5. Jen když poblíž není nepřítel.",
+        "nadpis": "Rest",
+        "text": "Stojí 1 ration a vrátí HP. Nerušený sníží threat level o 5. Jde jen bez nepřátel poblíž.",
         "videt": "spící trpaslík u ohně"
       }
     ],
-    "sipky": "přesně tři šipky: 1 → 2, 2 → 3, 3 → 4; ostatní rámečky jsou bez šipek"
+    "sipky": "přesně tři šipky v horní řadě zleva doprava: z 1 do 2, z 2 do 3 a z 3 do 4; ostatní rámečky jsou bez šipek"
   }
 }

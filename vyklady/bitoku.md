@@ -11,7 +11,7 @@
 
 - **Hra:** Bitoku (Germán P. Millán, 2021), 1–4 hráči, asi 120 minut. Sólo pravidla Dávid Turczi.
 - **Vydání:** české, REXhry ve spolupráci s Devir. Komponenty i pravidla jsou česky. Pojmy ve výkladu jsou z oficiálních českých pravidel.
-- **Rozšíření:** Bitoku: Resutoran (Devir, 2023), tři nezávislé moduly Conversations, Kodamas a Festival. Česky jsem ho nenašel, proto jsou názvy modulů anglicky z krabice a ostatní pojmy pracovní překlad s ❓. ❓ \[ověřit podle krabice\] jazyk příručky a české názvy karet. Pravidla jsem četl ve francouzském vydání (IELLO). Popis a pravidla jsou v oddílu Rozšíření ve Výkladu.
+- **Rozšíření:** Bitoku: Resutoran (Devir, 2023), tři nezávislé moduly Conversations, Kodamas a Festival. České vydání jsem nenašel ([Zatrolené hry](https://www.zatrolene-hry.cz/spolecenska-hra/bitoku-resutoran-16877/) uvádějí, že čeština není), proto jsou názvy modulů anglicky a ostatní nové pojmy jsou můj pracovní překlad. Pravidla modulů jsou podle [oficiálních anglických pravidel Devir](https://boardgamegeek.com/filepage/266037/bitoku-resutoran-rulebook). Popis je v oddílu Rozšíření ve Výkladu.
 - **NotebookLM:** sešit neznám. Když ho budeš zakládat, nahraj do něj česká pravidla, českou přehledovou kartu ze Zatrolených her, vlákno Bitoku FAQ z BGG a pravidla Resutoranu.
 
 ## Rozbor hry a zvolený styl
@@ -73,10 +73,10 @@ Pojmy jsou z českých pravidel. Anglický název v závorce slouží jen k hled
 | budovy: chrám, lázně onsen, farma, hostinec rjókan, starodávná budova | stavby v obydlených oblastech, bonus pro majitele |
 | ctnost ducha (Spirit's Virtue) | v zimě vyřadit vyloženou kartu jókai za body |
 | tengu, karty akcí tengu, kostky vůle tengu, tabulka aktivace tengu (TAT) | sólo protivník (Tengu Activation Cycle, TAC) |
-| Conversations, Kodamas, Festival (Menu) ❓ | tři moduly Resutoranu, české názvy neznám (Menu = modul) |
-| aliance jókai ❓ (Yokai Alliance) | karta jókai počítaná za dva typy, při vyřazení v zimě dává body za kameny iwakura |
-| zlatá / bílá / černá jezera ❓ (Golden / White / Black Lakes), zelené zaškrtnutí ❓ | tři typy dílků jezerních pokladů z Kodamas, s odměnou na zaškrtnutém poli |
-| karta Festival, karta Rvačka ❓ (Festival card, Brawl card) | silná karta z modulu Festival, červená jde proti soupeřům; v ruce dává 0,5 BC |
+| Conversations, Kodamas, Festival (Menu) | tři moduly Resutoranu, anglické názvy (Menu = modul) |
+| aliance jókai, pracovní překlad (Yōkai Alliance) | karta jókai počítaná za dva typy, při vyřazení v zimě dává body za kameny iwakura |
+| zlatá / bílá / černá jezera, zelené zaškrtnutí, pracovní překlad (Golden / White / Black Lakes, green tick) | tři typy dílků jezerních pokladů z Kodamas, s odměnou na zaškrtnutém poli |
+| karta Festival, karta Rvačka, pracovní překlad (Festival card, Brawling card) | silná karta z modulu Festival, červená jde proti soupeřům; v ruce dává 0,5 BC |
 
 ## První hra a příprava
 
@@ -88,13 +88,13 @@ Pojmy jsou z českých pravidel. Anglický název v závorce slouží jen k hled
 - Kdo neví, co dělat, ať se podívá na kartu vidění a kámen iwakura. Připomeňte, že ke kameni patří poutník.
 - U třetího a čtvrtého kola hlídejte kodamy na startu a nesplněné karty vidění.
 - Závěrečné bodování projděte společně po krocích A–H podle pomocné karty.
-- Počítej s tím, že první partie bude delší než uvedených 120 minut. ❓ \[ověřit\] Přesnou délku jsem v otevřených zdrojích nenašel.
+- Počítej s tím, že první partie bude delší než uvedených 120 minut (můj odhad).
 
 **Pokud hraješ s Resutoranem:** před hrou si připrav moduly podle oddílu Rozšíření ve Výkladu. Kodamas mění přípravu dílků jezerních pokladů, Festival přidává desku a rozdání 2 karet každému hráči, Conversations jen přimíchá nové karty jókai a kameny iwakura.
 
 **Příprava vysvětlovače**
 
-- Podívej se na český videonávod, na který odkazují pravidla (web REXhry). ❓ \[ověřit\] Přímý odkaz na video jsem nenašel.
+- Pusť si [videonávod Hra v kocke – Bitoku](https://www.zatrolene-hry.cz/spolecenska-hra/bitoku-12408/videa/11017/) (slovensky, na Zatrolených hrách).
 - Dvakrát si přečti strany 8–11 (léto) a 14–15 (konec hry). Části Lesa (s. 17–25) stačí jednou a pak používej hráčskou nápovědu.
 - Odehraj sám dvě až tři kola za dva hráče podle záložky Učíme se hrát.
 - Projdi vlákno [Bitoku FAQ](https://boardgamegeek.com/thread/2818869) na BGG, odpovídají v něm autor a Devir.
@@ -124,7 +124,8 @@ Pojmy jsou z českých pravidel. Anglický název v závorce slouží jen k hled
 - [Devir: Expand Bitoku with Resutoran](https://devirgames.com/bitoku-with-resutoran), popis modulů.
 - [Meeple Mountain: recenze Bitoku: Resutoran](https://www.meeplemountain.com/reviews/bitoku-resutoran/), moduly a sólo.
 - [Bitoku: Resutoran na Zatrolených hrách](https://www.zatrolene-hry.cz/spolecenska-hra/bitoku-resutoran-16877/), bez českého vydání.
-- [Bitoku: Resutoran, pravidla (francouzsky, IELLO/Devir)](https://iello.fr/wp-content/uploads/2024/02/Bitoku_Resutoran_Rulebook_FR_Light-1.pdf), hlavní zdroj pravidel modulů. Česká ani anglická příručka PDF nenalezena.
+- [Bitoku: Resutoran, oficiální pravidla anglicky (Devir, na BGG)](https://boardgamegeek.com/filepage/266037/bitoku-resutoran-rulebook), hlavní zdroj pravidel modulů.
+- [Bitoku: Resutoran, pravidla francouzsky (IELLO/Devir)](https://iello.fr/wp-content/uploads/2024/02/Bitoku_Resutoran_Rulebook_FR_Light-1.pdf)
 
 **Recenze a dojmy**
 
@@ -283,8 +284,8 @@ Pole 1 v každé oblasti (kromě Příbytku): posun kodamy o 1.
 
 ## S Resutoranem
 
-- **Conversations:** nové karty aliance jókai ❓ se hrají jako jókai a počítají se za dva typy. Pravidla se nemění.
-- **Kodamas:** dílky jezer mají zelená zaškrtnutí ❓ u polí kodamů. Na bílých a černých jezerech ❓ dostaneš odměnu hned, když tvůj kodama takové pole dopředu dosáhne nebo překročí. Při couvnutí ji nedostaneš. Zlatá jezera ❓ bodují až na konci hry.
+- **Conversations:** nové karty aliance jókai se hrají jako jókai a počítají se za dva typy. Pravidla se nemění.
+- **Kodamas:** dílky jezer mají zelená zaškrtnutí u polí kodamů. Na bílých a černých jezerech dostaneš odměnu hned, když tvůj kodama takové pole dopředu dosáhne nebo překročí. Při couvnutí ji nedostaneš. Zlatá jezera bodují až na konci hry.
 - **Festival:** kartu dostaneš, když položíš poutníka na osvícení, nebo když si ponecháš kartu vidění (ne když bereš surovinu). Hraješ ji v okamžiku uvedeném na kartě. Každá karta v ruce na konci dává 0,5 BC (součet zaokrouhli nahoru).
 
 
@@ -410,33 +411,31 @@ Oct 29, 2026 · @Promens
 
 ## Rozšíření
 
-Výklad počítá s rozšířením **Bitoku: Resutoran** (Devir, 2023, autor Germán P. Millán, ilustrace Edu Valls). Je to malé rozšíření, které se vejde do krabice základní hry. Obsahuje tři nezávislé moduly, v pravidlech nazvané Menu. Česky jsem ho nenašel (Zatrolené hry ho vedou bez českého vydání), proto jsou názvy modulů anglicky z krabice a ostatní nové pojmy jsou pracovní překlad s ❓. Pravidla jsem četl ve [francouzském vydání (IELLO)](https://iello.fr/wp-content/uploads/2024/02/Bitoku_Resutoran_Rulebook_FR_Light-1.pdf). ❓ **\[ověřit podle krabice\]** Zda je ve tvé krabici česká nebo cizojazyčná příručka, a české názvy nových karet.
+Výklad počítá s rozšířením **Bitoku: Resutoran** (Devir, 2023, autor Germán P. Millán, ilustrace Edu Valls). Je to malé rozšíření, které se vejde do krabice základní hry. Obsahuje tři nezávislé moduly, v pravidlech nazvané Menu. České vydání jsem nenašel, proto jsou názvy modulů anglicky a ostatní nové pojmy jsou můj pracovní překlad. Pravidla jsou podle [oficiálních anglických pravidel Devir](https://boardgamegeek.com/filepage/266037/bitoku-resutoran-rulebook).
 
 **Co přidá Resutoran:** tři nezávislé moduly. Smíš zapojit jeden, dva nebo všechny tři. Pravidla doporučují ochutnávat moduly postupně a všechny tři spojit, až když dobře znáš základní hru. Nová pravidla jsou jen u modulů Kodamas a Festival, Conversations hru neřídí žádnými dalšími pravidly.
 
 | Modul | Co přidá | Kdy zapojit |
 | --- | --- | --- |
-| **Conversations** | 6 nových karet jókai a 5 nových kamenů iwakura. Karty jsou „aliance“ ❓ a počítají se jako dva typy jókai najednou. | Nejsnazší, už od druhé partie. Žádná nová pravidla. |
-| **Kodamas** | 15 nových dílků jezerních pokladů (5 od každého nového typu: zlatá, bílá a černá jezera ❓). Mění bodování stupnic kodamů. | Od druhé partie. Jako jediný jde i do sóla. |
+| **Conversations** | 6 nových karet jókai a 5 nových kamenů iwakura. Karty jsou „aliance“ a počítají se jako dva typy jókai najednou. | Nejsnazší, už od druhé partie. Žádná nová pravidla. |
+| **Kodamas** | 15 nových dílků jezerních pokladů (5 od každého nového typu: zlatá, bílá a černá jezera). Mění bodování stupnic kodamů. | Od druhé partie. Jako jediný jde i do sóla. |
 | **Festival** | Balíček 65 karet a malá deska na něj. Karty dávají silné jednorázové akce. Červené karty jdou přímo proti soupeřům a lze je vyřadit. | Až když všichni znají základní hru. Nejvíc mění pocit ze hry, ve dvou se vyřazují 2 karty. Do sóla nejde. |
 
 ### Jak moduly mění pravidla
 
-- **Conversations:** nové karty aliance ❓ se hrají jako jókai a dávají hybridní akci. Na konci hry se počítají pro kameny iwakura jako dva typy najednou. Když ji v zimě vyřadíš, získáš 2 BC za každý kámen iwakura na hráčské desce, nejvýše 8 BC. Pět nových kamenů iwakura boduje za splněné karty vidění, za vážky spojené s duchem mitama, za poutníky na políčkách brány a osvícení a za dva druhy krystalů (růžové a fialové, růžové a žluté). Jako vždy nebodují bez poutníka u sebe.
-- **Kodamas, příprava:** vezmi náhodně po 1 novém dílku každého typu jezera a přidej 2 dílky ze základní hry. Pravidla je ukazují jen na obrázku: oba mají dole čísla 3, 2, 1 a nahoře tři ryby, první dílek s čísly 3 a 5 (první ryba je bez čísla), druhý s čísly 2, 4 a 6 ❓ \[ověřit podle krabice\]. Zbylé 3 dílky základní hry vrať do krabice. Pět vybraných dílků zamíchej a do každé z pěti oblastí Lesa dej jeden. Po získání zkušeností je můžeš libovolně kombinovat, jen nevyřazuj všechny dílky základní hry a nepoužij víc než 2 stejného typu.
-- **Kodamas, zelené zaškrtnutí ❓:** nové dílky mají na okraji zelená zaškrtnutí ukazující na pole kodamů. Když kodama dosáhne takového pole, hráč dostane odměnu z dílku. Na jednom dílku může být jedno zaškrtnutí i několik. Kdy a jak se odměna vyplácí, určuje typ jezera.
+- **Conversations:** nové karty aliance se hrají jako jókai a dávají hybridní akci. Na konci hry se počítají pro kameny iwakura jako dva typy najednou. Když ji v zimě vyřadíš, získáš 2 BC za každý kámen iwakura na hráčské desce, nejvýše 8 BC. Pět nových kamenů iwakura boduje za splněné karty vidění, za vážky spojené s duchem mitama, za poutníky na políčkách brány a osvícení a za dva druhy krystalů (růžové a fialové, růžové a žluté). Jako vždy nebodují bez poutníka u sebe.
+- **Kodamas, příprava:** vezmi náhodně po 1 novém dílku každého typu jezera a přidej 2 dílky ze základní hry. Pravidla je ukazují jen na obrázku: oba mají dole čísla 3, 2, 1 a nahoře tři ryby, první dílek s čísly 3 a 5 (první ryba je bez čísla), druhý s čísly 2, 4 a 6. Zbylé 3 dílky základní hry vrať do krabice. Pět vybraných dílků zamíchej a do každé z pěti oblastí Lesa dej jeden. Po získání zkušeností je můžeš libovolně kombinovat, jen nevyřazuj všechny dílky základní hry a nepoužij víc než 2 stejného typu.
+- **Kodamas, zelené zaškrtnutí:** nové dílky mají na okraji zelená zaškrtnutí ukazující na pole kodamů. Když kodama dosáhne takového pole, hráč dostane odměnu z dílku. Na jednom dílku může být jedno zaškrtnutí i několik. Kdy a jak se odměna vyplácí, určuje typ jezera.
 - **Kodamas, zlatá jezera:** nebodují podle pořadí kodamů. Při bodování na konci hry získává body každý kodama, který dosáhl zaškrtnutého pole nebo ho překročil. Body jsou podle dílku za jednu z těchto věcí: body natisknuté na jedné z tvých karet jókai nevyřazených v zimě (kartu nevyřazuješ), 2 body za splněnou kartu vidění (a −1 za nesplněnou), 2 body za typ karty bitoku, 2 body za rozdílné barvy ducha mitama (nejvýše 10) nebo za rozdílné barvy budov (nejvýše 8).
-- **Kodamas, bílá jezera:** také nebodují podle pořadí. Kdykoli kodama dosáhne zaškrtnutého pole nebo ho překročí, hned dostaneš 1 BC za jednu věc podle dílku: poutníka na poli brány nebo osvícení, vážku spojenou s mitamou, krystal, kámen iwakura nebo budovu.
+- **Kodamas, bílá jezera:** také nebodují podle pořadí. Kdykoli kodama dosáhne zaškrtnutého pole nebo ho překročí, hned dostaneš 1 BC za každou svou věc toho druhu, který ukazuje dílek: poutníka na poli brány nebo osvícení, vážku spojenou s mitamou, krystal na hráčské desce, kámen iwakura na hráčské desce, nebo svůj žeton na budově.
 - **Kodamas, černá jezera:** bodují jako v základní hře (4, 2 a 1 BC podle pořadí) a navíc dávají hned odměnu, když kodama dosáhne zaškrtnutého pole nebo ho překročí. Odměny znáš z hráčské nápovědy.
 - **Kodamas, couvnutí:** na bílých a černých jezerech platí, že když ti soupeř posune kodamu zpět, odměnu za překročené zaškrtnuté pole nedostaneš. Dostaneš ji znovu, až když na pole opět vstoupíš dopředu.
-- **Festival, příprava:** malou desku polož vedle hlavní desky. Pro dva hráče vyřaď karty číslo 14 a 15. Poznáš je podle symbolu dvou hlaviček přeškrtnutých čarou. Pro klidnější hru, zvláště poprvé, vyřaď červené karty Rvačka ❓. Balíček zamíchej, polož lícem dolů na desku a každý hráč si táhne 2 karty. Karty držíš ve skryté ruce bez limitu.
+- **Festival, příprava:** malou desku polož vedle hlavní desky. Pro dva hráče vyřaď karty číslo 14 a 15. Poznáš je podle symbolu dvou hlaviček přeškrtnutých čarou. Pro klidnější hru, zvláště poprvé, vyřaď červené karty Rvačka. Balíček zamíchej, polož lícem dolů na desku a každý hráč si táhne 2 karty. Karty držíš ve skryté ruce bez limitu.
 - **Festival, získávání:** vrchní kartu balíčku dostaneš, když položíš poutníka na políčko osvícení, a když si při táhnutí karet vidění ponecháš jednu z nich. Pokud místo karty vidění vezmeš surovinu, kartu Festival nedostaneš.
 - **Festival, hraní:** kartu zahraješ v okamžiku uvedeném na kartě, pokud splníš podmínku. Provedeš její efekt a odložíš ji lícem nahoru vedle balíčku. Když dojde balíček, odhozené se zamíchají.
 - **Festival, body:** při bodování na konci hry každá karta Festival v ruce dává 0,5 BC, součet se zaokrouhlí nahoru (3 karty = 2 BC). Některé karty dávají na konci hry navíc body uvedené na kartě.
 
 🗣️ „Hrajeme stejné Bitoku. Navíc jsou tu nové karty jókai a kameny iwakura, jiné jezerní poklady a karty Festival.“ Modul Festival vysvětli zvlášť až po základním výkladu.
-
-❓ **\[ověřit\]** Pravidla modulů jsou ověřena ve francouzských pravidlech Resutoranu. Neověřeno zůstává: zda 2 dílky základní hry popsané u modulu Kodamas podle obrázku v pravidlech odpovídají dílkům v krabici a přesné texty jednotlivých karet Festival.
 
 ## Sólo: Vzestup tengu
 

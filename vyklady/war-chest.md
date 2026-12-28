@@ -11,7 +11,7 @@
 - **Nobility (2019):** 4 Unit Cards (Bishop, Earl, Herald, Bannerman) a navíc nová verze karty Royal Guard, 19 Unit Coins, 7 Royal Decree Cards (královské dekrety), 6 Proclamation Seals (pečeti), 16 Faction Control Markers. Přidá čtvrtý typ akce Proclaim.
 - **Siege (2021):** 4 Unit Cards (Sapper, Trebuchet, War Wagon, Siege Tower), 19 Unit Coins, 7 Fortification Coins (pevnosti), 6 Fortification Map Cards (mapy pevností). Přidá Fortifications a Siege Tactics.
 - **Mimo tento výklad:** Nightfall, Shock Tactics a Tournament Kit. Z Tournament Kitu jen přebíráme turnajová pravidla níže.
-- **NotebookLM:** sešit k této hře není ověřený. Návrh, co nahrát: základní pravidla, pravidla Nobility a Siege, Tournament Kit, odkazy z oddílu Zdroje.
+- **NotebookLM:** návrh, co do sešitu nahrát: základní pravidla, pravidla Nobility a Siege, Tournament Kit, odkazy z oddílu Zdroje.
 
 ## Rozbor a styl
 
@@ -30,7 +30,7 @@
 5. 🔴 **Archer a Lancer nemají normální Attack**, útočí jen svou tactic (FAQ).
 6. **Nobility:** Royal Decree nejde zahrát, pokud ho nelze úplně provést. Každou Decree smí každá strana zahrát jen jednou (kromě tactic karty Earl).
 7. **Siege:** na políčku s nepřátelskou Fortification se nesmí zaútočit na jednotku, nejdřív se musí zničit pevnost.
-8. ❓ **[ověřit]** Texty karet jednotek nejsou v oficiálních pravidlech (jsou jen na kartách). Ve Výkladu jsou složené z oficiálních FAQ, z rozhodnutí autorů na RulesPal a z přehledu jednotek na NamuWiki (viz seznam ❓ na konci tohoto oddílu).
+8. Texty karet jednotek nejsou v oficiálních pravidlech. Ve Výkladu jsou podle War Chest Online (neoficiální online verze hry s přepsanými kartami), oficiálních FAQ a rozhodnutí autorů na RulesPal.
 
 ## Jádro hry
 
@@ -51,10 +51,8 @@
 
 ## Seznam ❓ k ověření
 
-- ❓ **[ověřit]** doslovné texty karet jednotek. Obsah schopností je ověřený z oficiálních FAQ, rozhodnutí autorů (RulesPal) a z přehledu na NamuWiki (strojový překlad z korejštiny). Nejméně jisté jsou: tactic Earl, tactic a atribut Sapper, atribut Siege Tower, atribut Royal Guard u nové verze.
-- Počty žetonů základní hry a Nobility jsou podle NamuWiki a sedí se součty z pravidel (74 a 19). ❓ **[ověřit]** počty u Siege: NamuWiki uvádí 5 u každé jednotky, ale krabice má jen 19 žetonů, takže jedna jednotka má 4.
-- ❓ **[ověřit]** přesný text Royal Decrees. Doslovně jistý je jen Sacrifice (oficiální rulesheet). Guard, Reinforce a Spy jsou popsané podle FAQ a recenze, Enlist podle diskuse hráčů, March je neznámý.
-- ❓ **[ověřit]** výchozí sestavu pro hru obou rozšíření dohromady oficiální pravidla neuvádějí; níže popsané je odvozeno z textů obou rozšíření.
+- ❓ **[ověřit]** jestli se při kombinaci Nobility a Siege míchá všech 24 karet jednotek. Vyplývá to z toho, že Nobility přidává 4 karty k 16 (dohromady 20) a Siege přináší další 4; rulesheet Siege to výslovně neříká.
+- Počty žetonů u jednotek jsou podle NamuWiki a karet na War Chest Online; sedí se součty z pravidel (74 v základu, 19 v Nobility, 19 v Siege).
 
 ## Zdroje
 
@@ -64,11 +62,12 @@
 - [Play Board Games: recenze Nobility](https://www.play-board-games.com/war-chest-nobility-expansion-review/)
 - [Pravidla Siege (PDF, AEG)](https://www.alderac.com/wp-content/uploads/2021/03/WarChest_Siege_1P_Rules_Rulesheet_FINAL.pdf)
 - [Tournament Kit (PDF, AEG)](https://alderac.com/wp-content/uploads/2025/03/WarChest_TournamentKit_Rulebook.pdf)
-- [RulesPal: War Chest, rulebook a FAQ](https://rulespal.com/war-chest/rulebook) · [FAQ](https://rulespal.com/war-chest/faq) · [Nobility](https://rulespal.com/war-chest-nobility/rulebook) · [Siege](https://rulespal.com/war-chest-siege/rulebook)
+- [RulesPal: War Chest, rulebook a FAQ](https://rulespal.com/war-chest/rulebook) · [FAQ](https://rulespal.com/war-chest/faq) · [Bannerman a pevnost](https://www.rulespal.com/war-chest/faq/bannerman-and-fort-interplay) · [Spy](https://www.rulespal.com/war-chest/faq/spy-decree-details) · [Nobility](https://rulespal.com/war-chest-nobility/rulebook) · [Siege](https://rulespal.com/war-chest-siege/rulebook)
 - [Yucata: War Chest](https://www.yucata.de/en/Rules/WarChest)
 - [Theology of Games: recenze (popis některých jednotek)](https://www.theologyofgames.com/blog/warchest-review)
 - [AEG: War Chest](https://www.alderac.com/war-chest/)
-- BGG se nepodařilo použít a videa jsem neprohlížel. ❓ **[ověřit]** doporučené video si vyber sám.
+- [War Chest Online: pravidla, karty jednotek a texty Royal Decrees (neoficiální online verze)](https://warchestonline.com/how-to-play)
+- [Pravidla Nightfall (PDF, AEG)](https://alderac.com/wp-content/uploads/2025/03/WarChest_Nightfall_Rulebook.pdf) · [Pravidla Shock Tactics (PDF, AEG)](https://www.alderac.com/wp-content/uploads/2026/07/WarChest_ShockTactics_Rulebook.pdf)
 
 ---
 
@@ -279,7 +278,7 @@ Jednotky mají tactic (text s označením TACTIC), případně atributy (dodate�
 | Knight (4) | Atribut: nemůže na něj zaútočit nepřátelská jednotka, která není bolsterovaná. | Nightfall FAQ, NamuWiki |
 | Royal Guard (5) | Atribut: když je napadena, smíš místo žetonu z jednotky odebrat žeton ze své supply. Tactic (nová verze z Nobility, platí i v turnajích): odlož Royal Coin a posuň Royal Guard až o dvě pole na Location, kterou ovládáš. | FAQ, rozhodnutí autorů |
 
-🔧 Počet v závorce = počet žetonů v balení (podle NamuWiki, součet sedí se 74 žetony z pravidel). ❓ **[ověřit]** doslovné texty karet.
+🔧 Počet v závorce = počet žetonů v balení (podle NamuWiki, součet sedí se 74 žetony z pravidel).
 
 **Konec hry**
 
@@ -341,21 +340,21 @@ Obě rozšíření vyžadují základní hru. Hraj je nejdřív po jednom. Nepou
 **Royal Decrees (7):** Sacrifice, Guard, Enlist, Reinforce, March, Redeploy, Spy.
 
 - **Sacrifice:** Attack přátelskou jednotkou, pak z ní odeber jeden žeton (jde ze hry). Smí i jednotka s jediným žetonem (zaútočí a zničí se). Nelze s Archer ani Lancer. (Text ověřený z oficiálního rulesheetu.)
-- **Guard:** Attack přátelskou jednotkou, která stojí na Location ovládané tvou stranou (ve čtyřech i na Location spoluhráče). Nelze s Archer ani Lancer. ❓ [ověřit] přesný text.
-- **Enlist:** najmeš žetony ze supply (podle diskuse hráčů dva). Mercenary při tom spustí svůj atribut. ❓ [ověřit] přesný text a počet.
-- **Reinforce:** vezmeš žeton, který jsi ztratil v boji, z krabice a vrátíš ho do své supply. „Vy“ znamená jen tebe, ne spoluhráče. ❓ [ověřit] přesný text.
-- **Redeploy:** zvedne celou jednotku se všemi žetony a postaví ji na Location, kterou ovládáš. Spouští atribut Earl.
-- **Spy:** soupeř smí odložit žeton z ruky a náhradní si dobere ze sáčku tak, že ho nevidíš. Spy smíš vyhlásit, i když soupeř nemá žetony v ruce. ❓ [ověřit] přesný text, kdo o odložení rozhoduje.
-- **March:** nějaký pohyb (Move) přátelských jednotek. ❓ [ověřit] přesný text, v dostupných zdrojích chybí.
+- **Guard:** Attack přátelskou jednotkou, která stojí na Location ovládané tvou stranou (ve čtyřech i na Location spoluhráče). Nelze s Archer ani Lancer.
+- **Enlist:** dvakrát Recruit. Mercenary při tom spustí svůj atribut.
+- **Reinforce:** vezmeš svůj žeton, který byl odstraněn ze hry, a dáš ho do své supply. „Vy“ znamená jen tebe, ne spoluhráče.
+- **Redeploy:** odstraníš přátelskou jednotku z desky a znovu ji nasadíš (Deploy). Zvedne se celá jednotka se všemi žetony a postaví se na Location, kterou ovládáš. Spouští atribut Earl.
+- **Spy:** podíváš se soupeři do ruky a smíš mu jeden žeton odložit; pokud to uděláš, dobere si ze sáčku nový, který už neuvidíš. Spy smíš vyhlásit, i když soupeř nemá žetony v ruce.
+- **March:** posuneš (Move) jednu přátelskou jednotku, která je bolsterovaná.
 
 **Nové jednotky:**
 
 | Jednotka | Co dělá |
 | --- | --- |
-| Bishop (5) | Tactic: Recruit (najmi libovolný žeton), pak Move nebo Attack s Bishop (ne s najatou jednotkou). Atribut: nemůže na něj zaútočit bolsterovaná jednotka. ❓ [ověřit] přesný text. |
-| Earl (5) | Tactic: Control, pak Proclaim bez položení Seal, tedy i Decree, kterou už tvá strana použila. Atribut: po nasazení (i přes Redeploy) se smí posunout o jedno pole. ❓ [ověřit] přesný text. |
-| Herald (5) | Tactic: sousední přátelská jednotka, která není bolsterovaná, se bolsteruje žetonem ze své supply (ne z Herald; sám sebe Herald neposílí). Atribut: když vyhlásíš Decree (i přes tactic Earl), Herald smí zdarma provést jednu maneuver. Netýká se spoluhráče. ❓ [ověřit] přesný text. |
-| Bannerman (4) | Atribut: po maneuver Bannerman přesune sousední nepřátelskou jednotku o jedno pole. Tento přesun není maneuver, ale platí pro něj normální pravidla pohybu. ❓ [ověřit] přesný text. |
+| Bishop (5) | Tactic: Recruit (najmi libovolný žeton), pak Move nebo Attack s Bishop (ne s najatou jednotkou). Atribut: nemůže na něj zaútočit bolsterovaná jednotka. |
+| Earl (5) | Tactic: Control, pak Proclaim bez položení Seal, tedy i Decree, kterou už tvá strana použila. Atribut: po nasazení (i přes Redeploy) se smí posunout o jedno pole. |
+| Herald (5) | Tactic: sousední přátelská jednotka, která není bolsterovaná, se bolsteruje žetonem ze své supply (ne z Herald; sám sebe Herald neposílí). Atribut: když vyhlásíš Decree (i přes tactic Earl), Herald smí zdarma provést jednu maneuver. Netýká se spoluhráče. |
+| Bannerman (4) | Atribut: po maneuver Bannerman přesune sousední nepřátelskou jednotku o jedno pole. Tento přesun není maneuver, ale platí pro něj normální pravidla pohybu. |
 | Royal Guard (nová) | Tactic: odlož Royal Coin a posuň Royal Guard až o dvě pole na Location, kterou ovládáš. Nahrazuje starou kartu. |
 
 🔴 **Pozor:** Herald a Mercenary reagují i na Decrees: Herald po Proclaim, Mercenary po Enlist. Najme-li tactic Bishop žeton Mercenary, provede se nejdřív maneuver s Bishop, pak s Mercenary.
@@ -381,16 +380,16 @@ Obě rozšíření vyžadují základní hru. Hraj je nejdřív po jednom. Nepou
 
 | Jednotka | Co dělá |
 | --- | --- |
-| Sapper | Atribut: když vstoupí na Location bez Fortification, smí tam položit Fortification ze supply (nejde, je-li supply prázdná). Tactic (normální, ne Siege Tactic; první tisk karty má chybu): Move a pak Attack na Fortification. ❓ [ověřit] přesný text. |
-| Trebuchet | Siege Tactic: Attack na jednotku dvě nebo tři pole daleko v přímé linii; pole mezi nimi smějí být prázdná i obsazená. Restriction: nemá normální Attack. Na Bishop nikdy nezaútočí. ❓ [ověřit] přesný text. |
-| War Wagon | Siege Tactic: posune sousední přátelskou jednotku o jedno pole a sám se posune na pole, které uvolnila („tlačí ji“); pohnout se musí. Atribut: když je napadena sousední přátelská jednotka, smíš místo jejího žetonu odebrat žeton z War Wagon (ne při ztrátě žetonu přes Pikeman, ne za pevnost). ❓ [ověřit] přesný text. |
-| Siege Tower | Siege Tactic: dva útoky po sobě; bolsterovanost se kontroluje jen na začátku. Atribut: při nasazení (Deploy) se smí hned bolsterovat žetonem ze supply. ❓ [ověřit] přesný text. |
+| Sapper (5) | Atribut: když vstoupí na Location bez Fortification, smí tam položit Fortification ze supply (nejde, je-li supply prázdná). Tactic (normální, ne Siege Tactic; první tisk karty má chybu): Move a pak Attack na Fortification. |
+| Trebuchet (5) | Siege Tactic: Attack na jednotku dvě nebo tři pole daleko v přímé linii; pole mezi nimi smějí být prázdná i obsazená. Restriction: nemá normální Attack. Na Bishop nikdy nezaútočí. |
+| War Wagon (4) | Siege Tactic: posune sousední přátelskou jednotku o jedno pole a sám se posune na pole, které uvolnila („tlačí ji“); pohnout se musí. Atribut: když je napadena sousední přátelská jednotka, smíš místo jejího žetonu odebrat žeton z War Wagon (ne při ztrátě žetonu přes Pikeman, ne za pevnost). |
+| Siege Tower (5) | Siege Tactic: dva útoky po sobě; bolsterovanost se kontroluje jen na začátku. Atribut: při nasazení (Deploy) se smí hned bolsterovat žetonem ze supply. |
 
-🔧 Siege má dohromady 19 Unit Coins. ❓ **[ověřit]** počty u jednotlivých jednotek (NamuWiki uvádí 5 u každé, to by bylo 20).
+🔧 Siege má dohromady 19 Unit Coins: War Wagon jen 4, ostatní po 5.
 
 ### Nobility a Siege dohromady
 
 - Do hry jdou Decrees i Fortifications: **před draftem** odhal 3 Royal Decrees a v téže chvíli polož Fortifications podle vybrané mapy.
-- Karty jednotek: 16 základních, 4 z Nobility a 4 ze Siege. Draftuje se z 8 karet (12 při čtyřech hráčích). ❓ [ověřit] jestli se míchá všech 24 karet; pravidla Nobility mluví o 20 kartách, rulesheet Siege o tom při kombinaci nehovoří.
+- Karty jednotek: 16 základních, 4 z Nobility a 4 ze Siege. Draftuje se z 8 karet (12 při čtyřech hráčích). ❓ [ověřit] jestli se míchá všech 24 karet; vyplývá to z pravidel Nobility (20 karet) a ze 4 karet v Siege, rulesheet Siege to výslovně neříká.
 - Turnajový tip z Tournament Kitu: bez Decrees vyřaď Earl a Herald, bez Fortifications vyřaď Sapper; používej novou verzi Royal Guard.
-- ❓ [ověřit] Vzájemné interakce (například Bannerman a pevnost) oficiální rulesheety neřeší; zkontroluj RulesPal FAQ.
+- **Bannerman a Fortification:** pevnost jeho schopnost nezastaví, může z ní sousedního nepřítele vytlačit; nejdřív se celý dořeší útok a jeho následky, potom posun (rozhodnutí autorů na RulesPal). Pro posun platí normální pravidla pohybu (FAQ Nobility).
