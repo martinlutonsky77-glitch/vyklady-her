@@ -62,3 +62,4 @@
 | 26. 12. 2026 | 71bd068 | Vydání č. 57 (zkušební, zatím jen ve větvi): Válka o Prsten, Root a Argent – záložka Kostka pravidel (fáze, čím, strana, pravidlo; rozšíření jdou zapnout). Štítky v kostky/, kreslení v kostka.js. |
 | 26. 12. 2026 | 797b1b9 | Vydání č. 58: Hegemonie, Duna: Impérium, Zloba a Mage Knight – záložky Krok za krokem a Kostka pravidel (61, 67, 67 a 62 pravidel); pravidla ve výkladech pojmenovaná, znění beze změny. Texty se nově berou i z číslovaných bodů. |
 | 28. 12. 2026 | c14b187 | Vydání č. 59: Mage Knight a Zloba – české pojmy podle českých pravidel; u Zloby ceny, odolnost a body elitních jednotek, opravený vydavatel (Fox in the Box) a nové pravidlo Nezlomný. |
+| 28. 12. 2026 | 7d9d0ae | Web: přehlednější seznam (skok na písmeno, stručnější řádky, sbalené novinky a typy, při hledání napřed shoda v názvu) a detail hry (záložky zůstávají při čtení nahoře). Bez nového vydání. |
