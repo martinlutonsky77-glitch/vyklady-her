@@ -99,9 +99,9 @@ div.vyber > .otazka { margin: 0; }
 .umim:focus-visible, .odkaz:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .podobne { margin-top: 24px; scroll-margin-top: 64px; }
 .podobne h2 { font-family: var(--font-display); font-size: 1.25rem; margin: 0 0 8px; }
-.podobne a { display: block; padding: 10px 4px; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
+.podobne a { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 14px; align-items: center; padding: 10px 4px; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
 .podobne a:hover strong { color: var(--accent); }
-.podobne span { display: block; font-size: 14px; color: var(--muted); }
+.podobne a span:not(.krabice) { display: block; font-size: 14px; color: var(--muted); }
 .podobne a:focus-visible, a.chip:focus-visible, .vyber > summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .count { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
 
@@ -113,7 +113,18 @@ div.vyber > .otazka { margin: 0; }
 .pismeno { font-family: var(--font-display); font-size: 1rem; color: var(--felt); margin: 0; padding: 18px 4px 4px; border-bottom: 1px solid var(--line); scroll-margin-top: 46px; }
 .list { display: grid; }
 .row { border-bottom: 1px solid var(--line); min-width: 0; }
-.row-head { width: 100%; text-align: left; font: inherit; color: inherit; background: none; border: 0; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; padding: 10px 4px; align-items: baseline; }
+.row-head { width: 100%; text-align: left; font: inherit; color: inherit; background: none; border: 0; cursor: pointer; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 2px 14px; padding: 10px 4px; align-items: baseline; }
+.row-head { grid-template-rows: 1fr 1fr; }
+.row-head > .krabice { grid-row: 1 / span 2; align-self: center; }
+.row-head > .name, .row-head > .pocet { align-self: end; }
+.row-head > .style { align-self: start; }
+.krabice { position: relative; flex: none; display: grid; place-items: center; --k: 64px; width: var(--k); height: var(--k); }
+.krabice img { position: relative; max-width: var(--k); max-height: var(--k); border-radius: 4px; box-shadow: 0 1px 4px rgb(0 0 0 / .3); }
+.krabice:not(:has(img))::before { content: attr(data-p); display: grid; place-items: center; width: 100%; height: 100%; border-radius: 4px; background: var(--felt-soft); color: var(--felt); font: 700 1.5rem var(--font-display); }
+.krabice.velka { --k: 150px; }
+.d-nazev { display: flex; gap: 20px; align-items: center; }
+.d-nazev > div { display: grid; gap: 8px; min-width: 0; }
+@media (max-width: 760px) { .krabice { --k: 52px; } .krabice.velka { --k: 92px; } .d-nazev { gap: 14px; align-items: start; } .row-head { grid-template-rows: auto 1fr; } .row-head > .krabice { align-self: start; } }
 .row-head > span { min-width: 0; overflow-wrap: anywhere; }
 .row-head:hover .name { color: var(--accent); }
 .name { font-family: var(--font-display); font-weight: 700; font-size: 1.12rem; line-height: 1.25; }
@@ -123,7 +134,7 @@ div.vyber > .otazka { margin: 0; }
 .tag { font-size: 12px; padding: 2px 8px; border-radius: 6px; background: var(--felt-soft); color: var(--felt); font-weight: 700; }
 .tag.solo, .tag.new { background: var(--accent-soft); color: var(--accent); }
 .tag.new { text-transform: uppercase; letter-spacing: .04em; }
-.style { grid-column: 1 / -1; font-size: 14px; color: var(--muted); }
+.style { grid-column: 2 / -1; font-size: 14px; color: var(--muted); }
 
 .card { margin: 0 4px 20px; padding: 16px 20px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
 .card-tools { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 14px; }
@@ -293,8 +304,11 @@ function renderNews() {
 const tagy = g => [isNew(g) ? '<span class="tag new">nové</span>' : '', g.plny ? '' : '<span class="tag">jen pomocná karta</span>', isCz(g) ? '<span class="tag">CZ</span>' : '', isSolo(g) ? '<span class="tag solo">sólo</span>' : '', g.hraci ? `<span class="tag">${esc(g.hraci)}</span>` : ''].join('');
 
 // „Podobné hry“ pod výkladem; u každé důvod: společné typy a počet hráčů.
+// Náhled krabice (krabice/<slug>.webp); když soubor není, zůstane dlaždice s prvním písmenem.
+const krabice = (g, velka) => `<span class="krabice${velka ? ' velka' : ''}" data-p="${esc(g.hra[0])}" aria-hidden="true"><img src="krabice/${g.slug}.webp" alt=""${velka ? '' : ' loading="lazy"'} decoding="async"></span>`;
+document.addEventListener('error', e => e.target.closest?.('.krabice') && e.target.remove(), true);
 const podobneHry = g => `<section class="podobne" id="podobne"><h2>Podobné hry</h2>${g.podobne.map(s => HRY.find(x => x.slug === s)).map(p =>
-  `<a href="#${p.slug}"><strong>${esc(p.hra)}</strong> <small>${esc(p.hraci)}</small><span>Také: ${esc(p.typy.filter(t => g.typy.includes(t)).map(t => TYPY[t]).join(', '))}</span><span>${esc(p.anotace)}</span></a>`).join('')}</section>`;
+  `<a href="#${p.slug}">${krabice(p)}<div><strong>${esc(p.hra)}</strong> <small>${esc(p.hraci)}</small><span>Také: ${esc(p.typy.filter(t => g.typy.includes(t)).map(t => TYPY[t]).join(', '))}</span><span>${esc(p.anotace)}</span></div></a>`).join('')}</section>`;
 
 // Výběr v adrese (#hraci=4&typ=koop,kostky), aby šel poslat odkazem.
 const adresaVyberu = () => [state.hraci && `hraci=${state.hraci}`, state.typy.length && `typ=${state.typy.join(',')}`].filter(Boolean).join('&');
@@ -307,8 +321,8 @@ function vyberZAdresy(h) {
 // Detail hry na vlastní obrazovce: hlavička, záložky, osnova oddílů vlevo, text vpravo.
 function detail(g) {
   const o = obsahy.get(g.slug);
-  const head = `<div class="d-head"><a class="back" href="#" data-back>← Zpět na seznam</a><h1 tabindex="-1">${esc(g.hra)}</h1>
-    <div class="meta">${tagy(g)}<span>${esc(g.vydani)}</span></div>${g.anotace ? `<p class="anot">${esc(g.anotace)}</p>` : ''}
+  const head = `<div class="d-head"><a class="back" href="#" data-back>← Zpět na seznam</a><div class="d-nazev">${krabice(g, true)}<div><h1 tabindex="-1">${esc(g.hra)}</h1>
+    <div class="meta">${tagy(g)}<span>${esc(g.vydani)}</span></div>${g.anotace ? `<p class="anot">${esc(g.anotace)}</p>` : ''}</div></div>
     <div class="chips">${g.typy.map(t => `<a class="chip" href="#typ=${t}" title="Ukázat všechny hry tohoto typu">${esc(TYPY[t])}</a>`).join('')}<a class="chip" href="#" data-podobne>Podobné hry ↓</a><button class="copy" data-copy="${g.slug}" title="Zkopíruje odkaz, který otevře přímo tuto hru">Kopírovat odkaz na hru</button></div>`;
   if (!o) return head + '</div><div class="none">Načítám výklad…</div>';
   if (o.chyba) return head + '</div><div class="none">Výklad se nepodařilo načíst. Zkontrolujte připojení a otevřete hru znovu.</div>';
@@ -447,7 +461,7 @@ function render() {
   const skupiny = [...new Set(items.map(skupina))].filter(Boolean);
   pismena.innerHTML = pismena.hidden ? '' : skupiny.map(p => `<button type="button" data-pismeno="${p}">${p}</button>`).join('');
   list.innerHTML = items.map((g, i) => `${skupina(g) && (!i || skupina(items[i - 1]) !== skupina(g)) ? `<h2 class="pismeno" data-skupina="${skupina(g)}">${skupina(g)}</h2>` : ''}<section class="row">
-      <button class="row-head" data-slug="${g.slug}" title="Otevřít výklad">
+      <button class="row-head" data-slug="${g.slug}" title="Otevřít výklad">${krabice(g)}
         <span class="name">${esc(g.hra)}${isNew(g) ? ' <span class="tag new">nové</span>' : ''}${isCz(g) ? ' <span class="tag">CZ</span>' : ''}${g.plny ? '' : ' <span class="tag">jen pomocná karta</span>'}</span><span class="pocet">${esc(g.hraci)}</span>
         <span class="style">${esc(g.anotace || g.styl)}</span>${q && !vNazvu(g) && fold(g.vydani).includes(q) ? `<span class="style">${esc(g.vydani)}</span>` : ''}
       </button>
@@ -566,7 +580,7 @@ ukazTema();
     renderNews();
     render();
     const plnych = HRY.filter(g => g.plny).length;
-    document.getElementById('foot').textContent = `${HRY.length} her, z toho ${plnych} s celým výkladem. Pravidla jsou souhrny pro výklad u stolu; při sporu platí pravidla v krabici.`;
+    document.getElementById('foot').innerHTML = `${HRY.length} her, z toho ${plnych} s celým výkladem. Pravidla jsou souhrny pro výklad u stolu; při sporu platí pravidla v krabici. Obrázky krabic patří vydavatelům her, zdroj: <a href="https://boardgameprices.co.uk/">BoardGamePrices</a>.`;
     zHashe();
   } catch (e) {
     document.getElementById('list').innerHTML = '<div class="none">Seznam her se nepodařilo načíst. Zkuste stránku otevřít znovu.</div>';

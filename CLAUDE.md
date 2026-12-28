@@ -24,6 +24,9 @@ odkaz „Převzato z Claude Docs“ na začátku souboru je jen historie.
   Pro hráče · Výklad · Učíme se hrát · Příprava. Hra bez celého výkladu má jen záložku `Pomocná karta`.
 - `diagramy/<slug>-<n>.html`: hotový obrázek (`<figure class="schema">…</figure>`). V textu ho zastupuje řádek
   `[[obrázek <slug>-<n>: popis]]`. Když soubor chybí, web napíše „Obrázek … zatím chybí“.
+- `krabice/<slug>.webp`: náhled krabice v seznamu, v detailu a u podobných her. Bez souboru web ukáže dlaždici s prvním písmenem.
+  Nová hra: řádek `slug: číslo na BGG` do `krabice/cisla.txt` a `py -3 nastroje/krabice.py` (stáhne chybějící z BoardGamePrices, odkaz na ně v patičce webu musí zůstat).
+  Vlastní obrázek stačí uložit pod stejným názvem (nejvýš 280 × 280 bodů). Stažený obrázek vždy prohlédnout, jestli patří ke hře.
 - `nastroje/`: převod textů na data webu (`prevod.mjs` čisté funkce, `sestav.mjs` práce se soubory, testy).
 - `data/`, `index.html`: hotový web. `data/` se negeneruje ručně, jen přes `sestav.mjs`.
   Adresa `#slug` otevře hru na vlastní obrazovce (osnova z nadpisů `##`/`###` vlevo, Zpět vrací seznam na stejné místo),
