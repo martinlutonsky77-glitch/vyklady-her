@@ -68,3 +68,4 @@
 | 28. 12. 2026 | 699f18e | Web: náhledy krabic u zbylých 13 her (ze stránek vydavatelů a obchodů), náhled má teď všech 258 her. |
 | 28. 12. 2026 | 9ff568e | Vydání č. 61: 12 obrázků u 7 her překresleno podle dnešních textů (Čarodějnice!, Imperium: Obzory, Obsession, Sky Team, Tainted Grail, This War of Mine, Zombicide). |
 | 29. 12. 2026 | d22e6e8 | Otazníky u 10 her (Imperium: Legendy, Dračí palác, 7 divů světa, Duel, Splendor Duel, Hledání Eldoráda, Kartografové, Small World, Detektiv, Břink!): z 2 040 na 1 859, pojmy podle nalezených českých pravidel, 4 obrázky opravené. |
+| 29. 12. 2026 | 3db97c2 | Vydání č. 62: opravy u 10 her (viz řádek výše) a 4 obrázky překreslené v Gemini (Detektiv, Imperium: Legendy). |
