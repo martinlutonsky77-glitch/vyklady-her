@@ -1,0 +1,21 @@
+{
+  "hra": "Detektiv: Po stopách zločinu",
+  "styl": "moderní detektivka, tlumená tmavě modrá, šedá a teplé světlo lampy, komiksová kresba",
+  "rekvizity": "karta, notebook, modrý kulatý žeton, list papíru, lampa",
+  "alt": "Schéma jednoho dne vyšetřování: ráno na Centrále, karta pátrání, Zjistit více, odložení, konec dne; vedle databáze, hlášení a přesčas",
+  "schema": {
+    "nadpis": "Jeden den vyšetřování",
+    "usporadani": "nahoře pět rámečků v jedné řadě s čísly 1 až 5 v nadpisu, dole tři širší rámečky vedle sebe bez čísel",
+    "ramecky": [
+      { "nadpis": "1 Ráno", "text": "Je 8:00, tým je na Centrále a vybírá stopu.", "videt": "budova" },
+      { "nadpis": "2 Karta pátrání", "text": "Přesuň tým, posuň čas, přečti kartu a splň pokyny.", "videt": "karta" },
+      { "nadpis": "3 Zjistit více", "text": "Za žeton dovednosti smíš hned přečíst rub.", "videt": "modrý žeton" },
+      { "nadpis": "4 Odložení", "text": "Zapiš další směry pátrání a vyber další kartu.", "videt": "zápisník" },
+      { "nadpis": "5 Konec dne", "text": "V 16:00 den končí. Tým se vrátí na Centrálu.", "videt": "měsíc" },
+      { "nadpis": "Databáze a internet", "text": "Hledání v Antaresu ani na internetu nestojí čas.", "videt": "notebook" },
+      { "nadpis": "Hlášení", "text": "Jednou denně za 1 hodinu získáš 1 vliv, v přesčasu ne.", "videt": "list papíru" },
+      { "nadpis": "Přesčas", "text": "Každá hodina po 16:00 přidá 1 žeton stresu.", "videt": "lampa" }
+    ],
+    "sipky": "přesně čtyři šipky, všechny v horní řadě zleva doprava: z 1 do 2, z 2 do 3, z 3 do 4 a z 4 do 5; dolní rámečky jsou bez šipek"
+  }
+}

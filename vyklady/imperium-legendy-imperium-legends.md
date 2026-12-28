@@ -100,7 +100,7 @@ Nauč se hru sólo proti nepříteli (tak pravidla říkají automatu) na úrovn
 
 ## Komiks
 
-[[obrázek imperium-legendy-imperium-legends-1: komiks · ruka, akce, vyčerpání, trh, úklid, prázdný balíček]]
+[[obrázek imperium-legendy-imperium-legends-1: komiks · ruka, akce, aktivační schopnost, nabídka, úklid, prázdný balíček]]
 
 Komiks ukazuje první tah barbara s Aktivací. Při Inovaci nebo Vzdoru odpadnou obrázky 2 až 4 a rovnou následuje Úklid.
 

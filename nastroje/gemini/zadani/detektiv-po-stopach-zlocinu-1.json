@@ -1,0 +1,14 @@
+{
+  "hra": "Detektiv: Po stopách zločinu",
+  "styl": "moderní detektivka, tlumená tmavě modrá, šedá a teplé světlo lampy, komiksová kresba",
+  "rekvizity": "tým tří vyšetřovatelů u stolu (žena se zrzavým drdolem ve fialovém svetru, muž s kudrnatými vlasy a brýlemi v zelené mikině, světlovlasý muž v modré košili, vždy stejní); jednoduchý herní plán s pěti místy a jednou červenou figurkou; karty s prázdným rubem; modré kulaté žetony; notebook",
+  "alt": "Komiks Detektiv: Po stopách zločinu – vyřízení jedné karty pátrání: ráno na Centrále, hledání karty, přesun, čtení, Zjistit více a odložení karty",
+  "komiks": [
+    { "nadpis": "Ráno na Centrále", "videt": "Tři vyšetřovatelé sedí u stolu nad herním plánem a radí se, na plánu stojí červená figurka.", "veta": "Je 8:00 a tým společně vybírá, po které stopě půjde." },
+    { "nadpis": "Hledání karty", "videt": "Muž s brýlemi vytahuje jednu kartu z balíčku karet.", "veta": "Kartu najdeš podle čísla a její rub zatím nečteš." },
+    { "nadpis": "Přesun", "videt": "Detail ruky, která posouvá jedinou červenou figurku na jiné místo plánu.", "veta": "Přesun týmu na jiné místo stojí 1 hodinu." },
+    { "nadpis": "Čtení", "videt": "Žena čte kartu nahlas, muž s brýlemi píše na notebooku.", "veta": "Posuň čas podle karty, přečti ji nahlas a splň pokyny." },
+    { "nadpis": "Zjistit více?", "videt": "Světlovlasý muž drží jeden modrý žeton, ostatní dva přemýšlejí nad kartou na stole.", "veta": "Za žeton dovednosti smíš hned přečíst rub karty." },
+    { "nadpis": "Odložení karty", "videt": "Žena odkládá kartu na stůl vedle herního plánu, světlovlasý muž píše do zápisníku.", "veta": "Zapiš další směry pátrání a kartu odlož vedle plánu." }
+  ]
+}

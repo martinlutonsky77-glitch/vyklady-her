@@ -10,22 +10,22 @@
     "ramecky": [
       {
         "nadpis": "Aktivace",
-        "text": "Až 3 akce a až 5 vyčerpání.",
+        "text": "Až 3 akce a až 5 aktivačních schopností.",
         "videt": "karta a žetony"
       },
       {
         "nadpis": "Inovace",
-        "text": "Odhoď ruku a získej kartu průlomem.",
+        "text": "Odhoď celou ruku a učiň průlom.",
         "videt": "žárovka z bronzu"
       },
       {
-        "nadpis": "Vzpoura",
-        "text": "Vrať z ruky karty nepokoje.",
+        "nadpis": "Vzdor",
+        "text": "Vrať z ruky karty Nepokojů.",
         "videt": "pochodeň"
       },
       {
         "nadpis": "Úklid",
-        "text": "Pokrok na trh, vrať si žetony, odhoď nechtěné karty a dober do 5.",
+        "text": "Polož 1 rozvoj do nabídky, vrať si žetony, odhoď nechtěné karty a dober do 5.",
         "videt": "balíček karet"
       },
       {
@@ -39,8 +39,8 @@
         "videt": "slunce"
       },
       {
-        "nadpis": "Zhroucení",
-        "text": "Dojdou karty nepokoje? Vyhraje, kdo jich má nejméně.",
+        "nadpis": "Kolaps",
+        "text": "Dojde balíček nepokojů? Vyhraje, kdo jich má nejméně.",
         "videt": "prasklý sloup"
       },
       {
@@ -49,7 +49,7 @@
         "videt": "zlatá koruna"
       }
     ],
-    "sipky": "přesně tři šipky: z rámečků Aktivace, Inovace a Vzpoura dolů do rámečku Úklid; ostatní rámečky jsou bez šipek",
+    "sipky": "přesně tři šipky: z rámečků Aktivace, Inovace a Vzdor dolů do rámečku Úklid; ostatní rámečky jsou bez šipek",
     "poznamka": "V tahu si vybereš jednu ze tří možností."
   }
 }

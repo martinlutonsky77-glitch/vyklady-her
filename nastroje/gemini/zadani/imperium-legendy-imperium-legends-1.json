@@ -2,7 +2,7 @@
   "hra": "Imperium: Legendy",
   "styl": "starověké civilizace, kamenné reliéfy a svitky, terakotová, zlatá a tmavě modrá, malovaný styl",
   "rekvizity": "náčelnice s tmavým copem, kožešinovým pláštěm a zlatou čelenkou (vždy stejná); karty s obrázky bez textu; malé kulaté žetony",
-  "alt": "Komiks Imperium: Legendy – ruka, akce, vyčerpání, trh, úklid a prázdný balíček",
+  "alt": "Komiks Imperium: Legendy – první tah: ruka, akce, aktivační schopnost, nabídka, úklid a prázdný balíček",
   "komiks": [
     {
       "nadpis": "Ruka",
@@ -11,28 +11,28 @@
     },
     {
       "nadpis": "Akce",
-      "videt": "Náčelnice vykládá na stůl jednu kartu s obrázkem lovce a vrací jeden žeton.",
+      "videt": "Náčelnice vykládá na stůl jednu kartu s obrázkem lovce a druhou rukou odebírá jeden žeton.",
       "veta": "Při Aktivaci zahraj až 3 karty. Každá stojí žeton akce."
     },
     {
-      "nadpis": "Vyčerpání",
+      "nadpis": "Aktivační schopnost",
       "videt": "Náčelnice pokládá malý kulatý žeton na vyloženou kartu.",
-      "veta": "Schopnost Vyčerpej použiješ za žeton vyčerpání."
+      "veta": "Žeton vyčerpání spustí schopnost Aktivuj na kartě."
     },
     {
-      "nadpis": "Trh",
+      "nadpis": "Nabídka",
       "videt": "Náčelnice si bere z řady pěti karet jednu s obrázkem hor.",
-      "veta": "Některé karty ti dovolí vzít si kartu z trhu."
+      "veta": "Některé karty ti dovolí vzít si kartu z nabídky."
     },
     {
       "nadpis": "Úklid",
-      "videt": "Náčelnice dobírá karty z balíčku.",
-      "veta": "Dej pokrok na kartu trhu a dober do 5 karet."
+      "videt": "Náčelnice pokládá jeden žeton na kartu v řadě pěti karet a druhou rukou dobírá z balíčku.",
+      "veta": "Polož 1 rozvoj na kartu v nabídce a dober do 5 karet."
     },
     {
       "nadpis": "Prázdný balíček",
       "videt": "Náčelnice míchá balíček a přidává do něj jednu zářící kartu.",
-      "veta": "Když dojde balíček, můžeš přidat novou kartu národa."
+      "veta": "Barbar přidá kartu národa za žeton vyčerpání a zamíchá."
     }
   ]
 }
