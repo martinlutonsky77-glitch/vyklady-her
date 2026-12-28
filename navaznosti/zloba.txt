@@ -6,86 +6,87 @@
 ## Základ
 Cíl hry: –
 Mapa: Cíl hry
-Kontrola oblasti: Cíl hry, Mapa
-Nadvláda: Kontrola oblasti
-Bonusy elit: Kontrola oblasti
-Bonus jen při kontrole: Bonusy elit
+Ovládání oblasti: Cíl hry, Mapa
+Nadvláda: Ovládání oblasti
+Bonusy elit: Ovládání oblasti
+Bonus jen při ovládání: Bonusy elit
 Kolo: –
 
 ## Fáze 1 až 4
 Údržba: Kolo
-Kořist: Kolo, Mapa
+Válečná kořist: Kolo, Mapa
 Přípravné práce: Kolo, Mapa
 Výběr kostek: Kolo
 Kdo vede: Výběr kostek
 
 ## Fáze 5: tah
 Tah: Výběr kostek
-Těžba: Tah
-Rozšíření: Tah, Mapa
-Kde smí být Rozšíření: Rozšíření
-Manévr: Tah, Mapa
-Bitva: Tah, Mapa
+Dolování: Tah
+Posílení: Tah, Mapa
+Kde smí být Posílení: Posílení
+Přesun: Tah, Mapa
+Boj: Tah, Mapa
 Nákup: Tah, Přípravné práce
 Nikdo nevypadne: Nákup
-Vševidoucí kostka: Přípravné práce, Těžba, Bitva
-Karta činu: Tah
-Exodus: Manévr, Vševidoucí kostka
+Vševidoucí kostka: Přípravné práce, Dolování, Boj
+Karta podpory: Tah
+Hromadný odchod: Přesun, Vševidoucí kostka
 Bez kostky: Tah, Nákup
 
 ## Boj
-Útok: Bitva
-Vitalita: Útok, Nákup
+Útok: Boj
+Odolnost: Útok, Nákup
 
 ## Body a konec
-Vyhodnocení bodů = Fáze 6, Vítězné body: Nadvláda, Bonusy elit, Kořist
+Vyhodnocení bodů = Fáze 6, Vítězné body: Nadvláda, Bonusy elit, Válečná kořist
 Konec hry: Vyhodnocení bodů
 
 ## Až během hry
-Corra dochází: Těžba
-Nasazení není přesun: Rozšíření, Manévr
+Korrakamy docházejí: Dolování
+Nasazení není přesun: Posílení, Přesun
 Pasivní schopnosti: Nákup
-Přesun o víc oblastí: Manévr
-Shromáždění: Vitalita
-Nováčci: Karta činu
+Přesun o víc oblastí: Přesun
+Sešikování: Odolnost
+Nováčci: Karta podpory
 
 ## Základní frakce
-Aldané: Kontrola oblasti, Karta činu, Vitalita
-Cech: Útok, Nákup
-Kodové: Útok, Nákup, Manévr
-Ooglané: Vitalita, Nákup
-Runenové: Kořist, Útok, Manévr
+Aldanové: Ovládání oblasti, Karta podpory, Odolnost
+Gilda: Útok, Nákup
+Kodové: Útok, Nákup, Přesun
+Uglani: Odolnost, Nákup
+Runenové: Válečná kořist, Útok, Přesun
 
 ## Paldeynové
 Elity Paldeynů: Nákup
-Lyon: Elity Paldeynů, Vitalita
-Ryder: Elity Paldeynů, Manévr, Útok
-Karta činu Vanguard Reinforcements: Elity Paldeynů, Karta činu, Těžba
+Lev: Elity Paldeynů, Odolnost
+Jezdec: Elity Paldeynů, Přesun, Útok
+Nezlomný: Elity Paldeynů, Odolnost
+Karta podpory Posílený předvoj: Elity Paldeynů, Karta podpory, Dolování
 
 ## Vennové
 Elity Vennů: Nákup
-Hag: Elity Vennů, Útok
-Acolyte: Elity Vennů, Útok
-Cauldron: Elity Vennů, Vitalita
+Ježibaba: Elity Vennů, Útok
+Akolyta: Elity Vennů, Útok
+Kotel: Elity Vennů, Odolnost
 
 ## Sólo a koop
 Mise v sólu a koopu: Cíl hry
 Nepřítel: Mise v sólu a koopu
 Příprava sóla a koopu: Nepřítel, Kolo
-Údržba AI: Údržba, Příprava sóla a koopu
-Kořist AI: Kořist
-Přípravné práce AI: Přípravné práce
-Výběr kostek AI: Výběr kostek
-Kdy hraje AI: Tah, Výběr kostek AI
-Hrozba: Mapa, Nepřítel
-Tah AI: Kdy hraje AI, Nákup
-Těžba AI: Tah AI
-Rozšíření AI: Tah AI, Hrozba
-Rozptýlení: Hrozba
-Manévr AI: Tah AI, Rozptýlení
-Bitva AI: Tah AI, Hrozba, Útok
-Vševidoucí kostka AI: Vševidoucí kostka, Tah AI, Hrozba
-Poškození od AI: Bitva AI, Vitalita
-Sbírání vojáků u AI: Shromáždění, Nepřítel
-Exodus v sólu: Exodus, Kdy hraje AI
+Údržba AP: Údržba, Příprava sóla a koopu
+Válečná kořist AP: Válečná kořist
+Přípravné práce AP: Přípravné práce
+Výběr kostek AP: Výběr kostek
+Kdy hraje AP: Tah, Výběr kostek AP
+Ohrožení: Mapa, Nepřítel
+Tah AP: Kdy hraje AP, Nákup
+Dolování AP: Tah AP
+Posílení AP: Tah AP, Ohrožení
+Rozdělení sil: Ohrožení
+Přesun AP: Tah AP, Rozdělení sil
+Boj AP: Tah AP, Ohrožení, Útok
+Vševidoucí kostka AP: Vševidoucí kostka, Tah AP, Ohrožení
+Zranění od AP: Boj AP, Odolnost
+Sbírání vojáků u AP: Sešikování, Nepřítel
+Hromadný odchod v sólu: Hromadný odchod, Kdy hraje AP
 Body v sólu a koopu: Vyhodnocení bodů, Mise v sólu a koopu

@@ -87,6 +87,7 @@ U každé hry z výběru:
 | yedo-deluxe-master-set | 8 → 7 | 23. 12. 2026 | video |
 | zerywia | 16 → 14 | 23. 12. 2026 | Herald expansions, videa; web vydavatele nefunguje |
 | mage-knight-ultimatni-edice-ultimate-edition | 52 → 6 | 28. 12. 2026 | české pojmy, scénáře a úspěchy podle českých pravidel, errata 7 karet; zbývají názvy 4 dvoubarevných karet |
+| zloba | 25 → 5 | 28. 12. 2026 | české vydání je od Fox in the Box; pojmy, ceny, odolnost a body elit podle českých pravidel v1.1, errat v1.2 a Přehledu frakcí; zbývá posun základny AP v 1. kole |
 
 Výběr k obrázkům (FRONTA) je projitý celý; Poslední holka a Břink! V katakombách se hledaly už při doplňování rozšíření.
 
