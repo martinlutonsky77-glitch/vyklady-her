@@ -98,6 +98,16 @@ U každé hry z výběru:
 | this-war-of-mine-deskova-hra | 30 → 1 | 28. 12. 2026 | český Deník, errata a pravidla rozšíření: hod za vodu, karty poslední záchrany, smrt ve skupině, boj |
 | zombicide-cerny-mor-black-plague | 37 → 1 | 28. 12. 2026 | revidovaná česká pravidla: zásah do svých, nekromanti, dorovnání skupin zombií, dračí oheň; oba obrázky mají staré pojmy |
 | tainted-grail-pad-avalonu-the-fall-of-avalon | 35 → 1 | 28. 12. 2026 | česká pravidla 1.x a errata, opravená tabulka rozdílů 1.x a 2.0; oba obrázky mají staré pojmy |
+| imperium-legendy-imperium-legends | 12 → 0 | 29. 12. 2026 | česká pravidla, sólo a errata Fox in the Box: pojmy, obtížnost národů, 1 rozvoj = 1 populace nebo 2 materiály, výběr karet nepřítelem; oba obrázky mají staré pojmy |
+| draci-palac-dragon-castle | 18 → 2 | 29. 12. 2026 | česká pravidla Dino Toys, pojmy podle nich, tabulka hodností pro sólo; obrázky opravené |
+| 7-wonders-7-divu-sveta | 26 → 3 | 29. 12. 2026 | Leaders, Cities a Armada česky nevyšly; zbývají české pojmy Edifice (list v krabici) |
+| 7-wonders-duel-7-divu-sveta-duel | 22 → 0 | 29. 12. 2026 | česká pravidla základu, Pantheonu i Agory, pojmy podle nich, rozložení karet epoch; obrázky opravené |
+| splendor-duel | 24 → 15 | 29. 12. 2026 | schopnosti královských karet, co se nepočítá do 10 bodů barvy; česká pravidla online nejsou |
+| hledani-eldorada-the-quest-for-el-dorado | 17 → 3 | 29. 12. 2026 | česká pravidla Ravensburger (2023), pojmy podle nich, nepoužité karty nechat nebo odhodit |
+| cartographers-kartografove | 24 → 2 | 29. 12. 2026 | léto v Hrdinech má limit 7, sady map a minirozšíření podle popisů na Zatrolených hrách |
+| small-world | 22 → 1 | 29. 12. 2026 | Fauns, Wickedest Pentacle, River World, Tales & Legends; zbývá název Gypsies / Nomads |
+| detektiv-po-stopach-zlocinu | 28 → 0 | 29. 12. 2026 | česká pravidla REXhry, pojmy podle nich, Zjistit více se rozhoduje hned; oba obrázky mají staré pojmy |
+| clank-brink-velka-podzemni-loupez | 19 → 5 | 29. 12. 2026 | FAQ 2025, Gold and Silk podle českého překladu; zbývají texty 4 karet a sólo v aplikaci |
 
 Výběr k obrázkům (FRONTA) je projitý celý; Poslední holka a Břink! V katakombách se hledaly už při doplňování rozšíření.
 
