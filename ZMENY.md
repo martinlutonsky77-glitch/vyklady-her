@@ -73,3 +73,4 @@
 | 29. 12. 2026 | 3e2ea30 | Vydání č. 63: opravy u 10 her (viz řádek výše) a 7 obrázků, z toho 2 překreslené v Gemini (League of Dungeoneers). |
 | 29. 12. 2026 | 4947ae6 | Krok za krokem a Kostka pravidel u dalších 15 her (Gaia Project, Imperium: Legendy, Mars: Teraformace, Mars: Expedice Ares, Nemesis, Obsession, Seas of Havoc, Skull Tales, Spirit Island, Star Trek: Captain's Chair, StarDriven, Tainted Grail, This War of Mine, Thorgal: The Board Game, Xia), sestavení hlídá nadpis uvnitř pravidla. |
 | 29. 12. 2026 | 57abd22 | Vydání č. 64: Krok za krokem a Kostka pravidel u dalších 15 her (viz řádek výše), celkem je má 22 her. |
+| 29. 12. 2026 | 30590bb | Krok za krokem a Kostka pravidel u dalších 7 her (Shiver Me Timbers, Small World, Mystic Vale, Dead Reckoning, West Story, Maximum Apocalypse, Empyreal), u Empyrealu opravené rozbité tučné písmo. |
