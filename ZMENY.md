@@ -83,3 +83,5 @@
 | 29. 12. 2026 | ec13e1a | Ikona webu: na kostce je místo teček bílý dráček. |
 | 29. 12. 2026 | e0ca7fb | Krok za krokem a Kostka pravidel u dalších 5 her (Champions of Midgard, Shadowrun: Crossfire, Pán prstenů: Putování po Středozemi, Bitoku, Galactic Era), drobné upřesnění textů. |
 | 29. 12. 2026 | b231937 | Vydání č. 68: Krok za krokem a Kostka pravidel u dalších 5 her a dráček v ikoně (viz řádky výše), celkem je má 40 her. |
+| 29. 12. 2026 | fd2648a | Krok za krokem a Kostka pravidel u dalších 5 her (Thunderstone Quest, Hledání ztraceného druhu, Descent 2. edice, Dragonfire, Válka v Říši divů). |
+| 29. 12. 2026 | 2bfebb1 | Srozumitelné věty ve výkladech 40 her: doplněné úlomky a věty vytržené ze souvislosti. |
