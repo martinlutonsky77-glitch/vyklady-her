@@ -70,3 +70,4 @@
 | 29. 12. 2026 | d22e6e8 | Otazníky u 10 her (Imperium: Legendy, Dračí palác, 7 divů světa, Duel, Splendor Duel, Hledání Eldoráda, Kartografové, Small World, Detektiv, Břink!): z 2 040 na 1 859, pojmy podle nalezených českých pravidel, 4 obrázky opravené. |
 | 29. 12. 2026 | 3db97c2 | Vydání č. 62: opravy u 10 her (viz řádek výše) a 4 obrázky překreslené v Gemini (Detektiv, Imperium: Legendy). |
 | 29. 12. 2026 | 85f2532 | Otazníky u 10 her (League of Dungeoneers, Architects of the West Kingdom, Chronicles of Drunagor, Abyss, Altar Quest, Bitoku, War Chest, ISS Vanguard, HEXplore It: Godai, Zaklínač): z 1 859 na 1 669, 7 obrázků opravených nebo překreslených. |
+| 29. 12. 2026 | 3e2ea30 | Vydání č. 63: opravy u 10 her (viz řádek výše) a 7 obrázků, z toho 2 překreslené v Gemini (League of Dungeoneers). |
