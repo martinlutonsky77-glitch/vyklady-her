@@ -1,0 +1,39 @@
+{
+  "hra": "Králův odkaz",
+  "styl": "teplá středověká malba, zelené kopce, hrad v dálce, pergamen a dřevěný stůl, sytá zelená, okrová a modrá",
+  "rekvizity": "jeden hráč, panovník v obyčejném modrém plášti; hrací karty na výšku s barevným proužkem pro název a jednoduchou malbou krajiny nebo stavby, bez textu; dobírací balíček vlevo, vyložené karty uprostřed, odhazovací hromádka vpravo; kulaté zlaté mince",
+  "alt": "Schéma Králův odkaz: kolo od nových karet po sečtení věhlasu",
+  "schema": {
+    "nadpis": "Jedno kolo",
+    "usporadani": "pět rámečků číslovaných 1 až 5, v první řadě tři a ve druhé dva, čte se zleva doprava",
+    "ramecky": [
+      {
+        "nadpis": "1 Nové karty",
+        "text": "Od druhého kola objevíte dvě karty a zamícháte balíček.",
+        "videt": "krabička a přesně dvě karty vytažené z ní"
+      },
+      {
+        "nadpis": "2 Začátek tahu",
+        "text": "Do aktivní zóny zahrajete čtyři vrchní karty.",
+        "videt": "čtyři karty v řadě"
+      },
+      {
+        "nadpis": "3 Akce",
+        "text": "Produkujete, vylepšujete, využíváte efekty nebo pochodujete.",
+        "videt": "mince a otáčená karta"
+      },
+      {
+        "nadpis": "4 Konec tahu",
+        "text": "Vylepšením nebo akcí Konec tahu tah skončí a karty odhodíte.",
+        "videt": "odhazovací hromádka"
+      },
+      {
+        "nadpis": "5 Konec kola",
+        "text": "Kolo skončí, když v balíčku nezbývají karty.",
+        "videt": "prázdné místo po balíčku"
+      }
+    ],
+    "sipky": "přesně 4 šipky: z 1 do 2, z 2 do 3, z 3 do 4, ze 4 do 5; žádná zpětná šipka",
+    "poznamka": "Po kole, ve kterém objevíte kartu číslo 70, sečtete věhlas."
+  }
+}

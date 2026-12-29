@@ -1,0 +1,19 @@
+{
+  "hra": "Údolí věčnosti",
+  "styl": "fantasy svět bájných bytostí, teplé malované barvy, pískové a zemité tóny, dřevěný stůl, ručně malované karty",
+  "rekvizity": "karty bytostí s malovanými tvory bez textu; drahokamy: červené kulaté rubíny, modré trojúhelníkové safíry, fialové šestihranné ametysty; fialové a šedé ploché kulaté kameny hráčů",
+  "povolene": "čísla 10 a 60 uvedená v textu rámečku",
+  "alt": "Schéma kola Údolí věčnosti: lov, akce, efekty a ověření konce hry, z něj buď další kolo, nebo konec",
+  "schema": {
+    "nadpis": "Jedno kolo Údolí věčnosti",
+    "usporadani": "čtyři velké rámečky vedle sebe v jedné řadě zleva doprava, v každém nahoře malý obrázek a pod ním věta",
+    "ramecky": [
+      { "nadpis": "Lov", "text": "Každý hráč si kamenem označí dvě karty z nabídky.", "videt": "karty v nabídce s kameny hráčů" },
+      { "nadpis": "Akce", "text": "Hráči prodávají, krotí, povolávají a uvolňují bytosti.", "videt": "ruka s kartou a drahokamy" },
+      { "nadpis": "Efekty", "text": "Každý jednou vyhodnotí své pravidelné efekty.", "videt": "vyložené karty a přesýpací hodiny" },
+      { "nadpis": "Konec kola", "text": "Po 10. kole nebo s 60 body hra končí, jinak začne další lov.", "videt": "počítadlo s ukazatelem" }
+    ],
+    "sipky": "Přesně tři šipky: z rámečku Lov do rámečku Akce, z rámečku Akce do rámečku Efekty a z rámečku Efekty do rámečku Konec kola. Žádná zpětná šipka.",
+    "poznamka": "Body přibývají během hry z efektů karet."
+  }
+}

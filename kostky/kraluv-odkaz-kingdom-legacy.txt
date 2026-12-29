@@ -1,0 +1,116 @@
+# Králův odkaz: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava
+1 = Začátek kola
+2 = Začátek tahu
+3 = Akce v tahu
+4 = Konec tahu
+5 = Konec kola
+K = Konec hry
+P = Před rozšířením
+
+## Čím: Co řeším
+B = Balíček a krabička
+K = Karta a její stupně
+A = Akce
+Z = Zdroje
+E = Efekty a symboly
+L = Ničení a nálepky
+V = Věhlas a skóre
+
+## Kdo: Karty | Moje karty
+H = Hráč
+P = Přátelské karty
+N = Nepřátelské karty
+T = Trvalé karty
+X = Pergamenové a neobjevené
+
+## Rozšíření
+VE = Vestavěná rozšíření
+DO = Dobrodružství
+OB = Obchodníci
+OL = Osvobození lesa
+VZ = Vzdálené země
+
+## Pravidla
+Cíl hry: 0 K | V | H
+Hra pro jednoho: 0 | B | H
+Nelze prohrát: K | V | H
+Vylepšování karet: 0 3 | K | H
+Kola a tahy: 0 1 2 | B | H
+Počáteční království: 0 | B | H X
+Dobírací balíček: 0 | B K | H
+Uspořádání stolu: 0 | B | H
+Zákaz otáčení: * | K | H
+Části karty: 0 3 | K Z | H
+Stupně karty: 3 | K | H
+Kategorie karet: 0 3 | K | P N
+Přátelské a nepřátelské karty: 3 | K | P N
+Prohlížení karet: * | B K | H X
+Objevení karty: 0 1 3 | B | X
+Výběr z více karet: 3 | B | X
+Karta s volbou strany: 1 3 | K | X
+Průběh kola: 1 | B | H
+Konec kola: 5 | B | H
+Objevení dvou karet: 1 | B | X
+Pergamenová karta: 1 | B | X
+Nový balíček: 1 | B | H
+Začátek tahu: 2 | B | H
+Současné zahrání: 2 3 | E | H
+Akce v tahu: 3 | A | H
+Produkce: 3 | A Z | H
+Karta bez produkce: 3 | A Z | H
+Vylepšení: 3 4 | A K Z | H
+Šipky vylepšení: 3 | K | H
+Otočení efektem: 3 | K E | H
+Odhození otočené karty: 3 | K | H
+Využití efektu: 3 | A E | H
+Pochod: 3 | A B | H
+Akce Konec tahu: 4 | A | H
+Po skončení tahu: 4 | B | H
+Druhy zdrojů: 3 | Z | H
+Virtuální zdroje: 3 | Z | H
+Zánik zdrojů: 3 4 | Z | H
+Lomítko: 3 | Z | H
+Pasivní efekt: 3 | E | H
+Efekt Při aktivaci: 3 | E | H
+Efekt Konec tahu: 3 4 | E | H T
+Efekt Zničení: 3 | E L | H
+Vyvolané volitelné efekty: 2 3 4 | E | H
+Vyvolané povinné efekty: 2 3 4 | E | H
+Jednorázový efekt: 3 | E L | H
+Zaškrtávací políčko: 3 | E L | H
+Více efektů najednou: 2 3 4 5 | E | H
+Trvalé karty: * | K E | T
+Trvalé karty nejsou ve hře: 3 4 | K E | T
+Karty zůstávající ve hře: 4 2 | K B | H
+Opuštění hry zůstávající karty: 3 5 | K B | H
+Blokující karta: 2 3 | K E | P N
+Odblokování karty: 3 | K E | P N
+Blokování na konci tahu: 4 | K B | P N
+Zničení karty: 3 | L | H
+Zkušební okno do karty 23: 0 1 | L | H X
+Nálepky: 3 | L K | H
+Chybějící nálepka: 3 | L | H
+Zvýšení produkce: 3 | L Z | H
+Vynulování karty: 3 | K | H
+Manipulace s balíčkem: 3 | B E | H
+Prázdný balíček: 4 5 | B | H
+Karta č. 70: 1 K | B | X
+Sečtení věhlasu: K | V | H
+Karty nad číslem 70: 3 K | B | X
+Zápis skóre: K | V | H
+Přerušení hry: 5 | B | H X
+Pořadí rozšíření: P | B | H
+Kdy zapojit rozšíření: P K | B | H
+Očista před rozšířením: P | L B | P
+Očista trvalé karty: P | L | T P
+Věhlas za očistu: P K | V L | H
+Vestavěná rozšíření: P 1 | B | H X | VE
+Skóre po vestavěném rozšíření: K | V L | H | VE
+Dobrodružství: P | B L | H X | DO
+Obchodníci: P | B L | H X | OB
+Osvobození lesa: P | B L | H X | OL
+Vzdálené země: P 1 | B | H X | VZ

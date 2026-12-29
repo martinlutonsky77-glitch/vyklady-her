@@ -1,0 +1,50 @@
+{
+  "hra": "Terrorscape",
+  "styl": "temná hororová ilustrace ve stylu deskové hry Terrorscape: deštivá noc, starý dům v lesích, tlumené fialové a oranžové světlo, staré dřevo, bez krve a bez násilí",
+  "rekvizity": "malé ikony u rámečků: žeton hluku (žlutý trojúhelník), mapa domu, dvě karty, silueta zabijáka, vějíř karet",
+  "alt": "Schéma kola Terrorscape: čtyři kroky tahu přeživších a pět kroků tahu zabijáka",
+  "schema": {
+    "nadpis": "Kolo ve hře Terrorscape",
+    "usporadani": "devět očíslovaných rámečků ve dvou řadách: horní řada čtyři rámečky (tah přeživších), dolní řada pět rámečků (tah zabijáka), čtení zleva doprava",
+    "ramecky": [
+      {
+        "nadpis": "1. Úklid",
+        "text": "Přeživší odklidí hluk a zkontrolují, jestli nevyhráli."
+      },
+      {
+        "nadpis": "2. Akce",
+        "text": "Každý ze tří přeživších udělá jednu akci."
+      },
+      {
+        "nadpis": "3. Objev",
+        "text": "Jeden přeživší dobere dvě karty a jednu si nechá."
+      },
+      {
+        "nadpis": "4. Hluk",
+        "text": "Přeživší ohlásí zabijákovi, kde je hluk."
+      },
+      {
+        "nadpis": "5. Objevení",
+        "text": "Zabiják, který se plížil, se ukáže a prohledá místnost."
+      },
+      {
+        "nadpis": "6. Rychlé karty",
+        "text": "Zabiják zahraje libovolný počet rychlých karet."
+      },
+      {
+        "nadpis": "7. Hlavní krok",
+        "text": "Zabiják zahraje speciální kartu, nebo udělá dvě akce."
+      },
+      {
+        "nadpis": "8. Pomalá karta",
+        "text": "Bez střetnutí smí zabiják zahrát pomalou kartu."
+      },
+      {
+        "nadpis": "9. Dobrání",
+        "text": "Zabiják si dobere tři karty a v ruce si nechá nejvýš pět."
+      }
+    ],
+    "sipky": "přesně osm šipek: z rámečku 1 do 2, z 2 do 3, z 3 do 4, ze 4 dolů do 5, z 5 do 6, ze 6 do 7, ze 7 do 8 a z 8 do 9; žádná zpětná šipka",
+    "poznamka": "Po střetnutí zabiják hned dobere karty a jeho tah končí."
+  }
+}

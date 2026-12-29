@@ -1,0 +1,102 @@
+# Králův odkaz: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra
+Cíl hry: –
+Hra pro jednoho: –
+Nelze prohrát: Cíl hry
+Vylepšování karet: Cíl hry
+Kola a tahy: Cíl hry
+
+## Příprava a karty
+Počáteční království: Cíl hry
+Dobírací balíček: Počáteční království
+Uspořádání stolu: Dobírací balíček
+Zákaz otáčení: Dobírací balíček
+Části karty: Vylepšování karet
+Stupně karty: Části karty
+Kategorie karet: Části karty
+Přátelské a nepřátelské karty: Kategorie karet
+Prohlížení karet: Počáteční království
+Objevení karty: Počáteční království, Uspořádání stolu
+Výběr z více karet: Objevení karty
+Karta s volbou strany: Objevení karty, Stupně karty
+
+## Kolo
+Průběh kola: Kola a tahy, Dobírací balíček
+Konec kola: Průběh kola
+Objevení dvou karet: Průběh kola, Objevení karty
+Pergamenová karta: Objevení dvou karet
+Nový balíček: Objevení dvou karet, Zákaz otáčení
+
+## Tah a akce
+Začátek tahu: Dobírací balíček, Uspořádání stolu
+Současné zahrání: Začátek tahu
+Akce v tahu: Začátek tahu
+Produkce: Akce v tahu, Části karty
+Karta bez produkce: Produkce
+Vylepšení: Akce v tahu, Stupně karty
+Šipky vylepšení: Vylepšení
+Otočení efektem: Vylepšení
+Odhození otočené karty: Vylepšení, Otočení efektem
+Využití efektu: Akce v tahu, Části karty
+Pochod: Akce v tahu
+Akce Konec tahu: Akce v tahu
+Po skončení tahu: Akce Konec tahu, Vylepšení
+
+## Zdroje
+Druhy zdrojů: Produkce
+Virtuální zdroje: Druhy zdrojů
+Zánik zdrojů: Virtuální zdroje, Pochod
+Lomítko: Druhy zdrojů
+
+## Efekty
+Pasivní efekt: Využití efektu
+Efekt Při aktivaci: Využití efektu
+Efekt Konec tahu: Využití efektu, Po skončení tahu
+Efekt Zničení: Využití efektu
+Vyvolané volitelné efekty: Využití efektu
+Vyvolané povinné efekty: Vyvolané volitelné efekty
+Jednorázový efekt: Využití efektu
+Zaškrtávací políčko: Využití efektu, Druhy zdrojů
+Více efektů najednou: Vyvolané povinné efekty, Současné zahrání
+
+## Zvláštní karty
+Trvalé karty: Uspořádání stolu, Pasivní efekt
+Trvalé karty nejsou ve hře: Trvalé karty
+Karty zůstávající ve hře: Po skončení tahu
+Opuštění hry zůstávající karty: Karty zůstávající ve hře, Konec kola
+Blokující karta: Začátek tahu
+Odblokování karty: Blokující karta
+Blokování na konci tahu: Blokující karta, Po skončení tahu
+
+## Legacy změny
+Zničení karty: Efekt Zničení
+Zkušební okno do karty 23: Zničení karty, Objevení karty
+Nálepky: Stupně karty
+Chybějící nálepka: Nálepky
+Zvýšení produkce: Nálepky, Produkce
+Vynulování karty: Stupně karty, Zákaz otáčení
+Manipulace s balíčkem: Dobírací balíček, Využití efektu
+Prázdný balíček: Konec kola, Po skončení tahu
+
+## Konec hry
+Karta č. 70: Objevení dvou karet
+Sečtení věhlasu: Karta č. 70, Konec kola
+Karty nad číslem 70: Karta č. 70, Objevení karty
+Zápis skóre: Sečtení věhlasu
+Přerušení hry: Konec kola
+
+## Rozšíření
+Pořadí rozšíření: Sečtení věhlasu
+Kdy zapojit rozšíření: Pořadí rozšíření
+Očista před rozšířením: Kdy zapojit rozšíření, Zničení karty
+Očista trvalé karty: Očista před rozšířením, Trvalé karty
+Věhlas za očistu: Očista před rozšířením, Nálepky
+Vestavěná rozšíření: Očista trvalé karty
+Skóre po vestavěném rozšíření: Vestavěná rozšíření, Zápis skóre
+Dobrodružství: Očista trvalé karty
+Obchodníci: Očista trvalé karty
+Osvobození lesa: Očista trvalé karty
+Vzdálené země: Kdy zapojit rozšíření

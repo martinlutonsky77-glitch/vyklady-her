@@ -1,0 +1,38 @@
+{
+  "hra": "Terrorscape",
+  "styl": "temná hororová ilustrace ve stylu deskové hry Terrorscape: deštivá noc, starý dům v lesích, tlumené fialové a oranžové světlo, staré dřevo, bez krve a bez násilí",
+  "rekvizity": "tři přeživší vypadají ve všech panelech stejně: studentka Anna (mladá žena v červeném), lékař Marco (starší muž s brašnou) a sportovec William (mladý muž ve žluté bundě); zabiják je jen tmavá mohutná silueta; žetony hluku jsou žluté trojúhelníky; herní pole je půdorys domu s místnostmi",
+  "alt": "Komiks Terrorscape: první tah přeživších od vstupní haly přes pohyb, sprint a objev až po hlášení hluku",
+  "komiks": [
+    {
+      "nadpis": "Začátek",
+      "videt": "Anna, Marco a William stojí spolu ve vstupní hale u velkých dveří, v zahradě na druhé straně domu stojí tmavá silueta zabijáka.",
+      "veta": "Přeživší začínají u hlavního východu, zabiják čeká v zahradě."
+    },
+    {
+      "nadpis": "Anna",
+      "videt": "Anna opatrně prochází chodbou k místnosti, ve které svítí ikona klíče v kroužku.",
+      "veta": "Anna se pohne o dvě lokace k místu s předměty."
+    },
+    {
+      "nadpis": "Marco",
+      "videt": "Marco s brašnou jde chodbou směrem k obývacímu pokoji, kde na stole stojí stará vysílačka.",
+      "veta": "Marco se vydá směrem k vysílačce v obýváku."
+    },
+    {
+      "nadpis": "William",
+      "videt": "William běží přes tři místnosti, v poslední shodí židli a nad ní se objeví žlutý trojúhelník hluku.",
+      "veta": "William sprintuje o tři lokace a v cíli nadělá hluk."
+    },
+    {
+      "nadpis": "Objev",
+      "videt": "Marco drží dvě karty s předměty lícem k sobě, jednu si nechává a druhou odkládá na stůl.",
+      "veta": "Jeden přeživší dobere dvě karty objevů a jednu si nechá."
+    },
+    {
+      "nadpis": "Hlášení hluku",
+      "videt": "Hráč u stolu přes vysokou zástěnu ve tvaru domu ukazuje hráči zabijáka na místnost se žlutým trojúhelníkem.",
+      "veta": "Ohlásí zabijákovi, kde je hluk, a na tahu je on."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+# Bitva pěti armád: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a plán
+O čem to je: –
+Dvě strany: O čem to je
+Oblasti a území: –
+Terén: Oblasti a území
+Hranice: Oblasti a území, Terén
+Sídla: Oblasti a území
+Opevnění: Sídla
+Ovládnutí sídla: Sídla
+Verbovací oblasti: Oblasti a území
+Body Stínu: Ovládnutí sídla, Opevnění
+Výhra Stínu: Body Stínu
+Výhra Svobodných národů: Dvě strany, Body Stínu
+
+## Kostra kola
+Kostra kola: Dvě strany
+Obnova: Kostra kola
+Aktivace generálů: Kostra kola
+Osud: Aktivace generálů
+Žetony osudu: Osud
+Zvláštní žetony osudu: Žetony osudu
+Karta osudu: Žetony osudu
+Připravené postavy: Osud
+Velení Stínu: Kostra kola
+Kolo akcí: Kostra kola
+Konec kola: Kostra kola, Výhra Stínu
+
+## Akční kostky
+Počet kostek: Obnova
+Kostka navíc: Počet kostek, Sídla
+Postava: Kolo akcí
+Armáda: Kolo akcí
+Shromáždění: Kolo akcí
+Shromáždění nebo Armáda: Armáda, Shromáždění
+Událost: Kolo akcí
+Vůle Západu: Kolo akcí
+Oko bez víček: Kolo akcí
+Stěny kostek: Armáda, Vůle Západu
+Použití kostky: Kolo akcí
+Vynechání akce: Použití kostky
+Zbylé akce: Použití kostky
+
+## Karty
+Dva druhy karet: Obnova
+Zahrání karty: Dva druhy karet, Událost
+Požadavek karty: Zahrání karty
+Limit ruky: Dva druhy karet
+Karty na stole: Zahrání karty, Limit ruky
+Vyčerpané balíčky: Dva druhy karet
+
+## Armády a pohyb
+Složení armády: Oblasti a území
+Limit jednotek: Složení armády, Verbovací oblasti
+Velení: Složení armády
+Žetony velení: Velení, Aktivace generálů, Velení Stínu
+Pohyb armády: Složení armády, Terén
+Rozdělení armády: Pohyb armády, Velení
+Sloučení armád: Pohyb armády, Limit jednotek
+Pohyb o více oblastí: Pohyb armády, Postava
+
+## Verbování a sešikování
+Žetony rekrutace: Shromáždění, Sídla, Verbovací oblasti
+Chybějící figurka: Žetony rekrutace
+Nepřítel v oblasti žetonu: Žetony rekrutace, Ovládnutí sídla
+Přebytek po verbování: Žetony rekrutace, Limit jednotek
+Sešikování: Shromáždění, Složení armády
+Přehoz při sešikování: Sešikování, Velení
+Horské průsmyky: Pohyb armády, Oko bez víček
+Jednosměrný průsmyk: Horské průsmyky
+
+## Boj
+Kdy se bojuje: Pohyb armády, Armáda, Postava, Oko bez víček
+Výhoda terénu: Kdy se bojuje, Terén
+Karty do boje: Kdy se bojuje, Dva druhy karet
+Kolo boje: Kdy se bojuje
+Manévr: Kolo boje, Karty do boje
+Hod: Kolo boje
+Cílové číslo: Hod
+Těžší útok: Cílové číslo, Opevnění, Hranice
+Černé kostky: Manévr, Hod
+Přehoz za velení: Hod, Velení
+Poškození: Cílové číslo
+Ztráty: Poškození
+Povinné ztráty: Ztráty
+Zničení armády: Ztráty
+Ukončení útoku: Kolo boje
+Postup po boji: Ukončení útoku
+Kombinovaný útok: Kdy se bojuje, Armáda
+Detaily kombinovaného útoku: Kombinovaný útok, Výhoda terénu, Těžší útok
+
+## Ústup a opevnění
+Ústup: Ukončení útoku, Manévr
+Útěk: Ústup, Ztráty
+Kam ustoupit: Ústup, Hranice
+Nucený ústup: Kam ustoupit
+Karta přeskupení: Manévr
+Obrana v opevnění: Opevnění, Poškození
+Prolomení: Obrana v opevnění
+Trvalé poškození: Obrana v opevnění
+
+## Postavy a zvláštní jednotky
+Postavy v armádě: Složení armády
+Přivedení postavy: Připravené postavy, Použití kostky
+Generálové: Aktivace generálů, Postavy v armádě
+Dosahové pravítko: Generálové, Hranice
+Bilbo: Přivedení postavy
+Pán orlů: Přivedení postavy, Generálové
+Útok orlů: Pán orlů, Shromáždění
+Medděd: Přivedení postavy, Kostka navíc
+Medděd v pohybu: Medděd, Vůle Západu
+Medděd v boji: Medděd, Přehoz za velení
+Bolg: Přivedení postavy, Žetony rekrutace
+Bolgova stráž: Bolg, Poškození
+Bolgovy posily: Bolg, Sídla
+Netopýři: Velení Stínu, Shromáždění
+Upíří útok netopýrů: Netopýři, Manévr
+
+## Až přijde řada
+Schopnosti jednotek: Manévr, Černé kostky
+Trpasličí schopnosti: Schopnosti jednotek
+Velcí skřeti: Schopnosti jednotek
+Schopnosti generálů: Generálové

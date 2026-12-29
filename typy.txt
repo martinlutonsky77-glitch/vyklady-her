@@ -18,12 +18,14 @@ avalon-the-riven-veil: uzemi
 azul: dlazdice, rodinne
 beyond-the-sun: euro, delnici
 bitoku: euro, delnici, kostky
+bitva-peti-armad-the-battle-of-five-armies: uzemi, kostky, karty, hrdinove
 block-and-key: dlazdice, rodinne
 bomb-busters: koop, dedukce, rodinne
 bus: euro, delnici
 cabo-kabo: karty, rodinne
 cacao: dlazdice, rodinne
 call-to-adventure: karty, pribeh, rodinne
+carodejnice: karty
 cartographers-kartografove: dlazdice, rodinne
 castle-combo-hradni-devatero: karty, rodinne
 caverna: euro, delnici, dlazdice
@@ -45,7 +47,6 @@ cryo: euro, delnici
 cthulhu-i-smrt-muze-zemrit: koop, hrdinove, kostky
 cthulhu-temne-casy: tajne, rodinne
 cyclades: uzemi
-carodejnice: karty
 darkest-night: koop, hrdinove, kostky
 darklight-memento-mori: koop, pribeh, hrdinove
 dead-reckoning: uzemi, balicek
@@ -75,13 +76,13 @@ ethnos: karty, uzemi, rodinne
 euphoria-cestou-k-lepsi-dystopii: delnici, euro, kostky
 everdell-divukraj: euro, delnici, karty
 everrain: koop, pribeh, hrdinove
-fallout: pribeh, hrdinove, tajne
 fallout-shelter-deskova-hra: delnici, rodinne
+fallout: pribeh, hrdinove, tajne
 fateforge-chronicles-of-kaan: koop, pribeh, hrdinove, kostky
 gaia-project: euro
+galactic-era: uzemi
 gizmos: euro, karty, rodinne
 gloom-of-kilforth: koop, hrdinove, karty
-galactic-era: uzemi
 guards-of-atlantis-ii: uzemi, hrdinove
 hadrianuv-val-hadrian-s-wall: euro
 harmonies: dlazdice, rodinne
@@ -106,11 +107,13 @@ imperium-legendy-imperium-legends: balicek, karty
 imperium-obzory-imperium-horizons: balicek, karty
 isofarian-guard: koop, pribeh, hrdinove
 iss-vanguard: koop, pribeh, kostky
+its-a-wonderful-world-svet-divu: karty, euro
 kaskadie-cascadia: dlazdice, rodinne
 key-enigma-kalinasu-adventure: koop, pribeh, dedukce
 kingdom-rush-trhlina-v-case: koop, pribeh, dlazdice, hrdinove
 kingdoms-forlorn-dragons-devils-and-kings: koop, pribeh, hrdinove
 kralovstvi-valerie: euro, karty, kostky, rodinne
+kraluv-odkaz-kingdom-legacy: karty, balicek, pribeh, euro
 kryci-jmena-duet-codenames-duet: koop, dedukce, rodinne
 kvedlalove-z-kvedlinburku-the-quacks-of-quedlinburg: rodinne
 league-of-dungeoneers: koop, pribeh, hrdinove, kostky
@@ -118,16 +121,16 @@ letopisy-zapadniho-kralovstvi: euro, delnici, koop, pribeh
 lobotomy-2-manhunt: koop, hrdinove, kostky
 lords-of-waterdeep: euro, delnici, rodinne
 mage-knight-ultimatni-edice-ultimate-edition: hrdinove, balicek
-mars-teraformace-terraforming-mars: euro, karty
 mars-teraformace-expedice-ares: karty, euro
+mars-teraformace-terraforming-mars: euro, karty
 marvel-champions-the-card-game: koop, hrdinove, karty
-massive-darkness: koop, hrdinove, kostky
 massive-darkness-2-hellscape: koop, hrdinove, kostky
+massive-darkness: koop, hrdinove, kostky
 maximum-apocalypse: koop, hrdinove, karty
 mechs-vs-minions: koop, pribeh, karty, rodinne
 meeples-monsters: euro, hrdinove
-merchants-of-the-dark-road: euro, kostky
 merchants-of-magick-a-set-a-watch-tale: euro, kostky, rodinne
+merchants-of-the-dark-road: euro, kostky
 mice-and-mystics: koop, pribeh, hrdinove, rodinne
 middara-unintentional-malum-act-1: koop, pribeh, hrdinove
 ministry-of-lost-things-case-2-finders-keypers: koop, pribeh, dedukce
@@ -139,8 +142,8 @@ na-ploutvich: rodinne, karty, euro
 na-vlnach-neznama-forgotten-waters: koop, pribeh, tajne, rodinne
 nanolith: koop, pribeh, hrdinove
 nekojima: rodinne
-nemesis: hrdinove, tajne
 nemesis-retaliation: hrdinove, tajne
+nemesis: hrdinove, tajne
 nezastavitelni-unstoppable: balicek, hrdinove
 nidavellir: karty, rodinne
 oathsworn-into-the-deepwood: koop, pribeh, hrdinove
@@ -157,8 +160,8 @@ papirove-doupe-paper-dungeons: kostky, hrdinove, rodinne
 parky-parks: euro, rodinne
 pina-kostkada-pina-coladice: kostky, rodinne
 pirati-z-maracaiba: euro, karty
-posledni-holka-final-girl: hrdinove, karty, kostky
 port-royal-big-box: karty, rodinne
+posledni-holka-final-girl: hrdinove, karty, kostky
 priseri-hrdinum-vstup-zakazan-keep-the-heroes-out: koop, balicek, hrdinove
 project-elite: koop, hrdinove, kostky
 pustina-outlive: euro, delnici
@@ -177,9 +180,9 @@ rumble-in-the-dungeon: tajne, rodinne
 sagrada: kostky, dlazdice, rodinne
 seas-of-havoc: uzemi, balicek
 secrets-of-the-lost-station: koop, pribeh, hrdinove
-set-a-watch: koop, hrdinove, kostky
 set-a-watch-forsaken-isles: koop, hrdinove, kostky
 set-a-watch-swords-of-the-coin: koop, hrdinove, kostky
+set-a-watch: koop, hrdinove, kostky
 seti-patrani-po-mimozemske-inteligenci: euro, karty
 shadow-kingdoms-of-valeria: euro, kostky
 shadowrun-crossfire: koop, balicek
@@ -190,8 +193,8 @@ sky-team: koop, kostky, rodinne
 skytear-horde: koop, hrdinove, karty
 slay-the-spire-deskova-hra: koop, hrdinove, balicek
 small-world: uzemi, rodinne
-spici-bohove-sleeping-gods: koop, pribeh
 spici-bohove-pod-neznamym-nebem: koop, pribeh
+spici-bohove-sleeping-gods: koop, pribeh
 spirit-island: koop, uzemi, karty
 splendor-duel: karty, rodinne
 star-trek-captain-s-chair: balicek, karty
@@ -204,15 +207,16 @@ stars-of-akarios: koop, pribeh, hrdinove
 stiny-zapadu-corps-of-discovery: koop, dedukce
 stonespine-architects-architekti-skalisteho-hrbetu: karty, dlazdice, rodinne
 strazci-nove-zeme-earthborne-rangers: koop, pribeh, karty
-its-a-wonderful-world-svet-divu: karty, euro
-sword-sorcery: koop, pribeh, hrdinove, kostky
 sword-sorcery-ancient-chronicles: koop, hrdinove, pribeh, kostky
+sword-sorcery: koop, pribeh, hrdinove, kostky
 tainted-grail-pad-avalonu-the-fall-of-avalon: koop, pribeh, hrdinove, karty
 tajuplne-rise-fantasy-realms: karty, rodinne
 teotihuacan-city-of-gods: euro, delnici, kostky
+terrorscape: dedukce, hrdinove
 the-7th-citadel: koop, pribeh
 the-adventures-of-conan: hrdinove, kostky
 the-bad-karmas-and-the-curse-of-the-zodiac: koop, pribeh, hrdinove
+the-cats-of-mont-saint-michel: koop, pribeh, hrdinove, kostky
 the-elder-scrolls-zrada-v-druhem-veku: koop, pribeh, hrdinove, kostky
 the-guild-of-merchant-explorers: dlazdice, rodinne
 the-initiative-iniciativa: koop, pribeh, dedukce, rodinne
@@ -235,6 +239,7 @@ turing-machine: dedukce
 twice-as-clever: kostky, rodinne
 twilight-imperium-4-edice: uzemi, tajne
 tyrants-of-the-underdark: balicek, uzemi
+udoli-vecnosti-the-vale-of-eternity: karty, rodinne
 unlock-unikova-dobrodruzstvi-escape-adventures: koop, dedukce, rodinne
 v-commandos-v-sabotage: koop, uzemi
 valka-o-prsten-war-of-the-ring-2-edice: uzemi, kostky, karty

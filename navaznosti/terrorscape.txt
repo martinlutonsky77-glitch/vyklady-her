@@ -1,0 +1,149 @@
+# Terrorscape: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra
+Téma hry: –
+Počet hráčů: Téma hry
+Výhra zabijáka: Téma hry
+Výhra přeživších: Téma hry
+Kostra hry: Výhra zabijáka, Výhra přeživších
+Kolo v přehledu: přeživší = Přeživší: Kostra hry
+Kolo v přehledu: zabiják = Zabiják: Kostra hry
+
+## Mapa a skrývání
+Dvě mapy za zástěnou: Téma hry
+Lokace a zóny: Dvě mapy za zástěnou
+Sousední lokace: Lokace a zóny
+Speciální lokace: Lokace a zóny
+Pravdivé informace od zabijáka: Dvě mapy za zástěnou
+Porady přeživších: Dvě mapy za zástěnou
+
+## Tah přeživších
+Průběh tahu přeživších: Kostra hry
+Začátek tahu přeživších: Průběh tahu přeživších
+Jedna akce za přeživšího: Průběh tahu přeživších
+Pohyb: Jedna akce za přeživšího, Sousední lokace
+Odstranění strachu: Jedna akce za přeživšího
+Speciální akce: Jedna akce za přeživšího
+Odstranění barikády: Jedna akce za přeživšího, Porady přeživších
+Oprava vysílačky: Jedna akce za přeživšího, Speciální lokace
+Prohledávání lokace: Jedna akce za přeživšího, Speciální lokace
+Zákaz u zabijáka: Oprava vysílačky, Prohledávání lokace
+Oprava jednou za kolo: Oprava vysílačky
+Bedna s nářadím: Oprava vysílačky
+Prázdný balíček prohledávání: Prohledávání lokace
+Klíče: Prohledávání lokace, Výhra přeživších
+Limit inventáře: Prohledávání lokace
+Trvalé a jednorázové předměty: Speciální akce
+Hlučný předmět: Prohledávání lokace
+Mimořádné akce: Jedna akce za přeživšího
+Předávání předmětů: Jedna akce za přeživšího
+Objev: Průběh tahu přeživších
+Prázdný balíček objevů: Objev
+Klíče v balíčku objevů: Objev, Klíče
+Hlášení hluku: Porady přeživších
+Petarda: Hlášení hluku
+Strach: Jedna akce za přeživšího
+Třetí strach: Strach, Hlášení hluku
+
+## Tah zabijáka
+Průběh tahu zabijáka: Kostra hry
+Zabijákova příprava: Průběh tahu zabijáka
+Rychlé karty: Průběh tahu zabijáka
+Speciální karta nebo dvě akce: Průběh tahu zabijáka
+Pomalá karta: Průběh tahu zabijáka
+Dobrání karet: Průběh tahu zabijáka
+Cena karty: Rychlé karty
+Celý efekt karty: Rychlé karty
+Síla zabijáka: Výhra zabijáka
+Postup na vyšší úroveň: Dobrání karet, Síla zabijáka
+Pohyb zabijáka: Speciální karta nebo dvě akce, Sousední lokace
+Plížení: Pohyb zabijáka
+Prohledání: Speciální karta nebo dvě akce
+Vnímání: Lokace a zóny, Rychlé karty
+Barikáda: Pohyb zabijáka
+Dosah: Sousední lokace
+Objevení po plížení: Plížení, Prohledání
+
+## Střetnutí
+Vznik střetnutí: Prohledání
+Útočná karta: Vznik střetnutí, Síla zabijáka
+Volba obránce: Vznik střetnutí
+Předmět k obraně: Volba obránce
+Hod obrannými kostkami: Volba obránce, Strach
+Past přeživších: Hod obrannými kostkami
+Úspěšná obrana: Hod obrannými kostkami, Síla zabijáka
+Neúspěšná obrana: Hod obrannými kostkami, Síla zabijáka
+Zranění a vyřazení: Neúspěšná obrana
+Úprk po střetnutí: Vznik střetnutí
+Konec tahu po střetnutí: Vznik střetnutí, Dobrání karet
+
+## Konec hry
+Útěk hlavním východem: Klíče, Začátek tahu přeživších
+Útěk skrytým východem: Útěk hlavním východem
+Volání o pomoc: Oprava vysílačky
+Příchod záchrany: Volání o pomoc, Začátek tahu přeživších
+
+## Postavy
+Anna Kubricková: Vnímání, Hlučný předmět
+Johnson Nispel: Limit inventáře, Bedna s nářadím
+Marco Carven: Speciální akce
+William Hooper: Speciální akce, Hod obrannými kostkami
+Sophia Scottová: Speciální akce, Speciální lokace
+Řezník: Postup na vyšší úroveň
+Vrah: Postup na vyšší úroveň, Objevení po plížení
+Spektra: Postup na vyšší úroveň, Strach
+
+## Po první hře
+Shrnutí: Kostra hry, Vznik střetnutí
+Konkrétní předměty: Trvalé a jednorázové předměty
+Láhev přes barikádu: Mimořádné akce, Barikáda
+Prastarý amulet: Zranění a vyřazení
+Léčení: Zranění a vyřazení
+Odhazovací hromádky: Dobrání karet
+
+## Varianty
+Karty vlastností: Počet hráčů
+Rozdílné cesty: Výhra přeživších
+Rozdílné cesty, objev a hluk: Rozdílné cesty, Objev
+Rozdílné cesty, vyřazení: Rozdílné cesty, Zranění a vyřazení
+Plán pro přežití: Objev
+Dokončený plán: Plán pro přežití
+
+## Rozšíření
+Co přidávají: Kostra hry
+
+## Zvířecí pudy
+Rozšíření Zvířecí pudy: Kostra hry
+Kufr na Chatě: Objev, Mimořádné akce
+Zabijákův průchod: Pohyb zabijáka, Plížení
+Truhly proti Vlkodlakovi: Mimořádné akce, Hod obrannými kostkami
+Citlivý sluch Vlkodlaka: Hlášení hluku
+Lovkyniny pasti: Pohyb, Porady přeživších
+Druhy pastí: Lovkyniny pasti
+
+## Z jiného světa
+Rozšíření Z jiného světa: Kostra hry
+Lékárnička: Speciální akce, Léčení
+Sterilní sál a barikáda: Pohyb, Hlášení hluku
+Škrtivka: Speciální akce, Barikáda
+Neidentifikovaný: Postup na vyšší úroveň
+
+## Oživlé sochy
+Rozšíření Oživlé sochy: Kostra hry
+Padací mříž: Mimořádné akce, Pohyb zabijáka
+Ulička se sochami: Pohyb, Strach
+Profesor George: Bedna s nářadím, Dosah
+Čtyři sochy: Průběh tahu zabijáka, Zákaz u zabijáka
+Znehybnění sochy: Čtyři sochy, Speciální akce
+
+## Tlející masa
+Rozšíření Tlející masa: Kostra hry
+Zával chodeb: Postup na vyšší úroveň, Pohyb
+Artefakty: Mimořádné akce, Prohledávání lokace
+Královna a zombie: Prohledání, Síla zabijáka
+Kuše: Speciální akce, Královna a zombie
+Otrava: Zranění a vyřazení, Léčení
+Ophelia: Strach, Hod obrannými kostkami

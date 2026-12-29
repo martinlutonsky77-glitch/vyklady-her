@@ -1,0 +1,151 @@
+# Terrorscape: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava
+E = Začátek tahu přeživších
+A = Akce přeživších
+O = Objev a hlášení
+T = Tah zabijáka
+S = Střetnutí
+K = Konec hry
+
+## Čím: Co řeším
+M = Pohyb a mapa
+H = Hluk a skrývání
+I = Předměty a klíče
+K = Karty zabijáka
+B = Boj a zdraví
+V = Výhra a průběh
+
+## Kdo: Strana
+E = Přeživší
+Z = Zabiják
+
+## Rozšíření
+V1 = Karty vlastností
+V2 = Rozdílné cesty
+V3 = Plán pro přežití
+R1 = Zvířecí pudy
+R2 = Z jiného světa
+R3 = Oživlé sochy
+R4 = Tlející masa
+
+## Pravidla
+Téma hry: 0 | V | E Z
+Počet hráčů: 0 | V | E Z
+Výhra zabijáka: K S | V B | Z
+Výhra přeživších: K | V I | E
+Kostra hry: E T | V | E Z
+Kolo v přehledu: přeživší: E | V | E
+Kolo v přehledu: zabiják: T | V | Z
+Dvě mapy za zástěnou: 0 | M H | E Z
+Lokace a zóny: 0 A T | M | E Z
+Sousední lokace: A T | M | E Z
+Speciální lokace: A | M I | E
+Pravdivé informace od zabijáka: T | H | Z
+Porady přeživších: E A T | H | E
+Průběh tahu přeživších: E A O | V | E
+Začátek tahu přeživších: E | H V | E
+Jedna akce za přeživšího: A | M I | E
+Pohyb: A | M | E
+Odstranění strachu: A | B | E
+Speciální akce: A | I | E
+Odstranění barikády: A | M | E
+Oprava vysílačky: A | V H | E
+Prohledávání lokace: A | I | E
+Zákaz u zabijáka: A | M V | E
+Oprava jednou za kolo: A | V | E
+Bedna s nářadím: A | I V H | E
+Prázdný balíček prohledávání: A | I | E
+Klíče: A O | I V | E
+Limit inventáře: A O | I | E
+Trvalé a jednorázové předměty: A S | I | E
+Hlučný předmět: A O | H I | E
+Mimořádné akce: A | I | E
+Předávání předmětů: A | I | E
+Objev: O | I | E
+Prázdný balíček objevů: O | I V | E
+Klíče v balíčku objevů: O | I V | E
+Hlášení hluku: O | H | E
+Petarda: A O | H I | E
+Strach: A T S | B | E Z
+Třetí strach: A T | B H | E
+Průběh tahu zabijáka: T | V K | Z
+Zabijákova příprava: 0 | K | Z
+Rychlé karty: T | K | Z
+Speciální karta nebo dvě akce: T | K M | Z
+Pomalá karta: T | K | Z
+Dobrání karet: T | K | Z
+Cena karty: T S | K | Z
+Celý efekt karty: T | K | Z
+Síla zabijáka: T S | B | E Z
+Postup na vyšší úroveň: T S | K B | Z
+Pohyb zabijáka: T | M | Z
+Plížení: T | M H | Z
+Prohledání: T | H M | Z E
+Vnímání: T | H K | Z E
+Barikáda: T | M K | Z
+Dosah: T | M | Z
+Objevení po plížení: T | M H | Z
+Vznik střetnutí: T S | B H | E Z
+Útočná karta: S | K B | Z
+Volba obránce: S | B | E
+Předmět k obraně: S | I B | E
+Hod obrannými kostkami: S | B | E
+Past přeživších: S | I B | E
+Úspěšná obrana: S | B K | E Z
+Neúspěšná obrana: S | B | E Z
+Zranění a vyřazení: S K | B V | E Z
+Úprk po střetnutí: S | M | E
+Konec tahu po střetnutí: S T | K | Z
+Útěk hlavním východem: E K | V M | E
+Útěk skrytým východem: E K | V M I | E
+Volání o pomoc: A K | V | E
+Příchod záchrany: E K | V | E
+Anna Kubricková: A T | H | E
+Johnson Nispel: A | I V | E
+Marco Carven: 0 A | I B | E
+William Hooper: A S | M B H | E
+Sophia Scottová: 0 A | M I | E
+Řezník: 0 T S | K B | Z
+Vrah: 0 T S | K B | Z
+Spektra: 0 T S | K B | Z
+Shrnutí: 0 | V | E Z
+Konkrétní předměty: A S | I | E
+Láhev přes barikádu: A | I H | E
+Prastarý amulet: T S | I B | E
+Léčení: A | B | E
+Odhazovací hromádky: A T | K I | E Z
+Karty vlastností: 0 | K B | E Z | V1
+Rozdílné cesty: 0 K | V I | E | V2
+Rozdílné cesty, objev a hluk: O A | I H | E | V2
+Rozdílné cesty, vyřazení: S K | V B | E Z | V2
+Plán pro přežití: 0 O | V M | E | V3
+Dokončený plán: O K | V | E | V3
+Co přidávají: 0 | V M | E Z
+Rozšíření Zvířecí pudy: 0 | M | E Z | R1
+Kufr na Chatě: A | I M | E | R1
+Zabijákův průchod: T | M | Z | R1
+Truhly proti Vlkodlakovi: 0 A S | I B | E | R1
+Citlivý sluch Vlkodlaka: T | H K | Z | R1
+Lovkyniny pasti: 0 A | M H | Z E | R1
+Druhy pastí: A | B M | Z E | R1
+Rozšíření Z jiného světa: 0 | M | E Z | R2
+Lékárnička: A | I B | E | R2
+Sterilní sál a barikáda: 0 A | M H | E Z | R2
+Škrtivka: 0 A T | M K | Z E | R2
+Neidentifikovaný: 0 T | K B | Z | R2
+Rozšíření Oživlé sochy: 0 | M | E Z | R3
+Padací mříž: A T | M K | E Z | R3
+Ulička se sochami: A | M B | E | R3
+Profesor George: A O | I V | E | R3
+Čtyři sochy: 0 T | M K | Z E | R3
+Znehybnění sochy: A | M | E | R3
+Rozšíření Tlející masa: 0 | M | E Z | R4
+Zával chodeb: T | M B | Z E | R4
+Artefakty: A | I M | E | R4
+Královna a zombie: 0 T S | M B | Z | R4
+Kuše: 0 A | I B | E | R4
+Otrava: T S | B | E Z | R4
+Ophelia: A S | B | E | R4

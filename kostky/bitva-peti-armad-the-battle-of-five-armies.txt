@@ -1,0 +1,131 @@
+# Bitva pěti armád: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+0 = Příprava a cíle
+1 = 1 · Obnova
+2 = 2 · Aktivace generálů
+3 = 3 · Osud
+4 = 4 · Velení Stínu
+5 = 5 · Kolo akcí
+B = Boj
+K = 6 · Konec kola a hry
+
+## Čím: Co řeším
+K = Akční kostky
+Y = Karty
+A = Armády a jednotky
+M = Herní plán
+V = Velení a postavy
+D = Bojové kostky a poškození
+O = Osud
+C = Body a sídla
+
+## Kdo: Strana
+S = Svobodné národy
+T = Stín
+
+## Pravidla
+O čem to je: 0 | M | S T
+Dvě strany: 0 | C | S T
+Oblasti a území: 0 | M | S T
+Terén: 0 B | M | S T
+Hranice: 0 5 B | M | S T
+Sídla: 0 | C M | S T
+Opevnění: 0 B | C M | S T
+Ovládnutí sídla: 5 | C M | S T
+Verbovací oblasti: 0 5 | M A | T
+Body Stínu: K | C | T
+Výhra Stínu: K | C | T
+Výhra Svobodných národů: K | C O | S
+Kostra kola: 1 | K | S T
+Obnova: 1 | K Y | S T
+Aktivace generálů: 2 | V | S
+Osud: 3 | O | S T
+Žetony osudu: 3 | O | T
+Zvláštní žetony osudu: 3 | O | S T
+Karta osudu: 3 | O Y | S
+Připravené postavy: 3 | O V | S
+Velení Stínu: 4 | V A | T
+Kolo akcí: 5 | K | S T
+Konec kola: K | C V | S T
+Počet kostek: 1 | K | S T
+Kostka navíc: 1 | K C | S T
+Postava: 5 | K A V | S T
+Armáda: 5 | K A | S T
+Shromáždění: 5 | K A | S T
+Shromáždění nebo Armáda: 5 | K | S T
+Událost: 5 | K Y | S T
+Vůle Západu: 5 | K | S
+Oko bez víček: 5 | K A | T
+Stěny kostek: 5 | K | S
+Použití kostky: 5 | K | S T
+Vynechání akce: 5 | K | S T
+Zbylé akce: 5 | K | S T
+Dva druhy karet: 1 | Y | S T
+Zahrání karty: 5 | Y K | S T
+Požadavek karty: 5 | Y | S T
+Limit ruky: 1 5 | Y | S T
+Karty na stole: 5 | Y | S T
+Vyčerpané balíčky: 1 | Y | S T
+Složení armády: 5 | A V | S T
+Limit jednotek: 5 | A M | S T
+Velení: 5 B | A V | S T
+Žetony velení: 2 4 | V | S T
+Pohyb armády: 5 | A M | S T
+Rozdělení armády: 5 | A V | S T
+Sloučení armád: 5 | A | S T
+Pohyb o více oblastí: 5 | A V M | S T
+Žetony rekrutace: 5 | A M | S T
+Chybějící figurka: 5 | A | S T
+Nepřítel v oblasti žetonu: 5 | A M | S T
+Přebytek po verbování: 5 | A D | S T
+Sešikování: 5 | K D A | S T
+Přehoz při sešikování: 5 | D V | S T
+Horské průsmyky: 5 | A M | T
+Jednosměrný průsmyk: 5 B | A M | T
+Kdy se bojuje: B | K A | S T
+Výhoda terénu: B | M Y | S T
+Karty do boje: B | Y | S T
+Kolo boje: B | D | S T
+Manévr: B | Y | S T
+Hod: B | D A | S T
+Cílové číslo: B | D | S T
+Těžší útok: B | D M | S T
+Černé kostky: B | D Y | S T
+Přehoz za velení: B | D V | S T
+Poškození: B | D | S T
+Ztráty: B | D A | S T
+Povinné ztráty: B | D A | S T
+Zničení armády: B | A V | S T
+Ukončení útoku: B | M | S T
+Postup po boji: B | M A | S T
+Kombinovaný útok: B | A K | S T
+Detaily kombinovaného útoku: B | A M D | S T
+Ústup: B | Y M | S T
+Útěk: B | A D | S T
+Kam ustoupit: B | M A | S T
+Nucený ústup: B | M D | S T
+Karta přeskupení: B | Y | S T
+Obrana v opevnění: B | D M | S T
+Prolomení: B | D M | S T
+Trvalé poškození: B | D M | S T
+Postavy v armádě: 5 | A V | S T
+Přivedení postavy: 5 | K V | S T
+Generálové: 2 5 | V | S
+Dosahové pravítko: 5 | V M | S
+Bilbo: 5 | V D K | S
+Pán orlů: 5 | V K | S
+Útok orlů: 5 | V K D | S
+Medděd: 5 | V K | S
+Medděd v pohybu: 5 | V K M | S
+Medděd v boji: B | V D | S
+Bolg: 5 | V K A | T
+Bolgova stráž: B | V D | T
+Bolgovy posily: 5 | V K A | T
+Netopýři: 4 5 | K A | T
+Upíří útok netopýrů: B | Y D | T
+Schopnosti jednotek: B | Y D A | S T
+Trpasličí schopnosti: B | D A | S
+Velcí skřeti: B | D A | T
+Schopnosti generálů: 5 | V | S

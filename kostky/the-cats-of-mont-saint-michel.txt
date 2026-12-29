@@ -1,0 +1,124 @@
+# The Cats of Mont Saint Michel: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné); * = všechny položky strany
+
+## Kdy: Fáze hry
+P = Příprava scénáře
+I = Iniciativa
+T = Tah hrdinů
+N = Tah nepřátel
+E = Konec kola
+K = Konec scénáře
+L = La Taverne
+
+## Čím: Co řeším
+A = Akce a AP
+M = Mapa a terén
+U = Útok a zranění
+V = Výbava a karty
+H = Hrdinové a životy
+S = Scénář a kampaň
+
+## Kdo: Strana
+H = Hrdinové
+N = Nepřátelé
+S = Společně
+
+## Rozšíření
+S = Sólo
+
+## Pravidla
+Příběh a cíl kampaně: K | S | S
+Společná hra: * | S | S
+Cíl scénáře: K | S | H
+Časový limit: K | S | S
+Přednost pravidel: * | S | S
+Počet hrdinů: P | H | H
+Akční body hrdiny: P T | A | H
+Životy hrdiny: P | H | H
+Sloty na desce hrdiny: P | V | H
+Standardní příprava: P | M | S
+Balíček kořisti: P | V | S
+Výběr dovedností: P | V | H
+Oranžoví nepřátelé: P | M | N
+Malé a velké pole: * | M | S
+Sousednost: * | M | S
+Iniciativa: I | U | S
+Dva tahy stran: I | A | S
+Konec kola: E | M | S
+Písmeno na stupnici kol: E | M | N
+Obsazené pole spawnu: E | M | N
+Prázdná zásoba nepřátel: E | M | N
+Remízy: * | S | H
+Začátek tahu hrdinů: T | A | H
+Pořadí hrdinů: T | A | H
+Volné pořadí akcí: T | A | H
+Prowl: T | A M | H
+Stride: T | A M | H
+Zákaz skoku vedle nepřítele: T | M | H
+Obsazená pole: T | M | H
+Pounce: T | A M | H
+Zranitelnost po výpadu: T | U | H
+Search: T | A V | H
+Prohledání pole kořisti: T | V | H
+Vzít a odložit věci: T | A V | H
+Předání věci: T | A V | H
+Odstranění omráčení: T | A | H
+Odchod z mapy: T K | A | H
+Nabití: T | A V | H
+Blokující terén: T N | M | S
+Překážející terén: T N | M U | S
+Figury jako překážka: T N | M U | S
+Voda: T N | M | S
+Viditelnost: T N | M U | S
+Odhalení nepřítele: * | M | N
+Zakrytý žeton: * | M | N
+Postup útoku: T | A U | H
+Počítání dosahu: T N | M U | S
+Dosah 0: T N | M U | S
+Dosah 1: T N | M U | S
+Dosah 2 a víc: T N | M U | S
+Úpravy hodu: T N | U | S
+Jednička: T N | U | S
+Omráčení zásahem: T N | U | S
+Zranění zásahem: T N | U | S
+Omráčený šváb: T | U | N
+Plošný účinek: T N | U | S
+Obrana proti plošnému účinku: T N | U | S
+Střelná zbraň: T | U V | H
+Škrábnutí: * | U | H
+Přenos žetonů škrábnutí: K | U | H
+Vyčerpání karty: T | V | H
+Pořadí nepřátel: N | A | N
+Akce nepřítele: N | A U | N
+Pohyb nepřítele: N | A M | N
+Více útoků nepřítele: N | U | N
+Omráčený nepřítel: N | A | N
+Zranění hrdiny: N | U H | H
+Šváb: N | U | N
+Roj švábů: N | M | N
+Arbalétrier: N | U | N
+Les Détestables: N | U | N
+Zápach: E | U | S
+Norwegian Brown: N | U | N
+Vůdce roje: I N | A | N
+Hlavní nepřátelé: T | U | N
+Schopnosti nepřátel: N | U | N
+Kartička události: T | V | H
+Franky z kořisti: T | V | H
+Použití kořisti: T | V A | H
+Smrt hrdiny: N K | H | H
+Po scénáři: K | S | S
+Uložení kampaně: K | S | S
+Zvěsti v hostinci: L | S | S
+Léčení v hostinci: L | H | H
+Nákup v hostinci: L | V | H
+Výcvik dovedností: L | V | H
+Náhradní hrdina: L | H | H
+Opakování začátku: K | S | S
+Očíslované pasáže: * | S | S
+Dodatek ke scénáři: * | S | S
+Past a přepadení: T | V | N
+Melasa: T E | V U | H
+Sólo: P | H | H | S
+Více hráčů: P | H | H
+Neshoda ve výkladu pravidel: * | S | H

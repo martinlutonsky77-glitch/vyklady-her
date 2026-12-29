@@ -1,0 +1,124 @@
+# Údolí věčnosti: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+P = Příprava hry
+L = 1 · Lov
+A = 2 · Akce
+E = 3 · Efekty
+X = 4 · Kletby | P
+C = Konec kola
+K = Konec hry
+
+## Čím: Co řeším
+K = Karty bytostí
+D = Drahokamy
+F = Efekty karet
+O = Oblast a průběh
+B = Body
+R = Artefakty a skrýš | A
+T = Kletby a lovci | P
+
+## Kdo: Kdo hraje | Kdo hraje
+H = Hráč ve svém tahu
+V = Všichni
+Z = Začínající hráč
+S = Soupeři
+
+## Rozšíření
+A = Artefakty
+P = Prokletí
+
+## Pravidla
+Téma hry: * | B | V
+Cíl a vítězství: K | B | V
+Kostra hry: L A E K | O | V
+Karta bytosti: L A E | K | H
+Živly: L A | K | H
+Tři druhy efektů: A E | F | H
+Text na kartě: A E | F K | V
+Drahokamy: A E | D | H
+Limit drahokamů: A E | D | H
+Bez rozměňování: A | D | H
+Veřejné zásoby: A | D | V
+Změněné hodnoty: A E | D F | H
+Ruka: A | K | H
+Oblast: A E | O K | H
+Příprava hráče: P | O B | H
+Začínající hráč: P | O | Z
+Plán a balíček: P | K O | V
+Startovní skóre: P | B | V
+Bank drahokamů: P | D | V
+Nabídka karet: L | K | V
+První výběr: L | K | V Z
+Druhý výběr: L | K | V Z
+Prázdný balíček: L | K | V
+Tah ve fázi akcí: A | O | H
+Zkrocení bytosti: A | K | H
+Prodej bytosti: A | K D | H
+Prodejní ceny: A | D | H
+Prodej není z ruky: A | K D | H
+Povinné vyřešení kamenů: A | K | H
+Povolání bytosti: A | K D O | H
+Zbytečné přeplácení: A | D | H
+Snížené náklady: A | D F | H
+Okamžitý efekt: A | F | H
+Nesplnitelný efekt: A | F K | H
+Vlastní trvalý efekt: A | F | H
+Uvolnění bytosti: A | O D K | H
+Fáze efektů: E | F | V Z
+Pořadí efektů: E | F | H
+Body a ztráty: E A | B | V
+Konec kola: C | O | Z
+Konec hry: C K | B | V
+Vítěz a shoda: K | B O | V
+Šedesát bodů: E K | B | H
+Odvolání: A E | K O F | H
+Medúsa: E | F D K | H
+Uhložár: A | F K | H S
+Kawako: A | F D B | H
+Věčnost: A | F B | H
+Fénix: A | F D B | H
+Goblin: E | F B | H S
+Rusalka: A E | F K O | H
+Obsah Artefaktů: P | R | V | A
+Příprava Artefaktů: P | R K | V | A
+Výběr artefaktů do hry: P | R | V | A
+Braní artefaktu: L | R | V | A
+Druhy artefaktů: L A | R F | H | A
+Vracení artefaktu: A E | R | H | A
+Skrýš: A | K R | H | A
+Vzetí ze skrýše: A | K R | H | A
+Přidaná místa: A | O R | H | A
+Kadidelnice: A | R O K | H | A
+Píšťala krysaře: L | R K | H | A
+Sedmimílové boty: L | R K | H | A
+Thovtova kniha: A | R D | H | A
+Klenot Kukulkána: A | R D K | H | A
+Prsten přání: A | R F | H | A
+Hádova přilba: A | R O D | H | A
+Ostatní artefakty: L A | R | H | A
+Přísné placení: A | D | H | A
+Pevné náklady: A | D F | H | A
+Trvalé efekty uprostřed akce: A E | F | H | A
+Odhození z oblasti: A E | O K F | H | A
+Konec s Artefakty: C K | B | V | A
+Jen nové karty: P | K | V | A
+Obsah Prokletí: P | T | V | P
+Příprava Prokletí: P | T K | V | P
+Destička lovce: P | T | V | P
+Lovci pro první hru: P | T | H | P
+Schopnosti lovce: A E | T F | H | P
+Prokletá bytost: A | T K | H | P
+Pořadí povolání: A | T F D | H | P
+Rozbití talismanu: A | T D | H | P
+Obnovení talismanu: A E | T F | H | P
+Odhozená prokletá karta: A E | T K | H | P
+Prokletá karta do ruky: A E | T K | H | P
+Fáze kleteb: X | T | V | P
+Zhojená bytost: X | T O B | H | P
+Bodování Prokletí: K | T B | V | P
+Dočasný přebytek drahokamů: A E | D F | H | P
+Prázdná místa: A E | O F | H | P
+Kolik až chcete: A E | F | H | P
+Obě rozšíření: P K | T R B | V | A P

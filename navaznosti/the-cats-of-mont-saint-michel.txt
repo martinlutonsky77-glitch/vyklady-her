@@ -1,0 +1,118 @@
+# The Cats of Mont Saint Michel: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+# Texty se berou ze záložky Výklad.
+
+## Základ
+Příběh a cíl kampaně: –
+Společná hra: Příběh a cíl kampaně
+Cíl scénáře: Příběh a cíl kampaně
+Časový limit: Cíl scénáře
+Přednost pravidel: –
+
+## Příprava scénáře
+Počet hrdinů: Společná hra
+Akční body hrdiny: Počet hrdinů
+Životy hrdiny: Počet hrdinů
+Sloty na desce hrdiny: Počet hrdinů
+Standardní příprava: Cíl scénáře
+Balíček kořisti: Standardní příprava
+Výběr dovedností: Sloty na desce hrdiny
+Oranžoví nepřátelé: Standardní příprava
+
+## Mapa a kolo
+Malé a velké pole: –
+Sousednost: Malé a velké pole
+Iniciativa: Cíl scénáře
+Dva tahy stran: Iniciativa
+Konec kola: Dva tahy stran, Časový limit
+Písmeno na stupnici kol: Konec kola, Standardní příprava
+Obsazené pole spawnu: Písmeno na stupnici kol
+Prázdná zásoba nepřátel: Písmeno na stupnici kol
+Remízy: –
+
+## Tah hrdinů
+Začátek tahu hrdinů: Dva tahy stran
+Pořadí hrdinů: Začátek tahu hrdinů, Počet hrdinů
+Volné pořadí akcí: Akční body hrdiny, Pořadí hrdinů
+Prowl: Volné pořadí akcí, Sousednost
+Stride: Prowl, Malé a velké pole
+Zákaz skoku vedle nepřítele: Stride
+Obsazená pole: Prowl
+Pounce: Stride
+Zranitelnost po výpadu: Pounce
+Search: Volné pořadí akcí, Standardní příprava
+Prohledání pole kořisti: Search, Balíček kořisti
+Vzít a odložit věci: Sloty na desce hrdiny, Volné pořadí akcí
+Předání věci: Vzít a odložit věci, Sousednost
+Odstranění omráčení: Volné pořadí akcí
+Odchod z mapy: Volné pořadí akcí, Cíl scénáře
+Nabití: Volné pořadí akcí
+
+## Terén a viditelnost
+Blokující terén: Malé a velké pole
+Překážející terén: Blokující terén
+Figury jako překážka: Překážející terén
+Voda: Blokující terén, Akční body hrdiny
+Viditelnost: Blokující terén
+Odhalení nepřítele: Viditelnost, Standardní příprava
+Zakrytý žeton: Odhalení nepřítele
+
+## Útok
+Postup útoku: Viditelnost, Volné pořadí akcí
+Počítání dosahu: Postup útoku
+Dosah 0: Počítání dosahu, Sousednost
+Dosah 1: Dosah 0
+Dosah 2 a víc: Dosah 1
+Úpravy hodu: Postup útoku, Překážející terén
+Jednička: Úpravy hodu
+Omráčení zásahem: Postup útoku
+Zranění zásahem: Postup útoku
+Omráčený šváb: Omráčení zásahem
+Plošný účinek: Postup útoku, Malé a velké pole
+Obrana proti plošnému účinku: Plošný účinek, Voda
+Střelná zbraň: Postup útoku, Nabití
+Škrábnutí: Postup útoku
+Přenos žetonů škrábnutí: Škrábnutí
+Vyčerpání karty: Začátek tahu hrdinů
+
+## Tah nepřátel
+Pořadí nepřátel: Dva tahy stran
+Akce nepřítele: Pořadí nepřátel, Viditelnost, Počítání dosahu
+Pohyb nepřítele: Akce nepřítele, Sousednost
+Více útoků nepřítele: Akce nepřítele, Omráčení zásahem
+Omráčený nepřítel: Akce nepřítele, Omráčení zásahem
+Zranění hrdiny: Zranění zásahem, Životy hrdiny
+Šváb: Pohyb nepřítele, Zranění hrdiny
+Roj švábů: Šváb
+Arbalétrier: Akce nepřítele
+Les Détestables: Akce nepřítele, Omráčení zásahem
+Zápach: Les Détestables, Konec kola
+Norwegian Brown: Akce nepřítele
+Vůdce roje: Norwegian Brown, Iniciativa
+Hlavní nepřátelé: Omráčení zásahem
+Schopnosti nepřátel: Akce nepřítele
+
+## Kořist, smrt a kampaň
+Kartička události: Prohledání pole kořisti
+Franky z kořisti: Kartička události
+Použití kořisti: Prohledání pole kořisti
+Smrt hrdiny: Životy hrdiny, Zranění hrdiny
+Po scénáři: Cíl scénáře
+Uložení kampaně: Po scénáři
+Zvěsti v hostinci: Po scénáři
+Léčení v hostinci: Zvěsti v hostinci, Životy hrdiny
+Nákup v hostinci: Zvěsti v hostinci, Franky z kořisti
+Výcvik dovedností: Nákup v hostinci, Výběr dovedností
+Náhradní hrdina: Smrt hrdiny, Zvěsti v hostinci
+Opakování začátku: Po scénáři
+
+## Během hry
+Očíslované pasáže: Cíl scénáře
+Dodatek ke scénáři: Očíslované pasáže
+Past a přepadení: Kartička události
+Melasa: Použití kořisti, Konec kola
+
+## Sólo a více hráčů
+Sólo: Počet hrdinů, Akční body hrdiny
+Více hráčů: Počet hrdinů
+Neshoda ve výkladu pravidel: Přednost pravidel

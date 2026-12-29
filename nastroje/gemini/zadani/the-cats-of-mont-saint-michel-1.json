@@ -1,0 +1,39 @@
+{
+  "hra": "The Cats of Mont Saint Michel",
+  "styl": "teplá ilustrace ve stylu dobrodružné knihy z Francie konce 18. století, kočičí hrdinové v kabátcích, kamenné opatství, noc a svíčky, pergamenové barvy, stůl s otevřenou kroužkovou knihou, na které je mapa z čtvercové mřížky",
+  "rekvizity": "dva kočičí hrdinové (šedý kocour s kordem v tmavém kabátci a světlá kočka v plášti s holí), velcí hnědí švábi jako nepřátelé, otevřená kroužková kniha s mapou kuchyně rozdělenou na čtvercovou mřížku, dvě dvanáctistěnné kostky, kulaté žetony",
+  "povolene": "písmeno S na políčku stupnice",
+  "alt": "Komiks The Cats of Mont Saint Michel – první kolo: příprava kuchyně, iniciativa, Stride, Search, pohyb švábů a posun stupnice kol",
+  "komiks": [
+    {
+      "nadpis": "Ranní hlídka",
+      "videt": "Otevřená kniha s mapou kuchyně; dva kočičí hrdinové stojí jako figurky na kraji mapy, na vzdálených polích sedí dva švábi.",
+      "veta": "Dva kočičí hrdinové vyrážejí na hlídku do kuchyně, kde už lezou švábi."
+    },
+    {
+      "nadpis": "Iniciativa",
+      "videt": "Ruka hráče hází dvě dvanáctistěnné kostky různých barev vedle knihy.",
+      "veta": "Hodíte dvě kostky, vermin si odečte 4 a tentokrát začínají hrdinové."
+    },
+    {
+      "nadpis": "Stride",
+      "videt": "Kocour s kordem přeskočí z jednoho malého pole mřížky na pole vedlejšího velkého čtverce, blízko kulatého žetonu s mečem.",
+      "veta": "První hrdina udělá Stride a přiskočí k žetonu kořisti."
+    },
+    {
+      "nadpis": "Search",
+      "videt": "Kocour u kulatého žetonu otevírá dřevěnou bednu a drží kartu s obrázkem zbraně bez textu.",
+      "veta": "Potom udělá Search za 2 AP, vezme si kartu a odebere jeden Loot token."
+    },
+    {
+      "nadpis": "Švábi",
+      "videt": "Dva švábi se plazí o jedno malé pole blíž ke kočkám.",
+      "veta": "V tahu vermin se každý šváb posune o 1 pole k nejbližšímu hrdinovi."
+    },
+    {
+      "nadpis": "Konec kola",
+      "videt": "Ruka posouvá malý žeton po řadě políček pod mapou, na jednom z dalších políček je písmeno S.",
+      "veta": "Na konci kola posunete Round Track marker o jedno políčko dál."
+    }
+  ]
+}

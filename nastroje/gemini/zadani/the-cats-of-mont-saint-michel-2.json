@@ -1,0 +1,34 @@
+{
+  "hra": "The Cats of Mont Saint Michel",
+  "styl": "teplá ilustrace ve stylu dobrodružné knihy z Francie konce 18. století, kočičí hrdinové v kabátcích, kamenné opatství, noc a svíčky, pergamenové barvy, stůl s otevřenou kroužkovou knihou, na které je mapa z čtvercové mřížky",
+  "rekvizity": "dva kočičí hrdinové (šedý kocour s kordem v tmavém kabátci a světlá kočka v plášti s holí), velcí hnědí švábi jako nepřátelé, otevřená kroužková kniha s mapou kuchyně rozdělenou na čtvercovou mřížku, dvě dvanáctistěnné kostky, kulaté žetony",
+  "alt": "Schéma kola The Cats of Mont Saint Michel: iniciativa, tah hrdinů, tah vermin a konec kola",
+  "schema": {
+    "nadpis": "Jedno kolo",
+    "usporadani": "čtyři rámečky vedle sebe v jedné řadě zleva doprava",
+    "ramecky": [
+      {
+        "nadpis": "Iniciativa",
+        "text": "Hodíte dvě kostky a vermin si od svého hodu odečte 4.",
+        "videt": "dvě dvanáctistěnné kostky různých barev"
+      },
+      {
+        "nadpis": "Tah hrdinů",
+        "text": "Každý hrdina utratí své AP za pohyb, Search, Attack a další akce.",
+        "videt": "kočičí hrdina s kordem"
+      },
+      {
+        "nadpis": "Tah vermin",
+        "text": "Každý nepřítel zaútočí, pokud má cíl, a jinak se pohne k nejbližší kočce.",
+        "videt": "šváb a krysa"
+      },
+      {
+        "nadpis": "Konec kola",
+        "text": "Posune se Round Track marker a na písmenu vzniknou noví nepřátelé.",
+        "videt": "žeton na řadě políček"
+      }
+    ],
+    "sipky": "přesně 3 šipky: z Iniciativy do Tahu hrdinů, z Tahu hrdinů do Tahu vermin, z Tahu vermin do Konce kola; žádné jiné šipky",
+    "poznamka": "Když vermin vyhraje iniciativu, hraje svůj tah jako první."
+  }
+}

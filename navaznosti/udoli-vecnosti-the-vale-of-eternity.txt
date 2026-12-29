@@ -1,0 +1,114 @@
+# Údolí věčnosti: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra hry
+Téma hry: –
+Cíl a vítězství: Téma hry
+Kostra hry: Cíl a vítězství
+
+## Karty a drahokamy
+Karta bytosti: Téma hry
+Živly: Karta bytosti
+Tři druhy efektů: Karta bytosti, Kostra hry
+Text na kartě: Karta bytosti
+Drahokamy: Karta bytosti
+Limit drahokamů: Drahokamy
+Bez rozměňování: Drahokamy
+Veřejné zásoby: Drahokamy
+Změněné hodnoty: Drahokamy
+Ruka: Karta bytosti
+Oblast: Karta bytosti, Kostra hry
+
+## Příprava
+Příprava hráče: Téma hry
+Začínající hráč: Příprava hráče
+Plán a balíček: Živly
+Startovní skóre: Začínající hráč
+Bank drahokamů: Drahokamy
+
+## Lov
+Nabídka karet: Kostra hry, Živly
+První výběr: Nabídka karet, Začínající hráč
+Druhý výběr: První výběr
+Prázdný balíček: Nabídka karet
+
+## Fáze akcí
+Tah ve fázi akcí: Druhý výběr
+Zkrocení bytosti: Tah ve fázi akcí, Ruka
+Prodej bytosti: Tah ve fázi akcí, Drahokamy
+Prodejní ceny: Prodej bytosti, Živly
+Prodej není z ruky: Prodejní ceny, Ruka
+Povinné vyřešení kamenů: Prodej bytosti, Zkrocení bytosti
+Povolání bytosti: Zkrocení bytosti, Oblast, Drahokamy
+Zbytečné přeplácení: Povolání bytosti
+Snížené náklady: Povolání bytosti
+Okamžitý efekt: Povolání bytosti, Tři druhy efektů
+Nesplnitelný efekt: Okamžitý efekt
+Vlastní trvalý efekt: Povolání bytosti, Tři druhy efektů
+Uvolnění bytosti: Povolání bytosti
+
+## Efekty a konec hry
+Fáze efektů: Tři druhy efektů, Oblast
+Pořadí efektů: Fáze efektů
+Body a ztráty: Cíl a vítězství
+Konec kola: Fáze efektů
+Konec hry: Konec kola, Body a ztráty
+Vítěz a shoda: Konec hry, Oblast
+Šedesát bodů: Konec hry
+
+## Jednotlivé efekty
+Odvolání: Oblast, Ruka
+Medúsa: Fáze efektů, Ruka
+Uhložár: Nesplnitelný efekt
+Kawako: Vlastní trvalý efekt
+Věčnost: Okamžitý efekt, Živly
+Fénix: Zbytečné přeplácení
+Goblin: Fáze efektů, Body a ztráty
+Rusalka: Odvolání, Fáze efektů
+
+## Rozšíření Artefakty
+Obsah Artefaktů: Kostra hry
+Příprava Artefaktů: Obsah Artefaktů, Příprava hráče
+Výběr artefaktů do hry: Příprava Artefaktů
+Braní artefaktu: Výběr artefaktů do hry, Nabídka karet
+Druhy artefaktů: Braní artefaktu
+Vracení artefaktu: Druhy artefaktů
+Skrýš: Obsah Artefaktů, Oblast
+Vzetí ze skrýše: Skrýš, Ruka
+Přidaná místa: Oblast
+Kadidelnice: Druhy artefaktů, Skrýš, Přidaná místa
+Píšťala krysaře: Druhy artefaktů, Vzetí ze skrýše
+Sedmimílové boty: Druhy artefaktů, Skrýš
+Thovtova kniha: Druhy artefaktů, Drahokamy
+Klenot Kukulkána: Druhy artefaktů, Prodej bytosti, Limit drahokamů
+Prsten přání: Druhy artefaktů, Fáze efektů
+Hádova přilba: Druhy artefaktů, Skrýš, Přidaná místa
+Ostatní artefakty: Druhy artefaktů
+Přísné placení: Zbytečné přeplácení
+Pevné náklady: Snížené náklady
+Trvalé efekty uprostřed akce: Vlastní trvalý efekt
+Odhození z oblasti: Uvolnění bytosti
+Konec s Artefakty: Konec hry
+Jen nové karty: Obsah Artefaktů
+
+## Rozšíření Prokletí
+Obsah Prokletí: Kostra hry
+Příprava Prokletí: Obsah Prokletí, Příprava hráče
+Destička lovce: Příprava Prokletí
+Lovci pro první hru: Destička lovce
+Schopnosti lovce: Destička lovce
+Prokletá bytost: Povolání bytosti, Příprava Prokletí
+Pořadí povolání: Prokletá bytost, Okamžitý efekt
+Rozbití talismanu: Povolání bytosti, Uvolnění bytosti, Příprava Prokletí
+Obnovení talismanu: Rozbití talismanu
+Odhozená prokletá karta: Prokletá bytost
+Prokletá karta do ruky: Prokletá bytost, Odvolání
+Fáze kleteb: Prokletá bytost, Fáze efektů
+Zhojená bytost: Fáze kleteb
+Bodování Prokletí: Zhojená bytost, Rozbití talismanu, Konec hry
+Dočasný přebytek drahokamů: Limit drahokamů
+Prázdná místa: Oblast
+Kolik až chcete: Fáze efektů
+Obě rozšíření: Konec s Artefakty, Destička lovce, Skrýš

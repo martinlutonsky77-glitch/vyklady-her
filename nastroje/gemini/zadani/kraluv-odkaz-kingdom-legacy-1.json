@@ -1,0 +1,38 @@
+{
+  "hra": "Králův odkaz",
+  "styl": "teplá středověká malba, zelené kopce, hrad v dálce, pergamen a dřevěný stůl, sytá zelená, okrová a modrá",
+  "rekvizity": "jeden hráč, panovník v obyčejném modrém plášti; hrací karty na výšku s barevným proužkem pro název a jednoduchou malbou krajiny nebo stavby, bez textu; dobírací balíček vlevo, vyložené karty uprostřed, odhazovací hromádka vpravo; kulaté zlaté mince",
+  "alt": "Komiks Králův odkaz – první tah: balíček, čtyři karty, pochod, produkce, vylepšení a úklid",
+  "komiks": [
+    {
+      "nadpis": "Balíček",
+      "videt": "Hráč pokládá na stůl vlevo zamíchaný balíček karet lícem nahoru, je vidět jen vrchní karta.",
+      "veta": "Zamícháte deset karet a položíte je lícem nahoru jako dobírací balíček."
+    },
+    {
+      "nadpis": "Čtyři karty",
+      "videt": "Čtyři karty leží velké vedle sebe v řadě uprostřed stolu, vlevo zůstává balíček.",
+      "veta": "Zahrajete čtyři vrchní karty do aktivní zóny."
+    },
+    {
+      "nadpis": "Pochod",
+      "videt": "K řadě čtyř karet hráč přikládá další dvě, v řadě je přesně šest karet.",
+      "veta": "Karty vám nestačí, a tak pochodujete a vyložíte další dvě."
+    },
+    {
+      "nadpis": "Produkce",
+      "videt": "Hráč odkládá dvě karty na hromádku vpravo, nad stolem se vznášejí přesně dvě zlaté mince.",
+      "veta": "Dvě karty odhodíte kvůli produkci a získáte dva peníze."
+    },
+    {
+      "nadpis": "Vylepšení",
+      "videt": "Hráč otáčí jednu kartu vzhůru nohama, vedle ní přesně dvě zlaté mince, na kartě je nově větší stavba.",
+      "veta": "Za dva peníze vylepšíte třetí kartu a otočíte ji."
+    },
+    {
+      "nadpis": "Úklid",
+      "videt": "Hráč shrnuje zbylé karty z prostředka na odhazovací hromádku vpravo, prostor uprostřed je skoro prázdný.",
+      "veta": "Zbylé karty odhodíte a začnete nový tah."
+    }
+  ]
+}

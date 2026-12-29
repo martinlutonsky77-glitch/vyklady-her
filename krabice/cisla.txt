@@ -16,6 +16,7 @@ avalon-the-riven-veil: 402276
 azul: 230802
 beyond-the-sun: 317985
 bitoku: 323612
+bitva-peti-armad-the-battle-of-five-armies: 135219
 block-and-key: 311930
 bomb-busters: 413246
 bus: 552
@@ -73,8 +74,8 @@ ethnos: 206718
 euphoria-cestou-k-lepsi-dystopii: 133848
 everdell-divukraj: 199792
 everrain: 252315
-fallout: 232918 GB
 fallout-shelter-deskova-hra: 293889
+fallout: 232918 GB
 fateforge-chronicles-of-kaan: 363625
 gaia-project: 220308
 galactic-era: 281676
@@ -110,6 +111,7 @@ key-enigma-kalinasu-adventure: -
 kingdom-rush-trhlina-v-case: 272533
 kingdoms-forlorn-dragons-devils-and-kings: 297510
 kralovstvi-valerie: 170561
+kraluv-odkaz-kingdom-legacy: 415776
 kryci-jmena-duet-codenames-duet: 224037
 kvedlalove-z-kvedlinburku-the-quacks-of-quedlinburg: 244521
 league-of-dungeoneers: 336195
@@ -120,8 +122,8 @@ mage-knight-ultimatni-edice-ultimate-edition: 248562
 mars-teraformace-expedice-ares: 328871
 mars-teraformace-terraforming-mars: 167791
 marvel-champions-the-card-game: 285774
-massive-darkness: 197070
 massive-darkness-2-hellscape: 315610
+massive-darkness: 197070
 maximum-apocalypse: 188547
 mechs-vs-minions: 209010
 meeples-monsters: 336851
@@ -138,8 +140,8 @@ na-ploutvich: 436126
 na-vlnach-neznama-forgotten-waters: 302723
 nanolith: 338164
 nekojima: 359029
-nemesis: 167355
 nemesis-retaliation: 381248
+nemesis: 167355
 nezastavitelni-unstoppable: 420498
 nidavellir: 293014
 oathsworn-into-the-deepwood: 251661
@@ -176,9 +178,9 @@ rumble-in-the-dungeon: 130827
 sagrada: 199561
 seas-of-havoc: 343525
 secrets-of-the-lost-station: 220341
-set-a-watch: 228855
 set-a-watch-forsaken-isles: 367625
 set-a-watch-swords-of-the-coin: 307386
+set-a-watch: 228855
 seti-patrani-po-mimozemske-inteligenci: 418059
 shadow-kingdoms-of-valeria: 285036
 shadowrun-crossfire: 254123
@@ -203,14 +205,16 @@ stars-of-akarios: 273910
 stiny-zapadu-corps-of-discovery: 396895
 stonespine-architects-architekti-skalisteho-hrbetu: 387514
 strazci-nove-zeme-earthborne-rangers: 342900
-sword-sorcery: 170771
 sword-sorcery-ancient-chronicles: 262201
+sword-sorcery: 170771
 tainted-grail-pad-avalonu-the-fall-of-avalon: 264220
 tajuplne-rise-fantasy-realms: 223040
 teotihuacan-city-of-gods: 229853
+terrorscape: 371433
 the-7th-citadel: 286063
 the-adventures-of-conan: 414572
 the-bad-karmas-and-the-curse-of-the-zodiac: 348872
+the-cats-of-mont-saint-michel: 414546
 the-elder-scrolls-zrada-v-druhem-veku: 356080
 the-guild-of-merchant-explorers: 350933
 the-initiative-iniciativa: 328908
@@ -233,6 +237,7 @@ turing-machine: 356123
 twice-as-clever: 269210
 twilight-imperium-4-edice: 233078
 tyrants-of-the-underdark: 189932
+udoli-vecnosti-the-vale-of-eternity: 385529
 unlock-unikova-dobrodruzstvi-escape-adventures: 213460
 v-commandos-v-sabotage: 163474
 valka-o-prsten-war-of-the-ring-2-edice: 115746

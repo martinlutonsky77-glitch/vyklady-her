@@ -1,0 +1,15 @@
+{
+  "hra": "Údolí věčnosti",
+  "styl": "fantasy svět bájných bytostí, teplé malované barvy, pískové a zemité tóny, dřevěný stůl, ručně malované karty",
+  "rekvizity": "Jana je mladá žena s tmavým culíkem, Petr muž s brýlemi; Janiny kameny jsou fialové ploché kulaté disky, Petrovy šedé; Salamandr je oranžový ještěr s lucernou na červené kartě; Troll je zelený obr na zelené kartě; rubíny jsou červené kulaté žetony",
+  "povolene": "číslo 1 na kartě Salamandra a na rubínech",
+  "alt": "Komiks Údolí věčnosti – první kolo ve dvou: čtyři karty v nabídce, výběr karet kameny, prodej Trolla za čtyři rubíny, zkrocení Salamandra a jeho povolání",
+  "komiks": [
+    { "nadpis": "Nabídka karet", "videt": "Na stole hvězdicový herní plán a na něm přesně čtyři karty lícem nahoru, velké, jasně oddělené; u stolu Jana a Petr.", "veta": "Pro dva hráče se vyloží čtyři karty a roztřídí podle živlů." },
+    { "nadpis": "První kámen", "videt": "Jana pokládá jeden fialový disk na kartu Salamandra; na dvou jiných kartách leží po jednom šedém disku.", "veta": "Jana označí Salamandra a Petr si potom označí dvě karty." },
+    { "nadpis": "Poslední karta", "videt": "Zbývá jediná volná karta se zeleným obrem, Jana na ni pokládá druhý fialový disk; dvě karty mají šedé disky.", "veta": "Janě zbude Troll a položí na něj druhý kámen." },
+    { "nadpis": "Prodej", "videt": "Jana odkládá kartu Trolla na odhazovací hromádku a před sebou má přesně čtyři velké červené rubíny v řadě.", "veta": "Jana prodá Trolla a z banku si vezme čtyři rubíny." },
+    { "nadpis": "Zkrocení", "videt": "Jana drží kartu Salamandra v ruce a druhou rukou si bere svůj fialový disk.", "veta": "Salamandra si vezme do ruky spolu se svým kamenem." },
+    { "nadpis": "Povolání", "videt": "Jana pokládá kartu Salamandra lícem nahoru před sebe a jeden rubín posouvá do banku; vedle leží přesně tři rubíny.", "veta": "Zaplatí jeden rubín a vyloží Salamandra před sebe." }
+  ]
+}
