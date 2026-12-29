@@ -275,6 +275,8 @@ const obsahy = new Map();
 const state = { q: '', f: 'all', hraci: 0, typy: [], tab: new Map(), slug: null, scroll: 0, klik: null, zeSeznamu: false };
 
 const fold = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+// Pro hledání: bez diakritiky a interpunkce, ať „clank in space“ najde „Clank! In! Space!“.
+const klic = s => fold(s).replace(/['’]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const esc = s => (s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const isCz = g => /(^|\b)(česk|cesk)/i.test(g.vydani || '');
 const pismeno = g => /^[a-z]/.test(fold(g.hra)) ? fold(g.hra)[0].toUpperCase() : '0–9';
@@ -443,11 +445,11 @@ function oznac() {
 addEventListener('scroll', oznac, { passive: true });
 
 function render() {
-  const q = fold(state.q.trim());
+  const q = klic(state.q);
   const zaklad = HRY.filter(g => (!q || g.hay.includes(q)) && (state.f === 'all' || (state.f === 'new' && isNew(g)) || (state.f === 'cz' && isCz(g))));
   const sedi = (hraci, typy) => zaklad.filter(g => (!hraci || g.pro.includes(hraci)) && typy.every(t => g.typy.includes(t)));
   // Při hledání jdou napřed hry, které mají hledané slovo v názvu; ostatní ho mají v rozšíření nebo v textu.
-  const vNazvu = g => fold(g.hra).includes(q), vse = sedi(state.hraci, state.typy), items = q ? [...vse.filter(vNazvu), ...vse.filter(g => !vNazvu(g))] : vse;
+  const vNazvu = g => klic(g.hra).includes(q), vse = sedi(state.hraci, state.typy), items = q ? [...vse.filter(vNazvu), ...vse.filter(g => !vNazvu(g))] : vse;
   // U každé volby je počet her, které po kliknutí zbudou; volba bez her nejde zvolit.
   const volba = (data, text, zapnuto, n) => `<button class="chip" type="button" ${data} aria-pressed="${zapnuto}"${n || zapnuto ? '' : ' disabled'}>${esc(text)} <small>(${n})</small></button>`;
   document.getElementById('v-hraci').innerHTML = [1, 2, 3, 4, 5, 6].map(n => volba(`data-hraci="${n}"`, n === 6 ? '6 a víc' : String(n), state.hraci === n, sedi(n, state.typy).length)).join('');
@@ -464,7 +466,7 @@ function render() {
   list.innerHTML = items.map((g, i) => `${skupina(g) && (!i || skupina(items[i - 1]) !== skupina(g)) ? `<h2 class="pismeno" data-skupina="${skupina(g)}">${skupina(g)}</h2>` : ''}<section class="row">
       <button class="row-head" data-slug="${g.slug}" title="Otevřít výklad">${krabice(g)}
         <span class="name">${esc(g.hra)}${isNew(g) ? ' <span class="tag new">nové</span>' : ''}${isCz(g) ? ' <span class="tag">CZ</span>' : ''}${g.plny ? '' : ' <span class="tag">jen pomocná karta</span>'}</span><span class="pocet">${esc(g.hraci)}</span>
-        <span class="style">${esc(g.anotace || g.styl)}</span>${q && !vNazvu(g) && fold(g.vydani).includes(q) ? `<span class="style">${esc(g.vydani)}</span>` : ''}
+        <span class="style">${esc(g.anotace || g.styl)}</span>${q && !vNazvu(g) && klic(g.vydani).includes(q) ? `<span class="style">${esc(g.vydani)}</span>` : ''}
       </button>
     </section>`).join('');
 }
@@ -576,7 +578,7 @@ ukazTema();
     const [k, n, t] = await Promise.all([fetch('data/katalog.json', CERSTVE).then(r => r.json()), fetch('data/novinky.json', CERSTVE).then(r => r.json()), fetch('data/typy.json', CERSTVE).then(r => r.json())]);
     HRY = k.sort((a, b) => fold(a.hra) < fold(b.hra) ? -1 : 1); NOVINKY = n; TYPY = t;
     POSLEDNI = NOVINKY.length ? NOVINKY[0].verze : 0;
-    HRY.forEach(g => { g.hay = fold([g.hra, g.vydani, g.styl, g.anotace, g.text].join(' ')); });
+    HRY.forEach(g => { g.hay = klic([g.hra, g.vydani, g.styl, g.anotace, g.text].join(' ')); });
     if (!HRY.some(isNew) && state.f === 'new') state.f = 'all';
     renderNews();
     render();
