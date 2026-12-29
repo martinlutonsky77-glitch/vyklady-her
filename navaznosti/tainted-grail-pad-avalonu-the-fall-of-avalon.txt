@@ -1,0 +1,109 @@
+# Tainted Grail: Pád Avalonu: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Základ
+Výprava na Avalon: –
+Cíl hry: Výprava na Avalon
+Hra po dnech: –
+Tři části dne: Hra po dnech
+Tři ukazatele postavy: Výprava na Avalon
+Režimy a počet hráčů: –
+
+## Příprava
+Výběr režimu: Režimy a počet hráčů
+Postava a deska: Tři ukazatele postavy
+Výchozí balíčky: Postava a deska
+Průvodní dopis: Postava a deska
+Menhir a dny: Hra po dnech
+Sousední lokace: Menhir a dny
+Balíčky střetnutí: Cíl hry
+Karta přípravy kapitoly: Balíčky střetnutí
+Kronikář: Režimy a počet hráčů
+
+## Začátek dne
+Začátek dne: Tři části dne
+Účinky začátku dne: Začátek dne
+Vyhaslé menhiry: Začátek dne, Menhir a dny
+Lokace mimo dosah: Vyhaslé menhiry, Sousední lokace
+Mince menhirů: Vyhaslé menhiry
+Mince času: Začátek dne
+Pohyb strážců: Začátek dne
+Nová událost: Začátek dne
+Pořadí strážců a události: Pohyb strážců, Nová událost
+
+## Během dne: akce
+Během dne: Tři části dne
+Šest akcí: Během dne
+Průzkum: Šest akcí
+Cestování: Šest akcí, Sousední lokace
+Místní akce: Šest akcí
+Osobní akce: Šest akcí, Postava a deska
+Průzkum menhiru: Šest akcí
+Vzdát se tahu: Během dne
+Aktivace menhiru: Průzkum menhiru, Mince menhirů
+Propad do Divnoty: Mince menhirů, Tři ukazatele postavy
+Plánování cesty: Cestování, Mince menhirů
+
+## Střetnutí: boj
+Barvy střetnutí: Průzkum, Cestování
+Sled karet: Barvy střetnutí, Výchozí balíčky
+Povaha střetnutí: Barvy střetnutí
+Předměty do boje: Barvy střetnutí
+Úvodní ruka: Výchozí balíčky
+Aktivní postava: Sled karet
+Aktivace a propojení: Aktivní postava, Úvodní ruka
+Zámek s bleskem: Aktivace a propojení
+První karta: Zámek s bleskem
+Prázdná aktivace: Aktivace a propojení
+Vítězství v boji: Sled karet
+Útok protivníka: Vítězství v boji
+Konec bojového tahu: Útok protivníka
+Útěk z boje: Aktivní postava, Prázdná aktivace
+
+## Střetnutí: diplomacie
+Stupnice náklonnosti: Sled karet
+Etapy jednání: Stupnice náklonnosti
+Vyhnutí se jednání: Stupnice náklonnosti
+Selhání jednání: Stupnice náklonnosti
+Prázdný balíček: Stupnice náklonnosti, Útěk z boje
+
+## Konec dne
+Odpočinek: Tři části dne, Tři ukazatele postavy
+Nesnědený pokrm: Odpočinek
+Sen a noční můra: Odpočinek
+Postup postavy: Odpočinek, Výchozí balíčky
+Cena vlastností = Cena ve zkušenostech: Postup postavy
+Utrácení zkušeností: Postup postavy
+Velikost balíčků: Postup postavy
+Přestavba balíčků: Velikost balíčků
+Ukládání hry: Cíl hry
+Společný ukládací list: Ukládání hry
+Změna počtu hráčů: Ukládání hry
+
+## Co přijde během hry
+Strážci: Pohyb strážců, Barvy střetnutí
+Předměty: Předměty do boje
+Tajemství: Cíl hry
+Zdroje: Postava a deska
+Směna: Zdroje, Předměty
+Dva druhy zadání: Nová událost
+Smrt a šílenství: Tři ukazatele postavy, Útěk z boje
+Šílenství: Tři ukazatele postavy
+Smrt postavy: Smrt a šílenství
+Prohra: Smrt postavy
+Nouzová záchrana: Prohra
+
+## Režimy
+Příběhový režim = Příběhový: Výběr režimu
+Standardní režim = Standardní: Výběr režimu
+Režim pro náročné: Výběr režimu, Útěk z boje
+Volná hra: Postava a deska
+
+## Rozšíření
+Rudá smrt = Tainted Grail: Rudá smrt: Cíl hry
+Věky minulé a budoucí = Tainted Grail: Věky minulé a budoucí: Cíl hry
+Ozvěny minulosti = Tainted Grail: Ozvěny minulosti: Postava a deska
+Monsters of Avalon = Tainted Grail: Monsters of Avalon: Strážci
+Niamh = Tainted Grail: Niamh: Postava a deska

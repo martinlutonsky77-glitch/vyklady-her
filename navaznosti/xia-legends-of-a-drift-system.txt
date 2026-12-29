@@ -1,0 +1,103 @@
+# Xia: Legends of a Drift System: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a příprava
+Cíl hry: –
+Exploration: Cíl hry
+Missions: Cíl hry
+Combat: Cíl hry
+Trade: Cíl hry
+Ships: Cíl hry
+Wealth: Cíl hry
+Kindness: Cíl hry
+Titles: Cíl hry
+Luck: Cíl hry
+Příprava stolu: –
+Explorer: Příprava stolu, Exploration
+Trader: Příprava stolu, Trade
+Worker: Příprava stolu, Missions
+Pirate: Příprava stolu, Combat
+
+## Loď a tah
+Ship Mat a Markers: –
+Tři fáze tahu: Ship Mat a Markers
+Typy Outfits: Ship Mat a Markers
+Vlastnosti Outfitu: Typy Outfits
+Energy: Ship Mat a Markers
+Impulse: Tři fáze tahu
+Ability Cards: Tři fáze tahu
+Damage: Vlastnosti Outfitu
+Damage v Hold: Damage
+
+## Action Phase
+Action Phase: Tři fáze tahu, Energy
+Move: Action Phase, Typy Outfits, Impulse
+Attack: Action Phase, Typy Outfits
+Akce Missions: Action Phase
+Akce Cargo Cubes: Action Phase
+Explore: Action Phase
+Other: Action Phase
+Minor Actions: Move
+Scan ukončí pohyb: Explore, Minor Actions
+
+## Business a Status Phase
+Business Phase: Tři fáze tahu, Damage
+Status Phase: Tři fáze tahu, Titles, Energy
+Konec tahu a NPC: Status Phase
+
+## Boj a mapa
+Šest kroků boje: Attack, Damage
+Range: Šest kroků boje, Typy Outfits
+Ram: Attack, Damage
+Obrana před hodem: Šest kroků boje
+Planety: Move, Business Phase
+Bounty: Planety, Attack
+Okraje polí: Move, Damage, Bounty
+Smrt: Damage, Combat, Bounty
+
+## Mise a objevování
+Mise: Akce Missions, Missions
+Cargo Cubes (5 barev): Akce Cargo Cubes
+Objevování: Explore, Energy
+Získání Titles: Titles
+NPC: Konec tahu a NPC
+
+## Až během hry
+Stranded a Rescue: Energy, Kindness
+Experience: Mise
+Using Occupied Spaces: Move
+Gate Tigris: Okraje polí
+Ties a Disputes: Tři fáze tahu
+Distance in Sectors: Objevování
+
+## Embers of a Forsaken Star
+Kdy zapojit Embers: Cíl hry
+Setup Embers: Příprava stolu
+Events: Status Phase
+Exploration Tokens: Objevování
+Economy Board: Cargo Cubes (5 barev)
+Rule changes: Mise, Trade, Smrt
+Nové věci: Damage, Status Phase, Business Phase
+Varianta pro 2 hráče (Embers): NPC, Mise
+
+## Missions and Powers
+Kdy zapojit Missions and Powers: Mise, Ability Cards
+Zamíchání nových misí: Mise
+Ship powers: Ability Cards, Business Phase
+Typy nových misí: Mise, Šest kroků boje
+
+## Sellsword
+Kdy zapojit Sellsword: NPC
+Sellsword ve více hráčích: NPC
+
+## Sólo
+Cíl sóla: Cíl hry, NPC
+Setup sóla: Setup Embers, Cíl sóla
+NPC v sólu: NPC, Cíl sóla
+Obtížnost NPC: NPC v sólu
+Konec kola: NPC v sólu
+Další pravidla: Setup sóla, Bounty
+Sellsword v sólu: Kdy zapojit Sellsword, Cíl sóla
+Kampaň (sólo): Cíl sóla, Obtížnost NPC

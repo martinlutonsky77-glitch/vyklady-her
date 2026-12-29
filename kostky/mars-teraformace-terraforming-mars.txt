@@ -1,0 +1,74 @@
+# Mars: Teraformace: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze generace
+0 = Příprava hry
+P = 1 · Pořadí hráčů
+V = 2 · Výzkum
+A = 3 · Akce
+R = 4 · Produkce
+K = Konec hry a bodování
+
+## Čím: Co řeším
+G = Globální parametry
+T = TR a body
+K = Karty
+S = Suroviny a megakredity
+M = Mapa a destičky
+C = Tituly a soutěže
+
+## Kdo: Kdo hraje | Kdo hraje
+H = Hráč
+P = První hráč
+N = Neutrální soupeř | SO
+
+## Rozšíření
+SO = Sólo
+PR = Předehra
+VE = Venuše
+HE = Hellas & Elysium
+KO = Kolonie
+TU = Turmoil
+
+## Pravidla
+O co jde: 0 | G T | H
+Globální parametry: A K | G | H
+Teraformační rating: A R | T G | H
+Konec: K R | G | H
+Body: K | T C M K | H
+Pořadí hráčů: P | G | P H
+Výzkum: V | K S | H
+Akce: A | K | H
+Produkce: R | S T | H
+Shrnutí generace: P V A R | G S C | H
+Zahrát kartu: A | K S | H
+Modré karty: A | K | H
+Standardní projekty: A | S G M | H
+Směna surovin: A K | S G | H
+Umístění: A | M S | H
+Čestný titul: A K | C S | H
+Příklad tahu: A | K S M | H
+Deska a ukazatele: 0 | G T M | H
+Výbava hráče: 0 | S | H
+Začátek produkce: 0 | S | H
+První hra: 0 | K S | H
+Cíl sóla: K | G T | H | SO
+Start v sólu: 0 | T S M | H N | SO
+Vlastní start sóla: 0 | T K | H | SO
+Neutrální soupeř: A | K C | H N | SO
+Tempo v sólu: A | S G | H | SO
+Kdy přidat rozšíření: 0 | K | H
+Karty předehry: 0 | K S | H | PR
+Kratší hra: 0 | K | H | PR
+Čtvrtý parametr: A | G T | H | VE
+Světová vláda: R | G | P | VE
+Čerpání vzduchu: A | G C S | H | VE
+Alternativní mapy: 0 | M C | H | HE
+Jižní pól: A | M S T | H | HE
+Destičky kolonií: A 0 | M S | H | KO
+Postavit kolonii: A | M S K | H | KO
+Ukazatele kolonie: R | M S | H | KO
+Politika: A | T | H | TU
+Globální události: R | G | H | TU
+Ztráta TR: R K | T | H | TU
+Rozšíření v sólu: 0 K | G K | H | SO

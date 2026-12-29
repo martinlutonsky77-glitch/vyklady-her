@@ -1,0 +1,77 @@
+# Thorgal: The Board Game: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+0 = Příprava hry
+A = 1 · Fáze akcí
+U = 2 · Fáze událostí
+K = Konec dobrodružství
+
+## Čím: Co řeším
+A = Action Row a chips
+M = Mapa a terén
+G = Goods a předměty
+B = Combat a kostky
+W = Wounds a Threat
+P = Příběh a cíle
+- = Průběh hry
+
+## Kdo: Koho se to týká | Koho se to týká
+H = Moje postava
+D = Celá družina
+N = Nepřátelé
+
+## Rozšíření
+SO = Sólo
+CS = Character Set
+PB = Promo Box
+CC = Companion Cards
+
+## Pravidla
+O čem hra je: A | P G W | D
+Samostatná dobrodružství: 0 K | P | D
+Výhra: K | P | D
+Prohra: K U A | P W | D H
+Kolo: A U | - | D
+Koloběh zboží: A U | G W | D
+Výběr dobrodružství: 0 | P | D
+Mapa a list dobrodružství: 0 | M P | D
+Terén a Action Row: 0 | M A | D
+Balíček objevů a Action chips: 0 | A | D
+Balíčky nepřátel: 0 | B | N
+Výbava postavy: 0 | G | H
+Fáze akcí: A | A | H D
+Bonus „1“: A | A | H
+Bonus se šipkou: A | A | H
+Bonus se spirálou: A | A | H
+Bonus s plusem: A | A | H
+Přehlížené bonusy: A | A | H
+Fáze událostí: U | A P | D
+Pohyb: A | M | H
+Journey: A | M G | H
+Collect: A | G | H
+Assign: A | G P | H
+Sacrifice: A | W | H
+Combat: A | B W | H N
+Craft: A | G | H
+Místo s nepřítelem: A | M B | H N
+Dílky Wounds: A U | W | H
+Léčení Wounds: A | W | H
+Threat: A | W | H
+Zkušenost: A | B M | H
+Dovednosti a předměty: A | G | H
+Nesplněný záporný účinek: U A | W P | H D
+Ukázkový tah: A | A M G | H
+Konec dobrodružství: K | P | D
+Shrnutí kola: A U | A G B W | D
+Výměna karty: A U | A | D
+Kostky: A | B | H
+Karty terénu: A | M G | H
+Čtení Entries: A U | P G | D
+Jako skupina: A U | - | D
+Dvě postavy: 0 | - | H | SO
+Nové postavy: 0 | W G | H | CS
+Volba nové postavy: 0 | W | H | CS
+Promo Box: 0 | B G | D | PB
+Companion Cards: 0 A | G | H D | CC
+Společník u stolu: 0 | G | D | CC

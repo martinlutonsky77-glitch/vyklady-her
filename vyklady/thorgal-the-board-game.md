@@ -181,23 +181,23 @@ Výklad na 10–12 minut. Styl: dobrodružství a jeho cíl, kolo ve dvou fází
 
 🔧 **0. Příprava stolu**
 
-- Vyber dobrodružství v **Book of Tales (Kniha příběhů)** a přečti úvod nahlas. Na první hru **Torkan's Temple (Torkanův chrám)**.
-- Mapa z **Atlas of Adventure (Atlas dobrodružství)** doprostřed, list dobrodružství vpravo. Ukazatel kol na 1, balíčky událostí podle listu.
-- Karty terénu zamíchej pod mapu, vrchní odkryj. **Action Row** sestav z karet, které určí dobrodružství.
-- Balíček objevů vlevo. **4 Action chips (žetony akcí)** aktivní stranou vedle Action Row – vždy všechny 4, i při menším počtu hráčů.
-- Balíčky nepřátel (Malý, Střední, Velký, Obrovský) nad mapu.
-- Každý: postava, deska, 1 karta dovednosti, 1 předmět.
+- **Výběr dobrodružství:** Vyber dobrodružství v **Book of Tales (Kniha příběhů)** a přečti úvod nahlas. Na první hru **Torkan's Temple (Torkanův chrám)**.
+- **Mapa a list dobrodružství:** Mapa z **Atlas of Adventure (Atlas dobrodružství)** doprostřed, list dobrodružství vpravo. Ukazatel kol na 1, balíčky událostí podle listu.
+- **Terén a Action Row:** Karty terénu zamíchej pod mapu, vrchní odkryj. **Action Row** sestav z karet, které určí dobrodružství.
+- **Balíček objevů a Action chips:** Balíček objevů vlevo. **4 Action chips (žetony akcí)** aktivní stranou vedle Action Row – vždy všechny 4, i při menším počtu hráčů.
+- **Balíčky nepřátel:** Balíčky nepřátel (Malý, Střední, Velký, Obrovský) nad mapu.
+- **Výbava postavy:** Každý: postava, deska, 1 karta dovednosti, 1 předmět.
 
 **1. Úvod**
 
-🗣️ „Jste Thorgal a jeho blízcí. Každé dobrodružství je samostatný příběh s vlastním cílem a omezeným počtem kol. Cestujete, sbíráte Goods (zboží), plníte místa na mapě a bojujete. A Wounds? Ty skládáte jako tetris – když se nevejdou, postava umírá.“
+- **O čem hra je:** 🗣️ „Jste Thorgal a jeho blízcí. Každé dobrodružství je samostatný příběh s vlastním cílem a omezeným počtem kol. Cestujete, sbíráte Goods (zboží), plníte místa na mapě a bojujete. A Wounds? Ty skládáte jako tetris – když se nevejdou, postava umírá.“
 
 **2. Cíl a kostra (blok 1)**
 
 - **Výhra:** splňte cíle dobrodružství. Poslední přečtený Entry (odstavec) řekne, jak dobře jste dopadli.
 - **Prohra:** zemře kterákoli postava, nebo dojdou kola. Některá dobrodružství přidávají další podmínky.
-- Kolo: **Fáze akcí → Fáze událostí.**
-- Dobrodružství jsou samostatná, nic se nepřenáší.
+- **Kolo:** **Fáze akcí → Fáze událostí.**
+- **Samostatná dobrodružství:** Dobrodružství jsou samostatná, nic se nepřenáší.
 
 ⏸️ *Pauza na otázky.*
 
@@ -205,12 +205,12 @@ Výklad na 10–12 minut. Styl: dobrodružství a jeho cíl, kolo ve dvou fází
 
 - **Fáze akcí:** od prvního hráče po směru hodin vezme každý aktivní Action chip, otočí ho na neaktivní a dá ho **pod jinou Action card (kartu akce), než kde leží**. Vyhodnotí akci karty. Pokračuje se, dokud nejsou všechny 4 Action chips neaktivní.
 - **Bonusy na kartě:**
-  - „1“: platí jen tehdy, když je pod kartou právě jeden žeton,
-  - šipka doleva: za každý žeton pod kartami vlevo,
-  - spirála: za každý žeton pod touto kartou (včetně právě položeného).
-- Bonus s „+“ vylepší hlavní akci, bez ikony akce se vyhodnotí zvlášť.
+  - **Bonus „1“:** „1“: platí jen tehdy, když je pod kartou právě jeden žeton,
+  - **Bonus se šipkou:** šipka doleva: za každý žeton pod kartami vlevo,
+  - **Bonus se spirálou:** spirála: za každý žeton pod touto kartou (včetně právě položeného).
+- **Bonus s plusem:** Bonus s „+“ vylepší hlavní akci, bez ikony akce se vyhodnotí zvlášť.
 - **Fáze událostí:** posuň ukazatel kol (nejde-li, prohráváte) → Action chips na aktivní (zůstávají ležet) → účinek aktivní události → nové události → první hráč o místo doleva.
-- 🔴 **Častá chyba:** přehlédnout bonusy – mění se podle toho, kde leží ostatní žetony.
+- **Přehlížené bonusy:** 🔴 **Častá chyba:** přehlédnout bonusy – mění se podle toho, kde leží ostatní žetony.
 
 ⏸️ *Pauza na otázky.*
 
@@ -223,44 +223,44 @@ Výklad na 10–12 minut. Styl: dobrodružství a jeho cíl, kolo ve dvou fází
 - **Sacrifice (oběť):** vezmi Wound na místě s ikonou Sacrifice, pak jeho účinek.
 - **Combat (boj):** nepřítel ve tvé oblasti → karta jeho velikosti → hod kostkami podle svého kolečka Combat → dílky Wound na kartu nepřítele. Zakryté vše = poražen; jinak 1 Threat (hrozba) za každé nezakryté pole.
 - **Craft (výroba):** předměty z nabídky.
-- Na místě s nepřítelem nejde nic jiného, dokud ho neodstraníte.
+- **Místo s nepřítelem:** Na místě s nepřítelem nejde nic jiného, dokud ho neodstraníte.
 
 ⏸️ *Pauza na otázky.*
 
 **5. Wounds, Threat, zkušenost (blok 4)**
 
-- **Wounds** jsou dílky polyomina na desce postavy. První kamkoli, další musí sousedit. **Nevejde se = postava umírá a prohráváte.**
-- **Heal** (léčení) odstraní jeden dílek (Heal (3) = dílek velikosti 3 a menší).
+- **Dílky Wounds:** **Wounds** jsou dílky polyomina na desce postavy. První kamkoli, další musí sousedit. **Nevejde se = postava umírá a prohráváte.**
+- **Léčení Wounds:** **Heal** (léčení) odstraní jeden dílek (Heal (3) = dílek velikosti 3 a menší).
 - **Threat:** max. 5 na postavu, šestý = 1 Wound.
 - **Zkušenost:** každý bod na Combat (otoč kolečko) nebo na Journey (posuň stopu).
-- **Dovednost:** jednou za kolo, pak neaktivní; obnovíš ji za Goods z rubu. **Předměty** jsou jednorázové.
-- Nesplněný záporný účinek: splň, co jde, pak každá dotčená postava 1 Wound.
+- **Dovednosti a předměty:** **Dovednost:** jednou za kolo, pak neaktivní; obnovíš ji za Goods z rubu. **Předměty** jsou jednorázové.
+- **Nesplněný záporný účinek:** splň, co jde, pak každá dotčená postava 1 Wound.
 
 ⏸️ *Pauza na otázky.*
 
 **Ukázkový tah:**
 
-🗣️ „Thorgal dá Action chip pod kartu Journey. Vlevo už leží dva žetony, takže šipkový bonus dá +2 ke Collect. Thorgal položí dílek na kartu terénu, zakryje Ore (rudu) a Magic (magii), a protože je to první dílek ve sloupci s ikonou odhalení, odkryje nový terén. Pak hraje Aaricia.“
+- **Ukázkový tah:** 🗣️ „Thorgal dá Action chip pod kartu Journey. Vlevo už leží dva žetony, takže šipkový bonus dá +2 ke Collect. Thorgal položí dílek na kartu terénu, zakryje Ore (rudu) a Magic (magii), a protože je to první dílek ve sloupci s ikonou odhalení, odkryje nový terén. Pak hraje Aaricia.“
 
 **Konec dobrodružství**
 
-- Splněné cíle → přečtěte závěrečný Entry. Prohra při smrti postavy nebo po posledním kole.
+- **Konec dobrodružství:** Splněné cíle → přečtěte závěrečný Entry. Prohra při smrti postavy nebo po posledním kole.
 
 **Shrnutí (20 s)**
 
-🗣️ „Každý tah dejte Action chip pod jinou Action card a vyhodnoťte ji s bonusy. Čtyři Action chips, pak události. Přes Journey a Collect sbíráte Goods, přes Assign plníte místa, v Combat pokrýváte nepřítele. Nezapomeňte: bonus „1“ platí jen se samotným žetonem, Journey jde vždy doprava a šestý Threat je Wound. Otázky?“
+- **Shrnutí kola:** 🗣️ „Každý tah dejte Action chip pod jinou Action card a vyhodnoťte ji s bonusy. Čtyři Action chips, pak události. Přes Journey a Collect sbíráte Goods, přes Assign plníte místa, v Combat pokrýváte nepřítele. Nezapomeňte: bonus „1“ platí jen se samotným žetonem, Journey jde vždy doprava a šestý Threat je Wound. Otázky?“
 
 **Až během hry**
 
-- Action chips se při výměně karty nehnou; vyměněná karta odhodí vše, co na ní leží.
-- Kostky: bílé stěny běžně, černé (kritické) jen s účinkem. Kostky navíc a vylepšení ohlaste před hodem.
-- Karty terénu se neotáčejí. Žeton Collect daleko vpravo může zablokovat další Journey.
-- Entries čtěte jen na pokyn a každý jednou; za 1 Gossip (drb) lze vyřešit vedlejší zápletku.
-- „Jako skupina“ = součet za všechny postavy.
+- **Výměna karty:** Action chips se při výměně karty nehnou; vyměněná karta odhodí vše, co na ní leží.
+- **Kostky:** bílé stěny běžně, černé (kritické) jen s účinkem. Kostky navíc a vylepšení ohlaste před hodem.
+- **Karty terénu:** Karty terénu se neotáčejí. Žeton Collect daleko vpravo může zablokovat další Journey.
+- **Čtení Entries:** Entries čtěte jen na pokyn a každý jednou; za 1 Gossip (drb) lze vyřešit vedlejší zápletku.
+- **Jako skupina:** „Jako skupina“ = součet za všechny postavy.
 
 **Sólo**
 
-Ovládáš **dvě postavy** a hraješ za každou jako za samostatného hráče. Účinky podle počtu hráčů počítej pro 2.
+- **Dvě postavy:** Ovládáš **dvě postavy** a hraješ za každou jako za samostatného hráče. Účinky podle počtu hráčů počítej pro 2.
 
 **Malý slovníček:**
 
@@ -274,7 +274,7 @@ Ovládáš **dvě postavy** a hraješ za každou jako za samostatného hráče. 
 
 [[obrázek thorgal-the-board-game-2: Action Row s bonusy, kolo ve 2 fázích, Wounds]]
 
-Journey a Collect dávají Goods, Assign je mění na postup k cíli. Combat a Sacrifice se platí dílky Wound. Čas hlídá ukazatel kol.
+- **Koloběh zboží:** Journey a Collect dávají Goods, Assign je mění na postup k cíli. Combat a Sacrifice se platí dílky Wound. Čas hlídá ukazatel kol.
 
 ## Rozšíření
 
@@ -282,14 +282,14 @@ Journey a Collect dávají Goods, Assign je mění na postup k cíli. Combat a S
 
 **Character Set (sada postav)**
 
-- Tři nové postavy, každá s figurkou, deskou, 3 kartami dovedností a 3 kartami předmětů:
+- **Nové postavy:** Tři nové postavy, každá s figurkou, deskou, 3 kartami dovedností a 3 kartami předmětů:
   - **Petrov** – žoldák, snáší Wounds lépe než ostatní,
   - **Tjahzi** – trpaslík, silné spojení s magií,
   - **Vigrid** – asgardský bůh, mění se v draka, okřídleného koně nebo pavouka.
-- Postavu si vybereš místo základní; platí její deska a vlastní tvar plochy pro Wounds.
+- **Volba nové postavy:** Postavu si vybereš místo základní; platí její deska a vlastní tvar plochy pro Wounds.
 
 **Promo Box a Companion Cards (karty společníků)**
 
 - **Promo Box:** 2 další figurky mazlíčků (Muff a Avrenim) s kartami, vylepšené žetony nepřátel a matné kostky. Jak se karty mazlíčků používají, jsem nenašel ❓ **\[ověřit na kartách z krabičky\]**.
 - **Companion Cards** (8 karet): před hrou vylosuj 3 a polož je k Item cards (karty předmětů). Při akci Craft si smíš místo Item card vzít 1 Companion card. Použiješ ji ve svém tahu, neodhazuje se, vrátí se na své místo v nabídce a v dalších kolech si ji může vzít kdokoli. Popis je z kampaně vydavatele (duben 2023) ❓ **\[ověřit na listu v krabičce, jestli finální verze platí stejně\]**.
-- 🗣️ „Dnes máme navíc společníka – jeho karta říká, kdy a jak pomůže.“
+- **Společník u stolu:** 🗣️ „Dnes máme navíc společníka – jeho karta říká, kdy a jak pomůže.“

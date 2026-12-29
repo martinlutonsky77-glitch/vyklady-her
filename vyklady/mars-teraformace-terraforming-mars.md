@@ -153,19 +153,19 @@ Výklad na 12–15 minut. Styl: cíl a konec (tři globální parametry) → gen
 
 🔧 **0. Příprava stolu**
 
-- Herní deska, ukazatele: kyslík 0 %, teplota −30 °C, 9 oceánů stranou, generátor na 1. generaci. Teraformační rating (TR) každého na **20**.
+- **Deska a ukazatele:** Herní deska, ukazatele: kyslík 0 %, teplota −30 °C, 9 oceánů stranou, generátor na 1. generaci. Teraformační rating (TR) každého na **20**.
 - **První hra:** „základní korporace“ (42 megakreditů, 10 karet zdarma) a bez karet Éry korporací. Pro pokročilé: 2 korporace na výběr, 10 karet, každá ponechaná stojí **3 MC**.
-- Každý: deska hráče (produkce a zásoby 6 surovin), kostky barvy hráče.
-- Produkce všech surovin začíná na 1, korporace ji může zvýšit. S Érou korporací (a v sólu) začíná na 0 a dává ji jen korporace.
+- **Výbava hráče:** Každý: deska hráče (produkce a zásoby 6 surovin), kostky barvy hráče.
+- **Začátek produkce:** Produkce všech surovin začíná na 1, korporace ji může zvýšit. S Érou korporací (a v sólu) začíná na 0 a dává ji jen korporace.
 
 **1. Úvod**
 
-🗣️ „Jste korporace, které společně teraformují Mars – ale soutěžíte o body. Zvyšujete teplotu, kyslík a plníte oceány. Kdo k tomu přispěje nejvíc a postaví nejlepší ekonomiku, vyhrává.“
+- **O co jde:** 🗣️ „Jste korporace, které společně teraformují Mars – ale soutěžíte o body. Zvyšujete teplotu, kyslík a plníte oceány. Kdo k tomu přispěje nejvíc a postaví nejlepší ekonomiku, vyhrává.“
 
 **2. Cíl a konec (blok 1)**
 
 - **Globální parametry:** teplota −30 → +8 °C (po 2 °C), kyslík 0 → 14 %, 9 oceánů.
-- Každý krok parametru, který způsobíte, = **+1 TR**. TR jsou body i příjem.
+- **Teraformační rating:** Každý krok parametru, který způsobíte, = **+1 TR**. TR jsou body i příjem.
 - **Konec:** všechny tři parametry jsou na maximu → dohraje se generace, poslední produkce, pak ještě směna rostlin za zeleň.
 - **Body:** TR + čestné tituly (5) + sponzorované soutěže (5 / 2, ve dvou hráčích jen 5 za 1. místo) + zeleň (1 za každou) + města (1 za každou sousední zeleň) + body z karet.
 
@@ -186,18 +186,18 @@ Výklad na 12–15 minut. Styl: cíl a konec (tři globální parametry) → gen
 - **Standardní projekty:** prodat patenty (1 MC za kartu), elektrárna 11 MC, asteroid 14 (teplota), zavodňování 18 (oceán), zúrodnění 23 (zeleň), založení města 25.
 - **Čestný titul:** 8 MC, splnit podmínku, celkem jen **3** ve hře. **Sponzorovaná soutěž:** zaplatit 8 / 14 / 20, celkem jen 3; vyhodnotí se na konci.
 - **Modré karty:** akční schopnost jednou za generaci.
-- **8 rostlin → zeleň** (+1 kyslík), **8 tepla → +1 teplota**.
+- **Směna surovin:** **8 rostlin → zeleň** (+1 kyslík), **8 tepla → +1 teplota**.
 - **Umístění:** za každý sousední oceán +2 MC; ikony na poli dávají bonus. Město nesmí sousedit s jiným městem; zeleň vedle vlastního pole, pokud to jde.
 
 ⏸️ *Pauza na otázky.*
 
 **Ukázkový tah:**
 
-🗣️ „Máte dvě akce. První: zahrajete kartu Elektrárna se značkou stavba za 4 – zaplatíte dvěma oceli. Druhá: směníte 8 rostlin za zeleň vedle svého města – kyslík +1, TR +1, a za sousední oceán 2 MC.“
+- **Příklad tahu:** 🗣️ „Máte dvě akce. První: zahrajete kartu Elektrárna se značkou stavba za 4 – zaplatíte dvěma oceli. Druhá: směníte 8 rostlin za zeleň vedle svého města – kyslík +1, TR +1, a za sousední oceán 2 MC.“
 
 **Shrnutí (20 s)**
 
-🗣️ „Generace: pořadí, výzkum 4 karty po 3, akce po jedné nebo dvou do pasu, produkce. Každý krok parametru = TR. Konec, až jsou teplota, kyslík i oceány na maximu. Nezapomeňte: při produkci se energie mění na teplo; příjem je TR plus produkce MC; čestné tituly a sponzorované soutěže jsou nejvýš po třech. Otázky?“
+- **Shrnutí generace:** 🗣️ „Generace: pořadí, výzkum 4 karty po 3, akce po jedné nebo dvou do pasu, produkce. Každý krok parametru = TR. Konec, až jsou teplota, kyslík i oceány na maximu. Nezapomeňte: při produkci se energie mění na teplo; příjem je TR plus produkce MC; čestné tituly a sponzorované soutěže jsou nejvýš po třech. Otázky?“
 
 **Malý slovníček:**
 
@@ -214,42 +214,42 @@ Generace se opakují, dokud nejsou teplota, kyslík i oceány na maximu.
 
 ## Rozšíření
 
-🔧 První hru hraj bez rozšíření. Nejlepší první přídavek: **Předehra** (zrychlí začátek), pak **Kolonie**. Turmoil přidávej až zkušeným hráčům.
+- **Kdy přidat rozšíření:** 🔧 První hru hraj bez rozšíření. Nejlepší první přídavek: **Předehra** (zrychlí začátek), pak **Kolonie**. Turmoil přidávej až zkušeným hráčům.
 
 **Předehra (Prelude)**
 
-- Každý dostane 4 karty předehry, nechá si **2** a zahraje je hned na začátku (bez platby) – rychlý rozjezd produkce.
-- Nové korporace a projekty. Hra je asi o 1–2 generace kratší.
+- **Karty předehry:** Každý dostane 4 karty předehry, nechá si **2** a zahraje je hned na začátku (bez platby) – rychlý rozjezd produkce.
+- **Kratší hra:** Nové korporace a projekty. Hra je asi o 1–2 generace kratší.
 
 **Venuše (Venus Next)**
 
-- Čtvrtý parametr: **Venuše 0 → 30 %** (po 2 %); každý krok = +1 TR. Pro konec hry nemusí být na maximu.
+- **Čtvrtý parametr:** **Venuše 0 → 30 %** (po 2 %); každý krok = +1 TR. Pro konec hry nemusí být na maximu.
 - **Světová vláda:** na konci každé generace první hráč zvýší jeden neukončený parametr (nebo položí oceán) – **bez TR** a bez bonusů. Dělá se to po produkci, až po kontrole konce hry; když hra končí, už se neprovádí.
-- Standardní projekt **Čerpání vzduchu (Air Scrapping)** 15 MC = +1 Venuše; nový čestný titul a soutěž.
+- **Čerpání vzduchu:** Standardní projekt **Čerpání vzduchu (Air Scrapping)** 15 MC = +1 Venuše; nový čestný titul a soutěž.
 
 **Hellas & Elysium**
 
-- Dvě alternativní mapy Marsu s vlastními čestnými tituly a soutěžemi a jinými bonusy na polích.
-- Hellas: kdo pokládá destičku na pole jižního pólu, zaplatí 6 MC a získá za to oceán (i s TR), který umístí na volné oceánské pole.
+- **Alternativní mapy:** Dvě alternativní mapy Marsu s vlastními čestnými tituly a soutěžemi a jinými bonusy na polích.
+- **Jižní pól:** Hellas: kdo pokládá destičku na pole jižního pólu, zaplatí 6 MC a získá za to oceán (i s TR), který umístí na volné oceánské pole.
 
 **Kolonie (Colonies)**
 
-- Destičky kolonií (měsíce a planety) – počet = hráči + 2, ve dvou hráčích 5. **Obchod**: obchodní flotila na kolonii za 9 MC, 3 energie nebo 3 titany – získáš suroviny podle ukazatele.
+- **Destičky kolonií** (měsíce a planety) – počet = hráči + 2, ve dvou hráčích 5. **Obchod**: obchodní flotila na kolonii za 9 MC, 3 energie nebo 3 titany – získáš suroviny podle ukazatele.
 - **Postavit kolonii** (standardní projekt 17 MC nebo kartou) = okamžitý bonus a bonus vždy, když na kolonii někdo obchoduje.
-- Ukazatele kolonie rostou každou generaci.
+- **Ukazatele kolonie:** Ukazatele kolonie rostou každou generaci.
 
 **Turmoil**
 
 - Český název: **Neklid**.
 - **Politika:** 6 stran, delegati, vládnoucí strana má politiku (bonus nebo omezení). Předseda dává TR.
 - **Globální události** přicházejí s předstihem a vyhodnocují se na konci generace.
-- Po produkci ztrácí každý **1 TR** (výbor reviduje staré zásluhy). V poslední generaci, když hra končí, se tato fáze už nehraje.
+- **Ztráta TR:** Po produkci ztrácí každý **1 TR** (výbor reviduje staré zásluhy). V poslední generaci, když hra končí, se tato fáze už nehraje.
 
 ## Sólo hra
 
-- Cíl: **dokončit teraformaci** (teplota, kyslík, oceány na maximu) do konce **14. generace**; jinak prohra. Body jsou pak skóre.
-- Začínáš s **TR 14** a hraješ s Érou korporací (bez startovní produkce, jen podle korporace). Na mapu polož **2 neutrální města** se zelení podle karet (neplatí za kyslík).
-- Efekty „odeber jinému hráči“ míří na neutrálního soupeře a provedou se. Čestné tituly ani soutěže se nehrají.
-- S Předehrou máš jen **12 generací**. S Venuší musíš dokončit i Venuši (14 generací, pomáhá ti Světová vláda).
-- 💡 Napovídej: v sólu je tempo všechno – teplo a rostliny měň na parametry hned, jak můžeš.
-- 🔴 **Častá chyba:** sólo hrát bez Éry korporací nebo od TR 20 – sólo má vlastní start.
+- **Cíl sóla:** Cíl: **dokončit teraformaci** (teplota, kyslík, oceány na maximu) do konce **14. generace**; jinak prohra. Body jsou pak skóre.
+- **Start v sólu:** Začínáš s **TR 14** a hraješ s Érou korporací (bez startovní produkce, jen podle korporace). Na mapu polož **2 neutrální města** se zelení podle karet (neplatí za kyslík).
+- **Neutrální soupeř:** Efekty „odeber jinému hráči“ míří na neutrálního soupeře a provedou se. Čestné tituly ani soutěže se nehrají.
+- **Rozšíření v sólu:** S Předehrou máš jen **12 generací**. S Venuší musíš dokončit i Venuši (14 generací, pomáhá ti Světová vláda).
+- **Tempo v sólu:** 💡 Napovídej: v sólu je tempo všechno – teplo a rostliny měň na parametry hned, jak můžeš.
+- **Vlastní start sóla:** 🔴 **Častá chyba:** sólo hrát bez Éry korporací nebo od TR 20 – sólo má vlastní start.

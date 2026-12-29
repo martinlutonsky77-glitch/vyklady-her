@@ -1,0 +1,60 @@
+# Spirit Island: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+0 = Příprava hry
+D = Fáze duchů
+R = Rychlé síly
+V = Fáze vetřelců
+P = Pomalé síly
+C = Čas plyne
+K = Konec hry
+
+## Čím: Co řeším
+S = Karty sil a energie
+I = Přítomnost
+E = Živly
+B = Pustina a země
+T = Strach
+F = Figurky a poškození
+
+## Kdo: Strany
+D = Duchové
+V = Vetřelci
+H = Domorodci Dahan
+
+## Rozšíření
+SO = Sólo
+BC = Branch & Claw
+JE = Jagged Earth
+FF = Feather & Flame
+NI = Nature Incarnate
+
+## Pravidla
+Cíl hry: K | T F | *
+Fáze duchů: D | S I | D
+Rychlé síly: R | S E | D
+Fáze vetřelců: V | B T F | V
+Pomalé síly: P | S | D
+Čas plyne: C | S E F | *
+Průzkumník: V R P | F T | V
+Osada: V R P | F T | V
+Město: V R P | F T | V
+Dahan: V | F | H
+Pustošení: V | B F | V H
+Stavba: V | F | V
+Průzkum: V | F | V
+Posun karet vetřelců: V C | B F | V D
+Přítomnost: D | I S | D
+Živly a vrozené síly: R P | E S | D
+Vítězství strachem: K | T F | D V
+Prohra: K | I B F | D V
+Sólo hra: 0 | I | D | SO
+Síly na jiného ducha: R P | S | D | SO
+Duchové pro sólo: 0 | T F | D | SO
+Kombinování rozšíření: 0 | S T B | *
+Obtížnost: 0 | F | V
+Branch & Claw: 0 V | S T B F | * | BC
+Jagged Earth: 0 | S F B | D V | JE
+Feather & Flame: 0 | S T | D V | FF
+Nature Incarnate: 0 | I S T B | D V | NI JE

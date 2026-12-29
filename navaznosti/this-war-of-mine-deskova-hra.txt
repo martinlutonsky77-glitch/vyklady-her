@@ -1,0 +1,68 @@
+# This War of Mine: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Základ
+Civilisté v obleženém městě: –
+Spolupráce a vůdce: Civilisté v obleženém městě
+Výhra a prohra: Civilisté v obleženém městě
+Příběh a rozhodování: Civilisté v obleženém městě
+Fáze dne: –
+Pět stavů postavy: Civilisté v obleženém městě
+Černé značky stavů: Pět stavů postavy
+
+## Příprava
+Deník a herní plán: Spolupráce a vůdce
+Balíčky karet: Deník a herní plán
+Skladiště a vůdce: Deník a herní plán, Spolupráce a vůdce
+Postavy na začátku: Pět stavů postavy
+Balíček událostí: Balíčky karet
+
+## Den v úkrytu
+Ráno: Fáze dne, Balíček událostí
+Denní akce: Fáze dne, Černé značky stavů
+Žeton čekání: Denní akce
+Soumrak: Denní akce, Pět stavů postavy
+Zásoby na večer: Denní akce, Soumrak
+
+## Noc
+Noční role: Fáze dne
+Večer: Noční role, Pět stavů postavy
+Jediná noční role: Večer
+Prohledávání: Večer, Skladiště a vůdce
+Čas jsou karty: Prohledávání
+Výběr nálezů = Vyberte si nálezy: Prohledávání
+Noční nájezd: Večer
+Únava z prohledávání: Prohledávání, Večer
+Únava 4 během akce: Únava z prohledávání
+Plánování noci: Večer
+
+## Úsvit a boj
+Příchod úsvitu: Prohledávání, Noční nájezd
+Úsvit: Příchod úsvitu, Pět stavů postavy
+Boj: Prohledávání, Pět stavů postavy
+
+## Kapitoly a konec
+Úkoly kapitol: Ráno, Skladiště a vůdce
+Konec hry: Výhra a prohra, Úkoly kapitol
+
+## Drobnosti během hry
+Ukládání: Úsvit
+Sklad ×5: Skladiště a vůdce
+Obchod: Denní akce
+Alkohol: Úsvit, Pět stavů postavy
+Mrazy a zabednění: Úsvit, Ráno
+Dopad na skutečnost: Příběh a rozhodování
+
+## Režimy
+Základní kampaň: Konec hry
+Plán pro pokročilé: Základní kampaň, Denní akce
+Sám nebo ve skupině: Spolupráce a vůdce
+Scénáře: Základní kampaň
+
+## Rozšíření
+Scénáře a rozšíření později: Scénáře
+Příběhy města sutin: Základní kampaň
+V obležení: Základní kampaň
+Kampaň Zoufalá naděje: V obležení

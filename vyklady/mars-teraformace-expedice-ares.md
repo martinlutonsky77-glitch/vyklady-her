@@ -13,36 +13,36 @@
 
 🔧 **Příprava stolu**
 
-1. Herní plán doprostřed, k němu 5 destiček fází lícem dolů. Plán slouží jen jako počítadlo, na mapu se nic nestaví.
-2. Teplota na **−30 °C**, kyslík na **0 %**, 9 destiček oceánu zamíchat a položit **lícem dolů**.
-3. Každý: deska hráče, 13 kostiček své barvy, sada **5 karet fází**. Produkce všeho začíná na **0**, TR na **5**.
-4. Každý dostane **8 karet projektů** (zdarma) a **2 korporace**, jednu si nechá. Korporace dá peníze, případně produkci a schopnost.
+1. **Herní plán:** doprostřed, k němu 5 destiček fází lícem dolů. Plán slouží jen jako počítadlo, na mapu se nic nestaví.
+2. **Začátek faktorů:** Teplota na **−30 °C**, kyslík na **0 %**, 9 destiček oceánu zamíchat a položit **lícem dolů**.
+3. **Výbava hráče:** Každý: deska hráče, 13 kostiček své barvy, sada **5 karet fází**. Produkce všeho začíná na **0**, TR na **5**.
+4. **Karty a korporace:** Každý dostane **8 karet projektů** (zdarma) a **2 korporace**, jednu si nechá. Korporace dá peníze, případně produkci a schopnost.
 5. **První partie:** každému 4 zelené karty s hvězdičkou, 4 náhodné a jednu korporaci s hvězdičkou.
-6. Zkušení hráči mohou před výběrem korporace jednou odhodit libovolné karty a dobrat si stejný počet nových.
+6. **Výměna karet:** Zkušení hráči mohou před výběrem korporace jednou odhodit libovolné karty a dobrat si stejný počet nových.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Každý jste korporace, která pomáhá zúrodnit Mars a chce na tom vydělat. Zvyšujete teplotu, kyslík a zavodňujete planetu. Vyhraje ten, kdo má na konci nejvíc vítězných bodů.“
+- **Cíl hry:** 🗣️ „Každý jste korporace, která pomáhá zúrodnit Mars a chce na tom vydělat. Zvyšujete teplotu, kyslík a zavodňujete planetu. Vyhraje ten, kdo má na konci nejvíc vítězných bodů.“
 
 - **Tři hlavní faktory:** teplota z −30 °C na **+8 °C** (jeden krok jsou 2 °C), kyslík z 0 % na **14 %**, **9 oceánů**.
-- **Každý krok faktoru, který způsobíte, je +1 TR** (teraformační rating). TR je zároveň příjem i vítězné body.
+- **TR za krok:** **Každý krok faktoru, který způsobíte, je +1 TR** (teraformační rating). TR je zároveň příjem i vítězné body.
 - **Konec:** jakmile jsou všechny tři faktory na maximu, **dohraje se právě probíhající fáze** a počítá se. Zbylé fáze kola se už nehrají. Skončí-li hra ve fázi akcí, udělejte ještě všechny standardní akce, na které máte, i za peníze z prodaných karet.
 - **Body:** TR + žetony lesů (1 bod za 1) + body na kartách (i proměnlivé, výjimečně záporné).
-- Shoda: rozhoduje součet peněz, rostlin a tepla. Zbylé karty z ruky proto na konci prodejte.
+- **Shoda:** rozhoduje součet peněz, rostlin a tepla. Zbylé karty z ruky proto na konci prodejte.
 
 ⏸️ *Pauza na otázky.*
 
 ### Blok 2 · Kolo a volba fáze
 
-🗣️ „Nehrajeme po tazích. Každý tajně vybere jednu fázi, všichni je najednou otočíme a odehrají se jen ty vybrané. Hrajeme je všichni současně. Kdo fázi vybral, má v ní navíc výhodu.“
+- **Volba fáze:** 🗣️ „Nehrajeme po tazích. Každý tajně vybere jednu fázi, všichni je najednou otočíme a odehrají se jen ty vybrané. Hrajeme je všichni současně. Kdo fázi vybral, má v ní navíc výhodu.“
 
 1. **Plánování:** každý položí před sebe lícem dolů jednu kartu fáze a pak se všechny otočí.
-2. **Fáze** se hrají v pořadí **I → V**, jen ty, které někdo vybral. Každá jen jednou, i když ji vybralo víc hráčů.
+2. **Pořadí fází:** **Fáze** se hrají v pořadí **I → V**, jen ty, které někdo vybral. Každá jen jednou, i když ji vybralo víc hráčů.
 3. **Konec kola:** nejvýš **10 karet** v ruce, přebytek prodáte po 3 €. Destičky fází zpět lícem dolů.
 
-🔴 **Stejnou fázi nesmíte vybrat dvě kola po sobě.** Karta z minulého kola leží před vámi, takže vybíráte ze 4.
+- **Ne dvakrát po sobě:** 🔴 **Stejnou fázi nesmíte vybrat dvě kola po sobě.** Karta z minulého kola leží před vámi, takže vybíráte ze 4.
 
-🗣️ „Kdykoli během hry můžete zahodit kartu z ruky a dostat za ni 3 €.“
+- **Prodej karty z ruky:** 🗣️ „Kdykoli během hry můžete zahodit kartu z ruky a dostat za ni 3 €.“
 
 ⏸️ *Pauza na otázky.*
 
@@ -50,21 +50,21 @@
 
 | Fáze | Co dělá každý | Výhoda toho, kdo ji vybral |
 | --- | --- | --- |
-| I. Rozvoj | Smí zahrát 1 **zelenou** kartu. | Karta stojí o **3 €** méně. |
-| II. Budování | Smí zahrát 1 **modrou, nebo červenou** kartu. | Dobere si 1 kartu (před zahráním, nebo po něm), **nebo** zahraje ještě jednu modrou či červenou. |
-| III. Akce | Libovolný počet **standardních akcí** a **jednou** každou akci svých modrých karet a korporace. | Jednu akci modré karty nebo korporace provede **podruhé**. |
-| IV. Produkce | Dostane, co produkuje. **Peníze = TR + produkce peněz.** | **+4 €** |
-| V. Výzkum | Prohlédne **2** karty, **1** si nechá. | Prohlédne **5** karet a nechá si **2**. |
+| **I. Rozvoj** | Smí zahrát 1 **zelenou** kartu. | Karta stojí o **3 €** méně. |
+| **II. Budování** | Smí zahrát 1 **modrou, nebo červenou** kartu. | Dobere si 1 kartu (před zahráním, nebo po něm), **nebo** zahraje ještě jednu modrou či červenou. |
+| **III. Akce** | Libovolný počet **standardních akcí** a **jednou** každou akci svých modrých karet a korporace. | Jednu akci modré karty nebo korporace provede **podruhé**. |
+| **IV. Produkce** | Dostane, co produkuje. **Peníze = TR + produkce peněz.** | **+4 €** |
+| **V. Výzkum** | Prohlédne **2** karty, **1** si nechá. | Prohlédne **5** karet a nechá si **2**. |
 
 **Karty projektů**
 
-- **Zelené** dávají produkci nebo trvalou slevu, **modré** akce a trvalé efekty, **červené** jednorázovou událost.
-- Zaplatíte cenu a musíte splnit podmínku. Peníze se jmenují megakredity (€).
-- **Ocel** = sleva **2 €** za každý symbol na kartu se symbolem **stavby**. **Titan** = sleva **3 €** za každý symbol na kartu se symbolem **vesmír**. Nejsou to suroviny, neutrácejí se. Slevy se sčítají a platí napořád.
-- Sleva z karty platí až pro **další** karty, pokud karta sama neříká „včetně této karty“.
-- Všechny vyložené karty zůstávají lícem nahoru, i červené, a jejich symboly se dál počítají.
+- **Barvy karet:** **Zelené** dávají produkci nebo trvalou slevu, **modré** akce a trvalé efekty, **červené** jednorázovou událost.
+- **Cena a podmínka:** Zaplatíte cenu a musíte splnit podmínku. Peníze se jmenují megakredity (€).
+- **Ocel a titan:** **Ocel** = sleva **2 €** za každý symbol na kartu se symbolem **stavby**. **Titan** = sleva **3 €** za každý symbol na kartu se symbolem **vesmír**. Nejsou to suroviny, neutrácejí se. Slevy se sčítají a platí napořád.
+- **Sleva z karty:** Sleva z karty platí až pro **další** karty, pokud karta sama neříká „včetně této karty“.
+- **Vyložené karty:** Všechny vyložené karty zůstávají lícem nahoru, i červené, a jejich symboly se dál počítají.
 
-**Standardní akce (fáze III)**
+### Standardní akce (fáze III)
 
 | Zaplatíš | Dostaneš |
 | --- | --- |
@@ -74,15 +74,21 @@
 | 14 € | teplota +1 krok |
 | 15 € | otočíš 1 oceán a hned vezmeš bonus z destičky |
 
+### Povinná proměna
+
 🔴 **Rostliny a teplo se na konci fáze akcí musí proměnit.** Dokud příslušný faktor není na maximu, musíte je na konci fáze III vyměnit za les a teplotu, kolikrát to jde. Akce za peníze povinné nejsou.
 
+### Kdy se posuzují podmínky
+
 🔴 **Podmínky na faktory** (teplota, kyslík, oceány) se posuzují podle stavu **před začátkem fáze**. Podmínky na počet symbolů se posuzují až těsně před zahráním karty.
+
+### Maximum během fáze
 
 🔴 **Maximum v téže fázi platí pro všechny.** Dosáhne-li faktor maxima během fáze, všichni, kdo v ní ještě zvyšují, dostanou TR, lesy i bonus z posledního oceánu. Bylo-li maximum už před fází, TR nedostanete. Za zeleň si ale pořád vezmete žeton lesa.
 
 ⏸️ *Pauza na otázky.*
 
-**Ukázkový tah**
+### Ukázkový tah
 
 🗣️ „Vybrala jsem Rozvoj. Hraju zelenou kartu za 17 €. Mám dva symboly oceli, to je sleva 4 €, a výhoda fáze dává další 3 €. Platím 10 €. Mám jen 4 €, tak prodám dvě karty po 3 €.“
 
@@ -92,12 +98,12 @@
 
 ### Co vysvětlit až během hry
 
-- Barevná pásma teploty a kyslíku v podmínkách karet, až je někdo potřebuje.
-- Zvířata, mikrobi a věda se ukládají jako kostičky na karty, které to umožňují. Když není kam, prostě je nezískáte.
-- Některé korporace mění ceny, třeba les za 7 rostlin nebo teplo místo peněz.
-- Efekt karty se může spustit víckrát, klidně i v jedné fázi. Akce (červená šipka) jen jednou za fázi III.
-- Má-li karta víc akcí, ve fázi III vyberete jednu. Při opakování smíte vybrat jinou.
-- Dojde-li balíček, zamíchá se odhazovací hromádka.
+- **Barevná pásma:** Barevná pásma teploty a kyslíku v podmínkách karet, až je někdo potřebuje.
+- **Zvířata a mikrobi:** Zvířata, mikrobi a věda se ukládají jako kostičky na karty, které to umožňují. Když není kam, prostě je nezískáte.
+- **Korporace mění ceny:** Některé korporace mění ceny, třeba les za 7 rostlin nebo teplo místo peněz.
+- **Opakované efekty:** Efekt karty se může spustit víckrát, klidně i v jedné fázi. Akce (červená šipka) jen jednou za fázi III.
+- **Karta s více akcemi:** Má-li karta víc akcí, ve fázi III vyberete jednu. Při opakování smíte vybrat jinou.
+- **Prázdný balíček:** Dojde-li balíček, zamíchá se odhazovací hromádka.
 
 ## Když znáte Mars: Teraformaci
 
@@ -127,13 +133,15 @@ Výklad [Mars: Teraformace](mars-teraformace-terraforming-mars.md) k této hře 
 
 ### Sólo (součást základní hry)
 
-Cíl: mít všechny tři faktory na maximu nejpozději po **25 kolech**.
+- **Cíl sóla:** Cíl: mít všechny tři faktory na maximu nejpozději po **25 kolech**.
 
-1. Zamíchej jednu sadu 5 karet fází **virtuálního soupeře** do balíčku. Jeho kostičku polož na pole **1** lišty TR.
-2. Vyber obtížnost (níže).
-3. Každé kolo si vyber fázi a pak otoč vrchní kartu soupeře. Odehraje se i jeho fáze, soupeř žádnou výhodu nemá.
-4. Když balíček dojde, zamíchej všech 5 karet znovu a posuň jeho kostičku o pole dál.
-5. Po posunu na **5. pole** zbývá posledních 5 kol. V nich si sám určíš, v jakém pořadí soupeřovy karty přijdou.
+1. **Balíček soupeře:** Zamíchej jednu sadu 5 karet fází **virtuálního soupeře** do balíčku. Jeho kostičku polož na pole **1** lišty TR.
+2. **Volba obtížnosti:** Vyber obtížnost (níže).
+3. **Kolo v sólu:** Každé kolo si vyber fázi a pak otoč vrchní kartu soupeře. Odehraje se i jeho fáze, soupeř žádnou výhodu nemá.
+4. **Dobraný balíček soupeře:** Když balíček dojde, zamíchej všech 5 karet znovu a posuň jeho kostičku o pole dál.
+5. **Posledních 5 kol:** Po posunu na **5. pole** zbývá posledních 5 kol. V nich si sám určíš, v jakém pořadí soupeřovy karty přijdou.
+
+### Obtížnost sóla
 
 | Obtížnost | Po každém posunu kostičky (celkem 4×) |
 | --- | --- |
@@ -145,26 +153,26 @@ Za tato automatická zvýšení nedostáváš TR ani lesy.
 
 ### Kooperace dvou hráčů (součást základní hry)
 
-Hraje se podle běžných pravidel s těmito změnami.
+- **Kooperace dvou:** Hraje se podle běžných pravidel s těmito změnami.
 
-- Do zvláštní zásoby dejte **27 měděných a 3 neutrální kostičky**.
-- Po otočení karet fází si každý vezme jednu: měděná je 1 € do zásoby, za neutrální si smíte s partnerem vyměnit kartu za kartu (kostička jde do krabice). ❓ [pravidla říkají jen „vezme si jednu kostičku ze zásoby“, o losování nemluví; nejspíš si tedy vybíráte]
-- Smíte si radit a oznamovat záměry, ale karty si neukazujte.
-- Hraje se **15 kol**, dokud nedojde zásoba. **Vyhráli jste**, když jsou všechny faktory na maximu a máte dohromady aspoň **80 bodů**.
+- **Zásoba kostiček:** Do zvláštní zásoby dejte **27 měděných a 3 neutrální kostičky**.
+- **Volba kostičky:** Po otočení karet fází si každý vezme jednu: měděná je 1 € do zásoby, za neutrální si smíte s partnerem vyměnit kartu za kartu (kostička jde do krabice). ❓ [pravidla říkají jen „vezme si jednu kostičku ze zásoby“, o losování nemluví; nejspíš si tedy vybíráte]
+- **Porada bez ukazování:** Smíte si radit a oznamovat záměry, ale karty si neukazujte.
+- **Délka a výhra:** Hraje se **15 kol**, dokud nedojde zásoba. **Vyhráli jste**, když jsou všechny faktory na maximu a máte dohromady aspoň **80 bodů**.
 
 ## Rozšíření
 
-🔧 První partie bez rozšíření. Pak **Discovery**, potom podle chuti **Crisis** (hrajete spolu), a **Foundations** hlavně, když vás bude 5 nebo 6.
+- **Pořadí rozšíření:** 🔧 První partie bez rozšíření. Pak **Discovery**, potom podle chuti **Crisis** (hrajete spolu), a **Foundations** hlavně, když vás bude 5 nebo 6.
 
 Všechna tři rozšíření vyšla anglicky. České vydání od MindOKu jsem nenašel. MindOK u hry nabízí jen 17 promo karet a podložky. Na Zatrolených hrách je fanouškovský překlad od eLPee23CZ pod názvy **Objevy** (Discovery), **Základy** (Foundations) a **Krize** (Crisis). Překlad je ke stažení až po přihlášení, proto jsem ho nečetl. Pojmy z rozšíření tu nechávám anglicky, v závorce je pracovní český význam ❓.
 
 ### Objevy: Discovery
 
-**Co přidá:** Milestones (milníky), Awards (ocenění), upgraded phase cards (vylepšené karty fází), wild tags (univerzální symboly), 38 karet projektů a 4 korporace.
+- **Co přidá Discovery:** Milestones (milníky), Awards (ocenění), upgraded phase cards (vylepšené karty fází), wild tags (univerzální symboly), 38 karet projektů a 4 korporace.
 
-**Kdy zapojit:** jako první rozšíření, už od druhé nebo třetí partie. **Počet hráčů ani konec hry nemění.**
+- **Kdy zapojit Discovery:** jako první rozšíření, už od druhé nebo třetí partie. **Počet hráčů ani konec hry nemění.**
 
-**Příprava:** vylož 3 náhodné Awards a 3 Milestones. Každý dostane 10 upgraded phase cards ve své barvě a odloží je stranou. Nové projekty zamíchej do balíčku.
+- **Příprava Discovery:** vylož 3 náhodné Awards a 3 Milestones. Každý dostane 10 upgraded phase cards ve své barvě a odloží je stranou. Nové projekty zamíchej do balíčku.
 
 - **Milestones:** cíl na destičce. Kdo ho splní první, destičku si vezme. Splní-li ho víc hráčů v téže fázi, jeden bere destičku a ostatní žeton 3 VP. Na konci dává každý Milestone **3 body**. Nic se za něj neplatí.
 - **Awards:** vyhodnotí se na konci. Kdo má sledované věci nejvíc, získá **5 bodů**, druhý **2**. Shoda na prvním místě: každý z nich 4 a druhý nic. Shoda na druhém: každý 1.
@@ -176,34 +184,34 @@ Všechna tři rozšíření vyšla anglicky. České vydání od MindOKu jsem ne
 - **Draft:** z 8 rozdaných karet si nech jednu, zbytek pošli doleva a tak dál. Až potom vyber korporaci.
 - **Virtuální třetí hráč ve dvou:** zamíchej nepoužitou sadu karet fází. Každé kolo otoč jednu a ta fáze se odehraje navíc. Hra je rychlejší.
 
-Obsah jde omezit: bez Awards a Milestones vyřaď karty se značkou **A** u čísla, bez vylepšených fází karty a korporace se značkou **U**.
+- **Vyřazení obsahu:** Obsah jde omezit: bez Awards a Milestones vyřaď karty se značkou **A** u čísla, bez vylepšených fází karty a korporace se značkou **U**.
 
 ### Základy: Foundations
 
-**Co přidá:** hru pro **5 a 6 hráčů** (2 desky hráče, kostičky, karty fází), přídavnou bodovací lištu, čtvrtý faktor **infrastructure** (infrastruktura), 22 projektů a 1 korporaci.
+- **Co přidá Foundations:** hru pro **5 a 6 hráčů** (2 desky hráče, kostičky, karty fází), přídavnou bodovací lištu, čtvrtý faktor **infrastructure** (infrastruktura), 22 projektů a 1 korporaci.
 
-**Počet hráčů:** ➕ až 6.
+- **Počet hráčů Foundations:** ➕ až 6.
 
-**Kdy zapojit:** když se sejde 5 nebo 6 lidí. Vydavatel doporučuje lištu infrastruktury jen od 5 hráčů. V méně lidech ji použít smíte, hra se ale prodlouží.
+- **Kdy zapojit Foundations:** když se sejde 5 nebo 6 lidí. Vydavatel doporučuje lištu infrastruktury jen od 5 hráčů. V méně lidech ji použít smíte, hra se ale prodlouží.
 
-**Mění cíl hry:** s lištou infrastruktury hra skončí, až jsou na maximu **všechny čtyři** faktory. Infrastruktura začíná na 0 % a končí na 100 %.
+- **Mění cíl hry Foundations:** s lištou infrastruktury hra skončí, až jsou na maximu **všechny čtyři** faktory. Infrastruktura začíná na 0 % a končí na 100 %.
 
-- Nové standardní akce: **15 €**, nebo **5 tepla a 3 rostliny**, za krok infrastruktury.
-- Každý krok dává **+1 TR a dobereš si kartu**.
-- ❓ [ověřit] Povinnou proměnu na konci akcí základní pravidla popisují jen pro rostliny (zeleň) a teplo (teplota). Pravidla Foundations neříkají, zda se týká i infrastruktury.
-- Vylepšené karty fází z tohoto rozšíření použijete jen s Discovery.
+- **Akce infrastruktury:** Nové standardní akce: **15 €**, nebo **5 tepla a 3 rostliny**, za krok infrastruktury.
+- **Krok infrastruktury:** Každý krok dává **+1 TR a dobereš si kartu**.
+- **Proměna a infrastruktura:** ❓ [ověřit] Povinnou proměnu na konci akcí základní pravidla popisují jen pro rostliny (zeleň) a teplo (teplota). Pravidla Foundations neříkají, zda se týká i infrastruktury.
+- **Vylepšené karty Foundations:** Vylepšené karty fází z tohoto rozšíření použijete jen s Discovery.
 
-**Příprava:** nové projekty zamíchej do balíčku. Vyměň korporaci Inventrix a karty Adaptation Technology a Special Design za verze z rozšíření. **Bez lišty infrastruktury** vyřaď projekty se značkou **5+**.
+- **Příprava Foundations:** nové projekty zamíchej do balíčku. Vyměň korporaci Inventrix a karty Adaptation Technology a Special Design za verze z rozšíření. **Bez lišty infrastruktury** vyřaď projekty se značkou **5+**.
 
 ### Krize: Crisis
 
-**Co přidá:** režim, ve kterém **všichni hrají spolu**. Mars je už zúrodněný, po srážce s asteroidem se ale rozpadá. Obsahuje desku pro kooperaci, karty Crisis (krize), žetony, 4 korporace a karty virtuálního hráče.
+- **Co přidá Crisis:** režim, ve kterém **všichni hrají spolu**. Mars je už zúrodněný, po srážce s asteroidem se ale rozpadá. Obsahuje desku pro kooperaci, karty Crisis (krize), žetony, 4 korporace a karty virtuálního hráče.
 
-**Počet hráčů:** 1–4, nemění se. **Mění cíl hry:** neprohrát a Mars znovu zúrodnit. Body slouží jako zdroj proti krizím.
+- **Hráči a cíl Crisis:** **Počet hráčů:** 1–4, nemění se. **Mění cíl hry:** neprohrát a Mars znovu zúrodnit. Body slouží jako zdroj proti krizím.
 
-**Kdy zapojit:** když chcete spolupracovat nebo hrát sólo s větším tlakem. Nejdřív znejte základní hru.
+- **Kdy zapojit Crisis:** když chcete spolupracovat nebo hrát sólo s větším tlakem. Nejdřív znejte základní hru.
 
-**Příprava (změny)**
+### Příprava Crisis (změny)
 
 1. Deska pro kooperaci, teplota i kyslík na **horním konci** lišty, oceány na plánu otočené oceánem nahoru.
 2. Z balíčku projektů vyřaď karty s podmínkou na teplotu, kyslík nebo oceány, karty odkazující na Milestones a dále Adaptation Technology, Conserved Biome a Special Design. Smíte je vyřazovat i průběžně.
@@ -212,7 +220,7 @@ Obsah jde omezit: bez Awards a Milestones vyřaď karty se značkou **A** u čí
 5. Awards, Milestones ani draft se nepoužívají. Jednorázovou výměnu rozdaných karet pravidla doporučují.
 6. Karty virtuálního hráče: sólo použij zvláštní sadu se dvěma fázemi na kartě, jinak fialovou sadu. Ve třech a čtyřech z ní vyřaď kartu fáze akcí.
 
-**Kolo má na začátku nový krok**
+### Kolo má na začátku nový krok
 
 1. **Zkontrolujte faktory.** Ve žlutém nebo červeném pásmu položte žeton postihu. Ve fialovém pásmu jste prohráli.
 2. **Vyhodnoťte trvalé efekty** krizí, které leží ve hře. Obvykle snižují faktory.
@@ -225,13 +233,13 @@ Obsah jde omezit: bez Awards a Milestones vyřaď karty se značkou **A** u čí
 | Teplota | Karty stojí o 1 € víc. | Karty stojí o 3 € víc. |
 | Oceány | Snižte teplotu nebo kyslík o 1. | Snižte teplotu nebo kyslík o 2. |
 
-**Jak se krize řeší**
+### Jak se krize řeší
 
 - Na kartě je úkol, například zahrát kartu s určitým symbolem. Každé splnění odebere 1 žeton. Bez žetonů karta odchází. Jedna zahraná karta může plnit víc krizí najednou.
 - **Banka VB:** za každý bod z lesa nebo karty dejte do banky žeton 1 VP. TR do banky nepatří. Dává-li karta bod třeba za 2 zvířata, při dosažení počtu je z ní odeber a dej žeton do banky. Na konci kola stojí odebrání 1 žetonu krize **2 body z banky**. Kartu se zápornými body smíte zahrát jen tehdy, když ty body z banky zaplatíte.
 - Mluvit smíte o všem. **Povinná proměna rostlin a tepla neplatí.**
 
-**Konec**
+### Konec Crisis
 
 - **Výhra:** byla líznuta karta Dwindling Supplies (docházející zásoby, jediná úrovně 4) a na konci kola jsou všechny tři faktory na maximu.
 - **Prohra:** faktor je při kontrole ve fialovém pásmu, musíte snížit teplotu nebo kyslík pod poslední fialové pole, máte otočit oceán lícem dolů a už tam žádný není, nebo dojde balíček krizí.

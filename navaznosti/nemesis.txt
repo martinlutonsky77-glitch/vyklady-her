@@ -1,0 +1,101 @@
+# Nemesis: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+Povaha hry: –
+Úvod ke stolu: Povaha hry
+Vítězná podmínka: Povaha hry
+Jak přežít: Vítězná podmínka
+Více vítězů: Vítězná podmínka
+Volba úkolu: Vítězná podmínka
+Dvě fáze kola: –
+Ukazatel času: Dvě fáze kola
+
+## Příprava stolu
+Plán a místnosti: Povaha hry
+Průzkum a kurs: Plán a místnosti
+Moduly při přípravě: Jak přežít
+Destičky motorů: Jak přežít
+Sáček vetřelců: Povaha hry
+Vybavení hráče: Volba úkolu
+
+## Tah hráče
+Dobírání karet: Dvě fáze kola
+Začínající hráč: Dvě fáze kola
+Tahy hráčů: Dobírání karet
+Cena akce: Tahy hráčů
+Infekce v ruce: Cena akce
+Základní akce: Cena akce
+Akce akčních karet: Cena akce
+Akce předmětů: Cena akce
+Akce místností: Cena akce, Plán a místnosti
+
+## Pohyb, hluk a střet
+Kdy házet na hluk: Základní akce
+Hluk v chodbě = 1 až 4: Kdy házet na hluk
+Nebezpečí na kostce = Nebezpečí: Kdy házet na hluk
+Klid na kostce = Klid: Kdy házet na hluk
+Ukázkový tah: Cena akce, Kdy házet na hluk, Průzkum a kurs
+Střet a přepadení: Hluk v chodbě, Sáček vetřelců, Infekce v ruce
+První střet: Střet a přepadení, Volba úkolu
+Vejce a figurky: Střet a přepadení
+
+## Boj a zranění
+Boj: Střet a přepadení, Základní akce
+Střelba: Boj
+Útok na blízko: Boj
+Ústup: Boj
+Zranění vetřelce: Střelba
+Karty infekce: Infekce v ruce, Útok na blízko
+Poranění: Útok na blízko
+Postavy proti sobě: Boj
+
+## Fáze událostí
+Kroky fáze událostí: Ukazatel času, Tahy hráčů
+Shrnutí kola: Dobírání karet, Kroky fáze událostí
+
+## Konec hry
+Konec hry: Ukazatel času
+Kontrola motorů = Motory: Konec hry, Destičky motorů
+Kontrola kursu = Kurs: Konec hry, Průzkum a kurs
+Kontrola infekce = Infekce: Konec hry, Karty infekce
+Kontrola úkolu = Úkol: Konec hry, Volba úkolu
+Konec uprostřed kola: Konec hry, Kroky fáze událostí
+
+## Co přijde během hry
+Požár a porucha: Poranění, Akce místností
+Dveře: Základní akce
+Předměty: Akce předmětů
+Slabiny vetřelců: Předměty, Akce místností
+Autodestrukce z Generátoru: Akce místností, Jak přežít
+
+## Jiné režimy a strana plánu
+Soupeření: Vítězná podmínka, Volba úkolu
+Počet hráčů: Soupeření
+Druhá strana plánu: Plán a místnosti
+Plně kooperativní: Soupeření
+Sólo: Soupeření, První střet
+Hra za vetřelce: Poranění, Kroky fáze událostí
+
+## Den poté
+Den poté: Konec hry
+Epilog: Den poté, Kontrola infekce
+Vyšetřování: Den poté
+Karty poplachů: Epilog, Cena akce
+
+## Psychonauti
+Psychonauti: Sáček vetřelců
+Lišta šílenství: Psychonauti
+Druh psychonauta: Lišta šílenství, Střet a přepadení
+Karty paniky: Lišta šílenství
+Doupata: Psychonauti, Kdy házet na hluk
+
+## Karnomorfové
+Karnomorfové: Kroky fáze událostí, Sáček vetřelců
+Vývoj karnomorfů: Karnomorfové
+Karty adaptace: Karnomorfové, Slabiny vetřelců
+Mutace: Karnomorfové, Poranění, Karty infekce
+Kontrola infekce s mutací: Mutace, Kontrola infekce
+Kombinace ras: Psychonauti, Karnomorfové

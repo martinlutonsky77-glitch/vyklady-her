@@ -1,0 +1,103 @@
+# Mars: Teraformace – Expedice Ares: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+Cíl hry: –
+Tři hlavní faktory: Cíl hry
+TR za krok: Tři hlavní faktory
+Konec hry = Konec: Tři hlavní faktory
+Body: TR za krok
+Shoda: Body
+Volba fáze: –
+Plánování: Volba fáze
+Pořadí fází: Plánování
+Ne dvakrát po sobě: Plánování
+Konec kola: Pořadí fází
+Prodej karty z ruky: –
+
+## Příprava stolu
+Herní plán: Tři hlavní faktory
+Začátek faktorů: Tři hlavní faktory
+Výbava hráče: Plánování, TR za krok
+Karty a korporace: Výbava hráče
+První partie: Karty a korporace
+Výměna karet: Karty a korporace
+
+## Karty projektů
+Barvy karet: Karty a korporace
+Cena a podmínka: Barvy karet, Prodej karty z ruky
+Ocel a titan: Cena a podmínka
+Sleva z karty: Cena a podmínka
+Vyložené karty: Barvy karet
+
+## Pět fází
+Rozvoj = I. Rozvoj: Pořadí fází, Barvy karet
+Budování = II. Budování: Pořadí fází, Barvy karet
+Akce = III. Akce: Pořadí fází, Barvy karet
+Produkce = IV. Produkce: Pořadí fází, TR za krok
+Výzkum = V. Výzkum: Pořadí fází
+
+## Fáze akcí podrobně
+Standardní akce = Standardní akce (fáze III): Akce, Tři hlavní faktory
+Povinná proměna: Standardní akce
+Kdy se posuzují podmínky: Cena a podmínka, Tři hlavní faktory
+Maximum během fáze: Konec hry, TR za krok
+
+## Co vysvětlit až během hry
+Barevná pásma: Kdy se posuzují podmínky
+Zvířata a mikrobi: Barvy karet
+Korporace mění ceny: Karty a korporace, Standardní akce
+Opakované efekty: Akce
+Karta s více akcemi: Akce
+Prázdný balíček: Barvy karet
+
+## Sólo
+Cíl sóla: Konec hry
+Balíček soupeře: Cíl sóla, Plánování
+Volba obtížnosti: Cíl sóla
+Kolo v sólu: Balíček soupeře, Pořadí fází
+Dobraný balíček soupeře: Kolo v sólu
+Posledních 5 kol: Dobraný balíček soupeře
+Obtížnost sóla: Volba obtížnosti, Dobraný balíček soupeře
+
+## Kooperace ve dvou
+Kooperace dvou: Cíl hry
+Zásoba kostiček: Kooperace dvou
+Volba kostičky: Zásoba kostiček, Plánování
+Porada bez ukazování: Kooperace dvou
+Délka a výhra: Zásoba kostiček, Body
+
+## Rozšíření Discovery
+Pořadí rozšíření: Cíl hry
+Co přidá Discovery: Pořadí rozšíření
+Kdy zapojit Discovery: Co přidá Discovery
+Příprava Discovery: Co přidá Discovery, Karty a korporace
+Milestones: Příprava Discovery, Body
+Awards: Příprava Discovery, Body
+Upgraded phase cards: Volba fáze
+Wild tag: Cena a podmínka
+Draft: Karty a korporace
+Virtuální třetí hráč ve dvou: Plánování
+Vyřazení obsahu: Co přidá Discovery
+
+## Rozšíření Foundations
+Co přidá Foundations: Pořadí rozšíření
+Počet hráčů Foundations: Co přidá Foundations
+Kdy zapojit Foundations: Počet hráčů Foundations
+Mění cíl hry Foundations: Konec hry
+Akce infrastruktury: Standardní akce
+Krok infrastruktury: Akce infrastruktury, TR za krok
+Proměna a infrastruktura: Povinná proměna, Akce infrastruktury
+Vylepšené karty Foundations: Upgraded phase cards
+Příprava Foundations: Co přidá Foundations
+
+## Rozšíření Crisis
+Co přidá Crisis: Pořadí rozšíření
+Hráči a cíl Crisis: Co přidá Crisis, Konec hry
+Kdy zapojit Crisis: Co přidá Crisis
+Příprava Crisis = Příprava Crisis (změny): Co přidá Crisis, Karty a korporace
+Nový krok na začátku kola = Kolo má na začátku nový krok: Příprava Crisis, Tři hlavní faktory
+Jak se krize řeší: Nový krok na začátku kola, Body, Povinná proměna
+Konec Crisis: Jak se krize řeší

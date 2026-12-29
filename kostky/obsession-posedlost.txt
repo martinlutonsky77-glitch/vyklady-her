@@ -1,0 +1,90 @@
+# Obsession (Posedlost): štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+P = Příprava hry
+Z = Začátek tahu
+A = Aktivita
+O = Odměny a nákup
+D = Dvoření
+K = Konec hry
+
+## Čím: Co řeším
+T = Dílky a stavební trh
+H = Hosté a karty
+S = Služebnictvo
+R = Reputace
+L = Libry
+B = Body a cíle
+C = Počítadlo kol a události
+
+## Kdo: Strany
+H = Moje rodina
+S = Všichni společně
+A = Sólový soupeř | SO
+
+## Rozšíření
+SO = Sólo
+WE = Wessexovi
+PP = Panstvo a poddaní
+PD = Promo dílky
+CH = Characters
+
+## Pravidla
+Námět hry: P | B | S
+Cíl hry: K | B | H
+Dílky: K | B T | H
+Šlechta: K | B H | H
+Cíle: K | B | H
+Reputace: K | B R | H
+Služebnictvo: K | B S | H
+Bohatství: K | B L | H
+Karty vítězných bodů: D K | B | H
+Příprava stolu: P | T H S R L B C | S
+Sezóny a kola: Z D | C T | S
+Pořadí tahů: Z | C | S
+Dvoření v kostce: D | T B | S
+Osm kroků tahu: Z A O | C | H
+Přesun služebnictva: Z | S | H
+Počítadlo a skvosty: Z | C R S | H
+Pořádání aktivity: A | T R S | H
+Pozvání hostů: A | H R | H
+Poskytnutí služebnictva: A | S H T | H
+Přínos: O | L R H | H
+Nákup na stavebním trhu: O | T L | H
+Úklid hráčské desky: O | S T H | H
+Reputace se hlídá předem: A | R | H
+Host bez sluhy: A | H S | H
+Dílek jen jednou: O | T | H
+Hosté přesně podle dílku: A | H T | H
+Odpočinek: Z A | S H L T | H
+Speciální akce: Z A O | R | H
+Půjčení liber: Z A O | R L | H
+Odpočinek služebnictva: Z A O | R S | H
+Obnova stavebního trhu: Z A O | R T | H
+Obnova bez peněz: O | T L | H
+Najímání služebnictva: A | S T | H
+Dvoření: D | T B | S
+Odměna za dvoření: D | H B | H
+Remíza při dvoření: D | B H | S
+Vrácení Fairchilda: D | H C | H
+Po dvoření: D | B C | S
+Závěrečné dvoření (kolo 16): D K | B H R | S
+Využití karty bodů: Z A O K | B | H
+Sčítání: K | B | S
+Nerozhodná hra: K | B R H | S
+Zástupy sluhů: A | S T | H
+Dílky služebnictva a skvosty: Z O | T R S | H
+Apartmá: A O | T H | H
+Zásoba stavebního trhu: D | T | S
+Události na počítadle kol: Z | C B L R | S
+Standardní hra: P | C R | S
+Prodloužená hra: P | C R B | S
+Hra ve 2 až 4 hráčích: P | S | S
+Otevřené a uzavřené dvoření: Z D | C B | S
+Další varianty: P | T C | S
+Sólo: P O D K | T B H | A | SO
+Wessexovi: P | H T | H | WE
+Panstvo a poddaní: P | S T H | S | PP
+Promo dílky: P O | T | S | PD
+Characters: P | H | H | CH

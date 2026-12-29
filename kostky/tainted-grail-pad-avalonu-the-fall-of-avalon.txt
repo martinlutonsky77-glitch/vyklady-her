@@ -1,0 +1,119 @@
+# Tainted Grail: Pád Avalonu: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+R = 1 · Začátek dne
+D = 2 · Během dne
+S = Střetnutí během dne
+V = 3 · Konec dne
+K = Konec kampaně a ukládání
+
+## Čím: Co řeším
+B = Karty boje a diplomacie
+U = Výdrž, zdraví a hrůza
+M = Menhiry a čas
+L = Lokace a figurky
+Z = Zdroje a předměty
+Z2 = Zkušenosti a vlastnosti
+P = Příběh a události
+- = Průběh hry
+
+## Kdo: Koho se to týká | Koho se to týká
+H = Moje postava
+D = Celá družina
+N = Protivníci a strážci
+
+## Rozšíření
+RS = Rudá smrt
+VB = Věky minulé a budoucí
+OM = Ozvěny minulosti
+MA = Monsters of Avalon
+NI = Niamh
+
+## Pravidla
+Výprava na Avalon: D K | P M L | D
+Cíl hry: K | P | D
+Hra po dnech: R D V | - M U | D
+Tři části dne: R D V | - | *
+Tři ukazatele postavy: D S V | U | H
+Režimy a počet hráčů: 0 | - | D
+Výběr režimu: 0 | - | D
+Postava a deska: 0 | U Z Z2 | H
+Výchozí balíčky: 0 | B | H
+Průvodní dopis: 0 | L P | H
+Menhir a dny: 0 | M | D
+Sousední lokace: 0 | L | D
+Balíčky střetnutí: 0 | P Z | D
+Karta přípravy kapitoly: 0 | P | D
+Kronikář: 0 D | P | D
+Začátek dne: R | - | D
+Účinky začátku dne: R | Z | H
+Vyhaslé menhiry: R | M | D
+Lokace mimo dosah: R | L M | D
+Mince menhirů: R | M | D
+Mince času: R | M L | D
+Pohyb strážců: R | L | N
+Nová událost: R | P | D
+Pořadí strážců a události: R | P L | N D
+Během dne: D | - U | D H
+Šest akcí: D | - | H
+Průzkum: D | L U P | H D
+Cestování: D | L U | H D
+Místní akce: D | L | H
+Osobní akce: D | U | H D
+Průzkum menhiru: D | M L | D H
+Vzdát se tahu: D | U | H
+Aktivace menhiru: D | M Z L | D
+Propad do Divnoty: R D | M U L | H
+Plánování cesty: D | M U | D
+Barvy střetnutí: S | B P | N
+Sled karet: S | B | D
+Povaha střetnutí: S | - | N
+Předměty do boje: S | Z | H
+Úvodní ruka: S | B | H
+Aktivní postava: S | - | H
+Aktivace a propojení: S | B | H
+Zámek s bleskem: S | B | H
+První karta: S | B | H
+Prázdná aktivace: S | B | H N
+Vítězství v boji: S | B Z | D
+Útok protivníka: S | U | H N
+Konec bojového tahu: S | B U | D
+Útěk z boje: S | U | H N
+Stupnice náklonnosti: S | B | D N
+Etapy jednání: S | B | D
+Vyhnutí se jednání: S | Z P | D
+Selhání jednání: S | P | D
+Prázdný balíček: S | B | D
+Odpočinek: V | U Z | H
+Nesnědený pokrm: V | Z U | H
+Sen a noční můra: V | P U L | D
+Postup postavy: V | Z2 B | H
+Cena vlastností: V | Z2 | H
+Utrácení zkušeností: V | Z2 B | H
+Velikost balíčků: V | B | H
+Přestavba balíčků: V | B | H
+Ukládání hry: K V | P | D
+Společný ukládací list: K | P | D
+Změna počtu hráčů: K | - | D
+Strážci: R D S | L | N H
+Předměty: D S | Z | H
+Tajemství: D | P | H D
+Zdroje: D V | Z Z2 | H
+Směna: D | Z | H D
+Dva druhy zadání: R D | P | D
+Smrt a šílenství: S D | U | H
+Šílenství: D V | U | H
+Smrt postavy: K D | U | H D
+Prohra: K | U | D
+Nouzová záchrana: K | P | D
+Příběhový režim: 0 | U M Z | D
+Standardní režim: 0 | - | D
+Režim pro náročné: 0 S V | U M Z2 Z | D H
+Volná hra: 0 | B P | H
+Rudá smrt: 0 K | P | D | RS
+Věky minulé a budoucí: 0 K | P | D | VB
+Ozvěny minulosti: D | P | H | OM
+Monsters of Avalon: 0 S | L | N | MA
+Niamh: 0 | - | H | NI

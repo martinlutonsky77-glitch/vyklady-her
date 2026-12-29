@@ -182,7 +182,7 @@ Poznámka: toto jsou body z oficiálních pravidel, ne z diskusí BGG. FAQ na Ru
 
 # Výklad: Nemesis
 
-Nemesis je semikooperativní hra o přežití na lodi plné vetřelců: každý hráč plní svůj tajný úkol a musí přežít, ostatní mu mohou pomoci i uškodit. Tahák je psaný pro české vydání (Mindok), pojmy jsou z českých pravidel, řečeno nahlas u stolu.
+- **Povaha hry:** Nemesis je semikooperativní hra o přežití na lodi plné vetřelců: každý hráč plní svůj tajný úkol a musí přežít, ostatní mu mohou pomoci i uškodit. Tahák je psaný pro české vydání (Mindok), pojmy jsou z českých pravidel, řečeno nahlas u stolu.
 
 ## Tahák na stůl
 
@@ -190,56 +190,64 @@ Nemesis je semikooperativní hra o přežití na lodi plné vetřelců: každý 
 
 ### 0. Příprava stolu (předem)
 
-- Herní plán položte základní stranou nahoru (vlevo nahoře má červené šipky). Destičky místností „2“ zamíchejte lícem dolů a rozložte na pole „2“, zbylé bez dívání vraťte do krabice (všech 9 se nikdy nepoužije). Destičky místností „1“ použijte všechny.
-- Na každou místnost položte lícem dolů jeden žeton průzkumu. U Můstku položte jednu kartu kursu, ukazatel kursu dejte na pole „B“ a ukazatel času na zelené pole.
-- Únikové moduly podle počtu hráčů: 1 až 2 hráči 2 moduly, 3 až 4 hráči 3 moduly, 5 hráčů 4 moduly, všechny stranou „Zajištěno“.
-- U každé Strojovny položte na sebe dvě destičky motoru lícem dolů (jedna funkční, jedna poškozená). Nikdo nesmí vědět, která je nahoře.
-- Panel vetřelců: 5 vajec a 3 náhodné karty slabin lícem dolů. Do sáčku na vetřelce: 1 prázdný žeton, 4 larvy, 1 nymfoid, 3 dospělci, 1 královna a k tomu 1 dospělec za každého hráče.
-- Každý hráč dostane pomocnou kartu s číslem, jeden osobní a jeden služební úkol (tajně), vybere si postavu (hráč č. 1 vylosuje dvě karty a jednu zvolí, pak další) a vezme panel, figurku do Hibernatoria, akční karty, počáteční zbraň s municí a 2 speciální předměty ležící naplocho. Hráč č. 1 dostane žeton začínajícího hráče. Do Hibernatoria patří modrý žeton lidské mrtvoly.
+- **Plán a místnosti:** Herní plán položte základní stranou nahoru (vlevo nahoře má červené šipky). Destičky místností „2“ zamíchejte lícem dolů a rozložte na pole „2“, zbylé bez dívání vraťte do krabice (všech 9 se nikdy nepoužije). Destičky místností „1“ použijte všechny.
+- **Průzkum a kurs:** Na každou místnost položte lícem dolů jeden žeton průzkumu. U Můstku položte jednu kartu kursu, ukazatel kursu dejte na pole „B“ a ukazatel času na zelené pole.
+- **Moduly při přípravě:** Únikové moduly podle počtu hráčů: 1 až 2 hráči 2 moduly, 3 až 4 hráči 3 moduly, 5 hráčů 4 moduly, všechny stranou „Zajištěno“.
+- **Destičky motorů:** U každé Strojovny položte na sebe dvě destičky motoru lícem dolů (jedna funkční, jedna poškozená). Nikdo nesmí vědět, která je nahoře.
+- **Sáček vetřelců:** Panel vetřelců: 5 vajec a 3 náhodné karty slabin lícem dolů. Do sáčku na vetřelce: 1 prázdný žeton, 4 larvy, 1 nymfoid, 3 dospělci, 1 královna a k tomu 1 dospělec za každého hráče.
+- **Vybavení hráče:** Každý hráč dostane pomocnou kartu s číslem, jeden osobní a jeden služební úkol (tajně), vybere si postavu (hráč č. 1 vylosuje dvě karty a jednu zvolí, pak další) a vezme panel, figurku do Hibernatoria, akční karty, počáteční zbraň s municí a 2 speciální předměty ležící naplocho. Hráč č. 1 dostane žeton začínajícího hráče. Do Hibernatoria patří modrý žeton lidské mrtvoly.
 
 ### 1. Háček (30 sekund)
 
-„Probudili jsme se z hibernace v půli letu. Jeden z posádky leží v komoře s dírou v hrudi a po lodi se ozývá divný hluk. Něco je na palubě s námi. Každý z vás má ale ještě jiný problém: dva tajné úkoly a na lodi spoluhráče, který může mít úkol proti vám. Přežít chcete všichni, vyhrát jen ten, kdo splní svůj úkol.“
+- **Úvod ke stolu:** „Probudili jsme se z hibernace v půli letu. Jeden z posádky leží v komoře s dírou v hrudi a po lodi se ozývá divný hluk. Něco je na palubě s námi. Každý z vás má ale ještě jiný problém: dva tajné úkoly a na lodi spoluhráče, který může mít úkol proti vám. Přežít chcete všichni, vyhrát jen ten, kdo splní svůj úkol.“
 
 ### 2. Cíl: jak se vyhrává
 
-„Vyhráváte, když splníte svůj úkol a přežijete. Přežít znamená buď usnout v Hibernatoriu, když loď letí na Zemi a má funkční motory, nebo uletět únikovým modulem. Vítězů může být víc, na ostatní se nehledí: kdo s koho. Úkol si vyberete z dvou karet až při prvním střetu s vetřelcem.“
+- **Vítězná podmínka:** „Vyhráváte, když splníte svůj úkol a přežijete.“
+- **Jak přežít:** „Přežít znamená buď usnout v Hibernatoriu, když loď letí na Zemi a má funkční motory, nebo uletět únikovým modulem.“
+- **Více vítězů:** „Vítězů může být víc, na ostatní se nehledí: kdo s koho.“
+- **Volba úkolu:** „Úkol si vyberete z dvou karet až při prvním střetu s vetřelcem.“
 
 ### 3. Kostra kola (pauza na otázky)
 
-„Hra běží v kolech a každé kolo má dvě fáze. Nejdřív fáze hráčů, kde hrajete vy. Pak fáze událostí, kde hraje loď a vetřelci. Ukazatel času se každé kolo posune a až dojde na konec, loď skočí do hyperprostoru. Do té doby musíte splnit úkol a být na bezpečném místě.“
+- **Dvě fáze kola:** „Hra běží v kolech a každé kolo má dvě fáze. Nejdřív fáze hráčů, kde hrajete vy. Pak fáze událostí, kde hraje loď a vetřelci.“
+- **Ukazatel času:** „Ukazatel času se každé kolo posune a až dojde na konec, loď skočí do hyperprostoru. Do té doby musíte splnit úkol a být na bezpečném místě.“
 
 **Fáze hráčů:**
 
-1. Každý dobírá hrací karty do ruky do počtu 5.
-2. Žeton začínajícího hráče se předá spoluhráči po levé ruce (v prvním kole ne).
-3. Tahy hráčů: pořád se střídáte, každý v tahu provede 2 akce, nebo 1 akci a pasuje, nebo rovnou pasuje. Kdo pasuje, v tomto kole už nehraje. Když pasují všichni, začne fáze událostí.
+1. **Dobírání karet:** Každý dobírá hrací karty do ruky do počtu 5.
+2. **Začínající hráč:** Žeton začínajícího hráče se předá spoluhráči po levé ruce (v prvním kole ne).
+3. **Tahy hráčů:** pořád se střídáte, každý v tahu provede 2 akce, nebo 1 akci a pasuje, nebo rovnou pasuje. Kdo pasuje, v tomto kole už nehraje. Když pasují všichni, začne fáze událostí.
 
-**Fáze událostí** (kroky 4 až 9, podrobnosti doplňte, až se ve hře poprvé objeví): posun času, útok vetřelců (ti, co jsou v boji), popálení vetřelců v hořící místnosti, jedna karta události (pohyb vetřelců a efekt), evoluce vetřelců (vytáhnete žeton ze sáčku) a konec kola.
+- **Kroky fáze událostí:** **Fáze událostí** (kroky 4 až 9, podrobnosti doplňte, až se ve hře poprvé objeví): posun času, útok vetřelců (ti, co jsou v boji), popálení vetřelců v hořící místnosti, jedna karta události (pohyb vetřelců a efekt), evoluce vetřelců (vytáhnete žeton ze sáčku) a konec kola.
 
 ### 4. Tah hráče a akce (pauza na otázky)
 
-„Každá akce stojí karty. Zahrajete-li akci, odhodíte z ruky tolik karet, kolik ukazuje číslo v symbolu akce. Karty infekce na to použít nejdou, jsou to jen závaží v ruce.“
+- **Cena akce:** „Každá akce stojí karty. Zahrajete-li akci, odhodíte z ruky tolik karet, kolik ukazuje číslo v symbolu akce.“
+- **Infekce v ruce:** „Karty infekce na to použít nejdou, jsou to jen závaží v ruce.“
 
-- **Základní akce** (všichni stejné, jsou na panelu postavy): pohyb, obezřetný pohyb, střelba, útok na blízko, zvednutí vzorku, výměna, sestavení předmětu.
+- **Základní akce:** (všichni stejné, jsou na panelu postavy) pohyb, obezřetný pohyb, střelba, útok na blízko, zvednutí vzorku, výměna, sestavení předmětu.
 - **Akce akčních karet:** zahrajete kartu z ruky plus zaplatíte náklady dalšími kartami, každá postava má svou sadu 10 karet.
-- **Akce karet předmětů** (zbraně, léčiva, nářadí) a **akce místností**. Akce místnosti stojí obvykle 2 karty (cena je na destičce), postava musí stát v místnosti, nesmí být v boji a v místnosti nesmí ležet žeton poruchy.
+- **Akce předmětů:** **Akce karet předmětů** (zbraně, léčiva, nářadí) a **akce místností**.
+- **Akce místností:** Akce místnosti stojí obvykle 2 karty (cena je na destičce), postava musí stát v místnosti, nesmí být v boji a v místnosti nesmí ležet žeton poruchy.
 
-**Ukázkový tah:** „Průzkumnice chce do sousední místnosti. Odhodím 1 kartu z ruky a zahraju pohyb. Místnost je neprozkoumaná, tak ji otočím lícem nahoru a otočím i žeton průzkumu. Efekt žetonu je porucha a ukazuje 3 předměty, tak dám žeton poruchy a pootočím destičku na 3. Průzkumnice přejde dovnitř. Místnost byla prázdná, tak házím na hluk.“
+- **Ukázkový tah:** „Průzkumnice chce do sousední místnosti. Odhodím 1 kartu z ruky a zahraju pohyb. Místnost je neprozkoumaná, tak ji otočím lícem nahoru a otočím i žeton průzkumu. Efekt žetonu je porucha a ukazuje 3 předměty, tak dám žeton poruchy a pootočím destičku na 3. Průzkumnice přejde dovnitř. Místnost byla prázdná, tak házím na hluk.“
 
 ### 5. Pohyb, hluk a střet (pauza na otázky)
 
-„Hod na hluk děláte, když vejdete do prázdné místnosti, tedy tam, kde není žádná postava ani vetřelec. Když tam už někdo je, neházíte. Hodíte kostkou hluku:“
+- **Kdy házet na hluk:** „Hod na hluk děláte, když vejdete do prázdné místnosti, tedy tam, kde není žádná postava ani vetřelec. Když tam už někdo je, neházíte. Hodíte kostkou hluku:“
 
 - **1 až 4:** položíte žeton hluku do chodby vedoucí do místnosti s tím číslem. Je-li v té chodbě už žeton hluku, nastane **střet**.
 - **Nebezpečí:** vetřelci ze sousedních místností (kteří nejsou v boji) se přesunou k vám, nebo se položí žetony hluku do všech chodeb bez něj.
 - **Klid:** nic se nestane.
 
-„Střet znamená, že se objeví vetřelec. Vytáhnete žeton ze sáčku a postavíte figurku. Je-li číslo na žetonu větší než počet karet ve vaší ruce, včetně karet infekce, vetřelec vás rovnou přepadne.“ První střet ve hře má zvláštní význam: každý teď vyhodí jednu ze svých dvou karet úkolů a nechá si jedinou. **Pozor:** vejce se mezi figurky vetřelců nepočítají.
+- **Střet a přepadení:** „Střet znamená, že se objeví vetřelec. Vytáhnete žeton ze sáčku a postavíte figurku. Je-li číslo na žetonu větší než počet karet ve vaší ruce, včetně karet infekce, vetřelec vás rovnou přepadne.“
+- **První střet:** První střet ve hře má zvláštní význam: každý teď vyhodí jednu ze svých dvou karet úkolů a nechá si jedinou.
+- **Vejce a figurky:** **Pozor:** vejce se mezi figurky vetřelců nepočítají.
 
 ### 6. Boj a zranění (pauza na otázky)
 
-„Když je v jedné místnosti postava a vetřelec, jste v boji. V boji můžete jen střílet, ztlučit vetřelce na blízko, nebo ustoupit. Akce místností v boji nejdou. Vetřelci útočí až ve fázi událostí.“
+- **Boj:** „Když je v jedné místnosti postava a vetřelec, jste v boji. V boji můžete jen střílet, ztlučit vetřelce na blízko, nebo ustoupit. Akce místností v boji nejdou. Vetřelci útočí až ve fázi událostí.“
 
 - **Střelba:** odhodíte 1 kostičku munice ze zbraně a házíte bojovou kostkou. Zásah přidá vetřelci 1 nebo 2 zranění podle výsledku, některé výsledky zasahují jen slabší vetřelce.
 - **Útok na blízko:** vezmete si novou kartu infekce do odhazovacího balíčku a házíte kostkou. Když míjete, utrpí vaše postava vážné poranění.
@@ -248,11 +256,11 @@ Nemesis je semikooperativní hra o přežití na lodi plné vetřelců: každý 
 - **Karty infekce:** v balíčku je 27 karet, 7 z nich má skryté slovo PARAZIT, které odhalí jen skener. Larvu na panel dostane postava, když skener při prověření karet infekce odhalí PARAZIT. Má-li už larvu na panelu, zahyne.
 - **Poranění:** tři lehčí poranění dávají 1 vážné (karta s trvalým efektem). Má-li postava už 3 vážná poranění a utrpí další, zahyne a figurku nahradí žeton lidské mrtvoly.
 
-**Pozor:** postavy na sebe nesmějí útočit přímo (implantáty), ale můžou si nepřímo ublížit: zavřít někoho do hořící místnosti, odpálit autodestrukci, hodit granát.
+- **Postavy proti sobě:** **Pozor:** postavy na sebe nesmějí útočit přímo (implantáty), ale můžou si nepřímo ublížit: zavřít někoho do hořící místnosti, odpálit autodestrukci, hodit granát.
 
 ### 7. Konec hry a vyhodnocení (pauza na otázky)
 
-„Hra končí, když se ukazatel času dostane na poslední červené pole a loď skočí do hyperprostoru. Nebo když loď exploduje: dosáhne konce autodestrukce, položíte 9. žeton požáru nebo 9. žeton poruchy. Nebo když na lodi nezbyl žádný aktivní hráč.“ Pak se kontroluje v tomto pořadí:
+- **Konec hry:** „Hra končí, když se ukazatel času dostane na poslední červené pole a loď skočí do hyperprostoru. Nebo když loď exploduje: dosáhne konce autodestrukce, položíte 9. žeton požáru nebo 9. žeton poruchy. Nebo když na lodi nezbyl žádný aktivní hráč.“ Pak se kontroluje v tomto pořadí:
 
 1. **Motory:** otočí se vrchní destičky. Pokud funguje jen jeden motor nebo žádný, loď exploduje a zahyne vše na palubě.
 2. **Kurs:** otočí se karta kursu. Nemíří-li loď na Zemi, zahynou hibernující postavy.
@@ -261,15 +269,15 @@ Nemesis je semikooperativní hra o přežití na lodi plné vetřelců: každý 
 
 ### 8. Shrnutí za 15 sekund a otázky
 
-„Kolo: dobrat do 5 karet, 2 akce, pas; pak čas, útok vetřelců, událost, evoluce. Hluk házíte, když vejdete do prázdné místnosti. Vyhrává ten, kdo splní úkol a přežije: Hibernatorium při letu na Zemi s aspoň dvěma motory, nebo únikový modul. Otázky?“
+- **Shrnutí kola:** „Kolo: dobrat do 5 karet, 2 akce, pas; pak čas, útok vetřelců, událost, evoluce. Hluk házíte, když vejdete do prázdné místnosti. Vyhrává ten, kdo splní úkol a přežije: Hibernatorium při letu na Zemi s aspoň dvěma motory, nebo únikový modul. Otázky?“
 
 ### 9. Co vysvětlit až během hry
 
-- Požár a porucha: žeton požáru způsobí lehké poranění postavě v místnosti na konci jejího tahu a zranění vetřelcům ve fázi událostí. Žeton poruchy zablokuje akci místnosti. Devátý žeton požáru nebo poruchy loď zničí.
-- Dveře: zavřené brání pohybu postav i vetřelců, vetřelec je při pokusu zničí. Servisní chodby: postavy do nich nesmějí, vetřelci v nich mizejí z herního plánu.
-- Předměty: hledání, sestavování (protijed, paralyzér, plamenomet, Molotovův koktejl), těžké předměty a vzorky (nejvýš 2 v rukou) a speciální předměty, které se odemykají splněním podmínky na kartě.
-- Slabiny vetřelců: analýza vzorku v Laboratoři odhalí kartu slabiny, která hráčům boj usnadní.
-- Autodestrukce z Generátoru: od 3. pole ji nejde zastavit a odjistí se únikové moduly. Hibernační komory se otevřou až na modrém poli č. 8 počítadla času. Po smrti první postavy se únikové moduly odjistí.
+- **Požár a porucha:** žeton požáru způsobí lehké poranění postavě v místnosti na konci jejího tahu a zranění vetřelcům ve fázi událostí. Žeton poruchy zablokuje akci místnosti. Devátý žeton požáru nebo poruchy loď zničí.
+- **Dveře:** zavřené brání pohybu postav i vetřelců, vetřelec je při pokusu zničí. Servisní chodby: postavy do nich nesmějí, vetřelci v nich mizejí z herního plánu.
+- **Předměty:** hledání, sestavování (protijed, paralyzér, plamenomet, Molotovův koktejl), těžké předměty a vzorky (nejvýš 2 v rukou) a speciální předměty, které se odemykají splněním podmínky na kartě.
+- **Slabiny vetřelců:** analýza vzorku v Laboratoři odhalí kartu slabiny, která hráčům boj usnadní.
+- **Autodestrukce z Generátoru:** od 3. pole ji nejde zastavit a odjistí se únikové moduly. Hibernační komory se otevřou až na modrém poli č. 8 počítadla času. Po smrti první postavy se únikové moduly odjistí.
 - Při hře vyhledávejte v Přehledu místností na str. 24 až 26 pravidel.
 
 ## Režimy hry
@@ -278,14 +286,14 @@ Základní krabice nabízí čtyři způsoby hry. Základní, semikooperativní,
 
 | Režim | Pro koho | Jak se liší | Vítězství |
 | --- | --- | --- | --- |
-| Soupeření (semikooperativní, základní) | 2 až 5 hráčů (krabice uvádí 1 až 5, jeden hráč hraje sólový režim) | Každý má osobní a služební úkol, v prvním střetu si jeden vybere. Úkoly se mohou střetnout. | Splnit svůj úkol a přežít. Vítězů může být víc. |
-| Plně kooperativní | 2 až 5 hráčů (pravidla počet neuvádějí, vyloží se tolik úkolů, kolik je hráčů) | Použije se samostatná sada 7 karet úkolů, vyloží se veřejně tolik karet, kolik je hráčů. Varianta Resuscitace: mrtvou postavu lze odnést na Ošetřovnu a na začátku příštího kola ožije. | Splnit všechny vyložené úkoly a aspoň 1 postava přežije. Signál: je-li vyložen jeden úkol vyslat signál, stačí jedna postava, je-li jich víc, musí signál vyslat odpovídající počet různých postav. |
-| Sólo | 1 hráč | Stejných 7 karet úkolů: vylosuje dvě, při prvním střetu si jednu vybere. Počet předmětů v místnostech je poloviční (1 nebo 2 se mění na 1, 3 nebo 4 na 2). | Přežít a splnit úkol. |
-| Hra za vetřelce (volitelné pravidlo) | Hráč, jehož postava zahynula jako první | Hráč zahodí materiál postavy, má balíček 10 akčních karet vetřelců, dobírá 3 karty (limit v ruce 4), v tahu provede 1 akci (pohyb, útok, efekt) nebo pasuje. Odpadá útok vetřelců, karty událostí a evoluce. | Nemůže vyhrát, jen se snaží, aby nevyhrál nikdo jiný. |
+| **Soupeření** (semikooperativní, základní) | 2 až 5 hráčů (krabice uvádí 1 až 5, jeden hráč hraje sólový režim) | Každý má osobní a služební úkol, v prvním střetu si jeden vybere. Úkoly se mohou střetnout. | Splnit svůj úkol a přežít. Vítězů může být víc. |
+| **Plně kooperativní** | 2 až 5 hráčů (pravidla počet neuvádějí, vyloží se tolik úkolů, kolik je hráčů) | Použije se samostatná sada 7 karet úkolů, vyloží se veřejně tolik karet, kolik je hráčů. Varianta Resuscitace: mrtvou postavu lze odnést na Ošetřovnu a na začátku příštího kola ožije. | Splnit všechny vyložené úkoly a aspoň 1 postava přežije. Signál: je-li vyložen jeden úkol vyslat signál, stačí jedna postava, je-li jich víc, musí signál vyslat odpovídající počet různých postav. |
+| **Sólo** | 1 hráč | Stejných 7 karet úkolů: vylosuje dvě, při prvním střetu si jednu vybere. Počet předmětů v místnostech je poloviční (1 nebo 2 se mění na 1, 3 nebo 4 na 2). | Přežít a splnit úkol. |
+| **Hra za vetřelce** (volitelné pravidlo) | Hráč, jehož postava zahynula jako první | Hráč zahodí materiál postavy, má balíček 10 akčních karet vetřelců, dobírá 3 karty (limit v ruce 4), v tahu provede 1 akci (pohyb, útok, efekt) nebo pasuje. Odpadá útok vetřelců, karty událostí a evoluce. | Nemůže vyhrát, jen se snaží, aby nevyhrál nikdo jiný. |
 
-Do všech režimů lze zapojit i druhou stranu herního plánu (ta je pro kampaň a je těžší). Má dvě oddělené sítě servisních chodeb, některé místnosti jsou spojené dvěma chodbami, Evakuační komory A a B se vyloží lícem nahoru.
+- **Druhá strana plánu:** Do všech režimů lze zapojit i druhou stranu herního plánu (ta je pro kampaň a je těžší). Má dvě oddělené sítě servisních chodeb, některé místnosti jsou spojené dvěma chodbami, Evakuační komory A a B se vyloží lícem nahoru.
 
-Česká pravidla doporučený počet hráčů pro jednotlivé režimy neuvádějí. Krabice uvádí 1 až 5 hráčů, jednoho hráče pravidla řeší sólovým režimem. Epilog z rozšíření Den poté je pro 2 až 5 hráčů, protože příprava sáčku je v pravidlech jen pro tyto počty.
+- **Počet hráčů:** Česká pravidla doporučený počet hráčů pro jednotlivé režimy neuvádějí. Krabice uvádí 1 až 5 hráčů, jednoho hráče pravidla řeší sólovým režimem. Epilog z rozšíření Den poté je pro 2 až 5 hráčů, protože příprava sáčku je v pravidlech jen pro tyto počty.
 
 ## Rozšíření
 
@@ -295,11 +303,11 @@ Obecné pravidlo: základní hra musí sedět. Rozšíření zapojte, až všich
 
 | Rozšíření | Co přidá | Jak mění pravidla | Kdy ho zapojit |
 | --- | --- | --- | --- |
-| Den poté | 5 nových postav (ředitelka, android, psycholog, žoldnéřka se psem Lajkou, trestankyně), karty vlastností pro všechny postavy, 4 nové místnosti „2“, 3 samopalné věže, panel raketoplánu, karty poplachů | Dva herní režimy navíc: Epilog (5 kol, 45 až 60 minut po dohrané základní hře) a Vyšetřování (15 kol, asi 120 minut, místo základní hry). Nové postavy, vlastnosti, místnosti a samopalné věže lze přidat i do základní hry. | Epilog, když máte chuť na krátkou odvetu po základní hře. Vyšetřování, až hráči chtějí jinou hru než základní. Nezapojujte do první hry. |
-| Psychonauti | Nová rasa vetřelců: 3 doupata, slídilové, našeptávači, lovec a schizomancer; panel psychonautů, karty paniky, karty s lištou šílenství a žetony šílenství | Psychonauti nahradí vetřelce ze základní hry, do sáčku jdou jejich žetony a žetony šílenství postav. Každá postava má lištu šílenství (1 až 5), karty paniky zhoršují její stav. Doupata lze zničit a po zničení všech tří je schizomancer zabit. Sliz ani larvy ve hře nejsou. | Pro zkušenou skupinu, která chce víc paranoie. Hodí se, když už nikdo nepotřebuje zdržovat výkladem základních pravidel. |
-| Karnomorfové | Karnomorfové (metagorgové, belhalové, masodravci, sekáč) místo vetřelců, panel karnomorfů, karty mutace, karty adaptace | Ve fázi událostí přibude krok žraní: karnomorf mimo boj v místnosti se vzorkem nebo s metagorgem se zotaví, vyvine do silnějšího druhu a kořist pohltí. Postavy mutují (karta mutace, kostičky mutace, 4. kostička znamená smrt). Karty adaptace nahrazují karty slabin a karnomorfy posilují. Vejce v Hnízdě slouží karnomorfům jako potrava. | Nejtěžší varianta, hráči se musí víc domlouvat. Hrejte ji, až budete mít za sebou několik základních her. |
+| **Den poté** | 5 nových postav (ředitelka, android, psycholog, žoldnéřka se psem Lajkou, trestankyně), karty vlastností pro všechny postavy, 4 nové místnosti „2“, 3 samopalné věže, panel raketoplánu, karty poplachů | Dva herní režimy navíc: Epilog (5 kol, 45 až 60 minut po dohrané základní hře) a Vyšetřování (15 kol, asi 120 minut, místo základní hry). Nové postavy, vlastnosti, místnosti a samopalné věže lze přidat i do základní hry. | Epilog, když máte chuť na krátkou odvetu po základní hře. Vyšetřování, až hráči chtějí jinou hru než základní. Nezapojujte do první hry. |
+| **Psychonauti** | Nová rasa vetřelců: 3 doupata, slídilové, našeptávači, lovec a schizomancer; panel psychonautů, karty paniky, karty s lištou šílenství a žetony šílenství | Psychonauti nahradí vetřelce ze základní hry, do sáčku jdou jejich žetony a žetony šílenství postav. Každá postava má lištu šílenství (1 až 5), karty paniky zhoršují její stav. Doupata lze zničit a po zničení všech tří je schizomancer zabit. Sliz ani larvy ve hře nejsou. | Pro zkušenou skupinu, která chce víc paranoie. Hodí se, když už nikdo nepotřebuje zdržovat výkladem základních pravidel. |
+| **Karnomorfové** | Karnomorfové (metagorgové, belhalové, masodravci, sekáč) místo vetřelců, panel karnomorfů, karty mutace, karty adaptace | Ve fázi událostí přibude krok žraní: karnomorf mimo boj v místnosti se vzorkem nebo s metagorgem se zotaví, vyvine do silnějšího druhu a kořist pohltí. Postavy mutují (karta mutace, kostičky mutace, 4. kostička znamená smrt). Karty adaptace nahrazují karty slabin a karnomorfy posilují. Vejce v Hnízdě slouží karnomorfům jako potrava. | Nejtěžší varianta, hráči se musí víc domlouvat. Hrejte ji, až budete mít za sebou několik základních her. |
 
-Psychonauty a Karnomorfy v jedné hře kombinovat nejde: česká pravidla obou rozšíření říkají, že nová rasa v partii nahradí vetřelce ze základní hry, a každá má vlastní panel, karty útoků a karty událostí. Prvky Dne poté (postavy, vlastnosti, místnosti, věže) pravidla dovolují přidat do základní hry; spojení s Psychonauty nebo Karnomorfy výslovně neřeší ❓ \[ověřit podle české krabice\].
+- **Kombinace ras:** Psychonauty a Karnomorfy v jedné hře kombinovat nejde: česká pravidla obou rozšíření říkají, že nová rasa v partii nahradí vetřelce ze základní hry, a každá má vlastní panel, karty útoků a karty událostí. Prvky Dne poté (postavy, vlastnosti, místnosti, věže) pravidla dovolují přidat do základní hry; spojení s Psychonauty nebo Karnomorfy výslovně neřeší ❓ \[ověřit podle české krabice\].
 
 ### Den poté (nové možnosti)
 
@@ -309,16 +317,17 @@ Psychonauty a Karnomorfy v jedné hře kombinovat nejde: česká pravidla obou r
 
 ### Psychonauti (hlavní novinky)
 
-- Šílenství postavy se značí na liště šílenství od 1 do 5. Snížit ho jde akcí oddech, v Jídelně nebo ve Sprše, ze 3 na 2 už ale ne. Kdo má šílenství zvýšit nad 5, zahyne. Druh psychonauta při střetu určuje symbol na liště šílenství postavy, která střet vyvolala: 1 slídil, 2 až 3 našeptávač, 4 lovec, 5 schizomancer ❓ \[úrovně ověřit na kartě s lištou šílenství\].
-- Kartu paniky dobíráte při přepadovém útoku a když se ze sáčku vytáhne žeton šílenství. Je-li vaše šílenství nižší než číslo na kartě (nebo efekt nejde provést), šílenství zvýšíte o 1, jinak se efekt vykoná. Spoluhráč ve stejné místnosti může efekt zrušit akcí přerušení.
-- Doupata se nikdy nehýbou. Postavy v místnosti s doupětem jsou v boji a hráč tam na konci každého svého tahu hází na hluk. Po zničení všech tří doupat je schizomancer zabit.
+- **Lišta šílenství:** Šílenství postavy se značí na liště šílenství od 1 do 5. Snížit ho jde akcí oddech, v Jídelně nebo ve Sprše, ze 3 na 2 už ale ne. Kdo má šílenství zvýšit nad 5, zahyne.
+- **Druh psychonauta:** Druh psychonauta při střetu určuje symbol na liště šílenství postavy, která střet vyvolala: 1 slídil, 2 až 3 našeptávač, 4 lovec, 5 schizomancer ❓ \[úrovně ověřit na kartě s lištou šílenství\].
+- **Karty paniky:** Kartu paniky dobíráte při přepadovém útoku a když se ze sáčku vytáhne žeton šílenství. Je-li vaše šílenství nižší než číslo na kartě (nebo efekt nejde provést), šílenství zvýšíte o 1, jinak se efekt vykoná. Spoluhráč ve stejné místnosti může efekt zrušit akcí přerušení.
+- **Doupata:** Doupata se nikdy nehýbou. Postavy v místnosti s doupětem jsou v boji a hráč tam na konci každého svého tahu hází na hluk. Po zničení všech tří doupat je schizomancer zabit.
 
 ### Karnomorfové (hlavní novinky)
 
-- Metagorg (základní forma) se žraním vyvíjí na belhala, masodravce a sekáče. Sekáč se do servisních chodeb nevejde a po zabití se už do hry nevrací.
-- Karty adaptace nahrazují karty slabin a karnomorfy posilují. Otočí se, když na plán poprvé přijde nový druh karnomorfa. Analýzou vzorku (například v Laboratoři) jednu otočenou kartu adaptace vyřadíte ze hry.
-- Postava napadená metagorgem dostane kartu mutace (pokud ji ještě nemá), kartu infekce a 1 lehké poranění. Kdo už kartu mutace má, dostává místo dalších karet kostičky mutace a se 4. kostičkou zemře.
-- Kontrola infekce na konci hry: kdo má kartu mutace, nebo skenerem najde PARAZIT, zamíchá své hrací karty a náhodně vyloží 4. Za každou kartu infekce mezi nimi dostane kostičku mutace a se 4. kostičkou zahyne.
+- **Vývoj karnomorfů:** Metagorg (základní forma) se žraním vyvíjí na belhala, masodravce a sekáče. Sekáč se do servisních chodeb nevejde a po zabití se už do hry nevrací.
+- **Karty adaptace:** Karty adaptace nahrazují karty slabin a karnomorfy posilují. Otočí se, když na plán poprvé přijde nový druh karnomorfa. Analýzou vzorku (například v Laboratoři) jednu otočenou kartu adaptace vyřadíte ze hry.
+- **Mutace:** Postava napadená metagorgem dostane kartu mutace (pokud ji ještě nemá), kartu infekce a 1 lehké poranění. Kdo už kartu mutace má, dostává místo dalších karet kostičky mutace a se 4. kostičkou zemře.
+- **Kontrola infekce s mutací:** Kontrola infekce na konci hry: kdo má kartu mutace, nebo skenerem najde PARAZIT, zamíchá své hrací karty a náhodně vyloží 4. Za každou kartu infekce mezi nimi dostane kostičku mutace a se 4. kostičkou zahyne.
 
 Podrobnosti vždy hledejte v pravidlech daného rozšíření. Zdroje jsou v záložce Příprava.
 
@@ -326,4 +335,4 @@ Podrobnosti vždy hledejte v pravidlech daného rozšíření. Zdroje jsou v zá
 
 [[obrázek nemesis-2: kolo hry · 2 fáze, 9 kroků, 2 možné výstupy]]
 
-Kolo má vždy stejné kroky 1 až 9: nejdřív hrají hráči, potom loď a vetřelci. Hra se však může skončit i uprostřed kola, například výbuchem lodi nebo smrtí poslední aktivní postavy.
+- **Konec uprostřed kola:** Kolo má vždy stejné kroky 1 až 9: nejdřív hrají hráči, potom loď a vetřelci. Hra však může skončit i uprostřed kola, například výbuchem lodi nebo smrtí poslední aktivní postavy.

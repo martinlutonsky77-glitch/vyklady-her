@@ -230,32 +230,32 @@ Obsah obrázku, 6 panelů:
 
 **Vydání:** anglické, WizKids (pravidla 2024). Základní hra pro 2 hráče (nebo sólo) + To Boldly Go, Second Contact a promo karty. Oficiální český překlad neexistuje, proto zásadní pojmy píšu anglicky (poprvé s pracovním překladem v závorce).
 
-🔧 **Příprava stolu:** Market strip doprostřed mezi hráče. Společné karty rozděl podle typu (Person, Cargo, Ship, Ally, Encounter, Incident, Location). Čtyři Market decks (trh: Person, Cargo, Ship, Ally) rubem nahoru u Market stripu a z každého odkryj 1 kartu. Encounter deck, Incident deck (incidenty) a místo pro Junk pile (odpad) vedle. Location deck: Advanced Locations zamíchat, navrch jednu Starting Location, další 3 Starting Locations odkryté jako Neutral Zone (neutrální zóna). Karty Stardate (hvězdné datum) označené „2-PLAYER“ seřaď podle čísla (#1 nahoře), na horní polož Glory podle čísla na kartě. Zásoby: dilithium, latinum, Glory. Startovní hráč dostane Starting Player token.
+- **Příprava stolu:** 🔧 Market strip doprostřed mezi hráče. Společné karty rozděl podle typu (Person, Cargo, Ship, Ally, Encounter, Incident, Location). Čtyři Market decks (trh: Person, Cargo, Ship, Ally) rubem nahoru u Market stripu a z každého odkryj 1 kartu. Encounter deck, Incident deck (incidenty) a místo pro Junk pile (odpad) vedle. Location deck: Advanced Locations zamíchat, navrch jednu Starting Location, další 3 Starting Locations odkryté jako Neutral Zone (neutrální zóna). Karty Stardate (hvězdné datum) označené „2-PLAYER“ seřaď podle čísla (#1 nahoře), na horní polož Glory podle čísla na kartě. Zásoby: dilithium, latinum, Glory. Startovní hráč dostane Starting Player token.
 
-🔧 **Příprava hráče:** Crew board (deska posádky) na Basic nebo Advanced straně, 3 Specialty markers na 0; na Basic straně vrať 2 ze 3 Mission Completion tokenů. Crew deck rozděl podle spodní značky: Captain card, nad ní místo pro Duty Officera, Available zamíchat jako Draw deck, Developments lícem nahoru, Reserve zamíchat na ně, Deployed do Fleet Area, Controlled Location do Location Area. 1 dilithium, 1 latinum, 1 Glory ze zásoby, 3 Action tokens, Away Teams podle Captain card, 5 karet do ruky.
+- **Příprava hráče:** 🔧 Crew board (deska posádky) na Basic nebo Advanced straně, 3 Specialty markers na 0; na Basic straně vrať 2 ze 3 Mission Completion tokenů. Crew deck rozděl podle spodní značky: Captain card, nad ní místo pro Duty Officera, Available zamíchat jako Draw deck, Developments lícem nahoru, Reserve zamíchat na ně, Deployed do Fleet Area, Controlled Location do Location Area. 1 dilithium, 1 latinum, 1 Glory ze zásoby, 3 Action tokens, Away Teams podle Captain card, 5 karet do ruky.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Jste kapitáni z Akademie Hvězdné flotily. Staráte se o svoji posádku, kupujete karty z trhu a bojujete o planety v neutrální zóně. Vyhrává ten, kdo má na konci víc bodů.“
+- **O čem to je:** 🗣️ „Jste kapitáni z Akademie Hvězdné flotily. Staráte se o svoji posádku, kupujete karty z trhu a bojujete o planety v neutrální zóně. Vyhrává ten, kdo má na konci víc bodů.“
 
-**Bodování hned po cíli.** Hra končí, až dojdou karty Stardate (**Resolution**, konec podle hvězdného data). Před bodováním dej stranou Reserve a Development, ty se nepočítají. Pak se počítá **Final Scoring** (závěrečné bodování):
+- **Kdy hra končí:** **Bodování hned po cíli.** Hra končí, až dojdou karty Stardate (**Resolution**, konec podle hvězdného data). Před bodováním dej stranou Reserve a Development, ty se nepočítají. Pak se počítá **Final Scoring** (závěrečné bodování):
 
-- VP vytištěné na všech tvých kartách (i v Captain's Log a beamed).
-- 1 VP za každou Glory.
-- 1 VP za každý tvůj Away Team nebo Ship token v Neutral Zone.
-- ENDGAME operace na kartách ve hře (obvykle Captain card a ovládané Locations); karta s hvězdičkou u VP má vlastní pravidlo.
+- **VP na kartách:** VP vytištěné na všech tvých kartách (i v Captain's Log a beamed).
+- **Glory v bodování:** 1 VP za každou Glory.
+- **Žetony v bodování:** 1 VP za každý tvůj Away Team nebo Ship token v Neutral Zone.
+- **ENDGAME:** ENDGAME operace na kartách ve hře (obvykle Captain card a ovládané Locations); karta s hvězdičkou u VP má vlastní pravidlo.
 - **Focus icons:** pro každou Specialty vezmi nejvyšší dosažený multiplier a vynásob ho počtem karet s Focus icon této barvy. Platí jen tehdy, když jsi splnil aspoň jednu misi, jinak jsou za 0.
-- Jen na Advanced straně: vytištěné VP za každou splněnou misi.
+- **Mise na Advanced:** Jen na Advanced straně: vytištěné VP za každou splněnou misi.
 
-Při rovnosti vyhrávají oba.
+- **Rovnost bodů:** Při rovnosti vyhrávají oba.
 
-**Druhý konec: Burn** (konec incidentů). Když je Incident deck prázdný, hra končí ihned bez Final Scoring. Vyhraje ten, kdo má méně Incidentů (v ruce, Draw decku, Discard pile a Captain's Log, ne v Reserve). Při rovnosti se boduje. Burn ukončí hru i během závěrečných tahů po Resolution.
+- **Incident deck:** **Druhý konec: Burn** (konec incidentů). Když je Incident deck prázdný, hra končí ihned bez Final Scoring. Vyhraje ten, kdo má méně Incidentů (v ruce, Draw decku, Discard pile a Captain's Log, ne v Reserve). Při rovnosti se boduje. Burn ukončí hru i během závěrečných tahů po Resolution.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Co máš před sebou: oblasti a zdroje
 
-🗣️ „Máte balíček a ruku. Zahrané karty jdou do Staging Area. Nad kapitánem je místo pro Duty Officera, v horní řadě jsou ovládaná místa, uprostřed nasazené lodě.“
+- **Balíček a ruka:** 🗣️ „Máte balíček a ruku. Zahrané karty jdou do Staging Area. Nad kapitánem je místo pro Duty Officera, v horní řadě jsou ovládaná místa, uprostřed nasazené lodě.“
 
 - **Oblasti:** Staging Area (zahrané karty, do konce tahu), Location Area (ovládané Locations), Fleet Area (deployed Ships), Duty Officer (povýšená Person nad Captain card).
 - **Zdroje:** dilithium, latinum, Glory. Latinum a dilithium se berou ze zásoby, Glory z karty Stardate (po Resolution ze zásoby). **Glory nahradí jiné zdroje:** při placení latinum platí 1 Glory za 1 latinum, při placení dilithium 1 Glory za 2 dilithium; zbytek se nevrací.
@@ -268,20 +268,20 @@ Při rovnosti vyhrávají oba.
 
 ### Blok 3 · Tah: Resupply a Control
 
-🗣️ „Na začátku tahu si nejdřív doplníte zásoby a pak zkontrolujete, jestli nemůžete získat planetu.“
+- **Začátek tahu:** 🗣️ „Na začátku tahu si nejdřív doplníte zásoby a pak zkontrolujete, jestli nemůžete získat planetu.“
 
 1. **Resupply (doplnění):** proveď všechny RESUPPLY operace na svých kartách ve hře (kromě beamed), v libovolném pořadí. Jsou povinné, pokud nestojí „may“.
 2. **Control (kontrola):** Location v Neutral Zone je **secured**, když tam máš aspoň 3 žetony (Away Teams + Ship tokens) a o 2 víc než soupeř. Smíš převzít přesně 1 secured Location:
-   1. Soupeř dostane 1 Glory za každý svůj žeton tam.
-   2. Všechny Away Teams tam (tvé i soupeřovy) se vrátí na Captain cards. Všechny Ships tam (tvé i soupeřovy) jsou dismissed: karta jde do Discard pile, žeton do zásoby.
-   3. Location jde do tvé Location Area a hned provedeš její CONTROL operaci.
-   4. Doplň Neutral Zone na 3 Locations z Location decku, je-li to možné.
+   1. **Glory pro soupeře:** Soupeř dostane 1 Glory za každý svůj žeton tam.
+   2. **Návrat žetonů:** Všechny Away Teams tam (tvé i soupeřovy) se vrátí na Captain cards. Všechny Ships tam (tvé i soupeřovy) jsou dismissed: karta jde do Discard pile, žeton do zásoby.
+   3. **CONTROL operace:** Location jde do tvé Location Area a hned provedeš její CONTROL operaci.
+   4. **Doplnění Neutral Zone:** Doplň Neutral Zone na 3 Locations z Location decku, je-li to možné.
 
-🔴 **Častá chyba:** myslet si, že lze získat Location jen se 3 žetony. Musíš mít i o 2 víc než soupeř.
+- **Dvě podmínky Control:** 🔴 **Častá chyba:** myslet si, že lze získat Location jen se 3 žetony. Musíš mít i o 2 víc než soupeř.
 
 ### Blok 4 · Tah: Action
 
-🗣️ „Máte tři akce. Operace, které začínají tužkou, stojí jeden Action token. Ostatní jsou zdarma.“
+- **Tři akce:** 🗣️ „Máte tři akce. Operace, které začínají tužkou, stojí jeden Action token. Ostatní jsou zdarma.“
 
 - **PLAY operace:** zahraj kartu z ruky do Staging Area a proveď celou přesně jednu její PLAY operaci. Nezvládneš-li žádnou, kartu nezahraješ. Karta zůstane ve Staging Area do Clean-Up a její suit a traits se počítají.
 - **Table operations** (operace karet ve hře: Captain card, Duty Officer, deployed Ship, ovládaná Location; ne ve Staging Area a ne beamed):
@@ -292,15 +292,15 @@ Při rovnosti vyhrávají oba.
 - **Mise:** splň kdykoli ve svém tahu bez akce, když je GOAL splněn. Proveď REWARD, dismiss beamed karty, které přispěly, a polož Mission Completion token. Každá mise jen jednou.
 - **Lodě a místa:** deploy (Ship do Fleet Area, dostaneš její Ship token), warp (Ship token na tvou Location nebo do Neutral Zone, počet tokenů na místě není omezen), beam (karta z ruky pod Ship, počítá se jen její suit a traits), Away Team (na tvou Location nebo do Neutral Zone, ne tam, kde má soupeř víc Ship tokenů), dismiss (Ship i karty pod ní do Discard pile). Další Keywords jsou v pravidlech na s. 29–33.
 - **ATTACK:** operace označená ATTACK škodí soupeři; když mu dává na výběr, musí zvolit možnost, kterou celou zvládne.
-- Nevyužité akce na konci tahu propadnou (některé CLEAN-UP operace za ně dají odměnu).
+- **Propadlé akce:** Nevyužité akce na konci tahu propadnou (některé CLEAN-UP operace za ně dají odměnu).
 
-🔴 **Častá chyba:** zahrát Person do Staging Area a čekat, že půjde ACTIVATION. Table operations tam nefungují.
+- **Person ve Staging Area:** 🔴 **Častá chyba:** zahrát Person do Staging Area a čekat, že půjde ACTIVATION. Table operations tam nefungují.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 5 · Tah: Clean-Up a konec hry
 
-🗣️ „Na konci tahu uklidíte, položíte slávu na trh a dobíráte nové karty.“
+- **Konec tahu:** 🗣️ „Na konci tahu uklidíte, položíte slávu na trh a dobíráte nové karty.“
 
 1. **CLEAN-UP operations:** proveď všechny CLEAN-UP operace (i ve Staging Area, ne beamed).
 2. **Stardate Resolution:** máš-li ve Staging Area kartu Stardate (dostal jsi ji v tahu soupeře), proveď její efekt (wipe the Market, případně i Neutral Zone) a vrať ji do krabice. Wipe the Market: tokeny z karet trhu do zásoby, všechny 4 karty do Junk pile, odkryj nové. Wipe the Neutral Zone: Locations bez žetonů do Junk pile, doplň nové.
@@ -309,7 +309,7 @@ Při rovnosti vyhrávají oba.
 5. **Draw:** dober do hand size (obvykle 5). Máš-li víc, nic nedobíráš ani neodhazuješ. Prázdný Draw deck: **Deck Cycling and Enlisting** (zamíchej Discard pile, navrch dej kartu z Reserve; prázdná Reserve: smíš zaplatit Development).
 6. **Refresh** vše vyčerpané (Captain card, Duty Officer, Ships, Locations) a nastav si znovu 3 Action tokens (přebytek vrať).
 
-**Konec Resolution:** poslední Stardate se vyprázdní, hraje se do konce tahu druhého hráče, pak ještě jeden tah každý, pak Final Scoring (viz Blok 1).
+- **Konec Resolution:** poslední Stardate se vyprázdní, hraje se do konce tahu druhého hráče, pak ještě jeden tah každý, pak Final Scoring (viz Blok 1).
 
 ### Co vysvětlit až během hry
 
@@ -333,18 +333,18 @@ Obsah obrázku:
 4. **Clean-Up.** Hráč provede CLEAN-UP operace a kartu Stardate, dá 1 Glory na kartu Market, odhodí Staging Area, dobere do 5 karet a obnoví karty i žetony.
 5. **Konec hry.** Resolution nastane po vyprázdnění poslední karty Stardate, Burn po vyprázdnění Incident decku. Po Resolution následuje Final Scoring.
 
-Víc bodů vyhrává, ale jen s aspoň jednou splněnou misí se počítají Focus icons. Proto je mise důležitá už od začátku.
+- **Proč mise:** Víc bodů vyhrává, ale jen s aspoň jednou splněnou misí se počítají Focus icons. Proto je mise důležitá už od začátku.
 
 ## Sólo proti Botovi
 
-Kromě Cadet Training Mode (sólo bez soupeře) je v samostatných sólo pravidlech **Starfleet Command Training Program** (výcvikový program) proti automatu, **Botovi**. Ověřeno z oficiálních sólo pravidel.
+- **Sólo varianty:** Kromě Cadet Training Mode (sólo bez soupeře) je v samostatných sólo pravidlech **Starfleet Command Training Program** (výcvikový program) proti automatu, **Botovi**. Ověřeno z oficiálních sólo pravidel.
 
 - **Difficulty (obtížnost):** Ensign, Lieutenant, Commander, Captain, Admiral (od nejlehčí). Používají se karty Stardate „Solo vs [obtížnost] Bot“.
 - **Bot:** má vlastní Crew deck (Bot deck a Supplement deck z Reserve a Developments), nemá Action tokens ani Mission Completion tokens a začíná bez zdrojů i bez Glory. Ty vždy začínáš. Solo Directives Reinforce a Conspiracy vrať do krabice (slouží kampani a výzvě).
 - **Automated Command cards** (karty řízení automatu): Bot ignoruje text svých karet. Podle jeho dvou karet Automated Command (nejdřív „TRAITS“ shora dolů podle traitů, pak „SUITS WITH NO DUTY OFFICER“) zjistíš, co karta udělá.
 - **Tah Bota:** bez Resupply. V Control převezme secured Location (má-li jich víc, tu nejcennější). V Action lícem dolů vyloží z Bot decku tolik karet, kolik ukazuje aktuální Stardate, a vyhodnotí je jednu po druhé. V Clean-Up provede svou kartu Stardate, odhodí Staging Area a položí 1 Glory na kartu Market, která má nejmenší hodnotu pro tebe.
 - **Konec:** při Burn Bot vždy vyhrává. Po vyprázdnění 5. karty Stardate se dohraje kolo a ještě jedno, hra vždy končí tahem Bota. Bot dostane 5 VP za každou ENDGAME operaci, kterou vlastní, a 1 VP za každá 2 dilithium nebo latinum; misi ignoruje, ale Specialties a Focus icons boduje vždy. Vyhraješ, jen když máš víc bodů (remíza je prohra).
-- Sólo pravidla obsahují i kampaň **Five-Year Mission** a **Conspiring Admirals challenge**.
+- **Kampaň:** Sólo pravidla obsahují i kampaň **Five-Year Mission** a **Conspiring Admirals challenge**.
 
 ## Rozšíření a promo karty
 

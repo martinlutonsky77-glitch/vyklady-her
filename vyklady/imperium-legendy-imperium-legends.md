@@ -151,149 +151,149 @@ Oct 29, 2026 · @Promens
 
 Herní pojmy a pravidla jsou z českých pravidel, sólo pravidel a errat Fox in the Box (odkazy v záložce Příprava).
 
-🔧 **Příprava stolu:** nabídka se 3 malými balíčky (území, necivilizovaný, civilizovaný) po 6/7/8 kartách pro 2/3/4 hráče, hlavní balíček, balíček nepokojů, balíček věhlasu na kartě Král králů. Každý hráč: karta mocnosti, nad ní karta přerodu a na ní balíček národa, vlevo karty budování, stavová karta stranou Barbar, 3 materiály, 2 populace, 1 rozvoj, 3 žetony akce a 5 žetonů vyčerpání. S oběma krabicemi se mění jen příprava společných karet (oddíl Rozšíření). Postup krok za krokem je v záložce Příprava.
+- **Příprava stolu:** 🔧 nabídka se 3 malými balíčky (území, necivilizovaný, civilizovaný) po 6/7/8 kartách pro 2/3/4 hráče, hlavní balíček, balíček nepokojů, balíček věhlasu na kartě Král králů. Každý hráč: karta mocnosti, nad ní karta přerodu a na ní balíček národa, vlevo karty budování, stavová karta stranou Barbar, 3 materiály, 2 populace, 1 rozvoj, 3 žetony akce a 5 žetonů vyčerpání. S oběma krabicemi se mění jen příprava společných karet (oddíl Rozšíření). Postup krok za krokem je v záložce Příprava.
 
 ### Blok 1 · O čem to je a jak se boduje
 
-🗣️ „Každý z vás vede jeden národ dějin – nebo legend: Egypťany, Čchiny, Atlanťany, Artušovce… Začínáte jako barbaři s malým balíčkem karet. Jak balíček obnovujete, přidávají se do něj karty vašeho národa. Jednou přijde vaše karta přerodu, otočíte stavovou kartu a stanete se říší. Pak za zdroje budujete velké stavby a vynálezy.“
+- **Národ a říše:** 🗣️ „Každý z vás vede jeden národ dějin – nebo legend: Egypťany, Čchiny, Atlanťany, Artušovce… Začínáte jako barbaři s malým balíčkem karet. Jak balíček obnovujete, přidávají se do něj karty vašeho národa. Jednou přijde vaše karta přerodu, otočíte stavovou kartu a stanete se říší. Pak za zdroje budujete velké stavby a vynálezy.“
 
-🗣️ „Vyhraje ten, kdo má na konci nejvíc bodů. Body jsou na kartách a každý rozvoj ve vaší zásobě má 1 bod. Počítají se karty v ruce, vyložené karty, karty v dobíracím a odhazovacím balíčku, v historii a karta mocnosti. Karty, které zůstaly v balíčku národa nebo budování, se nepočítají.“
+- **Kdo vyhrává:** 🗣️ „Vyhraje ten, kdo má na konci nejvíc bodů. Body jsou na kartách a každý rozvoj ve vaší zásobě má 1 bod. Počítají se karty v ruce, vyložené karty, karty v dobíracím a odhazovacím balíčku, v historii a karta mocnosti. Karty, které zůstaly v balíčku národa nebo budování, se nepočítají.“
 
 Druhy bodů na kartách:
 
-- Pevné body: karta má tolik bodů, kolik je na ní. Záporné body se odečtou (karty Nepokojů mají −2).
-- Podmíněné body: platí jen při splněné podmínce.
-- Proměnlivé body: podle textu karty, z jedné karty nejvýš 10.
-- Některé karty bodují podle toho, kde leží (např. v historii). 🔴 Při bodování nic nepřesouvej.
+- **Pevné body:** karta má tolik bodů, kolik je na ní. Záporné body se odečtou (karty Nepokojů mají −2).
+- **Podmíněné body:** platí jen při splněné podmínce.
+- **Proměnlivé body:** podle textu karty, z jedné karty nejvýš 10.
+- **Body podle umístění:** Některé karty bodují podle toho, kde leží (např. v historii). 🔴 Při bodování nic nepřesouvej.
 
-🗣️ „Pozor na Nepokoje. Kdo roste rychle, bere si karty Nepokojů do balíčku. Když dojde balíček nepokojů, hra okamžitě skončí kolapsem a vyhrává ten, kdo jich má nejméně.“
+- **Nepokoje:** 🗣️ „Pozor na Nepokoje. Kdo roste rychle, bere si karty Nepokojů do balíčku. Když dojde balíček nepokojů, hra okamžitě skončí kolapsem a vyhrává ten, kdo jich má nejméně.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Tah: jedna ze tří možností
 
-🗣️ „Ve svém tahu uděláte jednu ze tří věcí: Aktivaci, Inovaci, nebo Vzdor. Pak vždy následuje Úklid.“
+- **Tah:** 🗣️ „Ve svém tahu uděláte jednu ze tří věcí: Aktivaci, Inovaci, nebo Vzdor. Pak vždy následuje Úklid.“
 
 1. **Aktivace** (skoro vždy):
    1. **Akce:** odeber žeton akce ze stavové karty, zahraj kartu z ruky mezi vyložené a vyhodnoť ji. Pak jde do odhazovacího balíčku. Máš 3 akce za tah.
    2. **Aktivační schopnost:** přesuň žeton vyčerpání ze stavové karty na kartu s textem „Aktivuj“ (vyloženou nebo kartu mocnosti) a vyhodnoť ji. Máš 5 žetonů, každá karta jde použít jednou za tah.
-   3. Akce a aktivační schopnosti střídej v libovolném pořadí.
+   3. **Střídání akcí:** Akce a aktivační schopnosti střídej v libovolném pořadí.
 2. **Inovace:** odhoď celou ruku a učiň průlom v území, necivilizované, civilizované kartě, nebo v poddaných. Nic nehraješ.
 3. **Vzdor:** vrať libovolný počet karet Nepokojů z ruky do balíčku nepokojů. Nic nehraješ.
 
-- Karta s ikonou barbara jde zahrát jen tehdy, když máš stavovou kartu na straně Barbar. Karta s ikonou říše jen na straně Říše.
-- **Připnutá** karta po zahrání zůstane vyložená a její schopnosti platí dál.
+- **Barbar a říše:** Karta s ikonou barbara jde zahrát jen tehdy, když máš stavovou kartu na straně Barbar. Karta s ikonou říše jen na straně Říše.
+- **Připnutá karta:** po zahrání zůstane vyložená a její schopnosti platí dál.
 - **Volná akce:** karta nestojí žeton akce. 🔴 Každou takovou kartu smíš v jednom tahu zahrát jen jednou.
 
-🔴 **Častá chyba:** používat aktivační schopnost v tahu soupeře. Smíš jen ve svém tahu při Aktivaci; v cizím tahu jen schopnost označenou „Aktivuj v tahu protihráče“.
+- **Schopnost v cizím tahu:** 🔴 **Častá chyba:** používat aktivační schopnost v tahu soupeře. Smíš jen ve svém tahu při Aktivaci; v cizím tahu jen schopnost označenou „Aktivuj v tahu protihráče“.
 
 ### Blok 3 · Úklid a obnovení balíčku (motor hry)
 
-🗣️ „Po tahu uklidíte. Položíte 1 rozvoj ze společné zásoby na libovolnou kartu v nabídce. Sundáte všechny žetony akce a vyčerpání a dáte si zpátky 3 akce a 5 vyčerpání. Odhodíte, co z ruky chcete, a doberete do pěti.“
+- **Úklid:** 🗣️ „Po tahu uklidíte. Položíte 1 rozvoj ze společné zásoby na libovolnou kartu v nabídce. Sundáte všechny žetony akce a vyčerpání a dáte si zpátky 3 akce a 5 vyčerpání. Odhodíte, co z ruky chcete, a doberete do pěti.“
 
-🗣️ „Teď to nejdůležitější: obnovení dobíracího balíčku. Když máte dobírat a dobírací balíček je prázdný, nejdřív se podívejte na stavovou kartu:“
+- **Obnovení balíčku:** 🗣️ „Teď to nejdůležitější: obnovení dobíracího balíčku. Když máte dobírat a dobírací balíček je prázdný, nejdřív se podívejte na stavovou kartu:“
 
 - **Barbar:** horní kartu balíčku národa dejte do odhazovacího balíčku a přesuňte na balíček národa 1 žeton vyčerpání. Pak zamíchejte. Když takhle přijde karta přerodu, otočte stavovou kartu na Říši.
 - **Říše:** smíte zaplatit cenu jedné karty budování, dát ji do odhazovacího balíčku a přesunout 1 žeton vyčerpání na balíček budování. Pak zamíchejte.
 
-🔴 **Častá chyba:** spotřebovat všech 5 žetonů vyčerpání. Bez žetonu na stavové kartě z balíčku národa nic nepřijde a nic nevybudujete. Krok se také nedá zopakovat, dokud žeton z balíčku nesundá Úklid.
+- **Vyčerpané žetony:** 🔴 **Častá chyba:** spotřebovat všech 5 žetonů vyčerpání. Bez žetonu na stavové kartě z balíčku národa nic nepřijde a nic nevybudujete. Krok se také nedá zopakovat, dokud žeton z balíčku nesundá Úklid.
 
-💡 Napovídej: „Čím rychleji projdete balíček, tím dřív máte karty národa a říši. Proto zbytek ruky na konci tahu klidně odhoďte.“
+- **Rychlé točení balíčku:** 💡 Napovídej: „Čím rychleji projdete balíček, tím dřív máte karty národa a říši. Proto zbytek ruky na konci tahu klidně odhoďte.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 4 · Nabídka, průlom a Nepokoje
 
-🗣️ „V nabídce je pět karet. Pod necivilizovanými kartami, civilizovanými kartami a poddanými leží vždy jedna karta Nepokojů.“
+- **Nabídka:** 🗣️ „V nabídce je pět karet. Pod necivilizovanými kartami, civilizovanými kartami a poddanými leží vždy jedna karta Nepokojů.“
 
 - **Nárokuj si:** vezmi kartu z nabídky do ruky i se žetony na ní. 🔴 Kartu Nepokojů pod ní si vezmeš taky.
 - **Učiň průlom:** ohlas symbol karty a pak buď vezmi takovou kartu z nabídky (žetony bereš, Nepokoje pod ní vrátíš do balíčku nepokojů), nebo vezmi horní kartu odpovídajícího malého balíčku. Poddaní (a symbol s prázdným malým balíčkem) se hledají v hlavním balíčku. Když se nic nenajde, dostaneš 2 rozvoje.
-- Na místo vzaté karty dej novou z odpovídajícího balíčku (je-li prázdný, z hlavního) a pod necivilizovanou, civilizovanou nebo poddaných přidej kartu Nepokojů.
+- **Doplnění nabídky:** Na místo vzaté karty dej novou z odpovídajícího balíčku (je-li prázdný, z hlavního) a pod necivilizovanou, civilizovanou nebo poddaných přidej kartu Nepokojů.
 - **Historie:** karty pod kartou mocnosti. Nevstupují do hry, ale bodují.
 - **Placení:** když máš zaplatit populaci, můžeš každou nahradit 1 rozvojem. Když máš zaplatit materiály, každý rozvoj nahradí 2 materiály. Přeplatek se nevrací. Rozvoj se jimi nahradit nedá.
 
-🔴 **Častá chyba:** plést si nárokování a průlom. Průlom z nabídky Nepokoje vrací, nárokování je bere do ruky.
+- **Nárok nebo průlom:** 🔴 **Častá chyba:** plést si nárokování a průlom. Průlom z nabídky Nepokoje vrací, nárokování je bere do ruky.
 
 ### Blok 5 · Slunovrat a konec hry
 
-🗣️ „Kolo končí, když dohraje hráč vpravo od karty slunovratu. Pak všichni vyhodnotí účinky slunovratu na vyložených kartách a na kartě mocnosti.“
+- **Slunovrat:** 🗣️ „Kolo končí, když dohraje hráč vpravo od karty slunovratu. Pak všichni vyhodnotí účinky slunovratu na vyložených kartách a na kartě mocnosti.“
 
 Bodování se spustí, když:
 
-1. Je prázdný hlavní balíček.
-2. Někdo vybuduje poslední kartu ze svého balíčku budování (výpravy Artušovců se nepočítají).
-3. Král králů je otočen lícem dolů.
-4. Nastane spouštěč národa: Artušovci zahrají Grál, Vikingové dají svou kartu zenitu (Harald Hardrada) do odhazovacího balíčku, Utopisté mají aspoň 24 žetonů populace a při slunovratu se spustí jejich karta putování Šangri-La.
+1. **Bodování – hlavní balíček:** Je prázdný hlavní balíček.
+2. **Bodování – budování:** Někdo vybuduje poslední kartu ze svého balíčku budování (výpravy Artušovců se nepočítají).
+3. **Bodování – Král králů:** Král králů je otočen lícem dolů.
+4. **Bodování – národ:** Nastane spouštěč národa: Artušovci zahrají Grál, Vikingové dají svou kartu zenitu (Harald Hardrada) do odhazovacího balíčku, Utopisté mají aspoň 24 žetonů populace a při slunovratu se spustí jejich karta putování Šangri-La.
 
-🗣️ „Pak dohrajeme toto kolo a ještě jedno celé kolo i se slunovratem. Teprve potom sčítáme body. Při remíze se o vítězství dělíte.“
+- **Poslední kola:** 🗣️ „Pak dohrajeme toto kolo a ještě jedno celé kolo i se slunovratem. Teprve potom sčítáme body. Při remíze se o vítězství dělíte.“
 
-🔴 **Kolaps:** když dojde balíček nepokojů, hra končí hned, i uprostřed akce. Každý spočítá karty Nepokojů v ruce, mezi vyloženými kartami (i v posádkách), v dobíracím a odhazovacím balíčku a v historii. Vyhrává ten, kdo jich má nejméně, při remíze rozhodnou body. Kolaps má přednost, i když už bylo spuštěno bodování.
+- **Kolaps:** 🔴 když dojde balíček nepokojů, hra končí hned, i uprostřed akce. Každý spočítá karty Nepokojů v ruce, mezi vyloženými kartami (i v posádkách), v dobíracím a odhazovacím balíčku a v historii. Vyhrává ten, kdo jich má nejméně, při remíze rozhodnou body. Kolaps má přednost, i když už bylo spuštěno bodování.
 
-💡 Napovídej: „Vzdor vás stojí celý tah, ale zbaví vás Nepokojů. Vyplatí se, když máte v ruce dvě a víc karet Nepokojů.“ (strategický tip, ne pravidlo)
+- **Kdy na Vzdor:** 💡 Napovídej: „Vzdor vás stojí celý tah, ale zbaví vás Nepokojů. Vyplatí se, když máte v ruce dvě a víc karet Nepokojů.“ (strategický tip, ne pravidlo)
 
 ### Co vysvětlit až během hry
 
 - **Posádka:** karta pod jinou kartou. Není vyložená, ale na konci boduje a je veřejná.
-- **Opusť, odvolej, vyhosti, najdi, ukradni** – přečti klíčové slovo v pravidlech, až padne.
+- **Klíčová slova:** **Opusť, odvolej, vyhosti, najdi, ukradni** – přečti klíčové slovo v pravidlech, až padne.
 - **Útok:** karta s ikonou útoku škodí všem protihráčům.
-- Žetony materiálů, populace a rozvoje nejsou omezené. Když dojdou, použij náhradu.
-- **„Dober si kartu, pokud je to možné“:** s prázdným dobíracím balíčkem nedobíráš a balíček neobnovuješ.
+- **Neomezené žetony:** Žetony materiálů, populace a rozvoje nejsou omezené. Když dojdou, použij náhradu.
+- **Podmíněné dobírání:** **„Dober si kartu, pokud je to možné“:** s prázdným dobíracím balíčkem nedobíráš a balíček neobnovuješ.
 - **Král králů:** kartu nejde vzít ani vyhodnotit, dokud je v balíčku věhlasu jiná karta lícem dolů.
-- Pravidla národů: Atlanťané začínají jako říše, nemají balíček národa a místo historie mají balíček potopy. Artušovci se nikdy nestanou říší a plní výpravy. Utopisté nemají balíček národa ani karty budování. Vikingové (Dějiny) se nikdy nestanou říší a nemají historii ani budování. Podrobnosti jsou v pravidlech v kapitolách Národy a Poznámky k národům.
+- **Pravidla národů:** Atlanťané začínají jako říše, nemají balíček národa a místo historie mají balíček potopy. Artušovci se nikdy nestanou říší a plní výpravy. Utopisté nemají balíček národa ani karty budování. Vikingové (Dějiny) se nikdy nestanou říší a nemají historii ani budování. Podrobnosti jsou v pravidlech v kapitolách Národy a Poznámky k národům.
 
 ## Sólo a rozšíření
 
 ### Sólo proti nepříteli (automatu)
 
-🗣️ (sobě) „Hraju svůj národ úplně stejně jako ve více hráčích. Proti mně stojí nepřítel (automat), který hraje za jiný národ. Text na jeho kartách nečtu, jen je vyhodnotím podle přehledové tabulky jeho národa.“
+- **Co je sólo:** 🗣️ (sobě) „Hraju svůj národ úplně stejně jako ve více hráčích. Proti mně stojí nepřítel (automat), který hraje za jiný národ. Text na jeho kartách nečtu, jen je vyhodnotím podle přehledové tabulky jeho národa.“
 
 **Příprava navíc (sólo pravidla):**
 
-- Odstraň karty pro 3+ a 4 hráče, z balíčku věhlasu 2 karty naslepo. Balíčky území, necivilizovaných a civilizovaných karet mají po 6 kartách.
-- Kartu slunovratu dej po své pravici, mezi sebe a nepřítele. Začínáš ty.
+- **Karty pro sólo:** Odstraň karty pro 3+ a 4 hráče, z balíčku věhlasu 2 karty naslepo. Balíčky území, necivilizovaných a civilizovaných karet mají po 6 kartách.
+- **Slunovrat v sólu:** Kartu slunovratu dej po své pravici, mezi sebe a nepřítele. Začínáš ty.
 - **Balíček dynastie nepřítele:** dospod karty budování seřazené podle bodů (nejvyšší nahoře), na ně kartu přerodu lícem nahoru, navrch zamíchané karty národa. Vikingové karty budování nemají, dospod jde jejich karta zenitu. Artušovci, Atlanťané a Utopisté mají vlastní postup.
-- Pod 5 karet nabídky dej žetony pozic 1–5 (zleva doprava). Pod každý žeton dej 1 kartu nepřítele lícem dolů, zbytek startovních karet je jeho dobírací balíček.
-- Stavovou kartu nepřítele dej stranou Barbar nahoru (Atlanťané stranou Říše). Jeho karta mocnosti slouží jen jako místo pro jeho historii.
+- **Pozice pod nabídkou:** Pod 5 karet nabídky dej žetony pozic 1–5 (zleva doprava). Pod každý žeton dej 1 kartu nepřítele lícem dolů, zbytek startovních karet je jeho dobírací balíček.
+- **Stavová karta nepřítele:** Stavovou kartu nepřítele dej stranou Barbar nahoru (Atlanťané stranou Říše). Jeho karta mocnosti slouží jen jako místo pro jeho historii.
 
 **Tah nepřítele:**
 
-1. Hoď kostkou. Kartu na pozici s hozeným číslem odlož stranou pod kostku. Když taková pozice není (typicky šestka), nic se neodkládá.
-2. Ostatní karty otoč postupně od nejnižší pozice. Každou vyhodnoť podle tabulky jeho národa pro aktuální stranu stavové karty: platí první akce shora, která se s kartou shoduje v názvu, ikoně nebo symbolu. Tučný text se týká tebe.
-3. Kartu Nepokojů nepřítel nevyhodnocuje, jen ji vrátíš do balíčku nepokojů.
+1. **Hod kostkou:** Hoď kostkou. Kartu na pozici s hozeným číslem odlož stranou pod kostku. Když taková pozice není (typicky šestka), nic se neodkládá.
+2. **Vyhodnocení karet nepřítele:** Ostatní karty otoč postupně od nejnižší pozice. Každou vyhodnoť podle tabulky jeho národa pro aktuální stranu stavové karty: platí první akce shora, která se s kartou shoduje v názvu, ikoně nebo symbolu. Tučný text se týká tebe.
+3. **Nepokoje nepřítele:** Kartu Nepokojů nepřítel nevyhodnocuje, jen ji vrátíš do balíčku nepokojů.
 4. **Nepřítelův úklid:** polož 1 rozvoj na kartu v nabídce nad pozicí s hozeným číslem (na šestku nic; Kartaginci dávají 2 materiály, Čchinové populaci). Odloženou kartu dej na pozici 1 a prázdné pozice doplň z jeho dobíracího balíčku.
-5. Když mu dobírací balíček dojde, přesuneš horní kartu dynastie do jeho odhazovacího balíčku a zamícháš. Jakmile se tam dostane karta přerodu, nepřítel se stane říší a používáš jeho tabulku Říše. Podle errat: když při doplňování dojdou dobírací i odhazovací balíček, doplňuj z balíčku dynastie (může tím skončit hra).
+5. **Dynastie a říše nepřítele:** Když mu dobírací balíček dojde, přesuneš horní kartu dynastie do jeho odhazovacího balíčku a zamícháš. Jakmile se tam dostane karta přerodu, nepřítel se stane říší a používáš jeho tabulku Říše. Podle errat: když při doplňování dojdou dobírací i odhazovací balíček, doplňuj z balíčku dynastie (může tím skončit hra).
 
 **Jak se nepřítel rozhoduje:**
 
-- Z nabídky bere vždy kartu, která mu dá nejvíc bodů. Karta s proměnlivými body (hvězdička) má pro výběr 5, karta s podmíněnými body (otazník) nejvyšší možný zisk a každý rozvoj na kartě přidá 1 bod. Při rovnosti bere kartu s nejvíc žetony, pak tu na nejnižší pozici.
-- Získané karty dává navrch svého dobíracího balíčku, takže víš, co zahraje příště.
-- „Dobere kartu“ znamená: horní kartu jeho balíčku dáš do jeho odhazovacího balíčku. Účinky, které by ho nutily odhodit kartu, ignoruje.
-- Rozvojem nikdy nenahrazuje materiály ani populaci.
-- Když by získal Krále králů: jako barbar dostane 6 rozvojů, jako říše 3 rozvoje a horní kartu dynastie navrch dobíracího balíčku. Tím se spustí konec hry.
+- **Výběr nepřítele z nabídky:** Z nabídky bere vždy kartu, která mu dá nejvíc bodů. Karta s proměnlivými body (hvězdička) má pro výběr 5, karta s podmíněnými body (otazník) nejvyšší možný zisk a každý rozvoj na kartě přidá 1 bod. Při rovnosti bere kartu s nejvíc žetony, pak tu na nejnižší pozici.
+- **Získané karty nepřítele:** Získané karty dává navrch svého dobíracího balíčku, takže víš, co zahraje příště.
+- **Dobírání nepřítele:** „Dobere kartu“ znamená: horní kartu jeho balíčku dáš do jeho odhazovacího balíčku. Účinky, které by ho nutily odhodit kartu, ignoruje.
+- **Rozvoj nepřítele:** Rozvojem nikdy nenahrazuje materiály ani populaci.
+- **Král králů nepřítele:** Když by získal Krále králů: jako barbar dostane 6 rozvojů, jako říše 3 rozvoje a horní kartu dynastie navrch dobíracího balíčku. Tím se spustí konec hry.
 
 **Konec a body v sólu:**
 
-- Bodování spustí navíc prázdný balíček dynastie nepřítele.
-- Nepřítel má 1 bod za rozvoj, 1 bod za každých 10 materiálů a populace dohromady a body z karet.
-- Vyhráváš jen s víc body než nepřítel. Remíza je prohra.
-- 🔴 **Kolaps v sólu = tvoje prohra**, i kdyby měl nepřítel Nepokojů víc.
+- **Konec v sólu:** Bodování spustí navíc prázdný balíček dynastie nepřítele.
+- **Body nepřítele:** Nepřítel má 1 bod za rozvoj, 1 bod za každých 10 materiálů a populace dohromady a body z karet.
+- **Výhra v sólu:** Vyhráváš jen s víc body než nepřítel. Remíza je prohra.
+- **Prohra kolapsem:** 🔴 **Kolaps v sólu = tvoje prohra**, i kdyby měl nepřítel Nepokojů víc.
 
-**Úrovně obtížnosti** (od nejsnazší): Náčelník, Kníže, Vévoda, Král, Imperátor. Na první hru Náčelník: na pozici 5 nepoložíš kartu, ale nepoužitý žeton, takže nepřítel provede 3 nebo 4 akce za tah. Sólo pravidla mají i **kampaň**: vyhrát 5 her dřív než 4 prohrát, s rostoucí úrovní.
+- **Obtížnost:** **Úrovně obtížnosti** (od nejsnazší): Náčelník, Kníže, Vévoda, Král, Imperátor. Na první hru Náčelník: na pozici 5 nepoložíš kartu, ale nepoužitý žeton, takže nepřítel provede 3 nebo 4 akce za tah. Sólo pravidla mají i **kampaň**: vyhrát 5 her dřív než 4 prohrát, s rostoucí úrovní.
 
 ### Rozšíření a kombinace krabic
 
-Legendy jsou samostatná hra, žádné rozšíření nepotřebuješ. Krabici jde kombinovat se sesterskou hrou Imperium: Dějiny, kterou vlastníš. Série má i díl Imperium: Obzory, ten nevlastníš.
+- **Samostatná hra:** Legendy jsou samostatná hra, žádné rozšíření nepotřebuješ. Krabici jde kombinovat se sesterskou hrou Imperium: Dějiny, kterou vlastníš. Série má i díl Imperium: Obzory, ten nevlastníš.
 
 | Krabice | Co přidá | Kdy zapojit |
 | --- | --- | --- |
-| Imperium: Dějiny (Classics, Fox in the Box 2021) | 8 dalších národů (Kartaginci, Keltové, Řekové, Makedoňané, Peršané, Římané, Skytové, Vikingové) a vlastních 83 společných karet. Pravidla jsou stejná, liší se jen příprava společných karet. | Kdykoli chceš hrát za národ z druhé krabice. Mají i jednodušší národy než Legendy (Makedoňané, Peršané, Římané: 1 hvězdička). |
+| **Imperium: Dějiny** (Classics, Fox in the Box 2021) | 8 dalších národů (Kartaginci, Keltové, Řekové, Makedoňané, Peršané, Římané, Skytové, Vikingové) a vlastních 83 společných karet. Pravidla jsou stejná, liší se jen příprava společných karet. | Kdykoli chceš hrát za národ z druhé krabice. Mají i jednodušší národy než Legendy (Makedoňané, Peršané, Římané: 1 hvězdička). |
 
 - **Při kombinaci krabic:** můžeš hrát za kterýkoli z 16 národů. Společné karty vezmi z jedné z krabic. Každá společná karta, která se jmenuje stejně jako národ zvolený některým hráčem, se nahradí náhodnou společnou kartou z druhé krabice. Má-li nová karta ikonu pro víc hráčů, než hraje, nebo se také jmenuje jako zvolený národ, táhni místo ní jinou.
-- V sólu může být i nepřítel kterýkoli ze 16 národů. Jeho národ se při výměně společných karet počítá stejně jako tvůj.
+- **Nepřítel z druhé krabice:** V sólu může být i nepřítel kterýkoli ze 16 národů. Jeho národ se při výměně společných karet počítá stejně jako tvůj.
 
 ### Čím se Imperium: Dějiny liší od Legend
 
-Tah, Úklid ani konec hry se nemění, české pravidlové sešity jsou pro Dějiny i Legendy společné. Liší se národy a několik zvláštností:
+- **Co se nemění:** Tah, Úklid ani konec hry se nemění, české pravidlové sešity jsou pro Dějiny i Legendy společné. Liší se národy a několik zvláštností:
 
 - **Národy:** Kartaginci, Keltové, Řekové, Makedoňané, Peršané, Římané, Skytové a Vikingové. Sedm z nich začíná jako barbar, karta přerodu je promění v říši a pak budují.
 - **Vikingové jsou výjimka:** místo karty přerodu mají kartu zenitu (Harald Hardrada). Když ji dáš do odhazovacího balíčku, spustíš konec hry a stavovou kartu neotáčíš. Nikdy se nestanou říší, nemají historii (karta, která by do ní šla, se odhodí) ani balíček budování. Před první hrou za ně si přečti jejich heslo v kapitole Národy.
@@ -306,7 +306,7 @@ Tah, Úklid ani konec hry se nemění, české pravidlové sešity jsou pro Děj
 
 [[obrázek imperium-legendy-imperium-legends-2: tah a kolo · 3 možnosti, Úklid, slunovrat, konec hry]]
 
-Motorem hry je prázdný dobírací balíček: barbar při něm přidá kartu národa, říše vybuduje kartu budování. Obojí stojí volný žeton vyčerpání, proto si jeden v tahu šetři.
+- **Motor hry:** Motorem hry je prázdný dobírací balíček: barbar při něm přidá kartu národa, říše vybuduje kartu budování. Obojí stojí volný žeton vyčerpání, proto si jeden v tahu šetři.
 
 
 ---

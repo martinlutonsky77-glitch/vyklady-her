@@ -1,0 +1,98 @@
+# Gaia Project: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+0 = Příprava hry
+P = I · Příjmy
+G = II · Gaia
+A = III · Akce
+U = IV · Příprava dalšího kola
+K = Konec hry
+
+## Čím: Co řeším
+Z = Zdroje
+E = Energie
+S = Planety a budovy
+F = Federace
+V = Výzkum a technologie
+D = Bonusové databanky
+B = Vítězné body
+- = Průběh hry
+
+## Kdo: Kdo hraje | Kdo hraje
+H = Hráč
+N = Neutrální hráč
+A = Automa | SO
+
+## Rozšíření
+SO = Sólo
+ZF = Ztracená flotila
+
+## Pravidla
+Cíl hry: K | B - | H
+Fáze kola: P G A U | - | H
+Body pořád: A K | B | H
+Destička hodnocení kola: A | B | H
+Body za federaci: A | B F | H
+Body za výzkum: K | B V | H
+Závěrečné hodnocení: K | B | H
+Body za zbylé zdroje: K | B Z | H
+Databanky a technologie: A | B D V | H
+Tři cesty k vítězství: A K | B V F S | H
+Herní plán: 0 | S | H
+Deska výzkumu: 0 | V F | H
+Deska hodnocení: 0 | B | H
+Bonusové databanky: 0 | D | H
+Národy pro první hru: 0 | S D | H
+Vybavení hráče: 0 | B V | H
+Zdroje: P A | Z E | H
+Kruh energie: P A | E | H
+Čtyři slova o energii: P A | E | H
+Tabulka výměn: A | Z E | H
+Limit zásob: P A | Z | H
+Příjmy: P | Z E D V | H
+Příjmy z úrovní: P | V Z E | H
+Fáze Gaia: G | E S | H
+Tah v akční fázi: A | - | H
+Dolet: A | S Z V | H
+Teraformace: A | S Z V | H
+Stavba dolu: A | S Z | H
+Teraformace jen se stavbou: A | S | H
+Zahájení Projektu Gaia: A G | S E | H
+Gaiaformer a dolet: A | S | H
+Vylepšení budovy: A | S Z V | H
+Založení federace: A | F E S | H
+Postup ve výzkumu: A | V Z F | H
+Akce za energii: A | E Z | H
+Zvláštní akce: A | - S V D | H
+Pasování a pořadí: A | D - | H
+Doplňkové akce: A | Z E | H
+Kdy doplňkové akce: A | Z E | H
+Pasivní dobíjení: A | E S B | H
+Všechno nebo nic: A | E S B | H
+Úklid po kole: U | D - | H
+Kolo v jednom obrázku: P G A U K | - B | H
+Závěrečné bodování: K | B V Z | H
+Gaia v 6. kole: A K | S | H
+Až během hry: A | S F V | H N
+Režimy podle počtu hráčů: 0 | - S | H N
+Plán pro 3 a 4 hráče: 0 | S | H
+Plán pro 2 hráče: 0 | S | H N
+Neutrální hráč: 0 K | B | N
+Variabilní příprava: 0 | S D - | H
+Plán pro sólo: 0 | S | H A N | SO
+Příprava Automy: 0 A | - | A | SO
+Tah Automy: A | - B | A | SO
+Body Automy: A K | B V | A | SO
+Pasování Automy: A | B | A | SO
+Obtížnost Automy: 0 | B - | A | SO
+Automa pro první hru: 0 | S - | A H | SO
+Kdy zapojit flotilu: 0 | - | H | ZF
+Nové národy: 0 | S | H | ZF
+Nové druhy planet: A | S B | H | ZF
+Herní plán hlubokého vesmíru: 0 | S | H | ZF
+Lodě Ztracené flotily: A | V F E Z | H | ZF
+Nové akce: A | S E B | H | ZF
+Další materiál: 0 | V D F B | H | ZF
+Materiál před hrou: 0 | B - | H | ZF
+Sólo s flotilou: 0 | B | A | SO ZF

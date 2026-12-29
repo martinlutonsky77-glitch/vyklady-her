@@ -163,38 +163,38 @@ Oct 28, 2026 · @Promens
 
 ### 1. O čem hra je (30 s)
 
-🗣️ „Jste duchové ostrova. Na ostrov přicházejí vetřelci: průzkumníci, osady a města. Každé kolo prozkoumají nová území, staví a pustoší zemi. Vy rostete, získáváte energii a hrajete karty sil, kterými je strašíte a ničíte. Spolu s domorodými Dahany je vyháníte. Vyhrajete společně, když vetřelce dostatečně vyděšíte.“
+- **Cíl hry:** 🗣️ „Jste duchové ostrova. Na ostrov přicházejí vetřelci: průzkumníci, osady a města. Každé kolo prozkoumají nová území, staví a pustoší zemi. Vy rostete, získáváte energii a hrajete karty sil, kterými je strašíte a ničíte. Spolu s domorodými Dahany je vyháníte. Vyhrajete společně, když vetřelce dostatečně vyděšíte.“
 
 ### 2. Kolo
 
 1. **Fáze duchů:** růst (vyberte 1 možnost na desce ducha) → získejte energii → zahrajte a zaplaťte karty sil.
-2. **Rychlé síly** (Fast): vyhodnoťte rychlé karty a vrozené síly.
+2. **Rychlé síly:** (Fast) vyhodnoťte rychlé karty a vrozené síly.
 3. **Fáze vetřelců:** karta pustiny (pokud je otočená) → karty strachu → **pustošení** → **stavba** → **průzkum** → posun karet vetřelců.
-4. **Pomalé síly** (Slow).
+4. **Pomalé síly:** (Slow) vyhodnoťte pomalé karty a vrozené síly.
 5. **Čas plyne:** odhoďte zahrané karty, smažte poškození a živly.
 
 ### 3. Vetřelci
 
 |  | Zdraví | Poškození | Strach při zničení |
 | --- | --- | --- | --- |
-| Průzkumník (Explorer) | 1 | 1 | 0 |
-| Osada (Town) | 2 | 2 | 1 |
-| Město (City) | 3 | 3 | 2 |
-| Dahan (spojenci) | 2 | vrací 2 | – |
+| **Průzkumník** (Explorer) | 1 | 1 | 0 |
+| **Osada** (Town) | 2 | 2 | 1 |
+| **Město** (City) | 3 | 3 | 2 |
+| **Dahan** (spojenci) | 2 | vrací 2 | – |
 
-- **Pustošení** (Ravage): vetřelci zraní zemi a Dahany. 2+ poškození zemi = **pustina** (Blight). Přeživší Dahanové vrací po 2.
-- **Stavba** (Build): kde jsou vetřelci, přibude město (když je tam víc osad než měst), jinak osada.
-- **Průzkum** (Explore): průzkumník do každé země daného typu u osady, města nebo moře.
+- **Pustošení:** (Ravage) vetřelci zraní zemi a Dahany. 2+ poškození zemi = **pustina** (Blight). Přeživší Dahanové vrací po 2.
+- **Stavba:** (Build) kde jsou vetřelci, přibude město (když je tam víc osad než měst), jinak osada.
+- **Průzkum:** (Explore) průzkumník do každé země daného typu u osady, města nebo moře.
 
 ### 4. Duch
 
-- **Přítomnost** (Presence): kde jste. Odkrytá pole na desce určují energii a počet karet za kolo. 2+ přítomnosti = **posvátné místo**.
-- **Živly** (Elements) z karet odemykají **vrozené síly** (Innate Powers).
+- **Přítomnost:** (Presence) kde jste. Odkrytá pole na desce určují energii a počet karet za kolo. 2+ přítomnosti = **posvátné místo**.
+- **Živly a vrozené síly:** **Živly** (Elements) z karet odemykají **vrozené síly** (Innate Powers).
 
 ### 5. Vítězství a porážka
 
-- Strach plní karty strachu a zvyšuje **úroveň hrůzy**: 1 = žádní vetřelci, 2 = žádné osady ani města, 3 = žádná města. Splněno = okamžité vítězství.
-- Prohra: duch bez přítomnosti, dojde pustina na kartě pustiny (a karta říká prohra), nebo dojde balíček vetřelců.
+- **Vítězství strachem:** Strach plní karty strachu a zvyšuje **úroveň hrůzy**: 1 = žádní vetřelci, 2 = žádné osady ani města, 3 = žádná města. Splněno = okamžité vítězství.
+- **Prohra:** duch bez přítomnosti, dojde pustina na kartě pustiny (a karta říká prohra), nebo dojde balíček vetřelců.
 
 💡 Napovídej: „Dívejte se na karty vetřelců: víte, kde budou příště pustošit a stavět. Tam zasahujte.“
 
@@ -204,7 +204,7 @@ Oct 28, 2026 · @Promens
 
 [[obrázek spirit-island-2: kolo · 5 fází a karty vetřelců]]
 
-Karta, která dnes určila průzkum, příští kolo určí stavbu a přesíští pustošení. Proto víte dopředu, kde hrozí nebezpečí.
+- **Posun karet vetřelců:** Karta, která dnes určila průzkum, příští kolo určí stavbu a přespříští pustošení. Proto víte dopředu, kde hrozí nebezpečí.
 
 ## Rozšíření a sólo
 
@@ -215,12 +215,12 @@ Karta, která dnes určila průzkum, příští kolo určí stavbu a přesíšt�
 | **Feather & Flame** | Obsah promo balíčků 1 a 2: 4 duchové (mj. Heart of the Wildfire), 5 **aspektů** (alternativní pravidla pro duchy ze základu), protivník Skotsko, 2 scénáře, karty strachu. |
 | **Nature Incarnate** | 8 duchů, 20 aspektů, protivník Habsburská těžařská výprava, **Incarna** (přítomnost ducha jako zvláštní žeton, který se pohybuje), nové karty sil, události, strachu a pustiny, 1 scénář. Potřebuje základ a Jagged Earth. |
 
-- Hrát se může se vším najednou; balíčky karet sil, strachu, pustiny a událostí se jen smíchají.
-- **Protivník** (Adversary) a jeho úroveň = obtížnost. Na první hry bez protivníka.
+- **Kombinování rozšíření:** Hrát se může se vším najednou; balíčky karet sil, strachu, pustiny a událostí se jen smíchají.
+- **Obtížnost:** **Protivník** (Adversary) a jeho úroveň = obtížnost. Na první hry bez protivníka.
 - ❓ **\[ověřit\]** která rozšíření vyšla česky a jak se v českém vydání jmenují žetony a duchové. Horizons of Spirit Island je samostatná jednodušší hra, ne rozšíření.
 
 ### Sólo
 
-- Hraje se s 1 deskou ostrova a 1 duchem, pravidla jsou stejná.
-- Síly „na jiného ducha“ (Another Spirit) můžete zahrát na sebe, ale bez bonusů, které platí jen pro jiného ducha.
-- 💡 Napovídej: na sólo se hodí duchové, kteří zvládnou obranu i strach zároveň.
+- **Sólo hra:** Hraje se s 1 deskou ostrova a 1 duchem, pravidla jsou stejná.
+- **Síly na jiného ducha:** Síly „na jiného ducha“ (Another Spirit) můžete zahrát na sebe, ale bez bonusů, které platí jen pro jiného ducha.
+- **Duchové pro sólo:** 💡 Napovídej: na sólo se hodí duchové, kteří zvládnou obranu i strach zároveň.

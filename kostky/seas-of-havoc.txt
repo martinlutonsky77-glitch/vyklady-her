@@ -1,0 +1,87 @@
+# Seas of Havoc: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+I = 1 · Fáze Island
+S = 2 · Fáze Sea
+K = Konec hry
+
+## Čím: Co řeším
+K = Karty a trh
+Z = Suroviny a Skiffy
+L = Pohyb lodi
+B = Střelba a zásahy
+D = Damage
+V = Infamy
+F = Flags a kapitáni
+C = Průběh hry
+
+## Kdo: Kdo hraje
+H = Hráč
+D = Lodě duchů
+M = Monstra
+O = Moře
+
+## Rozšíření
+SO = Sólo Ghost Fleet
+SM = Sea Monster
+BT = Buried Treasure
+
+## Pravidla
+O hře: 0 | C V | H
+Cíl hry: K | V | H
+Střídání Island a Sea: I S | C | H
+Body za zásahy: S | B V | H
+Damage a konec: S K | D C | H
+Závěrečné body: K | V D K | H
+Výbava hráče: 0 | K Z F | H
+Suroviny: 0 | Z | H
+Příprava moře: 0 | L | O H
+Příprava Islandu: 0 | F K D | H
+Začínající hráč: 0 | C | H
+Rozšíření v první hře: 0 | C | H
+Rozmístění Skiffů: I | Z | H
+Místa na Islandu: I | Z K | H
+Flag: I S | F | H
+Trh a rezervace: I | K Z | H
+Konec Islandu: I | K Z | H
+Damage a Deep Cove: I S | D K | H
+Hraní karet: S | K | H
+Pasování: S | K F | H
+Pohyb: S | L Z | H
+Střelba: S | B Z V | H
+Srážka: S | L D V | H O
+Moře samo: S | L Z | O
+Dobírání karet: S | K C | H
+Ukázkový tah: S | L B V | H
+Konec hry: K | D C | H
+Sčítání Infamy: K | V D K | H
+Remíza: K | Z D | H
+Shrnutí: I S | C | H O
+Obnovení trhu: I | K Z | H
+Schopnost kapitána: I S | F K | H
+Rozdělené šipky: S | L | H
+„Each“ na kartě: S | B Z | H
+Meze Infamy: S | V | H
+Hra ve 2: 0 | L Z K | H
+Lodě duchů: 0 | Z K V | D | SO
+Duch ve fázi Island: I | Z K | D | SO
+Duch ve fázi Sea: S | L B | D | SO
+Konec sólo hry: K | D V | D H | SO
+Co přidá Sea Monster: 0 | F C | M H | SM
+Díly Krakena: 0 I | L | M | SM
+Tělo Sea Serpent: 0 S | L D | M | SM
+Žraloci na ostrovech: 0 I | Z D | M H | SM
+Karty monster: S | K B | M | SM
+Zásah monstra: S | B L D | M H | SM
+Střela do Tentacle: S | B V | M H | SM
+Střela do Head Krakena: S | B V | M H | SM
+Taran do Krakena: S | B V L | M H | SM
+Střela do těla Sea Serpent: S | B V | M H | SM
+Střela do Head Sea Serpent: S | B V | M H | SM
+Taran do Sea Serpent: S | L V | M H | SM
+Odehnání Sharka: I | Z V | M H | SM
+Damage od Sharka: I | D | M H | SM
+Co přidá Buried Treasure: 0 | K F Z | H | BT
+Kdy zapojit (doporučení): 0 | C | H | SM BT

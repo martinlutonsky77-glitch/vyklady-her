@@ -1,0 +1,112 @@
+# Imperium: Legendy: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+T = 1 · Tah
+U = 2 · Úklid a obnovení balíčku
+S = 3 · Slunovrat
+K = Konec hry a bodování
+
+## Čím: Co řeším
+A = Akce a schopnosti
+K = Karty a balíček
+N = Nabídka a průlom
+P = Nepokoje
+Z = Zdroje a žetony
+M = Body
+- = Průběh hry
+
+## Kdo: Kdo hraje | Kdo hraje
+H = Hráč
+E = Nepřítel (automat) | SO
+A = Artušovci
+T = Atlanťané
+U = Utopisté
+V = Vikingové | DE
+C = Kartaginci | DE
+
+## Rozšíření
+SO = Sólo
+DE = Imperium: Dějiny
+
+## Pravidla
+Národ a říše: 0 T U | K | H
+Kdo vyhrává: K | M | H
+Příprava stolu: 0 | K Z N | H
+Tah: T | A | H
+Úklid: U | Z A K | H
+Slunovrat: S | - | H
+Akce: T | A | H
+Aktivační schopnost: T | A Z | H
+Střídání akcí: T | A | H
+Barbar a říše: T | A K | H
+Připnutá karta: T | A K | H
+Volná akce: T | A | H
+Schopnost v cizím tahu: T | A | H
+Inovace: T | N K | H
+Vzdor: T | P | H
+Nepokoje: T K | P M | H
+Obnovení balíčku: U | K | H
+Barbar: U | K Z | H
+Říše: U | K Z | H
+Vyčerpané žetony: U T | Z K | H
+Motor hry: U | K Z | H
+Rychlé točení balíčku: U | K | H
+Nabídka: T | N P | H
+Nárokuj si: T | N P | H
+Učiň průlom: T | N P Z | H
+Doplnění nabídky: T | N P | H
+Nárok nebo průlom: T | N P | H
+Historie: T K | K M | H
+Placení: T U | Z | H
+Pevné body: K | M P | H
+Podmíněné body: K | M | H
+Proměnlivé body: K | M | H
+Body podle umístění: K | M K | H
+Bodování – hlavní balíček: K | N | H
+Bodování – budování: U K | K | H A
+Bodování – Král králů: K | K | H
+Bodování – národ: K S | K Z | A V U
+Poslední kola: K S | - M | H
+Kolaps: K | P M | H
+Kdy na Vzdor: T | P | H
+Posádka: T K | K M | H
+Klíčová slova: T | A | H
+Útok: T | A | H
+Neomezené žetony: T U | Z | H
+Podmíněné dobírání: T | K | H
+Král králů: T | K | H
+Pravidla národů: 0 T | K | A T U V
+Co je sólo: 0 T | - | H E | SO
+Karty pro sólo: 0 | K | E | SO
+Slunovrat v sólu: 0 S | - | H E | SO
+Balíček dynastie nepřítele: 0 | K | E A T U V | SO
+Pozice pod nabídkou: 0 | N K | E | SO
+Stavová karta nepřítele: 0 | K | E T | SO
+Hod kostkou: T | A K | E | SO
+Vyhodnocení karet nepřítele: T | A K | E | SO
+Nepokoje nepřítele: T | P | E | SO
+Nepřítelův úklid: U | Z N K | E C | SO
+Dynastie a říše nepřítele: U | K | E | SO
+Výběr nepřítele z nabídky: T | N M | E | SO
+Získané karty nepřítele: T | K | E | SO
+Dobírání nepřítele: T | K | E | SO
+Rozvoj nepřítele: T | Z | E | SO
+Král králů nepřítele: T K | K Z | E | SO
+Konec v sólu: K | K | E | SO
+Body nepřítele: K | M Z | E | SO
+Výhra v sólu: K | M | H E | SO
+Prohra kolapsem: K | P | H E | SO
+Obtížnost: 0 | A | E | SO
+Samostatná hra: 0 | - | H | DE
+Druhá krabice: 0 | K | H | DE
+Co se nemění: T U K | - | H | DE
+Národy Dějin: 0 | K | H V C | DE
+Vikingové jsou výjimka: 0 T K | K | V | DE
+Kartaginci: U | Z N | C | DE
+Karty se symbolem společné zásoby: 0 | K | H V | DE
+Společné karty: 0 | K | H | DE
+Při kombinaci krabic: 0 | K | H | DE
+Kdy zapojit Dějiny: 0 | K | H | DE
+Nepřítel z druhé krabice: 0 | K | E | SO DE

@@ -1,0 +1,78 @@
+# Seas of Havoc: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra
+O hře: –
+Cíl hry: O hře
+Střídání Island a Sea: –
+Body za zásahy: Cíl hry
+Damage a konec: Střídání Island a Sea
+Závěrečné body: Cíl hry, Damage a konec
+
+## Příprava stolu
+Výbava hráče: O hře
+Suroviny: O hře
+Příprava moře: Střídání Island a Sea
+Příprava Islandu: Střídání Island a Sea
+Začínající hráč: Výbava hráče
+Rozšíření v první hře: Výbava hráče
+
+## Island
+Rozmístění Skiffů: Začínající hráč, Střídání Island a Sea
+Místa na Islandu: Rozmístění Skiffů, Suroviny
+Flag: Rozmístění Skiffů, Příprava Islandu
+Trh a rezervace: Rozmístění Skiffů, Suroviny
+Konec Islandu: Trh a rezervace
+Damage a Deep Cove: Damage a konec, Místa na Islandu
+
+## Sea
+Hraní karet: Střídání Island a Sea, Konec Islandu
+Pasování: Hraní karet, Flag
+Pohyb: Hraní karet, Příprava moře
+Střelba: Pohyb, Body za zásahy
+Srážka: Pohyb, Damage a konec
+Moře samo: Hraní karet, Příprava moře
+Dobírání karet: Hraní karet
+Ukázkový tah: Pohyb, Střelba
+
+## Konec hry
+Konec hry: Damage a konec, Hraní karet
+Sčítání Infamy: Konec hry, Závěrečné body
+Remíza: Sčítání Infamy
+Shrnutí: Konec Islandu, Moře samo
+
+## Až během hry
+Obnovení trhu: Trh a rezervace
+Schopnost kapitána: Výbava hráče
+Rozdělené šipky: Pohyb
+„Each“ na kartě: Střelba
+Meze Infamy: Body za zásahy
+Hra ve 2: Výbava hráče, Suroviny
+
+## Sólo Ghost Fleet
+Lodě duchů: Suroviny, Výbava hráče
+Duch ve fázi Island: Lodě duchů, Rozmístění Skiffů
+Duch ve fázi Sea: Lodě duchů, Střelba
+Konec sólo hry: Lodě duchů, Konec hry
+
+## Sea Monster
+Co přidá Sea Monster: Výbava hráče
+Díly Krakena: Co přidá Sea Monster, Příprava moře
+Tělo Sea Serpent: Co přidá Sea Monster, Příprava moře
+Žraloci na ostrovech: Co přidá Sea Monster, Rozmístění Skiffů
+Karty monster = Co dělají karty monster: Co přidá Sea Monster
+Zásah monstra: Co přidá Sea Monster, Srážka
+Střela do Tentacle = Kraken: střela do Tentacle: Díly Krakena, Zásah monstra
+Střela do Head Krakena = Kraken: střela do Head: Střela do Tentacle
+Taran do Krakena = Kraken: taran nebo Minor Damage: Díly Krakena, Zásah monstra
+Střela do těla Sea Serpent = Sea Serpent: střela do těla: Tělo Sea Serpent, Zásah monstra
+Střela do Head Sea Serpent = Sea Serpent: střela do Head: Střela do těla Sea Serpent
+Taran do Sea Serpent = Sea Serpent: taran nebo Minor Damage: Tělo Sea Serpent, Zásah monstra
+Odehnání Sharka = Sharks: odehnání za 1 Cannonball: Žraloci na ostrovech
+Damage od Sharka = Sharks: vezmeš Damage do odhazovacího balíčku: Žraloci na ostrovech
+
+## Buried Treasure
+Co přidá Buried Treasure: Výbava hráče, Trh a rezervace
+Kdy zapojit (doporučení): Co přidá Sea Monster, Co přidá Buried Treasure

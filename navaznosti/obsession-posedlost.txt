@@ -1,0 +1,81 @@
+# Obsession (Posedlost): která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a příprava
+Námět hry: –
+Cíl hry: Námět hry
+Dílky: Cíl hry
+Šlechta: Cíl hry
+Cíle: Cíl hry
+Reputace: Cíl hry
+Služebnictvo: Cíl hry
+Bohatství: Cíl hry
+Karty vítězných bodů: Cíl hry
+Příprava stolu: –
+
+## Kostra hry
+Sezóny a kola: –
+Pořadí tahů: Sezóny a kola
+Dvoření v kostce: Sezóny a kola
+Osm kroků tahu: Pořadí tahů
+
+## Tah
+Přesun služebnictva: Osm kroků tahu
+Počítadlo a skvosty = Počítadlo kol, skvosty a síň služebnictva: Osm kroků tahu
+Pořádání aktivity: Osm kroků tahu, Přesun služebnictva
+Pozvání hostů: Pořádání aktivity
+Poskytnutí služebnictva: Pozvání hostů, Přesun služebnictva
+Přínos: Pozvání hostů, Poskytnutí služebnictva
+Nákup na stavebním trhu: Přínos
+Úklid hráčské desky: Nákup na stavebním trhu
+Reputace se hlídá předem: Pořádání aktivity
+Host bez sluhy: Poskytnutí služebnictva
+Dílek jen jednou: Úklid hráčské desky, Nákup na stavebním trhu
+Hosté přesně podle dílku: Pozvání hostů
+
+## Odpočinek a speciální akce
+Odpočinek: Osm kroků tahu, Přesun služebnictva
+Speciální akce: Reputace, Osm kroků tahu
+Půjčení liber: Speciální akce
+Odpočinek služebnictva: Speciální akce, Přesun služebnictva
+Obnova stavebního trhu: Speciální akce, Nákup na stavebním trhu
+Obnova bez peněz: Obnova stavebního trhu
+Najímání služebnictva: Pořádání aktivity, Úklid hráčské desky
+
+## Dvoření
+Dvoření: Dvoření v kostce
+Odměna za dvoření: Dvoření
+Remíza při dvoření: Odměna za dvoření
+Vrácení Fairchilda: Odměna za dvoření
+Po dvoření: Dvoření, Cíle
+Závěrečné dvoření (kolo 16): Dvoření, Odměna za dvoření
+Využití karty bodů: Odměna za dvoření, Karty vítězných bodů
+
+## Konec hry
+Sčítání: Cíl hry, Závěrečné dvoření (kolo 16)
+Nerozhodná hra: Sčítání
+
+## Až během hry
+Zástupy sluhů: Poskytnutí služebnictva
+Dílky služebnictva a skvosty: Počítadlo a skvosty, Nákup na stavebním trhu
+Apartmá: Pozvání hostů, Přínos
+Zásoba stavebního trhu: Po dvoření, Nákup na stavebním trhu
+Události na počítadle kol = Události na počítadle kol ve standardní hře: Sezóny a kola, Počítadlo a skvosty
+
+## Režimy hry
+Standardní hra: Sezóny a kola
+Prodloužená hra: Standardní hra
+Hra ve 2 až 4 hráčích = Hra ve 2, 3 a 4 hráčích: Příprava stolu
+Otevřené a uzavřené dvoření: Dvoření
+Další varianty: Dvoření, Nákup na stavebním trhu
+
+## Sólo
+Sólo: Dvoření, Nákup na stavebním trhu, Sčítání
+
+## Rozšíření
+Wessexovi: Příprava stolu
+Panstvo a poddaní: Poskytnutí služebnictva
+Promo dílky: Nákup na stavebním trhu
+Characters: Pozvání hostů

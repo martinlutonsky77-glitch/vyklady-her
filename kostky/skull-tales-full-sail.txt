@@ -1,0 +1,84 @@
+# Skull Tales: Full Sail!: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava
+C = Adventure: Character Round
+E = Adventure: Enemy Round
+A = Adventure: Adventure Event Round
+V = Voyage Phase
+P = Port Phase
+K = Konec kapitoly
+
+## Čím: Co řeším
+K = Kostky
+A = Akce a AP
+F = Pirate Flag
+B = Boj
+Z = Zranění a stavy
+Y = Karty
+S = Sláva, mince a velení
+
+## Kdo: Kdo hraje
+P = Pirates
+C = Captain
+A = Allies
+E = Nepřátelé
+
+## Rozšíření
+ME = Mega-Expansion
+PI = Pirates!
+TO = Tortuga
+OC = O Captain! My Captain!
+DD = The Dynamic Duo
+
+## Pravidla
+Pirátská posádka: 0 | S B | P C
+Splnění kapitoly: K | F | P
+Kampaň a fáze: 0 V P | Y | P
+Výsledky kapitoly: K | F Z | P
+Fame a Captain: 0 K | S | P C
+Allies: 0 | S | A P
+Příprava stolu: 0 | F Y | P
+Tři části kola: C E A | A | P E
+Počet kostek: C E | K | P E
+Difficulty roll: C | K | P
+Confronted roll: C E | K B | P E
+Charisma roll: C | K | P
+Critical hit: C E | K B Z | P E
+Bonusy a penalizace: C E | K | P E
+Destiny Point: C | K A Z | P
+Character Round: C | A Z | P C
+Enemy Round: E | B K | E
+Adventure Event Round: A | F Z Y | P E
+Posun Pirate Flag: C | F | P
+Move: C | A B | P
+Attack: C | B K Z A | P E
+Consecutive a Alternate Attack: C | B A K | P
+Explore: C | A F | P E
+Search: C | A F K Y | P
+Loot: C | A S Y | P
+Revive: C | A K Z | P
+Run: C | A | P
+Take a Breath: C | A F | P
+Plánování tahu: C | A F | P
+Stavy: C A | Z | P
+Nepřátelé: C E | B | E
+Magic a nabíjení: A | Y | P
+Město a budovy: C | A | P
+Slabá a silná ruka: C | B | P
+Vrhací zbraně: C A | B | P
+Akce Allies: C | A | A P
+Posádka na lodi: V | S | C P
+Kola plavby: V | Y B | C P E
+Command Points a stanoviště: V | A S | C P
+Morale a Mutiny: V | S | C P
+Konec Voyage: V K | S B | C E
+Time Units: P | A S | P
+Místa: P | Y | P
+Nákupy za Coins: P | S Z | P A
+Mega-Expansion: 0 | B | P E | ME
+Pirates!: 0 C | A B | P | PI
+Tortuga: V P | Y | P C | TO
+O Captain! My Captain!: V P | Y S | C A | OC
+The Dynamic Duo: 0 | Y B | P | DD

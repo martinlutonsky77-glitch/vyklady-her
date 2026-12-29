@@ -1,0 +1,104 @@
+# Nemesis: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+H = 1 · Fáze hráčů
+S = 2 · Střet a boj
+U = 3 · Fáze událostí
+K = Konec hry
+
+## Čím: Co řeším
+K = Akční karty a akce
+M = Místnosti a plán
+H = Hluk a kostky
+Z = Zranění a infekce
+U = Úkoly a cíle
+P = Předměty a zbraně
+C = Čas a průběh
+
+## Kdo: Kdo hraje
+P = Posádka
+V = Vetřelci
+L = Loď
+
+## Rozšíření
+SO = Sólo
+DP = Den poté
+PS = Psychonauti
+KA = Karnomorfové
+
+## Pravidla
+Povaha hry: 0 | U | *
+Úvod ke stolu: 0 | U | P
+Vítězná podmínka: K | U | P
+Jak přežít: K | U M | P L
+Více vítězů: K | U | P
+Volba úkolu: S | U | P
+Dvě fáze kola: H U | C | *
+Ukazatel času: U K | C | L
+Plán a místnosti: 0 | M | L
+Průzkum a kurs: 0 | M | L
+Moduly při přípravě: 0 | M | L
+Destičky motorů: 0 | M | L
+Sáček vetřelců: 0 | H | V
+Vybavení hráče: 0 | U K P | P
+Dobírání karet: H | K | P
+Začínající hráč: H | C | P
+Tahy hráčů: H | K C | P
+Cena akce: H | K | P
+Infekce v ruce: H | K Z | P
+Základní akce: H | K M | P
+Akce akčních karet: H | K | P
+Akce předmětů: H | K P | P
+Akce místností: H | K M | P
+Kdy házet na hluk: H | H M | P
+Hluk v chodbě: H S | H | P V
+Nebezpečí na kostce: H | H | P V
+Klid na kostce: H | H | P
+Ukázkový tah: H | K H M | P
+Střet a přepadení: S | H Z | P V
+První střet: S | U | P
+Vejce a figurky: S | H | V
+Boj: S | K | P V
+Střelba: S | P H | P
+Útok na blízko: S | H Z | P
+Ústup: S | K Z | P V
+Zranění vetřelce: S | Z | V
+Karty infekce: S | Z | P
+Poranění: S | Z | P
+Postavy proti sobě: H | M P | P
+Kroky fáze událostí: U | C | L V
+Shrnutí kola: H U | C | *
+Konec hry: K U | C | *
+Kontrola motorů: K | M | L
+Kontrola kursu: K | M | L
+Kontrola infekce: K | Z | P
+Kontrola úkolu: K | U | P
+Konec uprostřed kola: K | C | *
+Požár a porucha: H U | M Z | *
+Dveře: H U | M | P V
+Předměty: H | P | P
+Slabiny vetřelců: H | P Z | P V
+Autodestrukce z Generátoru: H U | M C | P L
+Soupeření: 0 K | U | P
+Počet hráčů: 0 | C | P
+Druhá strana plánu: 0 | M | L
+Plně kooperativní: 0 K | U | P
+Sólo: 0 S | U P | P | SO
+Hra za vetřelce: H | K | V
+Den poté: 0 | M P C | * | DP
+Epilog: K | U C | P L | DP
+Vyšetřování: 0 | U C | P L | DP
+Karty poplachů: H | K U | P | DP
+Psychonauti: 0 | H | V | PS
+Lišta šílenství: H S | Z | P | PS
+Druh psychonauta: S | Z | V | PS
+Karty paniky: S | Z K | P | PS
+Doupata: H | M H | V P | PS
+Karnomorfové: U | C Z | V | KA
+Vývoj karnomorfů: U | C | V | KA
+Karty adaptace: H U | P | V | KA
+Mutace: S | Z | P V | KA
+Kontrola infekce s mutací: K | Z | P | KA
+Kombinace ras: 0 | C | V | PS KA

@@ -162,72 +162,77 @@ Výklad trvá asi 12 minut ve 3 blocích, po fázích: nejdřív cíl a stříd�
 
 🔧 **0. Příprava stolu**
 
-- Každý: loď a deska lodi, 2 vylepšení neaktivní stranou, 3 Skiffs (čluny), ukazatel Infamy (pověst) na 0. Kapitán: jeho 2 karty schopností zamíchat se 6 kartami lodi (balíček 8), 4 do ruky.
-- Suroviny: každý 1 od každé (Sail – plachta, Cannonball – dělová koule, Coin – mince), další hráči dostanou bonus podle pořadí (viz pravidla).
-- Moře: Rocks (skály), Whirlpools (víry) a Gusts (poryvy) podle počtu lodí, Shipwrecks (vraky) lícem dolů. Lodě na místa podle kostek, natočení libovolné.
-- Island: 4 Flags (vlajky) nad jejich políčka, trh 5 karet, balíček Damage (poškození) 10 + 5 za každou loď.
-- Začíná ten, kdo byl naposledy na lodi.
-- Rozšíření z krabice, Sea Monster (mořská monstra) a Buried Treasure (zakopaný poklad), do první hry nezapojuj. Jedinou výjimkou jsou kovové Coins a truhly z Buried Treasure, ty použít můžeš. Jak a kdy je přidat, je v oddílu Rozšíření níže.
+- **Výbava hráče:** Každý: loď a deska lodi, 2 vylepšení neaktivní stranou, 3 Skiffs (čluny), ukazatel Infamy (pověst) na 0. Kapitán: jeho 2 karty schopností zamíchat se 6 kartami lodi (balíček 8), 4 do ruky.
+- **Suroviny:** každý 1 od každé (Sail – plachta, Cannonball – dělová koule, Coin – mince), další hráči dostanou bonus podle pořadí (viz pravidla).
+- **Příprava moře:** Moře: Rocks (skály), Whirlpools (víry) a Gusts (poryvy) podle počtu lodí, Shipwrecks (vraky) lícem dolů. Lodě na místa podle kostek, natočení libovolné.
+- **Příprava Islandu:** Island: 4 Flags (vlajky) nad jejich políčka, trh 5 karet, balíček Damage (poškození) 10 + 5 za každou loď.
+- **Začínající hráč:** Začíná ten, kdo byl naposledy na lodi.
+- **Rozšíření v první hře:** Rozšíření z krabice, Sea Monster (mořská monstra) a Buried Treasure (zakopaný poklad), do první hry nezapojuj. Jedinou výjimkou jsou kovové Coins a truhly z Buried Treasure, ty použít můžeš. Jak a kdy je přidat, je v oddílu Rozšíření níže.
 
 **1. Úvod**
 
-🗣️ „Jste pirátské kapitánky a kapitáni. Ve fázi Island sháníte zásoby a posádku, ve fázi Sea se pak navzájem ostřelujete. Kdo bude nejobávanější, vyhraje.“
+- **O hře:** 🗣️ „Jste pirátské kapitánky a kapitáni. Ve fázi Island sháníte zásoby a posádku, ve fázi Sea se pak navzájem ostřelujete. Kdo bude nejobávanější, vyhraje.“
 
 **2. Cíl a kostra (blok 1)**
 
-🗣️ „Vyhraje největší Infamy. Body jsou hlavně za zásahy: Broadside (bokem) 2, Raking shot (do přídě nebo zádi) 3, za taran 1. Na konci se přičte Infamy z koupených karet a aktivních vylepšení a odečte se 1 za každou kartu Damage v balíčku.“
+- **Cíl hry:** 🗣️ „Vyhraje největší Infamy.“
+- **Body za zásahy:** „Body jsou hlavně za zásahy: Broadside (bokem) 2, Raking shot (do přídě nebo zádi) 3, za taran 1.“
+- **Závěrečné body:** „Na konci se přičte Infamy z koupených karet a aktivních vylepšení a odečte se 1 za každou kartu Damage v balíčku.“
 
-🗣️ „Střídá se Island a Sea. Ve fázi Island posbíráte suroviny a koupíte karty, ve fázi Sea karty hrajete. Každý zásah dává soupeři kartu Damage. Když Damage dojde, dohraje se Sea a hra končí.“
+- **Střídání Island a Sea:** 🗣️ „Střídá se Island a Sea. Ve fázi Island posbíráte suroviny a koupíte karty, ve fázi Sea karty hrajete.“
+- **Damage a konec:** „Každý zásah dává soupeři kartu Damage. Když Damage dojde, dohraje se Sea a hra končí.“
 
 ⏸️ *Pauza na otázky.*
 
 **3. Island (blok 2)**
 
-1. 🗣️ „Od prvního hráče po řadě dáváte po jednom Skiffu, každý má 3. Na každé místo jen jeden Skiff.“
-2. 🗣️ „Místo na Islandu platí hned: suroviny (Banka, Kovář, Plachťař, Loděnice), Capitol – Kapitol (žeton prvního hráče + 1 surovina), Trading Post – Obchodní stanice (vyměnit až 2), Workshop – Dílna (zaplatit a aktivovat vylepšení), Deep Cove – Skrytá zátoka (Scrap – vyřadit až 2 karty a dostat jejich cenu).“
-3. 🗣️ „Flag: vezmete ji z plánu nebo soupeři a hned použijete její akci. Flag u vás zůstává a karty s její barvou vám pak dávají bonus.“
-4. 🗣️ „Skiff na kartě trhu ji rezervuje. Platí se až na konci Islandu, po řadě. Koupená karta jde rovnou do ruky. Na co nemáte, zůstává na trhu.“
-5. 🗣️ „Na konci se Skiffy vrátí a trh se doplní na 5.“
+1. **Rozmístění Skiffů:** 🗣️ „Od prvního hráče po řadě dáváte po jednom Skiffu, každý má 3. Na každé místo jen jeden Skiff.“
+2. **Místa na Islandu:** 🗣️ „Místo na Islandu platí hned: suroviny (Banka, Kovář, Plachťař, Loděnice), Capitol – Kapitol (žeton prvního hráče + 1 surovina), Trading Post – Obchodní stanice (vyměnit až 2), Workshop – Dílna (zaplatit a aktivovat vylepšení), Deep Cove – Skrytá zátoka (Scrap – vyřadit až 2 karty a dostat jejich cenu).“
+3. **Flag:** 🗣️ „Flag: vezmete ji z plánu nebo soupeři a hned použijete její akci. Flag u vás zůstává a karty s její barvou vám pak dávají bonus.“
+4. **Trh a rezervace:** 🗣️ „Skiff na kartě trhu ji rezervuje. Platí se až na konci Islandu, po řadě. Koupená karta jde rovnou do ruky. Na co nemáte, zůstává na trhu.“
+5. **Konec Islandu:** 🗣️ „Na konci se Skiffy vrátí a trh se doplní na 5.“
 
-**🔴 Častá chyba:** „Karta Damage se nehraje: když ji máte zahrát, vyřadíte ji ze hry. A Deep Cove vyřadí až dvě najednou.“
+- **Damage a Deep Cove:** **🔴 Častá chyba:** „Karta Damage se nehraje: když ji máte zahrát, vyřadíte ji ze hry. A Deep Cove vyřadí až dvě najednou.“
 
 ⏸️ *Pauza na otázky.*
 
 **4. Sea (blok 3)**
 
-1. 🗣️ „Od prvního hráče hraje každý po jedné kartě, dokud nikdo nemá nic v ruce. Kdo má víc karet, hraje víckrát.“
-2. 🗣️ „Kartu buď vyhodnotíte, nebo s ní pasujete: odhodíte ji bez účinku. Akce Flagu platí v obou případech.“
-3. 🗣️ **Pohyb:** „Loď pluje podle šipky na kartě, vždy dopředu nebo se otáčí, nikdy bokem. Delší manévr stojí Sail a jde jen bez srážky. Okraj moře není, vyplujete na druhé straně.“
-4. 🗣️ **Střelba:** „Stojí Cannonballs. Střílíte z jednoho boku na dosah z karty, první překážka střelu zastaví. Broadside 2 Infamy, Raking shot 3 a zásažený bere kartu Damage.“
-5. 🗣️ **Srážka:** „Zastavíte před překážkou, smíte se otočit o 90° a odhodíte 1 kartu z ruky. Do Rock: Damage vám. Do lodi: vy 1 Infamy, ona Damage.“
-6. 🗣️ **Moře samo:** „Po každé zahrané kartě Whirlpool otočí loď o 90° a Gust ji posune o pole. Shipwreck, přes který proplujete, dá suroviny a objeví se jinde.“
-7. 🗣️ „Až nikdo nemá karty, každý si dobere 4 a jde se na Island.“
+1. **Hraní karet:** 🗣️ „Od prvního hráče hraje každý po jedné kartě, dokud nikdo nemá nic v ruce. Kdo má víc karet, hraje víckrát.“
+2. **Pasování:** 🗣️ „Kartu buď vyhodnotíte, nebo s ní pasujete: odhodíte ji bez účinku. Akce Flagu platí v obou případech.“
+3. **Pohyb:** 🗣️ „Loď pluje podle šipky na kartě, vždy dopředu nebo se otáčí, nikdy bokem. Delší manévr stojí Sail a jde jen bez srážky. Okraj moře není, vyplujete na druhé straně.“
+4. **Střelba:** 🗣️ „Stojí Cannonballs. Střílíte z jednoho boku na dosah z karty, první překážka střelu zastaví. Broadside 2 Infamy, Raking shot 3 a zasažený bere kartu Damage.“
+5. **Srážka:** 🗣️ „Zastavíte před překážkou, smíte se otočit o 90° a odhodíte 1 kartu z ruky. Do Rock: Damage vám. Do lodi: vy 1 Infamy, ona Damage.“
+6. **Moře samo:** 🗣️ „Po každé zahrané kartě Whirlpool otočí loď o 90° a Gust ji posune o pole. Shipwreck, přes který proplujete, dá suroviny a objeví se jinde.“
+7. **Dobírání karet:** 🗣️ „Až nikdo nemá karty, každý si dobere 4 a jde se na Island.“
 
-🗣️ **Ukázkový tah:** Zahrajete kartu „přímo o 2“, doplujete vedle soupeře bokem k jeho přídi a vystřelíte z boku za 1 Cannonball: Raking shot do přídě = 3 Infamy, soupeř bere Damage.
+- **Ukázkový tah:** 🗣️ Zahrajete kartu „přímo o 2“, doplujete vedle soupeře bokem k jeho přídi a vystřelíte z boku za 1 Cannonball: Raking shot do přídě = 3 Infamy, soupeř bere Damage.
 
 **5. Konec hry**
 
-🗣️ „Když se rozdá poslední karta Damage, Sea se dohraje (chybějící Damage se bere z vyřazených). Pak přičtěte Infamy z koupených karet v balíčku, ruce i odhazovacím balíčku a z aktivních vylepšení, minus 1 za každé Damage. Remíza: víc surovin, pak méně Damage.“
+- **Konec hry:** 🗣️ „Když se rozdá poslední karta Damage, Sea se dohraje (chybějící Damage se bere z vyřazených).“
+- **Sčítání Infamy:** „Pak přičtěte Infamy z koupených karet v balíčku, ruce i odhazovacím balíčku a z aktivních vylepšení, minus 1 za každé Damage.“
+- **Remíza:** „Remíza: víc surovin, pak méně Damage.“
 
 **6. Shrnutí (15 s)**
 
-🗣️ „Island: tři Skiffy na suroviny, Flags a karty. Sea: po jedné kartě pohyb a střelba, zásahy dají Infamy a soupeři Damage. Nezapomeňte: Whirlpools a Gusts působí po každé kartě, za srážku odhazujete kartu z ruky a kartu z trhu platíte až na konci Islandu. Otázky?“
+- **Shrnutí:** 🗣️ „Island: tři Skiffy na suroviny, Flags a karty. Sea: po jedné kartě pohyb a střelba, zásahy dají Infamy a soupeři Damage. Nezapomeňte: Whirlpools a Gusts působí po každé kartě, za srážku odhazujete kartu z ruky a kartu z trhu platíte až na konci Islandu. Otázky?“
 
 **7. Až během hry**
 
-- Obnovení trhu: před umístěním Skiffu smíte vyřadit všechny nerezervované karty, pak musíte Skiff dát na novou kartu.
-- Schopnost kapitána (na desce) a jeho 2 karty.
-- Rozdělené šipky: vyberete jednu cestu.
-- „Each“ na kartě: střílíte z více míst, 1 koule za výstřel.
-- Infamy nejde pod 0, ukazatel přes 60 pokračuje znovu.
-- Hra ve 2: každý řídí dvě lodě se společným balíčkem a surovinami.
+- **Obnovení trhu:** před umístěním Skiffu smíte vyřadit všechny nerezervované karty, pak musíte Skiff dát na novou kartu.
+- **Schopnost kapitána:** Schopnost kapitána (na desce) a jeho 2 karty.
+- **Rozdělené šipky:** vyberete jednu cestu.
+- **„Each“ na kartě:** střílíte z více míst, 1 koule za výstřel.
+- **Meze Infamy:** Infamy nejde pod 0, ukazatel přes 60 pokračuje znovu.
+- **Hra ve 2:** každý řídí dvě lodě se společným balíčkem a surovinami.
 
 **Sólo: Ghost Fleet (Flotila duchů)**
 
-- 🗣️ „Hraješ proti 2 lodím duchů (normální) nebo 3 (těžké). Duchové mají společný sólo balíček a společnou Infamy, ale každá loď vlastní suroviny.“
-- 🗣️ „Ve fázi Island duch odhodí vrchní sólo kartu a Skiff dá tam, kam ukazuje. Obsazeno: Capitol, pak trh. Kartu z trhu určí kostka.“
-- 🗣️ „Ve fázi Sea duch otočí kartu z ruky a pluje podle svého natočení. Střílí 1 Cannonball z každého obrysu, kde jsi v dosahu 3.“
-- 🗣️ „Končí se jako obvykle: po fázi Sea, ve které dojde Damage. Vyhrává vyšší Infamy.“
+- **Lodě duchů:** 🗣️ „Hraješ proti 2 lodím duchů (normální) nebo 3 (těžké). Duchové mají společný sólo balíček a společnou Infamy, ale každá loď vlastní suroviny.“
+- **Duch ve fázi Island:** 🗣️ „Ve fázi Island duch odhodí vrchní sólo kartu a Skiff dá tam, kam ukazuje. Obsazeno: Capitol, pak trh. Kartu z trhu určí kostka.“
+- **Duch ve fázi Sea:** 🗣️ „Ve fázi Sea duch otočí kartu z ruky a pluje podle svého natočení. Střílí 1 Cannonball z každého obrysu, kde jsi v dosahu 3.“
+- **Konec sólo hry:** 🗣️ „Končí se jako obvykle: po fázi Sea, ve které dojde Damage. Vyhrává vyšší Infamy.“
 
 **Malý slovníček:** Infamy = pověst · Skiff = člun · Sail = plachta · Cannonball = dělová koule · Coin = mince · Island / Sea Phase = Ostrov / Moře · Scrap = vyřadit ze hry · Damage = poškození · Broadside / Raking shot = zásah do boku / do přídě či zádi · Rock = skála · Whirlpool = vír · Gust = poryv · Shipwreck = vrak · Deep Cove = Skrytá zátoka · Trading Post = Obchodní stanice · Workshop = Dílna · Capitol = Kapitol · Sea Monster = mořská monstra · Buried Treasure = zakopaný poklad · Sea Serpent = mořský had · Sharks = žraloci · Tentacle = chapadlo · Head = hlava · Minor Damage = poškození z efektu karty.
 
@@ -235,26 +240,26 @@ Výklad trvá asi 12 minut ve 3 blocích, po fázích: nejdřív cíl a stříd�
 
 Captain's Deluxe obsahuje základní hru a dvě rozšíření: Sea Monster a Buried Treasure. First Mates (další, samostatné rozšíření) v krabici není a nevlastníš ho, proto se tu nevykládá. Oddíl vychází z oficiálních listů pravidel obou rozšíření od Rock Manor Games (odkazy jsou v Příprava → Zdroje). Listy nevypisují texty karet monster ani schopnosti kapitánů, ty si přečti přímo na kartách.
 
-- **Sea Monster** přidá tři monstra a 2 kapitány, Sea Witch (mořská čarodějnice) a Monster Hunter (lovec monster). Každé monstrum má vlastní přípravu a balíček 8 karet, takže můžeš zapojit jedno, dvě nebo všechna tři. Oba kapitány smíš vybrat, jen když hraje aspoň jedno monstrum.
-- **Kraken** má 4 Tentacles (chapadla) a 1 Head (hlavu). Po položení Shipwrecks a před umístěním lodí hodíš kostkami a položíš 2 Tentacles. Díly smějí stát i na Rock, Whirlpool, Gust a Shipwreck; když padne loď nebo jiné monstrum, házíš znovu. Když se má objevit Tentacle a žádná nezbývá, objeví se Head. Když na začátku fáze Island není na mapě žádný díl Krakena, položíš 2 Tentacles.
-- **Sea Serpent** (mořský had) má Head a 3 díly těla. Po položení Shipwrecks a před umístěním lodí hodíš kostkami, položíš Head a společně určíte směr. Pak ji posuneš o 3 políčka dopředu a za ní se objeví 3 díly těla. Rock, Whirlpool, Gust ani Shipwreck na něj nepůsobí. Když by vjel na loď, dá jí 1 Damage a dál nepokračuje. Když by vjel na jiné monstrum, pohyb se zruší a dobere se další karta Sea Serpent.
-- **Sharks** (žraloci): doporučený počet je 1 ve 2–3 hráčích, 2 ve 4 hráčích a 3 v 5 hráčích. Až když stojí všechny lodě, dobereš za každého Shark kartu a položíš ho na místo pro Skiff na zobrazeném ostrově. Na jednom místě smí být jen 1 Shark. Kdo chce dát Skiff na ostrov se Sharkem, musí ho nejdřív odehnat, nebo vzít Damage (tabulka níže). Na začátku každé fáze Island se za každého odstraněného Sharka dobere nová karta. Sharka může odstranit i karta Shark; vrátí se až v další fázi Island.
+- **Co přidá Sea Monster:** **Sea Monster** přidá tři monstra a 2 kapitány, Sea Witch (mořská čarodějnice) a Monster Hunter (lovec monster). Každé monstrum má vlastní přípravu a balíček 8 karet, takže můžeš zapojit jedno, dvě nebo všechna tři. Oba kapitány smíš vybrat, jen když hraje aspoň jedno monstrum.
+- **Díly Krakena:** **Kraken** má 4 Tentacles (chapadla) a 1 Head (hlavu). Po položení Shipwrecks a před umístěním lodí hodíš kostkami a položíš 2 Tentacles. Díly smějí stát i na Rock, Whirlpool, Gust a Shipwreck; když padne loď nebo jiné monstrum, házíš znovu. Když se má objevit Tentacle a žádná nezbývá, objeví se Head. Když na začátku fáze Island není na mapě žádný díl Krakena, položíš 2 Tentacles.
+- **Tělo Sea Serpent:** **Sea Serpent** (mořský had) má Head a 3 díly těla. Po položení Shipwrecks a před umístěním lodí hodíš kostkami, položíš Head a společně určíte směr. Pak ji posuneš o 3 políčka dopředu a za ní se objeví 3 díly těla. Rock, Whirlpool, Gust ani Shipwreck na něj nepůsobí. Když by vjel na loď, dá jí 1 Damage a dál nepokračuje. Když by vjel na jiné monstrum, pohyb se zruší a dobere se další karta Sea Serpent.
+- **Žraloci na ostrovech:** **Sharks** (žraloci): doporučený počet je 1 ve 2–3 hráčích, 2 ve 4 hráčích a 3 v 5 hráčích. Až když stojí všechny lodě, dobereš za každého Shark kartu a položíš ho na místo pro Skiff na zobrazeném ostrově. Na jednom místě smí být jen 1 Shark. Kdo chce dát Skiff na ostrov se Sharkem, musí ho nejdřív odehnat, nebo vzít Damage (tabulka níže). Na začátku každé fáze Island se za každého odstraněného Sharka dobere nová karta. Sharka může odstranit i karta Shark; vrátí se až v další fázi Island.
 - **Co dělají karty monster:** listy pravidel to nepopisují. Podle recenze mohou monstra útočit nebo přidávat díly a Tentacles poškozují sousední lodě. ❓ **\[ověřit na kartách\]**
-- **Buried Treasure** přidá 2 lodě a 2 kapitány, které si hráči mohou vybrat v jakékoli hře; kromě větší nabídky nic jiného nemění. Dalších 12 karet trhu zamícháš do balíčku trhu. V krabici je dále 8 startovních karet lodí, 6 karet postav, 4 vylepšení lodí, 6 dřevěných Skiffs, 2 ukazatele Infamy, 30 kovových Coins a 2 dřevěné truhly. Truhly se sestaví a ukládají se do nich kovové Coins a Cannonballs. List pravidel kapitány nejmenuje; jméno Salvager je z popisů. ❓ **\[ověřit na kartách\]**
+- **Co přidá Buried Treasure:** **Buried Treasure** přidá 2 lodě a 2 kapitány, které si hráči mohou vybrat v jakékoli hře; kromě větší nabídky nic jiného nemění. Dalších 12 karet trhu zamícháš do balíčku trhu. V krabici je dále 8 startovních karet lodí, 6 karet postav, 4 vylepšení lodí, 6 dřevěných Skiffs, 2 ukazatele Infamy, 30 kovových Coins a 2 dřevěné truhly. Truhly se sestaví a ukládají se do nich kovové Coins a Cannonballs. List pravidel kapitány nejmenuje; jméno Salvager je z popisů. ❓ **\[ověřit na kartách\]**
 - **Kdy zapojit (doporučení):** první hru zahraj čistě základ. Od druhé hry přidej jedno monstrum, nejlépe jedno po druhém, ať si hráči zvyknou. Buried Treasure můžeš použít hned kvůli komponentám (mince, truhly); nové kapitány a karty trhu zaváděj až po první hře.
 
-**Bodování monster.** Po každém zásahu Krakena nebo Sea Serpent se dobere a vyhodnotí karta daného monstra. Taran se řeší jako srážka s Rock (vezmeš Damage), a když je na políčku i Rock, řeší se jen srážka s monstrem. Minor Damage (poškození) je poškození z efektu karty.
+- **Zásah monstra:** **Bodování monster.** Po každém zásahu Krakena nebo Sea Serpent se dobere a vyhodnotí karta daného monstra. Taran se řeší jako srážka s Rock (vezmeš Damage), a když je na políčku i Rock, řeší se jen srážka s monstrem. Minor Damage (poškození) je poškození z efektu karty.
 
 | Co se stane | Infamy | Důsledek |
 | --- | --- | --- |
-| Kraken: střela do Tentacle | 2 | Zasažená Tentacle zmizí. |
-| Kraken: střela do Head | 2 za každou odstraněnou Tentacle | Všechny díly Krakena zmizí. |
-| Kraken: taran nebo Minor Damage | 1 | Všechny díly zůstanou na mapě. |
-| Sea Serpent: střela do těla | 1 za každý odstraněný díl | Zmizí zasažený díl a všechny díly za ním. Střelec určí, kam Sea Serpent míří. |
-| Sea Serpent: střela do Head | 2 za Head a 1 za každý další díl | Zmizí celý. Hodíš kostkami, kde se Head znovu objeví, a střelec určí její směr. |
-| Sea Serpent: taran nebo Minor Damage | 1 | Díly zůstanou. Hráč, který zasáhl, určí, kam Sea Serpent míří. |
-| Sharks: odehnání za 1 Cannonball | 2 | Shark zmizí z ostrova. |
-| Sharks: vezmeš Damage do odhazovacího balíčku | 0 | Shark zůstane na ostrově. |
+| **Kraken: střela do Tentacle** | 2 | Zasažená Tentacle zmizí. |
+| **Kraken: střela do Head** | 2 za každou odstraněnou Tentacle | Všechny díly Krakena zmizí. |
+| **Kraken: taran nebo Minor Damage** | 1 | Všechny díly zůstanou na mapě. |
+| **Sea Serpent: střela do těla** | 1 za každý odstraněný díl | Zmizí zasažený díl a všechny díly za ním. Střelec určí, kam Sea Serpent míří. |
+| **Sea Serpent: střela do Head** | 2 za Head a 1 za každý další díl | Zmizí celý. Hodíš kostkami, kde se Head znovu objeví, a střelec určí její směr. |
+| **Sea Serpent: taran nebo Minor Damage** | 1 | Díly zůstanou. Hráč, který zasáhl, určí, kam Sea Serpent míří. |
+| **Sharks: odehnání za 1 Cannonball** | 2 | Shark zmizí z ostrova. |
+| **Sharks: vezmeš Damage do odhazovacího balíčku** | 0 | Shark zůstane na ostrově. |
 
 ## Obrázek kola a ekonomiky
 

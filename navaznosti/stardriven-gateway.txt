@@ -1,0 +1,66 @@
+# StarDriven: Gateway: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra
+O čem hra je: –
+Body: O čem hra je
+Kolo a tah: –
+Spuštění konce: Body, Kolo a tah
+Koloběh zdrojů: Kolo a tah
+
+## Příprava stolu
+Karta epizody: Body
+Gateway a systémy: Karta epizody
+Trhy a balíčky: Karta epizody
+Warbound na startu: Gateway a systémy
+Výbava hráče: Karta epizody
+Začátek hry: Výbava hráče, Gateway a systémy
+
+## Kostky a akce
+Aktivační kostky: Kolo a tah
+Přidělit posádku: Kolo a tah
+Aktivovat Station: Aktivační kostky, Přidělit posádku
+Odpočinek: Aktivovat Station
+
+## Šest Stations
+Navigation = 1 Navigation (navigace, skok): Aktivovat Station
+Command = 2 Command (útok / připravit): Aktivovat Station
+Helm = 3 Helm (kormidlo, pohyb): Aktivovat Station
+Sensors = 4 Sensors (sken): Aktivovat Station
+Crew Quarters = 5 Crew Quarters (dobírání): Aktivovat Station
+Engineering = 6 Engineering (strojovna, nabití a opravy): Aktivovat Station
+Ukázkový tah: Navigation, Helm
+
+## Mise a posádka
+Mise = Mise (volná akce): Přidělit posádku, Body
+Blokování misí: Mise
+Průzkumné žetony: Sensors, Helm
+Anomálie: Průzkumné žetony
+Posádka: Přidělit posádku, Command, Crew Quarters
+Cíle: Sensors, Body
+
+## Boj a Warbound
+Útok: Command
+Obrana: Útok
+Hull Breach: Obrana
+Warbound na tahu = Warbound: Kolo a tah, Warbound na startu
+Útok Warboundu: Warbound na tahu, Obrana
+Poškození Warboundu: Útok, Warbound na tahu
+Konec hry = Konec: Spuštění konce, Hull Breach
+
+## Až během hry
+Vylepšení lodi: Engineering
+Reakce: Vylepšení lodi, Obrana
+Natočení dlaždice: Sensors
+Zničený Gunboat: Warbound na tahu, Poškození Warboundu
+Freelancer z balíčku: Kolo a tah
+Varianta žetonů: Průzkumné žetony
+
+## Sólo proti automatu
+Příprava automatu: Výbava hráče
+Cílová mise automatu: Příprava automatu, Mise
+Tah automatu: Příprava automatu, Aktivační kostky
+Mise a útok automatu: Tah automatu, Cílová mise automatu, Útok
+Bodování v sólu: Body, Tah automatu

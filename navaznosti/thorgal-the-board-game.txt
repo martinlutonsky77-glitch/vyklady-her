@@ -1,0 +1,69 @@
+# Thorgal: The Board Game: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Základ
+O čem hra je: –
+Samostatná dobrodružství: O čem hra je
+Výhra: O čem hra je
+Prohra: O čem hra je
+Kolo: –
+Koloběh zboží: O čem hra je
+
+## Příprava
+Výběr dobrodružství: Samostatná dobrodružství
+Mapa a list dobrodružství: Výběr dobrodružství
+Terén a Action Row: Výběr dobrodružství
+Balíček objevů a Action chips: Terén a Action Row
+Balíčky nepřátel: Mapa a list dobrodružství
+Výbava postavy: Výběr dobrodružství
+
+## Kolo a Action Row
+Fáze akcí: Kolo, Balíček objevů a Action chips
+Bonus „1“: Fáze akcí
+Bonus se šipkou: Fáze akcí
+Bonus se spirálou: Fáze akcí
+Bonus s plusem: Fáze akcí
+Přehlížené bonusy: Bonus „1“, Bonus se šipkou, Bonus se spirálou
+Fáze událostí: Kolo, Fáze akcí
+
+## Sedm akcí
+Pohyb: Fáze akcí
+Journey = Journey (cesta): Fáze akcí
+Collect = Collect (sběr): Journey
+Assign = Assign (přidělení): Collect, Výhra
+Sacrifice = Sacrifice (oběť): Fáze akcí
+Combat = Combat (boj): Pohyb, Balíčky nepřátel
+Craft = Craft (výroba): Fáze akcí
+Místo s nepřítelem: Combat
+
+## Zranění a růst
+Dílky Wounds: Prohra
+Léčení Wounds: Dílky Wounds
+Threat: Combat, Dílky Wounds
+Zkušenost: Combat, Journey
+Dovednosti a předměty: Výbava postavy, Collect
+Nesplněný záporný účinek: Dílky Wounds
+
+## Konec a shrnutí
+Ukázkový tah: Journey, Bonus se šipkou
+Konec dobrodružství: Výhra, Prohra
+Shrnutí kola: Fáze akcí, Fáze událostí
+
+## Během hry
+Výměna karty: Fáze akcí
+Kostky: Combat
+Karty terénu: Journey
+Čtení Entries: Koloběh zboží
+Jako skupina: Kolo
+
+## Sólo
+Dvě postavy: Výbava postavy
+
+## Rozšíření
+Nové postavy: Výbava postavy
+Volba nové postavy: Nové postavy, Dílky Wounds
+Promo Box: Výbava postavy
+Companion Cards: Craft
+Společník u stolu: Companion Cards

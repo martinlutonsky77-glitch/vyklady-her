@@ -1,0 +1,91 @@
+# Gaia Project: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra hry
+Cíl hry: –
+Fáze kola: –
+Body pořád: Cíl hry
+Destička hodnocení kola: Body pořád, Fáze kola
+Body za federaci = Federace: Body pořád
+Body za výzkum = Výzkum: Body pořád
+Závěrečné hodnocení = Dvě destičky závěrečného hodnocení: Cíl hry
+Body za zbylé zdroje = Zbylé zdroje: Cíl hry
+Databanky a technologie: Body pořád
+Tři cesty k vítězství: Destička hodnocení kola, Body za federaci, Body za výzkum
+
+## Příprava stolu
+Herní plán: –
+Deska výzkumu: Body za výzkum
+Deska hodnocení: Destička hodnocení kola, Závěrečné hodnocení
+Bonusové databanky: Databanky a technologie
+Národy pro první hru: Bonusové databanky
+Vybavení hráče = Každý: Deska hodnocení
+
+## Zdroje a energie
+Zdroje: Cíl hry
+Kruh energie: Zdroje
+Čtyři slova o energii: Kruh energie
+Tabulka výměn: Zdroje, Čtyři slova o energii
+Limit zásob: Zdroje
+
+## Příjmy a Gaia
+Příjmy = Fáze I · Příjmy: Fáze kola, Čtyři slova o energii
+Příjmy z úrovní: Příjmy
+Fáze Gaia = Fáze II · Gaia: Fáze kola, Kruh energie
+
+## Hlavní akce
+Tah v akční fázi: Fáze kola
+Dolet: Tah v akční fázi
+Teraformace: Zdroje
+Stavba dolu: Tah v akční fázi, Dolet, Teraformace
+Teraformace jen se stavbou: Stavba dolu
+Zahájení Projektu Gaia: Stavba dolu, Kruh energie, Fáze Gaia
+Gaiaformer a dolet: Zahájení Projektu Gaia
+Vylepšení budovy: Stavba dolu
+Založení federace: Vylepšení budovy, Čtyři slova o energii, Body za federaci
+Postup ve výzkumu = Postup v oblasti výzkumu: Zdroje, Založení federace
+Akce za energii = Akce vyžadující energii nebo K.I.K.y: Tah v akční fázi, Čtyři slova o energii
+Zvláštní akce: Tah v akční fázi
+
+## Pasování a další akce
+Pasování a pořadí: Tah v akční fázi, Bonusové databanky
+Doplňkové akce: Tah v akční fázi, Tabulka výměn
+Kdy doplňkové akce: Doplňkové akce, Pasování a pořadí
+Pasivní dobíjení: Vylepšení budovy, Čtyři slova o energii
+Všechno nebo nic: Pasivní dobíjení
+
+## Konec kola a hry
+Úklid po kole: Zvláštní akce, Pasování a pořadí
+Kolo v jednom obrázku: Úklid po kole
+Závěrečné bodování: Závěrečné hodnocení, Body za výzkum, Body za zbylé zdroje
+Gaia v 6. kole: Zahájení Projektu Gaia, Úklid po kole
+Až během hry = Co vysvětlit až během hry: Založení federace, Stavba dolu
+
+## Režimy a počet hráčů
+Režimy podle počtu hráčů: Fáze kola
+Plán pro 3 a 4 hráče = 3 a 4 hráči: Herní plán, Režimy podle počtu hráčů
+Plán pro 2 hráče = 2 hráči: Herní plán, Režimy podle počtu hráčů
+Neutrální hráč: Plán pro 2 hráče, Závěrečné hodnocení
+Variabilní příprava: Herní plán, Národy pro první hru, Stavba dolu
+
+## Sólo proti Automě
+Plán pro sólo = 1 hráč (sólo): Plán pro 2 hráče, Neutrální hráč
+Příprava Automy: Tah v akční fázi
+Tah Automy: Příprava Automy
+Body Automy: Tah Automy, Závěrečné hodnocení
+Pasování Automy: Tah Automy, Destička hodnocení kola
+Obtížnost Automy: Tah Automy
+Automa pro první hru: Obtížnost Automy
+
+## Rozšíření Ztracená flotila
+Kdy zapojit flotilu = Kdy: Cíl hry
+Nové národy = Nové národy (4): Kdy zapojit flotilu
+Nové druhy planet: Stavba dolu, Teraformace
+Herní plán hlubokého vesmíru: Herní plán
+Lodě Ztracené flotily: Herní plán hlubokého vesmíru
+Nové akce: Lodě Ztracené flotily, Kruh energie
+Další materiál: Lodě Ztracené flotily
+Materiál před hrou = Než začneš: Další materiál
+Sólo s flotilou = Sólo: Obtížnost Automy, Lodě Ztracené flotily

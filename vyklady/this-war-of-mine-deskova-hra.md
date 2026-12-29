@@ -213,62 +213,68 @@ Nov 3, 2026 · @Promens
 
 ## Tahák na stůl
 
-🔧 **Příprava stolu:** Deník vede přípravu krok za krokem a první partii lze podle něj rozehrát bez čtení dalších pravidel. Rozlož základní stranu herního plánu a položte na pole **karty úkrytu** (stranou bez modrého rohu nahoru). Připrav balíčky: události, lokace, průzkum, obyvatelé, noční nájezdy, úkoly, návštěvníci, postavy, vybavení, nápady, osud a poslední záchrana. Karty nočních nájezdů a obyvatel s červeným rohem dejte stranou. Vybavení se zeleným rohem patří na pole vybavení, ostatní na pole nápadů. Do **skladiště** patří šperhák, lopata, 4 komponenty, 4 dřeva, 2 vody a 3 syrová jídla. Náhodně vyberte prvního **vůdce**. Táhněte karty postav a ponechte si první červenou a první dvě černé, tedy 3 postavy. Každé dejte žeton hladu na úrovni 2 a její figurku postavte na pole hlídky. Balíček událostí se skládá shora dolů takto: karta kapitoly I, 3 náhodné události, kapitola II, 4 náhodné události, kapitola III a dole 3 zamíchané závěrečné události, mezi nimiž je karta Klid zbraní. Zbylé události se v této partii nepoužijí. Nakonec odkryjte 3 karty lokací.
+🔧 **Příprava stolu:**
+
+- **Deník a herní plán:** Deník vede přípravu krok za krokem a první partii lze podle něj rozehrát bez čtení dalších pravidel. Rozlož základní stranu herního plánu a položte na pole **karty úkrytu** (stranou bez modrého rohu nahoru).
+- **Balíčky karet:** Připrav balíčky: události, lokace, průzkum, obyvatelé, noční nájezdy, úkoly, návštěvníci, postavy, vybavení, nápady, osud a poslední záchrana. Karty nočních nájezdů a obyvatel s červeným rohem dejte stranou. Vybavení se zeleným rohem patří na pole vybavení, ostatní na pole nápadů.
+- **Skladiště a vůdce:** Do **skladiště** patří šperhák, lopata, 4 komponenty, 4 dřeva, 2 vody a 3 syrová jídla. Náhodně vyberte prvního **vůdce**.
+- **Postavy na začátku:** Táhněte karty postav a ponechte si první červenou a první dvě černé, tedy 3 postavy. Každé dejte žeton hladu na úrovni 2 a její figurku postavte na pole hlídky.
+- **Balíček událostí:** Balíček událostí se skládá shora dolů takto: karta kapitoly I, 3 náhodné události, kapitola II, 4 náhodné události, kapitola III a dole 3 zamíchané závěrečné události, mezi nimiž je karta Klid zbraní. Zbylé události se v této partii nepoužijí. Nakonec odkryjte 3 karty lokací.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Hrajeme civilisty v obleženém městě. Nejsme vojáci, jsme obyčejní lidé ve zničeném domě a nikdo nám nepřijde na pomoc. Chceme přežít, dokud válka neskončí, a pokud to půjde, nepřijít při tom o lidskost.“
+- **Civilisté v obleženém městě:** 🗣️ „Hrajeme civilisty v obleženém městě. Nejsme vojáci, jsme obyčejní lidé ve zničeném domě a nikdo nám nepřijde na pomoc. Chceme přežít, dokud válka neskončí, a pokud to půjde, nepřijít při tom o lidskost.“
 
-🗣️ „Hrajeme všichni spolu proti hře. Postavy nepatří jednotlivým hráčům, rozhodujeme jako skupina. Jeden z vás je vůdce a drží Deník. Má poslední slovo, ale nejdřív poslouchá ostatní.“
+- **Spolupráce a vůdce:** 🗣️ „Hrajeme všichni spolu proti hře. Postavy nepatří jednotlivým hráčům, rozhodujeme jako skupina. Jeden z vás je vůdce a drží Deník. Má poslední slovo, ale nejdřív poslouchá ostatní.“
 
-🗣️ „Vyhrajeme, když válka skončí a aspoň jedna z postav, se kterými jsme začali, je naživu. Hlad, zoufalství, zranění i nemoc musí mít na úrovni 2 nebo nižší. Únava se nepočítá. Prohrajeme, když všechny počáteční postavy zemřou nebo odejdou.“
+- **Výhra a prohra:** 🗣️ „Vyhrajeme, když válka skončí a aspoň jedna z postav, se kterými jsme začali, je naživu. Hlad, zoufalství, zranění i nemoc musí mít na úrovni 2 nebo nižší. Únava se nepočítá. Prohrajeme, když všechny počáteční postavy zemřou nebo odejdou.“
 
-💡 Hra nemá body ani soupeře. Příběh vypráví **Kniha příběhů** a skoro každé rozhodnutí něco stojí.
+- **Příběh a rozhodování:** 💡 Hra nemá body ani soupeře. Příběh vypráví **Kniha příběhů** a skoro každé rozhodnutí něco stojí.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Den: ráno, denní akce a soumrak
 
-🗣️ „Hra se hraje po dnech. Každý den má stejné fáze a končí úsvitem. Teď projdeme první tři.“
+- **Fáze dne:** 🗣️ „Hra se hraje po dnech. Každý den má stejné fáze a končí úsvitem. Teď projdeme první tři.“
 
-1. **Ráno.** Otočíš vrchní kartu balíčku **událostí** a vyhodnotíš ji. Stejně se vyhodnotí závěrečná událost. Když přijde karta kapitoly, vyhodnotíš ji a hned otočíš další kartu událostí. Události přidávají na pole mrazu **žetony mrazu**.
-2. **Denní akce.** V úkrytu proběhnou **tři kola akcí**. V každém kole smí každá postava udělat nejvýš jednu akci, ale jen pokud to dovolují její stavy. Na jedné kartě nebo poli akce smí být jen jedna postava (výjimkou je suť a „Porozhlédněte se“) a co v kole získáte, použijete nejdřív v dalším kole. Akce jsou na herním plánu a na kartách úkrytu: postavit nové vybavení, nový nápad, porozhlédnout se, prohledat nábytek nebo hromadu, odstranit suť (potřebuje lopatu nebo 2 postavy), proříznout mříže (pilou), otevřít zamčené dveře (šperhák a hod černou kostkou), obchodovat s návštěvníkem. Pohyb po úkrytu je zdarma.
-3. **Soumrak.** Každá postava vypije **1 vodu**. Kdo nevypije, hodí černou kostkou: při 1–5 získá 1 hlad, při 6–10 získá 1 zoufalství. Pak se jí: konzerva sníží hlad o 2, syrové jídlo o 1, zelenina ho ponechá beze změny, bez jídla hlad stoupne o 1. Skupina smí rozhodnout, že někdo nepije nebo nejí, i když zásoby má.
+1. **Ráno:** Otočíš vrchní kartu balíčku **událostí** a vyhodnotíš ji. Stejně se vyhodnotí závěrečná událost. Když přijde karta kapitoly, vyhodnotíš ji a hned otočíš další kartu událostí. Události přidávají na pole mrazu **žetony mrazu**.
+2. **Denní akce:** V úkrytu proběhnou **tři kola akcí**. V každém kole smí každá postava udělat nejvýš jednu akci, ale jen pokud to dovolují její stavy. Na jedné kartě nebo poli akce smí být jen jedna postava (výjimkou je suť a „Porozhlédněte se“) a co v kole získáte, použijete nejdřív v dalším kole. Akce jsou na herním plánu a na kartách úkrytu: postavit nové vybavení, nový nápad, porozhlédnout se, prohledat nábytek nebo hromadu, odstranit suť (potřebuje lopatu nebo 2 postavy), proříznout mříže (pilou), otevřít zamčené dveře (šperhák a hod černou kostkou), obchodovat s návštěvníkem. Pohyb po úkrytu je zdarma.
+3. **Soumrak:** Každá postava vypije **1 vodu**. Kdo nevypije, hodí černou kostkou: při 1–5 získá 1 hlad, při 6–10 získá 1 zoufalství. Pak se jí: konzerva sníží hlad o 2, syrové jídlo o 1, zelenina ho ponechá beze změny, bez jídla hlad stoupne o 1. Skupina smí rozhodnout, že někdo nepije nebo nejí, i když zásoby má.
 
-🔴 **Častá chyba:** **černé značky** na žetonech stavů se **nesčítají**. Postava je nedostupná podle žetonu s nejvyšším počtem černých značek. Kdo nemá žeton, je na úrovni 0.
+- **Černé značky stavů:** 🔴 **Častá chyba:** **černé značky** na žetonech stavů se **nesčítají**. Postava je nedostupná podle žetonu s nejvyšším počtem černých značek. Kdo nemá žeton, je na úrovni 0.
 
-🔴 **Častá chyba:** na jednu kartu vybavení smí být nejvýš jeden **žeton čekání**. Vyhodnotí se až při úsvitu.
+- **Žeton čekání:** 🔴 **Častá chyba:** na jednu kartu vybavení smí být nejvýš jeden **žeton čekání**. Vyhodnotí se až při úsvitu.
 
-💡 Napovídej: „Dřív než postavíte vybavení, podívejte se, kolik zásob zbude na večer.“
+- **Zásoby na večer:** 💡 Napovídej: „Dřív než postavíte vybavení, podívejte se, kolik zásob zbude na večer.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 3 · Večer, prohledávání a noční nájezd
 
-🗣️ „Večer rozhodnete, kdo co dělá v noci. Jsou čtyři možnosti: spát v posteli, spát na zemi, hlídat, nebo jít prohledávat.“
+- **Noční role:** 🗣️ „Večer rozhodnete, kdo co dělá v noci. Jsou čtyři možnosti: spát v posteli, spát na zemi, hlídat, nebo jít prohledávat.“
 
-1. **Večer.** Postel (jedna postava na kartu postele) srazí únavu na 0. Podlaha (kolik chcete) únavu sníží o 2. **Hlídka** (kolik chcete) i **prohledávání** přidají 1 únavu. Aspoň jedna postava musí hlídat, jinak hra nařídí scénu 333.
-2. **Prohledávání.** Skupina (nejvýš 3 postavy) vybere **lokaci** a vezme si výbavu ze skladiště na **hromádku nálezů**. **Hluk** je na 1 (rozsah 1–8). Z karet průzkumu se poskládá balíček **Neznáma** (10, 12 nebo 14 karet podle pole lokace). Při průzkumu buď otočíš vrchní kartu Neznáma, nebo využiješ možnost lokace. Kdykoli hodíš černou kostkou a padne hluk nebo méně, přijdou **obyvatelé** a hluk se vrátí na 1.
-3. **Čas jsou karty.** Mnoho akcí při prohledávání stojí **vrácené karty průzkumu**. Čím víc jich obětuješ, tím méně času zbude na důkladné hledání. Vrácené karty jdou lícem dolů zpět do balíčku průzkumu, ne do Neznáma.
-4. **Vyberte si nálezy.** K hromádce nálezů nejdřív smíte přidat libovolně vody, dřeva a komponent. Domů odnesete nejvýš tolik, kolik činí součet **nosností** zúčastněných postav (každý zdroj váží 1). Zbytek zůstane venku.
-5. **Noční nájezd.** Každá postava na hlídce smí dostat 1 zbraň ze skladiště. Otočíš kartu nočního nájezdu: způsobí **škody** (odhazují se žetony ze skladiště, od nejdražších) a **zranění** (rozdělí se mezi hlídku). Za každou postavu na hlídce se hodí bojová kostka podle zbraně. Padlé symboly i každé **zabednění** snižují škody nebo zranění. Po nájezdu se do balíčků zamíchají 2 karty s červeným rohem (vlna zločinu), takže noci postupně přitvrzují.
+1. **Večer:** Postel (jedna postava na kartu postele) srazí únavu na 0. Podlaha (kolik chcete) únavu sníží o 2. **Hlídka** (kolik chcete) i **prohledávání** přidají 1 únavu. Aspoň jedna postava musí hlídat, jinak hra nařídí scénu 333.
+2. **Prohledávání:** Skupina (nejvýš 3 postavy) vybere **lokaci** a vezme si výbavu ze skladiště na **hromádku nálezů**. **Hluk** je na 1 (rozsah 1–8). Z karet průzkumu se poskládá balíček **Neznáma** (10, 12 nebo 14 karet podle pole lokace). Při průzkumu buď otočíš vrchní kartu Neznáma, nebo využiješ možnost lokace. Kdykoli hodíš černou kostkou a padne hluk nebo méně, přijdou **obyvatelé** a hluk se vrátí na 1.
+3. **Čas jsou karty:** Mnoho akcí při prohledávání stojí **vrácené karty průzkumu**. Čím víc jich obětuješ, tím méně času zbude na důkladné hledání. Vrácené karty jdou lícem dolů zpět do balíčku průzkumu, ne do Neznáma.
+4. **Vyberte si nálezy:** K hromádce nálezů nejdřív smíte přidat libovolně vody, dřeva a komponent. Domů odnesete nejvýš tolik, kolik činí součet **nosností** zúčastněných postav (každý zdroj váží 1). Zbytek zůstane venku.
+5. **Noční nájezd:** Každá postava na hlídce smí dostat 1 zbraň ze skladiště. Otočíš kartu nočního nájezdu: způsobí **škody** (odhazují se žetony ze skladiště, od nejdražších) a **zranění** (rozdělí se mezi hlídku). Za každou postavu na hlídce se hodí bojová kostka podle zbraně. Padlé symboly i každé **zabednění** snižují škody nebo zranění. Po nájezdu se do balíčků zamíchají 2 karty s červeným rohem (vlna zločinu), takže noci postupně přitvrzují.
 
-🔴 **Častá chyba:** prohledávání nestojí jen čas, ale i **únavu**. Pošli ven ty, kdo to zvládnou, a hlídku nech těm, kdo jsou čerství.
+- **Únava z prohledávání:** 🔴 **Častá chyba:** prohledávání nestojí jen čas, ale i **únavu**. Pošli ven ty, kdo to zvládnou, a hlídku nech těm, kdo jsou čerství.
 
-🔴 **Častá chyba:** při únavě 4 během prohledávání či hlídky postava **nejdřív dokončí akci** a až potom se vyhodnotí následek.
+- **Únava 4 během akce:** 🔴 **Častá chyba:** při únavě 4 během prohledávání či hlídky postava **nejdřív dokončí akci** a až potom se vyhodnotí následek.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 4 · Úsvit, stavy postav a boj
 
-🗣️ „Ráno po noci přijde úsvit. Skupina se vrátí z prohledávání. Rozdělíte léky, bylinné léky a obvazy a táhne se karta osudu.“
+- **Příchod úsvitu:** 🗣️ „Ráno po noci přijde úsvit. Skupina se vrátí z prohledávání. Rozdělíte léky, bylinné léky a obvazy a táhne se karta osudu.“
 
-1. **Úsvit.** Postavy se vrátí, přiřadí se léky, bylinné léky a obvazy. Táhne se **karta osudu** a vyhodnotí se (spodní část s kostkou při úsvitu **ignoruj**, patří do boje). Pak vůdce táhne 2 **karty poslední záchrany**, jednu si ponechá a druhou zamíchá zpět. Nakonec **smrt ve skupině**: pokud během dne nebo noci někdo zemřel či odešel, hodí se černou kostkou a komu vyjde hod rovný jeho empatii nebo nižší, tomu stoupne zoufalství o 2.
+1. **Úsvit:** Postavy se vrátí, přiřadí se léky, bylinné léky a obvazy. Táhne se **karta osudu** a vyhodnotí se (spodní část s kostkou při úsvitu **ignoruj**, patří do boje). Pak vůdce táhne 2 **karty poslední záchrany**, jednu si ponechá a druhou zamíchá zpět. Nakonec **smrt ve skupině**: pokud během dne nebo noci někdo zemřel či odešel, hodí se černou kostkou a komu vyjde hod rovný jeho empatii nebo nižší, tomu stoupne zoufalství o 2.
 2. **Pět stavů postavy:** hlad, zoufalství, zranění, nemoc a únava, každý na úrovni 0 až 4. U únavy na 4 postava usne. U ostatních na 4 postava **umírá** a čte se její epilog. Efekt úrovně 4 se vyhodnotí hned a nejde vzít zpět.
-3. **Boj.** Spustí ho obyvatelé nebo scéna. Probíhá po kolech a obě strany útočí současně. Házejí se bojové kostky: pěsti (šedá), nůž (žlutá), střelná zbraň (červená). Střelci jdou první, každý hod střelné zbraně spotřebuje 1 náboj. Nepřítel je po třetím zranění mrtvý, postavy sbírají žetony zranění. Před každým kolem lze **utéct**, nepřátelé ale provedou útok ze zálohy. **Zdatnost** postavy dovoluje přehodit bojovou kostku, platí poslední hod. Po zabití nepřítele se hází na empatii a může stoupnout zoufalství.
-4. **Úkoly kapitol.** Aktivní je jen vrchní karta úkolu. Plní se odhazováním zásob ze skladiště na karty s počítadlem. Odměna nebo trest se vyhodnotí **až při tažení karty kapitoly**, i když jsi úkol splnil dřív.
+3. **Boj:** Spustí ho obyvatelé nebo scéna. Probíhá po kolech a obě strany útočí současně. Házejí se bojové kostky: pěsti (šedá), nůž (žlutá), střelná zbraň (červená). Střelci jdou první, každý hod střelné zbraně spotřebuje 1 náboj. Nepřítel je po třetím zranění mrtvý, postavy sbírají žetony zranění. Před každým kolem lze **utéct**, nepřátelé ale provedou útok ze zálohy. **Zdatnost** postavy dovoluje přehodit bojovou kostku, platí poslední hod. Po zabití nepřítele se hází na empatii a může stoupnout zoufalství.
+4. **Úkoly kapitol:** Aktivní je jen vrchní karta úkolu. Plní se odhazováním zásob ze skladiště na karty s počítadlem. Odměna nebo trest se vyhodnotí **až při tažení karty kapitoly**, i když jsi úkol splnil dřív.
 
-💡 Napovídej: „Než pošlete lidi ven, spočítejte, kdo je přes den unavený a kdo smí hlídat.“
+- **Plánování noci:** 💡 Napovídej: „Než pošlete lidi ven, spočítejte, kdo je přes den unavený a kdo smí hlídat.“
 
 ⏸️ Pauza na otázky.
 
@@ -289,7 +295,7 @@ Hra končí, když se objeví karta **Klid zbraní**: dokončí se ten den a vyh
 
 [[obrázek this-war-of-mine-deskova-hra-2: den · sedm fází a konec hry]]
 
-Den se opakuje od rána do úsvitu, dokud v balíčku událostí nepřijde karta Klid zbraní. Kdo hlídá, nechodí ven na prohledávání. Každá postava má na noc jedinou roli.
+- **Jediná noční role:** Den se opakuje od rána do úsvitu, dokud v balíčku událostí nepřijde karta Klid zbraní. Kdo hlídá, nechodí ven na prohledávání. Každá postava má na noc jedinou roli.
 
 ## Režimy hry
 
@@ -297,13 +303,13 @@ Všechny režimy v tabulce jsou doložené českými materiály od Albi. Český
 
 | Režim | Co mění |
 | --- | --- |
-| Základní kampaň | Jedna celá hra od přípravy po závěrečný úkol. Hraje se na základní straně plánu, mezi sezeními se ukládá. |
-| Plán pro pokročilé (zadní strana plánu) | Pole nápadů chybí, všechna vybavení (základní i pokročilá) se zamíchají do jednoho balíčku. Pravidlo odstřelovače platí pro každou postavu, která dělá jakoukoli akci v nejvyšším patře úkrytu. Pravidla na polích zakrytých kartami úkrytu (například zarostlá zahrada) platí až po odstranění karty. „2× suť“ jsou dvě karty suti na sobě, které se odstraňují po jedné. |
-| Scénáře | Kratší a náročnější varianta, odehrává se v pozdější fázi války. Mění přípravu a některá pravidla, popis je na kartě scénáře. Zkus je až po dobrém zvládnutí základní hry. Základní hra má dva scénáře. |
-| Sám nebo ve skupině | 1–6 hráčů, všichni hrají za jednu skupinu postav. Sám hráč prostě rozhoduje za všechny postavy. |
-| Kampaň Zoufalá naděje | Vlastní kampaň o třech dějstvích s mapou a vlastními pravidly z rozšíření V obležení (viz níž). |
+| **Základní kampaň** | Jedna celá hra od přípravy po závěrečný úkol. Hraje se na základní straně plánu, mezi sezeními se ukládá. |
+| **Plán pro pokročilé** (zadní strana plánu) | Pole nápadů chybí, všechna vybavení (základní i pokročilá) se zamíchají do jednoho balíčku. Pravidlo odstřelovače platí pro každou postavu, která dělá jakoukoli akci v nejvyšším patře úkrytu. Pravidla na polích zakrytých kartami úkrytu (například zarostlá zahrada) platí až po odstranění karty. „2× suť“ jsou dvě karty suti na sobě, které se odstraňují po jedné. |
+| **Scénáře** | Kratší a náročnější varianta, odehrává se v pozdější fázi války. Mění přípravu a některá pravidla, popis je na kartě scénáře. Zkus je až po dobrém zvládnutí základní hry. Základní hra má dva scénáře. |
+| **Sám nebo ve skupině** | 1–6 hráčů, všichni hrají za jednu skupinu postav. Sám hráč prostě rozhoduje za všechny postavy. |
+| **Kampaň Zoufalá naděje** | Vlastní kampaň o třech dějstvích s mapou a vlastními pravidly z rozšíření V obležení (viz níž). |
 
-🔴 **Častá chyba:** scénáře a rozšíření nezapínáme v první partii. Scénáře a moduly zvyšují složitost, proto česká pravidla obou rozšíření doporučují použít v jedné partii nebo kampani nejvýš jeden nebo dva moduly a učit je až po zvládnutí základní hry.
+- **Scénáře a rozšíření později:** 🔴 **Častá chyba:** scénáře a rozšíření nezapínáme v první partii. Scénáře a moduly zvyšují složitost, proto česká pravidla obou rozšíření doporučují použít v jedné partii nebo kampani nejvýš jeden nebo dva moduly a učit je až po zvládnutí základní hry.
 
 ## Rozšíření, která vyšla česky
 

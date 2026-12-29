@@ -1,0 +1,99 @@
+# Imperium: Legendy: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+Národ a říše: –
+Kdo vyhrává: Národ a říše
+Příprava stolu: Národ a říše
+Tah: Národ a říše
+Úklid: Tah
+Slunovrat: Tah
+Nepokoje: Kdo vyhrává
+
+## Tah
+Akce: Tah
+Aktivační schopnost: Tah
+Střídání akcí: Akce, Aktivační schopnost
+Barbar a říše: Akce, Národ a říše
+Připnutá karta: Akce
+Volná akce: Akce
+Schopnost v cizím tahu: Aktivační schopnost
+Inovace: Tah
+Vzdor: Tah, Nepokoje
+
+## Balíček
+Obnovení balíčku: Úklid
+Barbar: Obnovení balíčku, Národ a říše
+Říše: Obnovení balíčku, Národ a říše
+Vyčerpané žetony: Barbar, Říše, Aktivační schopnost
+Motor hry: Barbar, Říše
+Rychlé točení balíčku: Barbar, Úklid
+
+## Nabídka a průlom
+Nabídka: Tah, Nepokoje
+Nárokuj si: Nabídka
+Učiň průlom: Nabídka, Inovace
+Doplnění nabídky: Nárokuj si, Učiň průlom
+Nárok nebo průlom: Nárokuj si, Učiň průlom
+Historie: Kdo vyhrává
+Placení: Akce
+
+## Body a konec hry
+Pevné body: Kdo vyhrává
+Podmíněné body: Kdo vyhrává
+Proměnlivé body: Kdo vyhrává
+Body podle umístění: Kdo vyhrává, Historie
+Bodování – hlavní balíček: Nabídka
+Bodování – budování: Říše
+Bodování – Král králů: Kdo vyhrává
+Bodování – národ: Slunovrat, Obnovení balíčku
+Poslední kola: Slunovrat, Bodování – hlavní balíček
+Kolaps: Nepokoje
+Kdy na Vzdor: Vzdor, Kolaps
+
+## Co vysvětlit během hry
+Posádka: Kdo vyhrává
+Klíčová slova: Akce
+Útok: Akce
+Neomezené žetony: Placení
+Podmíněné dobírání: Obnovení balíčku
+Král králů: Bodování – Král králů
+Pravidla národů: Národ a říše, Historie
+
+## Sólo
+Co je sólo: Tah
+Karty pro sólo: Co je sólo, Příprava stolu
+Slunovrat v sólu: Co je sólo, Slunovrat
+Balíček dynastie nepřítele: Co je sólo, Národ a říše
+Pozice pod nabídkou: Nabídka, Balíček dynastie nepřítele
+Stavová karta nepřítele: Balíček dynastie nepřítele
+Hod kostkou: Pozice pod nabídkou
+Vyhodnocení karet nepřítele: Hod kostkou, Stavová karta nepřítele
+Nepokoje nepřítele: Vyhodnocení karet nepřítele, Nepokoje
+Nepřítelův úklid: Hod kostkou, Úklid
+Dynastie a říše nepřítele: Nepřítelův úklid, Balíček dynastie nepřítele
+Výběr nepřítele z nabídky: Vyhodnocení karet nepřítele, Nabídka
+Získané karty nepřítele: Výběr nepřítele z nabídky
+Dobírání nepřítele: Vyhodnocení karet nepřítele
+Rozvoj nepřítele: Vyhodnocení karet nepřítele, Placení
+Král králů nepřítele: Král králů, Dynastie a říše nepřítele
+Konec v sólu: Poslední kola, Balíček dynastie nepřítele
+Body nepřítele: Kdo vyhrává, Co je sólo
+Výhra v sólu: Body nepřítele
+Prohra kolapsem: Kolaps, Výhra v sólu
+Obtížnost: Pozice pod nabídkou, Hod kostkou
+
+## Kombinace s Imperium: Dějiny
+Samostatná hra: –
+Druhá krabice = Imperium: Dějiny: Samostatná hra
+Co se nemění: Tah, Úklid, Druhá krabice
+Národy Dějin = Národy: Druhá krabice, Národ a říše
+Vikingové jsou výjimka: Národy Dějin
+Kartaginci: Národy Dějin, Úklid
+Karty se symbolem společné zásoby: Druhá krabice
+Společné karty: Druhá krabice
+Při kombinaci krabic: Společné karty, Příprava stolu
+Kdy zapojit Dějiny = Kdy zapojit: Druhá krabice, Při kombinaci krabic
+Nepřítel z druhé krabice: Při kombinaci krabic, Co je sólo

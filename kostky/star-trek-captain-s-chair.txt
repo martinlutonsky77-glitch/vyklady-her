@@ -1,0 +1,101 @@
+# Star Trek: Captain's Chair: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze tahu
+0 = Příprava hry
+R = 1 · Resupply a Control
+A = 2 · Action
+C = 3 · Clean-Up
+K = Konec hry a bodování
+
+## Čím: Co řeším
+K = Karty a balíček
+O = Operace na kartách
+L = Lodě a místa
+Z = Zdroje a žetony
+S = Stardate a konec
+B = VP a mise
+I = Incidenty a ATTACK
+
+## Kdo: Kdo hraje | Kdo hraje
+H = Hráč
+P = Soupeř
+B = Bot | SO
+
+## Rozšíření
+SO = Sólo
+TB = To Boldly Go
+SC = Second Contact
+PR = Promo karty
+
+## Pravidla
+O čem to je: 0 K | B K | H P
+Kdy hra končí: K | S B | H P
+Balíček a ruka: R A | K L | H
+Oblasti: A C | K L | H
+Typy karet: 0 A | K | H
+Zdroje: A | Z | H
+Příprava stolu: 0 | K L S Z | H P
+Příprava hráče: 0 | K Z B | H
+Začátek tahu: R | Z L | H
+Resupply (doplnění): R | O | H
+Žetony v Neutral Zone: R A K | L Z | H P
+Control (kontrola): R | L | H P
+Glory pro soupeře: R | Z | P
+Návrat žetonů: R | L Z | H P
+CONTROL operace: R | L O | H
+Doplnění Neutral Zone: R | L | H
+Dvě podmínky Control: R | L | H
+Tři akce: A | O Z | H
+PLAY operace: A | O K | H
+Table operations: A | O K | H
+ACTIVATION: A | O | H
+PASSIVE: R A C | O | H P
+REACTION: A | O | H P
+Promoting: A | K O | H
+Person ve Staging Area: A | O K | H
+Lodě a místa: A | L K | H
+Mise: A | B | H
+ATTACK: A | I O | H P
+Propadlé akce: A C | Z O | H
+Konec tahu: C | K Z | H
+CLEAN-UP operations: C | O | H
+Stardate Resolution: C | S K L | H
+Glory Placement: C A | S Z | H P
+Discard: C | K | H
+Draw: C | K | H
+Refresh: C | O Z | H
+Konec Resolution: K | S | H P
+VP na kartách: K | B K | H
+Glory v bodování: K | B Z | H
+Žetony v bodování: K | B L | H
+ENDGAME: K | B O | H
+Mise na Advanced: K | B | H
+Rovnost bodů: K | B | H P
+Incident deck: K | I S | H P
+Proč mise: K A | B | H
+Gain vs. take: A | K | H
+Specialties: A K | B O | H
+Focus icons: K | B | H
+Specialty restrictions: A | O | H
+Encounter: A | K | H
+Incident: A | I K | H P
+Captain's Log: A K | K B | H
+Keywords: A | O | H
+Wildcard trait: A | O K | H
+Drone a Assimilate: A | O | H
+Sólo varianty: 0 | S | H B | SO
+Difficulty (obtížnost): 0 | S | B | SO
+Bot: 0 | K Z | H B | SO
+Automated Command cards: A | O K | B | SO
+Tah Bota: R A C | O L Z | B | SO
+Konec v sólu: K | S B I | H B | SO
+Kampaň: 0 | S | H | SO
+To Boldly Go: 0 | K I | H P | TB
+Second Contact: 0 | K L | H P | SC
+Příprava Second Contact: 0 | K | H P | SC
+Lower Decker a SUPPORT: A | O K | H | SC
+CROSSOVER a Reward pile: A | K O | H | SC
+Zdroje na kartách: A | Z | H | SC
+Zapojení Second Contact: 0 | K | H | SC
+Promo karty: 0 | K I | H P | PR

@@ -211,41 +211,42 @@ Nauč se hru **sólo** (Pirate jako Captain + 3 Allies, jen fáze Adventure). P�
 
 **Vydání:** anglické, základní hra + rozšíření (viz níže). Výklad je psaný hlavně pro fázi **Adventure Phase** (kapitola 1 kampaně); fáze Voyage a Port jsou v samostatném oddílu.
 
-🔧 **Příprava stolu:** Rulebook a Campaign Book „Shadows of the Caribbean“ vedle sebe. Podle zvolené kapitoly polož startovní dlaždice, dej Tile tokens lícem dolů do zásoby, Pirate Flag na pole z kapitoly, Fallen Enemy tokens lícem dolů, zvlášť zamíchej Search deck a Adventure Event deck.
+- **Příprava stolu:** 🔧 Rulebook a Campaign Book „Shadows of the Caribbean“ vedle sebe. Podle zvolené kapitoly polož startovní dlaždice, dej Tile tokens lícem dolů do zásoby, Pirate Flag na pole z kapitoly, Fallen Enemy tokens lícem dolů, zvlášť zamíchej Search deck a Adventure Event deck.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Jsme pirátská posádka na Karibiku. Zkoumáme ostrovy, jeskyně a města a bojujeme s nepřáteli. Spolupracujeme, ale každý chce být nejslavnější a stát se Captain. Kapitola se splní, když dosáhneme cílů dřív, než dojde Pirate Flag na konec.“
+- **Pirátská posádka:** 🗣️ „Jsme pirátská posádka na Karibiku. Zkoumáme ostrovy, jeskyně a města a bojujeme s nepřáteli. Spolupracujeme, ale každý chce být nejslavnější a stát se Captain.“
+- **Splnění kapitoly:** „Kapitola se splní, když dosáhneme cílů dřív, než dojde Pirate Flag na konec.“
 
-- **Campaign** = kapitoly za sebou; kapitola má fáze **Adventure**, **Voyage** a **Port** (pořadí řekne kapitola).
-- Cíle a odměny říká Campaign Book. Total Success znamená, že jsou splněné všechny cíle kapitoly; Partial Success nastane, když Success Chart dovolí v dobrodružství pokračovat; Failure postihne Pirate, který je na konci Adventure Phase Unconscious.
-- **Pirates** (hráči) sbírají **Fame** (sláva) a **Coins** (mince). Kdo má nejvíc Fame, má větší vliv a bere roli **Captain**.
-- **Allies** (spojenci) pomáhají Pirates; Pirates + Allies je nejvýš 5.
+- **Kampaň a fáze:** **Campaign** = kapitoly za sebou; kapitola má fáze **Adventure**, **Voyage** a **Port** (pořadí řekne kapitola).
+- **Výsledky kapitoly:** Cíle a odměny říká Campaign Book. Total Success znamená, že jsou splněné všechny cíle kapitoly; Partial Success nastane, když Success Chart dovolí v dobrodružství pokračovat; Failure postihne Pirate, který je na konci Adventure Phase Unconscious.
+- **Fame a Captain:** **Pirates** (hráči) sbírají **Fame** (sláva) a **Coins** (mince). Kdo má nejvíc Fame, má větší vliv a bere roli **Captain**.
+- **Allies:** (spojenci) pomáhají Pirates; Pirates + Allies je nejvýš 5.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Hody kostkami
 
-🗣️ „Počet kostek je dán atributem na kartě, nejvýš pět. Úspěch je každá kostka, která je **vyšší** než cílové číslo.“
+- **Počet kostek:** 🗣️ „Počet kostek je dán atributem na kartě, nejvýš pět. Úspěch je každá kostka, která je **vyšší** než cílové číslo.“
 
 - **Difficulty roll:** karta řekne atribut a číslo, např. 4 u Search. Potřebuješ aspoň jeden úspěch (někdy víc).
 - **Confronted roll:** oba hází; každá kostka vyšší než hodnota soupeře je úspěch; vyhrává víc úspěchů. Remíza = akce selže.
 - **Charisma roll:** 1 kostka + hodnota Charisma; vyhrává vyšší.
 - **Critical hit:** natural 6 při útoku. Vyblokuje ho jen critical obránce; každý nevyblokovaný critical dá +1 Wound.
-- Bonusy se nesčítají, platí nejvyšší; penalizace se sčítají. Vždy zaokrouhluj nahoru.
-- **Destiny Point** (1× za tah): zahoď 1 Wound, udělej akci do 3 AP navíc, přidej +1 ke každé kostce jednoho hodu, nebo aktivuj schopnost.
+- **Bonusy a penalizace:** Bonusy se nesčítají, platí nejvyšší; penalizace se sčítají. Vždy zaokrouhluj nahoru.
+- **Destiny Point:** (1× za tah) zahoď 1 Wound, udělej akci do 3 AP navíc, přidej +1 ke každé kostce jednoho hodu, nebo aktivuj schopnost.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 3 · Kolo: tři části za sebou
 
-🗣️ „Kolo má tři části: nejdřív táhne každý z nás, pak se hýbou nepřátelé, nakonec přijde Adventure Event Round.“
+- **Tři části kola:** 🗣️ „Kolo má tři části: nejdřív táhne každý z nás, pak se hýbou nepřátelé, nakonec přijde Adventure Event Round.“
 
 1. **Character Round:** postavy hrají v pořadí daném Captainem, nebo hráčem s Initiative. Každý Pirate má AP z karty (o 1 méně, je-li Wounded) a utrácí je za akce, dokud mu nic nezbyde.
 2. **Enemy Round:** nepřátelé se aktivují po typech v pořadí z Campaign Booku. Stojí-li nepřítel vedle postavy, útočí. Jinak hodíš 1d6 na Behavior Roll podle karty Enemy.
 3. **Adventure Event Round:** po řadě: skončí-li všichni Unconscious, fáze končí; vyhodnotí se podmínky Adventure board a Pirate Flag; odstraní se Fallen Enemy a Throwing Weapon tokens na dlaždicích bez postav; vyberou se Stunned; hodí se na stavy (Poisoned); obnoví se karty a Magic; jsou-li všichni v klidu, vylosuj Event kartu.
 
-🔴 **Častá chyba:** zapomenout, že Pirate Flag se posouvá i při neúspěšném Search a při Take a Breath, ne jen při Explore.
+- **Posun Pirate Flag:** 🔴 **Častá chyba:** zapomenout, že Pirate Flag se posouvá i při neúspěšném Search a při Take a Breath, ne jen při Explore.
 
 ### Blok 4 · Akce jako ceník
 
@@ -261,17 +262,17 @@ Seznam akcí (AP): viz Pomocná karta. Důležité detaily:
 - **Run:** první akce tahu, AP dvojnásobně na Move, Open Door, Explore, Push, Jump / Climb.
 - **Take a Breath:** nic jiného neděláš, obnoví se AP, vlajka +1; nesmí být vedle aktivního nepřítele.
 
-💡 Napovídej: „Co chceš udělat? Spočítej si AP a zbývající Pirate Flag.“
+- **Plánování tahu:** 💡 Napovídej: „Co chceš udělat? Spočítej si AP a zbývající Pirate Flag.“
 
 ### Co vysvětlit až během hry
 
-- Stavy: Stunned, Poisoned, Hidden, Cursed, Restrained, Knocked Down; Permanent Wound po neúspěšném Revive.
-- Nepřátelé: Immortal, Regeneration, Grab, Unstoppable a další schopnosti.
-- Magic karty a nabíjení (Recharge track).
-- Město (City-Village): budovy a střechy.
-- Weak hand a dominantní ruka.
-- Throwing Weapon tokens a pravidlo o Line of Sight.
-- Allies: 2 akce na začátku nebo na konci tahu svého Pirate, max 3 věci, bez Run a Take a Breath.
+- **Stavy:** Stunned, Poisoned, Hidden, Cursed, Restrained, Knocked Down; Permanent Wound po neúspěšném Revive.
+- **Nepřátelé:** Immortal, Regeneration, Grab, Unstoppable a další schopnosti.
+- **Magic a nabíjení:** Magic karty a nabíjení (Recharge track).
+- **Město a budovy:** Město (City-Village): budovy a střechy.
+- **Slabá a silná ruka:** Weak hand a dominantní ruka.
+- **Vrhací zbraně:** Throwing Weapon tokens a pravidlo o Line of Sight.
+- **Akce Allies:** Allies: 2 akce na začátku nebo na konci tahu svého Pirate, max 3 věci, bez Run a Take a Breath.
 
 ### Kolo v jednom obrázku
 
@@ -288,18 +289,18 @@ Obrázek ukazuje tři části kola za sebou jako smyčku:
 
 ### Voyage Phase
 
-🗣️ „Teď jsme na lodi. Captain řídí plavbu a posádka plní úkoly.“
+- **Posádka na lodi:** 🗣️ „Teď jsme na lodi. Captain řídí plavbu a posádka plní úkoly.“
 
-- Kola: Travel Round, Crew Round, Event Round, Sea Enemies Round.
-- Captain používá Command Points; Characters stojí na místech lodi (Quarterdeck, Main Deck, Crow's Nest, Forecastle a další) a vykonávají tam akce (Assist, Spotting, Cartography, Scheme a další).
-- Morale začíná na 20 a klesá; padne-li na 0, posádka Pirates opustí. Trust Points mohou vést k Mutiny (vzpouře).
-- Voyage končí úspěchem, dopluje-li Captain k cílovému ostrovu bez aktivních agresivních nepřátel; jinak zajetím, potopením nebo vzpourou.
+- **Kola plavby:** Kola: Travel Round, Crew Round, Event Round, Sea Enemies Round.
+- **Command Points a stanoviště:** Captain používá Command Points; Characters stojí na místech lodi (Quarterdeck, Main Deck, Crow's Nest, Forecastle a další) a vykonávají tam akce (Assist, Spotting, Cartography, Scheme a další).
+- **Morale a Mutiny:** Morale začíná na 20 a klesá; padne-li na 0, posádka Pirates opustí. Trust Points mohou vést k Mutiny (vzpouře).
+- **Konec Voyage:** Voyage končí úspěchem, dopluje-li Captain k cílovému ostrovu bez aktivních agresivních nepřátel; jinak zajetím, potopením nebo vzpourou.
 
 ### Port Phase
 
-- Na Tortuze má každý Pirate 20 Time Units. Pohyb a akce je stojí; kdo se nevrátí na loď včas, ztratí 5 Fame.
-- Místa: Docks, Market Square, Saint Telmo's Chapel, Madame Claude's Manor, Tavern. Při vstupu losuješ Event kartu místa.
-- Za Coins se kupuje výbava a Traits, najímají Allies, léčí zranění.
+- **Time Units:** Na Tortuze má každý Pirate 20 Time Units. Pohyb a akce je stojí; kdo se nevrátí na loď včas, ztratí 5 Fame.
+- **Místa:** Docks, Market Square, Saint Telmo's Chapel, Madame Claude's Manor, Tavern. Při vstupu losuješ Event kartu místa.
+- **Nákupy za Coins:** Za Coins se kupuje výbava a Traits, najímají Allies, léčí zranění.
 
 ## Rozšíření
 

@@ -1,0 +1,110 @@
+# Xia: Legends of a Drift System: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+A = Action Phase
+B = Business Phase
+S = Status Phase
+C = Cizí tah a NPC
+K = Konec hry
+
+## Čím: Co řeším
+F = Fame a Titles
+L = Loď a Outfits
+E = Energy a Markers
+P = Pohyb a mapa
+B = Boj a Damage
+C = Cargo a obchod
+M = Mise
+D = Hod kostkou
+
+## Kdo: Strany
+H = Můj kapitán
+J = Jiní kapitáni
+N = NPC
+
+## Rozšíření
+EM = Embers of a Forsaken Star
+MP = Missions and Powers
+SS = Sellsword
+SO = Sólo
+
+## Pravidla
+Cíl hry: K | F | H J
+Exploration: A | F P | H
+Missions: A | F M | H
+Combat: A | F B | H
+Trade: A B | F C | H
+Ships: B | F L | H
+Wealth: B | F C | H
+Kindness: A | F E | H J
+Titles: S | F | H J
+Luck: A | F D | H
+Příprava stolu: 0 | L P M F C E | H N
+Explorer: 0 A | L P F | H
+Trader: 0 A B | L C | H
+Worker: 0 A | L M | H
+Pirate: 0 A | L B C | H J
+Ship Mat a Markers: A | L E D | H
+Tři fáze tahu: A B S | D | H
+Typy Outfits: A C | L B P | H
+Vlastnosti Outfitu: A B | L D B | H
+Energy: A B S | E | H
+Impulse: A S | P E | H
+Ability Cards: A S | L | H
+Damage: A C | B L C | H J
+Damage v Hold: A C | B C L | H
+Action Phase: A | E D | H
+Move: A | P D B | H
+Attack: A | B | H J
+Akce Missions: A | M | H
+Akce Cargo Cubes: A | C | H
+Explore: A | P | H
+Other: A | E C L | H J
+Minor Actions: A | P M C | H
+Scan ukončí pohyb: A | P | H
+Business Phase: B | E L C F B | H
+Status Phase: S | F E L | H
+Konec tahu a NPC: C | D | J N
+Šest kroků boje: A C | B D E L | H J
+Range: A | B P L | H J
+Ram: A | B P | H J
+Obrana před hodem: A C | B D | H J
+Planety: A | P B | H J
+Bounty: A C | B M | H J
+Okraje polí: A | P B E D | H
+Smrt: A C | B F C M | H J
+Mise: A | M F D | H
+Cargo Cubes (5 barev): A B | C D | H
+Objevování: A | P E | H
+Získání Titles: A S | F | H J
+NPC: 0 C | B M C | N J
+Stranded a Rescue: A | E F | H J
+Experience: A | M D | H
+Using Occupied Spaces: A | P | H J
+Gate Tigris: A | P D | H
+Ties a Disputes: A C | D | H J
+Distance in Sectors: A | P M | H
+Kdy zapojit Embers: 0 | F | H J | EM
+Setup Embers: 0 | P C F | H N | EM
+Events: S | F D | H J | EM
+Exploration Tokens: A | P E C F | H | EM
+Economy Board: A B | C | H J | EM
+Rule changes: A C | M F C B | H J | EM
+Nové věci: A B S | P B C M L | H | EM
+Varianta pro 2 hráče (Embers): 0 A | M B | H J N | EM
+Kdy zapojit Missions and Powers: 0 | M L | H J | MP
+Zamíchání nových misí: 0 | M | H J | MP
+Ship powers: 0 A B | L | H | MP
+Typy nových misí: A | M C B | H N | MP
+Kdy zapojit Sellsword: 0 | B | N | SS
+Sellsword ve více hráčích: C | P B | N J | SS
+Cíl sóla: K | F | H N | SO EM
+Setup sóla: 0 | P F C | H | SO EM
+NPC v sólu: 0 C | D | N | SO EM
+Obtížnost NPC: 0 C | F | N | SO EM
+Konec kola: C K | F D | N H | SO EM
+Další pravidla: A S | P B F | H N | SO EM
+Sellsword v sólu: C | F B C | N H | SO SS
+Kampaň (sólo): 0 K | F L | H | SO EM

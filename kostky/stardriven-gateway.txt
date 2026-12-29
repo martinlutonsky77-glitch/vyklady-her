@@ -1,0 +1,75 @@
+# StarDriven: Gateway: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Průběh hry
+0 = Příprava hry
+A = Akce v tahu
+V = Volné akce
+E = Konec tahu
+S = Mimo svůj tah
+K = Konec hry
+
+## Čím: Co řeším
+K = Kostky a energie
+P = Posádka
+L = Loď a průzkum
+B = Boj a poškození
+M = Mise a Reputation
+C = Cíle a body
+- = Průběh hry
+
+## Kdo: Kdo hraje | Kdo hraje
+H = Hráč
+W = Warbound
+A = Automat | SO
+
+## Rozšíření
+SO = Sólo
+
+## Pravidla
+O čem hra je: 0 | M - | H
+Body: K | C M | H
+Kolo a tah: A V E | - P | H W
+Spuštění konce: E K | M - | H
+Koloběh zdrojů: A E | K P M | H W
+Karta epizody: 0 | M C | H
+Gateway a systémy: 0 | L | H
+Trhy a balíčky: 0 | M P C | H
+Warbound na startu: 0 | B | W
+Výbava hráče: 0 | K P L B C | H
+Začátek hry: 0 | L - | H
+Aktivační kostky: A | K | H
+Přidělit posádku: A | P | H
+Aktivovat Station: A | K P | H
+Odpočinek: A | K P | H
+Navigation: A | K L | H
+Command: A | B P K | H
+Helm: A | L K | H
+Sensors: A | L C K | H
+Crew Quarters: A | P K | H
+Engineering: A | B K | H
+Ukázkový tah: A | K L | H
+Mise: V | M P | H
+Blokování misí: V | M | H W
+Průzkumné žetony: A | L C B | H W
+Anomálie: A V | L P | H
+Posádka: A V E | P | H
+Cíle: A K | C | H
+Útok: A | B K | H
+Obrana: S A | B | H
+Hull Breach: S A | B C | H
+Warbound na tahu: E | B L | W H
+Útok Warboundu: E A | B L | W H
+Poškození Warboundu: A | B | H W
+Konec hry: K | C - | H W
+Vylepšení lodi: A | K B | H
+Reakce: S | B | H
+Natočení dlaždice: A | L | H
+Zničený Gunboat: E | B | W
+Freelancer z balíčku: E | P | H
+Varianta žetonů: 0 A | L | H
+Příprava automatu: 0 | K C - | A H | SO
+Cílová mise automatu: 0 | M | A | SO
+Tah automatu: A | K - | A H | SO
+Mise a útok automatu: A | M B L | A | SO
+Bodování v sólu: K | C | A H | SO

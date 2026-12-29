@@ -1,0 +1,55 @@
+# Mars: Teraformace: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra generace
+O co jde: –
+Globální parametry: O co jde
+Teraformační rating: Globální parametry
+Konec: Globální parametry
+Body: Teraformační rating, Konec
+Pořadí hráčů = 1. Pořadí hráčů: O co jde
+Výzkum = 2. Výzkum: Pořadí hráčů
+Akce = 3. Akce: Výzkum
+Produkce = 4. Produkce: Akce, Teraformační rating
+Shrnutí generace: Produkce, Konec
+
+## Akce
+Zahrát kartu: Akce
+Modré karty: Zahrát kartu
+Standardní projekty: Akce, Globální parametry
+Směna surovin: Akce, Globální parametry
+Umístění: Standardní projekty, Směna surovin
+Čestný titul: Akce, Body
+Příklad tahu: Zahrát kartu, Směna surovin, Umístění
+
+## Příprava
+Deska a ukazatele: Globální parametry, Teraformační rating
+Výbava hráče: Deska a ukazatele
+Začátek produkce: Výbava hráče, Produkce
+První hra: Výbava hráče, Výzkum
+
+## Sólo
+Cíl sóla: Konec
+Start v sólu: Cíl sóla, Začátek produkce
+Vlastní start sóla: Start v sólu
+Neutrální soupeř: Start v sólu, Čestný titul
+Tempo v sólu: Cíl sóla, Směna surovin
+
+## Rozšíření
+Kdy přidat rozšíření: O co jde
+Karty předehry: Výbava hráče
+Kratší hra: Karty předehry
+Čtvrtý parametr: Globální parametry, Teraformační rating
+Světová vláda: Čtvrtý parametr, Produkce
+Čerpání vzduchu: Čtvrtý parametr, Standardní projekty
+Alternativní mapy: Čestný titul, Umístění
+Jižní pól: Alternativní mapy
+Destičky kolonií: Akce
+Postavit kolonii: Destičky kolonií, Standardní projekty
+Ukazatele kolonie: Destičky kolonií
+Politika: Teraformační rating
+Globální události: Politika
+Ztráta TR: Produkce, Teraformační rating
+Rozšíření v sólu: Cíl sóla, Karty předehry, Světová vláda

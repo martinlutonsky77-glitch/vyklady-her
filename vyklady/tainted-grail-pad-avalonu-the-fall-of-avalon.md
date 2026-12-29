@@ -296,74 +296,74 @@ Zdroj rozdílů: český neoficiální souhrn změn 2.0 a česká pravidla Albi.
 
 🔧 **Příprava stolu:**
 
-- Vyberte režim: příběhový, standardní, nebo výzvu (v české verzi 1.x příběhový, běžný, nebo režim pro náročné). Verze 2.0 dovoluje měnit režim mezi kapitolami. Nejtěžší režim nezkoušejte před dokončením první kapitoly.
-- Každý hráč si vezme postavu (Beor, Ailei, Arev, Červ) a desku stejné barvy. Ukazatele výdrže a hrůzy dá na políčka se dvěma červenými šipkami, omezovač zdraví ve tvaru T na stupnici zdraví. Vlastnosti a zdroje vezme z rubu karty postavy.
-- Z karet své barvy si každý sestaví výchozí balíčky: 15 karet boje a 15 karet diplomacie s praporcem. Vedle toho vytvoří balíčky rozvoje: po 25 kartách boje a diplomacie.
-- Každý přečte svůj průvodní dopis (má na něm číslo postavy, které rozhoduje remízy) a vezme si mapu.
-- Do středu stolu přijde lokace 101 se všemi figurkami. Na ni patří menhir a do jeho základny mince nastavená na počet dní: 8 pro jednoho hráče, 7 pro dva, 6 pro tři, 5 pro čtyři.
-- K lokaci 101 přiložte 102 nahoru, 103 vlevo, 104 vpravo a 105 dolů.
-- Střetnutí roztřiďte podle barev na čtyři hromádky. Vedle dejte balíčky tajemství a předmětů a čistý ukládací list.
-- Karta přípravy kapitoly I vám řekne, jak postavit balíček událostí a balíčky střetnutí. Náhodné události zamíchejte a dejte stranou.
-- Ve hře 2–4 hráčů si můžete vybrat kronikáře. Čte Deník výpravy nahlas, vede ukládací list, odhaluje události a vydává karty. Na fungování hry nemá vliv, jen ji zrychluje.
+- **Výběr režimu:** Vyberte režim: příběhový, standardní, nebo výzvu (v české verzi 1.x příběhový, běžný, nebo režim pro náročné). Verze 2.0 dovoluje měnit režim mezi kapitolami. Nejtěžší režim nezkoušejte před dokončením první kapitoly.
+- **Postava a deska:** Každý hráč si vezme postavu (Beor, Ailei, Arev, Červ) a desku stejné barvy. Ukazatele výdrže a hrůzy dá na políčka se dvěma červenými šipkami, omezovač zdraví ve tvaru T na stupnici zdraví. Vlastnosti a zdroje vezme z rubu karty postavy.
+- **Výchozí balíčky:** Z karet své barvy si každý sestaví výchozí balíčky: 15 karet boje a 15 karet diplomacie s praporcem. Vedle toho vytvoří balíčky rozvoje: po 25 kartách boje a diplomacie.
+- **Průvodní dopis:** Každý přečte svůj průvodní dopis (má na něm číslo postavy, které rozhoduje remízy) a vezme si mapu.
+- **Menhir a dny:** Do středu stolu přijde lokace 101 se všemi figurkami. Na ni patří menhir a do jeho základny mince nastavená na počet dní: 8 pro jednoho hráče, 7 pro dva, 6 pro tři, 5 pro čtyři.
+- **Sousední lokace:** K lokaci 101 přiložte 102 nahoru, 103 vlevo, 104 vpravo a 105 dolů.
+- **Balíčky střetnutí:** Střetnutí roztřiďte podle barev na čtyři hromádky. Vedle dejte balíčky tajemství a předmětů a čistý ukládací list.
+- **Karta přípravy kapitoly:** Karta přípravy kapitoly I vám řekne, jak postavit balíček událostí a balíčky střetnutí. Náhodné události zamíchejte a dejte stranou.
+- **Kronikář:** Ve hře 2–4 hráčů si můžete vybrat kronikáře. Čte Deník výpravy nahlas, vede ukládací list, odhaluje události a vydává karty. Na fungování hry nemá vliv, jen ji zrychluje.
 
 ### Blok 1 · O čem to je a jak to skončí
 
-🗣️ „Jste výprava na ostrově Avalon. Ostrov umírá: ze země roste Divnota a polyká krajinu. Zadržují ji jen menhiry, ale každým dnem tmavnou. Cestujete po mapě z karet, zkoumáte místa a čtete příběh v Deníku výpravy. Body tu nejsou. Procházíte kapitoly příběhu a snažíte se přežít.“
+- **Výprava na Avalon:** 🗣️ „Jste výprava na ostrově Avalon. Ostrov umírá: ze země roste Divnota a polyká krajinu. Zadržují ji jen menhiry, ale každým dnem tmavnou. Cestujete po mapě z karet, zkoumáte místa a čtete příběh v Deníku výpravy. Body tu nejsou. Procházíte kapitoly příběhu a snažíte se přežít.“
 
-🗣️ „Hra se hraje po dnech. Každý den máte omezenou výdrž, takže si musíte vybrat, kam půjdete a co uděláte. Čas vám navíc ukrajují menhiry.“
+- **Hra po dnech:** 🗣️ „Hra se hraje po dnech. Každý den máte omezenou výdrž, takže si musíte vybrat, kam půjdete a co uděláte. Čas vám navíc ukrajují menhiry.“
 
 Co je cílem a co hru ukončuje:
 
-- Plníte výpravy a dokončujete kapitoly příběhu. Po dokončení kapitoly se hra ukládá.
-- V sólo hře končí hra smrtí postavy. Ve více hráčích smrt hru neukončí: za mrtvou postavu si můžete vzít novou z krabice a dát ji na odhalenou lokaci s nejnižším číslem.
-- Hra končí neúspěchem, když zemře postava a v krabici už žádná volná není.
-- Šílenství hru nekončí, ale zhorší hrdinovi život (noční můry, těžší průzkum).
-- Je tu i nouzová záchrana (Milost Pramatky). Když družina zahyne a nechcete začít znovu, zapíšete na ukládací list „Záchrana z milosti Pramatky“, otevřete Knihu tajemství na verši 500 a ocitnete se na začátku kapitoly s předem danými zdroji. Pravidla ji nedoporučují jako běžný postup a v nejtěžším režimu neexistuje.
+- **Cíl hry:** Plníte výpravy a dokončujete kapitoly příběhu. Po dokončení kapitoly se hra ukládá.
+- **Smrt postavy:** V sólo hře končí hra smrtí postavy. Ve více hráčích smrt hru neukončí: za mrtvou postavu si můžete vzít novou z krabice a dát ji na odhalenou lokaci s nejnižším číslem.
+- **Prohra:** Hra končí neúspěchem, když zemře postava a v krabici už žádná volná není.
+- **Šílenství:** Šílenství hru nekončí, ale zhorší hrdinovi život (noční můry, těžší průzkum).
+- **Nouzová záchrana:** Je tu i nouzová záchrana (Milost Pramatky). Když družina zahyne a nechcete začít znovu, zapíšete na ukládací list „Záchrana z milosti Pramatky“, otevřete Knihu tajemství na verši 500 a ocitnete se na začátku kapitoly s předem danými zdroji. Pravidla ji nedoporučují jako běžný postup a v nejtěžším režimu neexistuje.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Den, kostra hry
 
-🗣️ „Den má tři části. Na začátku dne se svět posune: mince menhirů se sníží, strážci se pohnou a odhalí se nová událost. Během dne každý z vás provede jednu akci, pak další a tak dokola, dokud nejste unavení. Na konci dne odpočíváte, obnovujete výdrž a vylepšujete postavu.“
+- **Tři části dne:** 🗣️ „Den má tři části. Na začátku dne se svět posune: mince menhirů se sníží, strážci se pohnou a odhalí se nová událost. Během dne každý z vás provede jednu akci, pak další a tak dokola, dokud nejste unavení. Na konci dne odpočíváte, obnovujete výdrž a vylepšujete postavu.“
 
 🔧 Mapa je v diagramu Den v jednom obrázku na konci tohoto listu. V dalších blocích se k ní vracejte: „Teď jsme tady: během dne.“
 
-**Začátek dne** (verze 2.0 ho první den kampaně přeskakuje; česká pravidla 1.x to neuvádějí):
+- **Začátek dne:** (verze 2.0 ho první den kampaně přeskakuje; česká pravidla 1.x to neuvádějí):
 
-1. Vyhodnoťte účinky začátku dne (z předmětů, dovedností; výslovně ve verzi 2.0).
-2. Odstraňte vyhaslé menhiry: menhir bez mince ve své základně vyhasíná.
-3. Odstraňte lokace mimo dosah. Každá lokace musí sousedit (i úhlopříčně) s lokací, kde stojí aktivní menhir.
-4. Snižte mince na každém aktivním menhiru o 1. Mince s hodnotou 1 se odstraní, ale menhir zůstává do dalšího začátku dne.
-5. Snižte mince času a odstraňte po jednom žetonu času z lokací. Mince se žetonem výpravy se nesnižují.
-6. Přesuňte strážce: hoďte kostkou strážce za každého na stole.
-7. Odhalte novou událost a přečtěte ji. Obsahuje-li výpravu a symbol zámku, patří na hromádku aktivních výprav.
+1. **Účinky začátku dne:** Vyhodnoťte účinky začátku dne (z předmětů, dovedností; výslovně ve verzi 2.0).
+2. **Vyhaslé menhiry:** Odstraňte vyhaslé menhiry: menhir bez mince ve své základně vyhasíná.
+3. **Lokace mimo dosah:** Odstraňte lokace mimo dosah. Každá lokace musí sousedit (i úhlopříčně) s lokací, kde stojí aktivní menhir.
+4. **Mince menhirů:** Snižte mince na každém aktivním menhiru o 1. Mince s hodnotou 1 se odstraní, ale menhir zůstává do dalšího začátku dne.
+5. **Mince času:** Snižte mince času a odstraňte po jednom žetonu času z lokací. Mince se žetonem výpravy se nesnižují.
+6. **Pohyb strážců:** Přesuňte strážce: hoďte kostkou strážce za každého na stole.
+7. **Nová událost:** Odhalte novou událost a přečtěte ji. Obsahuje-li výpravu a symbol zámku, patří na hromádku aktivních výprav.
 
-🔴 **Častá chyba:** strážci a událost se snadno prohodí. Ve verzi 2.0 se strážci pohnou dřív, než odhalíte událost. V české verzi 1.x je to obráceně: nejdřív událost, potom strážci.
+- **Pořadí strážců a události:** 🔴 **Častá chyba:** strážci a událost se snadno prohodí. Ve verzi 2.0 se strážci pohnou dřív, než odhalíte událost. V české verzi 1.x je to obráceně: nejdřív událost, potom strážci.
 
-**Během dne:** každý hráč provede jednu akci, v pořadí, na kterém se domluvíte (při neshodě začíná nejnižší číslo postavy). Pak každý další akci a tak dál, dokud se všichni nevzdají tahu nebo nemají výdrž. Postavy ve stejné lokaci mohou jednat společně jako družina.
+- **Během dne:** každý hráč provede jednu akci, v pořadí, na kterém se domluvíte (při neshodě začíná nejnižší číslo postavy). Pak každý další akci a tak dál, dokud se všichni nevzdají tahu nebo nemají výdrž. Postavy ve stejné lokaci mohou jednat společně jako družina.
 
 ### Blok 3 · Akce a tři ukazatele postavy
 
 🔧 Teď jsme tady: během dne.
 
-🗣️ „Každá postava má tři ukazatele. **Výdrž** je vaše energie na den, většina akcí ji ubírá. **Zdraví** je váš fyzický stav. **Hrůza** je psychika: když dosáhne horních červených políček, postava začne šílet. Když je hrůza vyšší než zdraví, postava propadne panice a v boji i diplomacii hraje hůř.“
+- **Tři ukazatele postavy:** 🗣️ „Každá postava má tři ukazatele. **Výdrž** je vaše energie na den, většina akcí ji ubírá. **Zdraví** je váš fyzický stav. **Hrůza** je psychika: když dosáhne horních červených políček, postava začne šílet. Když je hrůza vyšší než zdraví, postava propadne panice a v boji i diplomacii hraje hůř.“
 
-🗣️ „Během dne můžete dělat šest věcí.“
+- **Šest akcí:** 🗣️ „Během dne můžete dělat šest věcí.“
 
 | Akce | Cena | Co dělá |
 | --- | --- | --- |
-| Průzkum | 1 výdrž | Otoč kartu lokace, přečti ji a pokračuj v Deníku výpravy, dokud neskončí průzkum. Pak kartu otoč zpět. V družině platí každý 1 výdrž. |
-| Cestování | 1 výdrž | Přesuň figurku na propojenou lokaci přes odpovídající směrová čísla. Jen rovně, ne šikmo. Pak se odhalí další lokace (jen v dosahu aktivního menhiru). V družině platí každý 1 výdrž. |
-| Místní akce | podle karty | Akce vytištěná na kartě lokace. Některé jdou jen jednou za den. |
-| Osobní akce | podle karty postavy | Jen vlastní postava ji může provést (mimo střetnutí a průzkum). Družina smí přispět výdrží, ale postava platí aspoň 1. |
-| Průzkum menhiru | zdarma | Na lokaci s emblémem menhiru: přečti si, co aktivace chce. Když splníte všechny podmínky, můžete menhir hned aktivovat. Náklady rostou s počtem hráčů ve hře. |
-| Vzdát se tahu | zdarma | Skončíš svůj den, i když ti zbyla výdrž. Dnes už nemůžeš jednat. |
+| **Průzkum** | 1 výdrž | Otoč kartu lokace, přečti ji a pokračuj v Deníku výpravy, dokud neskončí průzkum. Pak kartu otoč zpět. V družině platí každý 1 výdrž. |
+| **Cestování** | 1 výdrž | Přesuň figurku na propojenou lokaci přes odpovídající směrová čísla. Jen rovně, ne šikmo. Pak se odhalí další lokace (jen v dosahu aktivního menhiru). V družině platí každý 1 výdrž. |
+| **Místní akce** | podle karty | Akce vytištěná na kartě lokace. Některé jdou jen jednou za den. |
+| **Osobní akce** | podle karty postavy | Jen vlastní postava ji může provést (mimo střetnutí a průzkum). Družina smí přispět výdrží, ale postava platí aspoň 1. |
+| **Průzkum menhiru** | zdarma | Na lokaci s emblémem menhiru: přečti si, co aktivace chce. Když splníte všechny podmínky, můžete menhir hned aktivovat. Náklady rostou s počtem hráčů ve hře. |
+| **Vzdát se tahu** | zdarma | Skončíš svůj den, i když ti zbyla výdrž. Dnes už nemůžeš jednat. |
 
-🗣️ „Když menhir vyhasne, krajina kolem se propadne do Divnoty. Postava, která tam stojí, ztratí 2 zdraví, utrží 2 hrůzy a přesune se na nejbližší zbylou lokaci. Proto dávejte pozor na mince menhirů.“
+- **Propad do Divnoty:** 🗣️ „Když menhir vyhasne, krajina kolem se propadne do Divnoty. Postava, která tam stojí, ztratí 2 zdraví, utrží 2 hrůzy a přesune se na nejbližší zbylou lokaci. Proto dávejte pozor na mince menhirů.“
 
-🔴 **Častá chyba:** na aktivaci menhiru se obvykle musí složit všichni hráči. Aktivitu menhiru lze prodloužit i před vyhasnutím (zbylý čas na minci se ztratí). Nová figurka menhiru se při tom nepřidává. Po aktivaci hned odhalíte lokace, které jsou teď v dosahu. Vyhasne-li poslední menhir na mapě, poslední lokace zůstanou, ale na začátku každého dne v nich postavy ztrácejí 2 zdraví a utrží 2 hrůzy.
+- **Aktivace menhiru:** 🔴 **Častá chyba:** na aktivaci menhiru se obvykle musí složit všichni hráči. Aktivitu menhiru lze prodloužit i před vyhasnutím (zbylý čas na minci se ztratí). Nová figurka menhiru se při tom nepřidává. Po aktivaci hned odhalíte lokace, které jsou teď v dosahu. Vyhasne-li poslední menhir na mapě, poslední lokace zůstanou, ale na začátku každého dne v nich postavy ztrácejí 2 zdraví a utrží 2 hrůzy.
 
-💡 Napovídej: „Než si naplánujete cestu, podívejte se nejdřív na minci menhiru a teprve pak na výdrž.“
+- **Plánování cesty:** 💡 Napovídej: „Než si naplánujete cestu, podívejte se nejdřív na minci menhiru a teprve pak na výdrž.“
 
 ⏸️ Pauza na otázky.
 
@@ -371,30 +371,30 @@ Co je cílem a co hru ukončuje:
 
 🔧 Teď jsme tady: střetnutí uvnitř dne (Průzkum nebo Cestování nás k němu dovedou).
 
-🗣️ „Střetnutí jsou ta nebezpečí, která potkáte. Mají čtyři barvy. Zelená je divočina (zvířata a bájné bytosti), šedá lidé (bandité, šílenci), fialová nadpřirozené hrozby a modrá jsou setkání, která se neřeší bojem. Bojujete kartami boje, jednání vedete kartami diplomacie.“
+- **Barvy střetnutí:** 🗣️ „Střetnutí jsou ta nebezpečí, která potkáte. Mají čtyři barvy. Zelená je divočina (zvířata a bájné bytosti), šedá lidé (bandité, šílenci), fialová nadpřirozené hrozby a modrá jsou setkání, která se neřeší bojem. Bojujete kartami boje, jednání vedete kartami diplomacie.“
 
-🗣️ „Boj je skládání sledu karet. Kartám se spojují zámky na okrajích. Co se spojí, dá vám ukazatele do společné bojové bilance. Když bilance dosáhne hodnoty střetnutí, vyhráli jste.“
+- **Sled karet:** 🗣️ „Boj je skládání sledu karet. Kartám se spojují zámky na okrajích. Co se spojí, dá vám ukazatele do společné bojové bilance. Když bilance dosáhne hodnoty střetnutí, vyhráli jste.“
 
 Začátek boje:
 
-1. Zkontrolujte povahu střetnutí na kartě (některé platí hned).
-2. Každý má nejvýš jeden předmět se stejným klíčovým slovem (zbraň, zbroj, štít, společník, relikvie). Po začátku boje už nic nepřidáte.
-3. Lízněte po 3 kartách boje (jedna až tři postavy), po 2 při čtyřech. Nelíbí-li se ruka, můžete ji zahodit a líznout o kartu méně.
+1. **Povaha střetnutí:** Zkontrolujte povahu střetnutí na kartě (některé platí hned).
+2. **Předměty do boje:** Každý má nejvýš jeden předmět se stejným klíčovým slovem (zbraň, zbroj, štít, společník, relikvie). Po začátku boje už nic nepřidáte.
+3. **Úvodní ruka:** Lízněte po 3 kartách boje (jedna až tři postavy), po 2 při čtyřech. Nelíbí-li se ruka, můžete ji zahodit a líznout o kartu méně.
 
 Jeden bojový tah:
 
-1. **Vyberte aktivní postavu**, která v tomto tahu ještě nehrála. Položte jí na desku žeton času.
-2. **Aktivace:** nejdřív se sundá po jednom žetonu času z karet ve sledu (zpožděné schopnosti). Pak aktivní hráč vyloží jednu kartu bez požadavků. Další karty smí vyložit jen tehdy, když má nová karta zámek s bleskem a ten jde propojit. Po každé kartě: propojí se zámky vlastností se zámky s bonusy, zámek čar (za 1 čáry) a volný zámek. Bonusy dávají ukazatele do bilance, umožňují dobrat karty a podobně.
-3. Nevyloží-li aktivní hráč žádnou kartu, protivník hned provede příležitostný útok a hráč dobere kartu.
-4. **Zkontrolujte vítězství:** má-li bojová bilance aspoň tolik ukazatelů, kolik udává hodnota střetnutí, boj je vyhraný. Každý dostane odměnu a o kořist se podělíte.
+1. **Aktivní postava:** **Vyberte aktivní postavu**, která v tomto tahu ještě nehrála. Položte jí na desku žeton času.
+2. **Aktivace a propojení:** **Aktivace:** nejdřív se sundá po jednom žetonu času z karet ve sledu (zpožděné schopnosti). Pak aktivní hráč vyloží jednu kartu bez požadavků. Další karty smí vyložit jen tehdy, když má nová karta zámek s bleskem a ten jde propojit. Po každé kartě: propojí se zámky vlastností se zámky s bonusy, zámek čar (za 1 čáry) a volný zámek. Bonusy dávají ukazatele do bilance, umožňují dobrat karty a podobně.
+3. **Prázdná aktivace:** Nevyloží-li aktivní hráč žádnou kartu, protivník hned provede příležitostný útok a hráč dobere kartu.
+4. **Vítězství v boji:** **Zkontrolujte vítězství:** má-li bojová bilance aspoň tolik ukazatelů, kolik udává hodnota střetnutí, boj je vyhraný. Každý dostane odměnu a o kořist se podělíte.
 5. **Útok protivníka:** na kartě najdete útok podle počtu ukazatelů v bilanci a uplatněte ho na aktivní postavu. Pak znovu zkontrolujte vítězství.
-6. Nehráli-li ještě všichni, pokračujte další postavou. Jinak je konec tahu: každý odhodí karty tak, aby mu v ruce zůstaly nejvýš 3, a dobere 1 kartu (kdo panikaří, nedobírá). Pak sundejte žetony času z desek a začněte nový tah. Kdo panikaří, musí navíc jako první kartu tahu vyložit vrchní kartu svého balíčku místo karty z ruky.
+6. **Konec bojového tahu:** Nehráli-li ještě všichni, pokračujte další postavou. Jinak je konec tahu: každý odhodí karty tak, aby mu v ruce zůstaly nejvýš 3, a dobere 1 kartu (kdo panikaří, nedobírá). Pak sundejte žetony času z desek a začněte nový tah. Kdo panikaří, musí navíc jako první kartu tahu vyložit vrchní kartu svého balíčku místo karty z ruky.
 
-🔴 **Častá chyba:** druhá a další karta musí mít zámek s bleskem sama (ne předchozí karta) a musí jít propojit. Bez něj další kartu nevyložíte.
+- **Zámek s bleskem:** 🔴 **Častá chyba:** druhá a další karta musí mít zámek s bleskem sama (ne předchozí karta) a musí jít propojit. Bez něj další kartu nevyložíte.
 
-🔴 **Častá chyba:** hráči zapomínají, že z boje lze uprchnout. Hráč může uprchnout kdykoli ve své aktivaci. Stojí to 1 výdrž a protivník provede příležitostný útok. Strážce vás po útěku stále pronásleduje.
+- **Útěk z boje:** 🔴 **Častá chyba:** hráči zapomínají, že z boje lze uprchnout. Hráč může uprchnout kdykoli ve své aktivaci. Stojí to 1 výdrž a protivník provede příležitostný útok. Strážce vás po útěku stále pronásleduje.
 
-💡 Napovídej: „První kartu vyložíte bez podmínky, jen ji zarovnáte k předchozí. Každá další potřebuje blesk.“
+- **První karta:** 💡 Napovídej: „První kartu vyložíte bez podmínky, jen ji zarovnáte k předchozí. Každá další potřebuje blesk.“
 
 ⏸️ Pauza na otázky.
 
@@ -402,22 +402,22 @@ Jeden bojový tah:
 
 🔧 Teď jsme tady: střetnutí uvnitř dne, jen s modrými kartami.
 
-🗣️ „Diplomacie funguje skoro jako boj, jen místo bilance posouváte ukazatel po stupnici náklonnosti. Začínáte na šedé pozici. Vaše karty ho táhnou nahoru, reakce protivníka dolů. Dojdete-li na nejvyšší pozici, vyhráli jste etapu. Dojdete-li na nejnižší, prohráli jste.“
+- **Stupnice náklonnosti:** 🗣️ „Diplomacie funguje skoro jako boj, jen místo bilance posouváte ukazatel po stupnici náklonnosti. Začínáte na šedé pozici. Vaše karty ho táhnou nahoru, reakce protivníka dolů. Dojdete-li na nejvyšší pozici, vyhráli jste etapu. Dojdete-li na nejnižší, prohráli jste.“
 
-- Některá jednání mají víc etap. Po vyhrané etapě se ukazatel vrátí na šedou pozici a hraje se další etapa podle nových pravidel.
-- Jednání se můžete vyhnout před jeho začátkem, pokud zaplatíte cenu na kartě a splníte podmínky. Po začátku už ne.
-- Kdo jednání nezvládne nebo z něj uprchne, dostane postih z části „Selhání“ na kartě, a to každý člen družiny.
-- Bez karet v balíčku jednání prohrajete. V boji byste místo toho museli uprchnout.
+- **Etapy jednání:** Některá jednání mají víc etap. Po vyhrané etapě se ukazatel vrátí na šedou pozici a hraje se další etapa podle nových pravidel.
+- **Vyhnutí se jednání:** Jednání se můžete vyhnout před jeho začátkem, pokud zaplatíte cenu na kartě a splníte podmínky. Po začátku už ne.
+- **Selhání jednání:** Kdo jednání nezvládne nebo z něj uprchne, dostane postih z části „Selhání“ na kartě, a to každý člen družiny.
+- **Prázdný balíček:** Bez karet v balíčku jednání prohrajete. V boji byste místo toho museli uprchnout.
 
-🗣️ „Postava se vylepšuje na konci dne za zkušenosti. Za 2 zk. si vezmete tři vrchní karty z balíčku rozvoje, jednu přidáte do balíčku a dvě vrátíte zamíchat. Vlastností je šest a tvoří tři protikladné páry: agresivita a empatie, odvaha a opatrnost, praktičnost a duchovnost. Od třetího bodu v jedné vlastnosti dostanete i dovednost.“
+- **Postup postavy:** 🗣️ „Postava se vylepšuje na konci dne za zkušenosti. Za 2 zk. si vezmete tři vrchní karty z balíčku rozvoje, jednu přidáte do balíčku a dvě vrátíte zamíchat. Vlastností je šest a tvoří tři protikladné páry: agresivita a empatie, odvaha a opatrnost, praktičnost a duchovnost. Od třetího bodu v jedné vlastnosti dostanete i dovednost.“
 
 | Bod v páru vlastností | 1. | 2. | 3. | 4. | 5. a další |
 | --- | --- | --- | --- | --- | --- |
-| Cena ve zkušenostech | 2 | 4 | 6 | 8 | 10 |
+| **Cena ve zkušenostech** | 2 | 4 | 6 | 8 | 10 |
 
-Balíček boje i balíček diplomacie musí mít nejméně 15 karet. Vyřazené karty se nevracejí do balíčku rozvoje, schovejte je u desky.
+- **Velikost balíčků:** Balíček boje i balíček diplomacie musí mít nejméně 15 karet. Vyřazené karty se nevracejí do balíčku rozvoje, schovejte je u desky.
 
-🔴 **Častá chyba:** zapomenout, že balíčky se přestavují jen na konci dne. Hráči pak během dne litují, že mají v balíčku slabší karty.
+- **Přestavba balíčků:** 🔴 **Častá chyba:** zapomenout, že balíčky se přestavují jen na konci dne. Hráči pak během dne litují, že mají v balíčku slabší karty.
 
 ⏸️ Pauza na otázky.
 
@@ -425,39 +425,39 @@ Balíček boje i balíček diplomacie musí mít nejméně 15 karet. Vyřazené 
 
 🔧 Teď jsme tady: konec dne.
 
-🗣️ „Když nikdo nemá výdrž nebo se všichni vzdali tahu, den končí. Každý odpočine: kdo sní 1 pokrm, obnoví 1 zdraví a 1 hrůzu. Pak si obnovíte výdrž. Jste-li vyčerpaní (ukazatel na červené pozici), vrátí se jen 4 body. Výdrž nikdy nemůže přeskočit omezovač zdraví.“
+- **Odpočinek:** 🗣️ „Když nikdo nemá výdrž nebo se všichni vzdali tahu, den končí. Každý odpočine: kdo sní 1 pokrm, obnoví 1 zdraví a 1 hrůzu. Pak si obnovíte výdrž. Jste-li vyčerpaní (ukazatel na červené pozici), vrátí se jen 4 body. Výdrž nikdy nemůže přeskočit omezovač zdraví.“
 
-🔧 V české verzi 1.x: kdo pokrm nesní (nebo nemá), sníží výdrž na 0, takže je vyčerpaný. Má-li ji už na 0, ztratí místo toho 1 zdraví.
+- **Nesnědený pokrm:** 🔧 V české verzi 1.x: kdo pokrm nesní (nebo nemá), sníží výdrž na 0, takže je vyčerpaný. Má-li ji už na 0, ztratí místo toho 1 zdraví.
 
-- Pak utrácíte zkušenosti a upravíte balíčky.
-- Stojí-li postava na lokaci s emblémem snu, přečte se sen. Je-li hrůza na červené pozici (postava propadá šílenství), čte se místo toho noční můra. Ve verzi 2.0 všichni na lokaci vyhodnocují sen společně.
-- Ukládejte po dokončení kapitoly, ne uprostřed úkolu, jinak zapomenete detaily. Nouzově to jde kdykoli. Každý hráč zapíše svou postavu na ukládací list (vlastnosti, zdroje, ukazatele, karty). Kronikář nebo všichni spolu zapíší svět: kde stojí figurky, menhiry a strážci a jaké jsou hodnoty mincí.
-- Mezi sezeními můžete hráče přidávat nebo ubírat (1–4). Nová postava začíná na lokaci některé zkušené postavy s obvyklými výchozími zdroji a balíčky.
+- **Utrácení zkušeností:** Pak utrácíte zkušenosti a upravíte balíčky.
+- **Sen a noční můra:** Stojí-li postava na lokaci s emblémem snu, přečte se sen. Je-li hrůza na červené pozici (postava propadá šílenství), čte se místo toho noční můra. Ve verzi 2.0 všichni na lokaci vyhodnocují sen společně.
+- **Ukládání hry:** Ukládejte po dokončení kapitoly, ne uprostřed úkolu, jinak zapomenete detaily. Nouzově to jde kdykoli. Každý hráč zapíše svou postavu na ukládací list (vlastnosti, zdroje, ukazatele, karty). Kronikář nebo všichni spolu zapíší svět: kde stojí figurky, menhiry a strážci a jaké jsou hodnoty mincí.
+- **Změna počtu hráčů:** Mezi sezeními můžete hráče přidávat nebo ubírat (1–4). Nová postava začíná na lokaci některé zkušené postavy s obvyklými výchozími zdroji a balíčky.
 
-🔴 **Častá chyba:** ukládací list je společný. Stav zapsaný na něm platí pro všechny postavy. Osobní změny (nemoc, magická aura) nesou karty tajemství.
+- **Společný ukládací list:** 🔴 **Častá chyba:** ukládací list je společný. Stav zapsaný na něm platí pro všechny postavy. Osobní změny (nemoc, magická aura) nesou karty tajemství.
 
 ⏸️ Pauza na otázky.
 
 ### Co vysvětlit až během hry
 
-- Strážci: kostka na začátku dne (směr, nic, odstranění). Když strážce vstoupí na lokaci s postavou, nebo postava na jeho, začne střetnutí. Po útěku zůstává jeho karta na lokaci, kde jste mu uprchli.
-- Předměty: klíčová slova zbraň, zbroj, štít, společník, relikvie. Aktivní smí být jen jeden se stejným slovem. Ve verzi 2.0 se předaný předmět dává lícem dolů a lze ho použít až od dalšího začátku dne.
-- Tajemství: očíslované karty příběhu. Neztratí se ani neprodají, pokud to karta nenapíše. Osobní tajemství nelze předávat.
-- Zdroje: pokrmy, cennosti, pověst, čáry, zkušenosti. Ve verzi 2.0 unese postava nejvýše 20 od každého (kromě zkušeností), přebytek musí dát jiné postavě na lokaci, nebo ho zahodit; v české verzi 1.x limit platí jen v režimu pro náročné. Pokrmy a cennosti lze směňovat, pověst, zkušenosti a čáry ne.
-- Výpravy (hlavní děj) a úkoly (vedlejší mise a stopy): výpravy jsou na kartách se symbolem zámku a nikdy je neodstraňujte, dokud to hra neřekne. Úkoly nemají vlastní kartu ani podmínky, proto si je zapište.
-- Smrt a šílenství: při 0 zdraví postava dostane kartu „Umíráš!“ a ihned uprchne ze střetnutí. Při hrůze na horních červených pozicích dostane kartu „Propadáš šílenství“.
-- Směňovat lze mezi postavami na stejné lokaci mimo akci a střetnutí.
+- **Strážci:** kostka na začátku dne (směr, nic, odstranění). Když strážce vstoupí na lokaci s postavou, nebo postava na jeho, začne střetnutí. Po útěku zůstává jeho karta na lokaci, kde jste mu uprchli.
+- **Předměty:** klíčová slova zbraň, zbroj, štít, společník, relikvie. Aktivní smí být jen jeden se stejným slovem. Ve verzi 2.0 se předaný předmět dává lícem dolů a lze ho použít až od dalšího začátku dne.
+- **Tajemství:** očíslované karty příběhu. Neztratí se ani neprodají, pokud to karta nenapíše. Osobní tajemství nelze předávat.
+- **Zdroje:** pokrmy, cennosti, pověst, čáry, zkušenosti. Ve verzi 2.0 unese postava nejvýše 20 od každého (kromě zkušeností), přebytek musí dát jiné postavě na lokaci, nebo ho zahodit; v české verzi 1.x limit platí jen v režimu pro náročné. Pokrmy a cennosti lze směňovat, pověst, zkušenosti a čáry ne.
+- **Dva druhy zadání:** Výpravy (hlavní děj) a úkoly (vedlejší mise a stopy): výpravy jsou na kartách se symbolem zámku a nikdy je neodstraňujte, dokud to hra neřekne. Úkoly nemají vlastní kartu ani podmínky, proto si je zapište.
+- **Smrt a šílenství:** při 0 zdraví postava dostane kartu „Umíráš!“ a ihned uprchne ze střetnutí. Při hrůze na horních červených pozicích dostane kartu „Propadáš šílenství“.
+- **Směna:** Směňovat lze mezi postavami na stejné lokaci mimo akci a střetnutí.
 
 ## Režimy hry
 
-Hra podporuje sólo i kooperaci 1–4 hráčů. V jedné kampani můžete přidávat a ubírat hráče mezi sezeními. Pro 2–4 hráče pravidla doporučují kronikáře, ale povinný není. Verze 2.0 nechá zvolit režim obtížnosti (příběhový, standardní, výzva) při přípravě a změnit ho mezi kapitolami. Volná hra není režim obtížnosti, ale varianta pro volný výběr postav.
+- **Režimy a počet hráčů:** Hra podporuje sólo i kooperaci 1–4 hráčů. V jedné kampani můžete přidávat a ubírat hráče mezi sezeními. Pro 2–4 hráče pravidla doporučují kronikáře, ale povinný není. Verze 2.0 nechá zvolit režim obtížnosti (příběhový, standardní, výzva) při přípravě a změnit ho mezi kapitolami. Volná hra není režim obtížnosti, ale varianta pro volný výběr postav.
 
 | Režim | Pro koho | Co se mění |
 | --- | --- | --- |
-| Příběhový | Kdo chce hlavně příběh a méně se bát smrti a shánění zdrojů | Hrajete, jako byste byli o jednoho hráče méně (příprava střetnutí a události závislé na počtu hráčů). V sólo hře odstraníte plastový omezovač zdraví: zdraví pak neomezuje výdrž a nepanikaříte. Verze 2.0 navíc: omezovač odstraníte vždy, menhir stojí o jeden druh zdroje méně (aktivace může být zdarma), každá postava dostane 1 náhodný vyrobitelný předmět a lze použít jen některé z těchto úlev. |
-| Standardní | Výchozí způsob hry | Pravidla beze změn. |
-| Režim pro náročné (ve verzi 2.0 výzva) | Zkušení hráči, kteří se nebojí smrti | Omezovač zdraví se obrátí (snadněji propadnete panice a přijdete o výdrž). Vezmete si kartu tajemství 42. Útěk jen jednou za aktivaci: ztratíte 1 výdrž, protivník provede příležitostný útok a hodíte mincí (lebka = zůstáváte v boji, grál = prchnete). Menhiry vydrží o 1 den méně a přidává se o 1 náhodnou událost méně. Vylepšování je dražší (5 zk. za karty, z nich si vyberete 1 ze 2; vlastnosti 5/10/15/20/25/30). Nejvýše 20 od každého zdroje a 5 předmětů. Milost Pramatky neexistuje. Ve verzi 2.0 sem patří i postih za nesnědený pokrm. |
-| Volná hra | Kdo chce zkoušet jiné kombinace postav | Libovolná kombinace desky a karty postavy a libovolná barva balíčků. Postavy z jiného období nemohou postupovat ve svém osobním příběhu a jejich schopnosti mohou některé části hry ulehčit. |
+| **Příběhový** | Kdo chce hlavně příběh a méně se bát smrti a shánění zdrojů | Hrajete, jako byste byli o jednoho hráče méně (příprava střetnutí a události závislé na počtu hráčů). V sólo hře odstraníte plastový omezovač zdraví: zdraví pak neomezuje výdrž a nepanikaříte. Verze 2.0 navíc: omezovač odstraníte vždy, menhir stojí o jeden druh zdroje méně (aktivace může být zdarma), každá postava dostane 1 náhodný vyrobitelný předmět a lze použít jen některé z těchto úlev. |
+| **Standardní** | Výchozí způsob hry | Pravidla beze změn. |
+| **Režim pro náročné** (ve verzi 2.0 výzva) | Zkušení hráči, kteří se nebojí smrti | Omezovač zdraví se obrátí (snadněji propadnete panice a přijdete o výdrž). Vezmete si kartu tajemství 42. Útěk jen jednou za aktivaci: ztratíte 1 výdrž, protivník provede příležitostný útok a hodíte mincí (lebka = zůstáváte v boji, grál = prchnete). Menhiry vydrží o 1 den méně a přidává se o 1 náhodnou událost méně. Vylepšování je dražší (5 zk. za karty, z nich si vyberete 1 ze 2; vlastnosti 5/10/15/20/25/30). Nejvýše 20 od každého zdroje a 5 předmětů. Milost Pramatky neexistuje. Ve verzi 2.0 sem patří i postih za nesnědený pokrm. |
+| **Volná hra** | Kdo chce zkoušet jiné kombinace postav | Libovolná kombinace desky a karty postavy a libovolná barva balíčků. Postavy z jiného období nemohou postupovat ve svém osobním příběhu a jejich schopnosti mohou některé části hry ulehčit. |
 
 Verze 2.0 režimy nazývá příběhový, standardní a výzva; česká pravidla 1.x příběhový režim, režim pro náročné a volná hra.
 
@@ -469,11 +469,11 @@ Popisy jsou z obchodních textů a bez děje, takže jsou bez spoilerů. Obsah r
 
 | Rozšíření | Co přidává | Kdy zapojit |
 | --- | --- | --- |
-| Tainted Grail: Rudá smrt (Albi, 2020) | Novou kampaň o osmi kapitolách na zhruba 15–30 hodin. Nové: skrytá podsetkání na tajných kartách, pokročilé dovednosti a mechanika miasmatu (pomáhá přežít, ale zavře cestu k nejlepším koncům). 3 miniatury, 30+ velkých karet lokací, 160+ dalších karet, 120stránkový deník, 3 úvodní dopisy, 20 ukládacích archů. | Až po dokončení jedné z kampaní základní hry, nebo s novými postavami vysoké úrovně. Je určená zkušeným hráčům. K hraní potřebujete Pád Avalonu. |
-| Tainted Grail: Věky minulé a budoucí (Albi) | Dvě kampaně. Poslední rytíř se odehrává na zamrzlém Avalonu zhruba čtyři století po Pádu Avalonu a přidává mechaniku mrazu. Věk legend se odehrává zhruba 600 let před Pádem Avalonu a přidává velení armád a stavbu osad. 8 desek postav, 8 miniatur, 130+ lokací, 660+ karet, 400+ stran příběhu a minirozšíření Osel. | Až po dokončení Pádu Avalonu: podle obchodního textu Věk legend vysvětluje původ míst a legend z ostatních kampaní. K hraní potřebujete Pád Avalonu. Vyprodáno u obchodů (naposledy 2 699 Kč). |
-| Tainted Grail: Ozvěny minulosti (2020) | Osobní příběhy a vzpomínky hratelných postav (13). | Kdykoli. Každý by měl číst jen příběh své postavy; jestli prozrazují hlavní děj, obchody neuvádějí. |
-| Tainted Grail: Monsters of Avalon (Albi) | Plastové figurky, podle českých pravidel jedinečná figurka pro každé střetnutí se strážcem. Nepřidává kampaň. Obchod uvádí české komponenty a pravidla; název zůstal anglicky. | Od začátku. |
-| Tainted Grail: Niamh | Hratelná postava navíc, s deskou libovolné barvy. | Od začátku, pokud to dovolí lístek v balení. |
+| **Tainted Grail: Rudá smrt** (Albi, 2020) | Novou kampaň o osmi kapitolách na zhruba 15–30 hodin. Nové: skrytá podsetkání na tajných kartách, pokročilé dovednosti a mechanika miasmatu (pomáhá přežít, ale zavře cestu k nejlepším koncům). 3 miniatury, 30+ velkých karet lokací, 160+ dalších karet, 120stránkový deník, 3 úvodní dopisy, 20 ukládacích archů. | Až po dokončení jedné z kampaní základní hry, nebo s novými postavami vysoké úrovně. Je určená zkušeným hráčům. K hraní potřebujete Pád Avalonu. |
+| **Tainted Grail: Věky minulé a budoucí** (Albi) | Dvě kampaně. Poslední rytíř se odehrává na zamrzlém Avalonu zhruba čtyři století po Pádu Avalonu a přidává mechaniku mrazu. Věk legend se odehrává zhruba 600 let před Pádem Avalonu a přidává velení armád a stavbu osad. 8 desek postav, 8 miniatur, 130+ lokací, 660+ karet, 400+ stran příběhu a minirozšíření Osel. | Až po dokončení Pádu Avalonu: podle obchodního textu Věk legend vysvětluje původ míst a legend z ostatních kampaní. K hraní potřebujete Pád Avalonu. Vyprodáno u obchodů (naposledy 2 699 Kč). |
+| **Tainted Grail: Ozvěny minulosti** (2020) | Osobní příběhy a vzpomínky hratelných postav (13). | Kdykoli. Každý by měl číst jen příběh své postavy; jestli prozrazují hlavní děj, obchody neuvádějí. |
+| **Tainted Grail: Monsters of Avalon** (Albi) | Plastové figurky, podle českých pravidel jedinečná figurka pro každé střetnutí se strážcem. Nepřidává kampaň. Obchod uvádí české komponenty a pravidla; název zůstal anglicky. | Od začátku. |
+| **Tainted Grail: Niamh** | Hratelná postava navíc, s deskou libovolné barvy. | Od začátku, pokud to dovolí lístek v balení. |
 | Pád Avalonu – Zvířecí pomocníci (2020, mini rozšíření) | ❓ Český název je doložen, obsah ne. | neuvedeno |
 
 ### Česky nedoloženo nebo jen neoficiálně

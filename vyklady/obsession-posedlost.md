@@ -253,13 +253,13 @@ Nov 1, 2026 · @Promens
 
 **Vydání:** české, název **Posedlost**, vydal TT Games. Herní pojmy jsou z českých pravidel, anglické názvy jsou jen ve slovníčku v záložce Pro hráče.
 
-🔧 **Příprava stolu:** doprostřed stolu dej desku zásob a vedle ní počítadlo kol (strana s 16 koly), na první políčko bílou figurku. Na počítadlo dej zamíchané karty zaměření a karty vítězných bodů, vedle karty Charlese a Elizabeth Fairchildových. Každá rodina dostane hráčskou desku, pořadač venkovského sídla, pět počátečních dílků (ikona budovy nahoru), karty rodiny, dva náhodné počáteční hosty, pět sluhů (majordomus, hospodyně, komorník, dámská komorná, lokaj), čtyři žetony reputace a ukazatel. Každý hráč dostane pět karet cílů a všechny si je nechá. Urči prvního hráče a dej mu fialovou figurku. Na desku zásob připrav stavební trh o šesti dílcích a banku. Počty služebnictva k najmutí, skvosty podle počtu hráčů a sestavení trhu jsou v záložce Příprava.
+- **Příprava stolu:** 🔧 doprostřed stolu dej desku zásob a vedle ní počítadlo kol (strana s 16 koly), na první políčko bílou figurku. Na počítadlo dej zamíchané karty zaměření a karty vítězných bodů, vedle karty Charlese a Elizabeth Fairchildových. Každá rodina dostane hráčskou desku, pořadač venkovského sídla, pět počátečních dílků (ikona budovy nahoru), karty rodiny, dva náhodné počáteční hosty, pět sluhů (majordomus, hospodyně, komorník, dámská komorná, lokaj), čtyři žetony reputace a ukazatel. Každý hráč dostane pět karet cílů a všechny si je nechá. Urči prvního hráče a dej mu fialovou figurku. Na desku zásob připrav stavební trh o šesti dílcích a banku. Počty služebnictva k najmutí, skvosty podle počtu hráčů a sestavení trhu jsou v záložce Příprava.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Každý z vás je hlava vážené, ale upadající rodiny ve viktoriánské Anglii, v Derbyshiru. Po hubených letech se rodině vrací peníze. Vaším úkolem je opravit venkovské sídlo, napravit reputaci a zapůsobit na bohaté sourozence Charlese a Elizabeth Fairchildovy, kteří se právě do kraje přistěhovali.“
+- **Námět hry:** 🗣️ „Každý z vás je hlava vážené, ale upadající rodiny ve viktoriánské Anglii, v Derbyshiru. Po hubených letech se rodině vrací peníze. Vaším úkolem je opravit venkovské sídlo, napravit reputaci a zapůsobit na bohaté sourozence Charlese a Elizabeth Fairchildovy, kteří se právě do kraje přistěhovali.“
 
-🗣️ „Vyhrává ten, kdo má na konci nejvíc vítězných bodů. Ty se sbírají ze sedmi zdrojů:“
+- **Cíl hry:** 🗣️ „Vyhrává ten, kdo má na konci nejvíc vítězných bodů. Ty se sbírají ze sedmi zdrojů:“
 
 1. **Dílky:** body vytištěné na vašich dílcích vylepšení včetně skvostů.
 2. **Šlechta:** body na kartách v balíčku, kladné i záporné.
@@ -275,11 +275,11 @@ Nov 1, 2026 · @Promens
 
 ### Blok 2 · Kostra hry
 
-🗣️ „Hra má 16 kol ve čtyřech sezónách. Každá sezóna má tři kola, kdy pořádáte aktivity, a čtvrté kolo je dvoření. Na začátku každé sezóny odkryjeme kartu zaměření. Ta říká, jakou kategorii dílků Fairchildovi právě oceňují.“
+- **Sezóny a kola:** 🗣️ „Hra má 16 kol ve čtyřech sezónách. Každá sezóna má tři kola, kdy pořádáte aktivity, a čtvrté kolo je dvoření. Na začátku každé sezóny odkryjeme kartu zaměření. Ta říká, jakou kategorii dílků Fairchildovi právě oceňují.“
 
-🗣️ „V každém kole hraje každý jeden tah, vždycky od prvního hráče po směru hodin. Až zahrají všichni, posunu figurku na počítadle kol.“
+- **Pořadí tahů:** 🗣️ „V každém kole hraje každý jeden tah, vždycky od prvního hráče po směru hodin. Až zahrají všichni, posunu figurku na počítadle kol.“
 
-🗣️ „Při dvoření se nic nepořádá a sluhové se nepřesouvají. Spočítáme body na dílcích v kategorii zaměření. Kdo jich má nejvíc, vyhrál, dostane kartu jednoho z Fairchildových a kartu vítězných bodů.“
+- **Dvoření v kostce:** 🗣️ „Při dvoření se nic nepořádá a sluhové se nepřesouvají. Spočítáme body na dílcích v kategorii zaměření. Kdo jich má nejvíc, vyhrál, dostane kartu jednoho z Fairchildových a kartu vítězných bodů.“
 
 💡 Ukaž hned počítadlo kol: čtyřikrát tři kola a čtvrté s párem na obrázku. Hráči se pak nebudou ptát, kdy se co děje.
 
@@ -287,52 +287,52 @@ Nov 1, 2026 · @Promens
 
 Na každé desce je pořadí kroků vytištěné. Při výkladu ho ukazuj prstem na desce.
 
-🗣️ „Můj tah má osm kroků. Ukážu to na jedné aktivitě.“
+- **Osm kroků tahu:** 🗣️ „Můj tah má osm kroků. Ukážu to na jedné aktivitě.“
 
-1. **Přesun služebnictva.** 🗣️ „Sluhové, kteří odpočívali v pokojích služebnictva, jsou zase k dispozici. Ti, co minule pracovali, jdou odpočívat.“ Nejdřív přesuň sluhy z pokojů do dostupných, potom z vyčerpaných do pokojů. V prvním tahu se krok přeskakuje.
-2. **Počítadlo kol, skvosty a síň služebnictva.** 🗣️ „Než začnu, podívám se, jestli má kolo událost, a přičtu si reputaci za skvosty.“ Kdo má síň služebnictva, může teď (a jen teď) poslat sluhu šířit pomluvy.
-3. **Pořádání aktivity.** 🗣️ „Z pořadače si vezmu jeden dílek vylepšení. Je to místnost nebo venkovní prostor a pod názvem má aktivitu. Položím ho na pole Aktivita a řeknu nahlas, co pořádám.“ Úroveň reputace musí být aspoň tak velká jako číslo na dílku a v dostupném služebnictvu musí čekat sluha, kterého dílek ukazuje.
-4. **Pozvání hostů.** 🗣️ „Dílek říká, koho pozvat. Z aktivní ruky vyberu karty, které se hodí.“ Počet i typ hostů musí přesně sedět, jinak aktivitu nelze pořádat. Reputace musí stačit na číslo v levém horním rohu karty. Rodina a Fairchildovi se mohou zúčastnit jakékoli aktivity, počítají se jako číslo 1. Karty polož pod desku.
-5. **Poskytnutí služebnictva.** 🗣️ „Aktivita i hosté chtějí své sluhy. Sluhy z dostupných položím na dílek a na karty hostů.“ Všechno požadované služebnictvo je povinné.
-6. **Přínos.** 🗣️ „Teď přijdou odměny, vždy v tomhle pořadí: nejdřív libry, potom reputace, potom hosté.“ Sečti libry ze všech zdrojů a vezmi je z banky. Sečti reputaci a posuň ukazatel po kole po směru hodin (z pozice 5 se přejde na 1 a žeton se otočí na další úroveň). Nakonec si vezmeš nové hosty do aktivní ruky nebo někoho vykážeš. Přínosy jsou povinné, jen vykázání je dobrovolné.
-7. **Nákup na stavebním trhu.** 🗣️ „Můžu koupit **jeden** dílek za cenu nad ním, upravenou o číslo v pravém horním rohu dílku.“ Po nákupu posuň dílky doleva a doplň trh z pytlíku.
-8. **Úklid hráčské desky.** 🗣️ „Sluhy dám do vyčerpaných, dílek vrátím do pořadače a hosty, co byli na aktivitě, na odhazovací balíček.“ Při prvním použití dílek otoč na stranu s růží. Otáčí se jen jednou (výjimkou jsou hybridní dílky).
+1. **Přesun služebnictva:** 🗣️ „Sluhové, kteří odpočívali v pokojích služebnictva, jsou zase k dispozici. Ti, co minule pracovali, jdou odpočívat.“ Nejdřív přesuň sluhy z pokojů do dostupných, potom z vyčerpaných do pokojů. V prvním tahu se krok přeskakuje.
+2. **Počítadlo kol, skvosty a síň služebnictva:** 🗣️ „Než začnu, podívám se, jestli má kolo událost, a přičtu si reputaci za skvosty.“ Kdo má síň služebnictva, může teď (a jen teď) poslat sluhu šířit pomluvy.
+3. **Pořádání aktivity:** 🗣️ „Z pořadače si vezmu jeden dílek vylepšení. Je to místnost nebo venkovní prostor a pod názvem má aktivitu. Položím ho na pole Aktivita a řeknu nahlas, co pořádám.“ Úroveň reputace musí být aspoň tak velká jako číslo na dílku a v dostupném služebnictvu musí čekat sluha, kterého dílek ukazuje.
+4. **Pozvání hostů:** 🗣️ „Dílek říká, koho pozvat. Z aktivní ruky vyberu karty, které se hodí.“ Počet i typ hostů musí přesně sedět, jinak aktivitu nelze pořádat. Reputace musí stačit na číslo v levém horním rohu karty. Rodina a Fairchildovi se mohou zúčastnit jakékoli aktivity, počítají se jako číslo 1. Karty polož pod desku.
+5. **Poskytnutí služebnictva:** 🗣️ „Aktivita i hosté chtějí své sluhy. Sluhy z dostupných položím na dílek a na karty hostů.“ Všechno požadované služebnictvo je povinné.
+6. **Přínos:** 🗣️ „Teď přijdou odměny, vždy v tomhle pořadí: nejdřív libry, potom reputace, potom hosté.“ Sečti libry ze všech zdrojů a vezmi je z banky. Sečti reputaci a posuň ukazatel po kole po směru hodin (z pozice 5 se přejde na 1 a žeton se otočí na další úroveň). Nakonec si vezmeš nové hosty do aktivní ruky nebo někoho vykážeš. Přínosy jsou povinné, jen vykázání je dobrovolné.
+7. **Nákup na stavebním trhu:** 🗣️ „Můžu koupit **jeden** dílek za cenu nad ním, upravenou o číslo v pravém horním rohu dílku.“ Po nákupu posuň dílky doleva a doplň trh z pytlíku.
+8. **Úklid hráčské desky:** 🗣️ „Sluhy dám do vyčerpaných, dílek vrátím do pořadače a hosty, co byli na aktivitě, na odhazovací balíček.“ Při prvním použití dílek otoč na stranu s růží. Otáčí se jen jednou (výjimkou jsou hybridní dílky).
 
-🔴 **Častá chyba:** hlídat reputaci i v průběhu tahu. Porovnává se na začátku kroku 3. Když si ji pak snížíš speciální akcí, hosté i dílek ti zůstanou.
+- **Reputace se hlídá předem:** 🔴 **Častá chyba:** hlídat reputaci i v průběhu tahu. Porovnává se na začátku kroku 3. Když si ji pak snížíš speciální akcí, hosté i dílek ti zůstanou.
 
-🔴 **Častá chyba:** zapomenout na obsluhu. Hosta bez volného sluhy, kterého chce, pozvat nejde.
+- **Host bez sluhy:** 🔴 **Častá chyba:** zapomenout na obsluhu. Hosta bez volného sluhy, kterého chce, pozvat nejde.
 
-🔴 **Častá chyba:** otočit dílek podruhé, nebo koupit stejný dílek dvakrát. Obojí je zakázané.
+- **Dílek jen jednou:** 🔴 **Častá chyba:** otočit dílek podruhé, nebo koupit stejný dílek dvakrát. Obojí je zakázané.
 
-💡 Řekni hned u prvního tahu: „Hosty pozvete přesně podle toho, co dílek žádá. Bez hostů se hraje jen majordomův pokoj. Když nemáte koho pozvat, odpočíváte.“
+- **Hosté přesně podle dílku:** 💡 Řekni hned u prvního tahu: „Hosty pozvete přesně podle toho, co dílek žádá. Bez hostů se hraje jen majordomův pokoj. Když nemáte koho pozvat, odpočíváte.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 4 · Odpočinek a speciální akce
 
-🗣️ „Když nemáte koho pozvat, chybí sluha nebo chcete zpátky své hosty, odpočíváte.“ Krok 2 platí i při odpočinku. Potom: všichni sluhové jdou do dostupných, vezmeš si zpět odhazovací balíček, vybereš si buď £200 z pronájmů, nebo obnovu stavebního trhu, a nakonec můžeš nakoupit.
+- **Odpočinek:** 🗣️ „Když nemáte koho pozvat, chybí sluha nebo chcete zpátky své hosty, odpočíváte.“ Krok 2 platí i při odpočinku. Potom: všichni sluhové jdou do dostupných, vezmeš si zpět odhazovací balíček, vybereš si buď £200 z pronájmů, nebo obnovu stavebního trhu, a nakonec můžeš nakoupit.
 
-🗣️ „Když potřebujete něco hned, můžete kdykoli ve svém tahu zaplatit reputací za tři věci.“
+- **Speciální akce:** 🗣️ „Když potřebujete něco hned, můžete kdykoli ve svém tahu zaplatit reputací za tři věci.“
 
 - **Půjčení liber:** za každých půjčených £100 klesne reputace o 2 body.
 - **Odpočinek služebnictva:** za každého okamžitě odpočatého sluhu o 3 body.
 - **Obnova stavebního trhu:** o 4 body, nejvýš jednou za tah.
 
-🔴 **Častá chyba:** obnovit trh bez peněz. Z toho těží jen hráč po tobě.
+- **Obnova bez peněz:** 🔴 **Častá chyba:** obnovit trh bez peněz. Z toho těží jen hráč po tobě.
 
-💡 Najmout nové služebnictvo jde jen aktivitou na dílku majordomův pokoj. Je to jediná aktivita bez hostů a potřebuje majordoma (může ho zastoupit druhý majordomus). Najmeš dva sluhy z pole Pracovní síla (komorníky, dámské komorné nebo lokaje). Otočený dílek (strana s růží) dovolí místo toho naverbovat jednoho sluhu od jiného hráče. Majordomus, hospodyně a druhý majordomus se naverbovat nedají. Noví sluhové jdou do vyčerpaných.
+- **Najímání služebnictva:** 💡 Najmout nové služebnictvo jde jen aktivitou na dílku majordomův pokoj. Je to jediná aktivita bez hostů a potřebuje majordoma (může ho zastoupit druhý majordomus). Najmeš dva sluhy z pole Pracovní síla (komorníky, dámské komorné nebo lokaje). Otočený dílek (strana s růží) dovolí místo toho naverbovat jednoho sluhu od jiného hráče. Majordomus, hospodyně a druhý majordomus se naverbovat nedají. Noví sluhové jdou do vyčerpaných.
 
 ### Blok 5 · Dvoření
 
-🗣️ „Na konci každé sezóny se spočítají body na dílcích v kategorii, kterou ukazuje karta zaměření: klíčové, služebnictvo, sídlo, prestiž nebo sport. Každý sečte jen dílky v tom sloupci svého pořadače.“
+- **Dvoření:** 🗣️ „Na konci každé sezóny se spočítají body na dílcích v kategorii, kterou ukazuje karta zaměření: klíčové, služebnictvo, sídlo, prestiž nebo sport. Každý sečte jen dílky v tom sloupci svého pořadače.“
 
-🗣️ „Vítěz si vezme kartu Charlese nebo Elizabeth do aktivní ruky na celou příští sezónu a kartu vítězných bodů.“
+- **Odměna za dvoření:** 🗣️ „Vítěz si vezme kartu Charlese nebo Elizabeth do aktivní ruky na celou příští sezónu a kartu vítězných bodů.“
 
-- Při remíze si kartu vítězných bodů vezme každý hráč z remízy, ale Fairchildovi nepřijedou k nikomu.
-- Na začátku příštího dvoření (kola 8, 12, 16) vítěz nejdřív vrátí kartu Fairchilda na počítadlo kol.
-- Po každém dvoření hráči odhodí jednu kartu cíle. Po 1. až 3. sezóně se figurka prvního hráče předá proti směru hodin a odkryje se nová karta zaměření.
+- **Remíza při dvoření:** Při remíze si kartu vítězných bodů vezme každý hráč z remízy, ale Fairchildovi nepřijedou k nikomu.
+- **Vrácení Fairchilda:** Na začátku příštího dvoření (kola 8, 12, 16) vítěz nejdřív vrátí kartu Fairchilda na počítadlo kol.
+- **Po dvoření:** Po každém dvoření hráči odhodí jednu kartu cíle. Po 1. až 3. sezóně se figurka prvního hráče předá proti směru hodin a odkryje se nová karta zaměření.
 - **Závěrečné dvoření (kolo 16):** sečtou se body ze všech čtyř odhalených zaměření. Když se některé opakuje, počítá se dvakrát. Vítěz si vezme jednoho Fairchilda do balíčku pro závěrečné bodování a kartu vítězných bodů. Při shodě rozhodne vyšší reputace. Když je i ta stejná, Fairchilda nedostane nikdo, ale všichni se stejným součtem vezmou kartu vítězných bodů.
-- Karta vítězných bodů nabízí buď 3, 4 nebo 5 bodů, nebo přínos, který si můžete vzít kdykoli ve svém tahu místo bodů.
+- **Využití karty bodů:** Karta vítězných bodů nabízí buď 3, 4 nebo 5 bodů, nebo přínos, který si můžete vzít kdykoli ve svém tahu místo bodů.
 
 💡 Teprve tady ukaž, proč se vyplatí sbírat dílky jedné kategorie: dvoření se počítají podle kategorií.
 
@@ -340,9 +340,9 @@ Na každé desce je pořadí kroků vytištěné. Při výkladu ho ukazuj prstem
 
 ### Blok 6 · Konec hry
 
-🗣️ „Po posledním dvoření už jen sčítáme. Vezmeme zápisník bodů a sečteme sedm zdrojů: dílky, karty šlechty, cíle, reputaci, služebnictvo, bohatství a karty vítězných bodů.“
+- **Sčítání:** 🗣️ „Po posledním dvoření už jen sčítáme. Vezmeme zápisník bodů a sečteme sedm zdrojů: dílky, karty šlechty, cíle, reputaci, služebnictvo, bohatství a karty vítězných bodů.“
 
-🗣️ „Když je to nerozhodné, vyhraje ten, kdo má v balíčku kartu Fairchilda. Pak vyšší reputace. Pak se o výhru dělíte.“
+- **Nerozhodná hra:** 🗣️ „Když je to nerozhodné, vyhraje ten, kdo má v balíčku kartu Fairchilda. Pak vyšší reputace. Pak se o výhru dělíte.“
 
 ### Shrnutí za 20 sekund
 
@@ -368,7 +368,7 @@ Varianty hry popisuje glosář v krabici. Pravidla samotná zmiňují otevřené
 | **Sólo** | Hraješ sám proti jednomu z 12 soupeřů na kartách (4 začátečníci, 4 středně pokročilí, 4 experti), hra se připraví jako pro dva hráče, ty začínáš a dvoření je uzavřené. Po každém tvém tahu hodíš dvacetistěnnou kostkou a podle pomocné karty se odstraní dílek z trhu (16–19: soupeř nenakoupí, 20: obnoví se trh, po obou se od příštího hodu odečte 5; skvost na trhu soupeř cílí přednostně). Při dvoření porovnáš své body s tabulkou na kartě soupeře. Na konci porovnáš svůj součet s jeho základním skóre, ke kterému se přičtou jeho karty vítězných bodů a případně 8 bodů za Fairchilda. Remízu vyhráváš ty. | Když hraješ sám, nebo se chceš naučit tahy. |
 | **Otevřené a uzavřené dvoření** | Otevřené (výchozí): karta zaměření se odkryje na začátku sezóny. Uzavřené: až při dvoření na konci sezóny, hráči hrají naslepo. | Uzavřené je určené pro sólo, ve hře více hráčů je volitelné. |
 
-**Další varianty podle anglického shrnutí pravidel** ❓ \[ověřit v glosáři z krabice\]: Emily Brontë (stavební trh se po každém dvoření obnoví, kromě posledního), královna Viktorie (po každém kole se odstraní dílek na poli za £300 a trh se doplní), Charles Dickens (hodem kostky se určí, kdy se v sezóně odhalí karta zaměření), draft počátečních hostů a víc dílků služebnictva v prvním trhu.
+- **Další varianty:** **Další varianty podle anglického shrnutí pravidel** ❓ \[ověřit v glosáři z krabice\]: Emily Brontë (stavební trh se po každém dvoření obnoví, kromě posledního), královna Viktorie (po každém kole se odstraní dílek na poli za £300 a trh se doplní), Charles Dickens (hodem kostky se určí, kdy se v sezóně odhalí karta zaměření), draft počátečních hostů a víc dílků služebnictva v prvním trhu.
 
 ## Rozšíření
 

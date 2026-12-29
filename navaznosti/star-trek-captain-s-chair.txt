@@ -1,0 +1,90 @@
+# Star Trek: Captain's Chair: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra hry
+O čem to je: –
+Kdy hra končí: O čem to je
+Balíček a ruka: O čem to je
+Oblasti: Balíček a ruka
+Typy karet: Balíček a ruka
+Zdroje: Balíček a ruka
+Příprava stolu: Typy karet, Zdroje
+Příprava hráče: Oblasti, Zdroje
+
+## Začátek tahu a Control
+Začátek tahu: Balíček a ruka
+Resupply (doplnění): Začátek tahu, Oblasti
+Žetony v Neutral Zone: Oblasti
+Control (kontrola): Začátek tahu, Žetony v Neutral Zone
+Glory pro soupeře: Control (kontrola), Zdroje
+Návrat žetonů: Control (kontrola)
+CONTROL operace: Control (kontrola), Oblasti
+Doplnění Neutral Zone: Control (kontrola)
+Dvě podmínky Control: Control (kontrola)
+
+## Action
+Tři akce: Začátek tahu
+PLAY operace: Tři akce, Typy karet
+Table operations: PLAY operace, Oblasti
+ACTIVATION: Table operations
+PASSIVE: Table operations
+REACTION: Table operations
+Promoting: Table operations, Typy karet
+Person ve Staging Area: PLAY operace, Promoting
+Lodě a místa: PLAY operace, Žetony v Neutral Zone
+Mise: Tři akce, Lodě a místa
+ATTACK: PLAY operace
+Propadlé akce: Tři akce
+
+## Clean-Up
+Konec tahu: Tři akce
+CLEAN-UP operations: Konec tahu
+Stardate Resolution: Konec tahu, Zdroje
+Glory Placement: Zdroje, Konec tahu
+Discard: Konec tahu, Oblasti
+Draw: Discard
+Refresh: ACTIVATION
+
+## Konec hry a bodování
+Konec Resolution: Kdy hra končí, Glory Placement
+VP na kartách: Kdy hra končí
+Glory v bodování: VP na kartách, Zdroje
+Žetony v bodování: VP na kartách, Žetony v Neutral Zone
+ENDGAME: VP na kartách, Oblasti
+Mise na Advanced: VP na kartách, Mise
+Rovnost bodů: VP na kartách
+Incident deck: Kdy hra končí, Typy karet
+Proč mise: Mise
+
+## Co vysvětlit během hry
+Gain vs. take: Balíček a ruka
+Specialties: Zdroje
+Focus icons: Specialties, Mise
+Specialty restrictions: Specialties
+Encounter: Typy karet, Gain vs. take
+Incident: Typy karet, ATTACK
+Captain's Log: VP na kartách
+Keywords: Lodě a místa
+Wildcard trait: PLAY operace
+Drone a Assimilate: Keywords
+
+## Sólo proti Botovi
+Sólo varianty: Kdy hra končí
+Difficulty (obtížnost): Sólo varianty
+Bot: Sólo varianty, Balíček a ruka
+Automated Command cards: Bot, Typy karet
+Tah Bota: Automated Command cards, Control (kontrola), Glory Placement
+Konec v sólu = Konec: Konec Resolution, Incident deck, Tah Bota
+Kampaň: Sólo varianty
+
+## Rozšíření a promo karty
+To Boldly Go: Typy karet, Wildcard trait
+Second Contact: Příprava stolu
+Příprava Second Contact = Příprava navíc: Second Contact
+Lower Decker a SUPPORT: Second Contact, PLAY operace, REACTION
+CROSSOVER a Reward pile: Příprava Second Contact
+Zdroje na kartách: Second Contact, Zdroje
+Zapojení Second Contact = Kdy zapojit: Second Contact
+Promo karty: Příprava stolu, Incident

@@ -226,18 +226,18 @@ Nov 1, 2026 · @Promens
 
 🔧 **Příprava stolu (první hra podle českých pravidel):**
 
-- Herní plán: pro 3 a 4 hráče všech 10 sektorů, pro 1 a 2 hráče sektory 01 až 07. Sektory 05, 06 a 07 mají dvě strany: pro 3 až 4 hráče vyplněné číslice nahoře, pro 1 až 2 hráče ohraničené číslice.
-- Deska výzkumu: devět destiček běžných technologií (se zelenou značkou na rubu) lícem vzhůru na devět polí, na každé pole ještě tři stejné destičky. Šest náhodných pokročilých technologií na políčka mezi 4. a 5. úrovní. Jeden náhodný odznak federace nad 5. úroveň teraformace. Odznak Unidroidů dej stranou.
-- Deska hodnocení: šest náhodných destiček hodnocení kol na pole 1 až 6, dvě náhodné destičky závěrečného hodnocení vedle zelených stupnic.
-- Bonusové databanky: počet hráčů + 3, ostatní zpět do krabice.
-- Národy pro první hru: 2 hráči Aviané a Yodarace; 3 hráči Terrani, Krustonauti a Geodeni; 4 hráči Terrani, Aviané, Yodarace a Krustonauti. První doly se staví podle nákresu v pravidlech. Pak si hráči od posledního proti směru hodin vyberou po jedné bonusové databance.
-- Každý: ukazatel VB na pole 10, satelity na pole 0 obou hodnotících stupnic, ukazatele výzkumu na 0, přehledová karta.
+- **Herní plán:** pro 3 a 4 hráče všech 10 sektorů, pro 1 a 2 hráče sektory 01 až 07. Sektory 05, 06 a 07 mají dvě strany: pro 3 až 4 hráče vyplněné číslice nahoře, pro 1 až 2 hráče ohraničené číslice.
+- **Deska výzkumu:** devět destiček běžných technologií (se zelenou značkou na rubu) lícem vzhůru na devět polí, na každé pole ještě tři stejné destičky. Šest náhodných pokročilých technologií na políčka mezi 4. a 5. úrovní. Jeden náhodný odznak federace nad 5. úroveň teraformace. Odznak Unidroidů dej stranou.
+- **Deska hodnocení:** šest náhodných destiček hodnocení kol na pole 1 až 6, dvě náhodné destičky závěrečného hodnocení vedle zelených stupnic.
+- **Bonusové databanky:** počet hráčů + 3, ostatní zpět do krabice.
+- **Národy pro první hru:** 2 hráči Aviané a Yodarace; 3 hráči Terrani, Krustonauti a Geodeni; 4 hráči Terrani, Aviané, Yodarace a Krustonauti. První doly se staví podle nákresu v pravidlech. Pak si hráči od posledního proti směru hodin vyberou po jedné bonusové databance.
+- **Každý:** ukazatel VB na pole 10, satelity na pole 0 obou hodnotících stupnic, ukazatele výzkumu na 0, přehledová karta.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Každý z vás vede jeden ze čtrnácti národů, které osidlují galaxii. Každý národ snese jen jeden druh planety, ostatní musí teraformovat. Hrajeme šest kol. Vyhraje ten, kdo má na konci nejvíc vítězných bodů, zkráceně VB.“
+- **Cíl hry:** 🗣️ „Každý z vás vede jeden ze čtrnácti národů, které osidlují galaxii. Každý národ snese jen jeden druh planety, ostatní musí teraformovat. Hrajeme šest kol. Vyhraje ten, kdo má na konci nejvíc vítězných bodů, zkráceně VB.“
 
-🗣️ „Body získáváte pořád, ne jen na konci. Všechno, co děláte, má smysl jen proto, že to nějak vede k bodům.“
+- **Body pořád:** 🗣️ „Body získáváte pořád, ne jen na konci. Všechno, co děláte, má smysl jen proto, že to nějak vede k bodům.“
 
 Z čeho jsou VB:
 
@@ -246,17 +246,19 @@ Z čeho jsou VB:
 - **Výzkum:** na konci hry 4 VB za každou 3., 4. a 5. úroveň, kterou jsi dosáhl nebo překročil. Na úrovni 5 je to 12 VB.
 - **Dvě destičky závěrečného hodnocení:** pořadí na stupnici dá 18, 12, 6 nebo 0 VB.
 - **Zbylé zdroje:** za každé 3 kredity, znalosti nebo materiály (v libovolné kombinaci) 1 VB.
-- Menší body dávají bonusové databanky při pasování a technologie.
+- **Databanky a technologie:** Menší body dávají bonusové databanky při pasování a technologie.
 
-💡 **Tři cesty k vítězství** (naše orientace pro nováčka, ne pravidlo): 1) rychle vyšplhat po stupnicích výzkumu, 2) zakládat federace a stavět pokročilé budovy, 3) plnit destičky kol a závěrečného hodnocení (sektory, druhy planet, Gaia-planety). Ve hře se obvykle míchají.
+- **Tři cesty k vítězství:** 💡 (naše orientace pro nováčka, ne pravidlo): 1) rychle vyšplhat po stupnicích výzkumu, 2) zakládat federace a stavět pokročilé budovy, 3) plnit destičky kol a závěrečného hodnocení (sektory, druhy planet, Gaia-planety). Ve hře se obvykle míchají.
 
 ⏸️ Pauza na otázky: „Je jasné, že vyhrávají body a že se sbírají celou hru?“
 
 ### Blok 2 · Zdroje a energie (mapa předem)
 
-🗣️ „Ve hře jsou čtyři zdroje a energie. Kredity a materiály jsou na stavění. Znalosti jsou na výzkum: 4 znalosti znamenají jednu úroveň výzkumu. K.I.K. je speciální kostka, kterou zaplatíte třeba za delší dolet. Energie je ve formě krystalů.“
+- **Zdroje:** 🗣️ „Ve hře jsou čtyři zdroje a energie. Kredity a materiály jsou na stavění. Znalosti jsou na výzkum: 4 znalosti znamenají jednu úroveň výzkumu. K.I.K. je speciální kostka, kterou zaplatíte třeba za delší dolet. Energie je ve formě krystalů.“
 
-🗣️ „Krystaly energie putují po kruhu ze sféry I do sféry II a do sféry III. Spotřebovat jde jen energie ze sféry III. Po spotřebování krystal spadne zpátky do sféry I. Dobít krystal znamená posunout ho o sféru dál. Dobíjíte hlavně z příjmů a ze staveb sousedů, kde to stojí VB. Proto energie nemáte nikdy dost.“
+- **Kruh energie:** 🗣️ „Krystaly energie putují po kruhu ze sféry I do sféry II a do sféry III. Spotřebovat jde jen energie ze sféry III. Po spotřebování krystal spadne zpátky do sféry I. Dobít krystal znamená posunout ho o sféru dál. Dobíjíte hlavně z příjmů a ze staveb sousedů, kde to stojí VB. Proto energie nemáte nikdy dost.“
+
+### Čtyři slova o energii
 
 Čtyři slova, která se nesmí plést:
 
@@ -264,6 +266,8 @@ Z čeho jsou VB:
 - **získat krystal** = vzít nový ze zásoby do sféry I,
 - **spotřebovat energii** = krystaly ze sféry III padají do sféry I,
 - **odebrat krystal** = vrátit krystal do zásoby natrvalo.
+
+### Tabulka výměn
 
 Výměny jsou doplňkové akce, zaplatit jde energií, K.I.K.y a zdroji:
 
@@ -278,22 +282,24 @@ Výměny jsou doplňkové akce, zaplatit jde energií, K.I.K.y a zdroji:
 | 1 materiál | 1 kredit |
 | 1 materiál | 1 krystal energie (do sféry I) |
 
+### Limit zásob
+
 🔴 **Pozor:** zásoby jsou omezené: nejvýš 15 materiálů, 15 znalostí a 30 kreditů. Co přebývá, propadne.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 3 · Kolo a jeho první dvě fáze
 
-🗣️ „Kolo má čtyři fáze: příjmy, Gaia, provádění akcí a příprava dalšího kola. Dnes uvidíte první dvě a pak ty hlavní akce.“
+- **Fáze kola:** 🗣️ „Kolo má čtyři fáze: příjmy, Gaia, provádění akcí a příprava dalšího kola. Dnes uvidíte první dvě a pak ty hlavní akce.“
 
 - **Fáze I · Příjmy:** všichni naráz dostanou příjmy ze symbolů otevřené dlaně na desce národa (odkrytá políčka), z bonusové databanky, z technologií a z vyšších úrovní ekonomie a vědy. Příjem energie může být „dobij“ nebo „získej krystal“. Máš-li dobití i zisk, vybereš pořadí, ale jeden zdroj příjmu vyřiď celý.
 - **Fáze II · Gaia:** krystaly z oblasti Gaia na desce národa se vrátí do sféry I (Terrani rovnou do sféry II). Gaiaformer ležící na Transdimové planetě ji promění na Gaia-planetu.
 
-💡 Příjmy z úrovní ekonomie a vědy dostaneš až ve fázi I, ne ihned po postupu. Výjimka je 5. úroveň, ta se vyplatí hned.
+- **Příjmy z úrovní:** 💡 Příjmy z úrovní ekonomie a vědy dostaneš až ve fázi I, ne ihned po postupu. Výjimka je 5. úroveň, ta se vyplatí hned.
 
 ### Blok 4 · Fáze III: akce
 
-🗣️ „Od začínajícího hráče se střídáte po směru hodinových ručiček. Ve svém tahu provedete jednu hlavní akci, nebo pasujete. Kolo končí, až pasují všichni.“
+- **Tah v akční fázi:** 🗣️ „Od začínajícího hráče se střídáte po směru hodinových ručiček. Ve svém tahu provedete jednu hlavní akci, nebo pasujete. Kolo končí, až pasují všichni.“
 
 Hlavní akce (1 za tah):
 
@@ -306,35 +312,35 @@ Hlavní akce (1 za tah):
 7. **Zvláštní akce:** oranžová pole na desce národa, technologii nebo databance, každá jednou za kolo.
 8. **Pasování:** viz blok 5.
 
-🗣️ „Dolet je to, jak daleko od svých planet můžu postavit. Základ je 1 pole a zvyšuje ho oblast Vesmírné lety. Každý K.I.K. ho na jeden tah zvýší o 2 pole.“
+- **Dolet:** 🗣️ „Dolet je to, jak daleko od svých planet můžu postavit. Základ je 1 pole a zvyšuje ho oblast Vesmírné lety. Každý K.I.K. ho na jeden tah zvýší o 2 pole.“
 
-🗣️ „Teraformace: každá planeta jiné barvy stojí 1 až 3 teraformační kroky a každý krok stojí materiály podle úrovně v oblasti Teraformace.“
+- **Teraformace:** 🗣️ „Teraformace: každá planeta jiné barvy stojí 1 až 3 teraformační kroky a každý krok stojí materiály podle úrovně v oblasti Teraformace.“
 
-🔴 **Pozor:** teraformovat jde jen ve spojení se stavbou dolu. Nejdřív zaplatíš všechno a pak postavíš.
+- **Teraformace jen se stavbou:** 🔴 **Pozor:** teraformovat jde jen ve spojení se stavbou dolu. Nejdřív zaplatíš všechno a pak postavíš.
 
-🔴 **Pozor:** planeta s gaiaformerem se nepočítá jako osídlená, nelze z ní počítat dolet.
+- **Gaiaformer a dolet:** 🔴 **Pozor:** planeta s gaiaformerem se nepočítá jako osídlená, nelze z ní počítat dolet.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 5 · Pasování, doplňkové a pasivní akce
 
-🗣️ „Když už nechcete nebo nemůžete nic dělat, pasujete. Vezmete si jednu ze tří volných bonusových databank a svou starou vrátíte. Ten, kdo pasuje první, bude příští kolo začínat.“
+- **Pasování a pořadí:** 🗣️ „Když už nechcete nebo nemůžete nic dělat, pasujete. Vezmete si jednu ze tří volných bonusových databank a svou starou vrátíte. Ten, kdo pasuje první, bude příští kolo začínat.“
 
-🗣️ „Před akcí nebo po ní můžete udělat kolik chcete doplňkových akcí, což jsou výměny zdrojů z tabulky.“
+- **Doplňkové akce:** 🗣️ „Před akcí nebo po ní můžete udělat kolik chcete doplňkových akcí, což jsou výměny zdrojů z tabulky.“
 
-🗣️ „Když někdo postaví nebo vylepší budovu, můžou sousedé, kteří mají budovu do 2 polí, dobít energii. Dobití o X energie stojí X minus 1 VB. Nemusí.“
+- **Pasivní dobíjení:** 🗣️ „Když někdo postaví nebo vylepší budovu, můžou sousedé, kteří mají budovu do 2 polí, dobít energii. Dobití o X energie stojí X minus 1 VB. Nemusí.“
 
-🔴 **Pozor:** pasivní dobíjení je „všechno nebo nic“, počítá se jen nejvyšší budova v sousedství, a smí ho i hráč, který už pasoval. Jinde se body za dobíjení neplatí.
+- **Všechno nebo nic:** 🔴 **Pozor:** pasivní dobíjení je „všechno nebo nic“, počítá se jen nejvyšší budova v sousedství, a smí ho i hráč, který už pasoval. Jinde se body za dobíjení neplatí.
 
-🔴 **Pozor:** doplňkové akce jen ve svém tahu, před hlavní akcí nebo po ní, nikdy po pasování.
+- **Kdy doplňkové akce:** 🔴 **Pozor:** doplňkové akce jen ve svém tahu, před hlavní akcí nebo po ní, nikdy po pasování.
 
 ### Blok 6 · Fáze IV a konec hry
 
-🗣️ „Po fázi akcí se uklidí: sundají se záslepky z akcí, bonusové databanky se otočí lícem vzhůru a destička kola se odstraní. Po šestém kole se neuklízí, hra končí.“
+- **Úklid po kole:** 🗣️ „Po fázi akcí se uklidí: sundají se záslepky z akcí, bonusové databanky se otočí lícem vzhůru a destička kola se odstraní. Po šestém kole se neuklízí, hra končí.“
 
-🗣️ „Na konci se počítají dvě destičky závěrečného hodnocení (18, 12, 6, 0 VB), výzkum (4 VB za úrovně 3, 4 a 5) a za každé tři zbylé zdroje 1 VB. Kdo má nejvíc, vyhrál.“
+- **Závěrečné bodování:** 🗣️ „Na konci se počítají dvě destičky závěrečného hodnocení (18, 12, 6, 0 VB), výzkum (4 VB za úrovně 3, 4 a 5) a za každé tři zbylé zdroje 1 VB. Kdo má nejvíc, vyhrál.“
 
-🔴 **Pozor:** Projekt Gaia zahájený v 6. kole se už nedokončí, nemá smysl ho začínat.
+- **Gaia v 6. kole:** 🔴 **Pozor:** Projekt Gaia zahájený v 6. kole se už nedokončí, nemá smysl ho začínat.
 
 ### Co vysvětlit až během hry
 
@@ -347,17 +353,19 @@ Hlavní akce (1 za tah):
 
 ## Režimy hry
 
-Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hráči. Všechny režimy jsou z českých pravidel, kromě sólové hry (viz níže).
+- **Režimy podle počtu hráčů:** Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hráči. Všechny režimy jsou z českých pravidel, kromě sólové hry (viz níže).
 
 | Režim | Herní plán | Co je jiné |
 | --- | --- | --- |
-| 3 a 4 hráči | všech 10 sektorů, sektory 05, 06, 07 stranou s vyplněnými číslicemi | základní režim |
-| 2 hráči | sektory 01 až 07, sektory 05, 06, 07 stranou s ohraničenými číslicemi | hraje neutrální hráč |
-| 1 hráč (sólo) | sektory 01 až 07 jako pro 2 hráče | hraješ proti Automě, plus neutrální hráč |
+| **3 a 4 hráči** | všech 10 sektorů, sektory 05, 06, 07 stranou s vyplněnými číslicemi | základní režim |
+| **2 hráči** | sektory 01 až 07, sektory 05, 06, 07 stranou s ohraničenými číslicemi | hraje neutrální hráč |
+| **1 hráč (sólo)** | sektory 01 až 07 jako pro 2 hráče | hraješ proti Automě, plus neutrální hráč |
 | Variabilní příprava | jakmile znáš základ | viz níže |
 | S rozšířením Ztracená flotila | jiné sestavení s hlubokým vesmírem | 1 až 4 hráči, viz Rozšíření |
 
-**Neutrální hráč (1 až 2 hráči):** vezmi 2 satelity barvy nepoužitého národa a polož po jednom na každou hodnotící stupnici vlevo od destiček závěrečného hodnocení. Malé číslo v rohu destičky určí, na které pole se satelit dá. Při závěrečném hodnocení zastupuje neutrální pozici.
+- **Neutrální hráč:** (1 až 2 hráči) vezmi 2 satelity barvy nepoužitého národa a polož po jednom na každou hodnotící stupnici vlevo od destiček závěrečného hodnocení. Malé číslo v rohu destičky určí, na které pole se satelit dá. Při závěrečném hodnocení zastupuje neutrální pozici.
+
+### Variabilní příprava
 
 **Variabilní příprava (po první hře):** národ si volí začínající hráč z libovolné desky a strany, ostatní po směru hodin. První důl dává každý na libovolnou domovskou planetu, druhý důl se umístí v opačném pořadí (poslední hráč dává dva za sebou). Plán sestavuje poslední hráč v pořadí, nebo společně:
 
@@ -373,12 +381,12 @@ Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hr
 
 📝 Zdroj: anglická pravidla Automy ([kopie na univerzitě Waterloo](https://cs.uwaterloo.ca/~dtompkin/archive/dtlib/base/Gaia%20Project%20~%20Automa.pdf)). Česká příručka Automy (pojmy: karty rozhodnutí, karty národů, odstupování = pasování Automy, směrová a číselná volba; [PDF](https://www.zatrolene-hry.cz/spolecenska-hra/gaia-project-galaxie-terra-mystica-6674/k-stazeni/)) doporučuje pro úplně první hru: ty Hadsch Hallové, Automa Taklonové, nejlehčí obtížnost Automalein. Česká pravidla v přehledu materiálu uvádějí 7 karet národů a 17 karet rozhodnutí a národy Automy: Terrani, Geodeni, Aviané, Yodarace, Yettariáni, Krustonauti, Oktopodi.
 
-- Jsi první na tahu, Automa má místo v pořadí jako hráč. Má 7 karet národů a 17 karet rozhodnutí, žádné zdroje, technologie ani federace.
-- V tahu Automa táhne kartu rozhodnutí (v prvním tahu kola dvě): levá karta určí akci, pravá pomáhá s výběrem (směr, číslovaný výběr). Za každý tah dostane VB z karty.
-- Body Automa bere z karet, z pevné hodnoty na destičce kola, z výzkumu a ze závěrečného hodnocení proti tobě.
-- Za pasování Automa dostane pevný počet VB z destičky kola (1. až 3. kolo levé číslo, 4. až 6. pravé).
-- Obtížnosti od nejlehčí (české názvy jsou z pravidel Ztracené flotily, str. 12; příručka Automy k základní hře používá Automalein, Automa, Automächtig, Ultoma, Alptrauma): Automička odebere kartu rozhodnutí č. 2 a začíná s 0 VB místo 10. Automa je základ. Automachr přidá kartu č. 9, Ultoma karty č. 9 a 15. Autrauma je jako Ultoma a navíc dostává 1 VB za každé získání bodů mimo závěrečné hodnocení.
-- Pro první hru česká pravidla základní hry doporučují: ty hraješ Aviané, Automa Krustonauty. Anglická pravidla Automy pro první hru určují nejlehčí obtížnost.
+- **Příprava Automy:** Jsi první na tahu, Automa má místo v pořadí jako hráč. Má 7 karet národů a 17 karet rozhodnutí, žádné zdroje, technologie ani federace.
+- **Tah Automy:** V tahu Automa táhne kartu rozhodnutí (v prvním tahu kola dvě): levá karta určí akci, pravá pomáhá s výběrem (směr, číslovaný výběr). Za každý tah dostane VB z karty.
+- **Body Automy:** Body Automa bere z karet, z pevné hodnoty na destičce kola, z výzkumu a ze závěrečného hodnocení proti tobě.
+- **Pasování Automy:** Za pasování Automa dostane pevný počet VB z destičky kola (1. až 3. kolo levé číslo, 4. až 6. pravé).
+- **Obtížnost Automy:** Obtížnosti od nejlehčí (české názvy jsou z pravidel Ztracené flotily, str. 12; příručka Automy k základní hře používá Automalein, Automa, Automächtig, Ultoma, Alptrauma): Automička odebere kartu rozhodnutí č. 2 a začíná s 0 VB místo 10. Automa je základ. Automachr přidá kartu č. 9, Ultoma karty č. 9 a 15. Autrauma je jako Ultoma a navíc dostává 1 VB za každé získání bodů mimo závěrečné hodnocení.
+- **Automa pro první hru:** Pro první hru česká pravidla základní hry doporučují: ty hraješ Aviané, Automa Krustonauty. Anglická pravidla Automy pro první hru určují nejlehčí obtížnost.
 
 ## Rozšíření
 
@@ -393,11 +401,11 @@ Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hr
 
 ### Ztracená flotila: co přidá a kdy ji zapojit
 
-💡 **Kdy:** až po několika hrách základu (naše doporučení, ne pravidlo). Rozšíření mění plán, přidává nové akce a nové druhy planet. Hrát ji mohou 1 až 4 hráči.
+- **Kdy:** 💡 až po několika hrách základu (naše doporučení, ne pravidlo). Rozšíření mění plán, přidává nové akce a nové druhy planet. Hrát ji mohou 1 až 4 hráči.
 
 - **Nové národy (4):** Cirkulané, Inventariáni, Temnáři a Gigasané. Nemají domovskou planetu, začínají s jednou budovou na asteroidech nebo protoplanetách. Automa za ně hrát nemůže.
 - **Nové druhy planet:** asteroidy (k osídlení potřebuješ gaiaformer, který se tím natrvalo odebere, a neplatíš běžný poplatek za důl) a protoplanety (3 teraformační kroky, za důl na nich 6 VB). Celkem je 11 druhů planet.
-- **Herní plán:** 8 sektorů hlubokého vesmíru a 30 destiček meziprostoru. Sektory se sestavují s mezerami (podle počtu hráčů) a mezi ně se vkládají destičky meziprostoru s loděmi, planetami nebo prázdnotou.
+- **Herní plán hlubokého vesmíru:** 8 sektorů hlubokého vesmíru a 30 destiček meziprostoru. Sektory se sestavují s mezerami (podle počtu hráčů) a mezi ně se vkládají destičky meziprostoru s loděmi, planetami nebo prázdnotou.
 - **Lodě Ztracené flotily:** Twilight, Rebellion, T. F. Mars a Eclipse (ve 2 hráčích bez Rebellion). Na lodi jsou nové technologie, odznaky federace, akce za K.I.K.y, energii, znalosti nebo kredity, na Twilight artefakty.
 - **Nové akce:** 11 Průzkum lodě Ztracené flotily (loď musí být v doletu; průzkumné plavidlo stojí obvykle 5 VB, každé další plavidlo na stejné lodi dobíjí energii) a 12 Studium artefaktu (6 krystalů energie, jen na lodi Twilight).
 - **Další materiál:** nové běžné a pokročilé technologie, 4 bonusové databanky, destičky hodnocení kol a závěrečného hodnocení, odznaky federace se zlatým okrajem, 13 artefaktů, desky průzkumu pro každého hráče.
@@ -408,4 +416,4 @@ Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hr
 
 [[obrázek gaia-project-2: kolo hry · čtyři fáze, body a konec]]
 
-Kolo má čtyři fáze. Ve fázi III se hráči střídají po jedné akci a právě tam vznikají body z destičky kola a z federací. Po šestém kole se místo fáze IV počítá závěrečné hodnocení.
+- **Kolo v jednom obrázku:** Kolo má čtyři fáze. Ve fázi III se hráči střídají po jedné akci a právě tam vznikají body z destičky kola a z federací. Po šestém kole se místo fáze IV počítá závěrečné hodnocení.

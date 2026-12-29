@@ -1,0 +1,67 @@
+# Skull Tales: Full Sail!: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+Pirátská posádka: –
+Splnění kapitoly: Pirátská posádka
+Kampaň a fáze: Pirátská posádka
+Výsledky kapitoly: Splnění kapitoly, Kampaň a fáze
+Fame a Captain: Pirátská posádka
+Allies: Pirátská posádka
+Příprava stolu: Kampaň a fáze
+Tři části kola: Kampaň a fáze
+
+## Hody kostkami
+Počet kostek: –
+Difficulty roll: Počet kostek
+Confronted roll: Počet kostek
+Charisma roll: Počet kostek
+Critical hit: Confronted roll
+Bonusy a penalizace: Počet kostek
+Destiny Point: Počet kostek
+
+## Průběh kola
+Character Round: Tři části kola, Fame a Captain
+Enemy Round: Tři části kola
+Adventure Event Round: Tři části kola, Splnění kapitoly
+Posun Pirate Flag = Posun Pirate Flag: Splnění kapitoly
+
+## Akce postavy
+Move: Character Round
+Attack = Attack (2 AP): Move, Confronted roll, Critical hit
+Consecutive a Alternate Attack = Consecutive / Alternate Attack: Attack
+Explore = Explore (1 AP): Move, Posun Pirate Flag
+Search = Search (2 AP, 1× za tah): Difficulty roll, Posun Pirate Flag
+Loot = Loot (1 AP): Attack
+Revive = Revive (2 AP): Difficulty roll, Destiny Point
+Run: Move, Explore
+Take a Breath: Character Round, Posun Pirate Flag
+Plánování tahu: Character Round, Posun Pirate Flag
+
+## Co přijde během hry
+Stavy: Adventure Event Round, Revive
+Nepřátelé: Enemy Round, Attack
+Magic a nabíjení: Adventure Event Round
+Město a budovy: Move
+Slabá a silná ruka: Consecutive a Alternate Attack
+Vrhací zbraně: Attack
+Akce Allies: Allies, Character Round
+
+## Voyage a Port
+Posádka na lodi: Kampaň a fáze, Fame a Captain
+Kola plavby: Posádka na lodi
+Command Points a stanoviště: Kola plavby
+Morale a Mutiny: Kola plavby
+Konec Voyage: Kola plavby, Morale a Mutiny
+Time Units: Kampaň a fáze
+Místa: Time Units
+Nákupy za Coins: Místa, Allies
+
+## Rozšíření
+Mega-Expansion = Mega-Expansion (Legends of the Caribbean): Kampaň a fáze
+Pirates!: Character Round
+Tortuga: Posádka na lodi, Místa
+O Captain! My Captain!: Posádka na lodi, Allies
+The Dynamic Duo: Pirátská posádka

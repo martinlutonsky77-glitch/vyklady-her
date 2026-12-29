@@ -1,0 +1,79 @@
+# This War of Mine: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+R = Ráno
+D = Denní akce
+S = Soumrak
+V = Večer
+P = Prohledávání
+N = Noční nájezd
+U = Úsvit
+K = Konec hry a mezi sezeními
+
+## Čím: Co řeším
+K = Karty a příběh
+Z = Zásoby a vybavení
+S = Stavy postav
+B = Boj a kostky
+L = Lokace a úkryt
+- = Průběh hry
+
+## Kdo: Koho se to týká | Koho se to týká
+P = Postavy
+S = Celá skupina
+V = Vůdce
+N = Obyvatelé a nepřátelé
+
+## Rozšíření
+PM = Příběhy města sutin
+VO = V obležení
+
+## Pravidla
+Civilisté v obleženém městě: 0 | - | S
+Spolupráce a vůdce: 0 D | - | S V
+Výhra a prohra: K | S | P S
+Příběh a rozhodování: * | K | S
+Fáze dne: R D S | - | S
+Pět stavů postavy: D S V U | S | P
+Černé značky stavů: D | S | P
+Deník a herní plán: 0 | L K | V S
+Balíčky karet: 0 | K | S
+Skladiště a vůdce: 0 | Z | V S
+Postavy na začátku: 0 | S K | P
+Balíček událostí: 0 | K | S
+Ráno: R | K Z | S
+Denní akce: D | L Z | P
+Žeton čekání: D U | Z | S
+Soumrak: S | Z S B | P S
+Zásoby na večer: D S | Z | S
+Noční role: V | - | P
+Večer: V | S L | P
+Jediná noční role: V | - | P
+Prohledávání: P | L K Z B | P S N
+Čas jsou karty: P | K | S
+Výběr nálezů: P | Z | P
+Noční nájezd: N | K Z B S | P N
+Únava z prohledávání: V P | S | P
+Únava 4 během akce: P N | S | P
+Plánování noci: V | S | S
+Příchod úsvitu: U | K Z | S
+Úsvit: U | Z K S | P S V
+Boj: P R D | B S | P N
+Úkoly kapitol: R D | K Z | S
+Konec hry: K | K S | P S
+Ukládání: U K | Z | S
+Sklad ×5: D | Z | S
+Obchod: D | Z | S
+Alkohol: U | Z S | P
+Mrazy a zabednění: U | Z S | P
+Dopad na skutečnost: * | K | S
+Základní kampaň: 0 K | - | S
+Plán pro pokročilé: 0 D | L Z | S
+Sám nebo ve skupině: 0 | - | P S
+Scénáře: 0 | K | S
+Scénáře a rozšíření později: 0 | - | S
+Příběhy města sutin: 0 | K L | P S | PM
+V obležení: 0 K | K L | P S | VO
+Kampaň Zoufalá naděje: 0 K | K L | S | VO

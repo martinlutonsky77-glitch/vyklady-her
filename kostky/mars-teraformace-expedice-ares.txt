@@ -1,0 +1,114 @@
+# Mars: Teraformace – Expedice Ares: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+0 = Příprava hry
+P = Plánování
+R = I · Rozvoj
+B = II · Budování
+A = III · Akce
+I = IV · Produkce
+V = V · Výzkum
+K = Konec kola a hry
+
+## Čím: Co řeším
+K = Karty projektů
+F = Karty fází
+M = Peníze a slevy
+T = Faktory a TR
+Z = Rostliny a teplo
+B = Vítězné body
+- = Průběh hry
+
+## Kdo: Kdo hraje | Kdo hraje
+H = Každý hráč
+V = Kdo fázi vybral
+S = Virtuální soupeř | SO
+P = Partner ve dvou | KO
+C = Virtuální hráč | CR
+
+## Rozšíření
+SO = Sólo
+KO = Kooperace ve dvou
+DI = Discovery
+FO = Foundations
+CR = Crisis
+
+## Pravidla
+Cíl hry: K | B T | H
+Tři hlavní faktory: A K | T | H
+TR za krok: A I | T M B | H
+Konec hry: K | T - | H
+Body: K | B T | H
+Shoda: K | B M Z | H
+Volba fáze: P | F | H V
+Plánování: P | F | H
+Pořadí fází: P R B A I V | F - | H
+Ne dvakrát po sobě: P | F | H
+Konec kola: K | K M F | H
+Prodej karty z ruky: R B A K | K M | H
+Herní plán: 0 | - T F | H
+Začátek faktorů: 0 | T | H
+Výbava hráče: 0 | F T - | H
+Karty a korporace: 0 | K M | H
+První partie: 0 | K | H
+Výměna karet: 0 | K | H
+Barvy karet: R B | K | H
+Cena a podmínka: R B | K M T | H
+Ocel a titan: R B | M K | H
+Sleva z karty: R B | M K | H
+Vyložené karty: R B | K | H
+Rozvoj: R | K M F | H V
+Budování: B | K F | H V
+Akce: A | K F | H V
+Produkce: I | M Z T F | H V
+Výzkum: V | K F | H V
+Standardní akce: A | T Z M | H
+Povinná proměna: A | Z T | H
+Kdy se posuzují podmínky: R B A | T K | H
+Maximum během fáze: A | T B | H
+Barevná pásma: R B | T K | H
+Zvířata a mikrobi: R B A | K | H
+Korporace mění ceny: A | M Z K | H
+Opakované efekty: R B A | K | H
+Karta s více akcemi: A | K | H
+Prázdný balíček: V | K | H
+Cíl sóla: K | T - | H | SO
+Balíček soupeře: 0 | F | H S | SO
+Volba obtížnosti: 0 | - | H | SO
+Kolo v sólu: P | F | H S | SO
+Dobraný balíček soupeře: P | F | S | SO
+Posledních 5 kol: P K | F | H S | SO
+Obtížnost sóla: P | T | S | SO
+Kooperace dvou: 0 | - | H P | KO
+Zásoba kostiček: 0 | - M | H P | KO
+Volba kostičky: P | M K | H P | KO
+Porada bez ukazování: P | K - | H P | KO
+Délka a výhra: K | B T - | H P | KO
+Pořadí rozšíření: 0 | - | H | 
+Co přidá Discovery: 0 | B F K | H | DI
+Kdy zapojit Discovery: 0 | - | H | DI
+Příprava Discovery: 0 | F K B | H | DI
+Milestones: A K | B | H | DI
+Awards: K | B | H | DI
+Upgraded phase cards: P R B A I V | F | H V | DI
+Wild tag: R B | K | H | DI
+Draft: 0 V | K | H | DI
+Virtuální třetí hráč ve dvou: P | F | H | DI
+Vyřazení obsahu: 0 | K B F | H | DI
+Co přidá Foundations: 0 | T F K | H | FO
+Počet hráčů Foundations: 0 | - | H | FO
+Kdy zapojit Foundations: 0 | - T | H | FO
+Mění cíl hry Foundations: K | T | H | FO
+Akce infrastruktury: A | T M Z | H | FO
+Krok infrastruktury: A | T K | H | FO
+Proměna a infrastruktura: A | Z T | H | FO
+Vylepšené karty Foundations: P | F | H | FO DI
+Příprava Foundations: 0 | K T | H | FO
+Co přidá Crisis: 0 | - T | H C | CR
+Hráči a cíl Crisis: 0 K | - T B | H | CR
+Kdy zapojit Crisis: 0 | - | H | CR
+Příprava Crisis: 0 | T K F - | H C | CR
+Nový krok na začátku kola: P | T F K | H C | CR
+Jak se krize řeší: A K | K B Z | H | CR
+Konec Crisis: K | T - | H | CR

@@ -1,0 +1,43 @@
+# Spirit Island: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+Cíl hry: –
+Fáze duchů: Cíl hry
+Rychlé síly: Fáze duchů
+Fáze vetřelců: Cíl hry
+Pomalé síly: Rychlé síly
+Čas plyne: Pomalé síly, Fáze vetřelců
+
+## Vetřelci a Dahan
+Průzkumník: Cíl hry
+Osada: Průzkumník
+Město: Osada
+Dahan: Cíl hry
+Pustošení: Fáze vetřelců, Město, Dahan
+Stavba: Fáze vetřelců, Osada, Město
+Průzkum: Fáze vetřelců, Průzkumník
+Posun karet vetřelců: Pustošení, Stavba, Průzkum
+
+## Duch
+Přítomnost: Fáze duchů
+Živly a vrozené síly: Fáze duchů, Rychlé síly
+
+## Vítězství a porážka
+Vítězství strachem: Cíl hry, Osada, Město
+Prohra: Přítomnost, Pustošení
+
+## Sólo
+Sólo hra: Fáze duchů
+Síly na jiného ducha: Sólo hra
+Duchové pro sólo: Sólo hra
+
+## Rozšíření
+Kombinování rozšíření: Fáze vetřelců
+Obtížnost: Fáze vetřelců
+Branch & Claw: Fáze vetřelců
+Jagged Earth: Obtížnost
+Feather & Flame: Obtížnost
+Nature Incarnate: Jagged Earth
