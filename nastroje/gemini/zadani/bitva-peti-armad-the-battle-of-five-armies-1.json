@@ -2,13 +2,13 @@
   "hra": "Bitva pěti armád",
   "styl": "malovaná fantasy ilustrace, chladné horské údolí pod osamělou horou, kamenné zříceniny a řeka, teplé světlo svíček na dřevěném herním stole",
   "rekvizity": "dva hráči u stolu, hráč Svobodných národů v modrém svetru a hráčka Stínu v červeném svetru; mapa údolí pod horou; modré figurky obránců a červené figurky hordy; modré a červené akční kostky; malé ploché žetony; látkový sáček",
-  "alt": "Komiks Bitva pěti armád – začátek prvního kola: karty, generál, žeton osudu, velení a netopýři, verbování a goblini",
+  "alt": "Komiks Bitva pěti armád – začátek prvního kola: karty, generál, žeton osudu, velení a velcí netopýři, rekrutování a skřetí průzkumníci",
   "komiks": [
-    { "nadpis": "Obnova", "videt": "Oba hráči si berou po dvou kartách, na stole leží pět modrých a šest červených kostek.", "veta": "Každý hráč si vezme jednu kartu událostí a jednu kartu příběhu." },
+    { "nadpis": "Obnovení", "videt": "Oba hráči si berou po dvou kartách, na stole leží pět modrých a šest červených kostek.", "veta": "Každý hráč si dobere jednu kartu události a jednu kartu příběhu." },
     { "nadpis": "Generál", "videt": "Hráč v modrém pokládá jeden žeton na kartu s portrétem lučištníka a druhý žeton k modré armádě na mapě.", "veta": "Svobodné národy aktivují generála a dostanou žeton velení." },
-    { "nadpis": "Osud", "videt": "Hráčka v červeném vytahuje z látkového sáčku jeden čtvercový žeton, na okraji mapy se posouvá ukazatel po stupnici.", "veta": "Stín vytáhne žeton osudu a posune ukazatel na stupnici." },
-    { "nadpis": "Velení Stínu", "videt": "Hráčka v červeném rozmisťuje po mapě čtyři ploché žetony a dvě figurky velkých netopýrů.", "veta": "Stín rozmístí čtyři žetony velení a dva netopýry." },
-    { "nadpis": "Verbování", "videt": "Hráč v modrém drží modrou kostku a otáčí dva ploché žetony na mapě, vedle nich se objevují nové modré figurky.", "veta": "Kostkou Shromáždění otočí dva žetony a přibudou nové jednotky." },
-    { "nadpis": "Goblini", "videt": "Na horském svahu dvě kamenné plošiny, hráčka v červeném staví na každou po jedné malé figurce goblina.", "veta": "Stín kostkou Oka přidá do obou goblinních verbišť po goblinovi." }
+    { "nadpis": "Osud", "videt": "Hráčka v červeném vytahuje z látkového sáčku jeden čtvercový žeton, na okraji mapy se posouvá ukazatel po stupnici.", "veta": "Stín vylosuje žeton osudu a posune ukazatel na stupnici." },
+    { "nadpis": "Velení Stínu", "videt": "Hráčka v červeném rozmisťuje po mapě čtyři ploché žetony a dvě figurky velkých netopýrů.", "veta": "Stín rozmístí čtyři žetony velení a dva velké netopýry." },
+    { "nadpis": "Rekrutování", "videt": "Hráč v modrém drží modrou kostku a otáčí dva ploché žetony na mapě, vedle nich se objevují nové modré figurky.", "veta": "Kostkou Shromáždění otočí dva žetony posil a přibudou jednotky." },
+    { "nadpis": "Skřetí průzkumníci", "videt": "Na horském svahu dvě kamenné plošiny, hráčka v červeném staví na každou po jedné malé figurce skřetího průzkumníka.", "veta": "Okem bez víčka přidá Stín na obě shromaždiště po jednotce." }
   ]
 }

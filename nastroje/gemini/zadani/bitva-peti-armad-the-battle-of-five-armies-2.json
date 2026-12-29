@@ -7,14 +7,14 @@
     "nadpis": "Jedno kolo hry",
     "usporadani": "šest rámečků ve dvou řadách po třech, čtou se zleva doprava a shora dolů; pod nimi vedle sebe dva barevné rámečky vítězství, modrý a červený",
     "ramecky": [
-      { "nadpis": "1. Obnova", "text": "Hráči si vezmou zpět kostky a líznou si dvě karty." },
+      { "nadpis": "1. Obnovení", "text": "Hráči si vezmou zpět kostky a doberou si dvě karty." },
       { "nadpis": "2. Generálové", "text": "Svobodné národy aktivují nejvýš tři generály a rozdají velení." },
-      { "nadpis": "3. Osud", "text": "Stín táhne žetony osudu a ukazatel se posune." },
+      { "nadpis": "3. Osud", "text": "Stín losuje žetony osudu a ukazatel se posune." },
       { "nadpis": "4. Velení Stínu", "text": "Stín rozmístí žetony velení a velké netopýry." },
-      { "nadpis": "5. Kolo akcí", "text": "Hráči hodí kostkami a střídají se po jedné akci." },
+      { "nadpis": "5. Akce", "text": "Hráči hodí kostkami a střídají se po jedné akci." },
       { "nadpis": "6. Konec kola", "text": "Zkontroluje se vítězství a velení se odstraní z plánu." },
       { "nadpis": "Stín vyhrává", "text": "Stín má na konci kola 10 bodů, s Přední bránou hned." },
-      { "nadpis": "Svobodné národy vyhrávají", "text": "Padne Bolg, přijde Medděd včas, nebo Osud dojde na pole 15." }
+      { "nadpis": "Svobodné národy vyhrávají", "text": "Padne Bolg, přijde Medděd včas, nebo Osud dojde na políčko 15." }
     ],
     "sipky": "přesně pět šipek: z 1 do 2, ze 2 do 3, ze 3 do 4, ze 4 do 5 a z 5 do 6; do rámečků vítězství žádná šipka nevede",
     "poznamka": "Medděd vyhraje hru jen tehdy, když má Stín méně než 6 bodů."
