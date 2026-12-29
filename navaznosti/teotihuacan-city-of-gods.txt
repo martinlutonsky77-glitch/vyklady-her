@@ -1,0 +1,90 @@
+# Teotihuacan: City of Gods: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a body
+Téma hry: –
+Cíl hry: Téma hry
+Body z Pyramid: Cíl hry
+Body z Avenue of the Dead: Cíl hry
+Body z Temples: Cíl hry
+Body z Masks: Cíl hry
+Body z Technology: Cíl hry
+Cesty k vítězství: Body z Pyramid, Body z Avenue of the Dead, Body z Temples
+
+## Okruh a ekonomika
+Příprava stolu: –
+Kostky hráče: Příprava stolu
+Okruh a workers: Kostky hráče
+Surovinové desky: Okruh a workers
+Směnné desky: Okruh a workers, Surovinové desky
+Deska bez Main action: Okruh a workers
+Platidlo cocoa: Okruh a workers
+Síla workera: Okruh a workers
+
+## Tah
+Tah: Okruh a workers
+Collect Cocoa: Tah, Platidlo cocoa
+Main action: Tah, Platidlo cocoa, Síla workera
+Worship: Tah, Platidlo cocoa
+Odemknutí workers: Worship
+Placené odemknutí: Odemknutí workers
+Calendar po tahu: Tah
+Main action pro power-up: Main action
+
+## Akce na deskách
+Zisk surovin: Main action, Surovinové desky
+Alchemy (5): Main action, Body z Technology
+Nobles (6): Main action, Body z Avenue of the Dead
+Decorations (7): Main action, Body z Pyramid
+Construction (8): Main action, Body z Pyramid
+Palace (1): Worship, Collect Cocoa, Deska bez Main action
+
+## Chrámy a Discovery tiles
+Tři chrámy: Body z Temples
+Minor step: Tři chrámy
+Major step: Tři chrámy
+Předposlední krok: Tři chrámy
+Nejvyšší krok: Tři chrámy
+Discovery tiles: Major step, Body z Masks
+Cena Discovery tile: Discovery tiles, Body z Avenue of the Dead
+Schopnosti Royal tiles: Palace (1)
+Ongoing efekty dlaždic: Alchemy (5)
+
+## Ascension a Calendar
+Ascension: Síla workera, Body z Avenue of the Dead, Tři chrámy
+Calendar: Calendar po tahu
+Tmavý disc u Last Playera: Calendar
+Tmavý disc u jiného hráče: Calendar
+
+## Eclipse
+Eclipse za Avenue of the Dead: Calendar, Nobles (6)
+Eclipse za Pyramid: Calendar, Construction (8)
+Pyramid steps: Eclipse za Pyramid
+Eclipse za Masks: Calendar, Discovery tiles
+Salary: Calendar, Síla workera, Platidlo cocoa
+Mezi Eclipse: Calendar
+Nulování a Salary: Pyramid steps, Salary
+
+## Konec hry
+Konec hry: Calendar, Construction (8)
+Po poslední Eclipse: Konec hry, Předposlední krok
+Vyhodnocení Temple Bonus: Po poslední Eclipse
+Vítěz a remíza: Konec hry
+Konec a vítěz: Konec hry
+Varianty: Ongoing efekty dlaždic, Calendar
+
+## Sólo
+Sólo s Teotibotem: Tah
+
+## Rozšíření
+Přidání Shadow of Xitle: Ongoing efekty dlaždic
+Moduly Late Preclassic: Tah
+Priests and Priestesses: Moduly Late Preclassic, Ongoing efekty dlaždic
+Height of Development: Moduly Late Preclassic, Nobles (6)
+Seasons of Progress: Moduly Late Preclassic, Salary, Pyramid steps
+Architecture: Moduly Late Preclassic, Decorations (7)
+Development: Moduly Late Preclassic, Construction (8)
+Teotibot s rozšířením: Sólo s Teotibotem, Priests and Priestesses, Height of Development
+Doporučené pořadí: Přidání Shadow of Xitle, Moduly Late Preclassic

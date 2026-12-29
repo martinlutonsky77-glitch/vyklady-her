@@ -128,7 +128,7 @@ Obsah obrázku:
 ## Strategická orientace
 
 - **Trading Posts v jednom městě:** body rostou rychle (Fort Worth 4 / 11 / 21), čtvrtá stanice už nic nepřidá.
-- **Bandité:** Raid a Behind Bars dávají hned body a coins a pomáhají v Sheriff contest.
+- **Bandité:** Raid a Behind Bars dávají hned body a coins a pomáhají při volbě nového Sheriffa.
 - **Sbírání Symbolů:** New License a Eagle bodují Symboly ze všech tvých karet, i zakrytých.
 - **Motor městečka:** čím víc karet s týmž Symbolem máš v horní i dolní řadě, tím častěji padne Combo.
 

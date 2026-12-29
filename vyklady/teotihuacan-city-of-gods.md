@@ -83,35 +83,36 @@ Pro hráče, kteří už Teotihuacan hráli:
 
 **Vydání:** anglické (NSKN / Board&Dice) – základ **Teotihuacan: City of Gods** + rozšíření **Late Preclassic Period** a **Shadow of Xitle**. Pro 2–4 hráče, sólo proti automatu Teotibot. Výklad je pro základní hru; rozšíření jsou v samostatném oddílu na konci.
 
-🔧 **Příprava stolu (první hra, doporučená v pravidlech):** použij Action Boards předtištěné na Main Board (Action Boards 2–7, Royal tiles, Technology tiles a Temple Bonus tiles zůstanou v krabici). Pyramid tiles, Decoration tiles, Discovery tiles, Buildings a Calendar podle pravidel (dark Calendar disc na 12 / 11 / 10 při 4 / 3 / 2 hráčích). Každý hráč dostane 4 dice své barvy: jeden s trojkou do Ascension wheel, 3 jako workers. Rozdání startovních surovin a workers podle pozice v pořadí je v záložce Příprava.
+- **Příprava stolu:** 🔧 První hra, doporučená v pravidlech: použij Action Boards předtištěné na Main Board (Action Boards 2–7, Royal tiles, Technology tiles a Temple Bonus tiles zůstanou v krabici). Pyramid tiles, Decoration tiles, Discovery tiles, Buildings a Calendar podle pravidel (dark Calendar disc na 12 / 11 / 10 při 4 / 3 / 2 hráčích).
+- **Kostky hráče:** Každý hráč dostane 4 dice své barvy: jeden s trojkou do Ascension wheel, 3 jako workers. Rozdání startovních surovin a workers podle pozice v pořadí je v záložce Příprava.
 
 ### Blok 1 · O čem to je, kde jsou body a jaké jsou cesty
 
-🗣️ „Jste potomci šlechtických rodů a stavíte město bohů Teotihuacan. Slávu získáváte u bohů v chrámech, jako architekti pyramidy a na Avenue of the Dead, kde si šlechta kupuje nejlepší místa.“
+- **Téma hry:** 🗣️ „Jste potomci šlechtických rodů a stavíte město bohů Teotihuacan. Slávu získáváte u bohů v chrámech, jako architekti pyramidy a na Avenue of the Dead, kde si šlechta kupuje nejlepší místa.“
 
-🗣️ „Vyhrává ten, kdo má na konci nejvíc bodů. Hra má **tři Eclipse** (zatmění). To je třikrát bodování, mezi nimi se hraje.“
+- **Cíl hry:** 🗣️ „Vyhrává ten, kdo má na konci nejvíc bodů. Hra má **tři Eclipse** (zatmění). To je třikrát bodování, mezi nimi se hraje.“
 
 Zdroje bodů (VP):
 
-- **Pyramid:** stavění Pyramid tiles (1 / 3 / 5 / 7 VP podle patra) a Decoration tiles + body za shodu ikon; při Eclipse body za postup na Pyramid track.
-- **Avenue of the Dead:** Buildings z desky Nobles a Ascension; při Eclipse násobeno nejnižším viditelným číslem v řadě Buildings.
-- **Temples:** kroky dávají suroviny, body a cocoa; na konci Temple Bonus tiles.
-- **Masks:** sady různých masek při každé Eclipse (1 / 3 / 6 / 10 / 15 / 21 / 28 VP).
-- **Technology:** ongoing výhody; hráč, který už stejnou Technology má, dostane 3 VP, když ji vyzkoumáte vy.
+- **Body z Pyramid:** stavění Pyramid tiles (1 / 3 / 5 / 7 VP podle patra) a Decoration tiles + body za shodu ikon; při Eclipse body za postup na Pyramid track.
+- **Body z Avenue of the Dead:** Buildings z desky Nobles a Ascension; při Eclipse násobeno nejnižším viditelným číslem v řadě Buildings.
+- **Body z Temples:** kroky dávají suroviny, body a cocoa; na konci Temple Bonus tiles.
+- **Body z Masks:** sady různých masek při každé Eclipse (1 / 3 / 6 / 10 / 15 / 21 / 28 VP).
+- **Body z Technology:** ongoing výhody; hráč, který už stejnou Technology má, dostane 3 VP, když ji vyzkoumáte vy.
 
-🗣️ „Cesty k vítězství bývají tři: stavět pyramidu, jít do chrámů a masek, nebo budovat Avenue of the Dead. Dobré hry kombinují aspoň dvě.“ 🔧 Orientační rozdělení podle zdrojů bodů, ne oficiální strategie.
+- **Cesty k vítězství:** 🗣️ „Cesty k vítězství bývají tři: stavět pyramidu, jít do chrámů a masek, nebo budovat Avenue of the Dead. Dobré hry kombinují aspoň dvě.“ 🔧 Orientační rozdělení podle zdrojů bodů, ne oficiální strategie.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Mapa okruhu a ekonomiky
 
-🗣️ „Na okruhu je osm Action Boards. Každý z vás má čtyři workers (dice) a posouvá je po okruhu po směru hodin.“
+- **Okruh a workers:** 🗣️ „Na okruhu je osm Action Boards. Každý z vás má čtyři workers (dice) a posouvá je po okruhu po směru hodin.“
 
-- **Desky 2, 3, 4** (Forest, Stone Quarry, Gold Deposits) dávají suroviny: dřevo, kámen, zlato.
-- **Desky 5, 6, 7, 8** (Alchemy, Nobles, Decorations, Construction) mění suroviny na body, Technology, Buildings, Decoration tiles a Pyramid tiles.
-- **Deska 1** Palace nemá Main action; je na ní Worship (Royal tiles) a Collect Cocoa.
-- **Cocoa** je platidlo za akce: platíš ho za Main action, za vystrčení cizího workera a za odemknutí svých workers.
-- **Power** workera (1–5) určuje, kolik dostaneš z Main action. Po Main action worker sílí. Na šestce: **Ascension** (kostka se vrátí do Palace se silou 1).
+- **Surovinové desky:** Desky 2, 3, 4 (Forest, Stone Quarry, Gold Deposits) dávají suroviny: dřevo, kámen, zlato.
+- **Směnné desky:** Desky 5, 6, 7, 8 (Alchemy, Nobles, Decorations, Construction) mění suroviny na body, Technology, Buildings, Decoration tiles a Pyramid tiles.
+- **Deska bez Main action:** Deska 1 Palace nemá Main action; je na ní Worship (Royal tiles) a Collect Cocoa.
+- **Platidlo cocoa:** Cocoa je platidlo za akce: platíš ho za Main action, za vystrčení cizího workera a za odemknutí svých workers.
+- **Síla workera:** Power workera (1–5) určuje, kolik dostaneš z Main action. Po Main action worker sílí. Na šestce: **Ascension** (kostka se vrátí do Palace se silou 1).
 
 🔧 Tady ukaž diagram na konci Výkladu: tah → akce → Calendar → Eclipse.
 
@@ -119,22 +120,22 @@ Zdroje bodů (VP):
 
 ### Blok 3 · Tah
 
-🗣️ „V tahu vyberete jeden odemčený worker a posunete ho o 1, 2 nebo 3 Action Boards po směru hodin. Na desce, kam dojdete, uděláte jednu ze tří věcí: **Collect Cocoa**, **Worship**, nebo **Main action**.“
+- **Tah:** 🗣️ „V tahu vyberete jeden odemčený worker a posunete ho o 1, 2 nebo 3 Action Boards po směru hodin. Na desce, kam dojdete, uděláte jednu ze tří věcí: **Collect Cocoa**, **Worship**, nebo **Main action**.“
 
-1. **Collect Cocoa** (na kterékoli desce): spočítej různé barvy odemčených workers na desce (zamčené ani tvého právě přišlého nepočítej). Dostaneš tolik cocoa + 1.
-2. **Main action** (ne na Palace): zaplať 1 cocoa za každou barvu odemčených workers, které tu stály před tebou (i tvou, je-li tu jiný tvůj worker). Pak proveď efekt desky a power-up jednoho workeru na téže desce (při 3+ workers na desce dvakrát). Do počtu workers se počítá nejvýš 3.
-3. **Worship** (desky 1, 2, 3, 4, 7): worker jde na Worship space s klíčem a **zůstane zamčený**. Je-li tam cizí worker, zaplať 1 cocoa a odemkni ho. Pak vyber jedno: schopnost Worship space (u desek 2–4 krok na chrámu, u 7 na chrámu podle výběru, u Palace efekt Royal tile), **nebo** claim Discovery tile u Worship space (zaplať cenu z rohu), **nebo** obojí za +1 cocoa.
-4. **Místo normálního tahu** můžeš zdarma odemknout všechny své zamčené workers. Nebo je kdykoli v tahu odemkni za 3 cocoa.
+1. **Collect Cocoa:** Na kterékoli desce spočítej různé barvy odemčených workers na desce (zamčené ani tvého právě přišlého nepočítej). Dostaneš tolik cocoa + 1.
+2. **Main action:** Ne na Palace. Zaplať 1 cocoa za každou barvu odemčených workers, které tu stály před tebou (i tvou, je-li tu jiný tvůj worker). Pak proveď efekt desky a power-up jednoho workeru na téže desce (při 3+ workers na desce dvakrát). Do počtu workers se počítá nejvýš 3.
+3. **Worship:** Desky 1, 2, 3, 4, 7: worker jde na Worship space s klíčem a **zůstane zamčený**. Je-li tam cizí worker, zaplať 1 cocoa a odemkni ho. Pak vyber jedno: schopnost Worship space (u desek 2–4 krok na chrámu, u 7 na chrámu podle výběru, u Palace efekt Royal tile), **nebo** claim Discovery tile u Worship space (zaplať cenu z rohu), **nebo** obojí za +1 cocoa.
+4. **Odemknutí workers:** Místo normálního tahu můžeš zdarma odemknout všechny své zamčené workers. Nebo je kdykoli v tahu odemkni za 3 cocoa.
 
-🗣️ „Na konci tahu, pokud máte Last Player token, posunete světlý disc na Calendar o jedno políčko.“
+- **Calendar po tahu:** 🗣️ „Na konci tahu, pokud máte Last Player token, posunete světlý disc na Calendar o jedno políčko.“
 
-🔴 **Častá chyba:** Main action nejde brát jen kvůli power-upu. Musíš provést celý efekt (zaplatit, vzít surovinu atd.).
+- **Main action pro power-up:** 🔴 **Častá chyba:** Main action nejde brát jen kvůli power-upu. Musíš provést celý efekt (zaplatit, vzít surovinu atd.).
 
-🔴 **Častá chyba:** cenu Discovery tile platíš vždy, i když ho bereš z chrámu nebo z Avenue of the Dead.
+- **Cena Discovery tile:** 🔴 **Častá chyba:** cenu Discovery tile platíš vždy, i když ho bereš z chrámu nebo z Avenue of the Dead.
 
 ### Blok 4 · Osm desek
 
-- **Forest (2), Stone Quarry (3), Gold Deposits (4):** řádek podle počtu tvých odemčených workers na desce (včetně právě přišlého, nejvýš 3), sloupec podle síly tvého nejslabšího workera. V políčku najdeš suroviny, cocoa, VP nebo kroky na chrámech.
+- **Zisk surovin:** Forest (2), Stone Quarry (3), Gold Deposits (4): řádek podle počtu tvých odemčených workers na desce (včetně právě přišlého, nejvýš 3), sloupec podle síly tvého nejslabšího workera. V políčku najdeš suroviny, cocoa, VP nebo kroky na chrámech.
 - **Alchemy (5):** vezmi Technology tile (s 1 workerem jen z první řady; se 2+ z obou; výjimka: jediný worker se silou 4–5 smí vzít i z druhé řady, ale propadne mu power-up). Zaplať zlato z dlaždice, polož svůj Technology marker. Každý jiný hráč, který tuto Technology už má, dostane 3 VP. Pak krok na chrámu podle sloupce Technology.
 - **Nobles (6):** zaplať 2 dřeva, vezmi první Building zleva z Main Boardu a polož ho do první volné pozice řady podle počtu workers (1 = horní, 2 = střední, 3 = dolní). Získáš VP z přikryté pozice a krok na Avenue of the Dead.
 - **Decorations (7):** zaplať 3 zlata (2 workers −1, 3 workers −2), vyber Decoration tile a polož ho na Pyramid na označené místo (patra 1 až 4, vždy až po pokrytí pod sebou a předchozí Decoration; šipka míří ke středu). Za každou shodnou ikonu 1 VP, za červenou, zelenou či modrou ikonu navíc krok na stejném chrámu. Pak +3 VP a krok na Pyramid track.
@@ -146,47 +147,50 @@ Zdroje bodů (VP):
 ### Blok 5 · Chrámy a Discovery tiles
 
 - **Tři chrámy:** blue (suroviny, někdy i VP), red (VP, suroviny), green (cocoa). Každý má minor steps s odměnou, major steps s Discovery tile (vezmi ho **nebo** odměnu), předposlední krok s Temple Bonus tile a nejvyšší krok.
-- **Minor step:** hned dostaneš odměnu. **Major step:** vyber Discovery tile na kroku (zaplať jeho cenu), nebo odměnu. **Předposlední krok:** nic nedostaneš, jen odemkneš Temple Bonus tile (boduje se při poslední Eclipse). **Nejvyšší krok:** jen když tam nikdo jiný nestojí.
+- **Minor step:** hned dostaneš odměnu.
+- **Major step:** vyber Discovery tile na kroku (zaplať jeho cenu), nebo odměnu.
+- **Předposlední krok:** nic nedostaneš, jen odemkneš Temple Bonus tile (boduje se při poslední Eclipse).
+- **Nejvyšší krok:** jen když tam nikdo jiný nestojí.
 - **Discovery tiles:** jednorázové výhody (otočíš je rubem dolů, když je použiješ), nebo **masks**, které zůstávají lícem nahoru a boduje se s nimi při každé zbývající Eclipse.
 
 ### Blok 6 · Ascension, Calendar a Eclipse
 
-🗣️ „Když worker dosáhne síly 6, hned vystoupí: **Ascension**.“ Postup: krok na Avenue of the Dead (nejvýš 9) · kostka se vrátí do Palace (1) jako nový worker se silou 1 · vyber jednu odměnu z Ascension wheel: 5 VP, nebo 6 cocoa, nebo krok na libovolném chrámu, nebo za 3 cocoa dva kroky na chrámech (na dvou různých, nebo dvakrát na stejném), nebo (máš-li ve hře jen 3 workers) čtvrtý worker se silou 3 do Palace (1) a k tomu 2 cocoa · posuň světlý disc na Calendar o 1.
+- **Ascension:** 🗣️ „Když worker dosáhne síly 6, hned vystoupí: **Ascension**.“ Postup: krok na Avenue of the Dead (nejvýš 9) · kostka se vrátí do Palace (1) jako nový worker se silou 1 · vyber jednu odměnu z Ascension wheel: 5 VP, nebo 6 cocoa, nebo krok na libovolném chrámu, nebo za 3 cocoa dva kroky na chrámech (na dvou různých, nebo dvakrát na stejném), nebo (máš-li ve hře jen 3 workers) čtvrtý worker se silou 3 do Palace (1) a k tomu 2 cocoa · posuň světlý disc na Calendar o 1.
 
-🗣️ „Calendar ukazuje, kolik času zbývá do zatmění. Poslední hráč po svém tahu posune světlý disc. Když dojde k tmavému, dohraje se kolo a ještě jedno celé, a pak je **Eclipse**.“
+- **Calendar:** 🗣️ „Calendar ukazuje, kolik času zbývá do zatmění. Poslední hráč po svém tahu posune světlý disc. Když dojde k tmavému, dohraje se kolo a ještě jedno celé, a pak je **Eclipse**.“
 
-- Když světlý disc dojde k tmavému během tahu **Last Playera**: odehraje se ještě jedno celé kolo.
-- Když dojde během tahu **jiného hráče**: dohraje se současné kolo až po Last Playera a pak ještě jedno celé kolo.
+- **Tmavý disc u Last Playera:** Když světlý disc dojde k tmavému během tahu **Last Playera**: odehraje se ještě jedno celé kolo.
+- **Tmavý disc u jiného hráče:** Když dojde během tahu **jiného hráče**: dohraje se současné kolo až po Last Playera a pak ještě jedno celé kolo.
 
 **Eclipse, krok za krokem:**
 
-1. **Avenue of the Dead:** každý hráč dostane počet kroků × nejnižší viditelné číslo v řadě Buildings.
-2. **Pyramid:** nejdál vpředu na Pyramid track dostane 4 VP.
+1. **Eclipse za Avenue of the Dead:** každý hráč dostane počet kroků × nejnižší viditelné číslo v řadě Buildings.
+2. **Eclipse za Pyramid:** nejdál vpředu na Pyramid track dostane 4 VP.
 3. **Pyramid steps:** každý krok 4 / 3 / 2 VP (1. / 2. / 3. Eclipse). Pak všichni zpět na 0.
-4. **Masks:** sady různých masek 1 / 3 / 6 / 10 / 15 / 21 / 28 VP.
+4. **Eclipse za Masks:** sady různých masek 1 / 3 / 6 / 10 / 15 / 21 / 28 VP.
 5. **Salary:** 1 cocoa za worker, +1 za každého se silou 4–5. Co nezaplatíš, stojí 3 VP za cocoa (nikdy pod 0 VP).
-6. Po 1. a 2. Eclipse: světlý disc na 0, tmavý disc na novou pozici (2 hráči 9, pak 8; 3 hráči 10, pak 9; 4 hráči 11, pak 10); při 2–3 hráčích se pošlou neutrální workers.
-7. **Po 3. Eclipse (nebo po dostavění vrcholu Pyramid):** hráči s odemčenými Temple Bonus tiles je spočítají.
+6. **Mezi Eclipse:** Po 1. a 2. Eclipse: světlý disc na 0, tmavý disc na novou pozici (2 hráči 9, pak 8; 3 hráči 10, pak 9; 4 hráči 11, pak 10); při 2–3 hráčích se pošlou neutrální workers (kostky barvy, za kterou nikdo nehraje).
+7. **Po poslední Eclipse:** Po 3. Eclipse (nebo po dostavění vrcholu Pyramid) hráči s odemčenými Temple Bonus tiles je spočítají.
 
-🗣️ „Po třetí Eclipse, nebo když někdo dostaví vrchol Pyramid, hra končí. Vyhrává víc bodů. Při shodě víc cocoa, pak nižší Player Order token.“
+- **Konec a vítěz:** 🗣️ „Po třetí Eclipse, nebo když někdo dostaví vrchol Pyramid, hra končí. Vyhrává víc bodů. Při shodě víc cocoa, pak nižší Player Order token.“
 
-🔴 **Častá chyba:** zapomenout, že po první Eclipse se Pyramid track nuluje a že Salary se platí každou Eclipse.
+- **Nulování a Salary:** 🔴 **Častá chyba:** zapomenout, že po první Eclipse se Pyramid track nuluje a že Salary se platí každou Eclipse.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 7 · Konec hry
 
-- Hra končí po **třetí Eclipse**, nebo když někdo položí **vrchol Pyramid** (4. patro): ten hráč okamžitě posune světlý disc na tmavý a tím spustí poslední Eclipse. Pravidla odkazují na běžný postup, takže se nejspíš i tady dohraje kolo a ještě jedno celé kolo (podle toho, kdo disc posunul, viz Blok 6). ❓ [ověřit] pravidla to výslovně nepíšou.
-- Pak se vyhodnotí Temple Bonus tiles (každý hráč jen ty, které odemkl na předposledním či nejvyšším kroku chrámu).
-- Vyhrává nejvíc VP. Remíza: víc cocoa, jinak nižší číslo na Player Order tokenu.
+- **Konec hry:** Hra končí po **třetí Eclipse**, nebo když někdo položí **vrchol Pyramid** (4. patro): ten hráč okamžitě posune světlý disc na tmavý a tím spustí poslední Eclipse. Pravidla odkazují na běžný postup, takže se nejspíš i tady dohraje kolo a ještě jedno celé kolo (podle toho, kdo disc posunul, viz Calendar). ❓ [ověřit] pravidla to výslovně nepíšou.
+- **Vyhodnocení Temple Bonus:** Po poslední Eclipse se vyhodnotí Temple Bonus tiles (každý hráč jen ty, které odemkl na předposledním či nejvyšším kroku chrámu).
+- **Vítěz a remíza:** Vyhrává nejvíc VP. Remíza: víc cocoa, jinak nižší číslo na Player Order tokenu.
 
 ### Co vysvětlit až během hry
 
-- Odemknutí workeru nezdarma: 3 cocoa i když ne všechny jsou zamčené.
-- Royal tiles na Palace (1): každá má vlastní schopnost podle síly zamčeného workeru.
-- Technology tiles a Starting tiles: ongoing efekty (Příloha pravidel).
-- Variant: Starting tiles se mohou draftovat (6 / 8 / 10 tiles při 2 / 3 / 4 hráčích); „cutthroat“ varianta s okamžitou Eclipse.
-- Sólo: Teotibot (viz Příprava).
+- **Placené odemknutí:** Odemknutí workeru nezdarma: 3 cocoa i když ne všechny jsou zamčené.
+- **Schopnosti Royal tiles:** Royal tiles na Palace (1): každá má vlastní schopnost podle síly zamčeného workeru.
+- **Ongoing efekty dlaždic:** Technology tiles a Starting tiles: ongoing efekty; co která dělá, najdeš v příloze pravidel.
+- **Varianty:** Variant: Starting tiles se mohou draftovat (6 / 8 / 10 tiles při 2 / 3 / 4 hráčích); „cutthroat“ varianta s okamžitou Eclipse.
+- **Sólo s Teotibotem:** Sám hraješ proti automatu Teotibot. Jeho přípravu a tahy najdeš v záložce Příprava.
 
 ### Tah v jednom obrázku
 
@@ -208,9 +212,9 @@ Obsah obrázku:
 
 **Kdy je zapojit:** až po 2–3 hrách základu. Vydavatel doporučuje začít jedním či dvěma moduly.
 
-**Shadow of Xitle** (10 Technology tiles a 10 Starting tiles): přidej je k základním dlaždicím do stejných kategorií, nic dalšího se nemění. Hodí se hned, jakmile znáš základ (je to nejjednodušší rozšíření). Při konfliktu mají pravidla rozšíření přednost před základem. Zahrnuje např. tile, které dává 4 VP, když jsi odemkl workers, nebo které umožňuje pohyb workeru o 1 zpět.
+- **Přidání Shadow of Xitle:** Shadow of Xitle (10 Technology tiles a 10 Starting tiles): přidej je k základním dlaždicím do stejných kategorií, nic dalšího se nemění. Hodí se hned, jakmile znáš základ (je to nejjednodušší rozšíření). Při konfliktu mají pravidla rozšíření přednost před základem. Zahrnuje např. tile, které dává 4 VP, když jsi odemkl workers, nebo které umožňuje pohyb workeru o 1 zpět.
 
-**Late Preclassic Period** (modulární, 5 modulů, lze použít samostatně nebo spolu):
+- **Moduly Late Preclassic:** Late Preclassic Period: modulární, 5 modulů, lze použít samostatně nebo spolu.
 
 1. **Priests and Priestesses:** po výběru Starting tiles dostane každý 2 tiles a jednu si nechá; ongoing schopnost.
 2. **Height of Development:** orange temple na vlastní desce, nová deska Nobles (6) s Worship space, Special Ability kroky.
@@ -218,9 +222,9 @@ Obsah obrázku:
 4. **Architecture:** deska Architecture (7) místo Decorations (7).
 5. **Development:** deska Development (8) na Construction (8).
 
-Teotibot je upravený i pro Priests and Priestesses a Height of Development. Počet hráčů rozšíření nemění. ❓ [ověřit]
+- **Teotibot s rozšířením:** Teotibot je upravený i pro Priests and Priestesses a Height of Development. Počet hráčů rozšíření nemění. ❓ [ověřit]
 
-**Doporučené pořadí:** základ → + Shadow of Xitle → + jeden modul Late Preclassic (např. Priests and Priestesses) → další moduly postupně.
+- **Doporučené pořadí:** základ → + Shadow of Xitle → + jeden modul Late Preclassic (např. Priests and Priestesses) → další moduly postupně.
 
 ---
 

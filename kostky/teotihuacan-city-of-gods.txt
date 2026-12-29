@@ -1,0 +1,98 @@
+# Teotihuacan: City of Gods: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+T = 1 · Tah
+A = 2 · Ascension
+C = 3 · Calendar
+E = 4 · Eclipse
+K = Konec hry
+
+## Čím: Co řeším
+W = Workers a tahy
+S = Cocoa a suroviny
+P = Pyramid
+N = Avenue of the Dead
+C = Chrámy
+D = Dlaždice a masks
+L = Calendar
+B = Vítězné body
+- = Průběh hry
+
+## Kdo: Kdo hraje | Kdo hraje
+H = Hráč
+R = Teotibot | SO
+
+## Rozšíření
+SO = Sólo
+SX = Shadow of Xitle
+LP = Late Preclassic Period
+
+## Pravidla
+Téma hry: 0 | P N C | H
+Cíl hry: E K | B L | H
+Body z Pyramid: T E | P B | H
+Body z Avenue of the Dead: T E | N B | H
+Body z Temples: T K | C S B | H
+Body z Masks: E | D B | H
+Body z Technology: T | D B | H
+Cesty k vítězství: T | P C N D | H
+Příprava stolu: 0 | D L | H
+Kostky hráče: 0 | W | H
+Okruh a workers: T | W | H
+Surovinové desky: T | S | H
+Směnné desky: T | S P N D | H
+Deska bez Main action: T | S D | H
+Platidlo cocoa: T | S W | H
+Síla workera: T A | W S | H
+Tah: T | W | H
+Collect Cocoa: T | S W | H
+Main action: T | W S | H
+Worship: T | W C D S | H
+Odemknutí workers: T | W S | H
+Placené odemknutí: T | W S | H
+Calendar po tahu: T C | L | H
+Main action pro power-up: T | W | H
+Zisk surovin: T | S W C B | H
+Alchemy (5): T | D S C | H
+Nobles (6): T | N S B | H
+Decorations (7): T | P D S C B | H
+Construction (8): T | P S C B | H
+Palace (1): T | D S | H
+Tři chrámy: T | C S B D | H
+Minor step: T | C | H
+Major step: T | C D | H
+Předposlední krok: T K | C D | H
+Nejvyšší krok: T | C | H
+Discovery tiles: T E | D B | H
+Cena Discovery tile: T | D C N | H
+Schopnosti Royal tiles: T | D W | H
+Ongoing efekty dlaždic: 0 T | D | H
+Ascension: A | W N C S B L | H
+Calendar: C | L | H
+Tmavý disc u Last Playera: C | L | H
+Tmavý disc u jiného hráče: C | L | H
+Eclipse za Avenue of the Dead: E | N B | H
+Eclipse za Pyramid: E | P B | H
+Pyramid steps: E | P B | H
+Eclipse za Masks: E | D B | H
+Salary: E | S W B | H
+Mezi Eclipse: E | L W | H
+Nulování a Salary: E | P S | H
+Konec hry: K | L P | H
+Po poslední Eclipse: E K | C D B | H
+Vyhodnocení Temple Bonus: K | C D B | H
+Vítěz a remíza: K | B S | H
+Konec a vítěz: K | B S P L | H
+Varianty: 0 | D L | H
+Sólo s Teotibotem: 0 | W | H R | SO
+Přidání Shadow of Xitle: 0 | D B W | H | SX
+Moduly Late Preclassic: 0 | - | H | LP
+Priests and Priestesses: 0 T | D | H | LP
+Height of Development: T | C N | H | LP
+Seasons of Progress: E | S P L | H | LP
+Architecture: T | P D | H | LP
+Development: T | P | H | LP
+Teotibot s rozšířením: 0 | D C | R | SO LP
+Doporučené pořadí: 0 | D | H | SX LP

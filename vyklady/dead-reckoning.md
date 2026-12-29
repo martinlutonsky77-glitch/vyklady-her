@@ -255,7 +255,7 @@ Karty dávají symboly, Sails pohyb, na místě se ovládá, obchoduje a bojuje;
 - **Flags of the Old World:** **Flags of the Old World (Vlajky Starého světa)** – jde přidat do jakékoli hry:
   - **Favor:** 2 desky říší s ukazateli **Favor (přízeň)**; Favor získáš obchodem v Harboru, vylepšeními a bitvami s obchodními loděmi říší.
   - **Prime Cargo (vzácný náklad):** žetony lícem dolů na moři a ostrovech; nejdřív je odkryješ, pak naložíš a použiješ nebo vyměníš za odměnu.
-  - **Kaperky:** **Letters of Marque (kaperky)** na vrcholu Favor dávají trvalé schopnosti a dají se přebrat. Achievement říše = 5 bodů.
+  - **Kaperky:** **Letters of Marque (kaperky)** na vrcholu Favor dávají trvalé schopnosti a dají se přebrat. **Achievement říše:** když tvůj ukazatel nejvyššího Favor dojde na poslední pole stupnice říše, polož tam značku Achievement; na konci hry má hodnotu 5 vítězných bodů (tak to píšou pravidla rozšíření, i když se jinak sčítají mince).
   - **Explorer:** Nový Sailor **Explorer (průzkumník)** do každého balíčku.
 - **Changing Tides:** **Sága Changing Tides** vyžaduje Flags of the Old World.
 - **Pátý Achievement:** Volitelně: konec hry až při 5. Achievement.
