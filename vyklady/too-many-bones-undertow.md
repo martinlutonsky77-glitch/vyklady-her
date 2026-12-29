@@ -166,18 +166,18 @@ Výklad na 15–20 minut. Styl: cíl a hodiny (dny proti Tyrantovi – tyranovi)
 
 🔧 **0. Příprava stolu**
 
-- Battle Mat (bojová podložka) doprostřed. Vyber **Tyranta**: karta, žeton a kostka vlevo od Battle Mat. První hra: Tyrant s nejmenším počtem dní.
-- **Day Counter (počítadlo dní)** pod Tyranta, žeton na Den 1.
-- **Balíček Encounter (setkání):** obecné Encounters pro 2+ hrdiny, sólové pro 1. Lizni tolik karet, kolik má Tyrant dní **mínus 3**, přidej 1–3 Encounters tohoto Tyranta a zamíchej. Navrch zvláštní Encounters 001, 002, 003 (v tomto pořadí). Tohle platí pro základní hru, Undertow má vlastní přípravu (viz Undertow níže).
-- **Loot (kořist)** a **Trove Loot (truhly)** zamíchej zvlášť vpravo, vedle 4 kostky zámků.
+- **Volba Tyranta:** Battle Mat (bojová podložka) doprostřed. Vyber **Tyranta**: karta, žeton a kostka vlevo od Battle Mat. První hra: Tyrant s nejmenším počtem dní.
+- **Umístění počítadla dní:** **Day Counter (počítadlo dní)** pod Tyranta, žeton na Den 1.
+- **Balíček Encounter (setkání):** obecné Encounters pro 2+ hrdiny, sólové pro 1. Lizni tolik karet, kolik má Tyrant dní **mínus 3**, přidej 1–3 Encounters tohoto Tyranta a zamíchej. Navrch zvláštní Encounters 001, 002, 003 (v tomto pořadí). Tohle platí pro základní hru, Undertow má vlastní přípravu.
+- **Balíčky kořisti:** **Loot (kořist)** a **Trove Loot (truhly)** zamíchej zvlášť vpravo, vedle 4 kostky zámků.
 - **Baddies (záporáci):** podle karty Tyranta tři hromádky lícem dolů – za 1, 5 a 20 bodů.
-- Každý hráč: deska Gearloc (hrdina), žeton hrdiny se žetony životů pod ním, kostka iniciativy, kostky vlastností. Zakroužkované dovednosti na listu jsou aktivní od začátku. Zvol **vedoucího výpravy** (rozhoduje remízy).
-- Společné kostky útoku, obrany a efektů, k6, 4 označení Lane (pruhů), 4 kostky iniciativy Baddies, kostka kol na K1.
-- Obtížnost: **Adventurer (dobrodruh)** = +2 životy a +1 Training Point (tréninkový bod) před 1. dnem. Na první hru ideální.
+- **Výbava hráče:** Každý hráč: deska Gearloc (hrdina), žeton hrdiny se žetony životů pod ním, kostka iniciativy, kostky vlastností. Zakroužkované dovednosti na listu jsou aktivní od začátku. Zvol **vedoucího výpravy** (rozhoduje remízy).
+- **Společné komponenty:** Společné kostky útoku, obrany a efektů, k6, 4 označení Lane (pruhů), 4 kostky iniciativy Baddies, kostka kol na K1.
+- **Obtížnost:** Obtížnost: **Adventurer (dobrodruh)** = +2 životy a +1 Training Point (tréninkový bod) před 1. dnem. Na první hru ideální.
 
 **1. Úvod**
 
-🗣️ „Jste Gearloci – malí hrdinové se svými kostkami. Máte omezený počet dní na to, abyste posbírali dost slávy a porazili Tyranta. Každý den jeden Encounter, často souboj. Hrdinové rostou: dostávají trénink a další kostky dovedností.“
+- **Úvod:** 🗣️ „Jste Gearloci – malí hrdinové se svými kostkami. Máte omezený počet dní na to, abyste posbírali dost slávy a porazili Tyranta. Každý den jeden Encounter, často souboj. Hrdinové rostou: dostávají trénink a další kostky dovedností.“
 
 **2. Cíl, den a Encounter (blok 1)**
 
@@ -188,7 +188,7 @@ Výklad na 15–20 minut. Styl: cíl a hodiny (dny proti Tyrantovi – tyranovi)
   - **Encounter:** přečti kartu, vyber možnost. Souboj je třeba vyhrát, mírová volba uspěje sama.
   - **Odměny:** jen při úspěchu – Loot, Training Points (TB), Trove Loot, Progress Points.
   - **Recovery (zotavení):** výměna Loot, jeden pokus o zámek a každý hrdina jednu volbu: **odpočinek** (plné životy), **hledání lepší kořisti**, nebo **průzkum** (odhalí Baddie).
-- Prohraný Encounter = žádné odměny, rovnou Recovery. Den běží dál.
+- **Prohraný Encounter:** Prohraný Encounter = žádné odměny, rovnou Recovery. Den běží dál.
 
 ⏸️ *Pauza na otázky.*
 
@@ -198,7 +198,7 @@ Výklad na 15–20 minut. Styl: cíl a hodiny (dny proti Tyrantovi – tyranovi)
 - **Battle Queue (bojová fronta):** dražší Baddies navrch. Na Battle Mat nejvýš **4**, zbytek čeká a doplňuje se na konci kola.
 - **Iniciativa:** hrdinové hodí svou kostkou iniciativy, Baddies mají svou hodnotu. Hraje se od nejvyšší.
 - **Tah hrdiny:** Dex (obratnost) = kolik kostek celkem hodíš **a** kolik políček ujdeš. Nejdřív pohyb (1 Dex za pole, ne šikmo), pak cíl, pak hod zbytkem Dex: kostky útoku, obrany a dovedností dohromady.
-- **Obrana** zůstává ležet a chytá zásahy, dokud ji něco nesundá. Ležící obrana ubírá, kolik kostek obrany smíš házet znovu.
+- **Ležící obrana:** **Obrana** zůstává ležet a chytá zásahy, dokud ji něco nesundá. Ležící obrana ubírá, kolik kostek obrany smíš házet znovu.
 - **Bones (kosti):** strana kostky se symbolem Bones. Dáváš je do **Backup Plan (záložní plán, ZP)** – nejvýš 5. Za ně jednou za tah použiješ dovednost z Backup Planu.
 - **Blízko / dálka:** hrdina na blízko útočí jen na sousedící, hrdina na dálku na kohokoli na Battle Mat.
 - **Fatigue (únava):** od 6. kola každá jednotka na začátku kola ztrácí 1 život, obrana nepomůže.
@@ -210,7 +210,7 @@ Výklad na 15–20 minut. Styl: cíl a hodiny (dny proti Tyrantovi – tyranovi)
 
 - **Training Point:** jeden pokus zlepšit vlastnost nebo dovednost. Dovednost, životy a Dex uspějí vždy.
 - **Útok a obrana se trénují hodem:** hodíš tolik kostek, kolik máš útoku (obrany). Útok uspěje bez jediného Bones; u obrany smíš Bones jednou přehodit. Neúspěch = bod použij jinde.
-- Hodnota vlastnosti nemůže přesáhnout 6.
+- **Strop vlastnosti:** Hodnota vlastnosti nemůže přesáhnout 6.
 - **Loot:** každý hrdina nejvýš **4 místa** (těžká věc = 3 místa). Trove Loot se otevře až po třech vyřešených zámcích.
 - **Innate (vrozená schopnost):** každý Gearloc má svou; za 6 Bones v Backup Planu ji vylepšíš.
 
@@ -222,8 +222,8 @@ Výklad na 15–20 minut. Styl: cíl a hodiny (dny proti Tyrantovi – tyranovi)
 
 **Konec hry**
 
-- Výhra: porazíte Tyranta v jeho limitu dní. Prohraný souboj s Tyrantem lze opakovat, pokud zbývají dny.
-- Prohra: dny dojdou a Tyrant stojí.
+- **Souboj s Tyrantem:** Výhra: porazíte Tyranta v jeho limitu dní. Prohraný souboj s Tyrantem lze opakovat, pokud zbývají dny.
+- **Dny dojdou:** Prohra: dny dojdou a Tyrant stojí.
 
 **Shrnutí (20 s)**
 
@@ -231,10 +231,10 @@ Výklad na 15–20 minut. Styl: cíl a hodiny (dny proti Tyrantovi – tyranovi)
 
 **Až během hry**
 
-- Efekty (jed, oslabení, omráčení…): na jednotce jen jeden od každého druhu, nový nahradí starý.
-- True Damage (pravé zranění) ignoruje obranu.
-- Knockout: hrdina zmizí z podložky, kostky se mu smažou, Loot zůstává.
-- Dovednostní kostky jsou jednou za souboj; po vyhraném souboji se vrátí.
+- **Efekty:** Efekty (jed, oslabení, omráčení…): na jednotce jen jeden od každého druhu, nový nahradí starý.
+- **True Damage:** True Damage (pravé zranění) ignoruje obranu.
+- **Knockout:** Knockout: hrdina zmizí z podložky, kostky se mu smažou, Loot zůstává.
+- **Dovednostní kostky:** Dovednostní kostky jsou jednou za souboj; po vyhraném souboji se vrátí.
 
 **Malý slovníček:**
 
@@ -247,59 +247,59 @@ Výklad na 15–20 minut. Styl: cíl a hodiny (dny proti Tyrantovi – tyranovi)
 
 [[obrázek too-many-bones-undertow-2: Den ve čtyřech fázích · souboj a tyran]]
 
-Každý den jeden Encounter; s dostatkem Progress Points přijde místo něj Tyrant.
+- **Kostra dne:** Den má čtyři fáze: Nový den, Encounter, Odměny, Recovery. Každý den jeden Encounter; s dostatkem Progress Points přijde místo něj Tyrant.
 
 ## Rozšíření
 
-🔧 Doporučení: první hru se základem (nebo jen s Undertow), rozšíření přidávej postupně. Pravidla jsou stejná, mění se hlavně obsah balíčků.
+- **Kdy přidávat rozšíření:** 🔧 Doporučení: první hru se základem (nebo jen s Undertow), rozšíření přidávej postupně. Rozšíření pravidla nemění, mění se hlavně obsah balíčků.
 
 **40 Days in Daelore (40 dní v Daeloru)**
 
-- 40 nových Encounters: 24 obecných, 12 sólových a 4 Tyrantovy a zvláštní, plus 15 nových Baddies.
-- Encounters zamíchej do příslušných balíčků, Baddies do hromádek podle typu na kartě Tyranta.
+- **Obsah Daelore:** 40 Days in Daelore přidává 40 nových Encounters: 24 obecných, 12 sólových a 4 Tyrantovy a zvláštní, plus 15 nových Baddies.
+- **Zamíchání Daelore:** Encounters z Daelore zamíchej do příslušných balíčků, Baddies do hromádek podle typu na kartě Tyranta.
 - ❓ Popis vydavatele žádný vlastní kampaňový režim neuvádí (jen nové Encounters a Baddies), ověř v přiložených pravidlech **\[ověřit\]**.
 
 **Age of Tyranny (Věk tyranie)**
 
-- Nepřidává nové Tyranty, ale **režim kampaně**: spojuje několik her za sebou s cílem porazit všech 7 Tyrantů.
-- Obsah: 25 karet Boon/Scar (výhody a jizvy), 21 karet Encounter pro dny 1–3, 10 karet kampaně, 7 karet epilogu, 20 žetonů a 3 kostky Scar, Snapshot Mat (podložka na uložení postupu) a krabičky.
-- Každá hra je jedno dobrodružství. Karta kampaně určí jeho zvláštní efekt, Scars, Tyranta, počet potřebných Progress Points a dní a co si smíte přenést dál (natrénované kostky a Loot).
-- Když Tyranta nestihnete porazit v limitu dní, kampaň končí prohrou. Po každém KO celé skupiny si líznete Boon.
-- Karty Encounter pro dny 1–3 jdou použít i mimo kampaň.
+- **Režim kampaně:** Age of Tyranny nepřidává nové Tyranty, ale **režim kampaně**: spojuje několik her za sebou s cílem porazit všech 7 Tyrantů.
+- **Obsah Age of Tyranny:** 25 karet Boon/Scar (výhody a jizvy), 21 karet Encounter pro dny 1–3, 10 karet kampaně, 7 karet epilogu, 20 žetonů a 3 kostky Scar, Snapshot Mat (podložka na uložení postupu) a krabičky.
+- **Karta kampaně:** V kampani Age of Tyranny je každá hra jedno dobrodružství. Karta kampaně určí jeho zvláštní efekt, Scars, Tyranta, počet potřebných Progress Points a dní a co si smíte přenést dál (natrénované kostky a Loot).
+- **Prohra kampaně:** Když Tyranta nestihnete porazit v limitu dní, kampaň končí prohrou. Po každém Knockoutu celé skupiny si líznete Boon.
+- **Encounters mimo kampaň:** Karty Encounter pro dny 1–3 jdou použít i mimo kampaň.
 
 **Splice & Dice**
 
-- 30 nových Baddies (většina s více typy) a 5 nových Tyrantů pro zkušené.
-- **Build-A-Tyrant (postav si tyrana):** Tyranta složíš z Baddies všech krabic v průběhu běžné hry.
-- **Nobulous Apprenticeship Program (Nobulousovo učňovství):** samostatná kooperativní minihra v laboratoři – vytvořeného Tyranta pak přeneseš do další hry. Uloží se na blok Tyrantů.
-- Funguje se základem i s Undertow.
+- **Nové příšery a tyrani:** Splice & Dice přidává 30 nových Baddies (většina s více typy) a 5 nových Tyrantů pro zkušené.
+- **Build-A-Tyrant:** **Build-A-Tyrant (postav si tyrana):** Tyranta složíš z Baddies všech krabic v průběhu běžné hry.
+- **Učňovská minihra:** **Nobulous Apprenticeship Program (Nobulousovo učňovství):** samostatná kooperativní minihra v laboratoři – vytvořeného Tyranta pak přeneseš do další hry. Uloží se na blok Tyrantů.
+- **Kompatibilita Splice & Dice:** Splice & Dice funguje se základem i s Undertow.
 
 **Další Gearloci**
 
-- Každý má vlastní desku, žeton, kostky a list s dovednostmi – zapojí se bez úprav pravidel.
-- 💡 Napovídej: nováčkům dávej jednodušší Gearlocy ze základu. Složitější hrdinové (často ti z doplňků) se hodí až pro druhou hru.
+- **Noví hrdinové:** Každý další Gearloc má vlastní desku, žeton, kostky a list s dovednostmi – zapojí se bez úprav pravidel.
+- **Hrdinové pro nováčky:** 💡 Napovídej: nováčkům dávej jednodušší Gearlocy ze základu. Složitější hrdinové (často ti z doplňků) se hodí až pro druhou hru.
 
 **Unbreakable a Trove Chest**
 
-- **Unbreakable** je samostatná hra ze stejného světa (výprava z vězení); kombinuje se se základem i Undertow. Její pravidla výslovně dovolují zařadit do kampaně Tyranta z Undertow nebo ze základu a vydavatel uvádí, že obsah jde míchat napříč řadou. ❓ Zda jdou bez omezení míchat i Baddies a Encounters, ověř **\[ověřit\]**.
+- **Unbreakable:** **Unbreakable** je samostatná hra ze stejného světa (výprava z vězení); kombinuje se se základem i Undertow. Její pravidla výslovně dovolují zařadit do kampaně Tyranta z Undertow nebo ze základu a vydavatel uvádí, že obsah jde míchat napříč řadou. ❓ Zda jdou bez omezení míchat i Baddies a Encounters, ověř **\[ověřit\]**.
 - **Trove Chest** je úložný box, pravidla nemění.
 
 ## Undertow
 
-Samostatná hra (nepotřebuje základ) se stejnými pravidly a novým obsahem; dá se se základem míchat.
+- **Samostatná hra:** Samostatná hra (nepotřebuje základ) se stejnými pravidly a novým obsahem; dá se se základem míchat.
 
-- **Noví Baddies:** Krellnové (za 3 body, jen ve vodních soubojích) a Mechové (za 3 body, jen na souši). Oba jsou imunní vůči jedu, oslabení, zastrašení, omráčení, krvácení i Fatigue.
-- **Vodní souboje na voru:** Krellnové útočí na pozice voru a vytvářejí **Wreckage (trosky)**. 🔴 **Častá chyba:** zapomenout, že **pátý žeton Wreckage** končí souboj neúspěchem.
-- **Příprava Encounters:** karet tolik, kolik má Tyrant dní **mínus 2** (ne mínus 3), navrch jen dva zvláštní Encounters: náhodný z 001–004 pro 1. den a pod něj náhodný z 005–008 pro 2. den. Od 3. dne lízáš z běžného balíčku.
-- **Kampaň:** 3 Tyranti za sebou v 18 dnech – Barnacle (5 Progress Points), náhodně Goblin Queen / Vol'Kesh / Kollossum (3), nakonec Nobulous (4). 7 kampaňových karet, 5 karet epilogu.
-- **Dangerous Darts (nebezpečné šipky):** kostkový duel u některých Encounters.
-- **Abominace:** hratelný hybrid hrdiny a Tyranta, odemkne ho jeden zvláštní Encounter.
-- 2 noví Gearloci, Duster a Stanza, a 1 společník, vlk Nightshade.
+- **Noví Baddies:** **Noví Baddies:** Krellnové (za 3 body, jen ve vodních soubojích) a Mechové (za 3 body, jen na souši). Oba jsou imunní vůči jedu, oslabení, zastrašení, omráčení, krvácení i Fatigue.
+- **Souboje na voru:** **Vodní souboje na voru:** Krellnové útočí na pozice voru a vytvářejí **Wreckage (trosky)**. 🔴 **Častá chyba:** zapomenout, že **pátý žeton Wreckage** končí souboj neúspěchem.
+- **Příprava Encounters:** **Příprava Encounters:** karet tolik, kolik má Tyrant dní **mínus 2** (ne mínus 3), navrch jen dva zvláštní Encounters: náhodný z 001–004 pro 1. den a pod něj náhodný z 005–008 pro 2. den. Od 3. dne lízáš z běžného balíčku.
+- **Kampaň Undertow:** **Kampaň:** 3 Tyranti za sebou v 18 dnech – Barnacle (5 Progress Points), náhodně Goblin Queen / Vol'Kesh / Kollossum (3), nakonec Nobulous (4). 7 kampaňových karet, 5 karet epilogu.
+- **Dangerous Darts:** **Dangerous Darts (nebezpečné šipky):** kostkový duel u některých Encounters.
+- **Abominace:** **Abominace:** hratelný hybrid hrdiny a Tyranta, odemkne ho jeden zvláštní Encounter.
+- **Gearloci a společník:** 2 noví Gearloci, Duster a Stanza, a 1 společník, vlk Nightshade.
 
 ## Sólo hra
 
-- Sólo = **jeden Gearloc** a **sólový balíček Encounters** místo obecného. Ostatní pravidla jsou stejná.
-- Body Baddies = den × 1 – souboje jsou menší, ale nikdo tě nezachrání.
-- 💡 Napovídej: hodně hráčů hraje sólo za **dva Gearlocy** s obecným balíčkem. Je to standardní hra pro 2, jen ji řídíš sám – na učení přehlednější než pravé sólo.
-- Obtížnost Adventurer (+2 životy, +1 Training Point) se na první sólo hodí víc než ve skupině.
-- 🔴 **Častá chyba:** v sólu podceňovat Recovery. Jeden hrdina nemá nikoho, kdo by ho kryl – odpočinek (plné životy) je často lepší než průzkum.
+- **Sólo sestava:** Sólo = **jeden Gearloc** a **sólový balíček Encounters** místo obecného. Ostatní pravidla jsou stejná.
+- **Body Baddies v sólu:** Body Baddies = den × 1 – souboje jsou menší, ale nikdo tě nezachrání.
+- **Dva Gearlocové:** 💡 Napovídej: hodně hráčů hraje sólo za **dva Gearlocy** s obecným balíčkem. Je to standardní hra pro 2, jen ji řídíš sám – na učení přehlednější než pravé sólo.
+- **Obtížnost v sólu:** Obtížnost Adventurer (+2 životy, +1 Training Point) se na první sólo hodí víc než ve skupině.
+- **Recovery v sólu:** 🔴 **Častá chyba:** v sólu podceňovat Recovery. Jeden hrdina nemá nikoho, kdo by ho kryl – odpočinek (plné životy) je často lepší než průzkum.

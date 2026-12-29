@@ -1,0 +1,105 @@
+# HEXplore It: The Domain of Mirza Noctis: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a hrdina
+Cíl hry: –
+Blood Pool = Blood Pool roste: Cíl hry
+Životní hodnoty: –
+Akce hrdiny: Životní hodnoty
+Tři Skills: –
+Hod na Skill: Tři Skills
+Race a Role: Akce hrdiny, Tři Skills
+
+## Příprava stolu
+Mapa: Cíl hry
+Day bar a Night bar = Day bar a Night bar (lišta dne a lišta noci): Mapa
+Balíčky na místa: Mapa
+Rune Stones na mapě: Mapa
+Každý hrdina: Race a Role, Životní hodnoty
+Společné kostky: Hod na Skill
+Počáteční Gold a Food: Race a Role
+Startovní Village = Startovní Village (vesnice): Počáteční Gold a Food, Společné kostky
+
+## Kolo a pohyb
+Day nebo Night: Day bar a Night bar
+Movement = Movement (pohyb): Day nebo Night
+Normal: Movement, Hod na Skill
+Cautious: Movement
+Camp: Movement, Životní hodnoty
+Reckless: Normal
+Villain Action Modifier: Normal, Cautious, Camp, Reckless
+Okraj mapy a překážky: Movement, Mapa
+
+## Skills a okolnosti
+Skills: Movement, Hod na Skill, Každý hrdina
+Navigate: Skills, Movement
+Explore: Skills
+Survival: Skills, Počáteční Gold a Food
+Circumstance = Circumstance (okolnost): Day nebo Night, Společné kostky
+Event = Event (událost): Movement
+
+## Fáze padoucha
+Villain = Villain (fáze padoucha): Blood Pool, Villain Action Modifier
+Výsledky tabulky Villain: Villain
+Desolate Village: Výsledky tabulky Villain
+Časté opomenutí = Circumstance a Villain: Circumstance, Villain
+
+## Souboj
+Kola souboje: Akce hrdiny
+Declaration = Declaration (vyhlášení): Kola souboje
+Opponent = Opponent (soupeř): Declaration
+Resolution = Resolution (vyhodnocení): Opponent, Životní hodnoty
+Target dice = Target dice (kostky cíle): Opponent
+Předmět při Defend: Declaration
+Aegis = Aegis (ochranný štít): Resolution
+Influence = Influence (vliv): Resolution
+Outlast = Outlast (vydržet): Resolution, Hod na Skill
+Flee = Flee (útěk): Declaration, Navigate
+Bribe = Bribe (podplacení): Opponent
+Odměny ze souboje: Resolution, Target dice
+Game Difficulty = Game Difficulty (obtížnost hry): Odměny ze souboje
+Cesty do souboje: Circumstance, Event, Kola souboje
+
+## Runes a místa
+Runes: Cíl hry
+Village: Event, Runes
+Souboj s Collectors: Village, Kola souboje, Day nebo Night
+Monastery: Event, Runes, Životní hodnoty
+Crypt: Event, Runes
+Investigation: Event, Hod na Skill, Runes
+Clues: Investigation, Circumstance
+Boss: Event, Opponent
+Prodej Runes: Village, Blood Pool
+Gear Upgrade: Monastery, Crypt
+Kde koupit Gear Upgrades: Gear Upgrade
+Karta Power Up: Monastery, Crypt
+
+## Zranění a smrt
+Kritické zranění: Camp, Race a Role
+Smrt: Životní hodnoty, Kritické zranění
+Keepsake po smrti: Smrt, Každý hrdina, Akce hrdiny
+Greater Aspect: Keepsake po smrti
+Nový hrdina: Smrt, Karta Power Up
+
+## Dungeon a konec hry
+Vstup do Dungeon: Crypt, Movement
+Time v Dungeon: Vstup do Dungeon, Tři Skills
+Karty Dungeon: Time v Dungeon, Runes
+Rest: Time v Dungeon
+Východ z Dungeon: Vstup do Dungeon, Crypt
+Konec hry: Blood Pool, Boss
+
+## Sólo a herní styly
+Dva hrdinové = Dva hrdinové (Multiple Heroes): Skills, Investigation
+Jeden hrdina = Jeden hrdina (One Hero): Declaration, Investigation
+Těžký sólo hrdina: Jeden hrdina
+Quick Play a Marathon: Game Difficulty, Konec hry
+Další Play Styles: Konec hry, Boss
+
+## Rozšíření a další díly
+Expansion: Race a Role, Runes
+Breach: Blood Pool, Konec hry
+Living Card Deck: Day bar a Night bar, Investigation
+Spojení s díly I až III: Konec hry

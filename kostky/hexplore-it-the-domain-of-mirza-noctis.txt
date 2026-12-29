@@ -1,0 +1,125 @@
+# HEXplore It: The Domain of Mirza Noctis: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+P = Příprava hry
+1 = 1 · Movement
+2 = 2 · Skills
+3 = 3 · Circumstance
+4 = 4 · Event
+5 = 5 · Villain
+B = Souboj
+K = Konec hry
+
+## Čím: Co řeším
+H = Hrdina a Vitals
+D = Kostky a testy
+M = Mapa a pohyb
+C = Karty
+B = Souboj
+R = Runes a odměny
+G = Gold a nákupy
+V = Blood Pool a Collectors
+
+## Kdo: Koho se to týká | Koho se to týká
+R = Můj hrdina
+T = Celá družina
+P = Padouch a soupeři
+
+## Rozšíření
+SO = Sólo
+PS = Herní styly
+EX = Return to the Domain
+BR = Breach Game Mode
+LD = Living Card Deck
+DU = Díly I až III
+
+## Pravidla
+Cíl hry: P K | V R | T P
+Blood Pool: 5 K | V | P
+Životní hodnoty: * | H | R
+Akce hrdiny: B | B H | R
+Tři Skills: 2 | D H | R
+Hod na Skill: 2 4 | D | R
+Race a Role: P | H | R
+Mapa: P | M | T
+Day bar a Night bar: P | C | T
+Balíčky na místa: P | C | T
+Rune Stones na mapě: P | R M | T
+Každý hrdina: P | H D C | R
+Společné kostky: P | D | T
+Počáteční Gold a Food: P | G H | R
+Startovní Village: P | G M D | T
+
+Day nebo Night: 1 3 | C | T
+Movement: 1 | M | T
+Normal: 1 | M D | T
+Cautious: 1 | M C | T
+Camp: 1 | M H | T R
+Reckless: 1 | M D H | T R
+Villain Action Modifier: 1 5 | M V | T P
+Okraj mapy a překážky: 1 | M | T
+
+Skills: 2 | D | R T
+Navigate: 2 | D M | T
+Explore: 2 | D G H | R
+Survival: 2 | D H R | R
+Circumstance: 3 | C D | T
+Event: 4 | M | T
+
+Villain: 5 | V D | P
+Výsledky tabulky Villain: 5 | V D | P
+Desolate Village: 5 | V M | P
+Časté opomenutí: 3 5 | C V | T P
+
+Kola souboje: B | B | T
+Declaration: B | B H | R
+Opponent: B | B D C | P
+Resolution: B | B H | R P
+Target dice: B | D B | R P
+Předmět při Defend: B | B H | R
+Aegis: B | B H | P R
+Influence: B | B | P
+Outlast: B | B D | P R
+Flee: B | B D M | T
+Bribe: B | G B | T P
+Odměny ze souboje: B | R G | R T
+Game Difficulty: B K | B V | P T
+Cesty do souboje: 3 4 5 K | B C V | T
+
+Runes: 4 | R | T
+Village: 4 | H G R | T R
+Souboj s Collectors: 4 | V B D | T P
+Monastery: 4 | R H G | R T
+Crypt: 4 | R D M | T
+Investigation: 4 | D C R | R T
+Clues: 3 4 | C D | T
+Boss: 4 | B M D | T P
+Prodej Runes: 4 | R G V | R
+Gear Upgrade: 4 | G H | R
+Kde koupit Gear Upgrades: 4 | G | R
+Karta Power Up: 4 | R C H | R
+
+Kritické zranění: B 1 | H | R
+Smrt: B 2 | H | R
+Keepsake po smrti: B | H D C | R
+Greater Aspect: B 5 | H D | R
+Nový hrdina: 2 | H G | R T
+
+Vstup do Dungeon: 1 | M | T
+Time v Dungeon: 1 | M D R | T
+Karty Dungeon: 1 5 | C R | T
+Rest: 1 | H | T R
+Východ z Dungeon: 1 | M | T
+Konec hry: K | V B | T P
+
+Dva hrdinové: 2 4 | D H | R | SO
+Jeden hrdina: B 4 | H B D | R | SO
+Těžký sólo hrdina: P | H G R | R | SO
+Quick Play a Marathon: P K | H B R | T P | PS
+Další Play Styles: P K | M B C | T P | PS
+
+Expansion: P | H C R | R T | EX
+Breach: * | V B | T P | EX BR
+Living Card Deck: P 3 | C | T | LD
+Spojení s díly I až III: P K | V M | T P | DU

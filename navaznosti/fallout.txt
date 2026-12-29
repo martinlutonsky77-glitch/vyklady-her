@@ -1,0 +1,66 @@
+# Fallout: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+O čem hra je: –
+Vliv: O čem hra je
+Cíl vlivu: Vliv
+Prohra všech: Cíl vlivu
+Kolo ve zkratce: O čem hra je
+
+## Příprava
+Mapa a scénář: O čem hra je
+Žetony na stole: O čem hra je
+Třídění karet: Mapa a scénář
+Agendy a obchod: Vliv
+Výbava hráče: Žetony na stole, Agendy a obchod
+
+## Tah a akce
+Dvě akce v tahu: Kolo ve zkratce
+Loajalita: Vliv, Dvě akce v tahu
+Průzkum: Dvě akce v tahu, Mapa a scénář
+Pohyb: Dvě akce v tahu
+Úkol: Dvě akce v tahu, Třídění karet
+Střetnutí: Dvě akce v tahu, Třídění karet
+Boj: Dvě akce v tahu, Průzkum
+Táboření: Dvě akce v tahu
+
+## Kostky a konec kola
+Test: Žetony na stole
+Boj kostkami: Boj, Test
+Zabití: Boj kostkami
+Smrt: Boj kostkami
+Konec kola: Kolo ve zkratce, Agendy a obchod
+Prázdný balíček agend: Konec kola
+Ukázka tahu: Pohyb, Střetnutí, Test
+Shrnutí tahu: Dvě akce v tahu, Konec kola
+
+## Až během hry
+Nákup a prodej: Střetnutí
+Inventář: Výbava hráče
+Úroveň: Zabití
+Výsledky úkolů: Úkol
+
+## Sólo hra
+Cíl vlivu v sólu: Cíl vlivu
+Cizí přeživší v sólu: Úkol, Test
+Střetnutí v sólu: Střetnutí
+Volba před výsledkem: Střetnutí v sólu
+Agendy v sólu: Prázdný balíček agend
+
+## New California
+Obsah New California: Mapa a scénář
+New California se základem: Obsah New California
+Nové listy scénářů: Obsah New California
+Kooperace v New California = Scénář „New California“ má vlastní kooperativní pravidla: Obsah New California, Prohra všech
+
+## Atomic Bonds
+Co přidává Atomic Bonds: Mapa a scénář
+Vylepšení výbavy: Co přidává Atomic Bonds
+Výhra v kooperaci = Společná výhra: Co přidává Atomic Bonds
+Prohra v kooperaci = Prohra: Výhra v kooperaci
+Aktivační karty: Co přidává Atomic Bonds, Konec kola
+Kooperace pro nováčky: Co přidává Atomic Bonds
+Sólo s Atomic Bonds: Výhra v kooperaci, Cíl vlivu v sólu

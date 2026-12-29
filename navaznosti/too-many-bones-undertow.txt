@@ -1,0 +1,85 @@
+# Too Many Bones: Undertow: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra dne
+Úvod: –
+Samostatná hra: –
+Výhra: Úvod
+Progress Points = Progress Points (body postupu): Výhra
+Nový den: Úvod
+Encounter: Nový den
+Odměny: Encounter, Progress Points
+Recovery = Recovery (zotavení): Odměny
+Prohraný Encounter: Encounter, Recovery
+Kostra dne: Encounter, Progress Points
+
+## Příprava hry
+Volba Tyranta: Výhra
+Umístění počítadla dní: Volba Tyranta
+Balíček Encounter = Balíček Encounter (setkání): Volba Tyranta, Encounter
+Příprava Encounters: Balíček Encounter
+Balíčky kořisti: Odměny
+Hromádky Baddies = Baddies (záporáci): Volba Tyranta
+Výbava hráče: Úvod
+Společné komponenty: Výbava hráče
+Obtížnost: Výbava hráče
+
+## Souboj
+Síla souboje: Encounter, Hromádky Baddies
+Battle Queue = Battle Queue (bojová fronta): Síla souboje
+Iniciativa: Battle Queue
+Tah hrdiny: Iniciativa, Výbava hráče
+Ležící obrana: Tah hrdiny
+Bones = Bones (kosti): Tah hrdiny
+Blízko / dálka: Tah hrdiny
+Výhra souboje: Síla souboje
+Fatigue = Fatigue (únava): Iniciativa
+Efekty: Tah hrdiny
+True Damage: Ležící obrana
+Knockout: Tah hrdiny
+Dovednostní kostky: Tah hrdiny
+
+## Růst hrdiny a kořist
+Training Point: Odměny
+Útok a obrana se trénují hodem: Training Point, Bones
+Strop vlastnosti: Training Point
+Loot: Odměny, Recovery
+Innate = Innate (vrozená schopnost): Bones
+
+## Konec hry
+Souboj s Tyrantem: Výhra, Výhra souboje
+Dny dojdou: Výhra
+
+## Undertow: co je jinak
+Noví Baddies: Hromádky Baddies, Efekty, Fatigue
+Souboje na voru: Noví Baddies, Výhra souboje
+Dangerous Darts: Encounter
+Abominace: Encounter, Výbava hráče
+Gearloci a společník: Výbava hráče
+Kampaň Undertow: Progress Points, Souboj s Tyrantem
+
+## Sólo hra
+Sólo sestava: Balíček Encounter
+Body Baddies v sólu: Sólo sestava, Síla souboje
+Dva Gearlocové: Sólo sestava
+Obtížnost v sólu: Obtížnost
+Recovery v sólu: Recovery, Sólo sestava
+
+## Rozšíření
+Kdy přidávat rozšíření: Samostatná hra
+Obsah Daelore: Balíček Encounter, Hromádky Baddies
+Zamíchání Daelore: Obsah Daelore
+Režim kampaně: Souboj s Tyrantem
+Obsah Age of Tyranny: Režim kampaně
+Karta kampaně: Režim kampaně, Progress Points
+Prohra kampaně: Režim kampaně, Knockout
+Encounters mimo kampaň: Obsah Age of Tyranny
+Nové příšery a tyrani: Hromádky Baddies
+Build-A-Tyrant: Nové příšery a tyrani
+Učňovská minihra: Build-A-Tyrant
+Kompatibilita Splice & Dice: Nové příšery a tyrani, Samostatná hra
+Noví hrdinové: Výbava hráče
+Hrdinové pro nováčky: Noví hrdinové
+Unbreakable: Samostatná hra

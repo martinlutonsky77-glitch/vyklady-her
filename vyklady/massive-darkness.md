@@ -157,17 +157,17 @@ Výklad na 12–15 minut. Styl: cíl Questu (úkolu) → kolo v pěti fázích �
 
 🔧 **0. Příprava stolu**
 
-- Vyber Quest: nejdřív **výukový Quest „Walking in the Dark“** (dlaždice 6V a 8R), pak Questy 1–10 popořadě. Dlaždice a žetony podle mapy Questu.
-- Karty roztřiď podle druhu a **úrovně (1–5)** a zamíchej: Treasure (poklady), Guard (stráž), události, dveře.
-- Každý hráč: hrdina, figurka, deska hrdiny s kolíčky, barevný podstavec a **Class (povolání)** – nováček bere doporučené.
-- Každý hrdina 2 karty startovní výbavy: zbraň podle volby a koženou zbroj.
-- Hrdinové začínají s **5 životy** a 0 XP (body zkušeností).
-- **Lifebringer (životodárce)** se 2 žetony Wound (zranění) – počet oživení.
-- Hrdinové do startovní zóny, žeton prvního hráče jednomu z vás.
+- **Volba Questu:** Vyber Quest: nejdřív **výukový Quest „Walking in the Dark“** (dlaždice 6V a 8R), pak Questy 1–10 popořadě. Dlaždice a žetony podle mapy Questu.
+- **Balíčky karet:** Karty roztřiď podle druhu a **úrovně (1–5)** a zamíchej: Treasure (poklady), Guard (stráž), události, dveře.
+- **Výbava hráče:** Každý hráč: hrdina, figurka, deska hrdiny s kolíčky, barevný podstavec a **Class (povolání)** – nováček bere doporučené.
+- **Startovní výbava:** Každý hrdina 2 karty startovní výbavy: zbraň podle volby a koženou zbroj.
+- **Životy a XP:** Hrdinové začínají s **5 životy** a 0 XP (body zkušeností).
+- **Žetony oživení:** **Lifebringer (životodárce)** se 2 žetony Wound (zranění) – počet oživení.
+- **Startovní zóna:** Hrdinové do startovní zóny, žeton prvního hráče jednomu z vás.
 
 **1. Úvod**
 
-🗣️ „Jste parta hrdinů v podzemí. Spolu máte splnit Quest, cestou kosíte jeden Mob příšer za druhým, sbíráte Treasure a rostete. Každý hrdina má v **Shadow** svou silnou schopnost – hledejte tmavá místa.“
+- **Úvod:** 🗣️ „Jste parta hrdinů v podzemí. Spolu máte splnit Quest, cestou kosíte jeden Mob příšer za druhým, sbíráte Treasure a rostete. Každý hrdina má v **Shadow** svou silnou schopnost – hledejte tmavá místa.“
 
 **2. Cíl a kolo (blok 1)**
 
@@ -186,10 +186,10 @@ Výklad na 12–15 minut. Styl: cíl Questu (úkolu) → kolo v pěti fázích �
 **3. Akce, Light a Shadow (blok 2)**
 
 - **Akce za 1:** útok na blízko / na dálku / magií (potřebujete tu zbraň), **pohyb** (2 body pohybu: krok, otevření dveří, zvednutí věci – každé za 1), přeskupení/výměna výbavy, vstát (po omráčení).
-- **Zdarma:** podpisová schopnost (za 1 XP, jednou za aktivaci); **transmutace** = odhoďte 3 věci a lízněte Treasure o úroveň vyšší než nejnižší odhozená.
+- **Zdarma:** bez utracení akce můžete použít podpisovou schopnost (za 1 XP, jednou za aktivaci); **transmutace** = odhoďte 3 věci a lízněte Treasure o úroveň vyšší než nejnižší odhozená.
 - **Dosah:** na blízko 0 (stejná zóna), na dálku 1+, magie 1–2 – vždy v přímé viditelnosti, jen kolmo.
 - **Zóny Light a Shadow:** schopnosti Shadow Mode (stín) fungují jen v Shadow. Hrdina v Shadow, kterého nepřítel nevidí, je pro něj neviditelný.
-- Ze zóny s nepřítelem nesmíte odejít (a on také ne).
+- **Vázaní nepřítelem:** Ze zóny s nepřítelem nesmíte odejít (a on také ne).
 - **Dveře:** otevření = 1 karta dveří pro celou komoru; může vyložit Guard a Treasure.
 
 ⏸️ *Pauza na otázky.*
@@ -216,10 +216,10 @@ Výklad na 12–15 minut. Styl: cíl Questu (úkolu) → kolo v pěti fázích �
 
 **Až během hry**
 
-- Agent: na konci fáze nepřátel k němu přibude Guard jeho úrovně.
-- Guardians (strážce) si při vstupu do hry lizne a nasadí Treasure; výbavu dostane zabiják.
-- XP nejvýš 30, zbytek propadá. Dovednosti v řadě se kupují popořadě.
-- Balíčky úrovní 1–4 se nemíchají znovu – když dojdou, líze se z vyšší úrovně.
+- **Posily Agenta:** Agent: na konci fáze nepřátel k němu přibude Guard jeho úrovně.
+- **Výbava Guardians:** Guardians (strážce) si při vstupu do hry lizne a nasadí Treasure; výbavu dostane zabiják.
+- **Strop XP:** XP nejvýš 30, zbytek propadá. Dovednosti v řadě se kupují popořadě.
+- **Prázdný balíček:** Balíčky úrovní 1–4 se nemíchají znovu – když dojdou, líze se z vyšší úrovně.
 
 **Malý slovníček:**
 
@@ -232,26 +232,26 @@ Výklad na 12–15 minut. Styl: cíl Questu (úkolu) → kolo v pěti fázích �
 
 [[obrázek massive-darkness-2: Kolo v pěti fázích · výhra a prohra]]
 
-Hrdinové jednají první, pak nepřátelé; zkušenosti a událost uzavírají kolo.
+- **Kostra kola:** Kolo má pět fází: Hrdinové, Nepřátelé, Zkušenosti, Událost, Konec. Hrdinové jednají první, pak nepřátelé; zkušenosti a událost uzavírají kolo.
 
 ## Rozšíření
 
-🔧 Rozšíření nemění základní pravidla, přidávají obsah do balíčků a hromádek. První hru (výukový úkol) hraj jen se základem.
+- **Co přidávají rozšíření:** 🔧 Rozšíření nemění základní pravidla, přidávají obsah do balíčků a hromádek. První hru (výukový Quest) hraj jen se základem.
 
 **Enemy Box (balíky nepřátel)**
 
-- Nový druh Mob: Boss, Minions a jejich karty Guard po úrovních. ❓ Zamíchej je do balíčků Guard příslušné úrovně **\[ověřit na kartě rozšíření\]**.
-- 💡 Napovídej: když Quest předepisuje konkrétní nepřátele, drž se ho; nové Moby se hodí hlavně pro náhodné Guard a Patrol.
+- **Nový druh Mob:** Enemy Box přidává nový druh Mob: Boss, Minions a jejich karty Guard po úrovních. ❓ Zamíchej je do balíčků Guard příslušné úrovně **\[ověřit na kartě rozšíření\]**.
+- **Moby podle Questu:** 💡 Napovídej: když Quest předepisuje konkrétní nepřátele, drž se ho; nové Moby se hodí hlavně pro náhodné Guard a Patrol.
 
 **Roaming Monsters (toulavá monstra)**
 
-- Nová velká monstra s vlastními kartami. Platí pravidla Roaming Monsters: menší na úrovních 1–3, větší na 4–5, zabití = 5 XP všem.
-- ❓ Zda se míchají do balíčku Roaming Monsters, nebo jen místo konkrétního monstra v Questu, ověř **\[ověřit\]**.
+- **Nová toulavá monstra:** Rozšíření přidává nová velká monstra s vlastními kartami. Platí pravidla Roaming Monsters: menší na úrovních 1–3, větší na 4–5, zabití = 5 XP všem.
+- **Míchání toulavých monster:** ❓ Zda se monstra z rozšíření míchají do balíčku Roaming Monsters, nebo jen místo konkrétního monstra v Questu, ověř **\[ověřit\]**.
 
 **Heroes & Monster Set (sady hrdinů a monster)**
 
-- Obvykle 2 noví hrdinové (často s novou Class) a jeden Roaming Monster.
-- Nová Class = vlastní deska dovedností; hrdina je kombinovatelný s libovolnou Class.
+- **Obsah sady hrdinů:** Heroes & Monster Set obsahuje obvykle 2 noví hrdinové (často s novou Class) a jeden Roaming Monster.
+- **Nová Class:** Nová Class = vlastní deska dovedností; hrdina je kombinovatelný s libovolnou Class.
 
 **Hellfire Pit a Lightbringers**
 
@@ -259,7 +259,7 @@ Hrdinové jednají první, pak nepřátelé; zkušenosti a událost uzavírají 
 
 ## Sólo hra
 
-- Hra je pro 1–6 hráčů, pravidla jsou pro všechny počty stejná. Síla nepřátel roste s počtem hrdinů (Minions ×1 nebo ×2 podle startovního počtu hrdinů, životy Agentů a Roaming Monsters).
-- 💡 Napovídej: na sólo hraj za **2 hrdiny** – jeden hrdina se v soubojích s Mobem těžko kryje a nemá s kým měnit výbavu. ❓ Zda pravidla doporučují pro sólo konkrétní počet hrdinů, ověř **\[ověřit\]**.
-- Lifebringer (2 žetony) si můžeš pro první hru zvýšit – obtížnost se nastavuje právě počtem žetonů.
-- 🔴 **Častá chyba:** v sólu zapomenout, který z tvých hrdinů má víc neutracených XP – po něm půjdou nepřátelé. XP utrácej ve fázi zkušeností průběžně.
+- **Počet hráčů:** Hra je pro 1–6 hráčů, pravidla jsou pro všechny počty stejná. Síla nepřátel roste s počtem hrdinů (Minions ×1 nebo ×2 podle startovního počtu hrdinů, životy Agentů a Roaming Monsters).
+- **Hrdinové na sólo:** 💡 Napovídej: na sólo hraj za **2 hrdiny** – jeden hrdina se v soubojích s Mobem těžko kryje a nemá s kým měnit výbavu. ❓ Zda pravidla doporučují pro sólo konkrétní počet hrdinů, ověř **\[ověřit\]**.
+- **Obtížnost v sólu:** Počet žetonů Lifebringer (běžně 2) můžeš pro první hru zvýšit – obtížnost se nastavuje právě počtem žetonů.
+- **Neutracené XP v sólu:** 🔴 **Častá chyba:** v sólu zapomenout, který z tvých hrdinů má víc neutracených XP – po něm půjdou nepřátelé. XP utrácej ve fázi zkušeností průběžně.

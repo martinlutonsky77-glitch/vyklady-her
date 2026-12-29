@@ -159,15 +159,15 @@ Výklad na 10–12 minut. Styl: jak se vyhrává (vliv z tajných agend) a prohr
 
 🔧 **0. Příprava stolu**
 
-- Scénář: na první hru **Společenství (The Commonwealth)**. Mapu postav podle listu scénáře: lícové díly a náhodné nebezpečné/smrtící díly rubem nahoru.
-- Žetony S.P.E.C.I.A.L. zamíchej rubem nahoru, žetony nepřátel roztřiď podle druhu.
-- **Karty střetnutí** se hvězdičkou rozděl podle rubu (pustina, osada, kryt) a zamíchej; ostatní karty střetnutí a úkolů tvoří **číslovanou knihovnu karet**.
-- Z balíčku **agend** vyhoď karty s číslem vlevo dole vyšším než počet hráčů; zamíchej agendy, kořist a vybavení (Assets). **Obchod** = 4 karty vybavení lícem nahoru.
-- Každý: přeživší (figurka, deska, vlastní žeton S.P.E.C.I.A.L.), červený kolíček na plné životy, zelený na 0 radiace, 1 tajná agenda, 3 zátky (Caps). Figurky do **tábora Na rozcestí (Crossroads Camp)**.
+- **Mapa a scénář:** Scénář: na první hru **Společenství (The Commonwealth)**. Mapu postav podle listu scénáře: lícové díly a náhodné nebezpečné/smrtící díly rubem nahoru.
+- **Žetony na stole:** Žetony S.P.E.C.I.A.L. zamíchej rubem nahoru, žetony nepřátel roztřiď podle druhu.
+- **Třídění karet:** **Karty střetnutí** se hvězdičkou rozděl podle rubu (pustina, osada, kryt) a zamíchej; ostatní karty střetnutí a úkolů tvoří **číslovanou knihovnu karet**.
+- **Agendy a obchod:** Z balíčku **agend** vyhoď karty s číslem vlevo dole vyšším než počet hráčů; zamíchej agendy, kořist a vybavení (Assets). **Obchod** = 4 karty vybavení lícem nahoru.
+- **Výbava hráče:** Každý: přeživší (figurka, deska, vlastní žeton S.P.E.C.I.A.L.), červený kolíček na plné životy, zelený na 0 radiace, 1 tajná agenda, 3 zátky (Caps). Figurky do **tábora Na rozcestí (Crossroads Camp)**.
 
 **1. Úvod**
 
-🗣️ „Jste přeživší v postapokalyptické pustině. Ve scénáři soupeří dvě frakce a vy jim pomáháte nebo škodíte úkoly. Každý má tajnou agendu – ta říká, za co dostane vliv. Kdo první nasbírá dost vlivu, vyhrává.“
+- **O čem hra je:** 🗣️ „Jste přeživší v postapokalyptické pustině. Ve scénáři soupeří dvě frakce a vy jim pomáháte nebo škodíte úkoly. Každý má tajnou agendu – ta říká, za co dostane vliv. Kdo první nasbírá dost vlivu, vyhrává.“
 
 **2. Jak se vyhrává a prohrává (blok 1)**
 
@@ -180,7 +180,7 @@ Výklad na 10–12 minut. Styl: jak se vyhrává (vliv z tajných agend) a prohr
 
 **3. Tah: 2 akce (blok 2)**
 
-Akce se smějí opakovat.
+- **Dvě akce v tahu:** V tahu máš 2 akce a smíš dvakrát udělat i tutéž.
 
 - **Průzkum:** otoč sousední díl mapy; za symboly nepřátel polož náhodného nepřítele lícem nahoru.
 - **Pohyb:** 2 body pohybu (červený terén stojí 2, zelený dá 1 radiaci).
@@ -194,25 +194,25 @@ Akce se smějí opakovat.
 **4. Kostky V.A.T.S. a konec kola (blok 3)**
 
 - **Test:** hodíš 3 kostky, počítají se symboly zásahu; uspěješ, když jich je aspoň tolik, kolik je obtížnost. Za každý odpovídající žeton S.P.E.C.I.A.L. jedno přehození libovolných kostek.
-- **Boj:** hodíš 3 kostky. Zásahy na **zranitelné místo** nepřítele = tvoje zásahy; potřebuješ aspoň tolik, kolik je jeho úroveň. Každý symbol zásahu na kostce tě zraní o úroveň nepřítele (zbroj ruší zásahy).
+- **Boj kostkami:** hodíš 3 kostky. Zásahy na **zranitelné místo** nepřítele = tvoje zásahy; potřebuješ aspoň tolik, kolik je jeho úroveň. Každý symbol zásahu na kostce tě zraní o úroveň nepřítele (zbroj ruší zásahy).
 - **Zabití:** získáš tolik BZ (bodů zkušeností), kolik je úroveň nepřítele; nový nepřítel stejného druhu lícem dolů na nejbližší volný symbol. Zranění se nepřenáší.
 - **Smrt:** červený kolíček dojde na zelený nebo pod něj. Zpět do tábora, odhodíš inventář (vybavené karty zůstávají), plné životy, radiace zůstává.
 - **Konec kola:** první hráč odhalí agendu a vyhodnotí jen **symboly dole** zleva doprava: aktivace nepřátel (krok k nejbližšímu přeživšímu nebo souboj), efekty frakcí.
-- Dojde-li balíček agend: zamíchat, první hráč doprava, **obě frakce +1**.
+- **Prázdný balíček agend:** Dojde-li balíček agend: zamíchat, první hráč doprava, **obě frakce +1**.
 
 ⏸️ *Pauza na otázky.*
 
 **Ukázkový tah:**
 
-🗣️ „První akce pohyb: dvě pole k ruinám se symbolem pustiny. Druhá akce střetnutí: soused vpravo přečte kartu, vyberete prohledání. Test Vnímání 2 – hodíte tři kostky, jeden zásah. Máte žeton P, takže dvě prázdné přeházíte – další zásah, uspěli jste.“
+- **Ukázka tahu:** 🗣️ „První akce pohyb: dvě pole k ruinám se symbolem pustiny. Druhá akce střetnutí: soused vpravo přečte kartu, vyberete prohledání. Test Vnímání 2 – hodíte tři kostky, jeden zásah. Máte žeton P, takže dvě prázdné přeházíte – další zásah, uspěli jste.“
 
 **Shrnutí (20 s)**
 
-🗣️ „Dvě akce: průzkum, pohyb, úkol, střetnutí, boj, táboření. Testy a souboje třemi kostkami, žetony S.P.E.C.I.A.L. dávají přehození. Vliv sbíráte tajnými agendami. Nezapomeňte: radiace snižuje váš strop životů; když dojdou agendy, obě frakce posílí; z karty agendy se na konci kola čtou jen symboly dole. Otázky?“
+- **Shrnutí tahu:** 🗣️ „Dvě akce: průzkum, pohyb, úkol, střetnutí, boj, táboření. Testy a souboje třemi kostkami, žetony S.P.E.C.I.A.L. dávají přehození. Vliv sbíráte tajnými agendami. Nezapomeňte: radiace snižuje váš strop životů; když dojdou agendy, obě frakce posílí; z karty agendy se na konci kola čtou jen symboly dole. Otázky?“
 
 **Až během hry**
 
-- **Obchod** (v osadě přes střetnutí): koupit za cenu vpravo nahoře, prodat za cenu − 1.
+- **Nákup a prodej:** **Obchod** (v osadě přes střetnutí): koupit za cenu vpravo nahoře, prodat za cenu − 1.
 - **Inventář:** max. 3 karty vybavení; vybavená zbraň, oblečení a společník se nepočítají.
 - **Úroveň:** šedý kolíček přejde za poslední žeton → lizni 2 žetony S.P.E.C.I.A.L., 1 si nech; duplikát = perk.
 - **Výsledky úkolů:** „Přidej #“ zamíchá kartu z knihovny do horních karet balíčku; „Fáze #“ vyloží nový úkol.
@@ -228,7 +228,7 @@ Akce se smějí opakovat.
 
 [[obrázek fallout-2: Kolo ve třech krocích · výhra a prohra]]
 
-Hráči mají po dvou akcích, pak agenda pohne nepřáteli a frakcemi; vyhrává vliv, prohrává se silnou frakcí.
+- **Kolo ve zkratce:** Hráči mají po dvou akcích, pak agenda pohne nepřáteli a frakcemi; vyhrává vliv, prohrává se silnou frakcí.
 
 ## Rozšíření
 
@@ -236,25 +236,25 @@ Hráči mají po dvou akcích, pak agenda pohne nepřáteli a frakcemi; vyhráv�
 
 **New California**
 
-- Nové scénáře ze západního pobřeží, noví přeživší, nové díly mapy, nepřátelé a karty střetnutí a úkolů.
-- Pravidla základu platí. Nové karty vybavení, kořisti, unikátního vybavení a perků přidej do balíčků a nové přeživší můžeš vybrat v každém scénáři. Karty střetnutí a úkolů můžeš spojit se základními (řaď je podle čísel), knihovnu ale můžeš nechat zvlášť.
-- Přináší **2 nové scénáře** a rozšířené listy 4 základních. Nové díly mapy se v nerozšířených základních scénářích nepoužívají.
+- **Obsah New California:** Nové scénáře ze západního pobřeží, noví přeživší, nové díly mapy, nepřátelé a karty střetnutí a úkolů.
+- **New California se základem:** S New California dál platí pravidla základu. Nové karty vybavení, kořisti, unikátního vybavení a perků přidej do balíčků a nové přeživší můžeš vybrat v každém scénáři. Karty střetnutí a úkolů můžeš spojit se základními (řaď je podle čísel), knihovnu ale můžeš nechat zvlášť.
+- **Nové listy scénářů:** New California přináší **2 nové scénáře** a rozšířené listy 4 základních. Nové díly mapy se v nerozšířených základních scénářích nepoužívají.
 - **Scénář „New California“ má vlastní kooperativní pravidla:** agendy se nerozdávají a vliv se nepočítá. Skupina vyhraje, když dojde na konec ukazatele moci žeton jedné frakce, a prohraje, když tam dojde žeton druhé (kterých, ukazuje list scénáře). Když přeživší padne, prohrávající žeton se posune o 1.
 
 **Atomic Bonds (kooperativní rozšíření)**
 
-- Přidává **kooperativní verzi každého scénáře** ze základu i z New California – všichni hrajete spolu proti hře.
-- Navíc **modifikace, mutace a dílenská vylepšení** výbavy.
+- **Co přidává Atomic Bonds:** Přidává **kooperativní verzi každého scénáře** ze základu i z New California – všichni hrajete spolu proti hře.
+- **Vylepšení výbavy:** Atomic Bonds přidává i **modifikace, mutace a dílenská vylepšení** výbavy.
 - **Společná výhra:** na začátku se odkryjí 4 karty cílů. Splňte 1 cíl za každého přeživšího a k tomu podmínku z listu scénáře (úkol).
 - **Prohra:** žeton síly nepřátelské frakce dojde na poslední pole. Když přeživší padne, posune se o 1.
-- Agendy ani vliv se nepoužívají. Na konci kola se místo agendy otočí **aktivační karta** (Activation card).
-- 💡 Napovídej: pro nováčky je kooperace příjemnější – tajné agendy v základu umožňují „ukradenou“ výhru, což první hru často pokazí.
+- **Aktivační karty:** Agendy ani vliv se nepoužívají. Na konci kola se místo agendy otočí **aktivační karta** (Activation card).
+- **Kooperace pro nováčky:** 💡 Napovídej: pro nováčky je kooperace příjemnější – tajné agendy v základu umožňují „ukradenou“ výhru, což první hru často pokazí.
 
 ## Sólo hra
 
-- Základ má oficiální sólo pravidla; cíl vlivu je **11**.
-- Úkoly, které chtějí jiného přeživšího na tvém poli, platí místo toho na **poli osady**. Test, který má udělat jiný přeživší, má výsledek **3**.
-- Karty střetnutí si čteš sám – **možnost vyber dřív, než si přečteš výsledek**.
-- Když dojdou agendy, posune se jen **slabší frakce** (při remíze obě).
-- 🔴 **Častá chyba:** v sólu číst výsledky střetnutí před volbou – hra pak ztratí napětí i obtížnost.
-- S Atomic Bonds lze sólo hrát i kooperativní verzi scénáře: pravidla rozšíření žádná zvláštní sólo pravidla nepřidávají a hraje se podle Rules Reference základu. Hráči na BGG ho tak sólo hrají; když si v sólu dobereš dva stejné cíle, které jeden hrdina nesplní oba, radí jeden kartu odhodit a dobrat jinou (domácí úprava).
+- **Cíl vlivu v sólu:** Základ má oficiální sólo pravidla; cíl vlivu je **11**.
+- **Cizí přeživší v sólu:** Úkoly, které chtějí jiného přeživšího na tvém poli, platí místo toho na **poli osady**. Test, který má udělat jiný přeživší, má výsledek **3**.
+- **Střetnutí v sólu:** Karty střetnutí si čteš sám – **možnost vyber dřív, než si přečteš výsledek**.
+- **Agendy v sólu:** Když dojdou agendy, posune se jen **slabší frakce** (při remíze obě).
+- **Volba před výsledkem:** 🔴 **Častá chyba:** v sólu číst výsledky střetnutí před volbou – hra pak ztratí napětí i obtížnost.
+- **Sólo s Atomic Bonds:** S Atomic Bonds lze sólo hrát i kooperativní verzi scénáře: pravidla rozšíření žádná zvláštní sólo pravidla nepřidávají a hraje se podle Rules Reference základu. Hráči na BGG ho tak sólo hrají; když si v sólu dobereš dva stejné cíle, které jeden hrdina nesplní oba, radí jeden kartu odhodit a dobrat jinou (domácí úprava).

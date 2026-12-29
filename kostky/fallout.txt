@@ -1,0 +1,85 @@
+# Fallout: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+P = Příprava hry
+Z = Začátek tahu
+A = Akce v tahu
+K = Konec kola
+V = Konec hry
+
+## Čím: Co řeším
+A = Agendy a vliv
+F = Frakce a úkoly
+M = Mapa a pohyb
+N = Nepřátelé a boj
+D = Kostky a S.P.E.C.I.A.L.
+H = Životy a radiace
+K = Karty střetnutí
+O = Vybavení a obchod
+
+## Kdo: Kdo hraje | Kdo
+H = Přeživší
+T = Všichni hráči
+N = Nepřátelé
+F = Frakce
+
+## Rozšíření
+NC = New California
+AB = Atomic Bonds
+SO = Sólo
+
+## Pravidla
+O čem hra je: P | A F | T F
+Vliv: A K V | A F | H F
+Cíl vlivu: V | A | H
+Prohra všech: V | A F | T F
+Kolo ve zkratce: A K V | A F N | T N F
+
+Mapa a scénář: P | M | T
+Žetony na stole: P | D N | T
+Třídění karet: P | K F | T
+Agendy a obchod: P | A O | T
+Výbava hráče: P | D H A O | H
+
+Dvě akce v tahu: A | M | H
+Loajalita: Z | A F N | H N
+Průzkum: A | M N | H N
+Pohyb: A | M H | H
+Úkol: A | F N | H
+Střetnutí: A | K M N | H
+Boj: A | N | H N
+Táboření: A | H O N | H
+
+Test: A | D | H
+Boj kostkami: A | D N H O | H N
+Zabití: A | N | H N
+Smrt: A | H O | H
+Konec kola: K | A N F | T N F
+Prázdný balíček agend: K | A F | T F
+Ukázka tahu: A | M K D | H
+Shrnutí tahu: A K | D A H | H T
+
+Nákup a prodej: A | O K | H
+Inventář: A | O | H
+Úroveň: A | D | H
+Výsledky úkolů: A | F K | H
+
+Cíl vlivu v sólu: V | A | H | SO
+Cizí přeživší v sólu: A | F D M | H | SO
+Střetnutí v sólu: A | K | H | SO
+Volba před výsledkem: A | K | H | SO
+Agendy v sólu: K | A F | H F | SO
+
+Obsah New California: P | M N K | T | NC
+New California se základem: P | K O | T | NC
+Nové listy scénářů: P | M F | T | NC
+Kooperace v New California: P V | F A H | T F | NC
+
+Co přidává Atomic Bonds: P | F | T | AB
+Vylepšení výbavy: A | O | H | AB
+Výhra v kooperaci: P V | F | T | AB
+Prohra v kooperaci: V | F H | T F | AB
+Aktivační karty: K | A N | T N | AB
+Kooperace pro nováčky: P | A | T | AB
+Sólo s Atomic Bonds: A V | F K | H | SO AB

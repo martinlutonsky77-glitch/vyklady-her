@@ -1,0 +1,108 @@
+# SETI: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+P = Příprava hry
+H = Hlavní akce
+V = Volné akce a kdykoli
+T = Po akci a po tahu
+A = Pasování
+K = Konec kola
+E = Konec hry
+
+## Čím: Co řeším
+S = Sondy a planety
+D = Signály a sektory
+T = Technologie
+C = Počítač a data
+K = Karty a mise
+Z = Zdroje a příjem
+L = Stopy života
+B = Body a milníky
+
+## Kdo: Kdo hraje | Kdo
+H = Hráč na tahu
+T = Všichni hráči
+R = Rival
+
+## Rozšíření
+KA = Kosmické agentury
+SO = Sólo
+
+## Pravidla
+Cíl hry: E | S D L B | T
+Odkud jsou body: H E | S D T L K B | T
+Body za planety: H | S B | H
+Body ze sektorů: H T | D B | H
+Body za technologie: H | T C B | H
+Body za stopy života: H | L B | H
+Milníky: T E | B | H
+Body z misí a karet: E | K B | H
+
+Pět kol: K | Z | T
+Tah: H V T | D L B | H
+Osm hlavních akcí: H | S D C K T | H
+Zdroje: V H | Z C L | H
+Volné akce: V | Z S K C | H
+
+Příprava stolu: P | S D T L B | T
+Příprava hráče: P | Z K B | T
+
+Sondy: H | S Z | H
+Start sondy: H | S Z | H
+Pohyb: H V | S Z | H
+Navedení na oběžnou dráhu: H | S Z B | H
+Přistání: H | S Z B C | H
+Limit sond: H | S | H
+Otáčení Sluneční soustavou: H A | S T | H
+Otáčení nese sondy: H A | S | T
+
+Výzkum technologie: H | T Z B | H
+Oranžové technologie: H | T S | H
+Fialové technologie: H | T D | H
+Modré technologie: H | T C B | H
+Otočení před výběrem: H | T | H
+
+Příjem signálů: H | D C Z K | H
+Označení signálu: H | D C B | H
+Teleskop při příjmu: H | T D S Z | H
+Uzavření a vyhodnocení sektoru: H T | D | H
+Kdo vyhrává sektor: T | D | T
+Odměna za sektor: T | D | H
+Publicita za sektor: T | D Z | T
+Druhé místo v sektoru: T | D C | T
+Počítač a analýza dat: V | C Z L | H
+Dolní řada počítače: V | C L | H
+
+Jedno použití karty: H V | K Z | H
+Zahrání karty: H | K Z | H
+Mise: V H | K | H
+Karty se zlatým rámečkem: E | K B | H
+Zvýšení příjmu: V | K Z | H
+
+Pasování: A | K S | H
+Konec kola: K | Z S | T
+Konec hry: E | B K | T
+
+Mimozemšťané: T | L B | T
+Neutrální milníky: T | B L | T
+Druhy stop: H | L | H
+Sleduj stopy: H | L S | H
+
+Dílek za příjem: E | Z B | H
+Vyhodnocení milníků: T | B | T
+Pořadí efektů z karet: H | K S | H
+Povinné efekty: H V | K S | H
+
+Soupeř v sólu: P E | B | H R | SO
+Příprava sóla: P | Z K | R | SO
+Obtížnost rivala: P | B | H R | SO
+Body rivala: E | B | R H | SO
+
+Co přidávají Kosmické agentury: P | L K D | T | KA
+Co zapojit vždy: P H | K D L | T | KA
+Hra s organizacemi: P K | K Z | T | KA
+První hra s organizacemi: P | K | T | KA
+Rychlý start bez organizací: P | K | T | KA
+Počet kol podle FAQ: P | K | T | KA
+Sólo s organizacemi: P | K Z B | H R | KA SO

@@ -75,34 +75,36 @@
 
 **Vydání:** české (CGE / Mindok) – základní hra, promo karty a rozšíření **Kosmické agentury** (Space Agencies). Výklad je podle českých pravidel základní hry; rozšíření má vlastní oddíl na konci.
 
-🔧 **Příprava stolu:** herní plán složíš z desky planet, desky Sluneční soustavy (Slunce, 3 disky, kolem nich 4 desky blízkých hvězd, disky náhodně pootočené) a desky technologií. Ze 5 desek mimozemského života zamícháš a vložíš 2 do výřezů (nikdo se nedívá, které to jsou). Nabídka: 3 karty z balíčku lícem nahoru. Na každé desce blízkých hvězd jsou ve výřezech žetony dat. Technologie: 12 druhů, vždy 4 dílky na komínek, na každém komínku nahoře dvoubodový dílek. Čtyři pasovací balíčky po počtu hráčů + 1 karta, na prvním žeton otáčení Sluneční soustavy. 4 zlaté bodovací dílky vedle plánu. Neutrální milníky na polích 20 a 30: ve hře 1–2 hráčů po 2 žetonech, ve hře 3 hráčů po 1, ve hře 4 hráčů je nepoužíváš.
+- **Příprava stolu:** 🔧 herní plán složíš z desky planet, desky Sluneční soustavy (Slunce, 3 disky, kolem nich 4 desky blízkých hvězd, disky náhodně pootočené) a desky technologií. Ze 5 desek mimozemského života zamícháš a vložíš 2 do výřezů (nikdo se nedívá, které to jsou). Nabídka: 3 karty z balíčku lícem nahoru. Na každé desce blízkých hvězd jsou ve výřezech žetony dat. Technologie: 12 druhů, vždy 4 dílky na komínek, na každém komínku nahoře dvoubodový dílek. Čtyři pasovací balíčky po počtu hráčů + 1 karta, na prvním žeton otáčení Sluneční soustavy. 4 zlaté bodovací dílky vedle plánu. Neutrální milníky na polích 20 a 30: ve hře 1–2 hráčů po 2 žetonech, ve hře 3 hráčů po 1, ve hře 4 hráčů je nepoužíváš.
 
-🔧 **Příprava hráče:** každý má 4 publicity, 4 kredity, 3 energie a 5 karet. Jednu kartu zasune pod kartu základního příjmu a hned získá zdroj z jejího pravého dolního rohu. Začíná ten, kdo naposledy viděl UFO. Body na startu: 1., 2., 3., 4. hráč má 1, 2, 3, 4 body.
+- **Příprava hráče:** 🔧 každý má 4 publicity, 4 kredity, 3 energie a 5 karet. Jednu kartu zasune pod kartu základního příjmu a hned získá zdroj z jejího pravého dolního rohu. Začíná ten, kdo naposledy viděl UFO. Body na startu: 1., 2., 3., 4. hráč má 1, 2, 3, 4 body.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Každý vedete vesmírnou agenturu. Hledáte život ve vesmíru: pošlete sondy k planetám, nasloucháte hvězdám a analyzujete data. Vyhrává ten, kdo má po pěti kolech nejvíc bodů.“
+- **Cíl hry:** 🗣️ „Každý vedete vesmírnou agenturu. Hledáte život ve vesmíru: pošlete sondy k planetám, nasloucháte hvězdám a analyzujete data. Vyhrává ten, kdo má po pěti kolech nejvíc bodů.“
 
-🗣️ „Body dostáváte celou hru: za první příchod na planetu, za vítězství v sektorech, za technologie, za stopy života. Na konci přidáte body z karet se zlatým rámečkem a ze zlatých bodovacích dílků.“
+- **Odkud jsou body:** 🗣️ „Body dostáváte celou hru: za první příchod na planetu, za vítězství v sektorech, za technologie, za stopy života. Na konci přidáte body z karet se zlatým rámečkem a ze zlatých bodovacích dílků.“
 
 Z čeho jsou body:
 
-- Planety: první družice na planetě 3 body, každý lander body podle planety.
-- Sektory: umístění žetonu na druhou pozici ve výřezu dává hned 2 body, vítězství v sektoru dává odměnu u hvězdy.
-- Technologie: první hráč, který vezme dílek z komínku, získá 2 body. Zakrytí horního pole počítačové technologie dává 2 body.
-- Stopy života: obsazení pole pro objevení dává 5 bodů a 1 publicitu, vždy dostupné pole 3 body.
-- Milníky: 25, 50 a 70 bodů odemykají zlaté bodovací dílky, které se na konci násobí.
-- Mise a karty se zlatým rámečkem.
+- **Planety:** první družice na planetě 3 body, každý lander body podle planety.
+- **Sektory:** umístění žetonu na druhou pozici ve výřezu dává hned 2 body, vítězství v sektoru dává odměnu u hvězdy.
+- **Technologie:** první hráč, který vezme dílek z komínku, získá 2 body. Zakrytí horního pole počítačové technologie dává 2 body.
+- **Stopy života:** obsazení pole pro objevení dává 5 bodů a 1 publicitu, vždy dostupné pole 3 body.
+- **Milníky:** 25, 50 a 70 bodů odemykají zlaté bodovací dílky, které se na konci násobí.
+- **Body z misí a karet:** Body dávají i mise a karty se zlatým rámečkem.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Kostra a tah
 
-🗣️ „Hra má pět kol. V kole hrajete po směru hodinových ručiček tahy, dokud nepasujete. Kdo pasoval, už nehraje a zbytek kola čeká. Když pasují všichni, kolo končí, dostanete příjem a žeton začínajícího hráče se posune po směru hodinových ručiček.“
+- **Pět kol:** 🗣️ „Hra má pět kol. V kole hrajete po směru hodinových ručiček tahy, dokud nepasujete. Kdo pasoval, už nehraje a zbytek kola čeká. Když pasují všichni, kolo končí, dostanete příjem a žeton začínajícího hráče se posune po směru hodinových ručiček.“
 
-🗣️ „V tahu uděláte vždy jednu hlavní akci. Kromě ní kolik chcete volných akcí, kdykoli: před hlavní akcí, po ní i uprostřed. Po hlavní akci se vyhodnotí uzavřené sektory, po konci tahu milníky a nově objevené životy. Pak je na řadě další.“
+- **Tah:** 🗣️ „V tahu uděláte vždy jednu hlavní akci. Kromě ní kolik chcete volných akcí, kdykoli: před hlavní akcí, po ní i uprostřed. Po hlavní akci se vyhodnotí uzavřené sektory, po konci tahu milníky a nově objevené životy. Pak je na řadě další.“
 
-Osm hlavních akcí (zatím jen názvy; podrobně v dalších blocích):
+### Osm hlavních akcí
+
+V tahu si vybereš jednu z osmi hlavních akcí:
 
 1. Start sondy
 2. Navedení sondy na oběžnou dráhu
@@ -113,7 +115,11 @@ Osm hlavních akcí (zatím jen názvy; podrobně v dalších blocích):
 7. Výzkum technologie
 8. Pasování
 
+### Zdroje
+
 🗣️ „Tři zdroje: kredity, energie a karty. Čtvrtý a pátý zdroj jsou publicita a data. Zdroje utrácíte za akce, publicitu za výzkum technologií a data nakonec měníte za stopy života.“
+
+### Volné akce
 
 Volné akce (celý souhrn je na přehledové příručce):
 
@@ -128,19 +134,19 @@ Volné akce (celý souhrn je na přehledové příručce):
 
 ### Blok 3 · Sondy, planety a technologie
 
-🗣️ „Sondu vypustíte za 2 kredity na Zemi. Pohybujete jí za energii: 1 energie je 1 pohyb na sousední pole, ne šikmo, a přes Slunce ne. Když sonda stojí na planetě, můžete z ní udělat družici, nebo lander.“
+- **Sondy:** 🗣️ „Sondu vypustíte za 2 kredity na Zemi. Pohybujete jí za energii: 1 energie je 1 pohyb na sousední pole, ne šikmo, a přes Slunce ne. Když sonda stojí na planetě, můžete z ní udělat družici, nebo lander.“
 
 - **Start sondy:** 2 kredity. Ve vesmíru smíš mít jen jednu sondu. Figurky na desce planet se nepočítají.
 - **Pohyb:** 1 energie = 1 pohyb. Za opuštění pole s asteroidy platíš 1 pohyb navíc. Pole se symbolem publicity ti dá 1 publicitu (Zemi nepočítáš).
 - **Navedení na oběžnou dráhu:** 1 kredit + 1 energie, jen z pole s planetou (ne ze Země). Sonda se přesune na desku planet, získáš bonusy planety. První, kdo planetu obkrouží, získá navíc 3 body. Bonus zakryješ figurkou.
 - **Přistání:** 3 energie (2, je-li na planetě už nějaká družice, i cizí). Sonda se stane landerem. Získáš body a bonusy uprostřed planety, první hráč na planetě získá i data. Landerů smí být na planetě libovolně mnoho. Na měsíc smíš jen s technologií sond; cena je stejná jako za planetu a na měsíci je jen jedno místo.
-- **Družice a lander se už nepočítají do limitu sond ve vesmíru** a už se nehýbají. Družice nemůže přistát.
+- **Limit sond:** **Družice a lander se už nepočítají do limitu sond ve vesmíru** a už se nehýbají. Družice nemůže přistát.
 
-🗣️ „Sluneční soustava se otáčí. Disky odvezou i sondy. Někdy tak sonda doletí zdarma tam, kam chtěla.“
+- **Otáčení nese sondy:** 🗣️ „Sluneční soustava se otáčí. Disky odvezou i sondy. Někdy tak sonda doletí zdarma tam, kam chtěla.“
 
-**Otáčení Sluneční soustavou:** disk vždy o jeden sektor proti směru hodinových ručiček. Poprvé horní disk, podruhé prostřední (horní s ním), potřetí spodní (s oběma horními), pak znovu horní. Soustavou otáčíš při výzkumu technologie (hlavní akce i karta) a každé kolo ji otočí ten, kdo pasuje jako první. Žeton otáčení ti připomíná, který disk je na řadě.
+- **Otáčení Sluneční soustavou:** disk vždy o jeden sektor proti směru hodinových ručiček. Poprvé horní disk, podruhé prostřední (horní s ním), potřetí spodní (s oběma horními), pak znovu horní. Soustavou otáčíš při výzkumu technologie (hlavní akce i karta) a každé kolo ji otočí ten, kdo pasuje jako první. Žeton otáčení ti připomíná, který disk je na řadě.
 
-**Výzkum technologie:** zaplatíš 6 publicity, otočíš soustavou, vybereš technologii, kterou ještě nemáš, a vezmeš horní dílek komínku. Je-li to první dílek z komínku, odeber dvoubodový dílek a ihned získáš 2 body. Okamžitý bonus dílku hned získáš. Karty s ikonou technologie ti dílek dají zadarmo, otočit musíš i tak.
+- **Výzkum technologie:** zaplatíš 6 publicity, otočíš soustavou, vybereš technologii, kterou ještě nemáš, a vezmeš horní dílek komínku. Je-li to první dílek z komínku, odeber dvoubodový dílek a ihned získáš 2 body. Okamžitý bonus dílku hned získáš. Karty s ikonou technologie ti dílek dají zadarmo, otočit musíš i tak.
 
 Tři barvy technologií:
 
@@ -148,58 +154,58 @@ Tři barvy technologií:
 - **Fialové (technologie teleskopu):** používají se jen při příjmu signálů.
 - **Modré (počítačové technologie):** přidají pole do počítače. Horní pole dává 2 body, dolní odměnu.
 
-🔴 **Častá chyba:** zapomenout otočit Sluneční soustavou před výběrem technologie. Při technologii z karty se otáčí také, jen jednou.
+- **Otočení před výběrem:** 🔴 **Častá chyba:** zapomenout otočit Sluneční soustavou před výběrem technologie. Při technologii z karty se otáčí také, jen jednou.
 
 ### Blok 4 · Signály, sektory, data a analýza
 
-🗣️ „Příjem signálů je hlavní zdroj dat. Zaplatíte 1 kredit a 2 energie a posloucháte hvězdy. Označíte signál v sektoru, kde je právě Země, a druhý signál tak, že odhodíte kartu z nabídky, a označíte signál v sektoru podle barvy pravého horního rohu karty.“
+- **Příjem signálů:** 🗣️ „Příjem signálů je hlavní zdroj dat. Zaplatíte 1 kredit a 2 energie a posloucháte hvězdy. Označíte signál v sektoru, kde je právě Země, a druhý signál tak, že odhodíte kartu z nabídky, a označíte signál v sektoru podle barvy pravého horního rohu karty.“
 
-**Označení signálu:** vezmeš nejlevější žeton dat z výřezu sektoru, přesuneš ho do svého úložiště dat a uvolněné místo zaplníš svým žetonem. Žetony se nahrazují zleva doprava. Označit signál je povinné; je-li výřez plný, označíš nadbytečný signál (bez dat), který ale pomáhá vyhrát sektor. Druhé místo ve výřezu dá hned 2 body. Karty z nabídky doplníš až po celé akci.
+- **Označení signálu:** vezmeš nejlevější žeton dat z výřezu sektoru, přesuneš ho do svého úložiště dat a uvolněné místo zaplníš svým žetonem. Žetony se nahrazují zleva doprava. Označit signál je povinné; je-li výřez plný, označíš nadbytečný signál (bez dat), který ale pomáhá vyhrát sektor. Druhé místo ve výřezu dá hned 2 body. Karty z nabídky doplníš až po celé akci.
 
-**Technologie teleskopu** (fialové) jen při příjmu signálů: signál v sousedním sektoru místo Země, odhození karty z ruky za signál v odpovídající barvě, signál u Merkuru za publicitu, pohyb nebo start sondy.
+- **Teleskop při příjmu:** **Technologie teleskopu** (fialové) jen při příjmu signálů: signál v sousedním sektoru místo Země, odhození karty z ruky za signál v odpovídající barvě, signál u Merkuru za publicitu, pohyb nebo start sondy.
 
-**Uzavření a vyhodnocení sektoru:** nahradíš-li poslední žeton dat, sektor se uzavře. Po skončení hlavní akce ho vyhodnotíš.
+- **Uzavření a vyhodnocení sektoru:** nahradíš-li poslední žeton dat, sektor se uzavře. Po skončení hlavní akce ho vyhodnotíš.
 
-- Vyhrává hráč s nejvíc žetony ve výřezu (počítají se i nadbytečné). Při shodě vyhraje ten, jehož žeton přišel později.
-- Vítěz položí žeton k příslušné hvězdě a získá odměnu.
-- Každý hráč, který přispěl aspoň 1 žetonem, získá 1 publicitu.
-- Druhý hráč nechá jeden žeton na prvním místě výřezu (pokud sektor neuzavřel jediný hráč). Ostatní žetony se vrátí a výřezy se doplní daty.
+- **Kdo vyhrává sektor:** Vyhrává hráč s nejvíc žetony ve výřezu (počítají se i nadbytečné). Při shodě vyhraje ten, jehož žeton přišel později.
+- **Odměna za sektor:** Vítěz položí žeton k příslušné hvězdě a získá odměnu.
+- **Publicita za sektor:** Každý hráč, který přispěl aspoň 1 žetonem, získá 1 publicitu.
+- **Druhé místo v sektoru:** Druhý hráč nechá jeden žeton na prvním místě výřezu (pokud v sektoru neměl žetony jen jeden hráč). Ostatní žetony se vrátí a výřezy se doplní daty.
 
-**Počítač a analýza dat:** data z úložiště přesouváš volnou akcí do počítače zleva doprava. Úložiště pojme nejvýš 6 žetonů dat. Některá pole počítače dávají publicitu, jedno umožní zvýšit příjem. Když je horní řada (6 polí) plná, můžeš za 1 energii analyzovat data: odstraníš všechna data z počítače (ne z úložiště) a označíš stopu života.
+- **Počítač a analýza dat:** data z úložiště přesouváš volnou akcí do počítače zleva doprava. Úložiště pojme nejvýš 6 žetonů dat. Některá pole počítače dávají publicitu, jedno umožní zvýšit příjem. Když je horní řada (6 polí) plná, můžeš za 1 energii analyzovat data: odstraníš všechna data z počítače (ne z úložiště) a označíš stopu života.
 
-🔴 **Častá chyba:** čekat, že analýza potřebuje i dolní pole počítače. Stačí plná horní řada.
+- **Dolní řada počítače:** 🔴 **Častá chyba:** čekat, že analýza potřebuje i dolní pole počítače. Stačí plná horní řada.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 5 · Karty, příjem, pasování, konec hry a mimozemšťané
 
-🗣️ „Každou kartu použijete jen jedním způsobem: zahrajete ji kvůli efektu jako hlavní akci, odhodíte kvůli rohovému bonusu jako volnou akci, nebo ji zasunete pod kartu základního příjmu.“
+- **Jedno použití karty:** 🗣️ „Každou kartu použijete jen jedním způsobem: zahrajete ji kvůli efektu jako hlavní akci, odhodíte kvůli rohovému bonusu jako volnou akci, nebo ji zasunete pod kartu základního příjmu.“
 
 - **Zahrání karty:** zaplatíš cenu na kartě a vyhodnotíš její efekt. Akce z karty neplatí své obvyklé ceny.
 - **Mise:** karty zůstávají před tebou. Mise s jedinou podmínkou dokončíš volnou akcí, když podmínku splňuješ (kdykoli v tahu), a otočíš ji. Mise plněné průběžně (více kritérií) plníš budoucími akcemi: každé pole zakryješ žetonem až od chvíle vyložení karty.
 - **Karty se zlatým rámečkem:** body až na konci hry.
 - **Zvýšení příjmu:** kdykoli získáš odpovídající symbol, můžeš zasunout kartu z ruky pod kartu základního příjmu. Zdroj z jejího pravého dolního rohu získáš hned a znovu na začátku každého dalšího kola.
 
-**Pasování** je hlavní akce. Pak v tomto pořadí: (1) odhoď karty nad 4, (2) jsi-li první, kdo v kole pasoval, sundej žeton otáčení a otoč Sluneční soustavou, (3) vyber si 1 kartu z pasovacího balíčku tohoto kola. Poslední hráč, který pasuje, vybírá ze 2 zbylých karet a druhou odhodí.
+- **Pasování:** **Pasování** je hlavní akce. Pak v tomto pořadí: (1) odhoď karty nad 4, (2) jsi-li první, kdo v kole pasoval, sundej žeton otáčení a otoč Sluneční soustavou, (3) vyber si 1 kartu z pasovacího balíčku tohoto kola. Poslední hráč, který pasuje, vybírá ze 2 zbylých karet a druhou odhodí.
 
-**Konec kola:** všichni získají příjem, žeton začínajícího hráče se posune o jednoho hráče po směru hodinových ručiček a žeton otáčení se položí na pasovací balíček dalšího kola.
+- **Konec kola:** všichni získají příjem, žeton začínajícího hráče se posune o jednoho hráče po směru hodinových ručiček a žeton otáčení se položí na pasovací balíček dalšího kola.
 
-**Konec hry:** po 5. kole (otáčí se soustavou i v 5. kole). Body získáš za karty se zlatým rámečkem a za zlaté bodovací dílky (počet splnění podmínky krát hodnota tvé pozice na dílku; vítěz je ten, kdo má nejvíc bodů, při shodě vyhrávají všichni remizující).
+- **Konec hry:** po 5. kole (otáčí se soustavou i v 5. kole). Body získáš za karty se zlatým rámečkem a za zlaté bodovací dílky (počet splnění podmínky krát hodnota tvé pozice na dílku; vítěz je ten, kdo má nejvíc bodů, při shodě vyhrávají všichni remizující).
 
-**Mimozemšťané:** na začátku nikdo neví, jaké dva životy ve hře jsou. Pod každou deskou života jsou 3 pole pro objevení (po jednom pro každý druh stopy). Stopu získáš, kdykoli dostaneš ikonu stopy života (např. při přistání, analýze dat a z karet) ❓ [ověřit, kde všude ikona je]; univerzální stopa se počítá jako libovolný druh. Jakmile jsou všechna 3 pole obsazena, život se po skončení tahu objeví: otoč desku, přečti list pravidel, připrav ho podle instrukcí a odměň ty, kdo na objevu spolupracovali. Pak má vlastní karty, pravidla a body. 🗣️ „Teprve teď se dozvíte, kdo tu žije. Do té doby hrajte stopy života jen jako body.“
+- **Mimozemšťané:** na začátku nikdo neví, jaké dva životy ve hře jsou. Pod každou deskou života jsou 3 pole pro objevení (po jednom pro každý druh stopy). Stopu získáš, kdykoli dostaneš ikonu stopy života (např. při přistání, analýze dat a z karet) ❓ [ověřit, kde všude ikona je]; univerzální stopa se počítá jako libovolný druh. Jakmile jsou všechna 3 pole obsazena, život se po skončení tahu objeví: otoč desku, přečti list pravidel, připrav ho podle instrukcí a odměň ty, kdo na objevu spolupracovali. Pak má vlastní karty, pravidla a body. 🗣️ „Teprve teď se dozvíte, kdo tu žije. Do té doby hrajte stopy života jen jako body.“
 
-Neutrální milníky na 20 a 30 bodech (hra 1–3) pomáhají objevům: nejlevější prázdné pole pro objevení se označí neutrálním žetonem.
+- **Neutrální milníky:** Neutrální milníky na 20 a 30 bodech (hra 1–3) pomáhají objevům: nejlevější prázdné pole pro objevení se označí neutrálním žetonem.
 
-🔴 **Častá chyba:** myslet si, že stopa života se bere z libovolného druhu. Každé pole pro objevení odpovídá jednomu druhu stopy (výjimkou je univerzální stopa).
+- **Druhy stop:** 🔴 **Častá chyba:** myslet si, že stopa života se bere z libovolného druhu. Každé pole pro objevení odpovídá jednomu druhu stopy (výjimkou je univerzální stopa).
 
-💡 Napovídej: „Dívejte se, které stopy už jsou obsazené. Nemá smysl přistávat, když na landeru nic nezískáš.“
+- **Sleduj stopy:** 💡 Napovídej: „Dívejte se, které stopy už jsou obsazené. Nemá smysl přistávat, když na landeru nic nezískáš.“
 
 ### Co vysvětlit až během hry
 
-- Příjem: karty zasunuté pod základní příjem se počítají do zlatého dílku příjmu (bez tištěných zdrojů).
-- Časová pravidla milníků: vyhodnocují se až po konci tahu, ne uprostřed.
-- Pořadí efektů z karet: zleva doprava; otočení soustavy vždy první.
-- Efekty jsou povinné, ale pokud nemůžeš efekt vyhodnotit (žádná sonda, plný limit), přeskočíš ho.
+- **Příjem:** karty zasunuté pod základní příjem se počítají do zlatého dílku příjmu (bez tištěných zdrojů).
+- **Časová pravidla milníků:** vyhodnocují se až po konci tahu, ne uprostřed.
+- **Pořadí efektů z karet:** zleva doprava; otočení soustavy vždy první.
+- **Povinné efekty:** Efekty jsou povinné, ale pokud nemůžeš efekt vyhodnotit (žádná sonda, plný limit), přeskočíš ho.
 - Žetony signálů a organizace patří do rozšíření (viz níže).
 
 ### Kolo v jednom obrázku
@@ -210,22 +216,22 @@ Obrázek ukazuje celé kolo. Nahoře začíná hráč se žetonem začínající
 
 ## Rozšíření Kosmické agentury
 
-Přidává tři nové mimozemské životy (celkem jich je 8; v každé hře stále 2 náhodné), 42 karet do hlavního balíčku, 10 žetonů signálů a hlavně 11 asymetrických organizací s 21 kartami pro rychlý start. Dá se použít po částech: nové karty a životy zamícháš rovnou, organizace jsou volitelný celek.
+- **Co přidávají Kosmické agentury:** Přidává tři nové mimozemské životy (celkem jich je 8; v každé hře stále 2 náhodné), 42 karet do hlavního balíčku, 10 žetonů signálů a hlavně 11 asymetrických organizací s 21 kartami pro rychlý start. Dá se použít po částech: nové karty a životy zamícháš rovnou, organizace jsou volitelný celek.
 
-- **Nové karty, životy a žetony signálů** zapojíš do jakékoli hry. Žeton signálu odhodíš v akci příjem signálů a smíš odhodit další kartu z nabídky a označit odpovídající signál (nejvýš 2 žetony za akci).
+- **Co zapojit vždy:** **Nové karty, životy a žetony signálů** zapojíš do jakékoli hry. Žeton signálu odhodíš v akci příjem signálů a smíš odhodit další kartu z nabídky a označit odpovídající signál (nejvýš 2 žetony za akci).
 - **Hra s organizacemi:** každý hráč má organizaci místo karty základního příjmu a hraje se jen **4 kola** (kola 2–5). Pasovací balíčky pro kola 2–4, publicita všem na 0. Každému rozdáš 2 organizace, 3 karty pro rychlý start a 4 karty z hlavního balíčku; vybereš 1 organizaci a 2 karty pro rychlý start a všechny 4 karty si necháš. Karty pro rychlý start vyhodnotí všichni najednou. Příjem se na začátku nebere; poprvé ho získáš na začátku 3. kola.
 - **První hra s organizacemi:** zvol organizace s čísly 1–4 (nejlehčí), dej každému jen 2 karty pro rychlý start místo 3.
 - **Hra 1–2 hráčů bez organizací:** karty pro rychlý start jde použít i jinak: otoč 4 náhodné a horní polovinu označ neutrálními žetony.
 - **Sólo s organizacemi:** rival nedostane organizaci, ale startuje se 4 publicitami a novou startovní kartou; hraje se bez výzev I. úrovně a se třemi dlouhodobými výzvami (2 odhalíš).
-- Oficiální FAQ: nedoporučuje 5 kol s organizacemi (organizace jsou navržené na 4 kola a hra by se prodloužila) ani 4 kola s kartami pro rychlý start bez organizací.
+- **Oficiální FAQ:** nedoporučuje 5 kol s organizacemi (organizace jsou navržené na 4 kola a hra by se prodloužila) ani 4 kola s kartami pro rychlý start bez organizací.
 
 ## Sólo hra
 
-🗣️ (sobě) „Hraju proti rivalovi, konkurenční výzkumné instituci. Cíl: na konci mít víc bodů než on.“
+- **Soupeř v sólu:** 🗣️ (sobě) „Hraju proti rivalovi, konkurenční výzkumné instituci. Cíl: na konci mít víc bodů než on.“
 
-- Příprava jako pro 2 hráče. Rival nemá příjem, startovní zdroje ani karty; má 4 publicity. Rival získává místo zdrojů posun na stupnici pokroku a tahá z balíčku akčních karet: provede první proveditelnou akci na kartě odshora dolů.
-- 5 úrovní obtížnosti. První hru zahraj na 1. úrovni: nepoužívá výzvy, takže je pravidel méně.
-- Rival za zlaté bodovací dílky body nedostává, jen na nich blokuje první pozice. Místo toho dostane na konci 5 bodů za každou tvou nesplněnou výzvu. Na 1. úrovni se výzvy nepoužívají.
+- **Příprava sóla:** V sólu se hra připraví jako pro 2 hráče. Rival nemá příjem, startovní zdroje ani karty; má 4 publicity. Rival získává místo zdrojů posun na stupnici pokroku a tahá z balíčku akčních karet: provede první proveditelnou akci na kartě odshora dolů.
+- **Obtížnost rivala:** 5 úrovní obtížnosti. První hru zahraj na 1. úrovni: nepoužívá výzvy, takže je pravidel méně.
+- **Body rivala:** Rival za zlaté bodovací dílky body nedostává, jen na nich blokuje první pozice. Místo toho dostane na konci 5 bodů za každou tvou nesplněnou výzvu. Na 1. úrovni se výzvy nepoužívají.
 - Podrobně viz „Učíme se hrát“ (rival 1. úrovně).
 
 # Záložka: Učíme se hrát

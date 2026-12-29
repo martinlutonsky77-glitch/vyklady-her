@@ -1,0 +1,107 @@
+# Too Many Bones: Undertow: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+P = Příprava hry
+1 = 1 · Nový den
+2 = 2 · Encounter
+S = Souboj
+3 = 3 · Odměny
+4 = 4 · Recovery
+K = Konec hry
+
+## Čím: Co řeším
+K = Kostky a hody
+C = Karty a balíčky
+B = Baddies a Tyrant
+P = Pohyb a pozice
+Z = Životy a zranění
+R = Růst a kořist
+D = Dny a Progress Points
+
+## Kdo: Kdo hraje | Kdo
+H = Gearloc
+B = Baddies
+T = Celá výprava
+
+## Rozšíření
+SO = Sólo
+DA = 40 Days in Daelore
+AT = Age of Tyranny
+SD = Splice & Dice
+GE = Další Gearloci
+UN = Unbreakable
+
+## Pravidla
+Úvod: P 2 | D B | T
+Samostatná hra: P | C | T
+Výhra: K | B D | T
+Progress Points: 3 | D C | T
+Nový den: 1 | D | T
+Encounter: 2 | C | T
+Odměny: 3 | R D C | T
+Recovery: 4 | R Z B K | H
+Prohraný Encounter: 2 4 | D R | T
+Kostra dne: 1 2 | D C B | T
+
+Volba Tyranta: P | B | T
+Umístění počítadla dní: P | D | T
+Balíček Encounter: P | C | T
+Příprava Encounters: P | C | T
+Balíčky kořisti: P | C R | T
+Hromádky Baddies: P | B | B
+Výbava hráče: P | K Z | H
+Společné komponenty: P | K | T
+Obtížnost: P | Z R | H
+
+Síla souboje: S | B D | B
+Battle Queue: S | B P | B
+Iniciativa: S | K | H B
+Tah hrdiny: S | K P | H
+Ležící obrana: S | K Z | H
+Bones: S | K | H
+Blízko / dálka: S | P | H
+Výhra souboje: S | B | T
+Fatigue: S | Z | H B
+Efekty: S | Z | H B
+True Damage: S | Z | H B
+Knockout: S | Z R | H
+Dovednostní kostky: S | K | H
+
+Training Point: 3 | R | H
+Útok a obrana se trénují hodem: 3 | R K | H
+Strop vlastnosti: 3 | R | H
+Loot: 3 4 | R C | H
+Innate: S | R K | H
+
+Souboj s Tyrantem: K S | B D | T
+Dny dojdou: K | D B | T
+
+Noví Baddies: S | B Z | B
+Souboje na voru: S | P B | B T
+Dangerous Darts: 2 | K C | T
+Abominace: 2 | C B | H
+Gearloci a společník: P | K | H
+Kampaň Undertow: P K | B D C | T
+
+Sólo sestava: P | C | H | SO
+Body Baddies v sólu: S | B D | B | SO
+Dva Gearlocové: P | C | H | SO
+Obtížnost v sólu: P | Z R | H | SO
+Recovery v sólu: 4 | Z | H | SO
+
+Kdy přidávat rozšíření: P | C | T
+Obsah Daelore: P | C B | T | DA
+Zamíchání Daelore: P | C B | T | DA
+Režim kampaně: P K | B | T | AT
+Obsah Age of Tyranny: P | C K | T | AT
+Karta kampaně: P | C D R | T | AT
+Prohra kampaně: K | D C | T | AT
+Encounters mimo kampaň: 2 | C | T | AT
+Nové příšery a tyrani: P | B | B | SD
+Build-A-Tyrant: 2 | B | B T | SD
+Učňovská minihra: P | B | T | SD
+Kompatibilita Splice & Dice: P | C B | T | SD
+Noví hrdinové: P | K C | H | GE
+Hrdinové pro nováčky: P | K | H | GE
+Unbreakable: P | C B | T | UN

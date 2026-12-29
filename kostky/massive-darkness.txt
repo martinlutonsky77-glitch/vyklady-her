@@ -1,0 +1,84 @@
+# Massive Darkness: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+P = Příprava hry
+1 = 1 · Hrdinové
+2 = 2 · Nepřátelé
+3 = 3 · Zkušenosti
+4 = 4 · Událost
+5 = 5 · Konec kola
+K = Konec hry
+
+## Čím: Co řeším
+K = Kostky
+C = Karty a balíčky
+P = Pohyb a zóny
+V = Výbava
+Z = Životy a oživení
+X = XP a úrovně
+Q = Quest
+
+## Kdo: Kdo hraje | Kdo
+H = Hrdinové
+N = Nepřátelé
+T = Celá parta
+
+## Rozšíření
+SO = Sólo
+EB = Enemy Box
+RM = Roaming Monsters
+HM = Heroes & Monster Set
+
+## Pravidla
+Úvod: P | Q X | T
+Výhra: K | Q | T
+Kostra kola: 1 2 3 4 | X C | T
+Hrdinové: 1 | P | H
+Nepřátelé: 2 | P | N
+Zkušenosti: 3 | X | H
+Událost: 4 | C | T
+Konec kola: 5 | C | T
+Oživení: * | Z | H
+Prohra: K | Q Z | T
+
+Volba Questu: P | Q P | T
+Balíčky karet: P | C X | T
+Výbava hráče: P | V | H
+Startovní výbava: P | V C | H
+Životy a XP: P | Z X | H
+Žetony oživení: P | Z | T
+Startovní zóna: P | P | H
+
+Akce za 1: 1 | P V | H
+Akce zdarma: 1 | X V C | H
+Dosah: 1 2 | P | H N
+Zóny Light a Shadow: 1 2 | P | H N
+Vázaní nepřítelem: 1 2 | P | H N
+Dveře: 1 | P C | H
+
+Hod: 1 2 | K | H N
+Vyhodnocení: 1 2 | K V Z | H N
+Mob: 1 | Z | N
+Protiútok: 1 | K Z | N
+Tah nepřítele: 2 | P X | N
+Odměny: 1 | X | H
+
+Úrovně: 1 | X C | H
+Posily Agenta: 2 | C | N
+Výbava Guardians: 1 | V C | N H
+Strop XP: 3 | X | H
+Prázdný balíček: 4 1 | C X | T
+
+Počet hráčů: P | Z Q | N T | SO
+Hrdinové na sólo: P | V Z | H | SO
+Obtížnost v sólu: P | Z | H | SO
+Neutracené XP v sólu: 2 3 | X | H N | SO
+
+Co přidávají rozšíření: P | C | T
+Nový druh Mob: P | C | N | EB
+Moby podle Questu: P | Q C | N | EB
+Nová toulavá monstra: P 1 | C X | N | RM
+Míchání toulavých monster: P | C Q | N | RM
+Obsah sady hrdinů: P | C | H N | HM
+Nová Class: P | X | H | HM

@@ -1,0 +1,93 @@
+# SETI: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a body
+Cíl hry: –
+Odkud jsou body: Cíl hry
+Body za planety = Planety: Odkud jsou body
+Body ze sektorů = Sektory: Odkud jsou body
+Body za technologie = Technologie: Odkud jsou body
+Body za stopy života = Stopy života: Odkud jsou body
+Milníky: Odkud jsou body
+Body z misí a karet: Odkud jsou body
+
+## Kostra kola a tah
+Pět kol: Cíl hry
+Tah: Pět kol
+Osm hlavních akcí: Tah
+Zdroje: Tah
+Volné akce: Tah, Zdroje
+
+## Příprava
+Příprava stolu: Cíl hry
+Příprava hráče: Zdroje
+
+## Sondy a planety
+Sondy: Osm hlavních akcí
+Start sondy: Sondy, Zdroje
+Pohyb: Start sondy
+Navedení na oběžnou dráhu: Pohyb
+Přistání: Pohyb
+Limit sond: Navedení na oběžnou dráhu, Přistání
+Otáčení Sluneční soustavou: Příprava stolu
+Otáčení nese sondy: Otáčení Sluneční soustavou, Pohyb
+
+## Technologie
+Výzkum technologie: Osm hlavních akcí, Otáčení Sluneční soustavou
+Oranžové technologie = Oranžové (technologie sond): Výzkum technologie, Přistání
+Fialové technologie = Fialové (technologie teleskopu): Výzkum technologie
+Modré technologie = Modré (počítačové technologie): Výzkum technologie
+Otočení před výběrem: Výzkum technologie
+
+## Signály a data
+Příjem signálů: Osm hlavních akcí, Zdroje
+Označení signálu: Příjem signálů
+Teleskop při příjmu: Fialové technologie, Příjem signálů
+Uzavření a vyhodnocení sektoru: Označení signálu
+Kdo vyhrává sektor: Uzavření a vyhodnocení sektoru
+Odměna za sektor: Kdo vyhrává sektor
+Publicita za sektor: Uzavření a vyhodnocení sektoru
+Druhé místo v sektoru: Kdo vyhrává sektor
+Počítač a analýza dat: Označení signálu, Volné akce
+Dolní řada počítače: Počítač a analýza dat
+
+## Karty a příjem
+Jedno použití karty: Volné akce
+Zahrání karty: Jedno použití karty
+Mise: Zahrání karty, Volné akce
+Karty se zlatým rámečkem: Zahrání karty
+Zvýšení příjmu: Jedno použití karty
+
+## Pasování a konec
+Pasování: Osm hlavních akcí, Otáčení Sluneční soustavou
+Konec kola: Pasování, Zvýšení příjmu
+Konec hry: Konec kola, Karty se zlatým rámečkem
+
+## Mimozemšťané
+Mimozemšťané: Body za stopy života
+Neutrální milníky: Mimozemšťané, Milníky
+Druhy stop: Mimozemšťané
+Sleduj stopy: Druhy stop, Přistání
+
+## Až během hry
+Dílek za příjem = Příjem: Zvýšení příjmu, Konec hry
+Vyhodnocení milníků = Časová pravidla milníků: Milníky
+Pořadí efektů z karet: Zahrání karty
+Povinné efekty: Zahrání karty
+
+## Sólo hra
+Soupeř v sólu: Cíl hry
+Příprava sóla: Soupeř v sólu, Příprava stolu
+Obtížnost rivala: Soupeř v sólu
+Body rivala: Obtížnost rivala, Konec hry
+
+## Kosmické agentury
+Co přidávají Kosmické agentury: Příprava stolu
+Co zapojit vždy: Co přidávají Kosmické agentury, Příjem signálů
+Hra s organizacemi: Co přidávají Kosmické agentury, Zvýšení příjmu
+První hra s organizacemi: Hra s organizacemi
+Rychlý start bez organizací = Hra 1–2 hráčů bez organizací: Hra s organizacemi
+Počet kol podle FAQ = Oficiální FAQ: Hra s organizacemi
+Sólo s organizacemi: Hra s organizacemi, Příprava sóla

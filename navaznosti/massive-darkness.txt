@@ -1,0 +1,63 @@
+# Massive Darkness: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+Úvod: –
+Výhra: Úvod
+Kostra kola: Úvod
+Hrdinové: Kostra kola
+Nepřátelé: Kostra kola
+Zkušenosti: Kostra kola
+Událost: Kostra kola
+Konec kola = Konec: Kostra kola
+Oživení: Kostra kola
+Prohra: Výhra, Oživení
+
+## Příprava
+Volba Questu: Výhra
+Balíčky karet: Volba Questu
+Výbava hráče: Úvod
+Startovní výbava: Výbava hráče
+Životy a XP: Výbava hráče
+Žetony oživení: Oživení
+Startovní zóna: Volba Questu
+
+## Akce, pohyb a stíny
+Akce za 1: Hrdinové, Startovní výbava
+Akce zdarma = Zdarma: Akce za 1, Životy a XP
+Dosah: Akce za 1
+Zóny Light a Shadow: Akce za 1
+Vázaní nepřítelem: Akce za 1
+Dveře: Akce za 1, Balíčky karet
+
+## Souboj a nepřátelé
+Hod: Akce za 1
+Vyhodnocení: Hod
+Mob = Mob (banda): Vyhodnocení
+Protiútok: Mob
+Tah nepřítele: Nepřátelé, Dosah, Životy a XP
+Odměny: Mob
+
+## Růst a balíčky
+Úrovně: Dveře
+Posily Agenta: Nepřátelé, Úrovně
+Výbava Guardians: Odměny, Dveře
+Strop XP: Zkušenosti
+Prázdný balíček: Balíčky karet, Úrovně
+
+## Sólo hra
+Počet hráčů: Mob
+Hrdinové na sólo: Počet hráčů, Mob
+Obtížnost v sólu: Žetony oživení
+Neutracené XP v sólu: Tah nepřítele, Zkušenosti
+
+## Rozšíření
+Co přidávají rozšíření: Balíčky karet
+Nový druh Mob: Mob, Co přidávají rozšíření
+Moby podle Questu: Nový druh Mob, Volba Questu
+Nová toulavá monstra: Co přidávají rozšíření, Odměny, Úrovně
+Míchání toulavých monster: Nová toulavá monstra
+Obsah sady hrdinů: Co přidávají rozšíření
+Nová Class: Obsah sady hrdinů
