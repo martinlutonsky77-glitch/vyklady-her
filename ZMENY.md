@@ -80,3 +80,5 @@
 | 29. 12. 2026 | ab0a906 | Ikona webu (červená kostka na zeleném suknu) na kartě prohlížeče, v záložkách a na ploše telefonu. |
 | 29. 12. 2026 | 73a6872 | Krok za krokem a Kostka pravidel u dalších 5 her (Too Many Bones, Massive Darkness, Fallout, SETI, HEXplore It: The Domain of Mirza Noctis), drobné upřesnění textů. |
 | 29. 12. 2026 | f5c41c1 | Vydání č. 67: Krok za krokem a Kostka pravidel u dalších 5 her a ikona webu (viz řádky výše), celkem je má 35 her. |
+| 29. 12. 2026 | ec13e1a | Ikona webu: na kostce je místo teček bílý dráček. |
+| 29. 12. 2026 | e0ca7fb | Krok za krokem a Kostka pravidel u dalších 5 her (Champions of Midgard, Shadowrun: Crossfire, Pán prstenů: Putování po Středozemi, Bitoku, Galactic Era), drobné upřesnění textů. |
