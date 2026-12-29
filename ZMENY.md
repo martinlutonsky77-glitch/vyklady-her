@@ -85,3 +85,4 @@
 | 29. 12. 2026 | b231937 | Vydání č. 68: Krok za krokem a Kostka pravidel u dalších 5 her a dráček v ikoně (viz řádky výše), celkem je má 40 her. |
 | 29. 12. 2026 | fd2648a | Krok za krokem a Kostka pravidel u dalších 5 her (Thunderstone Quest, Hledání ztraceného druhu, Descent 2. edice, Dragonfire, Válka v Říši divů). |
 | 29. 12. 2026 | 2bfebb1 | Srozumitelné věty ve výkladech 40 her: doplněné úlomky a věty vytržené ze souvislosti. |
+| 29. 12. 2026 | 60597e3 | Vydání č. 69: 5 nových her s Krok za krokem a Kostkou a srozumitelnější věty (viz řádky výše), celkem je má 45 her. |
