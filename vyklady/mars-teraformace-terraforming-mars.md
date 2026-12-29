@@ -165,17 +165,17 @@ Výklad na 12–15 minut. Styl: cíl a konec (tři globální parametry) → gen
 **2. Cíl a konec (blok 1)**
 
 - **Globální parametry:** teplota −30 → +8 °C (po 2 °C), kyslík 0 → 14 %, 9 oceánů.
-- **Teraformační rating:** Každý krok parametru, který způsobíte, = **+1 TR**. TR jsou body i příjem.
-- **Konec:** všechny tři parametry jsou na maximu → dohraje se generace, poslední produkce, pak ještě směna rostlin za zeleň.
+- **Teraformační rating:** Za každý krok parametru, který způsobíte, dostanete **+1 TR**. TR jsou body i příjem.
+- **Konec:** Když jsou všechny tři parametry na maximu, dohraje se generace, poslední produkce, pak ještě směna rostlin za zeleň.
 - **Body:** TR + čestné tituly (5) + sponzorované soutěže (5 / 2, ve dvou hráčích jen 5 za 1. místo) + zeleň (1 za každou) + města (1 za každou sousední zeleň) + body z karet.
 
 ⏸️ *Pauza na otázky.*
 
 **3. Generace (blok 2)**
 
-- **1. Pořadí hráčů:** první hráč se posune, generátor +1.
+- **1. Pořadí hráčů:** Role prvního hráče se posune na dalšího a ukazatel generací o 1.
 - **2. Výzkum:** každý si lízne 4 karty a může si z nich koupit libovolný počet za **3 MC/kus** (v 1. generaci se přeskakuje).
-- **3. Akce:** po směru hodin **1 nebo 2 akce**, dokola, dokud všichni nepasují. Kdo pasuje, je venku až do konce generace.
+- **3. Akce:** Po směru hodin dělá každý **1 nebo 2 akce**, a to dokola, dokud všichni nepasují. Kdo pasuje, je venku až do konce generace.
 - **4. Produkce:** veškerá energie → teplo; pak každý dostane produkci všech surovin a **MC = TR + produkce MC**.
 
 ⏸️ *Pauza na otázky.*
@@ -185,7 +185,7 @@ Výklad na 12–15 minut. Styl: cíl a konec (tři globální parametry) → gen
 - **Zahrát kartu:** zaplatit cenu, splnit podmínky (např. kyslík aspoň X). Ocel = 2 MC na kartu se značkou **stavba**, titan = 3 MC na **vesmír**.
 - **Standardní projekty:** prodat patenty (1 MC za kartu), elektrárna 11 MC, asteroid 14 (teplota), zavodňování 18 (oceán), zúrodnění 23 (zeleň), založení města 25.
 - **Čestný titul:** 8 MC, splnit podmínku, celkem jen **3** ve hře. **Sponzorovaná soutěž:** zaplatit 8 / 14 / 20, celkem jen 3; vyhodnotí se na konci.
-- **Modré karty:** akční schopnost jednou za generaci.
+- **Modré karty:** Modré karty mají akční schopnost, kterou smíte použít jednou za generaci.
 - **Směna surovin:** **8 rostlin → zeleň** (+1 kyslík), **8 tepla → +1 teplota**.
 - **Umístění:** za každý sousední oceán +2 MC; ikony na poli dávají bonus. Město nesmí sousedit s jiným městem; zeleň vedle vlastního pole, pokud to jde.
 
@@ -193,7 +193,7 @@ Výklad na 12–15 minut. Styl: cíl a konec (tři globální parametry) → gen
 
 **Ukázkový tah:**
 
-- **Příklad tahu:** 🗣️ „Máte dvě akce. První: zahrajete kartu Elektrárna se značkou stavba za 4 – zaplatíte dvěma oceli. Druhá: směníte 8 rostlin za zeleň vedle svého města – kyslík +1, TR +1, a za sousední oceán 2 MC.“
+- **Příklad tahu:** 🗣️ „Máte dvě akce. První: zahrajete kartu Elektrárna se značkou stavba za 4 – zaplatíte dvěma ocelmi. Druhá: směníte 8 rostlin za zeleň vedle svého města – kyslík +1, TR +1, a za sousední oceán 2 MC.“
 
 **Shrnutí (20 s)**
 
@@ -219,11 +219,11 @@ Generace se opakují, dokud nejsou teplota, kyslík i oceány na maximu.
 **Předehra (Prelude)**
 
 - **Karty předehry:** Každý dostane 4 karty předehry, nechá si **2** a zahraje je hned na začátku (bez platby) – rychlý rozjezd produkce.
-- **Kratší hra:** Nové korporace a projekty. Hra je asi o 1–2 generace kratší.
+- **Kratší hra:** Předehra přidává i nové korporace a projekty. Hra je s ní asi o 1–2 generace kratší.
 
 **Venuše (Venus Next)**
 
-- **Čtvrtý parametr:** **Venuše 0 → 30 %** (po 2 %); každý krok = +1 TR. Pro konec hry nemusí být na maximu.
+- **Čtvrtý parametr:** Venus Next přidává parametr **Venuše** od 0 do 30 % (po 2 %); za každý krok je +1 TR. Pro konec hry nemusí být na maximu.
 - **Světová vláda:** na konci každé generace první hráč zvýší jeden neukončený parametr (nebo položí oceán) – **bez TR** a bez bonusů. Dělá se to po produkci, až po kontrole konce hry; když hra končí, už se neprovádí.
 - **Čerpání vzduchu:** Standardní projekt **Čerpání vzduchu (Air Scrapping)** 15 MC = +1 Venuše; nový čestný titul a soutěž.
 
@@ -234,16 +234,16 @@ Generace se opakují, dokud nejsou teplota, kyslík i oceány na maximu.
 
 **Kolonie (Colonies)**
 
-- **Destičky kolonií** (měsíce a planety) – počet = hráči + 2, ve dvou hráčích 5. **Obchod**: obchodní flotila na kolonii za 9 MC, 3 energie nebo 3 titany – získáš suroviny podle ukazatele.
-- **Postavit kolonii** (standardní projekt 17 MC nebo kartou) = okamžitý bonus a bonus vždy, když na kolonii někdo obchoduje.
+- **Destičky kolonií** (měsíce a planety) – je jich o 2 víc než hráčů, ve dvou hráčích 5. **Obchod**: obchodní flotila na kolonii za 9 MC, 3 energie nebo 3 titany – získáš suroviny podle ukazatele.
+- **Postavit kolonii** (standardní projekt 17 MC nebo kartou) dává okamžitý bonus a bonus vždy, když na kolonii někdo obchoduje.
 - **Ukazatele kolonie:** Ukazatele kolonie rostou každou generaci.
 
 **Turmoil**
 
 - Český název: **Neklid**.
-- **Politika:** 6 stran, delegati, vládnoucí strana má politiku (bonus nebo omezení). Předseda dává TR.
+- **Politika:** Turmoil přidává 6 stran a delegáty; vládnoucí strana má politiku (bonus nebo omezení). Předseda dává TR.
 - **Globální události** přicházejí s předstihem a vyhodnocují se na konci generace.
-- **Ztráta TR:** Po produkci ztrácí každý **1 TR** (výbor reviduje staré zásluhy). V poslední generaci, když hra končí, se tato fáze už nehraje.
+- **Ztráta TR:** S Turmoil po produkci ztrácí každý **1 TR** (výbor reviduje staré zásluhy). V poslední generaci, když hra končí, se tato fáze už nehraje.
 
 ## Sólo hra
 

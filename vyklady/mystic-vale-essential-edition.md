@@ -221,11 +221,11 @@ Obsah obrázku, 6 panelů:
 
 Zvlášť zmiň tyto symboly na kartách:
 
-- **Decay (hniloba):** hrozí zkažením.
-- **Growth (růst):** hnilobu ruší.
-- **Mana:** kupuje vylepšení.
+- **Decay (hniloba):** symbol hniloby. Čtyři a víc v poli znamenají zkažení (Spoil).
+- **Growth (růst):** symbol růstu, který ruší hnilobu.
+- **Mana:** platíš jí za vylepšení.
 - **Spirit symbols (duchové):** Animal, Forest, Sky, Wild, kupují vale cards.
-- **VP:** body.
+- **VP:** vítězné body.
 
 ⏸️ Pauza na otázky.
 
@@ -235,7 +235,7 @@ Zvlášť zmiň tyto symboly na kartách:
 
 1. **Pass nebo push:** rozhodni se. Při pass jdi rovnou do Harvest Phase.
 2. **Push:** polož on-deck card do pole vpravo, vyřeš „When Played“, otoč další on-deck card.
-3. **Zkontroluj Spoil:** hniloby v poli a na řadě. Čtyři a víc = Spoil. Každý **growth** ruší jednu hnilobu.
+3. **Zkontroluj Spoil:** sečti hniloby v poli a na řadě. Čtyři a víc znamenají Spoil. Každý **growth** ruší jednu hnilobu.
 4. **Při Spoil:** přeskočíš Harvest Phase a jdeš rovnou do Discard Phase. Otoč mana token na active jako útěchu.
 5. **Prázdný balíček:** Když dojde balíček, zamíchej odhazovací balíček, je to nový balíček. Jsou-li všechny karty v poli, musíš pasovat.
 
@@ -250,12 +250,12 @@ Zvlášť zmiň tyto symboly na kartách:
 Doporučené pořadí z pravidel:
 
 1. **Mana a duchové:** **Spočítej mana a spirit symbols** z karet v poli (ne z on-deck card).
-2. **Schopnosti Harvest:** **Harvest abilities** na kartách v poli (každá jednou za sklizeň, povinné, pokud nestojí „may“).
+2. **Schopnosti Harvest:** spusť **Harvest abilities** na kartách v poli (každá jednou za sklizeň, povinné, pokud nestojí „may“).
 3. **Body (VP):** vezmi z poolu tolik, kolik ukazují symboly na levé straně karet v poli. Šedé body na pravé straně se nebodují teď, až na konci hry.
 4. **Vale cards:** až 2 za tah. Spirit symbol použitý na jednu kartu nelze použít na druhou. Wild spirit zaplatí jakýkoli symbol. Symbol libovolného ducha v ceně zaplatíš čímkoli. Koupené údolí polož lícem nahoru k sobě; jeho schopnost jde použít až od příštího tahu.
 5. **Advancements:** až 2 za tah (včetně Fertile Soil a 9 z commons). Cena je vpravo nahoře. U Fertile Soil si vybereš libovolné. **Aktivní mana token** můžeš otočit na used a dostaneš +1 mana. Nespotřebovaná mana propadá, neotočený aktivní token zůstává.
 
-- **Kam zasunout:** 🔴 **Častá chyba:** koupit vylepšení, které nemáš kam zasunout. Nesmí zakrýt jiné.
+- **Kam zasunout:** 🔴 **Častá chyba:** koupit vylepšení, které nemáš kam zasunout. Vylepšení nesmí zakrýt jiné vylepšení.
 
 ### Blok 4 · Discard, Prep a konec hry
 
@@ -270,11 +270,11 @@ Doporučené pořadí z pravidel:
 
 ### Co vysvětlit až během hry
 
-- **Zvláštní symboly:** **Wild spirit** a **Guardian symbol** (bez účinku, dokud ho nějaká karta nezmíní).
+- **Zvláštní symboly:** **Wild spirit** a **Guardian symbol**. Wild spirit zaplatí jakýkoli symbol, Guardian symbol nemá účinek, dokud ho nějaká karta nezmíní.
 - **Abilities:** Harvest (v poli při sklizni), When Played (při vyložení), Ongoing (stále).
 - **Karta Argent Owl:** **Argent Owl** (Mana Storm): zůstane při Spoil v poli a bude první kartou příští přípravy.
 - **Karta Centaur:** **Centaur** (Vale of the Wild): je-li on-deck v okamžiku Spoil, dá 2 body a další tah (nejvýš jeden extra tah za kolo).
-- **Fertile Soil:** levné vylepšení, které si vybereš libovolné.
+- **Fertile Soil:** levné vylepšení; vybereš si z nich libovolné.
 - **Záporné body:** **Negativní VP (červené krystaly)** jsou jen u karet a amuletů z rozšíření.
 - **Přednost karty:** U karet s výjimkami platí: karta má přednost před pravidly.
 
@@ -293,7 +293,7 @@ Obsah obrázku:
 
 ## Rozšíření (až od druhé hry)
 
-- **Pořadí zapojení:** Rozšíření jsou v krabici jako samostatné balíčky. Pravidla radí první hru nebo dvě hrát bez nich. Zapojuj postupně:
+- **Pořadí zapojení:** Rozšíření jsou v krabici jako samostatné balíčky. Pravidla radí první hru nebo dvě hrát bez nich. Potom je zapojuj postupně.
 
 - **Rozšíření Vale of Magic:** **Vale of Magic** (s. 12): jen nové advancements (54) a vale cards (18). Žádná nová pravidla: zamíchej je do příslušných balíčků a hraj podle běžné přípravy (počty podle seznamu karet na s. 25).
 - **Rozšíření Vale of the Wild:** **Vale of the Wild** (s. 12–13): nové advancements (54), vale cards (18), 8 **leaders** (vůdců).

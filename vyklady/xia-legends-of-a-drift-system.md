@@ -257,10 +257,10 @@ Fame se dá získat devíti způsoby:
 
 - **Tři fáze tahu:** 🗣️ „Tah má tři fáze. Fáze akcí, fáze obchodu (jen když skončíte na planetě) a fáze aktualizace.“
 
-1. **Action Phase:** Každou akci oznámíš, zaplatíš (Armed Marker, Energy), hodíš a vyhodnotíš. Můžeš dělat tolik akcí, kolik chceš a zvládneš:
+1. **Action Phase:** Každou akci oznámíš, zaplatíš (Armed Marker, Energy), hodíš a vyhodnotíš. Můžeš dělat tolik akcí, kolik chceš a zvládneš: pohyb, útok, mise, náklad a průzkum.
 
 - **Move:** Engine (spotřebuj Armed Marker, hoď kostkou Outfitu, leť o tolik polí, kolik padlo, minus Damage Markers na Outfitu) nebo Impulse. Nevyužitý pohyb propadne. Lodě smíš míjet, ale nesmíš na nich skončit.
-- **Attack:** Blaster, Missile, nebo Ram (Engine na sousední loď, vlastní Damage).
+- **Attack:** Útočíš Blasterem, Missile, nebo útokem Ram (náraz Enginem do sousední lodi, Damage dostaneš i ty).
 - **Akce Missions:** Draw Missions, plnění cílů, doručení.
 - **Akce Cargo Cubes:** Buy, Sell, Mine, Salvage, Harvest, Collect.
 - **Explore:** Scan Sector, Blind Jump, Collect Exploration Token.
@@ -283,9 +283,9 @@ Fame se dá získat devíti způsoby:
 - **Šest kroků boje:** 🗣️ „Boj má šest kroků. Zaprvé, cílem se stane loď, která je v dosahu a vidíte na ni. Zadruhé, útočník oznámí útok a zaplatí. Zatřetí, obránce oznámí obranu: **Shields** a obranné schopnosti. Začtvrté hodíte. Zapáté odečtete Defense Value od Attack Value; zbytek jsou Damage Markers. Zašesté obránce může za 1 Energy znovu nabít Markers spotřebované na Shields.“
 
 - **Range:** Blaster 1 pole, Missile 2–6 polí. **Line of Sight:** přímka mezi středy polí bez neprůchodného Borderu (Asteroid, Debris, Star, Planetary Shield / Entrance) a bez neprozkoumaného pole.
-- **Ram:** Engine na sousední loď; útočník dostane stejný Damage, který nelze blokovat.
+- **Ram:** Ram je útok Enginem na sousední loď; útočník dostane stejný Damage, který nelze blokovat.
 - **Smrt:** zničená loď se odstraní, mise se zahodí, Cargo Cubes spadnou na pole (ve Star zmizí), Bounty bere útočník, a zničíš-li ji, dostaneš Fame podle jejího Tieru. Při dalším tahu hodí d20 a nastoupí na Spawn Point s nejbližším číslem. **Tier 2 a 3 ztrácí následující tah, Tier 1 ne.** Hráč neztrácí loď, Outfits, Credits ani Fame.
-- **Okraje polí:** **Okraje polí (Borders):** Star = okamžitá smrt; Asteroid Field: d20 1–10 Damage; Nebula: d20 1–10 ztráta Energy (může tě uvěznit); Debris Field: 1–3 zničen; Planetary Shield: 1–10 neprojdeš a utrpíš Damage, 11–17 projdeš a máš +1,000 Bounty, 18–20 projdeš čistě; Gate: za 1 pohyb přeskočíš na jiný Gate. Obrana (Shields) funguje proti Asteroid a Nebula, ne proti Planetary Shield, Debris, Star.
+- **Okraje polí:** **Okraje polí (Borders):** Star = okamžitá smrt; Asteroid Field: d20 1–10 Damage; Nebula: d20 1–10 ztráta Energy (může tě uvěznit); Debris Field: d20 1–3 znamená zničení lodi; Planetary Shield: 1–10 neprojdeš a utrpíš Damage, 11–17 projdeš a máš +1,000 Bounty, 18–20 projdeš čistě; Gate: za 1 pohyb přeskočíš na jiný Gate. Obrana (Shields) funguje proti Asteroid a Nebula, ne proti Planetary Shield, Debris, Star.
 - **Planety:** Lawful (modrá): Outlaw nesmí dovnitř Entrance. Outlaw (červená): Innocent dostane +1,000 Bounty. Neutral (zelená): nic. Lodě uvnitř planety s lodí venku nejsou sousední.
 - **Bounty:** Innocent = bez Bounty; Outlaw = s Bounty. Bounty dostaneš za průlet Shieldem, za zničení Innocent lodě a za nelegální mise.
 
@@ -304,9 +304,9 @@ Fame se dá získat devíti způsoby:
 ### Co vysvětlit až během hry
 
 - **Stranded a Rescue:** kdo nemá Energy ani Armed Marker, je Stranded a zbývá mu jen Impulse a Minor Actions. Soused s aspoň 3 Energy ho smí zachránit: dá mu 2 Energy a dostane 1 Fame.
-- **Experience:** (hod d20 znovu u mise stejného typu).
-- **Using Occupied Spaces:** (2 pohyby, akce ze sousedního pole).
-- **Gate Tigris:** (hod d20 a nastoupíš na Spawn Point).
+- **Experience:** U mise stejného typu můžeš po hodu d20 zahodit starou splněnou misi a hodit znovu.
+- **Using Occupied Spaces:** na sousedním poli, kde stojí jiná loď, smíš provést akci, když za to utratíš 2 pohyby. Tvoje loď přitom zůstane stát, kde je.
+- **Gate Tigris:** Tahle brána není spojená s ostatními Gates. Hodíš d20 a objevíš se na Spawn Pointu s číslem nejbližším hodu, při shodě na vyšším. Když padne 20, Spawn Point si vybereš a získáš 1 Fame.
 - **Ties a Disputes:** rozděl 20 počtem sporných hráčů a hoď d20.
 - **Distance in Sectors:** počítá se v dílcích, ne polích.
 
@@ -338,14 +338,14 @@ Obrázek ukazuje jeden tah: Action Phase (Move, Attack, Missions, Cargo Cubes, E
 - **Kdy zapojit Missions and Powers:** kdykoli po první hře. Obsahuje 21 nových ship powers a 32 nových misí.
 
 - **Zamíchání nových misí:** Nové mise zamíchej do balíčku misí.
-- **Ship powers:** (Ship Abilities, pojmy jsou zaměnitelné): ke každé hráčské lodi přibude nová. **Když získáš loď (na začátku i při Buy New Ship), vybereš si jednu power a ostatní odložíš** (RulesPal: „pick one power and set aside the rest“). Nové powers jsou vždy aktivní a nikdy se neotáčejí rubem nahoru; recenze uvádí, že je lze použít víckrát za tah. ❓ **\[ověřit\]** podle Rules Card, zda se vybírá mezi původní Ability Card a novou power.
-- **Typy nových misí:** (4 × 8 karet): **Transport, Assist, BOOM!, Counterfeit** (RulesPal; některé obchody místo Counterfeit uvádějí Launder). Z pravidel na RulesPal: u Transport se při Load berou Cargo Cubes ze zásoby do tvého Hold a dál s nimi volně nakládáš; výbuch u BOOM! se počítá jako tvůj útok, každá loď ho smí blokovat Shields, jen ty své Shields hned znovu nenabiješ. NPC jako cíl vždy vyhodí všechen náklad (Transport), vždy léčí (Assist), vždy použije Shields (BOOM!) a vždy udá (Snitch, Counterfeit). Sektor s více typy se počítá jako kterýkoli z nich. ❓ **\[ověřit\]** přesný postup jednotlivých typů na kartách.
+- **Ship powers:** Ke každé hráčské lodi přibude nová ship power (pojem je zaměnitelný se Ship Ability). **Když získáš loď (na začátku i při Buy New Ship), vybereš si jednu power a ostatní odložíš** (RulesPal: „pick one power and set aside the rest“). Nové powers jsou vždy aktivní a nikdy se neotáčejí rubem nahoru; recenze uvádí, že je lze použít víckrát za tah. ❓ **\[ověřit\]** podle Rules Card, zda se vybírá mezi původní Ability Card a novou power.
+- **Typy nových misí:** Nové mise jsou čtyř typů po 8 kartách: **Transport, Assist, BOOM!, Counterfeit** (RulesPal; některé obchody místo Counterfeit uvádějí Launder). Z pravidel na RulesPal: u Transport se při Load berou Cargo Cubes ze zásoby do tvého Hold a dál s nimi volně nakládáš; výbuch u BOOM! se počítá jako tvůj útok, každá loď ho smí blokovat Shields, jen ty své Shields hned znovu nenabiješ. NPC jako cíl vždy vyhodí všechen náklad (Transport), vždy léčí (Assist), vždy použije Shields (BOOM!) a vždy udá (Snitch, Counterfeit). Sektor s více typy se počítá jako kterýkoli z nich. ❓ **\[ověřit\]** přesný postup jednotlivých typů na kartách.
 
 ### Sellsword (Mk II)
 
-- **Kdy zapojit Sellsword:** jako další NPC (u Mk II podle prodejců i jako hráčská loď; ❓ **[ověřit]** název lodi „Void Wasp“). V sólu je to volitelný NPC.
+- **Kdy zapojit Sellsword:** Sellsword zapojíte jako další NPC (u Mk II podle prodejců i jako hráčská loď; ❓ **[ověřit]** název lodi „Void Wasp“). V sólu je to volitelný NPC.
 
-- **Sellsword v sólu:** V sólo režimu Sellsword zničené NPC lodě počítají hráči Fame a Credits, Bounty jde na Sellsword. Po zničení se vrátí na náhodný Spawn Point a zůstane hráčův. **Vždy hraje hned po hráčově tahu.**
+- **Sellsword v sólu:** V sólu dostává hráč Fame a Credits za NPC lodě, které zničí Sellsword, ale Bounty jde na Sellsword. Po zničení se vrátí na náhodný Spawn Point a zůstane hráčův. **Vždy hraje hned po hráčově tahu.**
 - **Sellsword ve více hráčích:** ❓ **\[ověřit\]** pravidla pro hru ve více hráčích (najímání, pohyb a cílení); z FAQ je znám jen seznam otázek.
 
 ## Sólo a varianty

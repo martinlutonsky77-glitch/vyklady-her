@@ -235,7 +235,7 @@ Nov 3, 2026 · @Promens
 
 ### Blok 2 · Den: ráno, denní akce a soumrak
 
-- **Fáze dne:** 🗣️ „Hra se hraje po dnech. Každý den má stejné fáze a končí úsvitem. Teď projdeme první tři.“
+- **Fáze dne:** 🗣️ „Hra se hraje po dnech. Každý den má stejné fáze a končí úsvitem.“
 
 1. **Ráno:** Otočíš vrchní kartu balíčku **událostí** a vyhodnotíš ji. Stejně se vyhodnotí závěrečná událost. Když přijde karta kapitoly, vyhodnotíš ji a hned otočíš další kartu událostí. Události přidávají na pole mrazu **žetony mrazu**.
 2. **Denní akce:** V úkrytu proběhnou **tři kola akcí**. V každém kole smí každá postava udělat nejvýš jednu akci, ale jen pokud to dovolují její stavy. Na jedné kartě nebo poli akce smí být jen jedna postava (výjimkou je suť a „Porozhlédněte se“) a co v kole získáte, použijete nejdřív v dalším kole. Akce jsou na herním plánu a na kartách úkrytu: postavit nové vybavení, nový nápad, porozhlédnout se, prohledat nábytek nebo hromadu, odstranit suť (potřebuje lopatu nebo 2 postavy), proříznout mříže (pilou), otevřít zamčené dveře (šperhák a hod černou kostkou), obchodovat s návštěvníkem. Pohyb po úkrytu je zdarma.
@@ -307,7 +307,7 @@ Všechny režimy v tabulce jsou doložené českými materiály od Albi. Český
 | **Plán pro pokročilé** (zadní strana plánu) | Pole nápadů chybí, všechna vybavení (základní i pokročilá) se zamíchají do jednoho balíčku. Pravidlo odstřelovače platí pro každou postavu, která dělá jakoukoli akci v nejvyšším patře úkrytu. Pravidla na polích zakrytých kartami úkrytu (například zarostlá zahrada) platí až po odstranění karty. „2× suť“ jsou dvě karty suti na sobě, které se odstraňují po jedné. |
 | **Scénáře** | Kratší a náročnější varianta, odehrává se v pozdější fázi války. Mění přípravu a některá pravidla, popis je na kartě scénáře. Zkus je až po dobrém zvládnutí základní hry. Základní hra má dva scénáře. |
 | **Sám nebo ve skupině** | 1–6 hráčů, všichni hrají za jednu skupinu postav. Sám hráč prostě rozhoduje za všechny postavy. |
-| **Kampaň Zoufalá naděje** | Vlastní kampaň o třech dějstvích s mapou a vlastními pravidly z rozšíření V obležení (viz níž). |
+| **Kampaň Zoufalá naděje** | Vlastní kampaň o třech dějstvích s mapou a vlastními pravidly z rozšíření V obležení. |
 
 - **Scénáře a rozšíření později:** 🔴 **Častá chyba:** scénáře a rozšíření nezapínáme v první partii. Scénáře a moduly zvyšují složitost, proto česká pravidla obou rozšíření doporučují použít v jedné partii nebo kampani nejvýš jeden nebo dva moduly a učit je až po zvládnutí základní hry.
 

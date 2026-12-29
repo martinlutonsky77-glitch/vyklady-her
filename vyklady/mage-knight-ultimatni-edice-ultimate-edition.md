@@ -305,7 +305,7 @@ Z čeho jsou body v prvním scénáři:
 - **Žeton Velení:** Každá Jednotka obsadí jeden žeton Velení. Na začátku máš jeden, další získáš s lichými úrovněmi. Bez volného žetonu musíš starou Jednotku rozpustit.
 - **Aktivace Jednotky:** Jednotku aktivuješ položením žetonu Velení na kartu. Pak je vyčerpaná do konce kola.
 - **Nabídka Jednotek:** Nabídka Jednotek se po koupi nedoplňuje. Doplní se na začátku dalšího kola.
-- **Jedna akce za tah:** 🔴 **Častá chyba:** každá akce je jen jedna. Kdo bojoval nebo vyjednával, už nemůže druhou, a nejdřív se hýbe, pak vyjednává.
+- **Jedna akce za tah:** 🔴 **Častá chyba:** za tah máš jen jednu akci. Kdo bojoval nebo vyjednával, už nemůže udělat druhou, a nejdřív se hýbe, pak vyjednává.
 - **Stupnice Pověsti:** 💡 Pověst má stupnici s bonusy a postihy. Je-li štít na „X“, místní s tebou nepromluví vůbec.
 
 ⏸️ Pauza: „Co je to Vliv a co Jednotka?“
@@ -331,20 +331,20 @@ Z čeho jsou body v prvním scénáři:
 
 - **Zranění:** 🗣️ „**Zranění** jsou karty, které nejdou zahrát ani zahodit. Zahlcují ti ruku. Na konci kola se zamíchají zpět do balíčku.“
 - **Léčení:** 🗣️ „Zranění se zbavíš **Léčením**: jeden bod zahodí jedno Zranění z ruky. Zraněná Jednotka stojí tolik bodů, jaká je její úroveň. Léčit se dá kdykoli v tahu, jen ne v boji.“
-- **Odpočinek:** 🗣️ „Místo běžného tahu můžeš **odpočívat**. Nehýbeš se a nic neděláš. Zahodíš jednu kartu bez Zranění a libovolně mnoho Zranění. Jsou ale v odhozu a zase se k tobě vrátí. Nemáš-li v ruce nic kromě Zranění, zahodíš jedno Zranění.“
+- **Odpočinek:** 🗣️ „Místo běžného tahu můžeš **odpočívat**. Nehýbeš se a nic neděláš. Zahodíš jednu kartu bez Zranění a libovolně mnoho Zranění. Zranění ale jdou jen do odhozu a zase se k tobě vrátí. Nemáš-li v ruce nic kromě Zranění, zahodíš jedno Zranění.“
 - **Odpočinek není Léčení:** 🔴 **Častá chyba:** odpočinek není Léčení. Zranění v odhozu se v dalším kole vrátí do ruky.
 - **Omráčení:** 💡 když v jednom boji vezmeš do ruky tolik Zranění, kolik je tvůj základní limit karet v ruce, zahodíš všechny karty bez Zranění. Ukaž to u prvního nepřítele, který dává hodně zranění (Průvodce hrou ukazuje Minotaura).
 
 ### Blok 8 · Konec tahu a postup úrovně
 
-- **Úklid po tahu:** 🗣️ „Když skončíš tah, nejdřív vrať použité kostky do Pramene a přehodíš je. Řekni dalšímu hráči, že může začít. Zbytek doděláš během jeho tahu.“
+- **Úklid po tahu:** 🗣️ „Když skončíš tah, nejdřív vrať použité kostky do Pramene a přehoď je. Řekni dalšímu hráči, že může začít. Zbytek doděláš během jeho tahu.“
 
 Zbytek v tomto pořadí:
 
 1. **Bezpečné pole:** Pokud nejsi na bezpečném poli, ustoup zpátky a za každé pole vezmi Zranění.
 2. **Karty a mana po tahu:** Zahrané karty zahoď. Žetony many vrať do zásoby, krystaly zůstávají.
 3. **Výhoda pole:** Využij výhodu pole (krystalové doly dají krystal, kouzelná mýtina dovolí vyřadit Zranění).
-4. **Odměny za boj:** Vezmi odměny za boj.
+4. **Odměny za boj:** Teprve teď si vezmi odměny za boj.
 5. **Postup úrovně:** Vyřeš postup úrovně za každou čáru, kterou tvůj štít na počitadle Slávy překročil.
 6. **Dobrání karet:** Volitelně zahoď libovolné karty z ruky a dober do limitu (na začátku 5).
 
@@ -360,7 +360,7 @@ Zbytek v tomto pořadí:
 - **Noc:** les je dražší, poušť levnější, žetony v ruinách a obránci pevností a věží zůstávají lícem dolů, platí černá mana místo zlaté.
 - **Schopnosti nepřátel:** hbitý (blok dvojnásobný), brutální (dvojnásobné zranění), jedovatý, ochromující, přivolávací útok, odolnosti, opevnění.
 - Postup úrovně a Dovednosti, společná nabídka Dovedností.
-- **Vyplenění vesnice:** -1 Pověst, dvě karty z balíčku navíc.
+- **Vyplenění vesnice:** za vyplenění vesnice ztratíš 1 Pověst a dobereš si dvě karty z balíčku navíc.
 - Souboj hráčů, města a společný útok na město: až od druhé hry.
 
 ## Režimy a scénáře
@@ -398,7 +398,7 @@ Každá hra se hraje podle scénáře z Knihy scénářů: ten určí cíl, dél
 ### Jak se režimy liší
 
 - **Soupeření:** každý hraje sám za sebe a vyhrává nejvíc Slávy po bodování úspěchů. Při dobývání měst se mohou dohodnout na společném útoku. Smějí také bojovat mezi sebou.
-- **Souboj hráčů:** zahájí ho hráč, který skončí pohyb na poli jiného hráče. Obráněný se může zapojit celým svým následujícím tahem, nebo jen částečně. Nelze ho vyvolat na portálu ani v městě. V prvním scénáři a v kooperaci se zakazuje.
+- **Souboj hráčů:** zahájí ho hráč, který skončí pohyb na poli jiného hráče. Napadený se může zapojit celým svým následujícím tahem, nebo jen částečně. Nelze ho vyvolat na portálu ani v městě. V prvním scénáři a v kooperaci se zakazuje.
 - **Týmová hra (4 hráči):** dva týmy, spoluhráči spolu nebojují. Skóre týmu je Sláva slabšího z dvojice a u úspěchů se počítá lepší z dvojice.
 - **Kooperace a sólo:** místo soupeře hraje automatický hráč s vlastním balíčkem, který dává herní tempo. Soupeřivé interaktivní Dovednosti a Kouzla se z balíčků vyřadí. Skóre je společné a vyhráváte, jen když dobyjete města.
 - **Velmi soupeřivé scénáře:** Sláva nerozhoduje, rozhodne zvláštní podmínka (držené pevnosti, stání na portálu). Bývají ostřejší.
@@ -413,9 +413,9 @@ V první hře je nech v krabici. Jsou tři rozšíření (Ztracená legie, Krang
 
 | Rozšíření | Co přidá | Kdy ho zapojit |
 | --- | --- | --- |
-| **Ztracená legie** | Generála Volkareho (figurka, velký žeton, vlastní balíček) a tři scénáře proti němu. Nového hrdinu Wolfhawk. Nové Pokročilé akce (12), Kouzla (4), Artefakty (8), Jednotky vč. Hrdinů a Banditů, dílky mapy a žetony nepřátel. Hradby, bludiště a labyrinty, hlubinné doly, uprchlický tábor. Hru pro pět hráčů. Unikátní Základní akce a kooperativní Dovednosti původních hrdinů jsou v Ultimate Edition už součástí základní hry. | Až po nejméně dvou až třech hrách základu. Pro kooperaci a sólo proti Volkaremu (Volkarův návrat a Volkarův úkol), nebo jeho tábor místo jednoho města v Plném či Bleskovém dobývání. |
+| **Ztracená legie** | Generála Volkareho (figurka, velký žeton, vlastní balíček) a tři scénáře proti němu. Nového hrdinu Wolfhawk. Nové Pokročilé akce (12), Kouzla (4), Artefakty (8), Jednotky vč. Hrdinů a Banditů, dílky mapy a žetony nepřátel. Hradby, bludiště a labyrinty, hlubinné doly, uprchlický tábor. Hru pro pět hráčů. Unikátní Základní akce a kooperativní Dovednosti původních hrdinů jsou v Ultimate Edition už součástí základní hry. | Až po nejméně dvou až třech hrách základu. Hodí se pro kooperaci a sólo proti Volkaremu (Volkarův návrat a Volkarův úkol) a jeho tábor můžeš dát i místo jednoho města v Plném či Bleskovém dobývání. |
 | **Krang** | Nového hrdinu Krang (orkský šaman), jeho 16 Základních akcí, 11 žetonů Dovedností, žetony Úrovně a figurku. Tři jeho Dovednosti mají nové pravidlo „otoč zpět“: použitou Dovednost, která leží lícem dolů, smíš jednou za tah otočit zpět lícem nahoru ještě v témže kole. Podmínka je na každém žetonu jiná (odpočinek, akce tahu, nebo zelená mana). | Kdykoli jako další hrdina, jakmile hráči znají základ. Bez nových scénářů. |
-| **Stíny Tezly** | Nového hrdinu Braevalar (bouřkový druid). Dvě frakce, Elementalisté a Temní křižáci, s vlastními žetony nepřátel (32), 24 frakčními žetony (jednorázová odměna za poražení frakčního nepřítele) a dvěma velkými žetony vůdců. Pohřebiště, nekropole a Ztracené údolí. Nové schopnosti nepřátel: Obranný, Upíří, Přepadávající, Pronásledující. Čtyři scénáře. Pravidlo, jak začít na vyšší úrovni. Pravidla ze Ztracené legie jsou v něm přetištěna, takže Tezlu lze hrát i bez ní. | Pro hráče, který už zvládl základ a chce jiné nepřátele a cíle. Každý ze čtyř scénářů při hře samostatně. |
+| **Stíny Tezly** | Nového hrdinu Braevalar (bouřkový druid). Dvě frakce, Elementalisté a Temní křižáci, s vlastními žetony nepřátel (32), 24 frakčními žetony (jednorázová odměna za poražení frakčního nepřítele) a dvěma velkými žetony vůdců. Pohřebiště, nekropole a Ztracené údolí. Nové schopnosti nepřátel: Obranný, Upíří, Přepadávající, Pronásledující. Čtyři scénáře. Pravidlo, jak začít na vyšší úrovni. Pravidla ze Ztracené legie jsou v něm přetištěna, takže Tezlu lze hrát i bez ní. | Pro hráče, který už zvládl základ a chce jiné nepřátele a cíle. Každý ze čtyř scénářů se hraje samostatně. |
 | **Nové karty Ultimate Edition** | Pět karet: čtyři dvoubarevné Pokročilé akce (silnější efekt zaplatíš manou kterékoli ze dvou barev na kartě) a jeden Artefakt. | Kdykoli po první hře: zamíchej je do balíčků Pokročilých akcí a Artefaktů. |
 
 💡 **Doporučené pořadí zapojování:** 1) První průzkum jen se základem. 2) Plné nebo Bleskové dobývání, stále bez rozšíření. 3) Noví hrdinové (Wolfhawk, Krang, Braevalar) a karty z rozšíření. 4) Volkare (kooperace nebo sólo). 5) Scénáře ze Stínů Tezly. Podle pravidel Ztracené legie se nové karty prostě zamíchají do původních balíčků stejného druhu a jsou označené značkou rozšíření vedle čísla.

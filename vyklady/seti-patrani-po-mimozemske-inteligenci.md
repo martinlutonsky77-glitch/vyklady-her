@@ -87,7 +87,7 @@
 
 Z čeho jsou body:
 
-- **Planety:** první družice na planetě 3 body, každý lander body podle planety.
+- **Planety:** první družice na planetě dává 3 body, každý lander body podle planety.
 - **Sektory:** umístění žetonu na druhou pozici ve výřezu dává hned 2 body, vítězství v sektoru dává odměnu u hvězdy.
 - **Technologie:** první hráč, který vezme dílek z komínku, získá 2 body. Zakrytí horního pole počítačové technologie dává 2 body.
 - **Stopy života:** obsazení pole pro objevení dává 5 bodů a 1 publicitu, vždy dostupné pole 3 body.
@@ -144,7 +144,7 @@ Volné akce (celý souhrn je na přehledové příručce):
 
 - **Otáčení nese sondy:** 🗣️ „Sluneční soustava se otáčí. Disky odvezou i sondy. Někdy tak sonda doletí zdarma tam, kam chtěla.“
 
-- **Otáčení Sluneční soustavou:** disk vždy o jeden sektor proti směru hodinových ručiček. Poprvé horní disk, podruhé prostřední (horní s ním), potřetí spodní (s oběma horními), pak znovu horní. Soustavou otáčíš při výzkumu technologie (hlavní akce i karta) a každé kolo ji otočí ten, kdo pasuje jako první. Žeton otáčení ti připomíná, který disk je na řadě.
+- **Otáčení Sluneční soustavou:** disk se vždy otočí o jeden sektor proti směru hodinových ručiček. Poprvé horní disk, podruhé prostřední (horní s ním), potřetí spodní (s oběma horními), pak znovu horní. Soustavou otáčíš při výzkumu technologie (hlavní akce i karta) a každé kolo ji otočí ten, kdo pasuje jako první. Žeton otáčení ti připomíná, který disk je na řadě.
 
 - **Výzkum technologie:** zaplatíš 6 publicity, otočíš soustavou, vybereš technologii, kterou ještě nemáš, a vezmeš horní dílek komínku. Je-li to první dílek z komínku, odeber dvoubodový dílek a ihned získáš 2 body. Okamžitý bonus dílku hned získáš. Karty s ikonou technologie ti dílek dají zadarmo, otočit musíš i tak.
 
@@ -162,7 +162,7 @@ Tři barvy technologií:
 
 - **Označení signálu:** vezmeš nejlevější žeton dat z výřezu sektoru, přesuneš ho do svého úložiště dat a uvolněné místo zaplníš svým žetonem. Žetony se nahrazují zleva doprava. Označit signál je povinné; je-li výřez plný, označíš nadbytečný signál (bez dat), který ale pomáhá vyhrát sektor. Druhé místo ve výřezu dá hned 2 body. Karty z nabídky doplníš až po celé akci.
 
-- **Teleskop při příjmu:** **Technologie teleskopu** (fialové) jen při příjmu signálů: signál v sousedním sektoru místo Země, odhození karty z ruky za signál v odpovídající barvě, signál u Merkuru za publicitu, pohyb nebo start sondy.
+- **Teleskop při příjmu:** **Technologie teleskopu** (fialové) působí jen při příjmu signálů a dovolují: signál v sousedním sektoru místo Země, odhození karty z ruky za signál v odpovídající barvě, signál u Merkuru za publicitu, pohyb nebo start sondy.
 
 - **Uzavření a vyhodnocení sektoru:** nahradíš-li poslední žeton dat, sektor se uzavře. Po skončení hlavní akce ho vyhodnotíš.
 
@@ -183,7 +183,7 @@ Tři barvy technologií:
 
 - **Zahrání karty:** zaplatíš cenu na kartě a vyhodnotíš její efekt. Akce z karty neplatí své obvyklé ceny.
 - **Mise:** karty zůstávají před tebou. Mise s jedinou podmínkou dokončíš volnou akcí, když podmínku splňuješ (kdykoli v tahu), a otočíš ji. Mise plněné průběžně (více kritérií) plníš budoucími akcemi: každé pole zakryješ žetonem až od chvíle vyložení karty.
-- **Karty se zlatým rámečkem:** body až na konci hry.
+- **Karty se zlatým rámečkem:** dávají body až na konci hry.
 - **Zvýšení příjmu:** kdykoli získáš odpovídající symbol, můžeš zasunout kartu z ruky pod kartu základního příjmu. Zdroj z jejího pravého dolního rohu získáš hned a znovu na začátku každého dalšího kola.
 
 - **Pasování:** **Pasování** je hlavní akce. Pak v tomto pořadí: (1) odhoď karty nad 4, (2) jsi-li první, kdo v kole pasoval, sundej žeton otáčení a otoč Sluneční soustavou, (3) vyber si 1 kartu z pasovacího balíčku tohoto kola. Poslední hráč, který pasuje, vybírá ze 2 zbylých karet a druhou odhodí.
@@ -192,9 +192,9 @@ Tři barvy technologií:
 
 - **Konec hry:** po 5. kole (otáčí se soustavou i v 5. kole). Body získáš za karty se zlatým rámečkem a za zlaté bodovací dílky (počet splnění podmínky krát hodnota tvé pozice na dílku; vítěz je ten, kdo má nejvíc bodů, při shodě vyhrávají všichni remizující).
 
-- **Mimozemšťané:** na začátku nikdo neví, jaké dva životy ve hře jsou. Pod každou deskou života jsou 3 pole pro objevení (po jednom pro každý druh stopy). Stopu získáš, kdykoli dostaneš ikonu stopy života (např. při přistání, analýze dat a z karet) ❓ [ověřit, kde všude ikona je]; univerzální stopa se počítá jako libovolný druh. Jakmile jsou všechna 3 pole obsazena, život se po skončení tahu objeví: otoč desku, přečti list pravidel, připrav ho podle instrukcí a odměň ty, kdo na objevu spolupracovali. Pak má vlastní karty, pravidla a body. 🗣️ „Teprve teď se dozvíte, kdo tu žije. Do té doby hrajte stopy života jen jako body.“
+- **Mimozemšťané:** na začátku nikdo neví, jaké dva životy ve hře jsou. Pod každou deskou života jsou 3 pole pro objevení (po jednom pro každý druh stopy). Stopu získáš, kdykoli dostaneš ikonu stopy života (např. při přistání, analýze dat a z karet) ❓ [ověřit, kde všude ikona je]; univerzální stopa se počítá jako libovolný druh. Jakmile jsou všechna 3 pole obsazena, život se po skončení tahu objeví: otoč desku, přečti list pravidel, připrav ho podle instrukcí a odměň ty, kdo na objevu spolupracovali. Od té chvíle má objevený život vlastní karty, pravidla a body. 🗣️ „Teprve teď se dozvíte, kdo tu žije. Do té doby hrajte stopy života jen jako body.“
 
-- **Neutrální milníky:** Neutrální milníky na 20 a 30 bodech (hra 1–3) pomáhají objevům: nejlevější prázdné pole pro objevení se označí neutrálním žetonem.
+- **Neutrální milníky:** Neutrální milníky na 20 a 30 bodech (ve hře 1–3 hráčů) pomáhají objevům: nejlevější prázdné pole pro objevení se označí neutrálním žetonem.
 
 - **Druhy stop:** 🔴 **Častá chyba:** myslet si, že stopa života se bere z libovolného druhu. Každé pole pro objevení odpovídá jednomu druhu stopy (výjimkou je univerzální stopa).
 
@@ -219,11 +219,11 @@ Obrázek ukazuje celé kolo. Nahoře začíná hráč se žetonem začínající
 - **Co přidávají Kosmické agentury:** Přidává tři nové mimozemské životy (celkem jich je 8; v každé hře stále 2 náhodné), 42 karet do hlavního balíčku, 10 žetonů signálů a hlavně 11 asymetrických organizací s 21 kartami pro rychlý start. Dá se použít po částech: nové karty a životy zamícháš rovnou, organizace jsou volitelný celek.
 
 - **Co zapojit vždy:** **Nové karty, životy a žetony signálů** zapojíš do jakékoli hry. Žeton signálu odhodíš v akci příjem signálů a smíš odhodit další kartu z nabídky a označit odpovídající signál (nejvýš 2 žetony za akci).
-- **Hra s organizacemi:** každý hráč má organizaci místo karty základního příjmu a hraje se jen **4 kola** (kola 2–5). Pasovací balíčky pro kola 2–4, publicita všem na 0. Každému rozdáš 2 organizace, 3 karty pro rychlý start a 4 karty z hlavního balíčku; vybereš 1 organizaci a 2 karty pro rychlý start a všechny 4 karty si necháš. Karty pro rychlý start vyhodnotí všichni najednou. Příjem se na začátku nebere; poprvé ho získáš na začátku 3. kola.
+- **Hra s organizacemi:** každý hráč má organizaci místo karty základního příjmu a hraje se jen **4 kola** (kola 2–5). Připraví se pasovací balíčky pro kola 2–4 a publicita je všem na 0. Každému rozdáš 2 organizace, 3 karty pro rychlý start a 4 karty z hlavního balíčku; vybereš 1 organizaci a 2 karty pro rychlý start a všechny 4 karty si necháš. Karty pro rychlý start vyhodnotí všichni najednou. Příjem se na začátku nebere; poprvé ho získáš na začátku 3. kola.
 - **První hra s organizacemi:** zvol organizace s čísly 1–4 (nejlehčí), dej každému jen 2 karty pro rychlý start místo 3.
 - **Hra 1–2 hráčů bez organizací:** karty pro rychlý start jde použít i jinak: otoč 4 náhodné a horní polovinu označ neutrálními žetony.
 - **Sólo s organizacemi:** rival nedostane organizaci, ale startuje se 4 publicitami a novou startovní kartou; hraje se bez výzev I. úrovně a se třemi dlouhodobými výzvami (2 odhalíš).
-- **Oficiální FAQ:** nedoporučuje 5 kol s organizacemi (organizace jsou navržené na 4 kola a hra by se prodloužila) ani 4 kola s kartami pro rychlý start bez organizací.
+- **Oficiální FAQ:** vydavatel nedoporučuje 5 kol s organizacemi (organizace jsou navržené na 4 kola a hra by se prodloužila) ani 4 kola s kartami pro rychlý start bez organizací.
 
 ## Sólo hra
 

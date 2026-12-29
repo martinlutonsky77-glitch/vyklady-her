@@ -159,7 +159,7 @@ Výklad na 10–12 minut. Styl: jak se vyhrává (vliv z tajných agend) a prohr
 
 🔧 **0. Příprava stolu**
 
-- **Mapa a scénář:** Scénář: na první hru **Společenství (The Commonwealth)**. Mapu postav podle listu scénáře: lícové díly a náhodné nebezpečné/smrtící díly rubem nahoru.
+- **Mapa a scénář:** Scénář: na první hru **Společenství (The Commonwealth)**. Mapu postav podle listu scénáře: díly, které list určuje, polož lícem nahoru, náhodné nebezpečné a smrtící díly rubem nahoru.
 - **Žetony na stole:** Žetony S.P.E.C.I.A.L. zamíchej rubem nahoru, žetony nepřátel roztřiď podle druhu.
 - **Třídění karet:** **Karty střetnutí** se hvězdičkou rozděl podle rubu (pustina, osada, kryt) a zamíchej; ostatní karty střetnutí a úkolů tvoří **číslovanou knihovnu karet**.
 - **Agendy a obchod:** Z balíčku **agend** vyhoď karty s číslem vlevo dole vyšším než počet hráčů; zamíchej agendy, kořist a vybavení (Assets). **Obchod** = 4 karty vybavení lícem nahoru.
@@ -173,7 +173,7 @@ Výklad na 10–12 minut. Styl: jak se vyhrává (vliv z tajných agend) a prohr
 
 - **Vliv:** každá karta agendy dává 1 vliv + bonus podle textu (často podle toho, která frakce vede). Max. 4 agendy v ruce.
 - **Cíl vlivu:** 1 hráč = 11, 2 = 10, 3 = 9, 4 = 8. Kdo ho dosáhne, vyhrává (více hráčů najednou = společná výhra).
-- **Prohra všech:** frakce dojde na konec ukazatele moci a nikdo nemá cíl vlivu.
+- **Prohra všech:** všichni prohrají, když frakce dojde na konec ukazatele moci a nikdo nemá cíl vlivu.
 - **Loajalita:** na začátku tahu můžeš odhalit agendu frakce – její nepřátelé tě pak ignorují (a ty je nesmíš napadnout).
 
 ⏸️ *Pauza na otázky.*
@@ -185,7 +185,7 @@ Výklad na 10–12 minut. Styl: jak se vyhrává (vliv z tajných agend) a prohr
 - **Průzkum:** otoč sousední díl mapy; za symboly nepřátel polož náhodného nepřítele lícem nahoru.
 - **Pohyb:** 2 body pohybu (červený terén stojí 2, zelený dá 1 radiaci).
 - **Úkol:** splň cíl úkolu se symbolem ozubeného kola; nesmí být s tebou nepřítel.
-- **Střetnutí:** na symbolu pustiny / osady / krytu; kartu ti přečte hráč vpravo, vybereš možnost a pak se dozvíš výsledek. Jednou za tah na místě, ne s nepřítelem.
+- **Střetnutí:** na symbolu pustiny / osady / krytu; kartu ti přečte hráč vpravo, vybereš možnost a pak se dozvíš výsledek. Na jednom místě jen jednou za tah a nikdy, když je s tebou nepřítel.
 - **Boj:** napadni nepřítele na svém poli.
 - **Táboření:** +3 životy, otoč unavené karty, získáš vlastnost **Odpočinutý (Well Rested)**, obchod s přeživšími do 1 pole. Ne s nepřítelem.
 
@@ -195,8 +195,8 @@ Výklad na 10–12 minut. Styl: jak se vyhrává (vliv z tajných agend) a prohr
 
 - **Test:** hodíš 3 kostky, počítají se symboly zásahu; uspěješ, když jich je aspoň tolik, kolik je obtížnost. Za každý odpovídající žeton S.P.E.C.I.A.L. jedno přehození libovolných kostek.
 - **Boj kostkami:** hodíš 3 kostky. Zásahy na **zranitelné místo** nepřítele = tvoje zásahy; potřebuješ aspoň tolik, kolik je jeho úroveň. Každý symbol zásahu na kostce tě zraní o úroveň nepřítele (zbroj ruší zásahy).
-- **Zabití:** získáš tolik BZ (bodů zkušeností), kolik je úroveň nepřítele; nový nepřítel stejného druhu lícem dolů na nejbližší volný symbol. Zranění se nepřenáší.
-- **Smrt:** červený kolíček dojde na zelený nebo pod něj. Zpět do tábora, odhodíš inventář (vybavené karty zůstávají), plné životy, radiace zůstává.
+- **Zabití:** získáš tolik BZ (bodů zkušeností), kolik je úroveň nepřítele; na nejbližší volný symbol polož lícem dolů nového nepřítele stejného druhu. Zranění se nepřenáší.
+- **Smrt:** zemřeš, když červený kolíček dojde na zelený nebo pod něj. Vrátíš se do tábora, odhodíš inventář (vybavené karty zůstávají), plné životy, radiace zůstává.
 - **Konec kola:** první hráč odhalí agendu a vyhodnotí jen **symboly dole** zleva doprava: aktivace nepřátel (krok k nejbližšímu přeživšímu nebo souboj), efekty frakcí.
 - **Prázdný balíček agend:** Dojde-li balíček agend: zamíchat, první hráč doprava, **obě frakce +1**.
 
@@ -228,7 +228,7 @@ Výklad na 10–12 minut. Styl: jak se vyhrává (vliv z tajných agend) a prohr
 
 [[obrázek fallout-2: Kolo ve třech krocích · výhra a prohra]]
 
-- **Kolo ve zkratce:** Hráči mají po dvou akcích, pak agenda pohne nepřáteli a frakcemi; vyhrává vliv, prohrává se silnou frakcí.
+- **Kolo ve zkratce:** Hráči mají po dvou akcích, pak agenda pohne nepřáteli a frakcemi; vyhrává se vlivem a prohrává se, když některá frakce příliš zesílí.
 
 ## Rozšíření
 
@@ -239,7 +239,7 @@ Výklad na 10–12 minut. Styl: jak se vyhrává (vliv z tajných agend) a prohr
 - **Obsah New California:** Nové scénáře ze západního pobřeží, noví přeživší, nové díly mapy, nepřátelé a karty střetnutí a úkolů.
 - **New California se základem:** S New California dál platí pravidla základu. Nové karty vybavení, kořisti, unikátního vybavení a perků přidej do balíčků a nové přeživší můžeš vybrat v každém scénáři. Karty střetnutí a úkolů můžeš spojit se základními (řaď je podle čísel), knihovnu ale můžeš nechat zvlášť.
 - **Nové listy scénářů:** New California přináší **2 nové scénáře** a rozšířené listy 4 základních. Nové díly mapy se v nerozšířených základních scénářích nepoužívají.
-- **Scénář „New California“ má vlastní kooperativní pravidla:** agendy se nerozdávají a vliv se nepočítá. Skupina vyhraje, když dojde na konec ukazatele moci žeton jedné frakce, a prohraje, když tam dojde žeton druhé (kterých, ukazuje list scénáře). Když přeživší padne, prohrávající žeton se posune o 1.
+- **Scénář „New California“ má vlastní kooperativní pravidla:** agendy se nerozdávají a vliv se nepočítá. Skupina vyhraje, když dojde na konec ukazatele moci žeton jedné frakce, a prohraje, když tam dojde žeton druhé (která frakce je která, ukazuje list scénáře). Když přeživší padne, prohrávající žeton se posune o 1.
 
 **Atomic Bonds (kooperativní rozšíření)**
 

@@ -305,11 +305,11 @@ Hlavní akce (1 za tah):
 
 1. **Stavba dolu:** zaplať 2 kredity a 1 materiál, planeta musí být prázdná, v doletu od tvé planety a obyvatelná pro tvůj národ. Jinak ji nejdřív teraformuj. Pozor: platí všechno, nebo nic. Důl bereš z desky národa zleva doprava.
 2. **Zahájení Projektu Gaia:** gaiaformer položíš na Transdimovou planetu v doletu a přesuneš určený počet krystalů do oblasti Gaia. Planeta se promění až ve fázi Gaia příštího kola. Pak na ni akcí Stavba dolu postavíš důl a gaiaformer se ti vrátí. První gaiaformer získáš na 1. úrovni oblasti Projekt Gaia.
-3. **Vylepšení budovy:** důl na obchodní stanici (6 kreditů a 2 materiály, v sousedství soupeře jen 3 kredity a 2 materiály), obchodní stanici na planetární institut (6 kreditů a 4 materiály) nebo na výzkumnou laboratoř (5 kreditů a 3 materiály), laboratoř na akademii (6 kreditů a 6 materiálů). Laboratoř a akademie dají technologii.
+3. **Vylepšení budovy:** vylepšit můžeš důl na obchodní stanici (6 kreditů a 2 materiály, v sousedství soupeře jen 3 kredity a 2 materiály), obchodní stanici na planetární institut (6 kreditů a 4 materiály) nebo na výzkumnou laboratoř (5 kreditů a 3 materiály), laboratoř na akademii (6 kreditů a 6 materiálů). Laboratoř a akademie dají technologii.
 4. **Založení federace:** propoj své osídlené planety satelity (každý satelit stojí krystal energie) tak, aby budovy měly dohromady energetickou hodnotu aspoň 7. Dostaneš odznak federace.
 5. **Postup v oblasti výzkumu:** zaplať 4 znalosti a posuň se o úroveň. Na 5. úroveň potřebuješ zelený odznak federace, který otočíš šedou stranou vzhůru, a v každé oblasti na ni smí jen jeden hráč.
-6. **Akce vyžadující energii nebo K.I.K.y** z desky výzkumu: každá jednou za kolo pro všechny.
-7. **Zvláštní akce:** oranžová pole na desce národa, technologii nebo databance, každá jednou za kolo.
+6. **Akce vyžadující energii nebo K.I.K.y** najdete je na desce výzkumu a každou z nich lze za kolo použít jen jednou, ať ji využije kdokoli.
+7. **Zvláštní akce:** jsou to oranžová pole na desce národa, technologii nebo databance a každé smíte použít jednou za kolo.
 8. **Pasování:** viz blok 5.
 
 - **Dolet:** 🗣️ „Dolet je to, jak daleko od svých planet můžu postavit. Základ je 1 pole a zvyšuje ho oblast Vesmírné lety. Každý K.I.K. ho na jeden tah zvýší o 2 pole.“
@@ -353,7 +353,7 @@ Hlavní akce (1 za tah):
 
 ## Režimy hry
 
-- **Režimy podle počtu hráčů:** Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hráči. Všechny režimy jsou z českých pravidel, kromě sólové hry (viz níže).
+- **Režimy podle počtu hráčů:** Hra se mění podle počtu hráčů hlavně v herním plánu a v neutrálním hráči. Všechny režimy jsou z českých pravidel, kromě sólové hry.
 
 | Režim | Herní plán | Co je jiné |
 | --- | --- | --- |
@@ -407,7 +407,7 @@ Hlavní akce (1 za tah):
 - **Nové druhy planet:** asteroidy (k osídlení potřebuješ gaiaformer, který se tím natrvalo odebere, a neplatíš běžný poplatek za důl) a protoplanety (3 teraformační kroky, za důl na nich 6 VB). Celkem je 11 druhů planet.
 - **Herní plán hlubokého vesmíru:** 8 sektorů hlubokého vesmíru a 30 destiček meziprostoru. Sektory se sestavují s mezerami (podle počtu hráčů) a mezi ně se vkládají destičky meziprostoru s loděmi, planetami nebo prázdnotou.
 - **Lodě Ztracené flotily:** Twilight, Rebellion, T. F. Mars a Eclipse (ve 2 hráčích bez Rebellion). Na lodi jsou nové technologie, odznaky federace, akce za K.I.K.y, energii, znalosti nebo kredity, na Twilight artefakty.
-- **Nové akce:** 11 Průzkum lodě Ztracené flotily (loď musí být v doletu; průzkumné plavidlo stojí obvykle 5 VB, každé další plavidlo na stejné lodi dobíjí energii) a 12 Studium artefaktu (6 krystalů energie, jen na lodi Twilight).
+- **Nové akce:** přibývá akce č. 11, Průzkum lodě Ztracené flotily (loď musí být v doletu; průzkumné plavidlo stojí obvykle 5 VB, každé další plavidlo na stejné lodi dobíjí energii) a akce č. 12, Studium artefaktu (6 krystalů energie, jen na lodi Twilight).
 - **Další materiál:** nové běžné a pokročilé technologie, 4 bonusové databanky, destičky hodnocení kol a závěrečného hodnocení, odznaky federace se zlatým okrajem, 13 artefaktů, desky průzkumu pro každého hráče.
 - **Než začneš:** ze základní hry vyjmi materiál se symbolem „všechny různé druhy planet“ a nahraď ho upraveným materiálem z rozšíření. Běžné technologie a odznaky federace z rozšíření se nemíchají se základními.
 - **Sólo:** platí Automa s úpravami (3 destičky lodí Automy, bez lodě Twilight). S rozšířením začíná Automa s jiným počtem VB (pravidla Ztracené flotily, str. 12): Automička 0, Automa 15, Automachr 20, Ultoma 25, Autrauma 10 VB. Automička a Autrauma mají v pravidlech poznámku „beze změny“.

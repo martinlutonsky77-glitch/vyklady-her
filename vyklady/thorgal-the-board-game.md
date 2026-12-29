@@ -205,9 +205,9 @@ Výklad na 10–12 minut. Styl: dobrodružství a jeho cíl, kolo ve dvou fází
 
 - **Fáze akcí:** od prvního hráče po směru hodin vezme každý aktivní Action chip, otočí ho na neaktivní a dá ho **pod jinou Action card (kartu akce), než kde leží**. Vyhodnotí akci karty. Pokračuje se, dokud nejsou všechny 4 Action chips neaktivní.
 - **Bonusy na kartě:**
-  - **Bonus „1“:** „1“: platí jen tehdy, když je pod kartou právě jeden žeton,
-  - **Bonus se šipkou:** šipka doleva: za každý žeton pod kartami vlevo,
-  - **Bonus se spirálou:** spirála: za každý žeton pod touto kartou (včetně právě položeného).
+  - **Bonus „1“:** platí jen tehdy, když je pod kartou právě jeden žeton.
+  - **Bonus se šipkou:** šipka doleva platí za každý žeton pod kartami vlevo.
+  - **Bonus se spirálou:** spirála platí za každý žeton pod touto kartou (včetně právě položeného).
 - **Bonus s plusem:** Bonus s „+“ vylepší hlavní akci, bez ikony akce se vyhodnotí zvlášť.
 - **Fáze událostí:** posuň ukazatel kol (nejde-li, prohráváte) → Action chips na aktivní (zůstávají ležet) → účinek aktivní události → nové události → první hráč o místo doleva.
 - **Přehlížené bonusy:** 🔴 **Častá chyba:** přehlédnout bonusy – mění se podle toho, kde leží ostatní žetony.
@@ -216,13 +216,13 @@ Výklad na 10–12 minut. Styl: dobrodružství a jeho cíl, kolo ve dvou fází
 
 **4. Sedm akcí (blok 3)**
 
-- **Pohyb:** přes hranice oblastí. V kole 1 jen do oblastí „1“, od kola 2 i „2“ atd.
+- **Pohyb:** pohybuješ se přes hranice oblastí. V kole 1 jen do oblastí „1“, od kola 2 i „2“ atd.
 - **Journey (cesta):** vezmi dílek polyomina na své stopě Journey nebo níž a polož ho na kartu terénu – vždy vpravo od posledního. Zakryté ikony platí (Goods i tresty).
-- **Collect (sběr):** žeton Collect na Goods nebo zdroj na cestě → Goods podle hodnoty Collect.
-- **Assign (přidělení):** Goods na jedno místo ve tvé oblasti; splníš-li požadavek, vyhodnoť místo.
+- **Collect (sběr):** polož žeton Collect na Goods nebo na zdroj na cestě a získáš Goods podle hodnoty Collect.
+- **Assign (přidělení):** polož Goods na jedno místo ve tvé oblasti; splníš-li požadavek, vyhodnoť místo.
 - **Sacrifice (oběť):** vezmi Wound na místě s ikonou Sacrifice, pak jeho účinek.
-- **Combat (boj):** nepřítel ve tvé oblasti → karta jeho velikosti → hod kostkami podle svého kolečka Combat → dílky Wound na kartu nepřítele. Zakryté vše = poražen; jinak 1 Threat (hrozba) za každé nezakryté pole.
-- **Craft (výroba):** předměty z nabídky.
+- **Combat (boj):** vyber nepřítele ve své oblasti, vezmi kartu jeho velikosti, hoď kostkami podle svého kolečka Combat a pokládej dílky Wound na kartu nepřítele. Zakryté vše = poražen; jinak 1 Threat (hrozba) za každé nezakryté pole.
+- **Craft (výroba):** vyrábíš předměty z nabídky.
 - **Místo s nepřítelem:** Na místě s nepřítelem nejde nic jiného, dokud ho neodstraníte.
 
 ⏸️ *Pauza na otázky.*
@@ -232,8 +232,8 @@ Výklad na 10–12 minut. Styl: dobrodružství a jeho cíl, kolo ve dvou fází
 - **Dílky Wounds:** **Wounds** jsou dílky polyomina na desce postavy. První kamkoli, další musí sousedit. **Nevejde se = postava umírá a prohráváte.**
 - **Léčení Wounds:** **Heal** (léčení) odstraní jeden dílek (Heal (3) = dílek velikosti 3 a menší).
 - **Threat:** max. 5 na postavu, šestý = 1 Wound.
-- **Zkušenost:** každý bod na Combat (otoč kolečko) nebo na Journey (posuň stopu).
-- **Dovednosti a předměty:** **Dovednost:** jednou za kolo, pak neaktivní; obnovíš ji za Goods z rubu. **Předměty** jsou jednorázové.
+- **Zkušenost:** každý bod zkušenosti dej buď na Combat (otoč kolečko), nebo na Journey (posuň stopu).
+- **Dovednosti a předměty:** **Dovednost:** jednou za kolo, pak neaktivní; obnovíš ji za Goods uvedené na jejím rubu. **Předměty** jsou jednorázové.
 - **Nesplněný záporný účinek:** splň, co jde, pak každá dotčená postava 1 Wound.
 
 ⏸️ *Pauza na otázky.*
@@ -244,7 +244,7 @@ Výklad na 10–12 minut. Styl: dobrodružství a jeho cíl, kolo ve dvou fází
 
 **Konec dobrodružství**
 
-- **Konec dobrodružství:** Splněné cíle → přečtěte závěrečný Entry. Prohra při smrti postavy nebo po posledním kole.
+- **Konec dobrodružství:** Když splníte cíle, přečtěte závěrečný Entry. Prohra při smrti postavy nebo po posledním kole.
 
 **Shrnutí (20 s)**
 
@@ -282,7 +282,7 @@ Výklad na 10–12 minut. Styl: dobrodružství a jeho cíl, kolo ve dvou fází
 
 **Character Set (sada postav)**
 
-- **Nové postavy:** Tři nové postavy, každá s figurkou, deskou, 3 kartami dovedností a 3 kartami předmětů:
+- **Nové postavy:** Nové postavy jsou Petrov, Tjahzi a Vigrid, každá s figurkou, deskou, 3 kartami dovedností a 3 kartami předmětů.
   - **Petrov** – žoldák, snáší Wounds lépe než ostatní,
   - **Tjahzi** – trpaslík, silné spojení s magií,
   - **Vigrid** – asgardský bůh, mění se v draka, okřídleného koně nebo pavouka.

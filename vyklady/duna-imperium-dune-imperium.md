@@ -256,9 +256,9 @@ Nov 2, 2026 · @Promens
 
 Vítězné body se berou:
 
-- **Vliv 2 u frakce:** za **vliv 2** u frakce (bod ztratíš, když ti vliv klesne pod 2),
-- **Aliance:** za **žeton aliance**: kdo jako první dosáhne u frakce vlivu 4, vezme si její žeton (a body na něm), a když ho někdo předběhne, žeton i body mu přebere,
-- **Body za střety:** za **výhry ve střetech** (odměny na kartách střetu),
+- **Vliv 2 u frakce:** Bod získáš za **vliv 2** u frakce. Ztratíš ho, když ti vliv klesne pod 2.
+- **Aliance:** Body dává i **žeton aliance**: kdo jako první dosáhne u frakce vlivu 4, vezme si její žeton (a body na něm), a když ho někdo předběhne, žeton i body mu přebere.
+- **Body za střety:** Body získáváš i za **výhry ve střetech** (odměny na kartách střetu).
 - z efektů některých karet a polí.
 - **Karty a agenti:** 🗣️ „Hra je mix dvou věcí: **stavíš si balíček karet**, a zároveň **umisťuješ agenty** na pole plánu. Kartu zahraješ jen tehdy, když ti dovolí poslat agenta.“
 
@@ -318,9 +318,9 @@ Vítězné body se berou:
 
 - **Mentat:** zvláštní čtvrtý agent na jedno kolo. Vezmeš ho z jeho pole (cena 2 soláry) a na konci kola se vrací.
 - **Mistr meče:** třetí agent na zbytek hry (pole Mistr meče, 8 solárů, jen jednou za hru).
-- **Nejvyšší rada:** jednou za hru, 5 solárů. Žeton radního dá křeslo v Radě a v každém tahu odhalení **2 přízně navíc**.
-- **Karty intrik:** tři druhy (tajné plány, boj, konec hry). Tajné plány lze hrát v tahu agentem i odhalení.
-- **Zničení karty** ji natrvalo odebere z balíčku; karty stálé zásoby se vracejí do své zásoby.
+- **Nejvyšší rada:** Křeslo v Radě získáš jednou za hru za 5 solárů. Žeton radního ti ho dá a v každém tahu odhalení **2 přízně navíc**.
+- **Karty intrik:** Karty intrik jsou tří druhů (tajné plány, boj, konec hry). Tajné plány lze hrát v tahu agentem i odhalení.
+- **Zničení karty** znamená, že zničená karta natrvalo odchází z balíčku; karty stálé zásoby se vracejí do své zásoby.
 - **Pečetní prsten:** když zahraješ kartu Pečetní prsten v tahu agentem, použiješ druhou schopnost vůdce (vpravo, s ikonou prstenu).
 - **Zadní strana pravidel** má průvodce ikonami a polem.
 
@@ -343,9 +343,9 @@ Vítězné body se berou:
 🗣️ „První rozšíření přidává dvě nové mocnosti: planetu Iks s technologiemi a společnost CHOAM s přepravní lodí.“
 
 - **Příprava Vzestupu Iksu:** desku CHOAM polož do pravého horního rohu plánu přes pole Landsraad a CHOAM, desku Iks vedle plánu. 18 dílků technologií zamíchej lícem dolů do tří sloupců po šesti a horní dílek každého otoč. Nové karty střetu zamíchej ke starým, balíček je zase 10 karet (1 × stupeň I, 5 × stupeň II, 4 × stupeň III). Nové karty intrik a impéria přimíchej do balíčků, 6 nových vůdců k ostatním. Každý hráč dostane dvě bitevní lodě do zásoby a disk přepravní lodě na spodní pole počítadla přepravy.
-- **Technologie:** získá se jen ikonou *Získání technologie*. Vybereš jeden otevřený dílek, zaplatíš cenu v koření a otevře se další v tom sloupci. Slevu dávají ikony -1 a -2 (nekombinují se mezi sebou) a *vyjednavači* (každý vrácený = sleva 1 koření). Některé technologie lze použít jen jednou za kolo (otočíš je lícem dolů).
+- **Technologie:** Technologii získáš jen ikonou *Získání technologie*. Vybereš jeden otevřený dílek, zaplatíš cenu v koření a otevře se další v tom sloupci. Slevu dávají ikony -1 a -2 (nekombinují se mezi sebou) a *vyjednavači* (každý vrácený = sleva 1 koření). Některé technologie lze použít jen jednou za kolo (otočíš je lícem dolů).
 - **Počítadlo přepravy:** při ikoně přepravní lodě ji buď posuneš o pole výš, nebo se vrátíš dolů a vezmeš si odměny z pole, kde stojí, i ze všech polí pod ním: technologii se slevou 2; dvě jednotky a vliv; buď 5 solárů (a každý soupeř 1 solár z dividend), nebo 2 koření.
-- **Bitevní lodě:** síla 3, po střetu se vracejí do pevnosti (ne do zásoby), nejvýš dvě nasazené. Kdo vyhraje střet s bitevní lodí, musí jí ovládnout jedno město (Arrakén, Kartágo nebo Imperiální pánev) do konce boje v dalším kole.
+- **Bitevní lodě:** Bitevní loď má sílu 3. Po střetu se bitevní lodě vracejí do pevnosti (ne do zásoby), nejvýš dvě nasazené. Kdo vyhraje střet s bitevní lodí, musí jí ovládnout jedno město (Arrakén, Kartágo nebo Imperiální pánev) do konce boje v dalším kole.
 - **Nové ikony a pole:** odložení, zbavení se karty, infiltrace (agent na obsazené pole soupeře), dividendy; pole Bitevní loď, Mezihvězdný obchod (vyžaduje 2 vlivy u Kosmické gildy), Vyjednávání o technologiích a Pašování.
 - **Epická varianta:** hraje se do **12 bodů**; balíček střetu bez stupně I (na pět karet stupně III přijde pět karet stupně II); každý vymění jednu kartu Duna, pouštní planeta za kartu Vláda nad kořením, dobere si kartu intrik a začíná s pěti jednotkami v pevnosti.
 - **Pro 1 a 2 hráče:** 9 nových karet rodu Hagal a nová pravidla pro technologie, přepravu a bitevní lodě protivníků; dvě volitelné varianty pro sólo (Míchačka imperiální řady s kostkami a Krutý konflikt).
@@ -359,7 +359,7 @@ Vítězné body se berou:
 - **Počítadlo výzkumu** (žeton se hýbe jen doprava) vede k ikonám *genetického pokroku*; počítadlo Tleilaxu dává bonusy a vítězný bod.
 - **Implantát:** kartu s tímto klíčovým slovem zahraješ společně s druhou kartou, ikonu agenta vybereš z jedné z nich a získáš efekty obou.
 - **Rodová atomová zbraň:** jednou za hru zahodíš celou imperiální řadu a nahradíš ji novou.
-- **Hra do 11 bodů:** hra do **11 bodů** (ve čtyřech začnete na 0 a hrajete do 10). S epickou variantou z rozšíření Vzestup Iksu hráči nenahrazují základní karty kartou Vláda nad kořením, ale dají ji na odkládací balíček.
+- **Hra do 11 bodů:** Hraje se do **11 bodů** (ve čtyřech začnete na 0 a hrajete do 10). S epickou variantou z rozšíření Vzestup Iksu hráči nenahrazují základní karty kartou Vláda nad kořením, ale dají ji na odkládací balíček.
 - **Sólo:** 4 nové karty rodu Hagal (tři nové Kartágo a Výzkumná stanice); pravidla se nevztahují na hru dvou hráčů.
 
 ### Rodové linie (Bloodlines)
@@ -368,7 +368,7 @@ Vítězné body se berou:
 
 - **Příprava Rodových linií:** se základní hrou se použije jen část: pět sardaukarských velitelů položíš na pole Konspirace, Bohatství, Zakřivený prostor, Nejvyšší rada a Povolání záloh, odložíš dvě dovednosti „Zuřivý“, nové karty střetu přeskočíš a odložíš všechny komponenty modulu CHOAM a karty určené jen pro Povstání (viz rámeček na s. 3 pravidel). Odkládá se 5 karet intrik, 7 karet impéria a 3 vůdci (jmenovitě v rámečku). Ve čtyřech hráčích dej šestého velitele do Řečnické síně.
 - **Sardaukarský velitel:** když pošleš agenta na pole se sardaukarem, můžeš zaplatit 2 soláry, najmout ho a vzít si jednu *dovednost velitele*. Je to jednotka se silou 2; po boji se vrací do zásoby. Dovednosti platí jen tehdy, když máš ve střetu aspoň jednoho velitele, a každou lze použít jednou za kolo.
-- **Modul technologie:** deska Iksanského velvyslanectví s 18 dílky technologií (sleva 1 koření za křeslo v Nejvyšší radě). Lze kombinovat s technologiemi z rozšíření Vzestup Iksu. Pro základní hru se odkládají dílky Pokročilá datová analýza, Zakázané zbraně, Letka ornitoptér, Věznice a Sledovací drony.
+- **Modul technologie:** Modul používá desku Iksanského velvyslanectví s 18 dílky technologií (sleva 1 koření za křeslo v Nejvyšší radě). Lze kombinovat s technologiemi z rozšíření Vzestup Iksu. Pro základní hru se odkládají dílky Pokročilá datová analýza, Zakázané zbraně, Letka ornitoptér, Věznice a Sledovací drony.
 - **Novinky Rodových linií:** špión v utajení, ikona Velení (6+) pro tah odhalení, upřesněné pravidlo univerzální ikony bitvy na konci hry, noví vůdci.
 - **Pro 1 a 2 hráče:** nové karty rodu Hagal a rivalové; ve hře dvou rival technologie ignoruje.
 
@@ -408,7 +408,7 @@ Karty rodu Hagal se zamíchají, kdykoli dojdou nebo se otevře karta Zamíchán
 - **Tahy protivníků:** ty a protivníci se střídáte v tazích agentem, dokud vám zbývají agenti. Postup protivníka je stejný jako ve hře dvou, ale pokud pošle agenta pomocí karty Těžba koření, vezme si všechno koření na poli (základní i bonusové).
 - **Boj protivníků:** protivníci dostávají odměnu za 1. i 2. místo, včetně odměn, které by si z polí jinak nevzali: vítězné body, vliv u frakcí, soláry, koření, vodu a karty intrik. Mohou také ovládnout pole a získat mentata.
 - **Utrácení zdrojů:** kdykoli má protivník dost zdrojů, vymění je za vítězný bod: 1 bod za 3 karty intrik, 3 vody, 7 solárů nebo 7 koření.
-- **Mistr meče protivníků a další:** mistr meče protivníků (dostanou ho hned, jakmile se otočí karta střetu nad ním); karta intrik Ovládnutí trhu (jako by měl každý protivník dvě karty Koření musí proudit); na expertní úrovni jsou opatrnější při posílání jednotek do střetu stupně I a II; při volbě frakce vybere tu, kde má nejmenší vliv.
+- **Mistr meče protivníků a další:** Mistra meče dostanou protivníci hned, jakmile se otočí karta střetu nad ním. Pro kartu intrik Ovládnutí trhu se počítá, jako by měl každý protivník dvě karty Koření musí proudit. Na expertní úrovni jsou protivníci opatrnější při posílání jednotek do střetu stupně I a II. Když protivník volí frakci, vybere tu, kde má nejmenší vliv.
 
 ### Další režimy z rozšíření
 

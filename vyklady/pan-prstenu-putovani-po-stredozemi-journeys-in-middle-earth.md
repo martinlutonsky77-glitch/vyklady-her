@@ -273,13 +273,13 @@ Oct 29, 2026 · @Promens
 
 ### Blok 2 · Kolo má tři fáze
 
-- **Tři fáze kola:** 🗣️ „Každé kolo má tři fáze: **fáze akcí** (hrajeme my), **fáze stínu** (hraje Stín) a **fáze zotavení** (připravíme se na další kolo).“ Ukaž při tom obrázek kola.
+- **Tři fáze kola:** 🗣️ „Každé kolo má tři fáze: **fáze akcí** (hrajeme my), **fáze stínu** (hraje Stín) a **fáze zotavení** (připravíme se na další kolo).“
 
-- **Akce hrdiny:** 🗣️ „Ve fázi akcí táhneme v libovolném pořadí, klidně každé kolo jinak. Každý hrdina má **dvě akce**, smí i dvakrát stejnou:“
+- **Akce hrdiny:** 🗣️ „Ve fázi akcí táhneme v libovolném pořadí, klidně každé kolo jinak. Každý hrdina má **dvě akce**, smí i dvakrát stejnou: Cestování, Útok, Interakci nebo akci komponenty.“
 
 - **Cestování:** posun až o 2 políčka. Mezi prvním a druhým krokem smíš udělat druhou akci.
 - **Útok:** zaútočíš předmětem na skupinu nepřátel ve svém políčku (střelnou zbraní i na sousední políčko).
-- **Interakce:** na žetonu ve svém políčku. Žeton nejdřív klepnutím prohlédneš – to akce není – a aplikace řekne, co dělat.
+- **Interakce:** Použiješ žeton ve svém políčku. Žeton nejdřív klepnutím prohlédneš – to akce není – a aplikace řekne, co dělat.
 
 - **Průzkum:** 🗣️ „Když vstoupíš na mapový díl se **žetonem průzkumu**, musíš ho **prozkoumat**. Není to akce. Žeton odhodíš a dostaneš 1 **inspiraci**.“
 
@@ -294,7 +294,7 @@ Oct 29, 2026 · @Promens
 - **Limit inspirace:** Inspirace máš nejvýš tolik, kolik dovoluje karta hrdiny. Otočené karty jdou na odhazovací hromádku.
 - **Sčítané testy:** Některé testy aplikace sčítá přes víc pokusů a počet potřebných úspěchů neprozradí.
 
-- **Útok zbraní:** 🗣️ „Útok je test vlastnosti, která je na zbrani. Úspěchy pak utratíš za řádky na zbrani. Každý řádek smíš použít jednou, ale **víc řádků najednou** se sčítá.“ Ukaž na zbrani: 1 úspěch = 2 zásahy, 2 úspěchy = 5 zásahů → 3 úspěchy = 7 zásahů. Zásahy zadáš do aplikace a ta spočítá zbroj i modifikátory.
+- **Útok zbraní:** 🗣️ „Útok je test vlastnosti, která je na zbrani. Úspěchy pak utratíš za řádky na zbrani. Každý řádek smíš použít jednou, ale **víc řádků najednou** se sčítá.“ Příklad zbraně: za 1 úspěch 2 zásahy a za 2 úspěchy 5 zásahů, takže 3 úspěchy dají 7 zásahů. Zásahy zadáš do aplikace a ta spočítá zbroj i modifikátory.
 
 - **Řádky zbraně:** 🔴 **Častá chyba:** použít jen jeden řádek zbraně. Řádky se sčítají, každý jednou za útok (Přehled pravidel 92.4, vlákno na Zatrolených hrách).
 
@@ -336,11 +336,11 @@ Oct 29, 2026 · @Promens
 
 - **Protiútok elitních:** **Elitní nepřátelé** smí provést protiútok, i když jsou vyčerpaní.
 - **Druhy modifikátorů:** **Modifikátory útoku** mají jen zbraně a karty, které je uvádějí, a počítá je aplikace. Je jich šest: probodnutí (ignoruje zbroj), průnik (ignoruje kouzla), proražení (trvale sníží zbroj o 1, ještě před zásahy), rozmach (každý nepřítel ve skupině dostane všechny zásahy), smrtící (sníží-li útok aktuální zdraví aspoň o polovinu, nepřítel je poražen) a omráčení (vyčerpá skupinu, elitní navíc nesmí provést protiútok).
-- **Karty výhod:** **Výhody** jako Ukrytý: kartu výhody si necháš a použiješ, až chceš.
+- **Karty výhod:** **Výhodu** (například Ukrytý) dostaneš jako kartu: necháš si ji a použiješ, až budeš chtít.
 - **Použití tretek:** **Tretky** mají omezený počet použití (symbol spotřeby). Na začátku každého dobrodružství se doplní.
 - **Balíček se slabostmi:** **Slabosti** nemají žádný účinek, jen ředí balíček. Další získáš, jen když ti to hra přikáže.
 - **Cíl po pádu hrdiny:** Když padne hrdina, aplikace přidělí nepřátelům jiný cíl.
-- **Po dobrodružství:** **tábor** v aplikaci – zkušenosti, nové karty dovedností, vylepšení předmětů, změna role (podrobnosti v záložce Příprava).
+- **Po dobrodružství:** následuje v aplikaci **tábor** – zkušenosti, nové karty dovedností, vylepšení předmětů, změna role (podrobnosti v záložce Příprava).
 
 ### Sólo
 
@@ -366,7 +366,7 @@ Oct 29, 2026 · @Promens
 ### Stínové cesty: co se mění
 
 - **Zapojení Stínových cest:** 🔧 v aplikaci zapni rozšíření. Žetony zkaženosti a žetony náročného terénu přidej do zásoby, všechny karty zamíchej do příslušných balíčků, žetony terénu odlož k žetonům terénu základní hry, dokud je scénář nepotřebuje.
-- **Větvení:** na konci dobrodružství ti aplikace může nabídnout výběr, které hrát dál. Šipkami si přečteš informace o každé možnosti, pak jednu vybereš a potvrdíš „Continue“.
+- **Větvení:** na konci dobrodružství ti aplikace může nabídnout výběr, které dobrodružství hrát dál. Šipkami si přečteš informace o každé možnosti, pak jednu vybereš a potvrdíš „Continue“.
 - **Zkaženost:** 🗣️ „**Zkaženost** je jako zranění nebo strach, ale zůstává s hrdinou celé kampaně. Aplikace ji hlídá. Za každou zkaženost dáš hrdinovi žeton. Kdo má aspoň jeden, je zkažený. Po dobrodružství se žetony vrátí do zásoby a před dalším je rozdáš podle stavu v aplikaci.“
 - **Čtvrtá zkaženost:** má-li hrdina tři a měl by získat čtvrtou, aplikace místo toho zadá poslední vzdor. Neuspěje: hrdina padá. Uspěje: čtvrtou zkaženost nezíská a pokračuje.
 - **Náročný terén:** kdo vstoupí na takové políčko, může odhodit 1 připravenou kartu. Když ji neodhodí, nesmí v tomto tahu políčko opustit a zbylý pohyb propadá. Hrdina, kterého efekt na políčko „umisťuje“, náročný terén ignoruje.
@@ -382,10 +382,10 @@ Oct 29, 2026 · @Promens
 - **Medděd:** hrdina z Válečného tažení má dvě podoby, člověka a velkého medvěda ❓ \[ověřit název podle české krabice\], a začíná jako člověk. Mění se kartou dovednosti, při změně se vymění karta hrdiny, figurka a výbava. Zranění, strach, žetony, připravené karty, strasti, výhody, balíček i odhazovací hromádka zůstávají. Efekt aplikace míří na tu podobu, která je právě ve hře.
 - **Akce komponenty:** schopnost s ikonou akce na kartě ve tvé hrací ploše (např. na kartě hrdiny) provádíš jako jednu ze dvou akcí. Stojí-li ve tvém políčku připravený nepřítel, nejdřív ho vyprovokuješ, jako při interakci.
 - **Opevněné políčko:** hrdina z něj nesmí odejít, je-li tam víc nepřátel než hrdinů. Stejně to platí i obráceně pro skupinu nepřátel.
-- **Jezdecká zvířata:** nový druh výbavy bez hodnoty znalostí, nelze je vylepšovat. Při přípravě si po tretkách každý hrdina může vzít jedno z inventáře a po dobrodružství se vrátí zpět. Lze s ním útočit jako s výbavou.
+- **Jezdecká zvířata:** nový druh výbavy bez hodnoty znalostí, nelze je vylepšovat. Při přípravě si po výběru tretek každý hrdina může vzít jedno z inventáře a po dobrodružství ho zase vrátí. Lze s ním útočit jako s výbavou.
 - **Předměty 4. úrovně:** otevřou se s rostoucími znalostmi, ale každý hrdina má v celé kampani jen jeden.
 - **Terén Válečného tažení:** barikáda (nelze vstoupit, přes ni lze střílet), truhla (interakce s testem moudrosti, od 2 úspěchů znalosti stoupnou o 4), plot a příkop na hranici políček, fontána (zlepšuje obranu) a rybník (test ducha při vstupu: pod 2 úspěchy z políčka v tomto tahu neodejdeš; na začátku tahu 1 inspirace). Plot vyžaduje test hbitosti, příkop způsobí 2 zranění lícem dolů.
-- **Univerzální vlastnost:** tato ikona znamená, že hrdina zvolí libovolnou z pěti vlastností.
+- **Univerzální vlastnost:** ikona univerzální vlastnosti znamená, že hrdina zvolí libovolnou z pěti vlastností.
 - **Role Válečného tažení:** Sečtělý urychluje získávání znalostí, Průvodce pomáhá v divočině, Štítonoška bojuje týmově, Zásobovač podporuje družinu jídlem, Voják vítězí disciplínou, Lišák je vždy o krok před nepřítelem.
 - **Orkové:** uručtí válečníci a jezdci na vrrcích se pro efekty počítají mezi orky. ❓ \[ověřit názvy podle české krabice\]
 

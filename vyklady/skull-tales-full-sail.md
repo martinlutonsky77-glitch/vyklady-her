@@ -230,11 +230,11 @@ Nauč se hru **sólo** (Pirate jako Captain + 3 Allies, jen fáze Adventure). P�
 - **Počet kostek:** 🗣️ „Počet kostek je dán atributem na kartě, nejvýš pět. Úspěch je každá kostka, která je **vyšší** než cílové číslo.“
 
 - **Difficulty roll:** karta řekne atribut a číslo, např. 4 u Search. Potřebuješ aspoň jeden úspěch (někdy víc).
-- **Confronted roll:** oba hází; každá kostka vyšší než hodnota soupeře je úspěch; vyhrává víc úspěchů. Remíza = akce selže.
+- **Confronted roll:** oba házejí; každá kostka vyšší než hodnota soupeře je úspěch; vyhrává víc úspěchů. Remíza = akce selže.
 - **Charisma roll:** 1 kostka + hodnota Charisma; vyhrává vyšší.
-- **Critical hit:** natural 6 při útoku. Vyblokuje ho jen critical obránce; každý nevyblokovaný critical dá +1 Wound.
+- **Critical hit:** Critical hit je přirozená šestka (natural 6) při útoku. Vyblokuje ho jen critical obránce; každý nevyblokovaný critical dá +1 Wound.
 - **Bonusy a penalizace:** Bonusy se nesčítají, platí nejvyšší; penalizace se sčítají. Vždy zaokrouhluj nahoru.
-- **Destiny Point:** (1× za tah) zahoď 1 Wound, udělej akci do 3 AP navíc, přidej +1 ke každé kostce jednoho hodu, nebo aktivuj schopnost.
+- **Destiny Point:** Destiny Point smíš 1× za tah využít: zahodíš 1 Wound, uděláš akci do 3 AP navíc, přidáš +1 ke každé kostce jednoho hodu, nebo aktivuješ schopnost.
 
 ⏸️ Pauza na otázky.
 
@@ -257,9 +257,9 @@ Seznam akcí (AP): viz Pomocná karta. Důležité detaily:
 - **Consecutive / Alternate Attack:** druhý a další útok stejnou rukou za sebou stojí 2 AP a má −1 ke všem kostkám; střídání rukou penalizaci ruší. Slabá ruka má vždy −1.
 - **Explore (1 AP):** jen z východu dlaždice. Pirate Flag +1, nová dlaždice, hod na Enemy Chart.
 - **Search (2 AP, 1× za tah):** jen na dlaždici bez nepřátel. Perception, cíl 4; úspěch = karta Search, neúspěch = vlajka +1.
-- **Loot (1 AP):** otočí sousední Fallen Enemy token (0–3 Coins nebo Search karta), nebo vezme věc Unconscious postavě.
+- **Loot (1 AP):** Otočíš sousední Fallen Enemy token (0–3 Coins nebo Search karta), nebo vezmeš věc Unconscious postavě.
 - **Revive (2 AP):** Intelligence, cíl 3; při úspěchu postava zahodí všechna Wounds a vstane, ale přijde o tah (při critical smí hrát hned, pokud ještě nehrála). Pak může znovu používat Destiny Points. Kdo oživuje, získá při úspěchu 1 Destiny Point.
-- **Run:** první akce tahu, AP dvojnásobně na Move, Open Door, Explore, Push, Jump / Climb.
+- **Run:** Run musí být první akce tahu. AP pak máš dvojnásobně na Move, Open Door, Explore, Push a Jump / Climb.
 - **Take a Breath:** nic jiného neděláš, obnoví se AP, vlajka +1; nesmí být vedle aktivního nepřítele.
 
 - **Plánování tahu:** 💡 Napovídej: „Co chceš udělat? Spočítej si AP a zbývající Pirate Flag.“
@@ -289,7 +289,7 @@ Obrázek ukazuje tři části kola za sebou jako smyčku:
 
 ### Voyage Phase
 
-- **Posádka na lodi:** 🗣️ „Teď jsme na lodi. Captain řídí plavbu a posádka plní úkoly.“
+- **Posádka na lodi:** 🗣️ „V téhle fázi jsme na lodi. Captain řídí plavbu a posádka plní úkoly.“
 
 - **Kola plavby:** Kola: Travel Round, Crew Round, Event Round, Sea Enemies Round.
 - **Command Points a stanoviště:** Captain používá Command Points; Characters stojí na místech lodi (Quarterdeck, Main Deck, Crow's Nest, Forecastle a další) a vykonávají tam akce (Assist, Spotting, Cartography, Scheme a další).
@@ -304,8 +304,8 @@ Obrázek ukazuje tři části kola za sebou jako smyčku:
 
 ## Rozšíření
 
-- **Mega-Expansion (Legends of the Caribbean):** 4 propojené kampaně, nové scénáře, dlaždice, nepřátelé a postavy; režim **Pillage and Plunder** (PvP) pro 2–4 hráče ➕. Zapoj ji, až dohraješ základní kampaň.
-- **Pirates!:** 6 nových postav a PvP gangy (3 Pirates, 2 akce na tah) ➕ 2–4 hráči. Zapoj, když chcete soutěžit.
+- **Mega-Expansion (Legends of the Caribbean):** 4 propojené kampaně, nové scénáře, dlaždice, nepřátelé a postavy; režim **Pillage and Plunder** (PvP) pro 2–4 hráče. Zapoj ji, až dohraješ základní kampaň.
+- **Pirates!:** 6 nových postav a PvP gangy (3 Pirates, 2 akce na tah) pro 2–4 hráče. Zapoj, když chcete soutěžit.
 - **Tortuga:** přidá Voyage Event karty, Rumor, Assignment a karty míst Port Phase (110 karet). Pro 1–5 hráčů. Zapoj ji, když chcete pestřejší Voyage a Port. ❓ **\[ověřit\]** přesná pravidla jsem nečetl.
 - **O Captain! My Captain!:** 45 karet, 14 žetonů, karty Jobs a Strategy, Trade Ports; podle obchodů vylepšuje sólo a Allies. ❓ **\[ověřit\]** pravidla jsem nečetl.
 - **The Dynamic Duo:** postavy Musician a Bodyguard s výbavou (Bladed Pistols, Lute, Glaive). ❓ **\[ověřit\]** kartu Bodyguarda a týmové karty přepis pravidel neobsahuje.

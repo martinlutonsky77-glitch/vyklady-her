@@ -327,7 +327,7 @@ Oct 29, 2026 · @Promens
 - **Symbol armáda (prapor):** pohyb dvou různých armád o jeden region, nebo útok jednou armádou, nebo strategická karta armády.
 - **Symbol shromáždění (přilba):** diplomacie (žeton politiky o krok k válce), povolání posil, strategická karta shromáždění. Stín jím přivádí Služebníky.
 - **Symbol událost (palantír):** dober si kartu události, nebo zahraj libovolnou.
-- **Symbol shromáždění/armáda:** vyber si akci z obou.
+- **Symbol shromáždění/armáda:** tenhle symbol platí za oba, vyber si jednu akci shromáždění, nebo armády.
 - **Vůle Západu:** (jen Svobodné národy) změň ji na libovolný symbol, nebo přiveď Gandalfa Bílého či Aragorna.
 - **Oko:** (jen Stín) kostka hned po hodu jde do pole pátrání. Akci nedává.
 - **Pasování:** 🗣️ „Kdo má méně nevyužitých kostek než soupeř, smí pasovat. Soupeř pak hraje znovu.“
@@ -337,7 +337,7 @@ Oct 29, 2026 · @Promens
 
 ### Blok 3 · Politika a bitva
 
-- **Národ ve válce:** 🗣️ „Teď jsme ve fázi 5 u armád. Národ smí útočit a povolávat posily kostkou jen tehdy, když je **ve válce**. Na ukazateli politiky postupuje o krok s každou diplomacií.“
+- **Národ ve válce:** 🗣️ „Národ smí útočit a povolávat posily kostkou jen tehdy, když je **ve válce**. Na ukazateli politiky postupuje o krok s každou diplomacií.“
 - **Pasivní národ:** Svobodné národy kromě elfů začínají **pasivní**. Pasivní národ se na políčko „ve válce“ nedostane, dokud ho něco neaktivuje. Aktivuje ho útok nebo vstup nepřítele na jeho území, Společenstvo, které se ukáže v jeho velkoměstě či pevnosti, nebo vhodný Společník.
 - **Posun k válce:** národ se posouvá k válce i sám: pokaždé, když je jeho armáda napadena nebo když ztratí sídlo.
 - **Národ mimo válku:** národ, který není ve válce, neopustí svou zemi do jiného národa a neútočí.
@@ -371,7 +371,7 @@ Oct 29, 2026 · @Promens
 ### Blok 5 · Karty, Společníci a elfí prsteny
 
 - **Karty událostí:** každé kolo si oba dobírají jednu kartu z balíčku postav a jednu ze strategického balíčku. Limit je 6 karet. Karta se hraje palantírem, nebo kostkou se symbolem v jejím pravém horním rohu.
-- **Bojový efekt karty:** každá karta má dole i bojový efekt. Tak se hraje jako bojová karta.
+- **Bojový efekt karty:** každá karta má dole i bojový efekt. Když kartu zahraješ kvůli tomuto efektu, hraješ ji jako bojovou kartu.
 - **Společníci:** ve Společenstvu chrání Nositele. Oddělit je stojí kostku s postavou. Oddělený Společník aktivuje národ, vede armády a dává velení v bitvě. Do Společenstva se už nevrátí.
 - **Služebníci a nové postavy:** Saruman, Černokněžný král a Ústa Sauronova přicházejí přes shromáždění, když se splní podmínka na kartě. Každý přidá Stínu kostku. Gandalf Bílý a Aragorn – dědic Isildurův přidají kostku Svobodným národům.
 - **Elfí prsteny:** Svobodné národy mají tři. Jednou za kolo změní výsledek kostky. Použitý prsten dostane Stín a jednou ho také použije. Svobodné národy si tak nesmí udělat Vůli Západu.
@@ -432,7 +432,7 @@ Oct 29, 2026 · @Promens
 - **Karty v týmu:** v 1. kole si každý vezme kartu z obou balíčků, potom jen jednu z balíčku, který si vybere. Limit je 4 karty. Spoluhráči si smí vyměnit jednu kartu, ale nesmí si říkat, co na ní je.
 - **Pořadí akcí:** nevedoucí hráč Svobodných národů → nevedoucí hráč Stínu → vedoucí hráč Svobodných národů → vedoucí hráč Stínu, a znovu dokola.
 - **Vlastní národy:** každý hráč používá kostky a karty jen na své národy. Společenstvem a Společníky smí hýbat kdokoli ze Svobodných národů, Nazgûly kdokoli ze Stínu.
-- **Hra ve třech:** má Svobodné národy jeden hráč a hraje jako ve dvou. Nesmí ale použít dvě akce po sobě na stejný národ.
+- **Hra ve třech:** ve třech má Svobodné národy jediný hráč a hraje jako ve dvou. Nesmí ale použít dvě akce po sobě na stejný národ.
 - **Kdo vyhrál osobně:** vyhrává tým. U Stínu je osobním vítězem ten, kdo získal víc vítězných bodů za sídla, minus ty, které ztratil. U Svobodných národů ten, kdo ztratil méně.
 - **Smíšená armáda:** 🔴 **Častá chyba:** smíšená armáda patří hráči s více jednotkami v regionu. Jen on s ní hýbe, útočí a cílí na ni bojové karty.
 
@@ -456,7 +456,7 @@ Výklad je pro základní hru. Rozšíření zapojte až po 2–3 partiích, až
 - **Gandalf Šedý, Strážce Narji:** úroveň 3, velení 1. Při přípravě může nahradit původního Gandalfa Šedého. Kostku Narji dostaneš jen když je průvodcem a Společenstvo se v minulém kole pohnulo kostkou postavy. Výjimka: je-li průvodcem od začátku hry, dostaneš ji už v 1. kole.
 - **Sméagol:** když se vytáhne jeho žeton pátrání, je poškození 0, Sméagol vstoupí do hry jako Společník a vždy průvodce a žeton se odstraní. Není to Glum. Při odstranění vstoupí karta Stínu „My ho dostaneme“. Když zůstane jediným Společníkem, nahradí ho Glum a karta nevstoupí.
 - **Morijský balrog:** přijde do Morie symbolem shromáždění a elfové s trpaslíky se posunou o krok k válce. Zprvu je neaktivní (úroveň 0). Aktivuje ho symbol použití balroga na jeho kostce nebo karta Přichází balrog! Pak má úroveň 2 a pohybuje se jako nelétavý Služebník. Svobodné národy ho deaktivují Vůlí Západu nebo kostkou postavy, je-li s ním Gandalf; deaktivovaný mimo Morii je vyřazen ze hry. Když se Společenstvo odhalí nebo ukáže a projde přitom regionem s balrogem (nebo v něm skončí či zůstane), táhne se žeton pátrání; Oko znamená konec balroga i průvodce.
-- **Gothmog, Ústa Sauronova (Černý Númenorejec), Černokněžný král (Náčelník Prstenových přízraků):** další Služebníci Stínu s podmínkami vstupu na svých kartách. Podmínky čti z karet postav.
+- **Gothmog, Ústa Sauronova (Černý Númenorejec), Černokněžný král (Náčelník Prstenových přízraků):** Ve hře jsou i další Služebníci Stínu, kteří mají podmínky vstupu na svých kartách. Podmínky čti z karet postav.
 - **Roklinská rada (volitelná):** při přípravě smíš tajně nahradit Společníky jejich novými verzemi (průvodce je vždy vidět). Část z nich může začít mimo Společenstvo ve své domovině. Stín za to dostane jeden nebo dva akční žetony na jedno použití.
 - **Páni ve 3–4 hráčích:** Elronda a Galadriel ovládá hráč za Gondor, balroga a Gothmoga hráč za Černokněžného krále. Výsledek speciální kostky ale vybírá vedoucí hráč strany.
 
@@ -464,10 +464,10 @@ Výklad je pro základní hru. Rozšíření zapojte až po 2–3 partiích, až
 
 - **Příprava s Králi:** každý hráč dostane herní nápovědu a doprostřed se položí deska podmanění Panovníků. Pět šedých Panovníků stojí na mapě: Brand v Dolu, Dáin v Ereboru, Denethor v Minas Tirith, Théoden v Edorasu, Thranduil v Lesní říši. Nahradíš 11 karet událostí, přidáš 8 nových a oba královské žetony pátrání dáš do zásoby.
 - **Panovníci:** na začátku jsou to vůdci Svobodných národů, ani probuzení, ani podmanění. Stín se je snaží podmanit, Svobodné národy je chtějí dřív probudit.
-- **Probuzení:** akcí z karty probuzeného Panovníka (obvykle shromáždění nebo libovolný symbol na kostce Vládců). Pak vezmeš stříbrnou figurku, kartu a žeton Vládce. Probuzený Panovník je Společník a nelze ho podmanit.
+- **Probuzení:** Panovníka probudíš akcí z jeho karty (obvykle shromáždění nebo libovolný symbol na kostce Vládců). Pak vezmeš stříbrnou figurku, kartu a žeton Vládce. Probuzený Panovník je Společník a nelze ho podmanit.
 - **Podmanění:** Stín může jako akci odebrat z pole pátrání jednu kostku s Okem (před odebráním tam musí být víc než jedna a Svobodné národy musí mít nevyužitou kostku). Vytáhne tolik žetonů pátrání, kolik Ok zbývá (nejvýš 3), jeden položí lícem dolů na pole Panovníka a ostatní ukáže a vrátí. Běžný žeton s Okem nebo speciální žeton ukáže a táhne místo něj jiný. Královský žeton hned odhalí a položí na Panovníka; má hodnotu 0 a další žetony se netáhnou. Panovník je podmaněn, když součet hodnot dosáhne jeho odolnosti vůči Stínu. Pak má úroveň 0, velení 0 a platí jeho slabosti z karty. Tentýž Panovník smí být cílem nejvýš jednou za kolo.
 - **Odebrání podmanění:** když se aktivuje jeho národ nebo posune politika a ve stejném regionu je vhodný Společník, odebereš náhodný skrytý žeton. Podmaněného Panovníka odstraníš kostkou postavy a vhodným Společníkem ve stejném regionu; bitva ho neodstraní.
-- **Temní náčelníci:** Stín z Temného hvozdu (Sauron), Uglúk (Železný pas), Černý had (Jižané a Východňané). Jsou to nelétaví Služebníci. Přidávají velení armádě a mají bojovou schopnost, ale na rozdíl od běžných Služebníků nepřidávají akční kostku. Do hry je přivedeš akcí z jejich karty.
+- **Temní náčelníci:** Temní náčelníci jsou tři: Stín z Temného hvozdu (Sauron), Uglúk (Železný pas) a Černý had (Jižané a Východňané). Jsou to nelétaví Služebníci. Přidávají velení armádě a mají bojovou schopnost, ale na rozdíl od běžných Služebníků nepřidávají akční kostku. Do hry je přivedeš akcí z jejich karty.
 - **Kostky Vládců:** světle modrá (Svobodné národy) přibude v kole po probuzení prvního Panovníka, hnědá (Stín) v kole po příchodu prvního Temného náčelníka. Hnědá se nikdy neurčuje na pátrání. Kdo má kostku Vládců, musí po hodu odložit jednu kostku (Stín první, kostku Vládců smí odložit i s Okem). Bez probuzeného Panovníka, resp. Temného náčelníka ve hře se kostka odstraní a vrátí se s dalším. Prstenem lze změnit i výsledek kostky Vládců.
 - **Žeton Vládce:** lze ho použít jednou za hru. Změní symbol na kostce Vládců na ten, který žádá druhá schopnost Panovníka, a schopnost hned aktivuje. Ve stejném kole nelze použít žeton Vládce i elfí prsten.
 - **Bojové schopnosti:** Brand, Théoden a Temní náčelníci se mohou vzdát efektu bojové karty a použít svou schopnost.
@@ -513,7 +513,7 @@ Malá varianta: hraješ ji, když Stín vyhrál Bitvu pěti armád. Nemění pra
 
 - **Co je v krabici:** 4 žetony (pole pevnosti Stínu Erebor, žeton mapy Osud Ereboru, dva žetony velkoměst), 8 alternativních karet a pravidla.
 - **Příprava Osudu Ereboru:** žeton mapy polož přes Erebor, Dol a Železné hory, žeton pevnosti Stínu přes původní pole pevnosti Erebor. Nahraď karty: strategické karty Svobodných národů 4, 19 a 22, kartu události postavy 17, strategické karty Stínu 20 a 22 a kartu postavy Gimli, Syn Glóinův.
-- **Rozestavení armád:** v Ereboru nejsou trpasličí jednotky, ale 2 Sauronovy běžné. V Dolu nejsou seveřanské jednotky. Do Skalbalu 2 seveřanské běžné a 1 vůdce, do Ered Luin 2 trpasličí běžné, do Železných hor 2 trpasličí běžné a 1 vůdce. Trpaslíci jsou od začátku hry aktivní.
+- **Rozestavení armád:** v Ereboru nejsou trpasličí jednotky, ale 2 Sauronovy běžné. V Dolu nejsou seveřanské jednotky. Do Skalbalu polož 2 seveřanské běžné a 1 vůdce, do Ered Luin 2 trpasličí běžné, do Železných hor 2 trpasličí běžné a 1 vůdce. Trpaslíci jsou od začátku hry aktivní.
 - **Změny mapy:** Erebor je pevnost Stínu v Sauronově národě. Stínu nedává vítězné body, ale Svobodné národy za jeho dobytí body získají jako za každou pevnost Stínu. Dol je opevnění bez národa, Železné hory jsou velkoměsto trpaslíků. Jinak platí běžná pravidla a podmínky vítězství.
 - **Nová města (volitelné):** žeton velkoměsta Svobodných národů polož do Ered Luin, žeton velkoměsta Stínu do Jižního Rhûnu. Oba regiony jsou pak velkoměsta.
 
@@ -524,8 +524,8 @@ Malá varianta: hraješ ji, když Stín vyhrál Bitvu pěti armád. Nemění pra
 - **Roklinská rada + Králové:** akční žeton Stínu spolu s povoleným symbolem na akční kostce přivede Temného náčelníka i bez obvyklých podmínek. Postavy bez symbolu národa nesmí odebírat žetony podmanění ani odstraňovat podmaněného Panovníka.
 - **Žetony vyděšení (volitelné, doporučené s Pány nebo Válečníky):** jakmile je využit žeton Vládce nebo je vyřazen probuzený Panovník s nevyužitým žetonem, získá žeton Stín a otočí ho na stranu vyděšení. Po hodu jím přehodí svou kostku Vládců, nebo přinutí Svobodné národy přehodit tu jejich. Pak se žeton odstraní ze hry.
 - **Králové + Osud Ereboru:** Dáin a Brand se nepoužijí a jejich karty událostí se nenahrazují.
-- **Válečníci + Páni:** jdou hrát spolu, při přípravě dodrž pokyny obou. Kostka frakcí se nepovažuje za běžnou akční kostku, takže ji nemění ani elfí prsten. Jak se kostka frakcí potýká s výběrem jedné speciální kostky Strážců a Nižších služebníků, pravidla Válečníků neuvádějí ❓ \[ověřit podle krabice\].
-- **Válečníci + Králové:** po hodu odložíš běžnou kostku nebo kostku Vládců, nikdy kostku frakcí. Při zvláštní bojové schopnosti Branda nebo Temného náčelníka se nelze vzdát efektu karty volání do bitvy. Žetony vyděšení doporučené (viz výše).
+- **Válečníci + Páni:** tato dvě rozšíření jdou hrát spolu, při přípravě dodrž pokyny obou. Kostka frakcí se nepovažuje za běžnou akční kostku, takže ji nemění ani elfí prsten. Jak se kostka frakcí potýká s výběrem jedné speciální kostky Strážců a Nižších služebníků, pravidla Válečníků neuvádějí ❓ \[ověřit podle krabice\].
+- **Válečníci + Králové:** po hodu odložíš běžnou kostku nebo kostku Vládců, nikdy kostku frakcí. Při zvláštní bojové schopnosti Branda nebo Temného náčelníka se nelze vzdát efektu karty volání do bitvy. Žetony vyděšení se v této kombinaci doporučují.
 - **Osud Ereboru + Páni:** u Roklinské rady může Gimli, Vznešený trpaslík začít v Železných horách nebo v Ered Luin, ne v Ereboru; použij jeho alternativní kartu z tohoto scénáře.
 - **Osud Ereboru + Válečníci:** pravidlový list Ereboru ani pravidla Válečníků žádné zvláštní pravidlo nemají; list Ereboru počítá jen se základní hrou a Pány ❓ \[ověřit podle krabice\].
 

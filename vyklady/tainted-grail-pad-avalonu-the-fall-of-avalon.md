@@ -328,7 +328,7 @@ Co je cílem a co hru ukončuje:
 
 🔧 Mapa je v diagramu Den v jednom obrázku na konci tohoto listu. V dalších blocích se k ní vracejte: „Teď jsme tady: během dne.“
 
-- **Začátek dne:** (verze 2.0 ho první den kampaně přeskakuje; česká pravidla 1.x to neuvádějí):
+- **Začátek dne:** Začátek dne má několik kroků. Verze 2.0 ho první den kampaně přeskakuje, česká pravidla 1.x to neuvádějí.
 
 1. **Účinky začátku dne:** Vyhodnoťte účinky začátku dne (z předmětů, dovedností; výslovně ve verzi 2.0).
 2. **Vyhaslé menhiry:** Odstraňte vyhaslé menhiry: menhir bez mince ve své základně vyhasíná.
@@ -411,9 +411,9 @@ Jeden bojový tah:
 
 - **Postup postavy:** 🗣️ „Postava se vylepšuje na konci dne za zkušenosti. Za 2 zk. si vezmete tři vrchní karty z balíčku rozvoje, jednu přidáte do balíčku a dvě vrátíte zamíchat. Vlastností je šest a tvoří tři protikladné páry: agresivita a empatie, odvaha a opatrnost, praktičnost a duchovnost. Od třetího bodu v jedné vlastnosti dostanete i dovednost.“
 
-| Bod v páru vlastností | 1. | 2. | 3. | 4. | 5. a další |
+| Bod v páru vlastností | 1. bod | 2. bod | 3. bod | 4. bod | 5. a další bod |
 | --- | --- | --- | --- | --- | --- |
-| **Cena ve zkušenostech** | 2 | 4 | 6 | 8 | 10 |
+| **Cena ve zkušenostech** | 2 zk. | 4 zk. | 6 zk. | 8 zk. | 10 zk. |
 
 - **Velikost balíčků:** Balíček boje i balíček diplomacie musí mít nejméně 15 karet. Vyřazené karty se nevracejí do balíčku rozvoje, schovejte je u desky.
 
@@ -429,7 +429,7 @@ Jeden bojový tah:
 
 - **Nesnědený pokrm:** 🔧 V české verzi 1.x: kdo pokrm nesní (nebo nemá), sníží výdrž na 0, takže je vyčerpaný. Má-li ji už na 0, ztratí místo toho 1 zdraví.
 
-- **Utrácení zkušeností:** Pak utrácíte zkušenosti a upravíte balíčky.
+- **Utrácení zkušeností:** Na konci dne utrácíte zkušenosti a upravujete balíčky.
 - **Sen a noční můra:** Stojí-li postava na lokaci s emblémem snu, přečte se sen. Je-li hrůza na červené pozici (postava propadá šílenství), čte se místo toho noční můra. Ve verzi 2.0 všichni na lokaci vyhodnocují sen společně.
 - **Ukládání hry:** Ukládejte po dokončení kapitoly, ne uprostřed úkolu, jinak zapomenete detaily. Nouzově to jde kdykoli. Každý hráč zapíše svou postavu na ukládací list (vlastnosti, zdroje, ukazatele, karty). Kronikář nebo všichni spolu zapíší svět: kde stojí figurky, menhiry a strážci a jaké jsou hodnoty mincí.
 - **Změna počtu hráčů:** Mezi sezeními můžete hráče přidávat nebo ubírat (1–4). Nová postava začíná na lokaci některé zkušené postavy s obvyklými výchozími zdroji a balíčky.
@@ -440,7 +440,7 @@ Jeden bojový tah:
 
 ### Co vysvětlit až během hry
 
-- **Strážci:** kostka na začátku dne (směr, nic, odstranění). Když strážce vstoupí na lokaci s postavou, nebo postava na jeho, začne střetnutí. Po útěku zůstává jeho karta na lokaci, kde jste mu uprchli.
+- **Strážci:** Na začátku dne se za každého strážce hází kostkou (směr, nic, odstranění). Když strážce vstoupí na lokaci s postavou, nebo postava na jeho, začne střetnutí. Po útěku zůstává jeho karta na lokaci, kde jste mu uprchli.
 - **Předměty:** klíčová slova zbraň, zbroj, štít, společník, relikvie. Aktivní smí být jen jeden se stejným slovem. Ve verzi 2.0 se předaný předmět dává lícem dolů a lze ho použít až od dalšího začátku dne.
 - **Tajemství:** očíslované karty příběhu. Neztratí se ani neprodají, pokud to karta nenapíše. Osobní tajemství nelze předávat.
 - **Zdroje:** pokrmy, cennosti, pověst, čáry, zkušenosti. Ve verzi 2.0 unese postava nejvýše 20 od každého (kromě zkušeností), přebytek musí dát jiné postavě na lokaci, nebo ho zahodit; v české verzi 1.x limit platí jen v režimu pro náročné. Pokrmy a cennosti lze směňovat, pověst, zkušenosti a čáry ne.
@@ -454,7 +454,7 @@ Jeden bojový tah:
 
 | Režim | Pro koho | Co se mění |
 | --- | --- | --- |
-| **Příběhový** | Kdo chce hlavně příběh a méně se bát smrti a shánění zdrojů | Hrajete, jako byste byli o jednoho hráče méně (příprava střetnutí a události závislé na počtu hráčů). V sólo hře odstraníte plastový omezovač zdraví: zdraví pak neomezuje výdrž a nepanikaříte. Verze 2.0 navíc: omezovač odstraníte vždy, menhir stojí o jeden druh zdroje méně (aktivace může být zdarma), každá postava dostane 1 náhodný vyrobitelný předmět a lze použít jen některé z těchto úlev. |
+| **Příběhový** | Kdo chce hlavně příběh a méně se bát smrti a shánění zdrojů | Hrajete, jako byste byli o jednoho hráče méně (příprava střetnutí a události závislé na počtu hráčů). V sólo hře odstraníte plastový omezovač zdraví: zdraví pak neomezuje výdrž a nepanikaříte. Verze 2.0 navíc: omezovač odstraníte vždy, menhir stojí o jeden druh zdroje méně (aktivace může být zdarma), každá postava dostane 1 náhodný vyrobitelný předmět a smíte použít i jen některé z těchto úlev. |
 | **Standardní** | Výchozí způsob hry | Pravidla beze změn. |
 | **Režim pro náročné** (ve verzi 2.0 výzva) | Zkušení hráči, kteří se nebojí smrti | Omezovač zdraví se obrátí (snadněji propadnete panice a přijdete o výdrž). Vezmete si kartu tajemství 42. Útěk jen jednou za aktivaci: ztratíte 1 výdrž, protivník provede příležitostný útok a hodíte mincí (lebka = zůstáváte v boji, grál = prchnete). Menhiry vydrží o 1 den méně a přidává se o 1 náhodnou událost méně. Vylepšování je dražší (5 zk. za karty, z nich si vyberete 1 ze 2; vlastnosti 5/10/15/20/25/30). Nejvýše 20 od každého zdroje a 5 předmětů. Milost Pramatky neexistuje. Ve verzi 2.0 sem patří i postih za nesnědený pokrm. |
 | **Volná hra** | Kdo chce zkoušet jiné kombinace postav | Libovolná kombinace desky a karty postavy a libovolná barva balíčků. Postavy z jiného období nemohou postupovat ve svém osobním příběhu a jejich schopnosti mohou některé části hry ulehčit. |

@@ -189,7 +189,7 @@ Oct 28, 2026 · @Promens
 ### 5. Stavba kolejí
 
 - **Kam stavět:** Spellcar na hex u Network s požadovaným terénem. Ne do města, max. 3 Spellcars na hex, nikdy 2 vaše na jednom.
-- **Transfers:** **Transfers** (přestupy): přes město 3, přes pustinu 4, přes soupeře 2 many.
+- **Transfers:** **Transfers** (přestupy) stojí manu: přes město 3, přes pustinu 4, přes soupeře 2 many.
 
 ### 6. Konec hry
 

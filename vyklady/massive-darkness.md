@@ -157,13 +157,13 @@ Výklad na 12–15 minut. Styl: cíl Questu (úkolu) → kolo v pěti fázích �
 
 🔧 **0. Příprava stolu**
 
-- **Volba Questu:** Vyber Quest: nejdřív **výukový Quest „Walking in the Dark“** (dlaždice 6V a 8R), pak Questy 1–10 popořadě. Dlaždice a žetony podle mapy Questu.
+- **Volba Questu:** Vyber Quest: nejdřív **výukový Quest „Walking in the Dark“** (dlaždice 6V a 8R), pak Questy 1–10 popořadě. Dlaždice a žetony rozlož podle mapy Questu.
 - **Balíčky karet:** Karty roztřiď podle druhu a **úrovně (1–5)** a zamíchej: Treasure (poklady), Guard (stráž), události, dveře.
 - **Výbava hráče:** Každý hráč: hrdina, figurka, deska hrdiny s kolíčky, barevný podstavec a **Class (povolání)** – nováček bere doporučené.
-- **Startovní výbava:** Každý hrdina 2 karty startovní výbavy: zbraň podle volby a koženou zbroj.
+- **Startovní výbava:** Každý hrdina dostane 2 karty startovní výbavy: zbraň podle volby a koženou zbroj.
 - **Životy a XP:** Hrdinové začínají s **5 životy** a 0 XP (body zkušeností).
-- **Žetony oživení:** **Lifebringer (životodárce)** se 2 žetony Wound (zranění) – počet oživení.
-- **Startovní zóna:** Hrdinové do startovní zóny, žeton prvního hráče jednomu z vás.
+- **Žetony oživení:** **Lifebringer (životodárce)** má na začátku 2 žetony Wound (zranění); ty určují počet oživení.
+- **Startovní zóna:** Hrdiny postavte do startovní zóny a žeton prvního hráče dejte jednomu z vás.
 
 **1. Úvod**
 
@@ -172,13 +172,13 @@ Výklad na 12–15 minut. Styl: cíl Questu (úkolu) → kolo v pěti fázích �
 **2. Cíl a kolo (blok 1)**
 
 - **Výhra:** splníte všechny cíle Questu.
-- **Prohra:** cíl už nejde splnit, nebo je třeba oživit hrdinu a Lifebringer nemá žádný žeton.
+- **Prohra:** prohráváte, když cíl už nejde splnit, nebo je třeba oživit hrdinu a Lifebringer nemá žádný žeton.
 - **Kolo má 5 fází:**
-  - **Hrdinové:** od prvního hráče doleva, každý hrdina **3 akce**.
+  - **Hrdinové:** od prvního hráče doleva má každý hrdina **3 akce**.
   - **Nepřátelé:** všichni nepřátelé jednají (pořadí volíte vy).
   - **Zkušenosti:** hrdinové utrácejí XP za dovednosti.
   - **Událost:** první hráč lizne a vyhodnotí kartu události (často Patrol – hlídka nepřátel).
-  - **Konec:** efekty skončí, žeton prvního hráče doleva.
+  - **Konec:** efekty skončí a žeton prvního hráče jde doleva.
 - **Oživení:** každé kolo můžete padlého hrdinu oživit za 1 žeton Lifebringer.
 
 ⏸️ *Pauza na otázky.*
@@ -188,21 +188,21 @@ Výklad na 12–15 minut. Styl: cíl Questu (úkolu) → kolo v pěti fázích �
 - **Akce za 1:** útok na blízko / na dálku / magií (potřebujete tu zbraň), **pohyb** (2 body pohybu: krok, otevření dveří, zvednutí věci – každé za 1), přeskupení/výměna výbavy, vstát (po omráčení).
 - **Zdarma:** bez utracení akce můžete použít podpisovou schopnost (za 1 XP, jednou za aktivaci); **transmutace** = odhoďte 3 věci a lízněte Treasure o úroveň vyšší než nejnižší odhozená.
 - **Dosah:** na blízko 0 (stejná zóna), na dálku 1+, magie 1–2 – vždy v přímé viditelnosti, jen kolmo.
-- **Zóny Light a Shadow:** schopnosti Shadow Mode (stín) fungují jen v Shadow. Hrdina v Shadow, kterého nepřítel nevidí, je pro něj neviditelný.
+- **Zóny Light a Shadow:** schopnosti Shadow Mode (stín) fungují jen v Shadow. Hrdinu v Shadow, který je mimo viditelnost nepřítele, nepřítel ignoruje.
 - **Vázaní nepřítelem:** Ze zóny s nepřítelem nesmíte odejít (a on také ne).
-- **Dveře:** otevření = 1 karta dveří pro celou komoru; může vyložit Guard a Treasure.
+- **Dveře:** při otevření dveří se lízne 1 karta dveří pro celou komoru; může vyložit Guard a Treasure.
 
 ⏸️ *Pauza na otázky.*
 
 **4. Souboj a nepřátelé (blok 3)**
 
 - **Hod:** útočník hází kostky útoku (červené, žluté), obránce kostky obrany (modré, zelené) **současně**. Max. 3 kostky každé barvy.
-- **Vyhodnocení:** nejdřív očarování obrany, pak útoku (symboly Bam a Diamond). Hits (zásahy) – Shields (štíty) = Wounds (min. 0).
-- **Mob (banda):** Boss (vedoucí) + Minions (poskoci). Bosse nejde zranit, dokud v jeho zóně stojí Minion. Přebytečné Wounds na posledním Minionovi propadají.
+- **Vyhodnocení:** nejdřív se vyhodnotí očarování obrany, pak útoku (symboly Bam a Diamond). Od Hits (zásahů) se odečtou Shields (štíty) a zbytek jsou Wounds (nejméně 0).
+- **Mob (banda):** tvoří ho Boss (vedoucí) a Minions (poskoci). Bosse nejde zranit, dokud v jeho zóně stojí Minion. Přebytečné Wounds na posledním Minionovi propadají.
 - **Protiútok:** napadený Minion, který přežije, hned vrací úder.
-- **Tah nepřítele:** zaútočí, když může → posun o 1 zónu → zaútočí → posun o 1 zónu. Cíl: viditelný hrdina s **nejvíc neutracenými XP**.
+- **Tah nepřítele:** nepřítel zaútočí, když může, posune se o 1 zónu, znovu zaútočí a znovu se posune o 1 zónu. Cíl: viditelný hrdina s **nejvíc neutracenými XP**.
 - **Odměny:** Minion 1 XP zabijákovi, Boss 3 XP všem, Agent 4 XP všem, Roaming Monster (toulavé monstrum) 5 XP všem.
-- **Úrovně:** aktuální úroveň (1–5) = nejvyšší žeton úrovně, kam hrdina došel nebo otevřel dveře. Řídí Treasure, Guard i to, které dovednosti smíte použít.
+- **Úrovně:** aktuální úroveň (1–5) určuje nejvyšší žeton úrovně, kam hrdina došel nebo otevřel dveře. Řídí Treasure, Guard i to, které dovednosti smíte použít.
 
 ⏸️ *Pauza na otázky.*
 
@@ -250,8 +250,8 @@ Výklad na 12–15 minut. Styl: cíl Questu (úkolu) → kolo v pěti fázích �
 
 **Heroes & Monster Set (sady hrdinů a monster)**
 
-- **Obsah sady hrdinů:** Heroes & Monster Set obsahuje obvykle 2 noví hrdinové (často s novou Class) a jeden Roaming Monster.
-- **Nová Class:** Nová Class = vlastní deska dovedností; hrdina je kombinovatelný s libovolnou Class.
+- **Obsah sady hrdinů:** Heroes & Monster Set obsahuje obvykle 2 nové hrdiny (často s novou Class) a jeden Roaming Monster.
+- **Nová Class:** Nová Class = vlastní deska dovedností; kteréhokoli hrdinu jde zkombinovat s libovolnou Class.
 
 **Hellfire Pit a Lightbringers**
 

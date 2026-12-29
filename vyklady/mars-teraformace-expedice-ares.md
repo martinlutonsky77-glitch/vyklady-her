@@ -98,7 +98,7 @@
 
 ### Co vysvětlit až během hry
 
-- **Barevná pásma:** Barevná pásma teploty a kyslíku v podmínkách karet, až je někdo potřebuje.
+- **Barevná pásma:** Některé karty mají v podmínce barevné pásmo teploty nebo kyslíku. Vysvětlete ho, až to bude někdo potřebovat.
 - **Zvířata a mikrobi:** Zvířata, mikrobi a věda se ukládají jako kostičky na karty, které to umožňují. Když není kam, prostě je nezískáte.
 - **Korporace mění ceny:** Některé korporace mění ceny, třeba les za 7 rostlin nebo teplo místo peněz.
 - **Opakované efekty:** Efekt karty se může spustit víckrát, klidně i v jedné fázi. Akce (červená šipka) jen jednou za fázi III.
@@ -136,7 +136,7 @@ Výklad [Mars: Teraformace](mars-teraformace-terraforming-mars.md) k této hře 
 - **Cíl sóla:** Cíl: mít všechny tři faktory na maximu nejpozději po **25 kolech**.
 
 1. **Balíček soupeře:** Zamíchej jednu sadu 5 karet fází **virtuálního soupeře** do balíčku. Jeho kostičku polož na pole **1** lišty TR.
-2. **Volba obtížnosti:** Vyber obtížnost (níže).
+2. **Volba obtížnosti:** Před sólovou hrou si vyber obtížnost. Po každém posunu kostičky (celkem 4×) se zvedne teplota nebo kyslík: na nízké o 2, na střední o 1, na vysoké vůbec.
 3. **Kolo v sólu:** Každé kolo si vyber fázi a pak otoč vrchní kartu soupeře. Odehraje se i jeho fáze, soupeř žádnou výhodu nemá.
 4. **Dobraný balíček soupeře:** Když balíček dojde, zamíchej všech 5 karet znovu a posuň jeho kostičku o pole dál.
 5. **Posledních 5 kol:** Po posunu na **5. pole** zbývá posledních 5 kol. V nich si sám určíš, v jakém pořadí soupeřovy karty přijdou.
@@ -156,7 +156,7 @@ Za tato automatická zvýšení nedostáváš TR ani lesy.
 - **Kooperace dvou:** Hraje se podle běžných pravidel s těmito změnami.
 
 - **Zásoba kostiček:** Do zvláštní zásoby dejte **27 měděných a 3 neutrální kostičky**.
-- **Volba kostičky:** Po otočení karet fází si každý vezme jednu: měděná je 1 € do zásoby, za neutrální si smíte s partnerem vyměnit kartu za kartu (kostička jde do krabice). ❓ [pravidla říkají jen „vezme si jednu kostičku ze zásoby“, o losování nemluví; nejspíš si tedy vybíráte]
+- **Volba kostičky:** Po otočení karet fází si každý vezme jednu: měděná má hodnotu 1 € a dá si ji do zásoby, za neutrální si smíte s partnerem vyměnit kartu za kartu (kostička jde do krabice). ❓ [pravidla říkají jen „vezme si jednu kostičku ze zásoby“, o losování nemluví; nejspíš si tedy vybíráte]
 - **Porada bez ukazování:** Smíte si radit a oznamovat záměry, ale karty si neukazujte.
 - **Délka a výhra:** Hraje se **15 kol**, dokud nedojde zásoba. **Vyhráli jste**, když jsou všechny faktory na maximu a máte dohromady aspoň **80 bodů**.
 
@@ -190,7 +190,7 @@ Všechna tři rozšíření vyšla anglicky. České vydání od MindOKu jsem ne
 
 - **Co přidá Foundations:** hru pro **5 a 6 hráčů** (2 desky hráče, kostičky, karty fází), přídavnou bodovací lištu, čtvrtý faktor **infrastructure** (infrastruktura), 22 projektů a 1 korporaci.
 
-- **Počet hráčů Foundations:** ➕ až 6.
+- **Počet hráčů Foundations:** ➕ s rozšířením Foundations může hrát až 6 hráčů.
 
 - **Kdy zapojit Foundations:** když se sejde 5 nebo 6 lidí. Vydavatel doporučuje lištu infrastruktury jen od 5 hráčů. V méně lidech ji použít smíte, hra se ale prodlouží.
 

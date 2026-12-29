@@ -75,7 +75,7 @@ Z čeho jsou body (**Victory Points**, vítězné body, VP):
 
 ### Blok 4 · Restoring Order Phase a konec hry
 
-- **Restoring Order Phase:** **Restoring Order Phase** (fáze nastolení pořádku), ve všech kolech kromě posledního:
+- **Restoring Order Phase:** **Restoring Order Phase** (fáze nastolení pořádku) se hraje ve všech kolech kromě posledního. Zvolí se nový Sheriff, otočí se další Sheriff card a uklidí se.
 
 1. **Nový Sheriff:** kdo má nejvíc toho, co chce otočená Sheriff card (karta šerifa). Při shodě ten ze shodných, kdo sedí nejblíž po pravici dosavadního Sheriffa. Dostane odznak, 1 coin a je první hráč.
 2. **Sheriff card a úklid:** Nový Sheriff otočí další Sheriff card a přečte ji nahlas. Všichni sundají zbylé kovadliny a vrátí hats na 0.
@@ -87,7 +87,7 @@ Z čeho jsou body (**Victory Points**, vítězné body, VP):
 - **Whole Gang** (celý gang): Raid na něj smí jen Sheriff. Neplatí nic, aktivuje libovolnou kartu a žeton posune do další oblasti po stezce.
 - **Cows** nahradí při placení 1 hat nebo 1 coin. Nad 6 hats nebo 6 cows dostaneš místo dalšího kusu 1 VP.
 - **Joker** (žolík) na kartě nahradí jakýkoli Symbol. **Joker token** (žeton žolíka) leží na dvou hranicích oblastí, z každé získáš při přechodu jeden. Použiješ ho jednou, během hry nebo při závěrečném bodování.
-- **Aktivace v Cowboy Phase** (Raid, Business in Town): jen nezamčená karta. Vezmeš Production, označíš Skill, zamkneš; šestá zamčená karta řadu hned uvolní.
+- **Aktivace v Cowboy Phase** (Raid, Business in Town): aktivovat smíš jen nezamčenou kartu. Vezmeš Production, označíš Skill, zamkneš; šestá zamčená karta řadu hned uvolní.
 - **Akce navíc:** **Skills** a budovy: viz tabulka v Pomocné kartě. Akce navíc děláš před Main Actions, mezi nimi nebo po nich, vždy ale před nákupem. Na jednu Main Action použiješ nejvýš jedno vylepšení.
 - **Celé kolo po stezce:** po 50 VP si k políčku 0 polož žeton 50/100.
 - **Animal cards:** viz Pomocná karta.
@@ -98,7 +98,7 @@ Z čeho jsou body (**Victory Points**, vítězné body, VP):
 
 - **Raccoon** (mýval): nové zvíře, 3 karty do balíčku II.
 - **Nové budovy:** **Church** a **Sheriff's Office:** dvě nové budovy do výběru, ze kterého skládáš 6 typů.
-- **Nové Sheriff cards:** do skupiny „5–7“. Zamíchej je s původními a do balíčku dej jen 3 náhodné.
+- **Nové Sheriff cards:** patří do skupiny „5–7“. Zamíchej je s původními a do balíčku dej jen 3 náhodné.
 - **Asymmetric Start** (nesymetrický začátek): každý si na začátku vybere dvojici startovních karet.
 - **Gold Rush** (zlatá horečka): pátý Symbol Gold. Karta s ním se aktivuje hned po koupi (Combo tím nevznikne). Do balíčku I přidej 8 Gold karet, do II 3 Gold Seekers, do III Gold Mine jako sedmou budovu, k banditům 2 žetony s Gold, místo základních Business tokens (žetonů obchodu) použij ty se značkou Gold a přidej Sheriff card „nejvíc Gold“.
 - **Automa:** soupeř **Tom** pro sólo hru, nebo jako další hráč ke 2 či 3 lidem.
@@ -110,7 +110,7 @@ Z čeho jsou body (**Victory Points**, vítězné body, VP):
 - **Zdroje Toma:** Tom používá jen coins. Každý získaný hat nebo cow hned mění za 1 coin a místo hats platí coins. Má-li na konci svého tahu víc než 12 coins, přebytek mění 1 : 1 na VP.
 - **Tah Toma:** kostky čte vždy podle Basic Variant. Provede akce horní karty a potom dolní, shora dolů. Po splněné akci pokračuje na téže kartě, jen když je u ní šipka; nesplněnou akci přeskočí.
 - **Tom jinak než ty:** koupené karty dává na hromádku vedle desky a neaktivuje je, za Raid má hned 4 VP a Behind Bars nedělá.
-- **License Toma:** má-li na začátku tahu aspoň 5 coins v oblasti, kde se prodává, hned si ji koupí.
+- **License Toma:** má-li Tom na začátku tahu aspoň 5 coins a je v oblasti, kde se License prodává, hned si ji koupí.
 
 - **Kdy zapojit:** Raccoon a nové budovy klidně brzy, Gold Rush a Asymmetric Start po 1–2 partiích.
 

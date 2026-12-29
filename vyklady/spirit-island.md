@@ -167,9 +167,9 @@ Oct 28, 2026 · @Promens
 
 ### 2. Kolo
 
-1. **Fáze duchů:** růst (vyberte 1 možnost na desce ducha) → získejte energii → zahrajte a zaplaťte karty sil.
+1. **Fáze duchů:** nejdřív růst (vyberte 1 možnost na desce ducha), potom získejte energii a nakonec zahrajte a zaplaťte karty sil.
 2. **Rychlé síly:** (Fast) vyhodnoťte rychlé karty a vrozené síly.
-3. **Fáze vetřelců:** karta pustiny (pokud je otočená) → karty strachu → **pustošení** → **stavba** → **průzkum** → posun karet vetřelců.
+3. **Fáze vetřelců:** postupně se vyhodnotí karta pustiny (pokud je otočená), karty strachu, **pustošení**, **stavba** a **průzkum** a nakonec se posunou karty vetřelců.
 4. **Pomalé síly:** (Slow) vyhodnoťte pomalé karty a vrozené síly.
 5. **Čas plyne:** odhoďte zahrané karty, smažte poškození a živly.
 
@@ -182,19 +182,19 @@ Oct 28, 2026 · @Promens
 | **Město** (City) | 3 | 3 | 2 |
 | **Dahan** (spojenci) | 2 | vrací 2 | – |
 
-- **Pustošení:** (Ravage) vetřelci zraní zemi a Dahany. 2+ poškození zemi = **pustina** (Blight). Přeživší Dahanové vrací po 2.
+- **Pustošení:** (Ravage) vetřelci zraní zemi a Dahany. 2+ poškození zemi = **pustina** (Blight). Každý přeživší Dahan vrací vetřelcům 2 poškození.
 - **Stavba:** (Build) kde jsou vetřelci, přibude město (když je tam víc osad než měst), jinak osada.
-- **Průzkum:** (Explore) průzkumník do každé země daného typu u osady, města nebo moře.
+- **Průzkum:** (Explore) přibude průzkumník do každé země daného typu u osady, města nebo moře.
 
 ### 4. Duch
 
-- **Přítomnost:** (Presence) kde jste. Odkrytá pole na desce určují energii a počet karet za kolo. 2+ přítomnosti = **posvátné místo**.
+- **Přítomnost:** (Presence) ukazuje, kde jste. Odkrytá pole na desce určují energii a počet karet za kolo. 2+ přítomnosti = **posvátné místo**.
 - **Živly a vrozené síly:** **Živly** (Elements) z karet odemykají **vrozené síly** (Innate Powers).
 
 ### 5. Vítězství a porážka
 
-- **Vítězství strachem:** Strach plní karty strachu a zvyšuje **úroveň hrůzy**: 1 = žádní vetřelci, 2 = žádné osady ani města, 3 = žádná města. Splněno = okamžité vítězství.
-- **Prohra:** duch bez přítomnosti, dojde pustina na kartě pustiny (a karta říká prohra), nebo dojde balíček vetřelců.
+- **Vítězství strachem:** Strach plní karty strachu a zvyšuje **úroveň hrůzy**: Okamžitě vyhráváte, když na ostrově na 1. úrovni nezbudou žádní vetřelci, na 2. úrovni žádné osady ani města a na 3. úrovni žádná města.
+- **Prohra:** prohrajete, když některý duch zůstane bez přítomnosti, dojde pustina na kartě pustiny (a karta říká prohra), nebo dojde balíček vetřelců.
 
 💡 Napovídej: „Dívejte se na karty vetřelců: víte, kde budou příště pustošit a stavět. Tam zasahujte.“
 

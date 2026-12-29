@@ -253,13 +253,13 @@ Oct 29, 2026 · @Promens
 
 Z čeho jsou DP:
 
-- **Body každé kolo:** Každé kolo ve Scoring Phase (fáze bodování) podle Galactic Story a aktuální Era.
-- **Body za populaci:** Na konci hry nejvyšší odkryté číslo na population track.
+- **Body každé kolo:** Body získáváte každé kolo ve Scoring Phase (fáze bodování) podle Galactic Story a aktuální Era.
+- **Body za populaci:** Na konci hry dostaneš tolik bodů, kolik ukazuje nejvyšší odkryté číslo na population track.
 - **Body za sectory:** Na konci hry 4 DP za každý sector, kde máš nejvíc ships (při remíze všichni).
 - **Dvě Domination cards:** Dvě Domination cards za hru: jednu zahraješ za horní část A a druhou za dolní část B, nebo obě za B.
 - **Body za Galactic Goal:** Hrajete-li s Galactic Goal, přičtou se na konci i body za něj.
 - **Body za bitvu:** 3 DP za vyhranou bitvu, pokud má tvá fleet (flotila) advanced fleet tactic (pokročilou taktiku) „+3 DP“.
-- **Trest za akci navíc:** Minus: každá growth action (akce růstu) navíc stojí 3 DP. Skóre smí být záporné.
+- **Trest za akci navíc:** Každá growth action (akce růstu) navíc stojí 3 DP. Skóre smí být záporné.
 
 - **Fáze kola:** 🗣️ „Kolo má čtyři fáze, Move/Combat (pohyb a boj), Growth (růst), Trading (obchod) a Scoring. Nejvíc se toho děje v prvních dvou.“ Ukaž při tom obrázek kola.
 
@@ -269,9 +269,9 @@ Z čeho jsou DP:
 
 - **Tah v Move/Combat:** 🗣️ „V pořadí podle turn order counters (žetony pořadí) odehraje každý jeden tah. V něm nejdřív může sestavit fleets, pak pohne loděmi a nakonec se bojuje.“
 
-- **Ships:** jsou to buď ship pieces (figurky), nebo hidden ship chips (skryté žetony lodí) pod fleet counter (žetonem flotily) s písmenem A–E. Dummy chips (prázdné žetony) s nulou slouží k blafování. Ve fleet musí být aspoň jedna skutečná loď.
+- **Ships:** Lodě jsou buď ship pieces (figurky), nebo hidden ship chips (skryté žetony lodí) pod fleet counter (žetonem flotily) s písmenem A–E. Dummy chips (prázdné žetony) s nulou slouží k blafování. Ve fleet musí být aspoň jedna skutečná loď.
 - **Range (dolet):** určuje ho Propulsion (pohon), na úrovni 1 jsou to 3 hexy. Vstup do nebula (mlhoviny) stojí 2 a kdo v nebula začíná, má +2. Wormhole spojuje dva hexy, jako by sousedily.
-- **Scouting (průzkum):** kde tvoje loď stojí, smíš se tajně podívat na star counter a relic. Při průletu se dívat nesmíš.
+- **Scouting (průzkum):** Tam, kde tvoje loď stojí, se smíš tajně podívat na star counter a relic. Při průletu se dívat nesmíš.
 - **War/peace (válka a mír):** bojuje se jen s hráčem, se kterým jsi at war. STS hráč smí declare war (vyhlásit válku) komukoli ve svém pohybu. STO hráč smí declare war jen STS hráči, a to jen proto, aby zablokoval Subjugate (podmanění) nebo Conquer (dobytí) „nevinné“ populace.
 
 - **Vyhodnocení boje:** 🗣️ „Boj je bez kostek. Obě strany otočí fleets ve hexu a sečtou CV (bojovou sílu) lodí. Tu dává Military (vojenská technologie): na úrovni 1 má každá loď 1. Vyšší součet vyhrává. Při remíze vyhrává vyšší Military, pak obránce. Vítěz si vybere, které lodě se zničí.“
@@ -321,13 +321,13 @@ Z čeho jsou DP:
 ### Blok 4 · Trading, Scoring a technologie
 
 - **Trading Phase:** dva hráči, kteří jsou at peace a in contact (ve styku), si vymění znalosti. In contact znamená loď ve stejném hexu, nebo loď u hvězdy toho druhého. Oba dostanou +1 úroveň v oboru, kde jsou za partnerem. Každý smí jeden trade za kolo a úroveň se nikdy neztrácí.
-- **Scoring Phase:** body podle Galactic Story a aktuální Era. Něco se boduje hned, třeba vyhraná bitva nebo získaná hvězda.
+- **Scoring Phase:** Body se přidělují podle Galactic Story a aktuální Era. Něco se boduje hned, třeba vyhraná bitva nebo získaná hvězda.
 
 - **Pět technologií:** 🗣️ „Technologií je pět a každá má úrovně 1 až 6. Military dává CV a advanced fleet tactics. Spirituality dává remote view (dálkové nahlédnutí) na skryté věci. Propulsion zvyšuje range a od úrovně 3 dává Stargate (hvězdnou bránu). Robotics přidává lodě při Build Ships. Genetics přidává bonus population.“
 
 - **Research+:** Research oboru, který už je na 6, dá místo úrovně Research+ efekt (tabulka na technology track).
 - **Spirituality 5:** 🔴 Spirituality 5 tě automaticky přepne na STO a zpátky na STS už nesmíš.
-- **Domination cards:** zahraješ ji kdykoli. Za A jen při splnění podmínky, za B kdykoli. Když první kartu zahraješ před 3. Era, hned si dobereš novou. Na začátku 2. Era smíš kartu vyměnit, na začátku 3. Era si dobereš druhou, nebo vyměníš.
+- **Domination cards:** Domination card zahraješ kdykoli. Za A jen při splnění podmínky, za B kdykoli. Když první kartu zahraješ před 3. Era, hned si dobereš novou. Na začátku 2. Era smíš kartu vyměnit, na začátku 3. Era si dobereš druhou, nebo vyměníš.
 
 ⏸️ Pauza na otázky.
 
@@ -343,13 +343,13 @@ Z čeho jsou DP:
 
 ### Co vysvětlit až během hry
 
-- **Schopnosti Star People:** Zvláštní schopnosti Star People (čtěte z tile; žlutá políčka jsou jen u toho národa).
+- **Schopnosti Star People:** Zvláštní schopnosti Star People čtěte z tile, až na ně přijde řada (žlutá políčka jsou jen u toho národa).
 - **Ancient relics:** Ancient relics vysvětli, až někdo poprvé získá hvězdu ve středu.
-- **Stargate a Neutron Star:** Stargate 1 a 2, Neutron Star (neutronová hvězda), teleport populace (Propulsion 5–6).
+- **Stargate a Neutron Star:** Stargate 1 a 2, Neutron Star (neutronová hvězda) a teleport populace (Propulsion 5–6) vysvětli, až na ně přijde řada.
 - **Advanced fleet tactics:** Advanced fleet tactics: strana „x2“ zdvojí taktiku fleet, strana „+3 DP“ dá body za vyhranou bitvu. Volba je napořád.
-- **Remote view:** Remote view cizí fleet jen s vyšší Spirituality.
-- **Evacuation a Emergency Reserve:** Evacuation (evakuace) home star a Emergency Reserve (nouzová záloha): 6 lodí, když přijdeš o home star nebo máš o 2 hvězdy méně než všichni ostatní.
-- **Konec population track:** Konec population track: disky pak bereš z vlastních hvězd.
+- **Remote view:** Remote view na cizí fleet smíš použít, jen když máš vyšší Spirituality.
+- **Evacuation a Emergency Reserve:** Když přijdeš o home star, hned si zvolíš novou: to je Evacuation (evakuace). Dobrovolně ji smíš přesunout, jen když jsou u ní nepřátelské lodě. Emergency Reserve (nouzová záloha) ti dá jednou za hru 6 lodí k home star: po evakuaci, nebo když ti soupeř vezme hvězdu a máš aspoň o 2 hvězdy méně než každý jiný hráč.
+- **Konec population track:** Když dojdeš na konec population track, bereš disky z vlastních hvězd.
 - **Research+ na úrovni 6:** Efekty Research+ na úrovni 6 vysvětli, až na ně někdo dosáhne.
 
 ## Sólo, 2 hráči a rozšíření
@@ -371,7 +371,7 @@ Z čeho jsou DP:
 
 - **Varianta s automatem:** **2-Player Variant with Passive Automa** (varianta pro 2 hráče s pasivním automatem) je samostatná příručka zdarma. Hrajete dva a třetí frakci tvoří automa. Hra se připraví a hraje jako ve třech, ale automa nemá vlastní tahy a jen pasivně reaguje. Ve všem, co varianta neupravuje, se počítá jako běžný hráč.
 
-- **Kdy zapojit:** kdykoli hrajete ve dvou, klidně hned napoprvé. Podle příručky je rychlejší a méně pracná než varianta pro 2 hráče z pravidel, a hodí se i pro začátečníky. Úsporná tisková verze uvádí asi 2 hodiny.
+- **Kdy zapojit:** Variantu s automatem použijte, kdykoli hrajete ve dvou, klidně hned napoprvé. Podle příručky je rychlejší a méně pracná než varianta pro 2 hráče z pravidel, a hodí se i pro začátečníky. Úsporná tisková verze uvádí asi 2 hodiny.
 
 - **Pasivní civilizace:** 🗣️ „Na okraji galaxie jsme narazili na starou civilizaci, která patří ke světlu. Je tak zkostnatělá, že neumí reagovat na nové situace. Nehýbe se a nic nestaví, ale stojí nám v cestě, dá se s ní obchodovat a můžete ji dobýt.“
 
@@ -399,7 +399,7 @@ Z čeho jsou DP:
 
 #### Pohyb
 
-- **Automa se nehýbe:** Automa sám nikdy nepohne loděmi. Jeho lodě nebo disky se přesunou jen kvůli vám nebo kvůli pravidlu:
+- **Automa se nehýbe:** Automa sám nikdy nepohne loděmi. Jeho lodě nebo disky se přesunou jen kvůli vám nebo kvůli pravidlu (ústup, prohraná bitva, evakuace home star).
 
 - **Ústup:** kdykoli zaútočíte na lodě automatu a ty by směly retreat before combat, rozhodne o tom **hráč, který neútočí**, a určí i jak. Když ustoupit nesmí a po otočení se ukáže fleet E, smí ten hráč přece jen ustoupit (s advanced fleet tactic i po odhalení útočících fleets).
 - **Po prohrané bitvě** určí ten samý hráč, kam přeživší lodě ustoupí.
@@ -418,12 +418,12 @@ Z čeho jsou DP:
 #### Obchod
 
 - **Podmínky obchodu:** Platí běžné podmínky: at peace a in contact.
-- **Vy vybíráte obě strany obchodu:** kterou úroveň dostanete i kterou automa naučíte.
+- **Vy vybíráte obě strany obchodu:** Při obchodu s automatem vybíráte, kterou úroveň dostanete i kterou automa naučíte.
 - **Pořadí obchodu automatu:** Automa obchoduje jednou za kolo. Chtějí-li a mohou-li oba hráči, dá přednost STO hráči. Jsou-li STO oba, nebo žádný, obchoduje s tím, kdo je dřív v pořadí.
 
 #### Zvláštní případy
 
-- **Star People automatu:** Anchara Coalition = pro porovnání má o 2 DP víc. Caninoids = obor, ve kterém začínají na úrovni 2, určete náhodně. Cosmic Mayans = kdykoli se jeho populace přemisťuje, přesune se celá na jednu náhodně vybranou hvězdu automatu v dosahu (pokud nějaká je). Felines = vynucený ústup útočníka použijí jen na home star, při první příležitosti v každém kole. ICC = v jednom kole mohou obchodovat oba hráči, první ten s předností.
+- **Star People automatu:** Anchara Coalition má pro porovnání o 2 DP víc. U Caninoids určete náhodně obor, ve kterém začínají na úrovni 2. Cosmic Mayans: kdykoli se jeho populace přemisťuje, přesune se celá na jednu náhodně vybranou hvězdu automatu v dosahu (pokud nějaká je). Felines: vynucený ústup útočníka použijí jen na home star, při první příležitosti v každém kole. ICC: v jednom kole mohou obchodovat oba hráči, první ten s předností.
 - **Domination card General Scientific:** při hraní za horní část A smí hráč okamžitým efektem obchodovat s automatem navíc, bez ohledu na alignment a pořadí. Běžné podmínky obchodu platí. Automa tento obchod udělá až po tom běžném.
 - **Ostatní Star People:** Ostatní Star People se řídí běžnými pravidly.
 
@@ -432,24 +432,24 @@ Z čeho jsou DP:
 - **Automa bez DP:** Automa **nedostává žádné DP**, takže vyhrát může jen jeden z vás. Efekty, které by mu body ubraly, použít smí.
 - **Automa v porovnání:** **Počítá se při porovnání**, takže vám může body sebrat. Příklad z příručky: má-li automa ve svém sectoru nejvíc ships, nedostane za ten sector na konci body nikdo z vás.
 - **Konec hry s automatem:** Hra končí po 8. kole a vyhodnocuje se jako obvykle.
-- **Leadership s automatem:** Jen s Galactic Goal **Leadership** (porovnávají se DP) se automatu přisuzuje pevný počet DP podle Galactic Story a Era:
+- **Leadership s automatem:** Jen s Galactic Goal **Leadership** (porovnávají se DP) se automatu přisuzuje pevný počet DP podle Galactic Story a Era.
 
 | Galactic Story | 1. Era | 2. Era | 3. Era |
 | --- | --- | --- | --- |
-| **Journeys** | 3 | 13 | 28 |
-| **Migrations** | 5 | 15 | 30 |
-| **Wars** | 4 | 25 | 40 |
-| **Rivalry** | 4 | 10 | 32 |
+| **Journeys** | 3 DP | 13 DP | 28 DP |
+| **Migrations** | 5 DP | 15 DP | 30 DP |
+| **Wars** | 4 DP | 25 DP | 40 DP |
+| **Rivalry** | 4 DP | 10 DP | 32 DP |
 
 #### Časté chyby ve 2 hráčích
 
-- **Chyba s neutrálními countery:** 🔴 Neutrální star counters v home sectoru automatu. Patří tam jeho disky a lodě.
+- **Chyba s neutrálními countery:** 🔴 Chybou je dát do home sectoru automatu neutrální star counters. Patří tam jeho disky a lodě.
 
-- **Chyba s tahem automatu:** 🔴 Automa „hraje tah“. Nehraje, v Move/Combat ani v Growth.
+- **Chyba s tahem automatu:** 🔴 Chybou je nechat automa „hrát tah“. Netáhne v Move/Combat ani v Growth.
 
 - **Chyba s útokem STO:** 🔴 STO hráč chce automa napadnout. Nesmí, musí nejdřív přejít na STS.
 
-- **Chyba s ústupem automatu:** 🔴 O ústupu automatu rozhodne útočník. Rozhoduje ten druhý, a když automa bitvu vyhraje, vybírá i zničené lodě. Když vyhraje útočník, vybírá je útočník jako obvykle.
+- **Chyba s ústupem automatu:** 🔴 Chybou je nechat o ústupu automatu rozhodnout útočníka. Rozhoduje ten druhý, a když automa bitvu vyhraje, vybírá i zničené lodě. Když vyhraje útočník, vybírá je útočník jako obvykle.
 
 - **Chyba s většinami:** 🔴 Na automa se při bodování zapomene. Počítá se do většin, i když body nedostává.
 

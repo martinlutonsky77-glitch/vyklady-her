@@ -143,12 +143,12 @@ Výklad trvá asi 20 minut v 5 blocích. Hra stojí na lodní desce, takže pře
 
 🔧 **0. Příprava stolu**
 
-- **Karta epizody:** Karta epizody na stůl, její mise bokem. Cíl Reputation: 9 krátká / 12 normální / 15 dlouhá hra.
+- **Karta epizody:** Kartu epizody dejte na stůl a její mise bokem. Cíl Reputation: 9 krátká / 12 normální / 15 dlouhá hra.
 - **Gateway a systémy:** Uprostřed Gateway (Brána), u epizod 1–4 šedou stranou nahoru. Kolem ve dvou kruzích systémové dlaždice lícem dolů, Council Worlds (světy Rady) lícem nahoru. Na každou skrytou dlaždici průzkumný žeton.
 - **Trhy a balíčky:** Trh misí: mise epizody navrch balíčku, 6 odkrytých. Trh Freelancers (žoldnéřů): 4 karty. Balíček anomálií a cílů.
 - **Warbound na startu:** Gunboat (dělový člun) na Gateway na pole s Gravity (gravitace) 5, 3 Interceptors (stíhače) na zbylé části Gateway. Úroveň 1 (normální).
 - **Výbava hráče:** Každý: lodní deska frakce, 2 cíle do ruky, 2 vylepšení lodi, aktivační kostky (hodit), štíty a Weapon Charges (nabití zbraní) na startovní hodnotu, energie a trup na start, 3 Outposts (základny). Startovní posádku zamíchat do Crew Quarters (ubikace), 5 do ruky, 2 přidělit na Stations (doporučeně Command – Velení a Sensors – Senzory).
-- **Začátek hry:** Začíná nejnižší součet kostek. Poslední hráč dostane žeton aktivace Warbound. Po řadě položíte Outpost na Council World (každý jinou dlaždici) a na ni loď.
+- **Začátek hry:** Začíná hráč s nejnižším součtem kostek. Poslední hráč dostane žeton aktivace Warbound. Po řadě položíte Outpost na Council World (každý jinou dlaždici) a na ni loď.
 
 **1. Úvod**
 
@@ -158,7 +158,7 @@ Výklad trvá asi 20 minut v 5 blocích. Hra stojí na lodní desce, takže pře
 
 - **Body:** 🗣️ „Vyhraje nejvíc bodů. Body jsou hlavně za Reputation na Council Worlds a za kontrolu světů, další za posádku po Promote (povýšení), Freelancers, anomálie a cíle. Za každý Hull Breach (průraz trupu) body ztrácíte. Přesné hodnoty jsou na kartě epizody.“
 
-- **Kolo a tah:** 🗣️ „Hraje se po kolech, každý má jeden tah. V tahu uděláte 2 akce a k tomu libovolně volných akcí. Na konci tahu smíte za 1 zkušenost udělat Promote člena posádky nebo najmout Freelancera. Kdo má žeton Warbound, na konci tahu s nimi táhne.“
+- **Kolo a tah:** 🗣️ „Hraje se po kolech, každý má jeden tah. V tahu uděláte 2 akce a k tomu libovolně volných akcí. Na konci tahu smíte za 1 zkušenost udělat Promote člena posádky nebo najmout Freelancera. Kdo má žeton Warbound, na konci tahu táhne jednotkami Warbound.“
 
 - **Spuštění konce:** 🗣️ „Když někdo položí cílovou Reputation, dohraje se kolo a pak ještě jedno celé kolo.“
 
@@ -170,9 +170,9 @@ Výklad trvá asi 20 minut v 5 blocích. Hra stojí na lodní desce, takže pře
 
 Tři akce, každou i víckrát:
 
-1. **Přidělit posádku:** 🗣️ „Kartu z ruky položíte na Station. Na Station je vždy jen jeden, původní jde zpět do ruky.“
+1. **Přidělit posádku:** 🗣️ „Kartu z ruky položíte na Station. Na Station je vždy jen jeden člen posádky, původní jde zpět do ruky.“
 2. **Aktivovat Station:** 🗣️ „Neutracenou kostku dáte na jedno ze 3 políček Station. Musí tam být posádka, barva kostky musí sedět a zaplatíte energii: horní políčko 1, prostřední 2, dolní 3 a bere kostku libovolné barvy. Číslo na kostce určuje sílu akce.“
-3. **Odpočinek:** 🗣️ „Jen když máte utracené aspoň 4 kostky. Neutracené si necháte nebo přehodíte, utracené vrátíte a hodíte, +3 energie a všichni členové po Promote se připraví.“
+3. **Odpočinek:** 🗣️ „Odpočinout si smíte, jen když máte utracené aspoň 4 kostky. Neutracené si necháte nebo přehodíte, utracené vrátíte a hodíte, +3 energie a všichni členové po Promote se připraví.“
 
 ⏸️ *Pauza na otázky.*
 
@@ -180,10 +180,10 @@ Tři akce, každou i víckrát:
 
 - **1 Navigation (navigace, skok):** 🗣️ „Jediná stanice, která energii dává: získáte tolik, kolik je na kostce. Loď skočí na systém se stejnou Gravity, na sektor podle vaší volby.“
 - **2 Command (útok / připravit):** 🗣️ „Buď zaútočíte na loď ve svém sektoru, nebo připravíte vyčerpaného člena na Station s číslem kostky. Vždy +1 zkušenost.“
-- **3 Helm (kormidlo, pohyb):** 🗣️ „Poleťte až o tolik sektorů, kolik je na kostce, ne dvakrát stejným a ne přes plný sektor. Pak smíte přehodit 1 neutracenou kostku.“
+- **3 Helm (kormidlo, pohyb):** 🗣️ „Poleťte až o tolik sektorů, kolik je na kostce, ne dvakrát stejným sektorem a ne přes plný sektor. Pak smíte přehodit 1 neutracenou kostku.“
 - **4 Sensors (sken):** 🗣️ „Odhalujte sousední systémy, dokud součet gravitace nedosáhne čísla na kostce. Podívejte se na jejich žetony a spusťte tolik z nich, kolik máte Outposts na mapě. Nakonec vyložte 1 cíl pro koncové bodování.“
 - **5 Crew Quarters (dobírání):** 🗣️ „Je to váš dobírací i odhazovací balíček. Připravíte vrchní kartu a doberete tolik posádky, kolik je na kostce. Nikdo se sem nepřiděluje.“
-- **6 Engineering (strojovna, nabití a opravy):** 🗣️ „Tolikrát, kolik je na kostce: oprava 1 poškození, +1 štít nebo +1 do Weapon Charges. Pak smíte dobit 1 vylepšení lodi.“
+- **6 Engineering (strojovna, nabití a opravy):** 🗣️ „Tolikrát, kolik je na kostce, si vyberete: oprava 1 poškození, +1 štít nebo +1 do Weapon Charges. Pak smíte dobit 1 vylepšení lodi.“
 
 - **Ukázkový tah:** 🗣️ Dáte kostku 4 na Navigation, skočíte na systém s Gravity 4 a vezmete 4 energie. Druhá akce: kostka na Helm za 1 energii, letem odhalíte nový systém a jeho žeton.
 
@@ -193,10 +193,10 @@ Tři akce, každou i víckrát:
 
 - **Mise (volná akce):** 🗣️ „Stojíte v sektoru s krajinou (biom), kterou chce mise na trhu. Odhodíte z ruky nebo stáhnete ze stanic posádku, která dohromady má všechny dovednosti mise a hodnotu aspoň její. Členy po Promote místo toho stačí vyčerpat. Pak položíte Outpost, berete odměnu a Reputation na nejbližší Council World.“
 - **Blokování misí:** 🔴 **Častá chyba:** „Outpost blokuje mise ve svém sektoru, na Council World na celé dlaždici. Warbound blokuje mise na celé své dlaždici.“
-- **Průzkumné žetony:** cíl (draft cílů), anomálie (karta s neúspěchem, zastaví pohyb), Warbound (Interceptor se objeví a zaútočí), zkušenost.
+- **Průzkumné žetony:** na žetonu může být: cíl (draft cílů), anomálie (karta s neúspěchem, zastaví pohyb), Warbound (Interceptor se objeví a zaútočí), zkušenost.
 - **Anomálie:** 🗣️ „Po neúspěchu ji můžete prozkoumat: odhodíte člena s její dovedností a kartu si necháte. Později ji odhodíte pro bonus.“
 - **Posádka:** 🗣️ „Schopnost člena použijete tak, že ho otočíte (vyčerpáte). Promote lze jen u člena na Station s jeho dovedností. Základní posádku připraví jen Command nebo Crew Quarters, členy po Promote i odpočinek.“
-- **Cíle:** 🗣️ „Platí jen ty, které vyložíte akcí Sensors.“
+- **Cíle:** 🗣️ „Platí jen ty cíle, které vyložíte akcí Sensors.“
 
 ⏸️ *Pauza na otázky.*
 
@@ -217,19 +217,19 @@ Tři akce, každou i víckrát:
 **8. Až během hry**
 
 - **Vylepšení lodi:** zaplaťte energii, otočte; dobíjí se v Engineering. V první hře je lze vynechat.
-- **Reakce:** obranná vylepšení jdou i mimo váš tah, i po hodu štítů.
+- **Reakce:** obranná vylepšení lze použít i mimo váš tah, i po hodu štítů.
 - **Natočení dlaždice:** Odhalenou dlaždici smíte natočit, jak se vám hodí.
 - **Zničený Gunboat:** Zničený Gunboat se při příští aktivaci vrátí na Gateway.
 - **Freelancer z balíčku:** Freelancery smíte najmout i z vršku balíčku.
-- **Varianta žetonů:** Mlhovina a vesmírná stanice (varianta žetonů).
+- **Varianta žetonů:** Mlhovina a vesmírná stanice jsou jen jiná varianta žetonů.
 
 **Sólo proti automatu**
 
-- **Příprava automatu:** 🗣️ „Postav hru pro dva, automat má zadní stranu lodní desky, 3 kostky (jednu od barvy), žádnou ruku a 3 cíle lícem dolů.“
-- **Cílová mise automatu:** 🗣️ „Automat má cílovou misi, začíná nejpravější misi epizody na trhu. Trh se v sólu posouvá doprava.“
+- **Příprava automatu:** 🗣️ „Postav hru pro dva, automat má zadní stranu lodní desky, 3 kostky (jednu od každé barvy), žádnou ruku a 3 cíle lícem dolů.“
+- **Cílová mise automatu:** 🗣️ „Automat má cílovou misi, začíná nejpravější misí epizody na trhu. Trh se v sólu posouvá doprava.“
 - **Tah automatu:** 🗣️ „Hraješ první. Na tah automatu otoč kartu a proveď její 3 akce shora dolů, použitou kostku hned přehoď.“
 - **Mise a útok automatu:** 🗣️ „Když dorazí na biom své mise, splní ji automaticky. Do sektoru s lodí vjede a zaútočí za 1 + Weapon Charges.“
-- **Bodování v sólu:** 🗣️ „Na konci boduje jako hráč a +1 za každý zbylý trup. Vyhraješ jen s vyšším skóre, remíza je prohra.“
+- **Bodování v sólu:** 🗣️ „Na konci boduje jako hráč a navíc dostane 1 bod za každý zbylý trup. Vyhraješ jen s vyšším skóre, remíza je prohra.“
 
 **Malý slovníček:** Station = stanice · Crew = posádka · Crew Quarters = ubikace · Freelancer = žoldnéř · Promote = povýšit · Exhaust / Ready = vyčerpat / připravit · Retire = stáhnout ze stanice · Council World = svět Rady · Reputation = reputace · Outpost = základna · Gravity = gravitace · Weapon Charges = nabití zbraní · Hull Breach = průraz trupu · Critical Hit = kritický zásah.
 
@@ -237,4 +237,4 @@ Tři akce, každou i víckrát:
 
 [[obrázek stardriven-gateway-1: kostka → Station → energie, posádka, pohyb, zkušenost → mise a Reputation]]
 
-- **Koloběh zdrojů:** Posádka z ruky platí mise, zkušenost se mění na konci tahu za Promote nebo Freelancery. Konec tahu: držitel žetonu táhne s Warbound.
+- **Koloběh zdrojů:** Posádkou z ruky platíte mise, zkušenost se mění na konci tahu za Promote nebo Freelancery. Na konci tahu táhne držitel žetonu s Warbound.

@@ -95,7 +95,7 @@ Pro hráče, kteří už Teotihuacan hráli:
 Zdroje bodů (VP):
 
 - **Body z Pyramid:** stavění Pyramid tiles (1 / 3 / 5 / 7 VP podle patra) a Decoration tiles + body za shodu ikon; při Eclipse body za postup na Pyramid track.
-- **Body z Avenue of the Dead:** Buildings z desky Nobles a Ascension; při Eclipse násobeno nejnižším viditelným číslem v řadě Buildings.
+- **Body z Avenue of the Dead:** Na Avenue of the Dead postupuješ díky Buildings z desky Nobles a díky Ascension; při Eclipse se počet kroků násobí nejnižším viditelným číslem v řadě Buildings.
 - **Body z Temples:** kroky dávají suroviny, body a cocoa; na konci Temple Bonus tiles.
 - **Body z Masks:** sady různých masek při každé Eclipse (1 / 3 / 6 / 10 / 15 / 21 / 28 VP).
 - **Body z Technology:** ongoing výhody; hráč, který už stejnou Technology má, dostane 3 VP, když ji vyzkoumáte vy.
@@ -147,7 +147,7 @@ Zdroje bodů (VP):
 ### Blok 5 · Chrámy a Discovery tiles
 
 - **Tři chrámy:** blue (suroviny, někdy i VP), red (VP, suroviny), green (cocoa). Každý má minor steps s odměnou, major steps s Discovery tile (vezmi ho **nebo** odměnu), předposlední krok s Temple Bonus tile a nejvyšší krok.
-- **Minor step:** hned dostaneš odměnu.
+- **Minor step:** za malý krok na chrámu hned dostaneš odměnu.
 - **Major step:** vyber Discovery tile na kroku (zaplať jeho cenu), nebo odměnu.
 - **Předposlední krok:** nic nedostaneš, jen odemkneš Temple Bonus tile (boduje se při poslední Eclipse).
 - **Nejvyšší krok:** jen když tam nikdo jiný nestojí.
@@ -160,7 +160,7 @@ Zdroje bodů (VP):
 - **Calendar:** 🗣️ „Calendar ukazuje, kolik času zbývá do zatmění. Poslední hráč po svém tahu posune světlý disc. Když dojde k tmavému, dohraje se kolo a ještě jedno celé, a pak je **Eclipse**.“
 
 - **Tmavý disc u Last Playera:** Když světlý disc dojde k tmavému během tahu **Last Playera**: odehraje se ještě jedno celé kolo.
-- **Tmavý disc u jiného hráče:** Když dojde během tahu **jiného hráče**: dohraje se současné kolo až po Last Playera a pak ještě jedno celé kolo.
+- **Tmavý disc u jiného hráče:** Když světlý disc dojde k tmavému během tahu **jiného hráče**: dohraje se současné kolo až po Last Playera a pak ještě jedno celé kolo.
 
 **Eclipse, krok za krokem:**
 
@@ -186,10 +186,10 @@ Zdroje bodů (VP):
 
 ### Co vysvětlit až během hry
 
-- **Placené odemknutí:** Odemknutí workeru nezdarma: 3 cocoa i když ne všechny jsou zamčené.
+- **Placené odemknutí:** Placené odemknutí stojí 3 cocoa, i když nejsou zamčení všichni tvoji workers.
 - **Schopnosti Royal tiles:** Royal tiles na Palace (1): každá má vlastní schopnost podle síly zamčeného workeru.
-- **Ongoing efekty dlaždic:** Technology tiles a Starting tiles: ongoing efekty; co která dělá, najdeš v příloze pravidel.
-- **Varianty:** Variant: Starting tiles se mohou draftovat (6 / 8 / 10 tiles při 2 / 3 / 4 hráčích); „cutthroat“ varianta s okamžitou Eclipse.
+- **Ongoing efekty dlaždic:** Technology tiles a Starting tiles mají ongoing efekty; co která dělá, najdeš v příloze pravidel.
+- **Varianty:** Starting tiles se mohou draftovat (6 / 8 / 10 tiles při 2 / 3 / 4 hráčích); ve variantě „cutthroat“ je Eclipse okamžitá.
 - **Sólo s Teotibotem:** Sám hraješ proti automatu Teotibot. Jeho přípravu a tahy najdeš v záložce Příprava.
 
 ### Tah v jednom obrázku
@@ -214,13 +214,13 @@ Obsah obrázku:
 
 - **Přidání Shadow of Xitle:** Shadow of Xitle (10 Technology tiles a 10 Starting tiles): přidej je k základním dlaždicím do stejných kategorií, nic dalšího se nemění. Hodí se hned, jakmile znáš základ (je to nejjednodušší rozšíření). Při konfliktu mají pravidla rozšíření přednost před základem. Zahrnuje např. tile, které dává 4 VP, když jsi odemkl workers, nebo které umožňuje pohyb workeru o 1 zpět.
 
-- **Moduly Late Preclassic:** Late Preclassic Period: modulární, 5 modulů, lze použít samostatně nebo spolu.
+- **Moduly Late Preclassic:** Late Preclassic Period má 5 modulů, které lze použít samostatně nebo spolu.
 
-1. **Priests and Priestesses:** po výběru Starting tiles dostane každý 2 tiles a jednu si nechá; ongoing schopnost.
-2. **Height of Development:** orange temple na vlastní desce, nová deska Nobles (6) s Worship space, Special Ability kroky.
+1. **Priests and Priestesses:** po výběru Starting tiles dostane každý 2 tiles a jednu si nechá; ta mu dává ongoing schopnost.
+2. **Height of Development:** Modul přidává orange temple na vlastní desce, novou desku Nobles (6) s Worship space a Special Ability kroky.
 3. **Seasons of Progress:** 8 Season tiles, vždy jedna platí do konce další Eclipse (mění např. salary nebo hodnotu Pyramid kroků).
-4. **Architecture:** deska Architecture (7) místo Decorations (7).
-5. **Development:** deska Development (8) na Construction (8).
+4. **Architecture:** Modul nahrazuje desku Decorations (7) deskou Architecture (7).
+5. **Development:** Modul nahrazuje desku Construction (8) deskou Development (8).
 
 - **Teotibot s rozšířením:** Teotibot je upravený i pro Priests and Priestesses a Height of Development. Počet hráčů rozšíření nemění. ❓ [ověřit]
 

@@ -182,7 +182,7 @@ Poznámka: toto jsou body z oficiálních pravidel, ne z diskusí BGG. FAQ na Ru
 
 # Výklad: Nemesis
 
-- **Povaha hry:** Nemesis je semikooperativní hra o přežití na lodi plné vetřelců: každý hráč plní svůj tajný úkol a musí přežít, ostatní mu mohou pomoci i uškodit. Tahák je psaný pro české vydání (Mindok), pojmy jsou z českých pravidel, řečeno nahlas u stolu.
+- **Povaha hry:** Nemesis je semikooperativní hra o přežití na lodi plné vetřelců: každý hráč plní svůj tajný úkol a musí přežít, ostatní mu mohou pomoci i uškodit. Pojmy jsou z českých pravidel vydání Mindok.
 
 ## Tahák na stůl
 
@@ -219,7 +219,7 @@ Poznámka: toto jsou body z oficiálních pravidel, ne z diskusí BGG. FAQ na Ru
 2. **Začínající hráč:** Žeton začínajícího hráče se předá spoluhráči po levé ruce (v prvním kole ne).
 3. **Tahy hráčů:** pořád se střídáte, každý v tahu provede 2 akce, nebo 1 akci a pasuje, nebo rovnou pasuje. Kdo pasuje, v tomto kole už nehraje. Když pasují všichni, začne fáze událostí.
 
-- **Kroky fáze událostí:** **Fáze událostí** (kroky 4 až 9, podrobnosti doplňte, až se ve hře poprvé objeví): posun času, útok vetřelců (ti, co jsou v boji), popálení vetřelců v hořící místnosti, jedna karta události (pohyb vetřelců a efekt), evoluce vetřelců (vytáhnete žeton ze sáčku) a konec kola.
+- **Kroky fáze událostí:** **Fáze událostí** (kroky 4 až 9): posun času, útok vetřelců (ti, co jsou v boji), popálení vetřelců v hořící místnosti, jedna karta události (pohyb vetřelců a efekt), evoluce vetřelců (vytáhnete žeton ze sáčku) a konec kola.
 
 ### 4. Tah hráče a akce (pauza na otázky)
 
@@ -228,7 +228,7 @@ Poznámka: toto jsou body z oficiálních pravidel, ne z diskusí BGG. FAQ na Ru
 
 - **Základní akce:** (všichni stejné, jsou na panelu postavy) pohyb, obezřetný pohyb, střelba, útok na blízko, zvednutí vzorku, výměna, sestavení předmětu.
 - **Akce akčních karet:** zahrajete kartu z ruky plus zaplatíte náklady dalšími kartami, každá postava má svou sadu 10 karet.
-- **Akce předmětů:** **Akce karet předmětů** (zbraně, léčiva, nářadí) a **akce místností**.
+- **Akce předmětů:** Další akce dávají **karty předmětů** (zbraně, léčiva, nářadí) a **místnosti**.
 - **Akce místností:** Akce místnosti stojí obvykle 2 karty (cena je na destičce), postava musí stát v místnosti, nesmí být v boji a v místnosti nesmí ležet žeton poruchy.
 
 - **Ukázkový tah:** „Průzkumnice chce do sousední místnosti. Odhodím 1 kartu z ruky a zahraju pohyb. Místnost je neprozkoumaná, tak ji otočím lícem nahoru a otočím i žeton průzkumu. Efekt žetonu je porucha a ukazuje 3 předměty, tak dám žeton poruchy a pootočím destičku na 3. Průzkumnice přejde dovnitř. Místnost byla prázdná, tak házím na hluk.“
@@ -237,9 +237,9 @@ Poznámka: toto jsou body z oficiálních pravidel, ne z diskusí BGG. FAQ na Ru
 
 - **Kdy házet na hluk:** „Hod na hluk děláte, když vejdete do prázdné místnosti, tedy tam, kde není žádná postava ani vetřelec. Když tam už někdo je, neházíte. Hodíte kostkou hluku:“
 
-- **1 až 4:** položíte žeton hluku do chodby vedoucí do místnosti s tím číslem. Je-li v té chodbě už žeton hluku, nastane **střet**.
+- **1 až 4:** při hodu 1 až 4 položíte žeton hluku do chodby vedoucí do místnosti s číslem, které padlo na kostce. Je-li v té chodbě už žeton hluku, nastane **střet**.
 - **Nebezpečí:** vetřelci ze sousedních místností (kteří nejsou v boji) se přesunou k vám, nebo se položí žetony hluku do všech chodeb bez něj.
-- **Klid:** nic se nestane.
+- **Klid:** když na kostce padne symbol klidu, nic se nestane.
 
 - **Střet a přepadení:** „Střet znamená, že se objeví vetřelec. Vytáhnete žeton ze sáčku a postavíte figurku. Je-li číslo na žetonu větší než počet karet ve vaší ruce, včetně karet infekce, vetřelec vás rovnou přepadne.“
 - **První střet:** První střet ve hře má zvláštní význam: každý teď vyhodí jednu ze svých dvou karet úkolů a nechá si jedinou.
@@ -260,7 +260,7 @@ Poznámka: toto jsou body z oficiálních pravidel, ne z diskusí BGG. FAQ na Ru
 
 ### 7. Konec hry a vyhodnocení (pauza na otázky)
 
-- **Konec hry:** „Hra končí, když se ukazatel času dostane na poslední červené pole a loď skočí do hyperprostoru. Nebo když loď exploduje: dosáhne konce autodestrukce, položíte 9. žeton požáru nebo 9. žeton poruchy. Nebo když na lodi nezbyl žádný aktivní hráč.“ Pak se kontroluje v tomto pořadí:
+- **Konec hry:** „Hra končí, když se ukazatel času dostane na poslední červené pole a loď skočí do hyperprostoru. Nebo když loď exploduje: dosáhne konce autodestrukce, položíte 9. žeton požáru nebo 9. žeton poruchy. Nebo když na lodi nezbyl žádný aktivní hráč.“ Potom se kontrolují motory, kurs, infekce a úkoly, v tomto pořadí.
 
 1. **Motory:** otočí se vrchní destičky. Pokud funguje jen jeden motor nebo žádný, loď exploduje a zahyne vše na palubě.
 2. **Kurs:** otočí se karta kursu. Nemíří-li loď na Zemi, zahynou hibernující postavy.
@@ -275,9 +275,9 @@ Poznámka: toto jsou body z oficiálních pravidel, ne z diskusí BGG. FAQ na Ru
 
 - **Požár a porucha:** žeton požáru způsobí lehké poranění postavě v místnosti na konci jejího tahu a zranění vetřelcům ve fázi událostí. Žeton poruchy zablokuje akci místnosti. Devátý žeton požáru nebo poruchy loď zničí.
 - **Dveře:** zavřené brání pohybu postav i vetřelců, vetřelec je při pokusu zničí. Servisní chodby: postavy do nich nesmějí, vetřelci v nich mizejí z herního plánu.
-- **Předměty:** hledání, sestavování (protijed, paralyzér, plamenomet, Molotovův koktejl), těžké předměty a vzorky (nejvýš 2 v rukou) a speciální předměty, které se odemykají splněním podmínky na kartě.
+- **Předměty:** během hry přijde na řadu hledání, sestavování (protijed, paralyzér, plamenomet, Molotovův koktejl), těžké předměty a vzorky (nejvýš 2 v rukou) a speciální předměty, které se odemykají splněním podmínky na kartě.
 - **Slabiny vetřelců:** analýza vzorku v Laboratoři odhalí kartu slabiny, která hráčům boj usnadní.
-- **Autodestrukce z Generátoru:** od 3. pole ji nejde zastavit a odjistí se únikové moduly. Hibernační komory se otevřou až na modrém poli č. 8 počítadla času. Po smrti první postavy se únikové moduly odjistí.
+- **Autodestrukce z Generátoru:** autodestrukci spuštěnou z Generátoru od 3. pole nejde zastavit a odjistí se únikové moduly. Hibernační komory se otevřou až na modrém poli č. 8 počítadla času. Po smrti první postavy se únikové moduly odjistí.
 - Při hře vyhledávejte v Přehledu místností na str. 24 až 26 pravidel.
 
 ## Režimy hry

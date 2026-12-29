@@ -204,11 +204,11 @@ Výklad na asi 15 minut. Styl: výuka po fázích s mapou předem. Nejdřív cí
 
 🔧 **0. Příprava stolu**
 
-- **Mapa:** 4 Quadrants (čtvrtiny A–D) v libovolné orientaci, 10 HEXtiles (šestiúhelníkové díly E–N) lícem dolů. V první hře jde rozložení podle knihy.
-- **Day bar a Night bar (lišta dne a lišta noci):** na každou obraťte 4 karty z příslušného balíčku, po jedné na pozici. Kartu Interrupt zamíchejte zpět a táhněte novou.
+- **Mapa:** 4 Quadrants (čtvrtiny A–D) v libovolné orientaci, 10 HEXtiles (šestiúhelníkové díly E–N) lícem dolů. V první hře rozložte mapu podle knihy.
+- **Day bar a Night bar (lišta dne a lišta noci):** na Day bar i Night bar obraťte po 4 kartách z příslušného balíčku, po jedné na pozici. Kartu Interrupt zamíchejte zpět a táhněte novou.
 - **Balíčky na místa:** **Power Up** (posílení) a **Encounter** (setkání): balíčky zamíchat a dát na místa. Tři balíčky **Dungeon** (kobka) a Dungeon Tiles zatím stranou.
 - **Rune Stones na mapě:** Na místo každé vyložené **Investigation** (pátrání) polož **Rune Stone** (runový kámen) barvy, kterou karta dává jako odměnu, pokud to místo leží na odkrytých Quadrants. Na HEXtile ho položíš až po odkrytí dílu.
-- **Každý hrdina:** **Role**, **Race** (rasa), volitelně **Aspect** (aspekt) a povinně **Keepsake** (památka). Keepsake se táhne náhodně, dá se pod Role a nekouká se na ni. Dostává 3 **Core dice** (kostky dovedností: zelená, žlutá, modrá) a **Critical Wound** tracker.
+- **Každý hrdina:** **Role**, **Race** (rasa), volitelně **Aspect** (aspekt) a povinně **Keepsake** (památka). Keepsake se táhne náhodně, dá se pod Role a nekouká se na ni. Každý hrdina dostane také 3 **Core dice** (kostky dovedností: zelená, žlutá, modrá) a **Critical Wound** tracker.
 - **Společné kostky:** **Hex die** (šestistěnná kostka, stěny 1 až 5 a hex, který znamená 6), **Moon die** (měsíční kostka, stěny 2 až 12 a hex, který znamená 1) a **Villain Action Modifier die** (kostka pro počítání modifikátoru od −5 do +6).
 - **Počáteční Gold a Food:** **Gold** (zlato) a **Food** (jídlo): každý hrdina začíná s 10 Gold a s trojnásobkem své **Food Rating** (hodnota jídla) ve Food.
 - **Startovní Village (vesnice):** rozhodněte, zda začnete ve dne, nebo v noci, a otočte Day/Night Coin. Hoďte Hex die: výsledek je číslo Village, v noci se přičítá 1. Vezměte **Initial Equipment** (počáteční výbava) z placardu té Village. Družina si bez ohledu na počet hrdinů rozdělí celkem 6 **Gear Upgrades** (vylepšení výbavy), žádná vlastnost nedostane víc než jedno. Pak v té Village utraťte Gold, než začne první kolo.
@@ -234,10 +234,10 @@ Výklad na asi 15 minut. Styl: výuka po fázích s mapou předem. Nejdřív cí
 
 - **Day nebo Night:** 🗣️ „Počátek každého **Game Turn** (kola): rozhodnete se, jestli jdete ve dne (**Day**), nebo v noci (**Night**). Podle toho čteme Day bar, nebo Night bar.“
 
-1. **Movement (pohyb):** celá družina spolu až 4 hexy. Zvolte **Normal**, **Cautious**, **Reckless** nebo **Camp**.
+1. **Movement (pohyb):** celá družina se pohybuje společně, až o 4 hexy. Zvolte **Normal**, **Cautious**, **Reckless** nebo **Camp**.
    - **Cautious:** Cautious platí, když se nehýbete, jdete jen po cestě nebo řece, nebo jen o 1 hex: nehrozí vám Wander a můžete zahodit vytaženou Circumstance.
    - **Camp:** Camp znamená, že se nehýbete: každý hrdina si vyléčí 3 Health a 3 Energy ❓ \[čísla jsou z rozmazaného obrázku placardu, ověřit v krabici\] a odstraní 1 Critical Wound, Navigate automaticky uspěje a můžete zahodit vytaženou Circumstance. K tomu dává bonus −1 ke všem Stat Tests (hody na vlastnost), který se hromadí a zaniká pohybem.
-   - **Normal:** až 4 hexy a aspoň polovina hrdinů (nahoru) musí uspět v Navigate.
+   - **Normal:** jdete až o 4 hexy a aspoň polovina hrdinů (zaokrouhleno nahoru) musí uspět v Navigate.
    - **Reckless:** každý hrdina utrpí Energy Drain a družina jde o několik hexů dál ❓ \[přesná čísla jsou na placardu Game Turn, obrázek v knize je nečitelný\], hodíte Navigate a k tomu buď Explore, nebo Survival; druhá Skill automaticky selže.
    - **Villain Action Modifier:** Camp +2, Cautious +1, Normal 0, Reckless −2.
    - **Okraj mapy a překážky:** Na okraji mapy přibude díl HEXtile a pohyb tím nekončí. Voda a Mountain Range jsou neprůchodné, dokud družina nezíská Canoe (na vodu) a Scaling Kit (na hory).
@@ -245,8 +245,8 @@ Výklad na asi 15 minut. Styl: výuka po fázích s mapou předem. Nejdřív cí
    - **Navigate:** aspoň polovina hrdinů (nahoru) musí uspět, jinak **Wander** (bloudění): hodíte Hex die a družina se posune o 1 hex navíc podle Wander Compass. Jeden Critical Success zachrání celou družinu a navíc si vyberete: o 1 hex dál, nebo 1 Clue na otevřenou Investigation.
    - **Explore:** úspěch dá 2 Gold. Critical Success přidá léčení 1 Health, nebo 1 Clue na Investigation.
    - **Survival:** úspěch znamená žádné Food. Neúspěch: sníš Food rovné své Food Rating, nebo jeden předmět typu Food. Když nemáš, dostaneš další úroveň **Starving** (hladovění). První úroveň zakáže Energy, druhá navíc hody na Survival a třetí je smrt. Critical Success na Survival znamená, že nejíš, a přidá 1 Food, nebo léčení 1 Energy každému hrdinovi, nebo odstranění 1 Critical Wound jednomu hrdinovi. Dva Critical Successes jednoho hrdiny dají družině náhodnou Rune (jednou za kolo), tři místo toho Power Up každému hrdinovi.
-3. **Circumstance (okolnost):** hoďte Hex die a čtěte Day bar, nebo Night bar podle své volby. Výsledek 1 až 4: zahrajte kartu z té pozice. Po Cautious a Camp ji smíte zahodit, pokud není Unavoidable. Padne-li Investigation, nehrajte ji a položte na její pozici Clue (nejvýš 3). Výsledek 5 nebo hex: vytáhněte **Encounter**, ne kartu z baru. Zahrané karty se odloží a pozice se doplní. Fáze se nehraje, pokud družina skončila na Boss, Crypt, Monastery nebo Village. Na Desolate Village se hraje.
-4. **Event (událost):** jen když stojíte na **Village**, **Monastery**, **Crypt**, Investigation nebo Boss.
+3. **Circumstance (okolnost):** hoďte Hex die a čtěte Day bar, nebo Night bar podle své volby. Výsledek 1 až 4: zahrajte kartu z té pozice. Po Cautious a Camp ji smíte zahodit, pokud není Unavoidable. Padne-li Investigation, nehrajte ji a položte na její pozici Clue (nejvýš 3). Výsledek 5 nebo hex: vytáhněte **Encounter**, ne kartu z baru. Zahrané karty se odloží a pozice se doplní. Circumstance se nehraje, pokud družina skončila na Boss, Crypt, Monastery nebo Village. Na Desolate Village se hraje.
+4. **Event (událost):** proběhne jen tehdy, když stojíte na **Village**, **Monastery**, **Crypt**, Investigation nebo Boss.
 5. **Villain (fáze padoucha):** Blood Pool vzroste o součet **Collector** kostek ve všech Villages. Na začátku hry v nich žádné nejsou, pravidla je přidávají až v této fázi. Pak hodíte Moon die, přičtete Villain Action Modifier a vyhodnotíte tabulku Villain akcí na placardu Mirza Noctis. Modifikátor se po kole nuluje.
    - **Výsledky tabulky Villain:** Při 12 a víc hodíte ještě dvakrát bez modifikátoru a další 12 přidá 1 Blood za každý Collector. Výsledek 9, 10 nebo 11 přidá nový Collector do náhodné Village. Collector kostek je jen 7.
    - **Desolate Village:** Ve Village jsou nejvýš 3 Collectors; čtvrtý změní Village na **Desolate Village** (zpustlá vesnice), která dál dává 3 Blood za kolo. Nejde v ní nakupovat, léčit se, prodávat Runes ani bojovat s Collectors a není to Event místo.
@@ -261,15 +261,15 @@ Výklad na asi 15 minut. Styl: výuka po fázích s mapou předem. Nejdřív cí
 
 1. **Declaration (vyhlášení):** každý hrdina zvolí akci (Attack, Defend, Mastery) a zaplatí Energy. Cíle se zatím určovat nemusí.
 2. **Opponent (soupeř):** hoďte Hex die a podívejte se do Action Key na kartě soupeře. Encounter má tři akce, Boss šest. Soupeř má Attack, u Bosse také Defend, dále Mastery (stojí Energy; když ji nemá, dá jen poloviční Attack nebo Defend) a Special (zdarma, obvykle nejsilnější).
-3. **Resolution (vyhodnocení):** vše najednou. Nejdřív se započítá snížení zásahů, potom se zbytek zásahů a léčení uplatní a nakonec Conditions. Kdo má na konci fáze stále 0 Health nebo méně, zemře; léčení ve stejné fázi ho může zachránit.
+3. **Resolution (vyhodnocení):** všechno se vyhodnotí najednou. Nejdřív se započítá snížení zásahů, potom se zbytek zásahů a léčení uplatní a nakonec Conditions. Kdo má na konci fáze stále 0 Health nebo méně, zemře; léčení ve stejné fázi ho může zachránit.
 
 - **Aegis (ochranný štít):** soupeře s Aegis lze zranit na Health, jen když má nulu Energy, nebo když hrdina má v Attack Gear Upgrades aspoň polovinu hodnoty Aegis (nahoru).
 - **Game Difficulty (obtížnost hry):** Starter, Easy, Moderate, Difficult, Heroic, Epic. Běžná hra začíná na Easy, Quick Play na Starter. Jen roste a mimo souboj ji smíte kdykoli zvýšit sami. Sama stoupá o 1 za každé 3 poražené Collectors ve Villages a při každém vyčerpání balíčku Power Up. Od Moderate mají soupeři víc Vitals a damage a po výhře se hází Moon die o Gear Upgrade pro všechny; od Difficult mají hrdinové postih ke Stat Tests a Bosses další Passive. Tabulka je na Battle Mat.
-- **Flee (útěk):** v Declaration hod Navigate s bonusem −2, každý další pokus přidá dalších −2. Kdo neuspěje, smí to kolo jen Defend. Utéct musí všichni, pak družina Wander a uteklý hrdina nedostane odměnu. Soupeř má příště plné Vitals. Nelze před soupeři s klíčovým slovem Tenacious.
+- **Flee (útěk):** v Declaration se hází Navigate s bonusem −2, každý další pokus přidá dalších −2. Kdo neuspěje, smí to kolo jen Defend. Utéct musí všichni, pak družina bloudí (Wander) a uteklý hrdina nedostane odměnu. Soupeř má příště plné Vitals. Před soupeři s klíčovým slovem Tenacious utéct nelze.
 - **Bribe (podplacení):** soupeře s ikonou Bribe lze před bojem podplatit (každý hrdina zaplatí uvedené Gold); odměnou je jen 1 Clue (stopa).
 - **Target dice (kostky cíle):** u akcí Single, Dual a Triple hodí každý člen družiny Core die a cílem jsou nejvyšší hody. Akce Group zásahuje všechny.
 - **Influence (vliv):** soupeře s touto hodnotou můžete porazit také tak, že ji srazíte na 0. Dělá se to léčením soupeře nebo Attack na Influence.
-- **Outlast (vydržet):** u těchto soupeřů klesne hodnota každé kolo o 1. Hrdina může místo akce hodit jeden ze tří Stat Tests na kartě: úspěch ubere 1, Critical Success 2 a shoda se Stat Test akce soupeře dává proti ní imunitu. Attack na Outlast ji mění o 2.
+- **Outlast (vydržet):** u soupeřů s Outlast klesne tato hodnota každé kolo o 1. Hrdina může místo akce hodit jeden ze tří Stat Tests na kartě: úspěch ubere 1, Critical Success 2 a shoda se Stat Testem akce soupeře vás proti té akci udělá imunními. Attack na Outlast ji mění o 2.
 - **Odměny ze souboje:** Po výhře platí odměny z karty. Group Reward: Gold, Food a Power Ups dostane každý hrdina, Rune, Crypt Key, Clue, nový díl mapy a Blood Magic Tier družina jednou. Single Reward (rank, Gear Upgrade, předmět) dostane jeden hrdina podle Target dice.
 
 - **Předmět při Defend:** 💡 Napovídej: při Defend smíš použít i jeden předmět, třeba léčivý.
@@ -292,7 +292,7 @@ Výklad na asi 15 minut. Styl: výuka po fázích s mapou předem. Nejdřív cí
 - **Prodej Runes:** **Prodej** Runes ve Village dá každému hrdinovi 10 Gold za každou Rune, bez bonusu za sadu. Blood Pool snižují jen Runes odevzdané přes Impart nebo Activate (potvrzuje to Expansion Rule Book, hodnota je na placardech ❓).
 - **Smrt:** Health 0. Hrdina ztratí všechny Critical Wounds.
 - **Keepsake po smrti:** Hoď Moon die: pokud je výsledek rovný nebo nižší než rank Defend plus počet Defend Gear Upgrades, Keepsake se aktivuje a hrdina může být **Revived** (oživen), dokud má použitelnou aspoň jednu schopnost Keepsake. Revive dává například Blood Magic Spell **Accursed Revival** nebo Awakening Brew z Monastery. S aktivní Keepsake smí hrdina užívat jen Keepsake Abilities, platí za ně ranky a družina ho počítá jako mrtvého.
-- **Greater Aspect:** Vedle Keepsake se zkouší Greater Aspect: hodená Core die dá při hexu volbu, při 2 Ghost, při 3 Reanimated, při 4 Zombie, při 5 až 10 nic. Hrdina se pak na konci Villain fáze vrátí s plnými Vitals a další smrt je definitivní.
+- **Greater Aspect:** Vedle Keepsake se zkouší Greater Aspect: hoďte Core die. Hex dává volbu, při 2 je to Ghost, při 3 Reanimated, při 4 Zombie, při 5 až 10 nic. Hrdina se pak na konci Villain fáze vrátí s plnými Vitals a další smrt je definitivní.
 - **Nový hrdina:** Živí hrdinové mají přístup k batohu, Gold a Food mrtvého. Nový hrdina má 10 Gold, 3× Food Rating ve Food a 2 Power Ups za každých 10 Blood v Blood Pool a připojí se po fázi Skills, až družina příště dorazí do Village, Crypt nebo Monastery.
 
 - **Kde koupit Gear Upgrades:** 🔴 **Častá chyba:** Gear Upgrades se kupují v Monastery a ne v každé Village; a dokud neodemknete první Crypt, nejdou koupit vůbec.
@@ -346,7 +346,7 @@ Výklad na asi 15 minut. Styl: výuka po fázích s mapou předem. Nejdřív cí
 
 **Další díly série a spojení s nimi**
 
-- **Spojení s díly I až III:** Hra je podle prodejců samostatná i rozšířením prvních tří dílů. Oficiální Play Styles Book to potvrzuje kapitolami „Dual“ (Vol. IV spolu s Vol. I, II nebo III). Hrajete obě hry najednou na spojené mapě a vyhrajete až porážkou obou padouchů: Noctise a Dead Kinga, Adrimona, nebo Ravagera of Shurax. Padouši se během hry střetnou a jeden z nich přemůže druhého.
+- **Spojení s díly I až III:** Hra je podle prodejců samostatná a zároveň rozšiřuje první tři díly. Oficiální Play Styles Book to potvrzuje kapitolami „Dual“ (Vol. IV spolu s Vol. I, II nebo III). Hrajete obě hry najednou na spojené mapě a vyhrajete až porážkou obou padouchů: Noctise a Dead Kinga, Adrimona, nebo Ravagera of Shurax. Padouši se během hry střetnou a jeden z nich přemůže druhého.
 - **Prvky Vol. IV jinde:** Oficiální dokument Volume Specific Mechanics popisuje, jak použít prvky Vol. IV v jiných dílech: Blood Magic a Critical Wounds, Dungeon, Familiars, Greater Aspects, Keepsakes, Zelja jako mini-boss a Mirza Noctis jako mini-boss.
 - **Další Play Styles:** Další Play Styles z oficiální knihy: Splitting Groups (družina se rozdělí na 2 až 3 skupiny, jen pro zkušené), Bounty Hunter (vlastní balíčky Bounty a lov Bossů), Blighted Lairs (Random Boss se rozšíří na Lair o více hexech), Castle Noctis (výzvy před Noctisem, doporučeno až po první výhře), Zelja Awakens (Zelja je od začátku na mapě a umí ničit Collectors) a Valor (body za milníky napříč hrami a z nich bonusy).
 
@@ -367,6 +367,6 @@ Porovnání vychází z výkladu Vol. I a z oficiálních Core Rule Book obou d�
 Oficiální Play Styles Book (kapitola One Player) nabízí dvě cesty:
 
 - **Dva hrdinové (Multiple Heroes):** hraješ jako dvoučlenná skupina, žádná zvláštní pravidla. Pro zrychlení smíš házet Skill dice jednou a výsledek použít pro oba hrdiny a Power Ups táhnout jednou pro oba.
-- **Jeden hrdina (One Hero):** s těmito změnami: začínáš se 2 Sovereign Elixirs navíc; při Declaration smíš za 1 Energy provést Defend v poloviční hodnotě a ještě jinou akci (stále jen jeden předmět za kolo); při hodu Skill dice na Investigation hodíš dvakrát a platí lepší.
+- **Jeden hrdina (One Hero):** hraješ s těmito změnami: začínáš se 2 Sovereign Elixirs navíc; při Declaration smíš za 1 Energy provést Defend v poloviční hodnotě a ještě jinou akci (stále jen jeden předmět za kolo); při hodu Skill dice na Investigation hodíš dvakrát a platí lepší.
 - **Těžký sólo hrdina:** 💡 Napovídej: když je jeden hrdina příliš těžký, vezmi silnější Roles z Expansion, nebo přidej styl Double Up (víc Gold a Runes, Crypt Key navíc).
 - **Quick Play a Marathon:** Další styly z Play Styles Book: **Quick Play** (pro začátečníky a kratší hru: Starter obtížnost, 12 Gear Upgrades na začátku, 1 náhodná Rune, Power Ups pro celou skupinu; navíc platí změny stylu Double Up: víc Gold a Runes, Crypt Key navíc) a **Marathon** (delší hra: před soubojem s Noctisem musíte splnit aspoň tři z úkolů a bojuje se na obtížnosti Epic).

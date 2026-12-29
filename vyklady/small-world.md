@@ -311,7 +311,7 @@ Oct 29, 2026 · @Promens
 
 ### Blok 3 · Další tahy: rozšířit, nebo Úpadek
 
-- **Volba tahu:** 🗣️ „Od druhého tahu se každý tah rozhodnete jedním ze dvou způsobů.“
+- **Volba tahu:** 🗣️ „Od druhého tahu si v každém tahu vyberete jednu ze dvou možností.“
 
 - **Rozšířit říši:** 🗣️ „V každém svém území necháte jeden žeton a ostatní si vezmete do ruky – to je **Příprava vojsk**. Chcete-li víc vojáků, můžete některá území úplně vyklidit, ale pak už nejsou vaše. Pak dobýváte, přeskupíte a inkasujete jako v prvním tahu.“
 - **Vstup do Úpadku:** 🗣️ „Otočíte Standartu na šedou stranu a žeton Speciální Schopnosti odhodíte. V každém území otočíte jeden žeton na šedou stranu, ostatní vrátíte do krabičky. V tomto tahu už nedobýváte, jen vyberete 1 Minci za každé území s šedým žetonem. V příštím tahu si vyberete novou kombinaci a hrajete jako v úplně prvním tahu.“
@@ -365,13 +365,13 @@ Všechny čtyři jsou balíčky nových Ras a Speciálních Schopností. Standar
 | --- | --- | --- |
 | **Cursed** (Schopnost) | Cursed! | Kdo přeskočí kombinaci s touto Schopností, položí na ni 3 Mince místo 1. Žádnou jinou Schopnost tato kombinace nemá. |
 | **Were-** (Schopnost) | Cursed! | V sudých herních kolech (noc) dobýváš každé území o 2 žetony levněji, nejméně 1 žeton. V lichých kolech (den) nepůsobí. |
-| **Marauding** (Schopnost) | Cursed! | Po dobývání (před posledním pokusem s Kostkou Posil) vezmeš žetony do ruky, v každém území nech aspoň jeden, a dobýváš celé kolečko znovu. |
-| **Hordes of** (Schopnost) | Cursed! | 2 žetony navíc, které používáš jako své vlastní Aktivní žetony. Při Úpadku zmizí. |
+| **Marauding** (Schopnost) | Cursed! | Po dobývání (před posledním pokusem s Kostkou Posil) vezmeš žetony do ruky (v každém území necháš aspoň jeden) a dobýváš celé kolečko znovu. |
+| **Hordes of** (Schopnost) | Cursed! | Dostaneš 2 žetony navíc, které používáš jako své vlastní Aktivní žetony. Při Úpadku zmizí. |
 | **Kobolds** (Rasa) | Cursed! | Nesmíš obsadit ani dobýt území s méně než 2 žetony Kobolds. Při Úpadku nech v každém území jeden žeton jako obvykle. |
 | **Gypsies / Nomads** (Rasa) | Grand Dames | Do každého území, které opustíš, polož 1 bonusovou Minci z banku. To území v tomto tahu znovu nedobudeš, ale Mince z něj získáš na konci tahu. Stránka Power Pack 2 uvádí Gypsies, list Ras a Schopností na tomtéž místě Nomads; ostatní Rasy se shodují, jde tedy zřejmě o tutéž Rasu. ❓ \[ověřit podle krabice, jaký název máš na Standartě\] |
 | **Priestesses** (Rasa) | Grand Dames | Při Úpadku složíš z každého území po jednom žetonu do jedné hromádky Ivory Tower v jednom svém území, ostatní území opustíš. Každé kolo dostaneš 1 Minci za každý žeton ve věži místo běžného bodování Úpadku. Věž lze dobýt jako jiné území. |
 | **White Ladies** (Rasa) | Grand Dames | V Úpadku jsou imunní vůči dobývání, schopnostem Ras i Speciálním Schopnostem soupeřů. |
-| **Behemoth** (Schopnost) | Royal Bonus | Máš dva Behemothy; každý je hromádka žetonů o výšce počtu tvých Bažin (Swamp). Hromádku nerozdělíš ani nesmícháš; při útoku i obraně platí tolik žetonů, kolik má. Behemoth musí mít u sebe aspoň 1 běžný žeton. Když území dobyjí, přijdeš jen o ten průvodní žeton; Behemotha rozmístíš na konci tahu útočníka. |
+| **Behemoth** (Schopnost) | Royal Bonus | Máš dva Behemothy; každý je hromádka tolika žetonů, kolik máš Bažin (Swamp). Hromádku nerozdělíš ani nesmícháš; při útoku i obraně platí tolik žetonů, kolik má. Behemoth musí mít u sebe aspoň 1 běžný žeton. Když ti soupeř území s Behemothem dobude, přijdeš jen o ten průvodní žeton; Behemotha rozmístíš na konci tahu útočníka. |
 | **Fireball** (Schopnost) | Royal Bonus | Při Přeskupování vojsk dostaneš 1 Fireball za každé Magické území. Fireball platí za 2 žetony Rasy, ale jen při útoku v některém z tvých příštích tahů, pak se zahodí. Aspoň 1 žeton Rasy na obsazení potřebuješ stále. |
 | **Igors** (Rasa) | Royal Bonus | Sbíráš všechny žetony ztracené při dobývání (Ztracené Kmeny, Monsters, žetony všech hráčů včetně tvých). Na začátku tahu je vyměníš za nové žetony Igors v poměru podle počtu hráčů (při 4 hráčích: 4 sebrané = 1 nový). |
 | **Fauns** (Rasa) | Royal Bonus | Při Přeskupování vojsk dostaneš 1 nový žeton za každé Aktivní území, které jsi v tahu dobyl; poražení dostanou 1 nový žeton za každé své dobyté území. Žeton je jen za dobyté území s Aktivní Rasou; za prázdné území nebo území v Úpadku (i s Ghouls) nic nedostaneš. Pravidla „active region“ nevysvětlují, takto ho vykládá FAQ na RulesPal podle odpovědí hráčů na BGG. |
@@ -389,7 +389,7 @@ Ostatní nové Rasy a Schopnosti (Goblins, Shrubmen, Aquatic, Historian, Peace L
 
 Sky Islands přidávají druhou, nebeskou mapu vedle běžné mapy (Ground). Hrají se ve 3 až 6 hráčích.
 
-- **Příprava:** vyber jednu stranu desky Sky Islands (2 nebo 3 ostrovy) a k ní běžnou desku pro o jednoho hráče méně, než hraje (pro 4 hráče mapu pro 3, pro 6 hráčů mapu pro 5, takže 6 Player Board nepotřebuješ). Obě desky polož vedle sebe.
+- **Příprava:** vyber jednu stranu desky Sky Islands (2 nebo 3 ostrovy) a k ní běžnou desku pro o jednoho hráče méně, než hraje (pro 4 hráče mapu pro 3, pro 6 hráčů mapu pro 5, takže mapu pro 6 hráčů nepotřebuješ). Obě desky polož vedle sebe.
 - **Access points (přístupové body):** dva žetony (Magical Beanstalk a Stairway to Heaven) polož do dvou náhodných území na Ground. Rada pravidel: ne k okraji mapy a s aspoň dvěma prázdnými územími mezi nimi. Každé z těchto území sousedí s územím na Sky Islands se stejným symbolem.
 - **Délka hry:** při 4 a 5 hráčích polož žeton END na poslední pole stupátka (hra je o kolo kratší). Při 3 a 6 hráčích se hraje do konce stupátka dané desky.
 - **Vstup na ostrovy:** nová Rasa nesmí začít na Sky Islands; musí tam vstoupit přes přístupový bod nebo zvláštní schopností (Storm Giants smějí začít na ostrovech). Rasa se Speciální Schopností Létající se tam dostane druhým dobytím. Plcháci musí první dobytí udělat na Ground; leží-li tam přístupový bod, druhé dobytí smí být na ostrově se stejným symbolem. Zapadlé Díry položí do obou území jako obvykle.
@@ -404,7 +404,7 @@ Nové Rasy a Schopnosti s vlastním žetonem nebo pravidlem:
 | **Zeppelined** (Schopnost) | Až pětkrát za tah dobýváš libovolné území (i na ostrovech) hodem Kostkou Posil: tečky platí za žetony. Když žetony nestačí, tah končí a zbylé žetony přeskupíš. Vyjde-li prázdná strana, zeppelin se zřítí: obránce i ty ztratíte po 1 žetonu, území neobsadíš a leží na něm Burning Region (imunní do začátku tvého příštího tahu). Potřebuješ aspoň 1 žeton v ruce. |
 | **Airborne** (Schopnost) | V tahu, kdy si ji vybereš, jsou dobytí o 2 žetony levnější, nejméně 1 žeton. |
 | **Haggling** (Schopnost) | 5 žetonů Trade Pact rozdáš ostatním (ne víc, než kolik máš Mincí). Kdo dobude tvé území, platí ti 1 Minci za každý svůj Trade Pact; kdo žádné tvé území nedobyl, dostane od tebe 1 Minci za každý svůj. Na konci jejich tahu je vrátí. |
-| **Gunner** (Schopnost) | Dva žetony Cannon položíš na konci prvního tahu. V každém dalším tahu každý buď střílí (strana Fire!) a sníží cenu dobytí sousedního území o 2 žetony, nejméně na 1, nebo se přesune. Území s Cannonem je imunní. |
+| **Gunner** (Schopnost) | Dva žetony Cannon položíš na konci prvního tahu. V každém dalším tahu každý Cannon buď střílí (strana Fire!) a sníží cenu dobytí sousedního území o 2 žetony, nejméně na 1, nebo se přesune. Území s Cannonem je imunní. |
 | **Exploring** (Schopnost) | Dostaneš tolik Mincí, kolik máš území na Ground nebo na Sky Islands (menší číslo). Bez desky Sky Islands se nedá použít. |
 | **Racketeering** (Schopnost) | Když jiný hráč vybere novou kombinaci, dostaneš z banku tolik Mincí, kolik kombinací přeskočil. Až půjdeš do Úpadku, tvá příští kombinace je zdarma. |
 | **Storm Giants** (Rasa) | První dobytí smí být na Sky Islands. Na začátku tahu dostaneš 2 Lightning Bolt: každý dobude jakoukoli Horu jediným žetonem. |
@@ -417,7 +417,7 @@ Nové Rasy a Schopnosti s vlastním žetonem nebo pravidlem:
 
 - **Samostatná hra:** Small World Underground je samostatná hra pro 2–5 hráčů, 30–90 minut, s vlastními mapami, žetony a Mincemi. Hraje se bez základní hry. Znalost základní hry pravidla nevyžadují, tah je ale velmi podobný. Oficiální české vydání jsem nenašel, proto jsou pojmy anglicky.
 
-- **Co je stejné:** výběr kombinace ze sloupce (horní zdarma, ostatní za Mince), 5 Mincí na začátku, součet žetonů Rasy a Schopnosti, První Dobytí z okraje, cena území 2 žetony plus obránci, ztráty soupeře (jeden žeton pryč, zbytek rozmístí na konci tahu útočníka), Kostka Posil (chybí nejvýš 3 žetony), Příprava vojsk, Přeskupování vojsk, Úpadek (jen jedna Rasa v Úpadku), konec po posledním kole a remíza rozhodnutá počtem žetonů na mapě.
+- **Co je stejné:** výběr kombinace ze sloupce (horní zdarma, ostatní za Mince), 5 Mincí na začátku, součet žetonů Rasy a Schopnosti, První Dobytí z okraje, cena území 2 žetony plus obránci, ztráty soupeře (jeden žeton pryč, zbytek rozmístí na konci tahu útočníka), Kostka Posil (smí ti chybět nejvýš 3 žetony), Příprava vojsk, Přeskupování vojsk, Úpadek (jen jedna Rasa v Úpadku), konec po posledním kole a remíza rozhodnutá počtem žetonů na mapě.
 
 **Co je jiné:**
 

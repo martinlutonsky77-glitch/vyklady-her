@@ -125,21 +125,21 @@ Výklad na 12–15 minut. Styl: životní cíle a konec hry → 3 akce v tahu �
 **2. Cíle a konec (blok 1)**
 
 - **Life Goal:** první, kdo ho splní, bere **10 bodů**, další **5**. Každý splněný **tajný** Life Goal = **+5** navíc.
-- **Konec hry:** splnil-li někdo **předposlední Life Goal**, nebo dojde balíček větru a událostí. Kolo se dohraje.
-- **Další body:** Wax seals (pečeti) za poražené lodě, monstra, Fortresses, poklady, mise, rodinu a Soulmate (spřízněnou duši); **1 bod za 1000 zlata** v Chest a na lodi.
+- **Konec hry:** Hra končí, když někdo splní **předposlední Life Goal**, nebo dojde balíček větru a událostí. Kolo se dohraje.
+- **Další body:** Body dávají i Wax seals (pečeti) za poražené lodě, monstra, Fortresses, poklady, mise, rodinu a Soulmate (spřízněnou duši); **1 bod za 1000 zlata** v Chest a na lodi.
 
 ⏸️ *Pauza na otázky.*
 
 **3. Tah: 3 akce (blok 2)**
 
-- **Tři akce:** Akce se smějí opakovat.
+- **Tři akce:** V tahu máš tři akce a smíš opakovat i stejnou.
 
 - **Plavba:** pohyb = Speed + aktuální vítr. Nevyužitý pohyb propadá; Pirate hunter (lovec pirátů) stojí +2.
 - **Vylepšení lodi:** Strength, Speed nebo Hull o 1 (max. 7); cena 200–700 zlata podle cílové úrovně.
 - **Obchod:** koupit za 100 na ostrově, který surovinu vyrábí; prodat za 200–400 (Port Royal vždy 300).
-- **Crew / Rituals (posádka / rituály):** Crew v The Bay (Zátoka), Rituals na Isla Oscura; max. 3 od každého.
+- **Crew / Rituals (posádka / rituály):** Crew najímáš v The Bay (Zátoka), Rituals získáváš na Isla Oscura; max. 3 od každého.
 - **Hledání pokladu:** průzkum (3 karty, 1 si necháš), pak postup po stopě.
-- **Mise:** v Port Royal, max. 3.
+- **Mise:** Mise bereš v Port Royal, nejvýš 3.
 - **Útok a monstra:** **Útok / přepadení Fortress**, **boj s monstrem**.
 - **Volné akce:** odhodit, schovat zlato/poklad do Chest, vybrat odměny.
 - **Konec kola:** doplnit Merchants, deaktivovat mor, odhalit nový vítr.
@@ -148,10 +148,10 @@ Výklad na 12–15 minut. Styl: životní cíle a konec hry → 3 akce v tahu �
 
 **4. Souboje (blok 3)**
 
-- **Přestřelka:** jen když máš **vyšší Speed** než cíl a jste na stejném poli. Na Merchants vždy zásah.
+- **Přestřelka:** Přestřelku smíš začít, jen když máš **vyšší Speed** než cíl a jste na stejném poli. Merchants zasáhneš vždy.
 - **Abordáž a Fortresses:** duel na **Duel zone (duelové zóně)**. Rozdíl Strength určí startovní posun; rozdíl víc než 3 = slabší kapitán hned vypadává.
 - **Duel:** 4 karty; střídavě útok a kryt, každé nekryté zranění = ústup. Konec, když oba po sobě pasují, nebo někdo vypadne.
-- **Vítěz duelu** volí: polovinu zlata poraženého, polovinu nákladu, nebo poklad. Fortress = 2000 zlata.
+- **Vítěz duelu** volí: polovinu zlata poraženého, polovinu nákladu, nebo poklad. Za dobytou Fortress je 2000 zlata.
 - **Monstra:** Mořský had (povolá ho najmutí Prvního důstojníka) a Kraken (Ritual na Isla Oscura); boj na stopě lovu o 15 polích.
 
 ⏸️ *Pauza na otázky.*
@@ -183,7 +183,7 @@ Výklad na 12–15 minut. Styl: životní cíle a konec hry → 3 akce v tahu �
 
 ## Rozšíření: Fifth Player expansion
 
-- **Co přidá:** pátého hráče. V krabici je modulární miniatura lodi, dvě hráčské desky a dvě vylisované desky se značkami (podle popisu na BoardMatch, údaje přebírá z BoardGameGeek). Základní hra je potřeba, rozšíření samo nestačí.
+- **Co přidá:** Doplněk přidává pátého hráče. V krabici je modulární miniatura lodi, dvě hráčské desky a dvě vylisované desky se značkami (podle popisu na BoardMatch, údaje přebírá z BoardGameGeek). Základní hra je potřeba, rozšíření samo nestačí.
 - **Jak mění pravidla:** hra je pro 2–5 hráčů místo 2–4. Jiné změny tahu, soubojů ani bodů popis doplňku neuvádí, oficiální pravidla doplňku se ale dohledat nepodařilo. ❓ Počet odkrytých Life Goals pro 5 hráčů: příprava v základních pravidlech udává 3 / 4 / 5 pro 2 / 3 / 4 hráče, oddíl o Life Goals ale mluví o rozsahu 3–6, což naznačuje 6 pro pět hráčů. ❓ Sea routes (námořní trasy): základ jich má podle počtu hráčů 7–9, takže ověř i mapu pro pět hráčů **\[ověřit podle krabice\]**.
 - **Kdy ho zapojit:** až když hrajete v pěti. První hru s nováčky raději nehrajte v pěti; počítejte s delším čekáním mezi tahy a vyšším tlakem na ostrovy a Merchants. Toto je doporučení, ne pravidlo.
 - **Výklad v pěti:** 🔧 Při výkladu pro pět lidí ukaž pátou loď a desku. Další změny říkej, jen pokud je najdeš v krabici.

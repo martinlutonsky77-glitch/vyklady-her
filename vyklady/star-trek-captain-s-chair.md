@@ -238,10 +238,10 @@ Obsah obrázku, 6 panelů:
 
 - **O čem to je:** 🗣️ „Jste kapitáni z Akademie Hvězdné flotily. Staráte se o svoji posádku, kupujete karty z trhu a bojujete o planety v neutrální zóně. Vyhrává ten, kdo má na konci víc bodů.“
 
-- **Kdy hra končí:** **Bodování hned po cíli.** Hra končí, až dojdou karty Stardate (**Resolution**, konec podle hvězdného data). Před bodováním dej stranou Reserve a Development, ty se nepočítají. Pak se počítá **Final Scoring** (závěrečné bodování):
+- **Kdy hra končí:** Hra končí, až dojdou karty Stardate (**Resolution**, konec podle hvězdného data). Před bodováním dej stranou Reserve a Development, ty se nepočítají. Pak se počítá **Final Scoring** (závěrečné bodování):
 
 - **VP na kartách:** VP vytištěné na všech tvých kartách (i v Captain's Log a beamed).
-- **Glory v bodování:** 1 VP za každou Glory.
+- **Glory v bodování:** za každou Glory je 1 VP.
 - **Žetony v bodování:** 1 VP za každý tvůj Away Team nebo Ship token v Neutral Zone.
 - **ENDGAME:** ENDGAME operace na kartách ve hře (obvykle Captain card a ovládané Locations); karta s hvězdičkou u VP má vlastní pravidlo.
 - **Focus icons:** pro každou Specialty vezmi nejvyšší dosažený multiplier a vynásob ho počtem karet s Focus icon této barvy. Platí jen tehdy, když jsi splnil aspoň jednu misi, jinak jsou za 0.
@@ -271,7 +271,7 @@ Obsah obrázku, 6 panelů:
 - **Začátek tahu:** 🗣️ „Na začátku tahu si nejdřív doplníte zásoby a pak zkontrolujete, jestli nemůžete získat planetu.“
 
 1. **Resupply (doplnění):** proveď všechny RESUPPLY operace na svých kartách ve hře (kromě beamed), v libovolném pořadí. Jsou povinné, pokud nestojí „may“.
-2. **Control (kontrola):** Location v Neutral Zone je **secured**, když tam máš aspoň 3 žetony (Away Teams + Ship tokens) a o 2 víc než soupeř. Smíš převzít přesně 1 secured Location:
+2. **Control (kontrola):** Location v Neutral Zone je **secured**, když tam máš aspoň 3 žetony (Away Teams + Ship tokens) a o 2 víc než soupeř. Smíš převzít přesně 1 secured Location, a to v těchto krocích: soupeř dostane Glory, žetony se vrátí, provedeš CONTROL operaci a doplní se Neutral Zone.
    1. **Glory pro soupeře:** Soupeř dostane 1 Glory za každý svůj žeton tam.
    2. **Návrat žetonů:** Všechny Away Teams tam (tvé i soupeřovy) se vrátí na Captain cards. Všechny Ships tam (tvé i soupeřovy) jsou dismissed: karta jde do Discard pile, žeton do zásoby.
    3. **CONTROL operace:** Location jde do tvé Location Area a hned provedeš její CONTROL operaci.
@@ -284,7 +284,7 @@ Obsah obrázku, 6 panelů:
 - **Tři akce:** 🗣️ „Máte tři akce. Operace, které začínají tužkou, stojí jeden Action token. Ostatní jsou zdarma.“
 
 - **PLAY operace:** zahraj kartu z ruky do Staging Area a proveď celou přesně jednu její PLAY operaci. Nezvládneš-li žádnou, kartu nezahraješ. Karta zůstane ve Staging Area do Clean-Up a její suit a traits se počítají.
-- **Table operations** (operace karet ve hře: Captain card, Duty Officer, deployed Ship, ovládaná Location; ne ve Staging Area a ne beamed):
+- **Table operations** jsou operace karet ve hře: Captain card, Duty Officer, deployed Ship a ovládaná Location. Neplatí pro karty ve Staging Area ani beamed. Jsou tří druhů: ACTIVATION, PASSIVE a REACTION.
   - **ACTIVATION:** kdykoli ve tvém Action Step, ne uprostřed jiné operace. Karta se vyčerpá (exhaust).
   - **PASSIVE:** platí pořád, povinně, i na vyčerpané kartě, v tazích obou hráčů.
   - **REACTION:** když nastane podmínka, i v tahu soupeře. Vyčerpá kartu a je dobrovolná.
@@ -307,9 +307,9 @@ Obsah obrázku, 6 panelů:
 3. **Glory Placement:** vezmi 1 Glory z aktuální karty Stardate a polož ji na kartu Market (bez limitu na kartu). Kdykoli ve svém tahu vyprázdníš kartu Stardate, dáš ji soupeři, na další kartu dáš Glory podle čísla na ní a soupeř efekt provede ve svém Clean-Up. Výjimka: poslední kartu nikomu nedáváš, její vyprázdnění spustí Resolution.
 4. **Discard:** všechny karty ze Staging Area do Discard pile; z ruky smíš odhodit libovolné. Location Area, Fleet Area a Duty Officer zůstávají.
 5. **Draw:** dober do hand size (obvykle 5). Máš-li víc, nic nedobíráš ani neodhazuješ. Prázdný Draw deck: **Deck Cycling and Enlisting** (zamíchej Discard pile, navrch dej kartu z Reserve; prázdná Reserve: smíš zaplatit Development).
-6. **Refresh** vše vyčerpané (Captain card, Duty Officer, Ships, Locations) a nastav si znovu 3 Action tokens (přebytek vrať).
+6. **Refresh** (obnovení): obnov vše vyčerpané (Captain card, Duty Officer, Ships, Locations) a nastav si znovu 3 Action tokens (přebytek vrať).
 
-- **Konec Resolution:** poslední Stardate se vyprázdní, hraje se do konce tahu druhého hráče, pak ještě jeden tah každý, pak Final Scoring (viz Blok 1).
+- **Konec Resolution:** poslední Stardate se vyprázdní, hraje se do konce tahu druhého hráče, pak ještě jeden tah každý, pak Final Scoring (závěrečné bodování).
 
 ### Co vysvětlit až během hry
 

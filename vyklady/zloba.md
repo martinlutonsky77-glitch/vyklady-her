@@ -232,7 +232,7 @@ Komiks ukazuje první kolo sólo hry proti frakci AP. Panely: (1) Stůl je přip
 
 Z čeho jsou body:
 
-- **Ovládání oblasti:** nejvíc jednotek v oblasti = hodnota jejího žetonu (každé kolo). Remíza = nikdo.
+- **Ovládání oblasti:** kdo má v oblasti nejvíc jednotek, bere každé kolo body podle hodnoty jejího žetonu. Při remíze je nebere nikdo.
 - **Nadvláda:** kdo oblast ovládá a je v ní jediný, dostane +1.
 - **Bonusy elit:** některé elitní jednotky dají body za oblast, kterou **ovládáš** (jednou za typ jednotky v oblasti).
 - **Mapa:** 🔧 oblasti 1–8 se vyhodnocují v tomto pořadí a číslo oblasti **není** její hodnota. Okolo mapy leží **Pobřeží** se čtyřmi zónami nasazení. Z Pobřeží se jde do oblastí 1–6; zpátky se nevrací. Na Pobřeží nelze útočit. Sousedí oblasti, které mají společnou hranici, nebo které spojuje zemní most se šipkou. Oblast 7 sousedí s 5, 6 a 8; oblast 8 jen se 7 (podle vyobrazení plánu v pravidlech).
@@ -265,8 +265,8 @@ Z čeho jsou body:
 Co smíš navíc kdykoli v tahu:
 
 - **Nákup:** koupit elitní jednotky nebo schopnosti frakce za korrakamy. Cena je na podložce. Nasadí se do zóny nasazení, pokud schopnost neříká jinak. Koupit lze jen to, co lze legálně položit. Není to akce.
-- **Vševidoucí kostka:** navíc k akci: Dolování (1 korrakam), Úder (zaútoč kamkoli: 1 zranění), Zteč (jako Boj: 2 zranění), Zdvojení (zopakuj akci, kterou jsi právě provedl; nemusí být stejně).
-- **Karta podpory:** jen ve svém tahu.
+- **Vševidoucí kostka:** Smíš ji použít navíc k akci. Její výsledky: Dolování (1 korrakam), Úder (zaútoč kamkoli: 1 zranění), Zteč (jako Boj: 2 zranění), Zdvojení (zopakuj akci, kterou jsi právě provedl; nemusíš ji provést stejně).
+- **Karta podpory:** kartu podpory smíš použít jen ve svém tahu.
 - **Hromadný odchod:** místo akce utratíš **dvě** kostky (i vševidoucí, na stranách nezáleží) a přesuneš libovolně mnoho jednotek z jedné oblasti do sousedních. Počítá se jako akce.
 - **Bez kostky:** Nechceš akci kostky? Můžeš ji zahodit. Nemáš kostku? Tah se přeskočí, i bez nákupů a vševidoucí kostky. Fáze končí, když nikdo nemá kostku.
 - **Kde smí být Posílení:** 🔴 **Častá chyba:** Posílení je jen tam, kde už máš vojáka. Na Pobřeží (zóna nasazení) smíš, pokud tam už jeden voják je. Zahazovat vlastní vojáky nelze.
@@ -280,18 +280,18 @@ Co smíš navíc kdykoli v tahu:
 - **Útok:** vždy na **jednu oblast** a **jednu frakci** v ní. Zranění rozděl mezi její jednotky v oblasti, jak chceš. Co přebývá po porážce všech, propadne. Vlastní frakci zranit nelze.
 - **Odolnost:** základní voják má odolnost 1 a po zranění odchází do zásoby odstraněných jednotek vedle podložky. Odtud se vrací jen schopnostmi, které vojáky „šikují“ nebo berou ze zásoby odstraněných jednotek. Elitní kostka se pokládá s největším číslem nahoru a každé zranění ho snižuje o 1. Na nule se jednotka vrací na podložku a lze ji znovu koupit.
 - **Fáze 6, Vítězné body:** v pořadí oblastí 1–8: ovládání, nadvláda, bonusy elit. Symbol na žetonu se tu ignoruje (je jen pro Válečnou kořist).
-- **Konec hry:** Pak zkontrolujte 30 VB. Dosáhl-li ho víc hráčů, vyhrává nejvíc bodů, pak víc oblastí (bez Pobřeží), pak kámen-nůžky-papír (nebo sdílené vítězství).
+- **Konec hry:** Na konci kola zkontrolujte, jestli má někdo 30 VB. Dosáhl-li ho víc hráčů, vyhrává nejvíc bodů, pak víc oblastí (bez Pobřeží), pak kámen-nůžky-papír (nebo sdílené vítězství).
 - **Bonus jen při ovládání:** 🔴 **Častá chyba:** bonus elit se počítá jen v oblastech, které **ovládáš** (errata).
 
 💡 Napovídej: „Nejde o armádu, jde o to, kdo drží oblasti na konci kola.“
 
 ### Co vysvětlit až během hry
 
-- **Korrakamy docházejí** (zásoba je 20): při nedostatku se bere po jednom podle pořadí hráčů.
+- **Korrakamy docházejí** – v zásobě jich je 20. Když nestačí, bere se po jednom podle pořadí hráčů.
 - **Nasazení není přesun:** schopnosti na přesun se při nasazení nespouštějí.
-- **Pasivní schopnosti** elit („oblast, která má X“) působí jednou za oblast; aktivní každá jednotka zvlášť.
+- **Pasivní schopnosti** u elitních jednotek („oblast, která má X“) působí jednou za oblast; aktivní každá jednotka zvlášť.
 - **Přesun o víc oblastí** se počítá jako dva jednotlivé přesuny.
-- **Sešikování** (gather): jednotky lze vzít z podložky, z mapy i ze zásoby odstraněných jednotek.
+- **Sešikování** (gather) znamená, že jednotky lze vzít z podložky, z mapy i ze zásoby odstraněných jednotek.
 - **Nováčci:** smí si vzít druhou kartu podpory pro vyrovnání.
 
 ### Kolo v jednom obrázku
@@ -305,22 +305,22 @@ Boj ani přesuny nejsou zvláštní fáze: dějí se v páté fázi, v akcích. 
 ## Sólo a kooperativní režim
 
 - **Mise v sólu a koopu:** 🗣️ „Teď hrajeme proti jedné nepřátelské frakci, kterou vede hra podle pokynů. Všichni hráči sdílejí body a vyhrají, když splní misi na kartě scénáře.“
-- **Nepřítel:** frakce AP se vybírá volně. Má vlastní oboustrannou podložku (strana AP s písmeny A, B, C u elit) a **tři scénáře** (karty) pro jakýkoli počet hráčů 1–4. AP nemá kartu podpory a má 25 vojáků.
-- **Příprava sóla a koopu:** akčních kostek **4** (1 hráč), **5** (2), **7** (3), **9** (4). Kostka počítadla kol na 1. Hoď kostkou chaosu a polož žeton ZAP na odpovídající oblast; hoď ji znovu a nech ji ukázanou. Karta scénáře může toto změnit a určuje rozmístění žetonů VB. Lidští hráči si vezmou tolik základních vojáků: 1 hráč 20, 2 hráči 15, 3 hráči 12, 4 hráči 10 (jeden sdílený ukazatel bodů). V přípravě nasadí 4 / 3 / 2 / 1 vojáků každý, v každém kole 1. AP dá na základnu 4 vojáky.
+- **Nepřítel:** nepřátelská frakce (AP) se vybírá volně. Má vlastní oboustrannou podložku (strana AP s písmeny A, B, C u elit) a **tři scénáře** (karty) pro jakýkoli počet hráčů 1–4. AP nemá kartu podpory a má 25 vojáků.
+- **Příprava sóla a koopu:** akčních kostek **4** (1 hráč), **5** (2), **7** (3), **9** (4). Kostka počítadla kol na 1. Hoď kostkou chaosu a polož žeton ZAP na odpovídající oblast; hoď ji znovu a nech ji ukázanou. Karta scénáře může toto změnit a určuje rozmístění žetonů VB. Lidští hráči si vezmou tolik základních vojáků: 1 hráč 20, 2 hráči 15, 3 hráči 12, 4 hráči 10 (jeden sdílený ukazatel bodů). V přípravě nasadí 4 / 3 / 2 / 1 vojáků každý, v každém kole potom po 1. AP dá na základnu 4 vojáky.
 - **Kolo:**
   1. **Údržba AP:** kromě kola 1 zvyš kostku počítadla kol (nad 6 zůstane 6) a předej žeton začínajícího hráče dál. AP posune základnu na další číslo (po 8 na 1), pokud scénář neříká jinak. Pak **tolikrát, kolikáté je kolo**, proveď účinek kostky chaosu z karty scénáře a posuň kostku o 1 (po 8 na 1).
   2. **Válečná kořist AP:** v kole 1 se přeskakuje. Získá-li později AP bonusovou akci, provede ji jako stejnou akci na své kostce.
   3. **Přípravné práce AP:** lidé jako obvykle (jen počet vojáků podle tabulky). AP dá na základnu tolik vojáků, kolik je hráčů, hodí vševidoucí kostkou a vezme 1 korrakam.
   4. **Výběr kostek AP:** lidé berou kostky podle pořadí; **poslední kostku dostane AP**, ne hráč s nejméně body.
-  5. **Kdy hraje AP:** po tahu každého hráče hraje AP tolik tahů, kolik je hráčů; vždy po všech lidech. Celkem 3 tahy v sólu, 2 série v koopu.
+  5. **Kdy hraje AP:** po tahu každého hráče hraje AP tolik tahů, kolik je hráčů; vždy po všech lidech. V sólu má tedy AP celkem 3 tahy, ve více hráčích 2 série tahů.
   6. **Body v sólu a koopu:** hráči mají jedno společné skóre. Ovládání: sečtou se vojáci všech lidí proti AP. Nadvláda: každý člověk se bere zvlášť, takže při dvou lidských frakcích v oblasti nadvláda není. Na konci fáze se ověří mise. Ve scénáři s body prohráváš, když AP dosáhne cíle před tebou; při shodě na bodech vyhrává ten, kdo má víc.
 - **Tah AP:** nejdřív koupí elity, na které má korrakamy (nejdřív elity s písmenem A, pak B, pak C; v rámci písmene zleva doprava; nasazuje je na základnu; nikdy ne schopnosti bez písmene, ty se spouštějí jen kostkou chaosu). Pak provede akci ze své kostky. První akce je z kostky, kterou při výběru dostala, další pokaždé hodí.
   - **Dolování AP:** vezme 2 korrakamy a ihned je utratí.
   - **Posílení AP:** 4 vojáci do oblasti s nejvyšším ohrožením, kde už má vojáka.
   - **Přesun AP:** rozdělí síly v oblasti, kde má nejvíc jednotek.
-  - **Boj AP:** způsobí 1 zranění v oblasti s nejvyšším ohrožením, kde je nebo sousedí s oblastí, kde je; pak ještě jednou (ohrožení přepočítá).
-  - **Vševidoucí kostka AP:** hned po první akci kola. Dolování 2 korrakamy; Úder dvakrát 1 zranění na nejvyšší ohrožení; Zteč dvakrát 2 zranění; Zdvojení zopakuje první akci kola.
-- **Ohrožení:** pro oblast: 1 za každého základního vojáka a 3 za každou elitu všech lidských frakcí. Shoda: nižší číslo oblasti.
+  - **Boj AP:** způsobí 1 zranění v oblasti s nejvyšším ohrožením, kde má jednotky, nebo která s takovou oblastí sousedí; pak ještě jednou (ohrožení přepočítá).
+  - **Vševidoucí kostka AP:** hned po první akci kola. Dolování 2 korrakamy; Úder dvakrát 1 zranění v oblasti s nejvyšším ohrožením; Zteč dvakrát 2 zranění; Zdvojení zopakuje první akci kola.
+- **Ohrožení:** počítá se pro každou oblast: 1 za každého základního vojáka a 3 za každou elitu všech lidských frakcí. Při shodě rozhodne nižší číslo oblasti.
 - **Rozdělení sil:** elity jdou do sousední oblasti s nejvyšším ohrožením; základní vojáci se rovnoměrně rozdělí do sousedních oblastí od nejnižšího čísla; jeden základní voják zůstane. Síly se rozdělí i tehdy, když v oblasti nezbude žádný voják AP.
 - **Zranění od AP:** nejdřív elity (když je více cílů, vybírají hráči), pak základní vojáci; zranění lze rozdělit mezi více lidských frakcí.
 - **Sbírání vojáků u AP:** nejdřív ze zásoby odstraněných jednotek, pak z nenasazených jednotek, pak z mapy od nejnižší oblasti.

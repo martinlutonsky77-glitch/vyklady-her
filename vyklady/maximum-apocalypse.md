@@ -149,7 +149,7 @@ Výklad na 10 minut. Styl: mise a prohra → tah v pěti krocích → monstra a 
 
 🔧 **0. Příprava stolu**
 
-- **Mise a mapa:** Vyber **misi**; její díly mapy zamíchej a polož lícem dolů (každý kolmo vedle jiného). **Van (dodávku)** na vnější okraj.
+- **Mise a mapa:** Vyber **misi**; její díly mapy zamíchej a polož lícem dolů (každý kolmo vedle jiného). **Van (dodávku)** postav na vnější okraj.
 - **Monstra v přípravě:** **Balíček monster** sestav ze sad, které mise uvádí. Každý hráč si lízne 1 monstrum, které je k němu „přilepené“.
 - **Balíčky Scavenge:** Balíčky **Scavenge (sběr)**: Fuel – palivo (červený), Food – jídlo (zelený), Ammo & Gear – munice a výbava (modrý).
 - **Výbava hráče:** Každý: přeživší (karta, balíček, figurka), ukazatel životů na start, **kostka Hunger na 1**, 4 karty do ruky.
@@ -162,19 +162,19 @@ Výklad na 10 minut. Styl: mise a prohra → tah v pěti krocích → monstra a 
 **2. Mise a prohra (blok 1)**
 
 - **Výhra:** splníte všechny cíle mise (kontrola na konci každého tahu).
-- **Vyřazení:** 0 životů, nebo máte líznout a balíček přeživšího je prázdný.
-- **Prohra týmu:** vyřazeni jsou všichni, nebo má být položen žeton monstra a žádný nezbývá.
+- **Vyřazení:** vyřazeni jste, když máte 0 životů, nebo máte líznout a balíček přeživšího je prázdný.
+- **Prohra týmu:** prohráváte, když jsou vyřazeni všichni, nebo má být položen žeton monstra a žádný nezbývá.
 
 ⏸️ *Pauza na otázky.*
 
 **3. Tah v pěti krocích (blok 2)**
 
-- **1. Spawn:** hod 2 Spawn dice – na každý odkrytý díl s tím číslem žeton monstra (max. 3 na dílu). Stojí-li tam hráč, lízne si místo toho monstrum. **7 = nic.**
-- **Líznutí karty:** **2. Líznout 1 kartu** (limit ruky 10).
+- **1. Spawn:** hoď 2 Spawn dice a na každý odkrytý díl s tím číslem polož žeton monstra (max. 3 na dílu). Stojí-li tam hráč, lízne si místo toho monstrum. Padne-li 7, nestane se nic.
+- **Líznutí karty:** lízni 1 kartu (limit ruky 10).
 - **3. Přesně 4 akce:** pohyb, líznout, Scavenge (každý díl 1× za tah), zahrát kartu, použít akci karty.
 - **Volné akce (1× za tah):** odhodit 2 karty za 1 novou, vyměnit karty Scavenge s hráčem na stejném dílu, odevzdat karty úkolu.
 - **4. Monstra:** přilepená monstra útočí zleva doprava.
-- **Růst Hunger:** **5. Hunger +1.** Na 6 hladovíš a každý tah bereš zranění podle karty postavy. Food snižuje Hunger.
+- **Růst Hunger:** Hunger stoupne o 1. Na 6 hladovíš a každý tah bereš zranění podle karty postavy. Food snižuje Hunger.
 
 ⏸️ *Pauza na otázky.*
 
@@ -183,7 +183,7 @@ Výklad na 10 minut. Styl: mise a prohra → tah v pěti krocích → monstra a 
 - **Pohyb** stojí 1 akci, jen kolmo. Neodkrytý díl před vstupem nejdřív otoč.
 - **Vstup na díl:** Vstup na díl se žetony: máš-li přilepené monstrum, lízneš monstrum za každý žeton. Nemáš-li, můžeš zkusit **Stealth**: hod 2 kostkami proti svému Stealth (−1 za každý žeton).
 - **Range (dosah):** Short = tvůj díl · Mid = tvůj + kolmo sousední · Long = 1–2 díly daleko (ne tvůj).
-- **Gear a Storage:** Gear: Storage (úložný prostor) 4; od každé karty Gear jen 1 kopie (kromě Fuel). Zbraň bez Ammo nefunguje, ale zůstává.
+- **Gear a Storage:** na Gear máš Storage (úložný prostor) 4 a od každé karty Gear smíš mít jen 1 kopii (kromě Fuel). Zbraň bez Ammo nefunguje, ale zůstává.
 
 ⏸️ *Pauza na otázky.*
 
@@ -235,16 +235,16 @@ Každý tah přináší nová monstra a Hunger; tým vyhrává splněním mise.
 
 **Varianty ze základních pravidel**
 
-- **Veterán a pes:** jedna postava ze dvou figurek, sdílená kostka Hunger, monstra se dělí napůl.
+- **Veterán a pes:** tvoří jednu postavu ze dvou figurek, sdílená kostka Hunger, monstra se dělí napůl.
 - **Multi-class (dvě povolání):** dva přeživší se sdíleným balíčkem, 8 karet do ruky, limit 20.
-- **Balíček Spawn** místo kostek – méně náhody.
+- **Balíček Spawn** se používá místo kostek – je v něm méně náhody.
 - **Těžší varianta:** hra končí vyřazením prvního přeživšího.
 
 ## Sólo hra
 
 - Sólo má v pravidlech **úpravy**:
-  - **Long range v sólu:** karty se zraněním na **Long range** se počítají jako **Mid** a dávají **polovinu zranění** (zaokrouhlit nahoru);
+  - **Long range v sólu:** karty se zraněním na **Long range** se počítají jako **Mid** a dávají **polovinu zranění** (zaokrouhlit nahoru).
   - **Storage v sólu:** Storage (úložný prostor) pro Gear je 6 místo 4.
   - **Scavenge a limit ruky:** karty Scavenge se **nepočítají** do limitu ruky.
 - **Varianta pro sólo:** 💡 Napovídej: na první sólo zkus variantu **Multi-class** (dva přeživší se sdíleným balíčkem) nebo **veterána a psa** – víc možností na tah.
-- **Čas v sólu:** 🔴 **Častá chyba:** v sólu podceňovat balíček – čas neodměřuje Hunger, ale **počet karet**. Odhazování 2 za 1 balíček rychle vyčerpá.
+- **Čas v sólu:** 🔴 **Častá chyba:** v sólu podceňovat balíček – čas neodměřuje Hunger, ale **počet karet**. Odhazování 2 karet za 1 novou balíček rychle vyčerpá.

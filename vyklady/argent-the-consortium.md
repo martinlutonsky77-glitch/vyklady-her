@@ -161,7 +161,7 @@ Pomocná karta pro každého hráče, připomenutí pro ty, kdo už hráli, a sl
 - **Wound:** Wound (zranění) pošle Mage do Infirmary (ošetřovny).
 - **Infirmary:** Zraněný Mage v ní zůstane do konce kola, pokud ho někdo nevyléčí nebo nevyhostí, a žádnou odměnu slotu už nedostane. Nedá se do ní stavět přímo, nejde tam zraňovat a nejde ji zamknout.
 - **Sympathy Bonus:** Jakmile tvého Mage zraní soupeř, hned bereš 2 Gold (zlata), nebo 1 Mana, nebo 1 IP (strana A). Za zranění vlastního Mage nic. Když reakce tvého Mage před Infirmary zachrání, bonus také nedostaneš.
-- **Banish:** Banish (vyhoštění) vrátí Mage majiteli do Office a smí ho postavit znovu. Žádný bonus za to není.
+- **Banish:** Banish (vyhoštění) vrátí Mage majiteli do Office a majitel ho smí postavit znovu. Žádný bonus za to není.
 - **Heal:** Heal (vyléčení) vrátí Mage z Infirmary do Office.
 - **Move:** Move (přesun) posune Mage do jiného volného slotu, v téže nebo sousední místnosti podle karty. Sousedí se jen hranou, ne rohem.
 - **Lock:** Do zamčené místnosti, z ní ani v ní se nehýbe a Spells a efekty na ni nedosáhnou. Vyhodnotí se normálně a pak se odemkne. ❓ Zda do ní smíš běžnou akcí postavit nového Mage, pravidla výslovně neříkají \[ověřit\].
@@ -211,7 +211,7 @@ Pomocná karta pro každého hráče, připomenutí pro ty, kdo už hráli, a sl
 | **Most Research** | Nejvyšší součet úrovní všech naučených Spells. |
 | **Most Diversity** | Nejvíc různých symbolů na Supporters plus různých symbolů na Spells, nejvýš 10. |
 
-- **Remíza u voliče:** Vyhrává ten z remízujících, kdo na něm má Mark. Má-li ji víc z nich, nebo žádný, rozhoduje víc IP. Při stejném IP ten, kdo na to číslo došel dřív (jeho žeton leží v komínku níž).
+- **Remíza u voliče:** Vyhrává ten z remízujících, kdo na něm má Mark. Má-li Mark víc z nich, nebo žádný, rozhoduje víc IP. Při stejném IP ten, kdo na to číslo došel dřív (jeho žeton leží v komínku pod ostatními).
 - **Druhý nejvíc:** Voliče 2nd Most Influence a 2nd Most Supporters dostane druhý v pořadí. Kdo prohrál remízu o první místo, je druhý. Jeden hráč nikdy nevyhraje oba hlasy.
 - **Remíza v hlasech:** Při stejném počtu hlasů vyhrává ten, kdo má víc IP. Mají-li stejně i IP, vyhrává ten, kdo na to číslo došel dřív.
 

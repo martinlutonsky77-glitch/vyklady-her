@@ -177,8 +177,8 @@ Výklad na 10–12 minut pro základní hru. Styl: cíl a body nejdřív, pak ko
 
 🔧 **0. Příprava stolu**
 
-- **Plán a Market Stalls:** Plán, ukazatel kola na 1. Market Stalls (tržní stánky) podle počtu hráčů: 2 = 1 vojenský + 1 ekonomický, 3 = 1 + 2, 4 = 2 + 2.
-- **Longships v přípravě:** Veřejné Longships (lodě) na plán, soukromé Longships k Shipwright's Hut (loděnice) – Longships „3+/4+“ vrať při menším počtu.
+- **Plán a Market Stalls:** Rozložte plán a ukazatel kola dejte na 1. Potom vyložte Market Stalls (tržní stánky) podle počtu hráčů: 2 = 1 vojenský + 1 ekonomický, 3 = 1 + 2, 4 = 2 + 2.
+- **Longships v přípravě:** Veřejné Longships (lodě) dejte na plán a soukromé k Shipwright's Hut (loděnice). Longships „3+/4+“ vraťte, když hraje méně hráčů.
 - **Balíčky:** Zamíchej balíčky: obchodní lodě, Runes (runy), Journeys (výpravy), nestvůry, Destiny (osudy), trollové, draugrové.
 - **Vůdci a výbava:** Hráči (od posledního proti směru) vybírají vůdce. Každý: 1 jídlo, 1 dřevo, 1 Coin (mince), 1 Favor (přízeň), 1 Swordsman (šermíř, bílá kostka). 3 dělníci (ve dvou 4), 1 dělník do společné zásoby.
 - **Začínající hráč:** Začíná, kdo naposledy získal slávu v boji.
@@ -220,7 +220,7 @@ Výklad na 10–12 minut pro základní hru. Styl: cíl a body nejdřív, pak ko
 
 **5. Journeys a krmení (blok 4)**
 
-- **Karta Journey:** U břehu s Longship odhal Journey: Klid, Kraken (boj), Ztraceni, Bezvětří, Bouře, Vír – ztráty jen z Longship.
+- **Karta Journey:** U břehu s Longship odhal Journey: Klid, Kraken (boj), Ztraceni, Bezvětří, Bouře, Vír – ztráty berete jen z Longship.
 - **Krmení posádky:** Po kartě Journey přijde **krmení**: dva bližší břehy 1 jídlo = 2 válečníci, dva vzdálené 1 jídlo = 1 válečník. Nenakrmení jdou pryč. Jídlo na Longship propadne celé.
 - **Boj s nestvůrou:** Po krmení bojují zbylí válečníci s nestvůrou u břehu.
 - **Troll a Blame:** kdo trolla zabije, zbaví se 1 Blame a 1 Blame dá jinému. Když troll přežije, dostane 1 Blame každý.
@@ -235,8 +235,8 @@ Výklad na 10–12 minut pro základní hru. Styl: cíl a body nejdřív, pak ko
 
 **Konec hry**
 
-- **Bodování na konci:** Po 8. kole: Destiny (sám splníš = velký bonus, remíza = malý), sady nepřátel (5 za každou sadu jedné nestvůry nebo draugra každé barvy; trollové se nepočítají), Runes, soukromé Longships, Favor ×2, Coins /3, mínus Blame podle tabulky na plánu.
-- **Remíza:** víc poražených nepřátel.
+- **Bodování na konci:** Po 8. kole: Destiny (velký bonus, když ji splníš sám, malý při remíze), sady nepřátel (5 za každou sadu jedné nestvůry nebo draugra každé barvy; trollové se nepočítají), Runes, soukromé Longships, Favor ×2, Coins /3, mínus Blame podle tabulky na plánu.
+- **Remíza:** při shodě vyhrává ten, kdo porazil víc nepřátel.
 
 **Shrnutí (20 s)**
 
@@ -275,10 +275,10 @@ Výklad na 10–12 minut pro základní hru. Styl: cíl a body nejdřív, pak ko
 
 **The Dark Mountains**
 
-- **Deska The Dark Mountains:** Přidávají **desku The Dark Mountains** vpravo nahoru od plánu: Bergrisars (bergrisaři, obrší nepřátelé) lícem nahoru a Land Journeys (pozemní výpravy) lícem dolů.
-- **Archers (lukostřelci):** nová kostka jen s 1 prázdnou stěnou; při lovu často dvojité jídlo. Získáváš je hlavně za Bergrisars.
+- **Deska The Dark Mountains:** Rozšíření přidává **desku The Dark Mountains** vpravo nahoru od plánu: Bergrisars (bergrisaři, obrší nepřátelé) lícem nahoru a Land Journeys (pozemní výpravy) lícem dolů.
+- **Archers (lukostřelci):** Archers jsou nová kostka jen s 1 prázdnou stěnou; při lovu často dvojité jídlo. Získáváš je hlavně za Bergrisars.
 - **Bergrisar:** dělník na jeho místo = boj s ním a nejdřív Land Journey (Zloděj, Osamělý válečník, Bloudit, Zatarasená cesta, Vánice, Bandité, Lavina, Klid). Bojuje se po draugrech, před nestvůrami. Neporažený Bergrisar zůstává a nepřibírá Coin.
-- **Beggar (žebrácký stánek):** je ve hře vždy: pojme libovolný počet dělníků, dá 1 Blame a 1 surovinu dle volby.
+- **Beggar (žebrácký stánek):** Beggar je ve hře vždy: pojme libovolný počet dělníků, dá 1 Blame a 1 surovinu dle volby.
 - **Noví nepřátelé:** Noví nepřátelé s vlastnostmi (např. Temný šaman: štíty nefungují; Mlhochodec: zabije každou kostku, která ho zasáhne; Pekelný kněz: léčí se o 1). Čtete text karty.
 - **Novinky The Dark Mountains:** Nové Runes, Destiny, Market Stalls, vůdci Jorunn a Ragnhild; hra až pro 5 hráčů.
 - **Hory v jedné větě:** 🗣️ „Hory jsou třetí bojová cesta vedle trolla a moře – obr za Archers, ale nejdřív přežijte cestu.“
@@ -288,7 +288,7 @@ Výklad na 10–12 minut pro základní hru. Styl: cíl a body nejdřív, pak ko
 
 - **Sacrifice žetony:** Každá kostka, která zahyne (boj, hlad, výprava), dá **žeton** Sacrifice (oběti) její barvy na tvou desku pohřebiště. Kostky vrácené kvůli limitu 8 žeton nedávají.
 - **Utrácení žetonů:** Po vyhodnocení každého bojového místa smíš žetony utratit na desce Valhally: 2 žetony = 1 Glory; 3 žetony = kostka dle volby; **požehnání valkýr** (okamžitá nebo trvalá) a **epické nestvůry** (Fenrir, Jörmungandr, Ymir…) s Glory hned i na konci.
-- **Kostka vůdce:** každý má 1; když s ní hodíš, spustí se schopnost na desce vůdce. Zraněná jde do zásoby, vyléčí ji okamžité požehnání.
+- **Kostka vůdce:** Každý vůdce má 1 vlastní kostku; když s ní hodíš, spustí se schopnost na desce vůdce. Zraněná jde do zásoby, vyléčí ji okamžité požehnání.
 - **Berserkové a štítonoši:** Nové kostky: **berserkové** (3× dvojitý zásah, umírají první) a **štítonoši** (zásah a štít najednou).
 - **Nepovinné výsledky:** Výsledky kostek jsou nepovinné – můžeš vzít ztrátu i se štítem (kvůli žetonům Sacrifice).
 - **Novinky Valhally:** Noví vůdci Hemming a Thyra, nové Destiny, Runes a Market Stall.

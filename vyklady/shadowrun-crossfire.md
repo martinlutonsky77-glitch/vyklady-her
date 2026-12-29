@@ -215,12 +215,12 @@ Výklad trvá asi 15 minut ve 4 blocích. Kooperativní budování balíčku: ne
 
 🔧 **0. Příprava stolu**
 
-- **Runner screen:** Každý Runner (běžec): Runner screen (štítek běžce) s rasou (člověk, trpaslík, elf, ork, troll), ten určí zdraví, počet karet do ruky a startovní nuyeny.
+- **Runner screen:** Každý Runner (běžec) má Runner screen (štítek běžce) s rasou (člověk, trpaslík, elf, ork, troll), ten určí zdraví, počet karet do ruky a startovní nuyeny.
 - **Role a barvy:** Face (tvář, červená), Decker (zelená), Mage (mág, modrá), Street Samurai (pouliční samuraj, černá). Startovní balíček: 7 základních karet, 4 tvé barvy a po 1 od každé další.
 - **Dvě role na hráče:** Ve 3 hráčích má jeden dvě role, ve 2 mají obě dvě. Kdo má dvě role, vymění 1 kartu za Icon Grab a má +1 nuyen. Úroveň Crossfire (Křížové palby) začíná na −1 (3 hráči) nebo −2 (2 hráči).
-- **Balíčky a Black Market:** Black Market (Černý trh): 6 karet lícem nahoru. Balíčky Obstacles (překážek) normální a těžký, balíček Crossfire.
+- **Balíčky a Black Market:** Vyložte 6 karet Black Market (Černý trh) lícem nahoru. Připravte normální a těžký balíček Obstacles (překážek) a balíček Crossfire.
 - **Scene 1:** Karta mise Crossfire: Scene 1 = tolik Obstacles, kolik je Runnerů. Každá jde k Runnerovi její barvy.
-- **Mission leader:** Mission leader (vedoucí mise) zůstane celá hra stejný.
+- **Mission leader:** Mission leader (vedoucí mise) zůstává po celou hru stejný.
 
 **1. Úvod**
 
@@ -245,7 +245,7 @@ Výklad trvá asi 15 minut ve 4 blocích. Kooperativní budování balíčku: ne
 5. **Dostat zásah:** 🗣️ „Každá Obstacle, která stále stojí proti vám, útočí svou silou. Sečtěte to a uberte si zdraví.“
 6. **Dobrat:** 🗣️ „Máte 3 nebo méně karet? Doberte 2.“
 7. **Black Market:** 🗣️ „Za nuyeny kupte, co chcete. Koupená karta jde rovnou do ruky.“
-8. **Konec tahu:** další Runner.
+8. **Konec tahu:** Na řadě je další Runner.
 
 - **Ukázkový tah:** 🗣️ Samuraj zahraje 2× Quick Shot (černé zranění) na Obstacle, která stojí proti němu, a smaže dvě černá políčka. Mág mu pomůže kartou Mana na modré políčko, které samuraj sám nesmaže.
 
@@ -255,9 +255,9 @@ Výklad trvá asi 15 minut ve 4 blocích. Kooperativní budování balíčku: ne
 
 - **Staggered (otřesený):** 🗣️ „Klesne-li zdraví pod 1, zamícháte ruku i odhazovací balíček zpět, dostanete žeton Exhausted (vyčerpání) a nemůžete na Black Market. Vyléčení aspoň o 1: dobere 2 a Staggered zmizí.“
 - **Critical:** 🗣️ „Další zásah, když jste Staggered: do konce Scene už nic neděláte.“
-- **Konec Scene:** 🗣️ „Na konci tahu nestojí proti nikomu žádná Obstacle.“
+- **Konec Scene:** 🗣️ „Scene končí, když na konci tahu nestojí proti nikomu žádná Obstacle.“
 - **Breather (oddech):** 🗣️ „Všichni kromě Critical sundají Exhausted, každý +1 zdraví a po řadě jedna karta z Black Market.“
-- **Další Scene:** Scene 2 o 1 Obstacle víc, Scene 3 o 2 víc. Nejdřív těžké Obstacles až do úrovně Crossfire, zbytek normální.
+- **Další Scene:** Scene 2 o 1 Obstacle víc, Scene 3 o 2 víc. Kolik je úroveň Crossfire, tolik z nich vezměte nejdřív z těžkého balíčku, zbytek z normálního.
 
 ⏸️ *Pauza na otázky.*
 
@@ -275,11 +275,11 @@ Výklad trvá asi 15 minut ve 4 blocích. Kooperativní budování balíčku: ne
 **7. Až během hry**
 
 - **Assist karty:** Assist (pomocné karty) jdou zahrát i v tahu jiného Runnera; kam zranění půjde, rozhoduje Runner na tahu.
-- **Schopnosti Obstacles:** Flipped (při otočení), Defeated (při poražení), trvalé a podle úrovně Crossfire.
+- **Schopnosti Obstacles:** Obstacles mají schopnosti Flipped (při otočení), Defeated (při poražení), trvalé a takové, které platí podle úrovně Crossfire.
 - **Zákaz Can't:** Can't („Nesmí“) na Obstacle nebo Crossfire přebíjí povolení na kartě.
 - Bossové v jiných misích.
-- **Bonusové výzvy za karmu navíc:** Bring It On! (+1), Danger Zone (+2).
-- **Sólo:** jen v misi Extraction, hraješ všechny 4 role.
+- **Bonusové výzvy za karmu navíc:** kdo chce těžší hru, přidá výzvu Bring It On! (karma +1) nebo Danger Zone (karma +2).
+- **Sólo:** Sólo jde hrát jen v misi Extraction a hraješ všechny 4 role.
 
 **Malý slovníček:** Runner = běžec · Obstacle = překážka · Crossfire = Křížová palba · Black Market = Černý trh · Scene = scéna · Breather = oddech · Staggered = otřesený · Critical = kritický stav · Exhausted = vyčerpání · Abort = vzdát misi · Upgrade = vylepšení · Assist = pomoc.
 
@@ -297,8 +297,8 @@ Výklad trvá asi 15 minut ve 4 blocích. Kooperativní budování balíčku: ne
 
 - **Novinky High Caliber Ops:** Přidává 2 nové role, přes tucet karet Black Market, 50 nových Obstacles, 5 nových misí, nové Upgrades za karmu a základní karty s novými obrázky.
 - **Vícebarevné role:** Nové role jsou vícebarevné: Drone Rigger (dronový rigger) a Social Adept (sociální adept). Vícebarevná role si na začátku hry zvolí jednu ze svých dvou barev.
-- **Drone Rigger:** je černo-zelený: nahrazuje buď Street Samuraie (černá strana karty), nebo Deckera (zelená strana). Startovní balíček má 3× Mark, 3× Quick Shot a 1× Street Smarts.
-- **Social Adept:** je modro-červený: nahrazuje buď Mage (modrá), nebo Face (červená). Startovní balíček má 3× Mana, 1× Quick Shot a 3× Street Smarts.
+- **Drone Rigger:** Drone Rigger je černo-zelený: nahrazuje buď Street Samuraie (černá strana karty), nebo Deckera (zelená strana). Startovní balíček má 3× Mark, 3× Quick Shot a 1× Street Smarts.
+- **Social Adept:** Social Adept je modro-červený: nahrazuje buď Mage (modrá), nebo Face (červená). Startovní balíček má 3× Mana, 1× Quick Shot a 3× Street Smarts.
 - **Limit riggerů a adeptů:** V jedné misi může být nejvýš jeden rigger a nejvýš jeden adept.
 - **Až 6 hráčů:** Díky vícebarevným rolím hraje až 6 hráčů. Pátý a šestý hráč musí mít vícebarevnou roli.
 
@@ -313,8 +313,8 @@ Výklad trvá asi 15 minut ve 4 blocích. Kooperativní budování balíčku: ne
 **Character Creation Kit**
 
 - ❓ Podle popisu jde nejspíš o [Character Expansion Pack 1](https://boardgamegeek.com/boardgameexpansion/161992) (2014): postavy s novými obrázky, startovní balíček pro každou a sadu nálepek Upgrade **\[ověřit\]**.
-- **Nové Runner screens:** Přidává nové Runner screens s novými obrázky: 20 Runnerů, po čtyřech pro každou metarasu, startovní balíček pro každou postavu, 4 bonusové základní karty a 100 nálepek Upgrade.
-- **Role a metarasy v Kitu:** Nepřidává nové role ani nové metarasy. Zůstává pět metaras: člověk, trpaslík, elf, ork a troll.
+- **Nové Runner screens:** Character Creation Kit přidává nové Runner screens s novými obrázky: 20 Runnerů, po čtyřech pro každou metarasu, startovní balíček pro každou postavu, 4 bonusové základní karty a 100 nálepek Upgrade.
+- **Role a metarasy v Kitu:** Character Creation Kit nepřidává nové role ani nové metarasy. Zůstává pět metaras: člověk, trpaslík, elf, ork a troll.
 
 **Kampaň s karmou**
 

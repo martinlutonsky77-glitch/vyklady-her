@@ -263,11 +263,11 @@ Nov 1, 2026 · @Promens
 
 1. **Dílky:** body vytištěné na vašich dílcích vylepšení včetně skvostů.
 2. **Šlechta:** body na kartách v balíčku, kladné i záporné.
-3. **Cíle:** splněné karty cílů.
+3. **Cíle:** přičti body za splněné karty cílů.
 4. **Reputace:** čím vyšší úroveň, tím rychleji body rostou (1, 3, 6, 10, 15, 21 a Max 28).
 5. **Služebnictvo:** 2 body za každého sluhu na vaší desce.
 6. **Bohatství:** 1 bod za každých £200, které vám zbydou.
-7. **Karty vítězných bodů:** za vítězství ve dvoření.
+7. **Karty vítězných bodů:** přičti karty, které jsi získal za vítězství ve dvoření.
 
 💡 Řekni to takhle: „Body dává dům, společnost, splněné cíle, reputace, personál, peníze a láska. Nemusíte mít všechno, ale musíte vědět, o co se budete snažit.“
 
@@ -315,8 +315,8 @@ Na každé desce je pořadí kroků vytištěné. Při výkladu ho ukazuj prstem
 - **Speciální akce:** 🗣️ „Když potřebujete něco hned, můžete kdykoli ve svém tahu zaplatit reputací za tři věci.“
 
 - **Půjčení liber:** za každých půjčených £100 klesne reputace o 2 body.
-- **Odpočinek služebnictva:** za každého okamžitě odpočatého sluhu o 3 body.
-- **Obnova stavebního trhu:** o 4 body, nejvýš jednou za tah.
+- **Odpočinek služebnictva:** za každého sluhu, kterého necháte okamžitě odpočinout, klesne reputace o 3 body.
+- **Obnova stavebního trhu:** stojí 4 body reputace a lze ji provést nejvýš jednou za tah.
 
 - **Obnova bez peněz:** 🔴 **Častá chyba:** obnovit trh bez peněz. Z toho těží jen hráč po tobě.
 

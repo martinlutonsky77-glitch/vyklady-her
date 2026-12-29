@@ -350,11 +350,11 @@ Oct 29, 2026 · @Promens
 
 - **Oblasti a kodamové:** 🗣️ „Každá oblast Lesa dává něco jiného. Větší kostka odemkne lepší pole. Pole 1 vám posune **kodamu** v té oblasti. Další pole chtějí kostku aspoň 2, 3 a 4, poslední pole chce šestku.“
 
-- **Země Jomi:** duchové mitama a vážky (za suroviny).
+- **Země Jomi:** tady za suroviny získáte duchy mitama a vážky.
 - **Schody vědění:** **body pohybu** (BP), 1 až 4 podle kostky.
 - **Příbytek Velkého ducha:** amulety a drobnosti, hodnota kostky tu nehraje roli. Kdo je tu nejvýš, bude na podzim první v pořadí.
 - **Nefritová paseka:** suroviny (nefrit, saké, dřevo, kámen).
-- **Výhně:** krystaly a stavba budov.
+- **Výhně:** v téhle oblasti Lesa získáš krystaly a stavíš budovy.
 
 - **Překročení řeky:** 🗣️ „Když kostku převedete přes řeku, musíte se **kát**: hodnota klesne o 1, šestka dokonce o 3. Jednička řeku překročit nesmí. Z Příbytku Velkého ducha se řeka nepřekračuje. Za řekou si vyberete jednu přízeň: **kartu bitoku**, **kartu jókai** do ruky, nebo dvě drobnosti ze čtyř (karta vidění, kámen iwakura, poutník ke kameni, kodama o pole). Vybranou přízeň zakryjete **značkou hikaru**. Kostka zůstává za řekou do zimy.“
 
@@ -388,8 +388,8 @@ Oct 29, 2026 · @Promens
 - **Bodování na konci:** 🗣️ „Po čtvrté zimě se počítají body na konec hry:“
 
 1. **Poslední sklizeň:** Poslední sklizeň z fialových krystalů.
-2. **Body za pořadí:** První v pořadí tahů: 3 BC.
-3. **Poklona bitoku:** různé typy karet bitoku: 1, 2, 4, 7, 11, 16, 22 BC.
+2. **Body za pořadí:** První hráč v pořadí tahů dostane 3 BC.
+3. **Poklona bitoku:** body za různé typy karet bitoku: 1, 2, 4, 7, 11, 16, 22 BC.
 4. **Jezerní poklady:** na každé stupnici kodamů boduje první, druhý a třetí.
 5. **Kameny iwakura:** za každého poutníka u kamene 1 BC za každou věc, kterou kámen chce.
 6. **Kostky a suroviny:** Body ctnosti dostaneš i za součet kostek a zbylých surovin dělený čtyřmi.
@@ -402,11 +402,11 @@ Oct 29, 2026 · @Promens
 
 ### Co vysvětlit až během hry
 
-- **Akce dílků:** Akce jednotlivých dílků (mitama ara, nigi, saki, kuši, šinigami; vážky; brány torii) podle hráčské nápovědy.
-- **Spojení ducha mitama s vážkou:** jen ve chvíli, kdy jeden z nich získáte. Akce vážky platí až po spojení.
+- **Akce dílků:** Akce jednotlivých dílků (mitama ara, nigi, saki, kuši, šinigami; vážky; brány torii) najdete v hráčské nápovědě.
+- **Spojení ducha mitama s vážkou:** spojit je můžete jen ve chvíli, kdy jeden z nich získáte. Akce vážky platí až po spojení.
 - **Tři typy krystalů:** fialový krystal snů (na jaře a na konci), žlutý krystal paměti (body za akci), růžový krystal důvtipu (akce při vyložení karty u něj). Růžový krystal musí u místa ležet už před vyložením karty (autor na BGG).
 - **Budovy:** každý postaví nejvýš 6, cena je pod levým žetonem budovy na hráčské desce. Budovu postavenou v tomto tahu nesmíte hned použít.
-- **Žeton trojnásobné suroviny:** 3 stejné suroviny směníte kdykoli tam i zpět.
+- **Žeton trojnásobné suroviny:** 3 stejné suroviny můžete kdykoli vyměnit za žeton trojnásobné suroviny a zase zpátky.
 - **Hra dvou hráčů:** pole 6 v Příbytku Velkého ducha kopíruje akci lesa soupeřovy kostky (ne budovy a ne kostky za řekou). Neutrální kodama na poli X se počítá jako další hráč.
 
 ## Rozšíření
@@ -423,7 +423,7 @@ Oct 29, 2026 · @Promens
 
 ### Jak moduly mění pravidla
 
-- **Conversations, karty a kameny:** nové karty aliance se hrají jako jókai a dávají hybridní akci. Na konci hry se počítají pro kameny iwakura jako dva typy najednou. Když ji v zimě vyřadíš, získáš 2 BC za každý kámen iwakura na hráčské desce, nejvýše 8 BC. Pět nových kamenů iwakura boduje za splněné karty vidění, za vážky spojené s duchem mitama, za poutníky na políčkách brány a osvícení a za dva druhy krystalů (růžové a fialové, růžové a žluté). Jako vždy nebodují bez poutníka u sebe.
+- **Conversations, karty a kameny:** nové karty aliance se hrají jako jókai a dávají hybridní akci. Na konci hry se počítají pro kameny iwakura jako dva typy najednou. Když kartu aliance v zimě vyřadíš, získáš 2 BC za každý kámen iwakura na hráčské desce, nejvýše 8 BC. Pět nových kamenů iwakura boduje za splněné karty vidění, za vážky spojené s duchem mitama, za poutníky na políčkách brány a osvícení a za dva druhy krystalů (růžové a fialové, růžové a žluté). Jako vždy nebodují bez poutníka u sebe.
 - **Kodamas, příprava:** vezmi náhodně po 1 novém dílku každého typu jezera a přidej 2 dílky ze základní hry. Pravidla je ukazují jen na obrázku: oba mají dole čísla 3, 2, 1 a nahoře tři ryby, první dílek s čísly 3 a 5 (první ryba je bez čísla), druhý s čísly 2, 4 a 6. Zbylé 3 dílky základní hry vrať do krabice. Pět vybraných dílků zamíchej a do každé z pěti oblastí Lesa dej jeden. Po získání zkušeností je můžeš libovolně kombinovat, jen nevyřazuj všechny dílky základní hry a nepoužij víc než 2 stejného typu.
 - **Kodamas, zelené zaškrtnutí:** nové dílky mají na okraji zelená zaškrtnutí ukazující na pole kodamů. Když kodama dosáhne takového pole, hráč dostane odměnu z dílku. Na jednom dílku může být jedno zaškrtnutí i několik. Kdy a jak se odměna vyplácí, určuje typ jezera.
 - **Kodamas, zlatá jezera:** nebodují podle pořadí kodamů. Při bodování na konci hry získává body každý kodama, který dosáhl zaškrtnutého pole nebo ho překročil. Body jsou podle dílku za jednu z těchto věcí: body natisknuté na jedné z tvých karet jókai nevyřazených v zimě (kartu nevyřazuješ), 2 body za splněnou kartu vidění (a −1 za nesplněnou), 2 body za typ karty bitoku, 2 body za rozdílné barvy ducha mitama (nejvýše 10) nebo za rozdílné barvy budov (nejvýše 8).
