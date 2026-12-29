@@ -88,3 +88,4 @@
 | 29. 12. 2026 | 60597e3 | Vydání č. 69: 5 nových her s Krok za krokem a Kostkou a srozumitelnější věty (viz řádky výše), celkem je má 45 her. |
 | 29. 12. 2026 | 8c2ebdd | Otazníky u dalších 10 her (1 669 → 1 536): Dragonfire, Iniciativa, Cyclades, Slay the Spire, Zkáza na orbitě, Agemonia, Coloma, Mechs vs. Minions, Marvel Dice Throne, Dragon Eclipse; opravené nápisy v obrázcích Iniciativy. |
 | 29. 12. 2026 | 5520079 | Vydání č. 70: otazníky u 10 her (viz řádek výše). |
+| 29. 12. 2026 | ec39431 | Vydání č. 71: nové výklady Bitva pěti armád, Králův odkaz, Terrorscape, The Cats of Mont Saint Michel a Údolí věčnosti (Krok za krokem, Kostka, obrázky, krabice); 53 her pod českým názvem s původním v závorce, hledání bez interpunkce. |
