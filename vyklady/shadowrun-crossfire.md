@@ -215,71 +215,71 @@ Výklad trvá asi 15 minut ve 4 blocích. Kooperativní budování balíčku: ne
 
 🔧 **0. Příprava stolu**
 
-- Každý Runner (běžec): Runner screen (štítek běžce) s rasou (člověk, trpaslík, elf, ork, troll), ten určí zdraví, počet karet do ruky a startovní nuyeny.
-- Role a barvy: Face (tvář, červená), Decker (zelená), Mage (mág, modrá), Street Samurai (pouliční samuraj, černá). Startovní balíček: 7 základních karet, 4 tvé barvy a po 1 od každé další.
-- Ve 3 hráčích má jeden dvě role, ve 2 mají obě dvě. Kdo má dvě role, vymění 1 kartu za Icon Grab a má +1 nuyen. Úroveň Crossfire (Křížové palby) začíná na −1 (3 hráči) nebo −2 (2 hráči).
-- Black Market (Černý trh): 6 karet lícem nahoru. Balíčky Obstacles (překážek) normální a těžký, balíček Crossfire.
-- Karta mise Crossfire: Scene 1 = tolik Obstacles, kolik je Runnerů. Každá jde k Runnerovi její barvy.
-- Mission leader (vedoucí mise) zůstane celá hra stejný.
+- **Runner screen:** Každý Runner (běžec): Runner screen (štítek běžce) s rasou (člověk, trpaslík, elf, ork, troll), ten určí zdraví, počet karet do ruky a startovní nuyeny.
+- **Role a barvy:** Face (tvář, červená), Decker (zelená), Mage (mág, modrá), Street Samurai (pouliční samuraj, černá). Startovní balíček: 7 základních karet, 4 tvé barvy a po 1 od každé další.
+- **Dvě role na hráče:** Ve 3 hráčích má jeden dvě role, ve 2 mají obě dvě. Kdo má dvě role, vymění 1 kartu za Icon Grab a má +1 nuyen. Úroveň Crossfire (Křížové palby) začíná na −1 (3 hráči) nebo −2 (2 hráči).
+- **Balíčky a Black Market:** Black Market (Černý trh): 6 karet lícem nahoru. Balíčky Obstacles (překážek) normální a těžký, balíček Crossfire.
+- **Scene 1:** Karta mise Crossfire: Scene 1 = tolik Obstacles, kolik je Runnerů. Každá jde k Runnerovi její barvy.
+- **Mission leader:** Mission leader (vedoucí mise) zůstane celá hra stejný.
 
 **1. Úvod**
 
-🗣️ „Seattle 2075, megakorporace, magie a kybernetika. Jsme tým Runnerů na špinavou zakázku. Každý z nás je specialista: střílec, hacker, mág, vyjednávač. A každý čelí svým problémům, se kterými mu ostatní musí pomoct.“
+- **Téma hry:** 🗣️ „Seattle 2075, megakorporace, magie a kybernetika. Jsme tým Runnerů na špinavou zakázku. Každý z nás je specialista: střílec, hacker, mág, vyjednávač. A každý čelí svým problémům, se kterými mu ostatní musí pomoct.“
 
 **2. Cíl a kostra (blok 1)**
 
-🗣️ „Hrajeme spolu. Mise Crossfire má 3 scény. Když odstraníme všechny Obstacles třetí Scene, vyhráli jsme.“
+- **Cíl hry:** 🗣️ „Hrajeme spolu. Mise Crossfire má 3 scény. Když odstraníme všechny Obstacles třetí Scene, vyhráli jsme.“
 
-🗣️ „Prohrajeme, když jsou všichni Critical (v kritickém stavu). Když se do něj někdo dostane, můžeme dát Abort (vzdát misi) a vzít si část odměny.“
+- **Prohra a Abort:** 🗣️ „Prohrajeme, když jsou všichni Critical (v kritickém stavu). Když se do něj někdo dostane, můžeme dát Abort (vzdát misi) a vzít si část odměny.“
 
-🗣️ „Kolo: Mission leader otočí kartu Crossfire, ta platí celé kolo. Pak má každý jeden tah po směru hodin.“
+- **Průběh kola:** 🗣️ „Kolo: Mission leader otočí kartu Crossfire, ta platí celé kolo. Pak má každý jeden tah po směru hodin.“
 
 ⏸️ *Pauza na otázky.*
 
-**3. Tah ve 6 krocích (blok 2)**
+**3. Tah krok za krokem (blok 2)**
 
-1. 🗣️ **Hrát karty:** „Kartu položíte k Obstacle, kterou chcete zasáhnout. Klidně i k Obstacle jiného Runnera.“
-2. 🗣️ **Zranění Obstacles:** „Obstacle má řadu políček, mažete je zleva doprava. Barevné políčko chce zranění té barvy, šedé číslo jakékoli. Poslední políčko = Obstacle je poražená.“
-3. 🔴 **Častá chyba:** „Bezbarvé zranění barevné políčko nesmaže. A rozpracované zranění na konci tahu zmizí.“
-4. 🗣️ **Odměna:** „Nuyeny z poražené Obstacle se rozdělí po jednom: nejdřív Runner na tahu, pak po směru hodin.“
-5. 🗣️ **Dostat zásah:** „Každá Obstacle, která stále stojí proti vám, útočí svou silou. Sečtěte to a uberte si zdraví.“
-6. 🗣️ **Dobrat:** „Máte 3 nebo méně karet? Doberte 2.“
-7. 🗣️ **Black Market:** „Za nuyeny kupte, co chcete. Koupená karta jde rovnou do ruky.“
-8. Konec tahu, další Runner.
+1. **Hrát karty:** 🗣️ „Kartu položíte k Obstacle, kterou chcete zasáhnout. Klidně i k Obstacle jiného Runnera.“
+2. **Zranění Obstacles:** 🗣️ „Obstacle má řadu políček, mažete je zleva doprava. Barevné políčko chce zranění té barvy, šedé číslo jakékoli. Poslední políčko = Obstacle je poražená.“
+3. **Bezbarvé a rozpracované zranění:** 🔴 **Častá chyba:** „Bezbarvé zranění barevné políčko nesmaže. A rozpracované zranění na konci tahu zmizí.“
+4. **Odměna:** 🗣️ „Nuyeny z poražené Obstacle se rozdělí po jednom: nejdřív Runner na tahu, pak po směru hodin.“
+5. **Dostat zásah:** 🗣️ „Každá Obstacle, která stále stojí proti vám, útočí svou silou. Sečtěte to a uberte si zdraví.“
+6. **Dobrat:** 🗣️ „Máte 3 nebo méně karet? Doberte 2.“
+7. **Black Market:** 🗣️ „Za nuyeny kupte, co chcete. Koupená karta jde rovnou do ruky.“
+8. **Konec tahu:** další Runner.
 
-🗣️ **Ukázkový tah:** Samuraj zahraje 2× Quick Shot (černé zranění) na svého stražného a smaže dvě černá políčka. Mág mu pomůže kartou Mana na modré políčko, které samuraj sám nesmaže.
+- **Ukázkový tah:** 🗣️ Samuraj zahraje 2× Quick Shot (černé zranění) na Obstacle, která stojí proti němu, a smaže dvě černá políčka. Mág mu pomůže kartou Mana na modré políčko, které samuraj sám nesmaže.
 
 ⏸️ *Pauza na otázky.*
 
 **4. Zranění a Scenes (blok 3)**
 
-- 🗣️ **Staggered (otřesený):** „Klesne-li zdraví pod 1, zamícháte ruku i odhazovací balíček zpět, dostanete žeton Exhausted (vyčerpání) a nemůžete na Black Market. Vyléčení aspoň o 1: dobere 2 a Staggered zmizí.“
-- 🗣️ **Critical:** „Další zásah, když jste Staggered: do konce Scene už nic neděláte.“
-- 🗣️ **Konec Scene:** „Na konci tahu nestojí proti nikomu žádná Obstacle.“
-- 🗣️ **Breather (oddech):** „Všichni kromě Critical sundají Exhausted, každý +1 zdraví a po řadě jedna karta z Black Market.“
+- **Staggered (otřesený):** 🗣️ „Klesne-li zdraví pod 1, zamícháte ruku i odhazovací balíček zpět, dostanete žeton Exhausted (vyčerpání) a nemůžete na Black Market. Vyléčení aspoň o 1: dobere 2 a Staggered zmizí.“
+- **Critical:** 🗣️ „Další zásah, když jste Staggered: do konce Scene už nic neděláte.“
+- **Konec Scene:** 🗣️ „Na konci tahu nestojí proti nikomu žádná Obstacle.“
+- **Breather (oddech):** 🗣️ „Všichni kromě Critical sundají Exhausted, každý +1 zdraví a po řadě jedna karta z Black Market.“
 - **Další Scene:** Scene 2 o 1 Obstacle víc, Scene 3 o 2 víc. Nejdřív těžké Obstacles až do úrovně Crossfire, zbytek normální.
 
 ⏸️ *Pauza na otázky.*
 
 **5. Crossfire a karma (blok 4)**
 
-- 🗣️ „Úroveň Crossfire = počet karet v jejím odhazovacím balíčku. Čím vyšší, tím těžší. Účinek s „2+:“ platí až od úrovně 2.“
-- 🗣️ „Když nestojí žádná Obstacle, aktivní karta jde dospod balíčku, ne do odhazovacího. Úroveň tedy neroste.“
-- 🗣️ **Karma (kampaň):** „Za misi: výhra 3, vzdání 1, prohra 0. Karmu utrácíte za nálepky Upgrade (vylepšení) na Runner screen, ale jen mezi misemi.“
-- 🗣️ „Na své karty se můžeme bavit, ale ruku si neukazujeme.“
+- **Úroveň Crossfire:** 🗣️ „Úroveň Crossfire = počet karet v jejím odhazovacím balíčku. Čím vyšší, tím těžší. Účinek s „2+:“ platí až od úrovně 2.“
+- **Kdy úroveň neroste:** 🗣️ „Když nestojí žádná Obstacle, aktivní karta jde dospod balíčku, ne do odhazovacího. Úroveň tedy neroste.“
+- **Karma (kampaň):** 🗣️ „Za misi: výhra 3, vzdání 1, prohra 0. Karmu utrácíte za nálepky Upgrade (vylepšení) na Runner screen, ale jen mezi misemi.“
+- **Tajná ruka:** 🗣️ „Na své karty se můžeme bavit, ale ruku si neukazujeme.“
 
 **6. Shrnutí (20 s)**
 
-🗣️ „Každý tah: karty k Obstacles, smažete políčka správnou barvou, pak vás zbylé Obstacles zraní, doberete a nakoupíte. Tři Scenes a máme hotovo. Nezapomeňte: bezbarvé zranění barevné políčko nesmaže, rozpracované zranění na konci tahu zmizí a dobírá se jen při 3 nebo méně kartách. Otázky?“
+- **Hra v kostce:** 🗣️ „Každý tah: karty k Obstacles, smažete políčka správnou barvou, pak vás zbylé Obstacles zraní, doberete a nakoupíte. Tři Scenes a máme hotovo. Nezapomeňte: bezbarvé zranění barevné políčko nesmaže, rozpracované zranění na konci tahu zmizí a dobírá se jen při 3 nebo méně kartách. Otázky?“
 
 **7. Až během hry**
 
-- Assist (pomocné karty) jdou zahrát i v tahu jiného Runnera; kam zranění půjde, rozhoduje Runner na tahu.
-- Schopnosti Obstacles: Flipped (při otočení), Defeated (při poražení), trvalé a podle úrovně Crossfire.
-- Can't („Nesmí“) na Obstacle nebo Crossfire přebíjí povolení na kartě.
+- **Assist karty:** Assist (pomocné karty) jdou zahrát i v tahu jiného Runnera; kam zranění půjde, rozhoduje Runner na tahu.
+- **Schopnosti Obstacles:** Flipped (při otočení), Defeated (při poražení), trvalé a podle úrovně Crossfire.
+- **Zákaz Can't:** Can't („Nesmí“) na Obstacle nebo Crossfire přebíjí povolení na kartě.
 - Bossové v jiných misích.
-- Bonusové výzvy za karmu navíc: Bring It On! (+1), Danger Zone (+2).
-- Sólo jen v misi Extraction, hraješ všechny 4 role.
+- **Bonusové výzvy za karmu navíc:** Bring It On! (+1), Danger Zone (+2).
+- **Sólo:** jen v misi Extraction, hraješ všechny 4 role.
 
 **Malý slovníček:** Runner = běžec · Obstacle = překážka · Crossfire = Křížová palba · Black Market = Černý trh · Scene = scéna · Breather = oddech · Staggered = otřesený · Critical = kritický stav · Exhausted = vyčerpání · Abort = vzdát misi · Upgrade = vylepšení · Assist = pomoc.
 
@@ -287,51 +287,51 @@ Výklad trvá asi 15 minut ve 4 blocích. Kooperativní budování balíčku: ne
 
 [[obrázek shadowrun-crossfire-2: tah v krocích, Staggered a konec Scene]]
 
-Karty mažou Obstacles, Obstacles dávají nuyeny, za nuyeny lepší karty. Co nesmažete, to zraní vlastníka Obstacle.
+- **Karty a nuyeny:** Karty mažou Obstacles, Obstacles dávají nuyeny, za nuyeny lepší karty. Co nesmažete, to zraní vlastníka Obstacle.
 
 ## Rozšíření: High Caliber Ops a Character Creation Kit
 
-Obě rozšíření přidejte až po pár misích základní hry. Tým má nejdřív zvládnout čtyři barvy, Crossfire a nákup Upgrades za karmu. Obě jdou použít s původním vydáním i s Prime Runner Edition.
+- **Kdy přidat rozšíření:** Obě rozšíření přidejte až po pár misích základní hry. Tým má nejdřív zvládnout čtyři barvy, Crossfire a nákup Upgrades za karmu. Obě jdou použít s původním vydáním i s Prime Runner Edition.
 
 **High Caliber Ops (2015)**
 
-- Přidává 2 nové role, přes tucet karet Black Market, 50 nových Obstacles, 5 nových misí, nové Upgrades za karmu a základní karty s novými obrázky.
-- Nové role jsou vícebarevné: Drone Rigger (dronový rigger) a Social Adept (sociální adept). Vícebarevná role si na začátku hry zvolí jednu ze svých dvou barev.
-- Drone Rigger je černo-zelený: nahrazuje buď Street Samuraie (černá strana karty), nebo Deckera (zelená strana). Startovní balíček má 3× Mark, 3× Quick Shot a 1× Street Smarts.
-- Social Adept je modro-červený: nahrazuje buď Mage (modrá), nebo Face (červená). Startovní balíček má 3× Mana, 1× Quick Shot a 3× Street Smarts.
-- V jedné misi může být nejvýš jeden rigger a nejvýš jeden adept.
-- Díky nim hraje až 6 hráčů. Pátý a šestý hráč musí mít vícebarevnou roli.
+- **Novinky High Caliber Ops:** Přidává 2 nové role, přes tucet karet Black Market, 50 nových Obstacles, 5 nových misí, nové Upgrades za karmu a základní karty s novými obrázky.
+- **Vícebarevné role:** Nové role jsou vícebarevné: Drone Rigger (dronový rigger) a Social Adept (sociální adept). Vícebarevná role si na začátku hry zvolí jednu ze svých dvou barev.
+- **Drone Rigger:** je černo-zelený: nahrazuje buď Street Samuraie (černá strana karty), nebo Deckera (zelená strana). Startovní balíček má 3× Mark, 3× Quick Shot a 1× Street Smarts.
+- **Social Adept:** je modro-červený: nahrazuje buď Mage (modrá), nebo Face (červená). Startovní balíček má 3× Mana, 1× Quick Shot a 3× Street Smarts.
+- **Limit riggerů a adeptů:** V jedné misi může být nejvýš jeden rigger a nejvýš jeden adept.
+- **Až 6 hráčů:** Díky vícebarevným rolím hraje až 6 hráčů. Pátý a šestý hráč musí mít vícebarevnou roli.
 
 **Změny v přípravě**
 
-1. Vyberte role. Hraje-li vícebarevná role, najděte její vícebarevné karty Black Market a zamíchejte je do balíčku Black Market.
-2. ❓ Nové Obstacles zamíchejte do normálního a těžkého balíčku Obstacles podle barvy rubu **\[ověřit\]**.
-3. Pět hráčů: každá Scene dostane jednu Obstacle navíc z normálního balíčku. Leží proti dalšímu Runnerovi vlevo a nedává nuyeny.
-4. Šest hráčů: stejná Obstacle navíc, ale z těžkého balíčku.
-5. Mise s vlastním pravidlem má přednost.
+1. **Vícebarevné karty Black Market:** Vyberte role. Hraje-li vícebarevná role, najděte její vícebarevné karty Black Market a zamíchejte je do balíčku Black Market.
+2. **Nové Obstacles:** ❓ Nové Obstacles zamíchejte do normálního a těžkého balíčku Obstacles podle barvy rubu **\[ověřit\]**.
+3. **Pět hráčů:** každá Scene dostane jednu Obstacle navíc z normálního balíčku. Leží proti dalšímu Runnerovi vlevo a nedává nuyeny.
+4. **Šest hráčů:** každá Scene dostane jednu Obstacle navíc jako u pěti hráčů, ale z těžkého balíčku.
+5. **Přednost mise:** Má-li mise pro víc hráčů vlastní pravidlo, má přednost.
 
 **Character Creation Kit**
 
 - ❓ Podle popisu jde nejspíš o [Character Expansion Pack 1](https://boardgamegeek.com/boardgameexpansion/161992) (2014): postavy s novými obrázky, startovní balíček pro každou a sadu nálepek Upgrade **\[ověřit\]**.
-- Přidává nové Runner screens s novými obrázky: 20 Runnerů, po čtyřech pro každou metarasu, startovní balíček pro každou postavu, 4 bonusové základní karty a 100 nálepek Upgrade.
-- Nepřidává nové role ani nové metarasy. Zůstává pět metaras: člověk, trpaslík, elf, ork a troll.
+- **Nové Runner screens:** Přidává nové Runner screens s novými obrázky: 20 Runnerů, po čtyřech pro každou metarasu, startovní balíček pro každou postavu, 4 bonusové základní karty a 100 nálepek Upgrade.
+- **Role a metarasy v Kitu:** Nepřidává nové role ani nové metarasy. Zůstává pět metaras: člověk, trpaslík, elf, ork a troll.
 
 **Kampaň s karmou**
 
-- Mise z High Caliber Ops dávají karmu podle své karty mise, stejně jako mise základu.
-- Nové nálepky Upgrade z High Caliber Ops se kupují stejně jako ostatní: jen mezi misemi a do výše získané karmy.
-- Character Creation Kit dává víc výběru při založení nového Runnera do probíhající kampaně.
-- Prime Runner pravidla dovolují hrát s Runner screens z vlastní krabice. Runner screens z původního vydání ale mají jiné hodnoty: Prime Runner Edition některé hodnoty postav upravila (podle popisu sady Refit Kit).
+- **Karma z nových misí:** Mise z High Caliber Ops dávají karmu podle své karty mise, stejně jako mise základu.
+- **Nové Upgrade nálepky:** Nové nálepky Upgrade z High Caliber Ops se kupují stejně jako ostatní: jen mezi misemi a do výše získané karmy.
+- **Nový Runner v kampani:** Character Creation Kit dává víc výběru při založení nového Runnera do probíhající kampaně.
+- **Prime Runner screens:** Prime Runner pravidla dovolují hrát s Runner screens z vlastní krabice. Runner screens z původního vydání ale mají jiné hodnoty: Prime Runner Edition některé hodnoty postav upravila (podle popisu sady Refit Kit).
 
 **Mluvená věta k výkladu**
 
-🗣️ „Dnes hrajeme s rozšířením. Přibyl rigger a adept. Kdo si je vezme, zvolí si před hrou jednu ze dvou barev a ta platí celou misi. S pěti nebo šesti hráči má každá Scene jednu Obstacle navíc.“
+- **Rozšíření v jedné větě:** 🗣️ „Dnes hrajeme s rozšířením. Přibyl rigger a adept. Kdo si je vezme, zvolí si před hrou jednu ze dvou barev a ta platí celou misi. S pěti nebo šesti hráči má každá Scene jednu Obstacle navíc.“
 
 **Časté chyby a nejasnosti**
 
-- 🔴 **Častá chyba:** barvu vícebarevné role zvolte před hrou, během mise se nemění.
-- 🔴 **Častá chyba:** bez vmíchaných vícebarevných karet Black Market nemá nová role co kupovat.
-- 🔴 **Častá chyba:** Obstacle navíc s 5–6 hráči nedává nuyeny.
-- 🔴 **Častá chyba:** dva Runneři se stejnou barvou? Efekt „běžec této barvy“ zasáhne náhodně vybraného z nich.
-- 🔴 **Častá chyba:** jeden Runner nesmí mít dvě Upgrades se stejným názvem, ani když jsou z různých krabic.
-- 💡 Napovídej: první hru s rozšířením hrajte s vícebarevnou rolí u zkušeného hráče, ne u nováčka.
+- **Volba barvy role:** 🔴 **Častá chyba:** barvu vícebarevné role zvolte před hrou, během mise se nemění.
+- **Karty pro novou roli:** 🔴 **Častá chyba:** bez vmíchaných vícebarevných karet Black Market nemá nová role co kupovat.
+- **Obstacle navíc bez nuyenů:** 🔴 **Častá chyba:** Obstacle navíc s 5–6 hráči nedává nuyeny.
+- **Stejná barva Runnerů:** 🔴 **Častá chyba:** dva Runneři se stejnou barvou? Efekt „běžec této barvy“ zasáhne náhodně vybraného z nich.
+- **Stejné názvy Upgrades:** 🔴 **Častá chyba:** jeden Runner nesmí mít dvě Upgrades se stejným názvem, ani když jsou z různých krabic.
+- **První hra s rozšířením:** 💡 Napovídej: první hru s rozšířením hrajte s vícebarevnou rolí u zkušeného hráče, ne u nováčka.

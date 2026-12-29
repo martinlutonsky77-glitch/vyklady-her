@@ -1,0 +1,83 @@
+# Champions of Midgard: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+P = 1 · Příprava kola
+D = 2 · Umístění dělníků
+A = 3 · Přiřazení válečníků
+B = 4 · Boj
+U = 5 · Úklid
+K = Konec hry
+
+## Čím: Co řeším
+D = Dělníci a lokace
+W = Válečníci a kostky
+N = Nepřátelé
+J = Jídlo a Longships
+F = Favor a Coins
+C = Karty a Runes
+G = Glory a Blame
+
+## Kdo: Kdo hraje | Kdo
+H = Hráč
+S = Společně
+
+## Rozšíření
+DM = The Dark Mountains
+VH = Valhalla
+
+## Pravidla
+Téma hry: 0 | N G | S
+Délka a vítěz: 0 K | G | S
+Zdroje Glory: B K | G N C F | H
+Kolo v pěti fázích: P D A B U | D W | S
+Válečníci: 0 A | W | H
+Plán a Market Stalls: 0 | D | S
+Longships v přípravě: 0 | J | S
+Balíčky: 0 | C N | S
+Vůdci a výbava: 0 | W J F D | H
+Začínající hráč: 0 | D | H
+Pokládání dělníků: D | D | H
+Hnědé lokace: D | D J C | H
+Modré lokace: P D | D W J | H
+Jarl's Longhouse: D | D W | H
+Červené lokace: D | D N | H
+Veřejná Longship: D | J F | H
+Aktivace Market Stall: D | D | H
+Přiřazení válečníků: A | W N J | H
+Pořadí boje: B | N J | S
+Kolo boje: B | W N F | H
+Zakázané zbraně: A | W N | H
+Vítězství a odměna: B | N G F | H
+Ztráty v posledním kole: B | W N | H
+Žetony poškození: B | N | H
+Troll a Blame: B | N G | S
+Příklad s trollem: D A B | N W G | H
+Karta Journey: B | J C W | H
+Journey bez Longship: B | J C | S
+Krmení posádky: B | J W | H
+Krmení na vzdálených březích: B | J W | H
+Boj s nestvůrou: B | N J | H
+Úklid: U | D N C F | S
+Bodování na konci: K | G C N J F | H
+Remíza: K | N G | S
+Runes: B K | C G | H
+Vůdci: 0 D B | C W F G | H
+Ekonomika kola: D B | D W J G F | S
+Hra v kostce: D B K | D W N J G | S
+Pořadí rozšíření: 0 | C | S | DM VH
+Deska The Dark Mountains: 0 | N C | S | DM
+Archers: B | W J | H | DM
+Bergrisar: D B | N C D | H | DM
+Noví nepřátelé: B | N | S | DM
+Beggar: D | D G | H | DM
+Novinky The Dark Mountains: 0 | C D | S | DM
+Hory v jedné větě: D B | N W | H | DM
+Sacrifice žetony: B | W | H | VH
+Utrácení žetonů: B | W G N | H | VH
+Kostka vůdce: B | W C | H | VH
+Berserkové a štítonoši: B | W | H | VH
+Nepovinné výsledky: B | W | H | VH
+Novinky Valhally: 0 | C D | S | VH
+Valhalla v jedné větě: B | W G | H | VH

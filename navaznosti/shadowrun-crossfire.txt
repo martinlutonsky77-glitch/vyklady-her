@@ -1,0 +1,78 @@
+# Shadowrun: Crossfire: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra
+Téma hry: –
+Cíl hry: Téma hry
+Prohra a Abort: Cíl hry
+Průběh kola: Cíl hry
+
+## Příprava
+Runner screen: –
+Role a barvy: Runner screen
+Dvě role na hráče: Role a barvy
+Balíčky a Black Market: –
+Scene 1: Cíl hry, Role a barvy
+Mission leader: Průběh kola
+
+## Tah Runnera
+Hrát karty: Průběh kola, Role a barvy
+Zranění Obstacles: Hrát karty
+Bezbarvé a rozpracované zranění: Zranění Obstacles
+Odměna: Zranění Obstacles
+Dostat zásah: Zranění Obstacles, Runner screen
+Dobrat: Hrát karty
+Black Market: Odměna, Balíčky a Black Market
+Konec tahu: Black Market
+Ukázkový tah: Zranění Obstacles, Role a barvy
+Karty a nuyeny: Odměna, Black Market
+Assist karty: Hrát karty
+Schopnosti Obstacles: Zranění Obstacles
+Zákaz Can't: Schopnosti Obstacles
+Tajná ruka: Hrát karty
+
+## Zranění a Scenes
+Staggered = Staggered (otřesený): Dostat zásah
+Critical: Staggered, Prohra a Abort
+Konec Scene: Konec tahu, Scene 1
+Breather = Breather (oddech): Konec Scene, Staggered
+Další Scene: Breather
+
+## Crossfire, karma a mise
+Úroveň Crossfire: Průběh kola
+Kdy úroveň neroste: Úroveň Crossfire
+Karma = Karma (kampaň): Cíl hry, Prohra a Abort
+Bonusové výzvy za karmu navíc: Karma
+Hra v kostce: Bezbarvé a rozpracované zranění, Dobrat, Konec Scene
+
+## Sólo
+Sólo: Role a barvy, Cíl hry
+
+## High Caliber Ops a Character Creation Kit
+Kdy přidat rozšíření: Karma, Úroveň Crossfire
+Novinky High Caliber Ops: Role a barvy, Black Market
+Vícebarevné role: Role a barvy
+Drone Rigger: Vícebarevné role
+Social Adept: Vícebarevné role
+Limit riggerů a adeptů: Drone Rigger, Social Adept
+Až 6 hráčů: Vícebarevné role
+Vícebarevné karty Black Market: Vícebarevné role, Balíčky a Black Market
+Nové Obstacles: Balíčky a Black Market
+Pět hráčů: Až 6 hráčů, Scene 1
+Šest hráčů: Pět hráčů
+Přednost mise: Šest hráčů
+Volba barvy role: Vícebarevné role
+Karty pro novou roli: Vícebarevné karty Black Market
+Obstacle navíc bez nuyenů: Pět hráčů, Odměna
+Stejná barva Runnerů: Až 6 hráčů
+Rozšíření v jedné větě: Volba barvy role, Pět hráčů
+První hra s rozšířením: Vícebarevné role
+Nové Runner screens: Runner screen
+Role a metarasy v Kitu: Nové Runner screens
+Karma z nových misí: Karma
+Nové Upgrade nálepky: Karma
+Stejné názvy Upgrades: Nové Upgrade nálepky
+Nový Runner v kampani: Nové Runner screens, Karma
+Prime Runner screens: Runner screen

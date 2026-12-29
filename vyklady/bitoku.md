@@ -311,44 +311,44 @@ Oct 29, 2026 · @Promens
 
 ## Tahák na stůl
 
-🔧 **Příprava stolu:** deska stranou bez výřezů pro 1–2 hráče, s kartonovými dílky pro 3–4. Na každé místo v kopcích Hikaru jedna karta bitoku a přes ni jedna karta jókai. Nabídky budov, krystalů, duchů mitama a vážek lícem nahoru, zenová zahrada plná kamenů iwakura. Každý hráč: 3 kostky na červených místech s hodnotami 3, 2, 1, 5 počátečních karet jókai jako balíček, 3 probuzení poutníci, 1 vážka, 1 karta vidění, 1 kámen iwakura, 1 dřevo, 1 nefrit a 1 amulet +1. Rozdej hráčské nápovědy.
+- **Příprava stolu:** 🔧 deska stranou bez výřezů pro 1–2 hráče, s kartonovými dílky pro 3–4. Na každé místo v kopcích Hikaru jedna karta bitoku a přes ni jedna karta jókai. Nabídky budov, krystalů, duchů mitama a vážek lícem nahoru, zenová zahrada plná kamenů iwakura. Každý hráč: 3 kostky na červených místech s hodnotami 3, 2, 1, 5 počátečních karet jókai jako balíček, 3 probuzení poutníci, 1 vážka, 1 karta vidění, 1 kámen iwakura, 1 dřevo, 1 nefrit a 1 amulet +1. Rozdej hráčské nápovědy.
 
 ### Blok 1 · O čem to je a mapa desky
 
-🗣️ „Jsme duchové bitoku v kouzelném Lese. Velký duch má před sebou poslední čtyři roky a jeden z nás se stane jeho nástupcem. Vyhraje ten, kdo nasbírá nejvíc **bodů ctnosti** (BC). Ukazujeme je na **cestě ducha** kolem desky.“
+- **Téma hry:** 🗣️ „Jsme duchové bitoku v kouzelném Lese. Velký duch má před sebou poslední čtyři roky a jeden z nás se stane jeho nástupcem. Vyhraje ten, kdo nasbírá nejvíc **bodů ctnosti** (BC). Ukazujeme je na **cestě ducha** kolem desky.“
 
-🗣️ „Hra má čtyři kola. Každé kolo je jeden rok se čtyřmi obdobími: **jaro**, **léto**, **podzim** a **zima**. Skoro všechno se děje v létě. Ostatní období jsou krátká příprava a úklid.“
+- **Kola a období:** 🗣️ „Hra má čtyři kola. Každé kolo je jeden rok se čtyřmi obdobími: **jaro**, **léto**, **podzim** a **zima**. Skoro všechno se děje v létě. Ostatní období jsou krátká příprava a úklid.“
 
-🗣️ „Deska má dvě poloviny, mezi nimi teče **posvátná řeka Kurirakugan**. Dole je **Les** s pěti oblastmi, tam posíláte kostky pro akce. Nahoře za řekou jsou **kopce Hikaru**, kde se získávají nové karty. Vedle Lesa leží **obydlené oblasti** s budovami a nad ním **cesty moudrosti** pro poutníky.“
+- **Mapa desky:** 🗣️ „Deska má dvě poloviny, mezi nimi teče **posvátná řeka Kurirakugan**. Dole je **Les** s pěti oblastmi, tam posíláte kostky pro akce. Nahoře za řekou jsou **kopce Hikaru**, kde se získávají nové karty. Vedle Lesa leží **obydlené oblasti** s budovami a nad ním **cesty moudrosti** pro poutníky.“
 
-🗣️ „Body jsou skoro ve všem, Bitoku je hra se spoustou cest k bodům. Nemusíte dělat všechno. Vyberte si dvě nebo tři věci a ty dělejte pořádně.“
+- **Cesty k bodům:** 🗣️ „Body jsou skoro ve všem, Bitoku je hra se spoustou cest k bodům. Nemusíte dělat všechno. Vyberte si dvě nebo tři věci a ty dělejte pořádně.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Léto: karty jókai a kostky
 
-🗣️ „Každé kolo máte 3 **karty jókai** v ruce a 3 **kostky** na desce. Kostky jsou strážce Lesa a nedá se s nimi házet. Číslo udává sílu: čím vyšší, tím lepší akce. Na začátku jsou kostky **zamčené** na červených políčkách.“
+- **Karty jókai a kostky:** 🗣️ „Každé kolo máte 3 **karty jókai** v ruce a 3 **kostky** na desce. Kostky jsou strážce Lesa a nedá se s nimi házet. Číslo udává sílu: čím vyšší, tím lepší akce. Na začátku jsou kostky **zamčené** na červených políčkách.“
 
-🗣️ „V létě se střídáme po jednom tahu. V tahu uděláte jednu ze čtyř akcí:“
+- **Letní tah:** 🗣️ „V létě se střídáme po jednom tahu. V tahu uděláte jednu ze čtyř akcí: vyložíte kartu jókai, použijete odemknutou kostku, překročíte řeku, nebo vynecháte tah.“
 
 1. **Vyložit kartu jókai z ruky:** položíte ji na volné místo na své desce. Tím se **odemkne** kostka vedle ní (posune se na zelené políčko). Pak smíte provést akci z karty. Máte-li u toho místa krystal, smíte ho **zharmonizovat** a provést jeho akci.
 2. **Použít odemknutou kostku:** před umístěním ji můžete **posílit** amulety (+1, +2, +3, nejvýš na 6). Položíte ji na volné pole v některé oblasti Lesa. Pak smíte provést jednu **akci lesa** a jednu **akci budov** té oblasti, v libovolném pořadí.
-3. **Překročit řeku:** svou kostku z Lesa přesunete naproti do kopců Hikaru a vezmete si **přízeň Lesa** (Blok 3).
+3. **Překročit řeku:** svou kostku z Lesa přesunete naproti do kopců Hikaru a vezmete si **přízeň Lesa**.
 4. **Vynechat tah:** jste hotovi a do konce léta už nehrajete.
 
-🗣️ „Akce lesa smíte provést, jen když má vaše kostka **stejnou nebo vyšší hodnotu** než všechny ostatní kostky v té oblasti. Proto se vyplatí jít do oblasti dřív než soupeř se silnou kostkou. Akce budovy na ostatních kostkách nezávisí. Stačí, když má vaše kostka aspoň číslo uvedené na budově. Když použijete budovu jiného hráče, dostane od banky **bonus pro majitele**.“
+- **Síla kostky v Lese:** 🗣️ „Akce lesa smíte provést, jen když má vaše kostka **stejnou nebo vyšší hodnotu** než všechny ostatní kostky v té oblasti. Proto se vyplatí jít do oblasti dřív než soupeř se silnou kostkou. Akce budovy na ostatních kostkách nezávisí. Stačí, když má vaše kostka aspoň číslo uvedené na budově. Když použijete budovu jiného hráče, dostane od banky **bonus pro majitele**.“
 
-🗣️ „Spěcháte? Kostku smíte odemknout i bez karty: **vyřadíte ze hry jednoho poutníka**. Takovou kostku ale musíte hned použít.“
+- **Odemknutí bez karty:** 🗣️ „Spěcháte? Kostku smíte odemknout i bez karty: **vyřadíte ze hry jednoho poutníka**. Takovou kostku ale musíte hned použít.“
 
-🔴 **Častá chyba:** vynechávat tah dřív. Vynechat smíte až po vyložení všech 3 karet a umístění všech 3 kostek (pravidla s. 11, potvrdil autor na BGG).
+- **Kdy smíš vynechat:** 🔴 **Častá chyba:** vynechávat tah dřív. Vynechat smíte až po vyložení všech 3 karet a umístění všech 3 kostek (pravidla s. 11, potvrdil autor na BGG).
 
-🔴 **Častá chyba:** kostky v kopcích Hikaru se do hodnot v Lese už nepočítají. Kdo překročil řeku, uvolnil oblast ostatním.
+- **Kostky za řekou:** 🔴 **Častá chyba:** kostky v kopcích Hikaru se do hodnot v Lese už nepočítají. Kdo překročil řeku, uvolnil oblast ostatním.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 3 · Co dávají oblasti Lesa a kopce
 
-🗣️ „Každá oblast Lesa dává něco jiného. Větší kostka odemkne lepší pole. Pole 1 vám posune **kodamu** v té oblasti. Další pole chtějí kostku aspoň 2, 3 a 4, poslední pole chce šestku.“
+- **Oblasti a kodamové:** 🗣️ „Každá oblast Lesa dává něco jiného. Větší kostka odemkne lepší pole. Pole 1 vám posune **kodamu** v té oblasti. Další pole chtějí kostku aspoň 2, 3 a 4, poslední pole chce šestku.“
 
 - **Země Jomi:** duchové mitama a vážky (za suroviny).
 - **Schody vědění:** **body pohybu** (BP), 1 až 4 podle kostky.
@@ -356,24 +356,24 @@ Oct 29, 2026 · @Promens
 - **Nefritová paseka:** suroviny (nefrit, saké, dřevo, kámen).
 - **Výhně:** krystaly a stavba budov.
 
-🗣️ „Když kostku převedete přes řeku, musíte se **kát**: hodnota klesne o 1, šestka dokonce o 3. Jednička řeku překročit nesmí. Z Příbytku Velkého ducha se řeka nepřekračuje. Za řekou si vyberete jednu přízeň: **kartu bitoku**, **kartu jókai** do ruky, nebo dvě drobnosti ze čtyř (karta vidění, kámen iwakura, poutník ke kameni, kodama o pole). Vybranou přízeň zakryjete **značkou hikaru**. Kostka zůstává za řekou do zimy.“
+- **Překročení řeky:** 🗣️ „Když kostku převedete přes řeku, musíte se **kát**: hodnota klesne o 1, šestka dokonce o 3. Jednička řeku překročit nesmí. Z Příbytku Velkého ducha se řeka nepřekračuje. Za řekou si vyberete jednu přízeň: **kartu bitoku**, **kartu jókai** do ruky, nebo dvě drobnosti ze čtyř (karta vidění, kámen iwakura, poutník ke kameni, kodama o pole). Vybranou přízeň zakryjete **značkou hikaru**. Kostka zůstává za řekou do zimy.“
 
-🗣️ „Toto je jediný způsob, jak získat silnější karty jókai do balíčku a karty bitoku.“
+- **Nové karty za řekou:** 🗣️ „Toto je jediný způsob, jak získat silnější karty jókai do balíčku a karty bitoku.“
 
-💡 Napovídej: „Karta jókai z kopců jde do ruky. Ještě toto léto ji můžete vyložit, pokud máte volné místo na desce.“
+- **Karta jókai z kopců:** 💡 Napovídej: „Karta jókai z kopců jde do ruky. Ještě toto léto ji můžete vyložit, pokud máte volné místo na desce.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 4 · Body pohybu: cesta bitoku a poutníci
 
-🗣️ „**Body pohybu** (BP) musíte utratit hned, schovat si je nejdou. Utrácíte je dvěma způsoby.“
+- **Body pohybu:** 🗣️ „**Body pohybu** (BP) musíte utratit hned, schovat si je nejdou. Utrácíte je dvěma způsoby.“
 
 - **Cesta bitoku:** karty bitoku přikládáte vedle své desky do řady. Za 1 BP posunete hráčský žeton na další kartu. Tím ji **splníte** a dostanete její body a odměnu.
 - **Cesty moudrosti:** za 1 BP postavíte probuzeného poutníka na začátek cesty, každý další krok stojí 1 BP. Na **políčku osvícení** dostanete body nebo amulety, na **bráně torii** navíc hned akci z dílku. Poutník tam usne a zůstane do konce hry. **Most** přejdete, jen když máte splněnou první (u druhého mostu druhou) kartu na cestě bitoku.
 
-🔴 **Častá chyba:** poutníka postavit na cestu zadarmo. Postavení na první políčko stojí 1 BP (dotazy na BGG). Na jednom rozcestí smíte mít jen jednoho svého poutníka a na libovolné volné pole odbočky vás dostane 1 BP (autor na BGG).
+- **Postavení poutníka:** 🔴 **Častá chyba:** poutníka postavit na cestu zadarmo. Postavení na první políčko stojí 1 BP (dotazy na BGG). Na jednom rozcestí smíte mít jen jednoho svého poutníka a na libovolné volné pole odbočky vás dostane 1 BP (autor na BGG).
 
-🗣️ „Nové poutníky získáte jen přes **krystaly**. Krystal položíte na místo, kde spí poutník. Poutník se probudí a pod ním se odkryjí body na konec hry. Poutníky pak použijete na cesty moudrosti, ke kamenům iwakura, nebo je vyřadíte ze hry za odemknutí kostky.“
+- **Noví poutníci:** 🗣️ „Nové poutníky získáte jen přes **krystaly**. Krystal položíte na místo, kde spí poutník. Poutník se probudí a pod ním se odkryjí body na konec hry. Poutníky pak použijete na cesty moudrosti, ke kamenům iwakura, nebo je vyřadíte ze hry za odemknutí kostky.“
 
 ⏸️ Pauza na otázky.
 
@@ -383,37 +383,37 @@ Oct 29, 2026 · @Promens
 - **Podzim:** nové pořadí tahů. První bude ten, kdo má kostku nejvýš v Příbytku Velkého ducha.
 - **Zima:** kostky se vrátí na červená místa **se svou hodnotou**. Kdo má aspoň 5 karet jókai, smí jednu z vyložených vyřadit pod desku za body (**ctnost ducha**, nejvýš 12 BC). Ostatní vyložené karty jdou do odkládacího balíčku, karty v ruce si necháte. Nakonec se doplní kopce a nabídky.
 
-🗣️ „Hodnota kostek se mezi koly nemění. Kdo dnes překročí řeku, začne příští rok se slabší kostkou. Zvýšit ji můžou amulety a některé efekty.“
+- **Hodnota kostek mezi koly:** 🗣️ „Hodnota kostek se mezi koly nemění. Kdo dnes překročí řeku, začne příští rok se slabší kostkou. Zvýšit ji můžou amulety a některé efekty.“
 
-🗣️ „Po čtvrté zimě se počítají body na konec hry:“
+- **Bodování na konci:** 🗣️ „Po čtvrté zimě se počítají body na konec hry:“
 
-1. Poslední sklizeň z fialových krystalů.
-2. První v pořadí tahů: 3 BC.
+1. **Poslední sklizeň:** Poslední sklizeň z fialových krystalů.
+2. **Body za pořadí:** První v pořadí tahů: 3 BC.
 3. **Poklona bitoku:** různé typy karet bitoku: 1, 2, 4, 7, 11, 16, 22 BC.
 4. **Jezerní poklady:** na každé stupnici kodamů boduje první, druhý a třetí.
 5. **Kameny iwakura:** za každého poutníka u kamene 1 BC za každou věc, kterou kámen chce.
-6. Součet kostek a zbylých surovin dělený čtyřmi.
+6. **Kostky a suroviny:** Body ctnosti dostaneš i za součet kostek a zbylých surovin dělený čtyřmi.
 7. **Karty vidění:** body za splněné, ztráta 1–2 BC za nesplněné.
-8. Fialové body odkryté na hráčské desce (pod budovami a poutníky).
+8. **Odkryté fialové body:** Fialové body odkryté na hráčské desce (pod budovami a poutníky).
 
-🔴 **Častá chyba:** kodama, který se ze startu nepohnul, nebojuje o jezerní poklady ani na třetím místě (Devir na BGG).
+- **Kodama na startu:** 🔴 **Častá chyba:** kodama, který se ze startu nepohnul, nebojuje o jezerní poklady ani na třetím místě (Devir na BGG).
 
-🗣️ **Shrnutí:** „V létě vykládáte karty, ty odemykají kostky a kostky jdou do Lesa pro akce. Za řekou berete nové karty. Body sbíráte všude, tak si vyberte své cesty. Máte otázky?“
+- **Shrnutí:** 🗣️ „V létě vykládáte karty, ty odemykají kostky a kostky jdou do Lesa pro akce. Za řekou berete nové karty. Body sbíráte všude, tak si vyberte své cesty. Máte otázky?“
 
 ### Co vysvětlit až během hry
 
-- Akce jednotlivých dílků (mitama ara, nigi, saki, kuši, šinigami; vážky; brány torii) podle hráčské nápovědy.
-- Spojení ducha mitama s vážkou: jen ve chvíli, kdy jeden z nich získáte. Akce vážky platí až po spojení.
-- Tři typy krystalů: fialový krystal snů (na jaře a na konci), žlutý krystal paměti (body za akci), růžový krystal důvtipu (akce při vyložení karty u něj). Růžový krystal musí u místa ležet už před vyložením karty (autor na BGG).
-- Budovy: každý postaví nejvýš 6, cena je pod levým žetonem budovy na hráčské desce. Budovu postavenou v tomto tahu nesmíte hned použít.
-- Žeton trojnásobné suroviny: 3 stejné suroviny směníte kdykoli tam i zpět.
-- Hra dvou hráčů: pole 6 v Příbytku Velkého ducha kopíruje akci lesa soupeřovy kostky (ne budovy a ne kostky za řekou). Neutrální kodama na poli X se počítá jako další hráč.
+- **Akce dílků:** Akce jednotlivých dílků (mitama ara, nigi, saki, kuši, šinigami; vážky; brány torii) podle hráčské nápovědy.
+- **Spojení ducha mitama s vážkou:** jen ve chvíli, kdy jeden z nich získáte. Akce vážky platí až po spojení.
+- **Tři typy krystalů:** fialový krystal snů (na jaře a na konci), žlutý krystal paměti (body za akci), růžový krystal důvtipu (akce při vyložení karty u něj). Růžový krystal musí u místa ležet už před vyložením karty (autor na BGG).
+- **Budovy:** každý postaví nejvýš 6, cena je pod levým žetonem budovy na hráčské desce. Budovu postavenou v tomto tahu nesmíte hned použít.
+- **Žeton trojnásobné suroviny:** 3 stejné suroviny směníte kdykoli tam i zpět.
+- **Hra dvou hráčů:** pole 6 v Příbytku Velkého ducha kopíruje akci lesa soupeřovy kostky (ne budovy a ne kostky za řekou). Neutrální kodama na poli X se počítá jako další hráč.
 
 ## Rozšíření
 
-Výklad počítá s rozšířením **Bitoku: Resutoran** (Devir, 2023, autor Germán P. Millán, ilustrace Edu Valls). Je to malé rozšíření, které se vejde do krabice základní hry. Obsahuje tři nezávislé moduly, v pravidlech nazvané Menu. České vydání jsem nenašel, proto jsou názvy modulů anglicky a ostatní nové pojmy jsou můj pracovní překlad. Pravidla jsou podle [oficiálních anglických pravidel Devir](https://boardgamegeek.com/filepage/266037/bitoku-resutoran-rulebook).
+- **Rozšíření Resutoran:** Výklad počítá s rozšířením **Bitoku: Resutoran** (Devir, 2023, autor Germán P. Millán, ilustrace Edu Valls). Je to malé rozšíření, které se vejde do krabice základní hry. Obsahuje tři nezávislé moduly, v pravidlech nazvané Menu. České vydání jsem nenašel, proto jsou názvy modulů anglicky a ostatní nové pojmy jsou můj pracovní překlad. Pravidla jsou podle [oficiálních anglických pravidel Devir](https://boardgamegeek.com/filepage/266037/bitoku-resutoran-rulebook).
 
-**Co přidá Resutoran:** tři nezávislé moduly. Smíš zapojit jeden, dva nebo všechny tři. Pravidla doporučují ochutnávat moduly postupně a všechny tři spojit, až když dobře znáš základní hru. Nová pravidla jsou jen u modulů Kodamas a Festival, Conversations hru neřídí žádnými dalšími pravidly.
+- **Co přidá Resutoran:** tři nezávislé moduly. Smíš zapojit jeden, dva nebo všechny tři. Pravidla doporučují ochutnávat moduly postupně a všechny tři spojit, až když dobře znáš základní hru. Nová pravidla jsou jen u modulů Kodamas a Festival, Conversations hru neřídí žádnými dalšími pravidly.
 
 | Modul | Co přidá | Kdy zapojit |
 | --- | --- | --- |
@@ -423,7 +423,7 @@ Výklad počítá s rozšířením **Bitoku: Resutoran** (Devir, 2023, autor Ger
 
 ### Jak moduly mění pravidla
 
-- **Conversations:** nové karty aliance se hrají jako jókai a dávají hybridní akci. Na konci hry se počítají pro kameny iwakura jako dva typy najednou. Když ji v zimě vyřadíš, získáš 2 BC za každý kámen iwakura na hráčské desce, nejvýše 8 BC. Pět nových kamenů iwakura boduje za splněné karty vidění, za vážky spojené s duchem mitama, za poutníky na políčkách brány a osvícení a za dva druhy krystalů (růžové a fialové, růžové a žluté). Jako vždy nebodují bez poutníka u sebe.
+- **Conversations, karty a kameny:** nové karty aliance se hrají jako jókai a dávají hybridní akci. Na konci hry se počítají pro kameny iwakura jako dva typy najednou. Když ji v zimě vyřadíš, získáš 2 BC za každý kámen iwakura na hráčské desce, nejvýše 8 BC. Pět nových kamenů iwakura boduje za splněné karty vidění, za vážky spojené s duchem mitama, za poutníky na políčkách brány a osvícení a za dva druhy krystalů (růžové a fialové, růžové a žluté). Jako vždy nebodují bez poutníka u sebe.
 - **Kodamas, příprava:** vezmi náhodně po 1 novém dílku každého typu jezera a přidej 2 dílky ze základní hry. Pravidla je ukazují jen na obrázku: oba mají dole čísla 3, 2, 1 a nahoře tři ryby, první dílek s čísly 3 a 5 (první ryba je bez čísla), druhý s čísly 2, 4 a 6. Zbylé 3 dílky základní hry vrať do krabice. Pět vybraných dílků zamíchej a do každé z pěti oblastí Lesa dej jeden. Po získání zkušeností je můžeš libovolně kombinovat, jen nevyřazuj všechny dílky základní hry a nepoužij víc než 2 stejného typu.
 - **Kodamas, zelené zaškrtnutí:** nové dílky mají na okraji zelená zaškrtnutí ukazující na pole kodamů. Když kodama dosáhne takového pole, hráč dostane odměnu z dílku. Na jednom dílku může být jedno zaškrtnutí i několik. Kdy a jak se odměna vyplácí, určuje typ jezera.
 - **Kodamas, zlatá jezera:** nebodují podle pořadí kodamů. Při bodování na konci hry získává body každý kodama, který dosáhl zaškrtnutého pole nebo ho překročil. Body jsou podle dílku za jednu z těchto věcí: body natisknuté na jedné z tvých karet jókai nevyřazených v zimě (kartu nevyřazuješ), 2 body za splněnou kartu vidění (a −1 za nesplněnou), 2 body za typ karty bitoku, 2 body za rozdílné barvy ducha mitama (nejvýše 10) nebo za rozdílné barvy budov (nejvýše 8).
@@ -435,23 +435,23 @@ Výklad počítá s rozšířením **Bitoku: Resutoran** (Devir, 2023, autor Ger
 - **Festival, hraní:** kartu zahraješ v okamžiku uvedeném na kartě, pokud splníš podmínku. Provedeš její efekt a odložíš ji lícem nahoru vedle balíčku. Když dojde balíček, odhozené se zamíchají.
 - **Festival, body:** při bodování na konci hry každá karta Festival v ruce dává 0,5 BC, součet se zaokrouhlí nahoru (3 karty = 2 BC). Některé karty dávají na konci hry navíc body uvedené na kartě.
 
-🗣️ „Hrajeme stejné Bitoku. Navíc jsou tu nové karty jókai a kameny iwakura, jiné jezerní poklady a karty Festival.“ Modul Festival vysvětli zvlášť až po základním výkladu.
+- **Výklad Resutoranu:** 🗣️ „Hrajeme stejné Bitoku, jen s rozšířením Resutoran. Navíc jsou tu nové karty jókai a kameny iwakura, jiné jezerní poklady a karty Festival.“ Modul Festival vysvětli zvlášť až po základním výkladu.
 
 ## Sólo: Vzestup tengu
 
-🗣️ (sobě) „Hraju normálně podle pravidel pro dva. Proti mně hraje **tengu**. Řídí se kartami akcí a tabulkou, body sbírá během hry i na konci. Vyhraju, když mám na konci víc bodů než on.“
+- **Sólo proti tengu:** 🗣️ (sobě) „Hraju normálně podle pravidel pro dva. Proti mně hraje **tengu**. Řídí se kartami akcí a tabulkou, body sbírá během hry i na konci. Vyhraju, když mám na konci víc bodů než on.“
 
 - **Příprava:** připrav hru pro 2 hráče. Tengu dostane **desku tengu** (sólo strana), kostky na hodnotách 2, 3, 4, všech 11 poutníků probuzených, náhodnou vážku, dva kameny iwakura podle pravidel (s. 27) a 1 dřevo plus surovinu podle kamenů. Zamíchej 10 **karet akcí tengu** a otoč 3. Dvě kostky neutrální barvy jsou **vůle tengu**. V prvním kole začíná tengu.
 - **Tah tengu:** hodíš oběma kostkami vůle tengu. Nižší hodnota vybere kartu: 1–2 pravou, 3–4 prostřední, 5–6 levou. Pak jdeš shora **tabulkou aktivace tengu (TAT)** a provedeš první krok, jehož podmínky platí. Kartu odložíš, ostatní posuneš doprava a otočíš novou vlevo.
 - **Tengu nikdy:** nemění hodnotu kostek (ani za řekou), neplatí suroviny za dílky a nepoužívá akce budov. Zároveň nebere amulety ani karty vidění a karty jókai si nedobírá. Body pohybu utratí hned podle pevného pořadí (s. 29).
-- **Zima:** před posunem Velkého ducha odstraň ze zenové zahrady náhodný kámen iwakura.
+- **Zima v sólu:** před posunem Velkého ducha odstraň ze zenové zahrady náhodný kámen iwakura.
 - **Konec:** tengu boduje podle vlastního seznamu (s. 30): odkryté body pod budovami, karty jókai, suroviny, krystaly, cestu bitoku a kodamy. Při shodě na stupnici kodamů je tengu před tebou.
 - **Obtížnost:** pravidla nabízejí lehké i těžší úpravy (s. 30), například tengu bez vážky, nebo naopak se dvěma vážkami.
 
-💡 Napovídej (sobě): „Na BGG je ke stažení vývojový diagram TAT. První hru měj tabulku na straně 31 otevřenou celou dobu.“
+- **Vývojový diagram tengu:** 💡 Napovídej (sobě): „Na BGG je ke stažení vývojový diagram TAT. První hru měj tabulku na straně 31 pravidel otevřenou celou dobu.“
 
 ## Kolo v jednom obrázku
 
 [[obrázek bitoku-2: kolo · 4 období, 4 akce v létě, cesty k bodům]]
 
-Karta jókai odemyká kostku, kostka v Lese dává akce a za řekou nové karty. Body vznikají skoro všude, proto si vyberte dvě nebo tři cesty a ty rozvíjejte.
+- **Hlavní smyčka:** Karta jókai odemyká kostku, kostka v Lese dává akce a za řekou nové karty. Body vznikají skoro všude, proto si vyberte dvě nebo tři cesty a ty rozvíjejte.

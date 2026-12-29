@@ -1,0 +1,73 @@
+# Champions of Midgard: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra
+Téma hry: –
+Délka a vítěz: Téma hry
+Zdroje Glory: Délka a vítěz
+Kolo v pěti fázích: Délka a vítěz
+Válečníci: Téma hry
+
+## Příprava
+Plán a Market Stalls: –
+Longships v přípravě: Plán a Market Stalls
+Balíčky: –
+Vůdci a výbava: Válečníci
+Začínající hráč: Vůdci a výbava
+
+## Umístění dělníků
+Pokládání dělníků: Kolo v pěti fázích, Začínající hráč
+Hnědé lokace: Pokládání dělníků
+Modré lokace: Pokládání dělníků, Válečníci
+Jarl's Longhouse = Jarl's Longhouse (Jarlův dlouhý dům): Pokládání dělníků, Začínající hráč
+Červené lokace: Pokládání dělníků
+Veřejná Longship: Červené lokace, Longships v přípravě
+Aktivace Market Stall: Hnědé lokace, Plán a Market Stalls
+
+## Boj
+Přiřazení válečníků: Červené lokace, Válečníci
+Pořadí boje: Přiřazení válečníků
+Kolo boje: Pořadí boje
+Zakázané zbraně: Přiřazení válečníků
+Vítězství a odměna: Kolo boje, Zdroje Glory
+Ztráty v posledním kole: Kolo boje
+Žetony poškození: Kolo boje
+Troll a Blame: Vítězství a odměna
+Příklad s trollem: Kolo boje, Troll a Blame
+
+## Moře
+Karta Journey: Veřejná Longship, Pořadí boje
+Journey bez Longship: Karta Journey
+Krmení posádky: Karta Journey
+Krmení na vzdálených březích: Krmení posádky
+Boj s nestvůrou: Krmení posádky, Kolo boje
+
+## Úklid a konec hry
+Úklid: Pořadí boje, Boj s nestvůrou
+Bodování na konci: Zdroje Glory, Vítězství a odměna
+Remíza: Bodování na konci
+Runes: Zdroje Glory
+Vůdci: Vůdci a výbava
+Ekonomika kola: Kolo v pěti fázích, Vítězství a odměna
+Hra v kostce: Kolo v pěti fázích, Krmení na vzdálených březích, Troll a Blame
+
+## The Dark Mountains
+Pořadí rozšíření: Ekonomika kola
+Deska The Dark Mountains: Kolo v pěti fázích
+Archers = Archers (lukostřelci): Válečníci, Deska The Dark Mountains
+Bergrisar: Deska The Dark Mountains, Pořadí boje
+Noví nepřátelé: Kolo boje, Deska The Dark Mountains
+Beggar = Beggar (žebrácký stánek): Pokládání dělníků, Troll a Blame
+Novinky The Dark Mountains: Deska The Dark Mountains
+Hory v jedné větě: Bergrisar, Archers
+
+## Valhalla
+Sacrifice žetony: Kolo boje, Krmení posádky
+Utrácení žetonů: Sacrifice žetony
+Kostka vůdce: Vůdci, Kolo boje
+Berserkové a štítonoši: Válečníci, Kolo boje
+Nepovinné výsledky: Sacrifice žetony, Kolo boje
+Novinky Valhally: Utrácení žetonů
+Valhalla v jedné větě: Utrácení žetonů

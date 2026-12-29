@@ -1,0 +1,104 @@
+# Pán prstenů: Putování po Středozemi: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+P = Příprava hry
+A = 1 · Akce
+S = 2 · Stín
+Z = 3 · Zotavení
+K = Konec dobrodružství
+
+## Čím: Co řeším
+T = Karty a testy
+I = Inspirace
+M = Mapa a pohyb
+B = Boj
+Z = Zranění a strach
+H = Hrozba a čas
+V = Výbava a role
+C = Kampaň a aplikace
+
+## Kdo: Kdo hraje | Kdo
+H = Hrdinové
+N = Stín a nepřátelé
+
+## Rozšíření
+SO = Sólo
+SC = Stínové cesty
+VT = Válečné tažení
+BF = Balíčky figurek
+DK = Digitální kampaně
+
+## Pravidla
+Družina proti hře: P | C | H N
+Výhra a prohra: K S | H C | H
+Kampaň pokračuje: K | C | H
+Příprava stolu: P | T V C | H
+Tři fáze kola: A S Z | H | H N
+Akce hrdiny: A | M B | H
+Cestování: A | M | H
+Útok: A | B | H
+Interakce: A | M C | H
+Průzkum: A | M I H | H
+Test vlastnosti: A S | T | H
+Úspěchy na kartách: A S | T | H
+Limit inspirace: A S | I T | H
+Osud a inspirace: A S | T I | H
+Sčítané testy: A | T C | H
+Útok zbraní: A | B T V | H
+Řádky zbraně: A | B V | H
+Protiútok: A | B | N
+Průběh fáze stínu: S | H C | N
+Nepřátelé: S | B Z M | N
+Temnota: S | Z M | N
+Hrozba: S | H M | N
+Obrana proti útoku: S | T Z B | H
+Poslední vzdor: S | Z T | H
+Kdy přijde poslední vzdor: S | Z | H
+Rubové karty: A S | Z | H
+Hrozba z neprozkoumaných dílů: S | H M | H
+Čas a průzkum: A S | H M I | H N
+Zotavení a výzvědy: Z | T | H
+Připravené karty: * | T | H
+Zbytek karet z výzvěd: Z | T | H
+Klíčová slova karet: A S Z | T | H
+Kdy kartu připravit: Z | T | H
+Protiútok elitních: A | B | N
+Druhy modifikátorů: A | B V C | H
+Karty výhod: A S | T | H
+Použití tretek: P A | V | H
+Balíček se slabostmi: * | T | H
+Cíl po pádu hrdiny: S | B C | N
+Po dobrodružství: K | C V T | H
+Sólo se dvěma hrdiny: P A | T I | H | SO
+Počet hrdinů v sólu: P | C | H | SO
+Hrozba v sólu: S | H | H | SO
+Dvojice pro sólo: P | I B | H | SO
+Rozšíření v aplikaci: P | C | H
+Digitální kampaně: P | C | H | DK
+Stínové cesty: P | C M Z | H N | SC
+Zapojení Stínových cest: P | C M Z | H | SC
+Větvení: K | C | H | SC
+Zkaženost: A S K | Z C | H | SC
+Čtvrtá zkaženost: S A | Z T | H | SC
+Náročný terén: A | M T | H | SC
+Terén na bojové mapě: A | M B T I | H | SC
+Role Stínových cest: P K | V | H | SC
+Chyby ve Stínových cestách: A K | Z M | H | SC
+Válečné tažení: P | C M V | H N | VT
+Zapojení Válečného tažení: P | C M V | H | VT
+Strasti: A S | Z T | H | VT
+Uvězněný hrdina: A S Z | Z M | H | VT
+Medděd: A | V T | H | VT
+Akce komponenty: A | V B | H | VT
+Opevněné políčko: A S | M | H N | VT
+Jezdecká zvířata: P A K | V B | H | VT
+Předměty 4. úrovně: K | V C | H | VT
+Terén Válečného tažení: A | M T Z I | H | VT
+Univerzální vlastnost: A S | T | H | VT
+Role Válečného tažení: P K | V | H | VT
+Orkové: A S | B | N | VT
+Nepřátelé Eriadoru: P | V C | N H | BF
+Bytosti z temnot: P | V C | N H | BF SC
+Zhouba z pustin: P | V C | N H | BF
+Figurky a aplikace: P | C V M | N H | BF

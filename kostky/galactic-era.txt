@@ -1,0 +1,159 @@
+# Galactic Era: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+0 = Příprava hry
+M = 1 · Move/Combat
+G = 2 · Growth
+T = 3 · Trading
+S = 4 · Scoring
+K = Konec hry
+
+## Čím: Co řeším
+L = Lodě a boj
+H = Hvězdy a populace
+V = Technologie
+A = Alignment a válka
+C = Countery a pořadí
+O = Obchod
+D = Domination cards
+B = Body (DP)
+- = Průběh hry
+
+## Kdo: Kdo hraje | Kdo hraje
+W = STO hráč
+X = STS hráč
+U = Pasivní automa | D2
+Z = Sóloví automas | SO
+
+## Rozšíření
+SO = Sólo
+D2 = 2 hráči s automatem
+
+## Pravidla
+Cíl hry: 0 K | B | W X
+Fáze kola: M G T S | - | W X
+Kola a Era: S | - B | W X
+Alignment STO a STS: 0 | A | W X
+Váha fází: M G | - | W X
+Příprava stolu: 0 | H - | W X
+Výbava hráče: 0 | L D H | W X
+Story a alignment: 0 | A B | W X
+Populace a DP: G K | H B | W X
+Body každé kolo: S | B | W X
+Body za populaci: K | B H | W X
+Body za sectory: K | B L | W X
+Dvě Domination cards: K | D B | W X
+Body za Galactic Goal: K | B | W X
+Body za bitvu: M | B L V | W X
+Trest za akci navíc: G | B C | W X
+Tah v Move/Combat: M | L C | W X
+Ships: 0 M | L | W X
+Dolet: M | L V | W X
+Scouting (průzkum): M | L H | W X
+War/peace (válka a mír): M | A | W X
+Vyhodnocení boje: M | L V | W X
+Ztráty vítěze: M | L | W X
+Ústup poraženého: M | L | W X
+Retreat before combat (ústup před bojem): M | L V | W X
+Fleet tactics: M G | L | W X
+Boj jen v Move/Combat: M G | L A | W X
+Rada na první tah: M | L | W X
+Výběr akcí růstu: G | C | W X
+Pořadí v Growth: G | C A | W X
+Gain Star (získat hvězdu): G | H L | W X
+Neobydlená hvězda: G | H | W X
+Primitivní hvězda: G | H | W X
+Vyspělá hvězda: G | H | W X
+Hvězda soupeře: G | H A L | W X
+Growth limit: G | H | W X
+Grow Population (růst populace): G | H V | W X
+Růst u home star: G | H | W X
+Build Ships (stavba lodí): G | L H V | W X
+Research (výzkum): G | V C | W X
+Research bez counteru: G | V C | W X
+Switch Alignment (změna přesvědčení): G | A | W X
+Technologie za dobytí: G | V H | W X
+Akce navíc: G | C B H | W X
+Blocking (blokování): G | L A | W X
+Trading Phase: T | O V | W X
+Scoring Phase: S | B | W X
+Pět technologií: M G | V L | W X
+Research+: G | V | W X
+Spirituality 5: G | V A | W X
+Domination cards: 0 M G T S | D | W X
+Závěrečné sčítání: K | B | W X
+Mírový STO: G T | H O B | W
+Dravý STS: M G | H A B | X
+Přepínač: G | A | W X
+Varianty v základní hře: 0 | B - | W X
+Schopnosti Star People: 0 M G T | - | W X
+Ancient relics: G | H | W X
+Stargate a Neutron Star: M G | V L H | W X
+Advanced fleet tactics: M G | L V B | W X
+Remote view: M | V L | W X
+Evacuation a Emergency Reserve: M G | L H | W X
+Konec population track: G | H | W X
+Research+ na úrovni 6: G | V | W X
+Research+ u Robotics a turn order change: G | V C | W X
+Research+ u Robotics z relikvie: G | V | W X
+STS Felines: G | H | X
+Declare war proti additional growth action: G | A C | X
+Declare war proti Stargate 2: G | A L V | X
+Galactic Wars: S | B L | W X
+Anchara Coalition: G | A V | W X
+Caninoids: T | O A B | W
+Cosmic Mayans a Rogue AI: M G | H L | W
+Sólová hra: 0 | - | Z | SO
+Sóloví soupeři: 0 M G | A O | Z | SO
+Sólový plán: 0 | H D L | Z | SO
+Obtížnost sóla: 0 G | L H | Z | SO
+Tah automatu: M G | L C | Z | SO
+Offboard power track (stupnice síly mimo plán): G S | H V B A | Z | SO
+Mír a obchod v sólu: T | A O | W X Z | SO
+Bodování sóla: K | B L | W X Z | SO
+Varianta s automatem: 0 | - | W X U | D2
+Kdy zapojit: 0 | - | W X | D2
+Pasivní civilizace: 0 | - O H | U | D2
+Sestavení plánu: 0 | H - | U W X | D2
+Vyřazené Domination cards: 0 | D | W X | D2
+Bez ICC pro hráče: 0 | - | W X U | D2
+Základ automatu: 0 | A V C | U | D2
+Technologie automatu: 0 | V | U | D2
+Populace automatu: 0 | H | U | D2
+Ships automatu: 0 | L H | U | D2
+Fleet na home star: 0 | L | U | D2
+Fleet tactic automatu: 0 M G | L V | U | D2
+Automa v Move/Combat: M | L | U W X | D2
+Automa v Growth: G | C | U W X | D2
+Automa v Trading: T | O | U W X | D2
+Automa ve Scoring: S | B | U W X | D2
+Automa se nehýbe: M | L | U | D2
+Ústup automatu: M | L | U W X | D2
+Po prohrané bitvě: M | L | U W X | D2
+Evacuation automatu: M G | H L | U | D2
+Vaše lodě: M | L | W X | D2
+Kdo vyhlásí válku: M G | A | U W X | D2
+Automa nevyhlašuje: M G | A L | U | D2
+Conquer hvězd automatu: G | H A L | U X | D2
+Obrana hvězd automatu: M G | A H L | U W | D2
+Bitvu vyhraje automa: M | L | U W X | D2
+Podmínky obchodu: T | O A | U W X | D2
+Výběr obchodu: T | O V | U W X | D2
+Pořadí obchodu automatu: T | O C | U W X | D2
+Star People automatu: 0 M G T | - | U | D2
+Domination card General Scientific: T | D O | U W X | D2
+Ostatní Star People: M G T | - | U W X | D2
+Automa bez DP: S K | B | U W X | D2
+Automa v porovnání: S K | B | U W X | D2
+Konec hry s automatem: K | B - | U W X | D2
+Leadership s automatem: K | B | U W X | D2
+Leadership v Journeys: K | B | U | D2
+Leadership v Migrations: K | B | U | D2
+Leadership ve Wars: K | B | U | D2
+Leadership v Rivalry: K | B | U | D2
+Chyba s neutrálními countery: 0 | H | U | D2
+Chyba s tahem automatu: M G | L C | U | D2
+Chyba s útokem STO: M G | A | W X U | D2
+Chyba s ústupem automatu: M | L | U W X | D2
+Chyba s většinami: S K | B | U W X | D2

@@ -1,0 +1,89 @@
+# Shadowrun: Crossfire: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+C = 1 · Karta Crossfire
+T = 2 · Tah Runnera
+S = 3 · Konec Scene
+K = Konec mise
+
+## Čím: Co řeším
+K = Karty a nuyeny
+O = Obstacles
+R = Role a barvy
+Z = Zranění a zdraví
+X = Crossfire
+M = Mise a Scenes
+U = Karma a Upgrades
+
+## Kdo: Kdo hraje | Kdo
+H = Runner
+T = Tým
+
+## Rozšíření
+SO = Sólo
+HC = High Caliber Ops
+CC = Character Creation Kit
+
+## Pravidla
+Téma hry: 0 | M | T
+Cíl hry: 0 K | M O | T
+Prohra a Abort: T K | Z M | T
+Průběh kola: C T | X | T
+Runner screen: 0 | R Z K | H
+Role a barvy: 0 | R K | H
+Dvě role na hráče: 0 | R K X | H
+Balíčky a Black Market: 0 | K O X | T
+Scene 1: 0 | M O R | T
+Mission leader: 0 C | X | H
+Hrát karty: T | K O | H
+Zranění Obstacles: T | O R | H
+Bezbarvé a rozpracované zranění: T | O R | H
+Odměna: T | K O | T
+Dostat zásah: T | Z O | H
+Dobrat: T | K | H
+Black Market: T | K | H
+Konec tahu: T | M | H
+Ukázkový tah: T | K O R | H
+Karty a nuyeny: T | K O Z | H
+Assist karty: T | K | H
+Schopnosti Obstacles: T | O X | H
+Zákaz Can't: C T | O X K | H
+Tajná ruka: T | K | T
+Staggered: T | Z K | H
+Critical: T | Z | H
+Konec Scene: S | M O | T
+Breather: S | Z K M | T
+Další Scene: S | M O X | T
+Úroveň Crossfire: C | X | T
+Kdy úroveň neroste: C | X O | T
+Karma: K | U M | H
+Bonusové výzvy za karmu navíc: 0 K | U | T
+Hra v kostce: T S | K O Z M | T
+Sólo: 0 | M R | H | SO
+Kdy přidat rozšíření: 0 | M U | T | HC CC
+Novinky High Caliber Ops: 0 | R K O M U | T | HC
+Vícebarevné role: 0 | R | H | HC
+Drone Rigger: 0 | R K | H | HC
+Social Adept: 0 | R K | H | HC
+Limit riggerů a adeptů: 0 | R | T | HC
+Až 6 hráčů: 0 | R | T | HC
+Vícebarevné karty Black Market: 0 | K R | T | HC
+Nové Obstacles: 0 | O | T | HC
+Pět hráčů: 0 S | O M K | T | HC
+Šest hráčů: 0 S | O M | T | HC
+Přednost mise: 0 | M | T | HC
+Volba barvy role: 0 | R | H | HC
+Karty pro novou roli: 0 | K R | H | HC
+Obstacle navíc bez nuyenů: T | O K | T | HC
+Stejná barva Runnerů: T | R | H | HC
+Rozšíření v jedné větě: 0 | R O M | T | HC
+První hra s rozšířením: 0 | R | H | HC
+Nové Runner screens: 0 | R K U | H | CC
+Role a metarasy v Kitu: 0 | R | H | CC
+Karma z nových misí: K | U M | T | HC
+Nové Upgrade nálepky: K | U | H | HC
+Stejné názvy Upgrades: K | U | H | HC
+Nový Runner v kampani: 0 K | U R | H | CC
+Prime Runner screens: 0 | R | H | CC

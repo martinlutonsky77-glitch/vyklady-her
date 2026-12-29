@@ -259,100 +259,100 @@ Oct 29, 2026 · @Promens
 
 **Vydání:** české – Pán prstenů: Putování po Středozemi (Blackfire / Asmodee Czech Republic), základní hra, 1–5 hráčů, s bezplatnou aplikací. Kooperativní hra: všichni vyhrávají, nebo všichni prohrávají. Pojmy jsou podle českých Pravidel hry a citací z pravidel a aplikace (Zatrolené hry); co je označené ❓, ověř v krabici. Rozšíření (Stínové cesty, Válečné tažení, balíčky figurek) jsou v oddílu Rozšíření níže.
 
-🔧 **Příprava stolu:** tablet s aplikací uprostřed, kampaň **Kosti Arnoru**, obtížnost **Dobrodružství** (v tištěných pravidlech není, viz Příprava → Pozor na). Každý hráč: karta hrdiny, figurka, předměty podle aplikace, karta role č. 1 lícem nahoru pod kartou hrdiny a zamíchaný balíček 14 karet dovedností. Stranou balíčky zranění, strachu a slabostí, žetony a karty výhod. Mapové díly a nepřátele nech v krabici – aplikace řekne, co vyložit.
+- **Příprava stolu:** 🔧 tablet s aplikací uprostřed, kampaň **Kosti Arnoru**, obtížnost **Dobrodružství** (v tištěných pravidlech není, viz záložka Příprava, oddíl Pozor na). Každý hráč: karta hrdiny, figurka, předměty podle aplikace, karta role č. 1 lícem nahoru pod kartou hrdiny a zamíchaný balíček 14 karet dovedností. Stranou balíčky zranění, strachu a slabostí, žetony a karty výhod. Mapové díly a nepřátele nech v krabici – aplikace řekne, co vyložit.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Jsme družina hrdinů Středozemě – Aragorn, Gimli, Legolas a další. Hrajeme spolu proti hře. Aplikace je vypravěč: odkrývá mapu, řídí nepřátele a říká, co se stalo.“
+- **Družina proti hře:** 🗣️ „Jsme družina hrdinů Středozemě – Aragorn, Gimli, Legolas a další. Hrajeme spolu proti hře. Aplikace je vypravěč: odkrývá mapu, řídí nepřátele a říká, co se stalo.“
 
-🗣️ „Každá partie je jedno dobrodružství z kampaně. Vyhrajeme, když splníme poslední úkol dřív, než se naplní **ukazatel hrozby** nahoře v aplikaci. Prohrajeme, když se ukazatel naplní – nebo když padne hrdina a my do další **fáze stínu** nedokončíme poslední úkol.“
+- **Výhra a prohra:** 🗣️ „Každá partie je jedno dobrodružství z kampaně. Vyhrajeme, když splníme poslední úkol dřív, než se naplní **ukazatel hrozby** nahoře v aplikaci. Prohrajeme, když se ukazatel naplní – nebo když padne hrdina a my do další **fáze stínu** nedokončíme poslední úkol.“
 
-🗣️ „Ať vyhrajeme, nebo prohrajeme, kampaň pokračuje. Výhra dává jen lepší odměny.“
+- **Kampaň pokračuje:** 🗣️ „Ať vyhrajeme, nebo prohrajeme, kampaň pokračuje. Výhra dává jen lepší odměny.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Kolo má tři fáze
 
-🗣️ „Každé kolo má tři fáze: **fáze akcí** (hrajeme my), **fáze stínu** (hraje Stín) a **fáze zotavení** (připravíme se na další kolo).“ Ukaž obrázek kola na konci této záložky.
+- **Tři fáze kola:** 🗣️ „Každé kolo má tři fáze: **fáze akcí** (hrajeme my), **fáze stínu** (hraje Stín) a **fáze zotavení** (připravíme se na další kolo).“ Ukaž při tom obrázek kola.
 
-🗣️ „Ve fázi akcí táhneme v libovolném pořadí, klidně každé kolo jinak. Každý hrdina má **dvě akce**, smí i dvakrát stejnou:“
+- **Akce hrdiny:** 🗣️ „Ve fázi akcí táhneme v libovolném pořadí, klidně každé kolo jinak. Každý hrdina má **dvě akce**, smí i dvakrát stejnou:“
 
 - **Cestování:** posun až o 2 políčka. Mezi prvním a druhým krokem smíš udělat druhou akci.
 - **Útok:** zaútočíš předmětem na skupinu nepřátel ve svém políčku (střelnou zbraní i na sousední políčko).
 - **Interakce:** na žetonu ve svém políčku. Žeton nejdřív klepnutím prohlédneš – to akce není – a aplikace řekne, co dělat.
 
-🗣️ „Když vstoupíš na mapový díl se **žetonem průzkumu**, musíš ho **prozkoumat**. Není to akce. Žeton odhodíš a dostaneš 1 **inspiraci**.“
+- **Průzkum:** 🗣️ „Když vstoupíš na mapový díl se **žetonem průzkumu**, musíš ho **prozkoumat**. Není to akce. Žeton odhodíš a dostaneš 1 **inspiraci**.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 3 · Testy: karty místo kostek
 
-🗣️ „Kostky tu nejsou. Když něco zkoušíš, otočíš z vrchu svého balíčku tolik karet, kolik máš v testované vlastnosti: **moc, hbitost, moudrost, duch, nebo důvtip**. Gimli s mocí 4 otočí čtyři karty.“
+- **Test vlastnosti:** 🗣️ „Kostky tu nejsou. Když něco zkoušíš, otočíš z vrchu svého balíčku tolik karet, kolik máš v testované vlastnosti: **moc, hbitost, moudrost, duch, nebo důvtip**. Gimli s mocí 4 otočí čtyři karty.“
 
-- Každý **symbol úspěchu** je jeden úspěch. Text karet se při testu nečte.
-- **Symbol osudu** sám nic nedá. Za každý utracený žeton **inspirace** z něj ale uděláš úspěch.
-- Inspirace máš nejvýš tolik, kolik dovoluje karta hrdiny. Otočené karty jdou na odhazovací hromádku.
-- Některé testy aplikace sčítá přes víc pokusů a počet potřebných úspěchů neprozradí.
+- **Úspěchy na kartách:** Každý **symbol úspěchu** je jeden úspěch. Text karet se při testu nečte.
+- **Osud a inspirace:** **Symbol osudu** sám nic nedá. Za každý utracený žeton **inspirace** z něj ale uděláš úspěch.
+- **Limit inspirace:** Inspirace máš nejvýš tolik, kolik dovoluje karta hrdiny. Otočené karty jdou na odhazovací hromádku.
+- **Sčítané testy:** Některé testy aplikace sčítá přes víc pokusů a počet potřebných úspěchů neprozradí.
 
-🗣️ „Útok je test vlastnosti, která je na zbrani. Úspěchy pak utratíš za řádky na zbrani. Každý řádek smíš použít jednou, ale **víc řádků najednou** se sčítá.“ Ukaž na zbrani: 1 úspěch = 2 zásahy, 2 úspěchy = 5 zásahů → 3 úspěchy = 7 zásahů. Zásahy zadáš do aplikace a ta spočítá zbroj i modifikátory.
+- **Útok zbraní:** 🗣️ „Útok je test vlastnosti, která je na zbrani. Úspěchy pak utratíš za řádky na zbrani. Každý řádek smíš použít jednou, ale **víc řádků najednou** se sčítá.“ Ukaž na zbrani: 1 úspěch = 2 zásahy, 2 úspěchy = 5 zásahů → 3 úspěchy = 7 zásahů. Zásahy zadáš do aplikace a ta spočítá zbroj i modifikátory.
 
-🔴 **Častá chyba:** použít jen jeden řádek zbraně. Řádky se sčítají, každý jednou za útok (Přehled pravidel 92.4, vlákno na Zatrolených hrách).
+- **Řádky zbraně:** 🔴 **Častá chyba:** použít jen jeden řádek zbraně. Řádky se sčítají, každý jednou za útok (Přehled pravidel 92.4, vlákno na Zatrolených hrách).
 
-🗣️ „Když nepřítel přežije, může provést **protiútok** – ale jen na toho, kdo útočil, a jen pokud na něj dosáhne.“
+- **Protiútok:** 🗣️ „Když nepřítel přežije, může provést **protiútok** – ale jen na toho, kdo útočil, a jen pokud na něj dosáhne.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 4 · Fáze stínu: zranění, strach a čas
 
-🗣️ „Po našich tazích stiskneme přesýpací hodiny a hraje Stín. Aplikace postupně řekne tři věci:“
+- **Průběh fáze stínu:** 🗣️ „Po našich tazích stiskneme přesýpací hodiny a hraje Stín. Aplikace postupně řekne tři věci:“
 
 1. **Nepřátelé** se pohnou ke svému cíli a zaútočí. Útok má zranění a strach.
 2. **Temnota:** kdo stojí na temném políčku, dostane strach, když to aplikace řekne.
 3. **Hrozba** stoupne: o 2 za každého hrdinu, o 1 za každý žeton hrozby na mapě a o 1 za každý neprozkoumaný mapový díl. Na značkách ukazatele se spouští události.
 
-🗣️ „Útoku se můžeš bránit: aplikace řekne, kterou vlastností. Každý úspěch odvrátí jedno zranění nebo jeden strach. Za každé zbylé zranění si líznete kartu zranění, otočíte ji lícem nahoru a vyhodnotíte. Většina se pak otočí lícem dolů, některé zůstanou a škodí dál.“
+- **Obrana proti útoku:** 🗣️ „Útoku se můžeš bránit: aplikace řekne, kterou vlastností. Každý úspěch odvrátí jedno zranění nebo jeden strach. Za každé zbylé zranění si líznete kartu zranění, otočíte ji lícem nahoru a vyhodnotíte. Většina se pak otočí lícem dolů, některé zůstanou a škodí dál.“
 
-🗣️ „Když máš karet zranění, nebo karet strachu, **stejně nebo víc** než tvůj limit, děláš **poslední vzdor**: test podle aplikace. Neuspěješ – hrdina padá a družina musí splnit poslední úkol do začátku další fáze stínu, jinak prohrává.“
+- **Poslední vzdor:** 🗣️ „Když máš karet zranění, nebo karet strachu, **stejně nebo víc** než tvůj limit, děláš **poslední vzdor**: test podle aplikace. Neuspěješ – hrdina padá a družina musí splnit poslední úkol do začátku další fáze stínu, jinak prohrává.“
 
-🔴 **Častá chyba:** poslední vzdor až nad limitem. Platí už při dosažení limitu (Přehled pravidel má přednost před Pravidly hry, jejichž formulace mate).
+- **Kdy přijde poslední vzdor:** 🔴 **Častá chyba:** poslední vzdor až nad limitem. Platí už při dosažení limitu (Přehled pravidel má přednost před Pravidly hry, jejichž formulace mate).
 
-🔴 **Častá chyba:** rubová karta zranění nebo strachu, kterou později otočíš lícem nahoru, se **vyhodnotí znovu**.
+- **Rubové karty:** 🔴 **Častá chyba:** rubová karta zranění nebo strachu, kterou později otočíš lícem nahoru, se **vyhodnotí znovu**.
 
-💡 Napovídej: „Hrozba roste za každý neprozkoumaný díl. Kdo jen bojuje a nechodí, prohraje na čas.“
+- **Hrozba z neprozkoumaných dílů:** 💡 Napovídej: „Hrozba roste za každý neprozkoumaný díl. Kdo jen bojuje a nechodí, prohraje na čas.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 5 · Fáze zotavení: výzvědy a připravené karty
 
-🗣️ „Na konci kola si zamícháš odhozené karty zpátky do balíčku. Pak uděláš **výzvědy 2**: podíváš se na 2 vrchní karty a jednu z nich smíš **připravit** – položíš ji lícem nahoru pod kartu hrdiny.“
+- **Zotavení a výzvědy:** 🗣️ „Na konci kola si zamícháš odhozené karty zpátky do balíčku. Pak uděláš **výzvědy 2**: podíváš se na 2 vrchní karty a jednu z nich smíš **připravit** – položíš ji lícem nahoru pod kartu hrdiny.“
 
-- Připravené karty smíš kdykoli použít podle jejich textu; nejvýš **4 připravené**, nadbytečné odhoď.
-- Ostatní karty z výzvěd vrátíš navrch nebo dospod balíčku v libovolném pořadí. 💡 Karty s úspěchem navrch, slabosti dospod.
-- Většina připravených karet nabízí na výběr: buď text, nebo tučné klíčové slovo (**stráž, odpočinek, sprint, úder, úkryt, výzvědy**). Kartu pak odhodíš.
+- **Připravené karty:** Připravené karty smíš kdykoli použít podle jejich textu; nejvýš **4 připravené**, nadbytečné odhoď.
+- **Zbytek karet z výzvěd:** Ostatní karty z výzvěd vrátíš navrch nebo dospod balíčku v libovolném pořadí. 💡 Karty s úspěchem navrch, slabosti dospod.
+- **Klíčová slova karet:** Většina připravených karet nabízí na výběr: buď text, nebo tučné klíčové slovo (**stráž, odpočinek, sprint, úder, úkryt, výzvědy**). Kartu pak odhodíš.
 
-💡 Napovídej: „Připravená karta s úspěchem chybí v balíčku při testech. Připrav ji, jen když její text nebo klíčové slovo opravdu využiješ.“
+- **Kdy kartu připravit:** 💡 Napovídej: „Připravená karta s úspěchem chybí v balíčku při testech. Připrav ji, jen když její text nebo klíčové slovo opravdu využiješ.“
 
 ### Co vysvětlit až během hry
 
-- **Elitní nepřátelé** smí provést protiútok, i když jsou vyčerpaní.
-- **Modifikátory útoku** mají jen zbraně a karty, které je uvádějí, a počítá je aplikace. Je jich šest: probodnutí (ignoruje zbroj), průnik (ignoruje kouzla), proražení (trvale sníží zbroj o 1, ještě před zásahy), rozmach (každý nepřítel ve skupině dostane všechny zásahy), smrtící (sníží-li útok aktuální zdraví aspoň o polovinu, nepřítel je poražen) a omráčení (vyčerpá skupinu, elitní navíc nesmí provést protiútok).
-- **Výhody** jako Ukrytý: kartu výhody si necháš a použiješ, až chceš.
-- **Tretky** mají omezený počet použití (symbol spotřeby). Na začátku každého dobrodružství se doplní.
-- **Slabosti** nemají žádný účinek, jen ředí balíček. Další získáš, jen když ti to hra přikáže.
-- Když padne hrdina, aplikace přidělí nepřátelům jiný cíl.
-- Po dobrodružství: **tábor** v aplikaci – zkušenosti, nové karty dovedností, vylepšení předmětů, změna role (viz Příprava).
+- **Protiútok elitních:** **Elitní nepřátelé** smí provést protiútok, i když jsou vyčerpaní.
+- **Druhy modifikátorů:** **Modifikátory útoku** mají jen zbraně a karty, které je uvádějí, a počítá je aplikace. Je jich šest: probodnutí (ignoruje zbroj), průnik (ignoruje kouzla), proražení (trvale sníží zbroj o 1, ještě před zásahy), rozmach (každý nepřítel ve skupině dostane všechny zásahy), smrtící (sníží-li útok aktuální zdraví aspoň o polovinu, nepřítel je poražen) a omráčení (vyčerpá skupinu, elitní navíc nesmí provést protiútok).
+- **Karty výhod:** **Výhody** jako Ukrytý: kartu výhody si necháš a použiješ, až chceš.
+- **Použití tretek:** **Tretky** mají omezený počet použití (symbol spotřeby). Na začátku každého dobrodružství se doplní.
+- **Balíček se slabostmi:** **Slabosti** nemají žádný účinek, jen ředí balíček. Další získáš, jen když ti to hra přikáže.
+- **Cíl po pádu hrdiny:** Když padne hrdina, aplikace přidělí nepřátelům jiný cíl.
+- **Po dobrodružství:** **tábor** v aplikaci – zkušenosti, nové karty dovedností, vylepšení předmětů, změna role (podrobnosti v záložce Příprava).
 
 ### Sólo
 
-🗣️ (sobě) „Hraju úplně stejně jako družina, jen ovládám **dva hrdiny**. Každý má svůj balíček, své akce a svou inspiraci.“
+- **Sólo se dvěma hrdiny:** 🗣️ (sobě) „Hraju úplně stejně jako družina, jen ovládám **dva hrdiny**. Každý má svůj balíček, své akce a svou inspiraci.“
 
-- Pravidla hry doporučují pro jednoho hráče dva hrdiny; Přehled pravidel povoluje dva až čtyři.
-- Hrozba roste o 2 za každého hrdinu, ne za hráče – se dvěma hrdiny tedy o 4 za kolo plus žetony a díly.
-- 💡 Tip z diskusí: vezmi jednoho hrdinu, který dává inspiraci ostatním (Elena jako Hudebník), a jednoho silného bojovníka (Gimli, Aragorn).
+- **Počet hrdinů v sólu:** Pravidla hry doporučují pro jednoho hráče dva hrdiny; Přehled pravidel povoluje dva až čtyři.
+- **Hrozba v sólu:** Hrozba roste o 2 za každého hrdinu, ne za hráče – se dvěma hrdiny tedy o 4 za kolo plus žetony a díly.
+- **Dvojice pro sólo:** 💡 Tip z diskusí: vezmi jednoho hrdinu, který dává inspiraci ostatním (Elena jako Hudebník), a jednoho silného bojovníka (Gimli, Aragorn).
 
 ## Rozšíření: co přidají a kdy je zapojit
 
-Výklad je pro základní hru: tři fáze kola, dvě akce a testy kartami se rozšířeními nemění, přibývá obsah a několik nových pravidel. Rozšíření se zapíná v aplikaci ve správci sbírky ❓ \[ověřit český název\] před založením nové kampaně. Aplikace pak míchá do dobrodružství obsah všech zapnutých rozšíření, takže se nepřátelé, díly, hrdinové, role i předměty objeví i v kampani základní hry. Doporučení pro výklad nováčkům: první dobrodružství Kosti Arnoru zahraj bez rozšíření a ta zapni až pro další kampaň. Karty a díly každého rozšíření mají na sobě jeho ikonu, takže je v krabici snadno oddělíš. Rozšíření vyšla česky, názvy jsou podle Zatrolených her. Nové pojmy pocházejí z českých a slovenských popisů rozšíření tamtéž, nebo jsou pracovním překladem ❓ \[ověřit podle české krabice\]; anglicky jsou ve slovníčku v záložce Pro hráče. Podklad pravidel: oficiální anglická pravidla rozšíření (odkazy v Příprava → Zdroje), česká pravidla rozšíření výklad nepoužil.
+- **Rozšíření v aplikaci:** Výklad je pro základní hru: tři fáze kola, dvě akce a testy kartami se rozšířeními nemění, přibývá obsah a několik nových pravidel. Rozšíření se zapíná v aplikaci ve správci sbírky ❓ \[ověřit český název\] před založením nové kampaně. Aplikace pak míchá do dobrodružství obsah všech zapnutých rozšíření, takže se nepřátelé, díly, hrdinové, role i předměty objeví i v kampani základní hry. Doporučení pro výklad nováčkům: první dobrodružství Kosti Arnoru zahraj bez rozšíření a ta zapni až pro další kampaň. Karty a díly každého rozšíření mají na sobě jeho ikonu, takže je v krabici snadno oddělíš. Rozšíření vyšla česky, názvy jsou podle Zatrolených her. Nové pojmy pocházejí z českých a slovenských popisů rozšíření tamtéž, nebo jsou pracovním překladem ❓ \[ověřit podle české krabice\]; anglicky jsou ve slovníčku v záložce Pro hráče. Podklad pravidel: oficiální anglická pravidla rozšíření (odkazy v Příprava → Zdroje), česká pravidla rozšíření výklad nepoužil.
 
 | Rozšíření | Co přidá | Kdy zapojit |
 | --- | --- | --- |
@@ -361,40 +361,40 @@ Výklad je pro základní hru: tři fáze kola, dvě akce a testy kartami se roz
 | **Nepřátelé Eriadoru** (balíček figurek) | 3 figurky padouchů, 6 tretek a 3 tituly. Figurky patří do kampaní Kosti Arnoru a Hunt for the Ember Crown. Karty jsou podle Zatrolených her jen anglicky. | Kdykoli; mění hlavně vzhled a trochu výbavy, pravidla nemění. |
 | **Bytosti z temnot** (balíček figurek) | 3 figurky vůdců nepřátel, další kopii nože s vylepšeními, novou tretku a 3 tituly. Určeno pro Stínové cesty a Haunting of Dale. | Spolu se Stínovými cestami nebo Haunting of Dale. |
 | **Zhouba z pustin** (balíček figurek) | 3 figurky, nový předmět a karty nové role; určeno pro kampaně Jedovatý příslib a Válečné tažení. | Spolu s Válečným tažením. Česky vyšlo (Asmodee Czech Republic). |
-| Digitální kampaně v aplikaci (Hunt for the Ember Crown, Haunting of Dale a další) | Další příběhy bez nových komponent. Haunting of Dale vyžaduje Stínové cesty. | Po základní kampani. Český překlad a cenu si zkontroluj přímo v aplikaci. |
+| **Digitální kampaně** v aplikaci (Hunt for the Ember Crown, Haunting of Dale a další) | Další příběhy bez nových komponent. Haunting of Dale vyžaduje Stínové cesty. | Po základní kampani. Český překlad a cenu si zkontroluj přímo v aplikaci. |
 
 ### Stínové cesty: co se mění
 
-- 🔧 **Zapojení:** v aplikaci zapni rozšíření. Žetony zkaženosti a žetony náročného terénu přidej do zásoby, všechny karty zamíchej do příslušných balíčků, žetony terénu odlož k žetonům terénu základní hry, dokud je scénář nepotřebuje.
+- **Zapojení Stínových cest:** 🔧 v aplikaci zapni rozšíření. Žetony zkaženosti a žetony náročného terénu přidej do zásoby, všechny karty zamíchej do příslušných balíčků, žetony terénu odlož k žetonům terénu základní hry, dokud je scénář nepotřebuje.
 - **Větvení:** na konci dobrodružství ti aplikace může nabídnout výběr, které hrát dál. Šipkami si přečteš informace o každé možnosti, pak jednu vybereš a potvrdíš „Continue“.
-- 🗣️ „**Zkaženost** je jako zranění nebo strach, ale zůstává s hrdinou celé kampaně. Aplikace ji hlídá. Za každou zkaženost dáš hrdinovi žeton. Kdo má aspoň jeden, je zkažený. Po dobrodružství se žetony vrátí do zásoby a před dalším je rozdáš podle stavu v aplikaci.“
+- **Zkaženost:** 🗣️ „**Zkaženost** je jako zranění nebo strach, ale zůstává s hrdinou celé kampaně. Aplikace ji hlídá. Za každou zkaženost dáš hrdinovi žeton. Kdo má aspoň jeden, je zkažený. Po dobrodružství se žetony vrátí do zásoby a před dalším je rozdáš podle stavu v aplikaci.“
 - **Čtvrtá zkaženost:** má-li hrdina tři a měl by získat čtvrtou, aplikace místo toho zadá poslední vzdor. Neuspěje: hrdina padá. Uspěje: čtvrtou zkaženost nezíská a pokračuje.
 - **Náročný terén:** kdo vstoupí na takové políčko, může odhodit 1 připravenou kartu. Když ji neodhodí, nesmí v tomto tahu políčko opustit a zbylý pohyb propadá. Hrdina, kterého efekt na políčko „umisťuje“, náročný terén ignoruje.
 - **Terén na bojové mapě:** *vyvýšenina* prodlouží dosah střelby na dvě políčka a zasáhnout hrdinu nebo skupinu na ní lze jen z jiné vyvýšeniny; *kláda* je interakce s testem hbitosti (úspěch dá 1 inspiraci a odhodlání); *suť* můžeš při útoku použít navíc k výbavě (test důvtipu); *pavučina* vyžaduje test moci, než z políčka vyjdeš.
-- **Role:** Bylinkář léčí družinu a pomáhá s výzvědami, Kovkop riskuje a využívá temnotu, Cestovatel se rychle hýbe a prozkoumává, Kovář jinak používá předměty a tretky, Všetečka manipuluje s balíčky. Roli lze měnit mezi dobrodružstvími.
-- 🔴 **Často se zapomíná:** zkaženost zůstává mezi dobrodružstvími (jen žetony se vrátí do zásoby a před dalším se rozdají znovu); náročný terén se „platí“ odhozenou připravenou kartou.
+- **Role Stínových cest:** Bylinkář léčí družinu a pomáhá s výzvědami, Kovkop riskuje a využívá temnotu, Cestovatel se rychle hýbe a prozkoumává, Kovář jinak používá předměty a tretky, Všetečka manipuluje s balíčky. Roli lze měnit mezi dobrodružstvími.
+- **Chyby ve Stínových cestách:** 🔴 **Často se zapomíná:** zkaženost zůstává mezi dobrodružstvími (jen žetony se vrátí do zásoby a před dalším se rozdají znovu); náročný terén se „platí“ odhozenou připravenou kartou.
 
 ### Válečné tažení: co se mění
 
-- 🔧 **Zapojení:** v aplikaci zapni rozšíření. Karty jezdeckých zvířat a strastí a žetony opevnění přidej do zásoby, ostatní karty zamíchej do balíčků, žetony terénu odlož k žetonům základní hry, dokud je scénář nepotřebuje.
-- 🗣️ „**Strasti** jsou karty se záporným účinkem. Dostaneš je, když tě efekt udělá uvězněným, sklíčeným nebo vyděšeným. Stejnou strast nemůžeš mít dvakrát. Její účinek stojí na kartě.“
+- **Zapojení Válečného tažení:** 🔧 v aplikaci zapni rozšíření. Karty jezdeckých zvířat a strastí a žetony opevnění přidej do zásoby, ostatní karty zamíchej do balíčků, žetony terénu odlož k žetonům základní hry, dokud je scénář nepotřebuje.
+- **Strasti:** 🗣️ „**Strasti** jsou karty se záporným účinkem. Dostaneš je, když tě efekt udělá uvězněným, sklíčeným nebo vyděšeným. Stejnou strast nemůžeš mít dvakrát. Její účinek stojí na kartě.“
 - **Uvězněný hrdina:** dostane náhodnou strast „uvězněný“ a nesmí se podívat na její rub, dokud mu to hra nepřikáže. Jeho figurka je pryč z mapy a žádný efekt ani nepřítel na něj necílí. Dál ale provádí kroky všech fází včetně zotavení a ve svém tahu může provést akci z karty strasti, tedy pokusit se o útěk. Když by měl tuto kartu odhodit, otočí ji a vyhodnotí její rub.
-- **Medděd:** má dvě podoby, člověka a velkého medvěda ❓ \[ověřit název podle české krabice\], a začíná jako člověk. Mění se kartou dovednosti, při změně se vymění karta hrdiny, figurka a výbava. Zranění, strach, žetony, připravené karty, strasti, výhody, balíček i odhazovací hromádka zůstávají. Efekt aplikace míří na tu podobu, která je právě ve hře.
+- **Medděd:** hrdina z Válečného tažení má dvě podoby, člověka a velkého medvěda ❓ \[ověřit název podle české krabice\], a začíná jako člověk. Mění se kartou dovednosti, při změně se vymění karta hrdiny, figurka a výbava. Zranění, strach, žetony, připravené karty, strasti, výhody, balíček i odhazovací hromádka zůstávají. Efekt aplikace míří na tu podobu, která je právě ve hře.
 - **Akce komponenty:** schopnost s ikonou akce na kartě ve tvé hrací ploše (např. na kartě hrdiny) provádíš jako jednu ze dvou akcí. Stojí-li ve tvém políčku připravený nepřítel, nejdřív ho vyprovokuješ, jako při interakci.
 - **Opevněné políčko:** hrdina z něj nesmí odejít, je-li tam víc nepřátel než hrdinů. Stejně to platí i obráceně pro skupinu nepřátel.
 - **Jezdecká zvířata:** nový druh výbavy bez hodnoty znalostí, nelze je vylepšovat. Při přípravě si po tretkách každý hrdina může vzít jedno z inventáře a po dobrodružství se vrátí zpět. Lze s ním útočit jako s výbavou.
 - **Předměty 4. úrovně:** otevřou se s rostoucími znalostmi, ale každý hrdina má v celé kampani jen jeden.
-- **Terén:** barikáda (nelze vstoupit, přes ni lze střílet), truhla (interakce s testem moudrosti, od 2 úspěchů znalosti stoupnou o 4), plot a příkop na hranici políček, fontána (zlepšuje obranu) a rybník (test ducha při vstupu: pod 2 úspěchy z políčka v tomto tahu neodejdeš; na začátku tahu 1 inspirace). Plot vyžaduje test hbitosti, příkop způsobí 2 zranění lícem dolů.
+- **Terén Válečného tažení:** barikáda (nelze vstoupit, přes ni lze střílet), truhla (interakce s testem moudrosti, od 2 úspěchů znalosti stoupnou o 4), plot a příkop na hranici políček, fontána (zlepšuje obranu) a rybník (test ducha při vstupu: pod 2 úspěchy z políčka v tomto tahu neodejdeš; na začátku tahu 1 inspirace). Plot vyžaduje test hbitosti, příkop způsobí 2 zranění lícem dolů.
 - **Univerzální vlastnost:** tato ikona znamená, že hrdina zvolí libovolnou z pěti vlastností.
-- **Role:** Sečtělý urychluje získávání znalostí, Průvodce pomáhá v divočině, Štítonoška bojuje týmově, Zásobovač podporuje družinu jídlem, Voják vítězí disciplínou, Lišák je vždy o krok před nepřítelem.
+- **Role Válečného tažení:** Sečtělý urychluje získávání znalostí, Průvodce pomáhá v divočině, Štítonoška bojuje týmově, Zásobovač podporuje družinu jídlem, Voják vítězí disciplínou, Lišák je vždy o krok před nepřítelem.
 - **Orkové:** uručtí válečníci a jezdci na vrrcích se pro efekty počítají mezi orky. ❓ \[ověřit názvy podle české krabice\]
 
 ### Balíčky figurek
 
-- Nepřátelé Eriadoru a Bytosti z temnot nepřidávají nová pravidla. Figurky postavíš na mapu tam, kde aplikace ukazuje příslušného nepřítele, a karty tretek a titulů přidáš k ostatním kartám. Balíček musíš označit ve sbírce v aplikaci; teprve pak se ukážou správné figurky a aplikace nabídne nové tretky a tituly (podle Zatrolených her).
+- **Figurky a aplikace:** Nepřátelé Eriadoru a Bytosti z temnot nepřidávají nová pravidla. Figurky postavíš na mapu tam, kde aplikace ukazuje příslušného nepřítele, a karty tretek a titulů přidáš k ostatním kartám. Balíček figurek musíš označit ve sbírce v aplikaci; teprve pak se ukážou správné figurky a aplikace nabídne nové tretky a tituly (podle Zatrolených her).
 
 ## Kolo v jednom obrázku
 
 [[obrázek pan-prstenu-putovani-po-stredozemi-journeys-in-middle-earth-2: kolo · 3 fáze, výhra, prohra, tábor]]
 
-Čas běží jen ve fázi stínu: tam roste hrozba. Průzkum ve fázi akcí ubere neprozkoumané díly z výpočtu hrozby a dá inspiraci, která v testu změní symbol osudu na úspěch.
+- **Čas a průzkum:** Čas běží jen ve fázi stínu: tam roste hrozba. Průzkum ve fázi akcí ubere neprozkoumané díly z výpočtu hrozby a dá inspiraci, která v testu změní symbol osudu na úspěch.

@@ -1,0 +1,156 @@
+# Galactic Era: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra hry
+Cíl hry: –
+Fáze kola: –
+Kola a Era: Fáze kola
+Alignment STO a STS: Cíl hry
+Váha fází: Fáze kola
+
+## Příprava stolu
+Příprava stolu: –
+Výbava hráče: Příprava stolu
+Story a alignment: Alignment STO a STS, Kola a Era
+
+## Z čeho jsou body
+Populace a DP: Cíl hry
+Body každé kolo: Kola a Era, Story a alignment
+Body za populaci: Populace a DP
+Body za sectory: Cíl hry, Příprava stolu
+Dvě Domination cards: Cíl hry, Výbava hráče
+Body za Galactic Goal: Cíl hry
+Body za bitvu: Cíl hry
+Trest za akci navíc: Cíl hry
+
+## Pohyb a boj
+Tah v Move/Combat: Fáze kola
+Ships: Tah v Move/Combat
+Dolet = Range (dolet): Ships
+Scouting (průzkum): Ships
+War/peace (válka a mír): Alignment STO a STS, Tah v Move/Combat
+Vyhodnocení boje: Ships, War/peace (válka a mír)
+Ztráty vítěze: Vyhodnocení boje
+Ústup poraženého: Vyhodnocení boje, Dolet
+Retreat before combat (ústup před bojem): Vyhodnocení boje
+Fleet tactics: Vyhodnocení boje
+Boj jen v Move/Combat: War/peace (válka a mír), Fáze kola
+Rada na první tah: Fleet tactics, Dolet
+
+## Akce růstu
+Výběr akcí růstu: Fáze kola
+Pořadí v Growth: Výběr akcí růstu
+Gain Star (získat hvězdu): Výběr akcí růstu, Ships
+Neobydlená hvězda = uninhabited (neobydlená): Gain Star (získat hvězdu), Alignment STO a STS
+Primitivní hvězda = primitive neutral (primitivní): Gain Star (získat hvězdu), Alignment STO a STS
+Vyspělá hvězda = advanced neutral (vyspělá): Gain Star (získat hvězdu), Alignment STO a STS
+Hvězda soupeře = hvězda hráče, se kterým jsi at war: Gain Star (získat hvězdu), War/peace (válka a mír)
+Growth limit: Populace a DP
+Grow Population (růst populace): Výběr akcí růstu, Growth limit
+Růst u home star: Growth limit
+Build Ships (stavba lodí): Výběr akcí růstu, Populace a DP
+Research (výzkum): Výběr akcí růstu
+Research bez counteru: Research (výzkum)
+Switch Alignment (změna přesvědčení): Výběr akcí růstu, Alignment STO a STS
+Technologie za dobytí: Hvězda soupeře
+Akce navíc = Additional growth action (akce navíc): Výběr akcí růstu, Trest za akci navíc
+Blocking (blokování): Výběr akcí růstu, War/peace (válka a mír)
+
+## Obchod, bodování a technologie
+Trading Phase: Fáze kola, War/peace (válka a mír)
+Scoring Phase: Body každé kolo
+Pět technologií: Research (výzkum)
+Research+: Pět technologií
+Spirituality 5: Pět technologií, Alignment STO a STS
+Domination cards: Dvě Domination cards, Kola a Era
+
+## Konec hry a cesty k vítězství
+Závěrečné sčítání: Body za populaci, Body za sectory, Body za Galactic Goal
+Mírový STO: Vyspělá hvězda, Grow Population (růst populace), Trading Phase
+Dravý STS: Primitivní hvězda, Hvězda soupeře, Body každé kolo
+Přepínač: Switch Alignment (změna přesvědčení), Spirituality 5
+Varianty v základní hře: Body za Galactic Goal, Příprava stolu
+
+## Až během hry
+Schopnosti Star People: Výbava hráče
+Ancient relics: Gain Star (získat hvězdu)
+Stargate a Neutron Star: Pět technologií
+Advanced fleet tactics: Fleet tactics, Pět technologií
+Remote view: Pět technologií
+Evacuation a Emergency Reserve: Ships, Gain Star (získat hvězdu)
+Konec population track: Populace a DP
+Research+ na úrovni 6: Research+
+
+## Errata
+Research+ u Robotics a turn order change: Research+, Výběr akcí růstu
+Research+ u Robotics z relikvie: Research+, Ancient relics
+STS Felines: Gain Star (získat hvězdu), Schopnosti Star People
+Declare war proti additional growth action: War/peace (válka a mír), Akce navíc
+Declare war proti Stargate 2: Blocking (blokování), Stargate a Neutron Star
+Galactic Wars: Body každé kolo, Vyhodnocení boje
+Anchara Coalition: Spirituality 5, Switch Alignment (změna přesvědčení)
+Caninoids: Trading Phase, Spirituality 5
+Cosmic Mayans a Rogue AI: Schopnosti Star People, Hvězda soupeře
+
+## Sólo
+Sólová hra: Cíl hry
+Sóloví soupeři: Sólová hra, Alignment STO a STS
+Sólový plán = Plán: Sólová hra, Příprava stolu
+Obtížnost sóla = Obtížnost: Sóloví soupeři, Build Ships (stavba lodí)
+Tah automatu: Sóloví soupeři, Fáze kola
+Offboard power track (stupnice síly mimo plán): Tah automatu, Populace a DP
+Mír a obchod v sólu = Mír a obchod: Sóloví soupeři, War/peace (válka a mír), Trading Phase
+Bodování sóla = Bodování: Sólový plán, Body za sectory
+
+## Dva hráči: příprava
+Varianta s automatem: Cíl hry
+Kdy zapojit: Varianta s automatem
+Pasivní civilizace: Varianta s automatem
+Sestavení plánu: Varianta s automatem, Příprava stolu
+Vyřazené Domination cards: Sestavení plánu, Domination cards
+Bez ICC pro hráče: Sestavení plánu
+Základ automatu: Sestavení plánu, Výbava hráče
+Technologie automatu = Technologie: Základ automatu, Pět technologií
+Populace automatu = Populace: Základ automatu, Populace a DP
+Ships automatu = Ships na ostatních hvězdách: Základ automatu, Ships
+Fleet na home star: Ships automatu, Fleet tactics
+Fleet tactic automatu: Fleet na home star, Advanced fleet tactics
+
+## Dva hráči: hra s automatem
+Automa v Move/Combat = Move/Combat: Varianta s automatem, Tah v Move/Combat
+Automa v Growth = Growth: Varianta s automatem, Pořadí v Growth
+Automa v Trading = Trading: Varianta s automatem, Trading Phase
+Automa ve Scoring = Scoring: Varianta s automatem, Scoring Phase
+Automa se nehýbe: Automa v Move/Combat
+Ústup automatu = Ústup: Automa se nehýbe, Retreat before combat (ústup před bojem)
+Po prohrané bitvě: Automa se nehýbe, Ústup poraženého
+Evacuation automatu = Evacuation home star: Automa se nehýbe, Evacuation a Emergency Reserve
+Vaše lodě: Automa se nehýbe
+Kdo vyhlásí válku: War/peace (válka a mír), Základ automatu
+Automa nevyhlašuje: Kdo vyhlásí válku, Blocking (blokování)
+Conquer hvězd automatu: Kdo vyhlásí válku, Hvězda soupeře, Populace automatu
+Obrana hvězd automatu: Conquer hvězd automatu
+Bitvu vyhraje automa: Vyhodnocení boje, Automa v Move/Combat
+Podmínky obchodu: Automa v Trading
+Výběr obchodu = Vy vybíráte obě strany obchodu: Podmínky obchodu
+Pořadí obchodu automatu: Podmínky obchodu
+Star People automatu: Základ automatu, Schopnosti Star People
+Domination card General Scientific: Podmínky obchodu, Domination cards
+Ostatní Star People: Star People automatu
+
+## Dva hráči: bodování a chyby
+Automa bez DP: Automa ve Scoring
+Automa v porovnání: Automa bez DP, Body za sectory
+Konec hry s automatem: Automa bez DP, Závěrečné sčítání
+Leadership s automatem: Automa v porovnání, Body za Galactic Goal
+Leadership v Journeys = Journeys: Leadership s automatem
+Leadership v Migrations = Migrations: Leadership s automatem
+Leadership ve Wars = Wars: Leadership s automatem
+Leadership v Rivalry = Rivalry: Leadership s automatem
+Chyba s neutrálními countery: Populace automatu
+Chyba s tahem automatu: Automa v Move/Combat, Automa v Growth
+Chyba s útokem STO: Kdo vyhlásí válku
+Chyba s ústupem automatu: Ústup automatu, Bitvu vyhraje automa
+Chyba s většinami: Automa v porovnání

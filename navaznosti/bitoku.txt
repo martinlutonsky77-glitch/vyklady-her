@@ -1,0 +1,98 @@
+# Bitoku: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+Téma hry: –
+Kola a období: Téma hry
+Mapa desky: Téma hry
+Cesty k bodům: Téma hry, Mapa desky
+Příprava stolu: Mapa desky
+
+## Léto a tah
+Karty jókai a kostky: Kola a období
+Letní tah: Karty jókai a kostky
+Vyložit kartu jókai z ruky: Letní tah
+Použít odemknutou kostku: Vyložit kartu jókai z ruky, Mapa desky
+Síla kostky v Lese: Použít odemknutou kostku
+Překročit řeku: Použít odemknutou kostku
+Odemknutí bez karty: Použít odemknutou kostku
+Vynechat tah: Letní tah
+Kdy smíš vynechat: Vynechat tah
+Kostky za řekou: Překročit řeku, Síla kostky v Lese
+
+## Oblasti Lesa a kopce Hikaru
+Oblasti a kodamové: Síla kostky v Lese
+Země Jomi: Oblasti a kodamové
+Schody vědění: Oblasti a kodamové
+Příbytek Velkého ducha: Oblasti a kodamové
+Nefritová paseka: Oblasti a kodamové
+Výhně: Oblasti a kodamové
+Překročení řeky: Překročit řeku
+Nové karty za řekou: Překročení řeky
+Karta jókai z kopců: Překročení řeky, Vyložit kartu jókai z ruky
+
+## Body pohybu a poutníci
+Body pohybu: Schody vědění
+Cesta bitoku: Body pohybu, Překročení řeky
+Cesty moudrosti: Body pohybu, Cesta bitoku
+Postavení poutníka: Cesty moudrosti
+Noví poutníci: Cesty moudrosti, Výhně
+
+## Jaro, podzim a zima
+Jaro: Kola a období, Karty jókai a kostky
+Podzim: Příbytek Velkého ducha
+Zima: Kostky za řekou, Kola a období
+Hodnota kostek mezi koly: Zima, Překročení řeky
+
+## Konec hry
+Bodování na konci: Zima, Cesty k bodům
+Poslední sklizeň: Bodování na konci, Jaro
+Body za pořadí: Bodování na konci, Podzim
+Poklona bitoku: Bodování na konci, Cesta bitoku
+Jezerní poklady: Bodování na konci, Oblasti a kodamové
+Kameny iwakura: Bodování na konci, Noví poutníci
+Kostky a suroviny: Bodování na konci
+Karty vidění: Bodování na konci
+Odkryté fialové body: Bodování na konci, Noví poutníci
+Kodama na startu: Jezerní poklady
+Shrnutí: Nové karty za řekou, Cesty k bodům
+
+## Podrobnosti během hry
+Akce dílků: Použít odemknutou kostku
+Spojení ducha mitama s vážkou: Země Jomi
+Tři typy krystalů: Vyložit kartu jókai z ruky, Jaro
+Budovy: Síla kostky v Lese
+Žeton trojnásobné suroviny: Nefritová paseka
+Hra dvou hráčů: Příbytek Velkého ducha
+Hlavní smyčka: Vyložit kartu jókai z ruky, Nové karty za řekou
+
+## Rozšíření Resutoran
+Rozšíření Resutoran: Hlavní smyčka
+Co přidá Resutoran: Rozšíření Resutoran
+Conversations: Co přidá Resutoran
+Karty a kameny Conversations = Conversations, karty a kameny: Conversations, Kameny iwakura
+Kodamas: Co přidá Resutoran, Jezerní poklady
+Příprava Kodamas = Kodamas, příprava: Kodamas
+Zelené zaškrtnutí = Kodamas, zelené zaškrtnutí: Kodamas
+Zlatá jezera = Kodamas, zlatá jezera: Zelené zaškrtnutí
+Bílá jezera = Kodamas, bílá jezera: Zelené zaškrtnutí
+Černá jezera = Kodamas, černá jezera: Zelené zaškrtnutí
+Couvnutí kodamy = Kodamas, couvnutí: Bílá jezera, Černá jezera
+Festival: Co přidá Resutoran
+Příprava Festivalu = Festival, příprava: Festival
+Získání karty Festival = Festival, získávání: Festival, Cesty moudrosti
+Hraní karty Festival = Festival, hraní: Získání karty Festival
+Body za karty Festival = Festival, body: Získání karty Festival
+Výklad Resutoranu: Co přidá Resutoran
+
+## Sólo
+Sólo proti tengu: Bodování na konci
+Příprava sóla = Příprava: Sólo proti tengu
+Tah tengu: Příprava sóla
+Tengu nikdy: Tah tengu
+Zima v sólu: Sólo proti tengu, Zima
+Konec sóla = Konec: Tah tengu
+Obtížnost tengu = Obtížnost: Příprava sóla
+Vývojový diagram tengu: Tah tengu

@@ -1,0 +1,98 @@
+# Pán prstenů: Putování po Středozemi: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+Družina proti hře: –
+Výhra a prohra: Družina proti hře
+Kampaň pokračuje: Výhra a prohra
+Příprava stolu: Družina proti hře
+Tři fáze kola: Družina proti hře
+
+## Fáze akcí
+Akce hrdiny: Tři fáze kola
+Cestování: Akce hrdiny
+Útok: Akce hrdiny
+Interakce: Akce hrdiny
+Průzkum: Cestování
+
+## Testy a boj
+Test vlastnosti: Akce hrdiny
+Úspěchy na kartách: Test vlastnosti
+Limit inspirace: Průzkum, Test vlastnosti
+Osud a inspirace: Úspěchy na kartách, Limit inspirace
+Sčítané testy: Test vlastnosti
+Útok zbraní: Útok, Test vlastnosti
+Řádky zbraně: Útok zbraní
+Protiútok: Útok zbraní
+
+## Fáze stínu
+Průběh fáze stínu: Tři fáze kola
+Nepřátelé: Průběh fáze stínu
+Temnota: Průběh fáze stínu
+Hrozba: Průběh fáze stínu, Výhra a prohra
+Obrana proti útoku: Nepřátelé, Test vlastnosti
+Poslední vzdor: Obrana proti útoku, Výhra a prohra
+Kdy přijde poslední vzdor: Poslední vzdor
+Rubové karty: Obrana proti útoku
+Hrozba z neprozkoumaných dílů: Hrozba, Průzkum
+Čas a průzkum: Hrozba z neprozkoumaných dílů, Osud a inspirace
+
+## Fáze zotavení
+Zotavení a výzvědy: Tři fáze kola, Test vlastnosti
+Připravené karty: Zotavení a výzvědy
+Zbytek karet z výzvěd: Zotavení a výzvědy
+Klíčová slova karet: Připravené karty
+Kdy kartu připravit: Připravené karty, Test vlastnosti
+
+## Podrobnosti během hry
+Protiútok elitních: Protiútok
+Druhy modifikátorů: Útok zbraní
+Karty výhod: Test vlastnosti
+Použití tretek: Akce hrdiny
+Balíček se slabostmi: Test vlastnosti
+Cíl po pádu hrdiny: Poslední vzdor, Nepřátelé
+Po dobrodružství: Kampaň pokračuje
+
+## Sólo
+Sólo se dvěma hrdiny: Akce hrdiny, Limit inspirace
+Počet hrdinů v sólu: Sólo se dvěma hrdiny
+Hrozba v sólu: Sólo se dvěma hrdiny, Hrozba
+Dvojice pro sólo: Počet hrdinů v sólu
+
+## Rozšíření
+Rozšíření v aplikaci: Kampaň pokračuje
+Digitální kampaně: Rozšíření v aplikaci
+
+## Stínové cesty
+Stínové cesty: Rozšíření v aplikaci
+Zapojení Stínových cest: Stínové cesty
+Větvení: Stínové cesty, Kampaň pokračuje
+Zkaženost: Stínové cesty, Poslední vzdor
+Čtvrtá zkaženost: Zkaženost
+Náročný terén: Stínové cesty, Cestování, Připravené karty
+Terén na bojové mapě: Stínové cesty, Útok zbraní
+Role Stínových cest: Stínové cesty
+Chyby ve Stínových cestách: Zkaženost, Náročný terén
+
+## Válečné tažení
+Válečné tažení: Rozšíření v aplikaci
+Zapojení Válečného tažení: Válečné tažení
+Strasti: Válečné tažení
+Uvězněný hrdina: Strasti, Akce hrdiny
+Medděd: Válečné tažení, Připravené karty
+Akce komponenty: Akce hrdiny, Interakce
+Opevněné políčko: Válečné tažení, Cestování
+Jezdecká zvířata: Válečné tažení, Útok
+Předměty 4. úrovně: Válečné tažení, Po dobrodružství
+Terén Válečného tažení: Válečné tažení, Test vlastnosti
+Univerzální vlastnost: Test vlastnosti
+Role Válečného tažení: Válečné tažení
+Orkové: Válečné tažení
+
+## Balíčky figurek
+Nepřátelé Eriadoru: Rozšíření v aplikaci
+Bytosti z temnot: Rozšíření v aplikaci, Stínové cesty
+Zhouba z pustin: Rozšíření v aplikaci, Válečné tažení
+Figurky a aplikace: Nepřátelé Eriadoru, Bytosti z temnot
