@@ -75,3 +75,4 @@
 | 29. 12. 2026 | 57abd22 | Vydání č. 64: Krok za krokem a Kostka pravidel u dalších 15 her (viz řádek výše), celkem je má 22 her. |
 | 29. 12. 2026 | 30590bb | Krok za krokem a Kostka pravidel u dalších 7 her (Shiver Me Timbers, Small World, Mystic Vale, Dead Reckoning, West Story, Maximum Apocalypse, Empyreal), u Empyrealu opravené rozbité tučné písmo. |
 | 29. 12. 2026 | 0071169 | Vydání č. 65: Krok za krokem a Kostka pravidel u dalších 7 her (viz řádek výše), celkem je má 29 her. |
+| 29. 12. 2026 | 809a119 | Krok za krokem a Kostka pravidel u Teotihuacanu; Dead Reckoning: jak se získá Achievement říše a jeho hodnota podle pravidel Letters of Marque; West Story: volba nového Sheriffa místo nevysvětleného „Sheriff contest“. |
