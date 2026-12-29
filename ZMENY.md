@@ -86,3 +86,4 @@
 | 29. 12. 2026 | fd2648a | Krok za krokem a Kostka pravidel u dalších 5 her (Thunderstone Quest, Hledání ztraceného druhu, Descent 2. edice, Dragonfire, Válka v Říši divů). |
 | 29. 12. 2026 | 2bfebb1 | Srozumitelné věty ve výkladech 40 her: doplněné úlomky a věty vytržené ze souvislosti. |
 | 29. 12. 2026 | 60597e3 | Vydání č. 69: 5 nových her s Krok za krokem a Kostkou a srozumitelnější věty (viz řádky výše), celkem je má 45 her. |
+| 29. 12. 2026 | 8c2ebdd | Otazníky u dalších 10 her (1 669 → 1 536): Dragonfire, Iniciativa, Cyclades, Slay the Spire, Zkáza na orbitě, Agemonia, Coloma, Mechs vs. Minions, Marvel Dice Throne, Dragon Eclipse; opravené nápisy v obrázcích Iniciativy. |
