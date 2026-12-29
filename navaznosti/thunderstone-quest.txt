@@ -1,0 +1,58 @@
+# Thunderstone Quest: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra tahu
+Úvod: –
+Body: Úvod
+Přehled tahu: Úvod
+
+## Příprava
+Hromádky a trh: Úvod
+Stavba Dungeonu: Úvod
+Příprava Guardian Keys: Stavba Dungeonu
+Výbava hráče: Úvod
+Iron Rations na začátku: Výbava hráče
+
+## Tah
+Tah ve Village: Přehled tahu, Hromádky a trh
+Tah v Dungeonu: Přehled tahu, Stavba Dungeonu
+Ceny výbavy: Tah ve Village
+
+## Souboj a konec tahu
+Souboj: Tah v Dungeonu
+Výhra v souboji: Souboj, Body
+Životy: Souboj, Výbava hráče
+
+## Konec hry
+Konec: Příprava Guardian Keys, Výhra v souboji
+Remíza na konci: Konec, Body
+Questy: Hromádky a trh, Stavba Dungeonu
+
+## Barricades
+Obsah Barricades: Přehled tahu
+Stavba Barricade: Obsah Barricades, Tah ve Village
+Kostky Guardiana: Obsah Barricades
+Zničení místa: Kostky Guardiana, Stavba Barricade
+Prohra s Barricades: Zničení místa
+Výhra s Barricades: Obsah Barricades
+Povolání v Barricades: Obsah Barricades, Výhra v souboji
+Kolo v Barricades: Kostky Guardiana, Tah ve Village, Tah v Dungeonu
+
+## Ripples in Time
+Ripples in Time (Quest 5): Questy
+
+## Frozen in Time
+Frostbite (omrzliny) ve Frozen in Time: Životy
+Povolání ve Frozen in Time: Questy
+Legendární hrdinové: Tah ve Village
+Novinky ve Frozen in Time: Questy, Obsah Barricades
+
+## Sólo
+Kde je sólo: Obsah Barricades
+Sólo hrdina: Kde je sólo, Tah v Dungeonu, Stavba Barricade
+Cíl sóla: Sólo hrdina, Výhra s Barricades
+XP v sólu: Sólo hrdina, Povolání v Barricades
+Zapomenuté Barricades: Sólo hrdina, Stavba Barricade
+Sólo úpravy v přípravě: Sólo hrdina, Hromádky a trh

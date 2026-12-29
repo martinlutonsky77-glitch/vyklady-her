@@ -215,95 +215,99 @@ Oct 21, 2026 · @Promens
 
 ## Tahák
 
-Sólový postup ve 4 blocích. Dragonfire je kooperativní budování balíčku ve světě D&D na stejném základu jako Shadowrun: Crossfire. Sólo hraješ víc hrdinů najednou, pravidla jsou stejná jako pro víc hráčů.
+Výklad je sólový postup ve 4 blocích.
+
+- **Téma hry:** Dragonfire je kooperativní budování balíčku ve světě D&D na stejném základu jako Shadowrun: Crossfire.
+- **Sólo:** Sólo hraješ víc hrdinů najednou, pravidla jsou stejná jako pro víc hráčů.
 
 **Značky:** 🗣️ říkáš nahlas · 🔴 častá chyba · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
 🔧 **0. Příprava (Adventure Dungeon Crawl, dobrodružství)**
 
-- **Hrdinové:** doporučeně 4, jeden za každý Class Type (třída): Fighter (bojovník, černá), Wizard (kouzelník, modrá), Cleric (klerik, zelená), Rogue (tulák, červená). Každý má Character screen (štítek postavy) s rasou, životy, kartami do ruky a zlatem.
-- Se 2 hrdiny má každý dva Class Types, vymění 1 kartu za Bless a Dragonfire začíná na −2. Se 3 má jeden dva Class Types a Dragonfire −1.
-- **Balíček:** Equipment Pack (základní karty) podle ikon na Character screen. Zamíchat, do ruky podle Character screen, zlato podle Character screen. Životy: klips na startovní hodnotu.
-- **Market (trh):** 6 karet lícem nahoru. Když jsou všechny jedné barvy, zamíchat a znovu.
-- **Encounters (setkání):** primární balíček Dungeon 1, sekundární Dungeon 2. Scene (scéna) 1 = tolik Encounters, kolik je hrdinů. Každé jde k hrdinovi své barvy.
-- **Party Leader (vůdce družiny):** má balíček Dragonfire a hraje první.
+- **Hrdinové:** Doporučený počet jsou 4 hrdinové, jeden za každý Class Type (třída): Fighter (bojovník, černá), Wizard (kouzelník, modrá), Cleric (klerik, zelená), Rogue (tulák, červená). Každý má Character screen (štítek postavy) s rasou, životy, kartami do ruky a zlatem.
+- **Dva nebo tři hrdinové:** Se 2 hrdiny má každý dva Class Types, vymění 1 kartu za Bless a Dragonfire začíná na −2. Se 3 hrdiny má jeden z nich dva Class Types a Dragonfire začíná na −1.
+- **Balíček:** Každý hrdina si vezme Equipment Pack (základní karty) podle ikon na svém Character screen a zamíchá ho. Do ruky si lízne tolik karet a vezme si tolik zlata, kolik určuje Character screen. Klips na životech nastaví na startovní hodnotu.
+- **Market (trh):** Market tvoří 6 karet lícem nahoru. Když mají všechny stejnou barvu, Market se zamíchá a vyloží znovu.
+- **Encounters (setkání):** Primární balíček Encounters je Dungeon 1, sekundární je Dungeon 2. Ve Scene (scéně) 1 se vyloží tolik Encounters, kolik je hrdinů. Každé Encounter jde k hrdinovi své barvy.
+- **Party Leader (vůdce družiny):** Party Leader má balíček Dragonfire a hraje první.
 
 **1. Úvod**
 
-🗣️ „Družina dobrodruhů ze Zapomenutých říší sestupuje do podzemí. Každý hrdina umí něco jiného a každý čelí vlastním nepřátelům. Bez pomoci ostatních nepřežije.“
+- **Příběh:** 🗣️ „Družina dobrodruhů ze Zapomenutých říší sestupuje do podzemí. Každý hrdina umí něco jiného a každý čelí vlastním nepřátelům. Bez pomoci ostatních nepřežije.“
 
 **2. Cíl a kostra (blok 1)**
 
-- **Výhra:** porazit všechna Encounters v každé Scene Adventure (Dungeon Crawl má 3 Scenes).
-- ❓ **Prohra:** družina přijde o všechny hrdiny (Unconscious, v bezvědomí) **\[ověřit přesné znění v pravidlech\]**.
-- **Kolo:** před tahem Party Leader se otočí karta Dragonfire (předchozí jde do odhozených, úroveň +1). Pak každý hrdina jeden tah.
-- **Úroveň Dragonfire** = počet karet v jejím odhazovacím balíčku. Určuje, kolik těžkých Encounters přijde v další Scene, a spouští účinky „5+“.
+- **Výhra:** Družina vyhraje, když porazí všechna Encounters v každé Scene Adventure (Dungeon Crawl má 3 Scenes).
+- **Prohra:** ❓ Družina prohraje, když přijde o všechny hrdiny (Unconscious, v bezvědomí) **\[ověřit přesné znění v pravidlech\]**.
+- **Kolo:** Před tahem Party Leader se otočí karta Dragonfire. Předchozí karta Dragonfire jde do odhozených a úroveň Dragonfire stoupne o 1 (+1). Potom má každý hrdina jeden tah.
+- **Úroveň Dragonfire:** Úroveň Dragonfire je počet karet v odhazovacím balíčku Dragonfire. Určuje, kolik těžkých Encounters přijde v další Scene, a spouští účinky „5+“.
 
 **3. Tah hrdiny (blok 2)**
 
-1. **Začátek:** účinky Dragonfire, pohyb do nebo z lokace, další účinky.
-2. **Hrát karty:** jednu po druhé, k Encounter, kam půjde zranění. I k Encounter jiného hrdiny.
-3. **Zranění:** úrovně Encounter mažeš shora dolů. Barevné chce svou barvu, bezbarvé číslo cokoli, šedé číslo jakékoli zranění. Spodní úroveň = poraženo, zlato pro družinu.
-4. **🔴 Častá chyba:** bezbarvé zranění barevnou úroveň nesmaže. Zranění z jedné karty nejde rozdělit mezi dvě Encounters (kromě karet, které to říkají).
-5. **Zásah:** Encounters, která stále stojí proti tobě (a lokace s útokem), útočí. Ubereš životy.
-6. **Dobrat:** máš-li 3 nebo méně karet, dober 2.
-7. **Market:** za zlato kupuj do ruky. **Když nic nekoupíš, musíš jednu kartu Market vyměnit.**
-8. **Konec:** jsou-li všechna Encounters poražena, Scene končí.
+1. **Začátek tahu:** Na začátku tahu řeš účinky Dragonfire, pohyb do lokace nebo z lokace a další účinky.
+2. **Hrát karty:** Karty hraj jednu po druhé k Encounter, kam půjde zranění. Smíš je zahrát i k Encounter jiného hrdiny.
+3. **Zranění:** Úrovně Encounter mažeš shora dolů. Barevná úroveň chce zranění své barvy, bezbarvé číslo chce cokoli a šedé číslo jakékoli zranění. Po smazání spodní úrovně je Encounter poraženo a družina dostane zlato.
+4. **Bezbarvé a dělené zranění:** 🔴 Častá chyba: bezbarvé zranění barevnou úroveň nesmaže. Zranění z jedné karty nejde rozdělit mezi dvě Encounters (kromě karet, které to říkají).
+5. **Zásah:** Encounters, která stále stojí proti tobě, a lokace s útokem na tebe útočí. Ubereš si životy.
+6. **Dobrat:** Máš-li 3 nebo méně karet, dober si 2 karty.
+7. **Nákup na Market:** Za zlato kupuj karty z Market do ruky. **Když nic nekoupíš, musíš jednu kartu Market vyměnit.**
+8. **Konec tahu:** Jsou-li na konci tahu všechna Encounters poražena, Scene končí.
 
-🗣️ **Ukázkový tah:** Bojovník zahraje Glory (černé zranění) na svého goblina a smaže černou úroveň. Kouzelníkův Cantrip pomůže s modrou. Zbylý kobold útočí za 2.
+- **Ukázkový tah:** 🗣️ Bojovník zahraje Glory (černé zranění) na svého goblina a smaže černou úroveň. Kouzelníkův Cantrip pomůže s modrou úrovní. Zbylý kobold útočí za 2.
 
 **4. Zranění, lokace, Scenes a kampaň (bloky 3 a 4)**
 
-- ❓ **Stun (omráčení) a Unconscious:** když životy klesnou na nulu, hrdina je Stunned (omráčený), další zásah ho pošle do Unconscious. Postup a tresty (žeton Exhausted, vyčerpání) jsou na Character screen a v pravidlech **\[ověřit\]**.
-- **Lokace:** hrdina v lokaci tam má svůj ukazatel třídy. Karty se nehrají mezi hrdiny v různých lokacích (kromě některých pomocných). Lokace musí mít na konci tahu aspoň jednoho hrdinu.
-- **Skill Check (zkouška):** otoč vrchní kartu svého balíčku. Tvoje barva = úspěch. Karta jde dospod.
-- **Konec Scene:** aktivní karta Dragonfire jde dospod balíčku (úroveň neroste). **Short Rest (krátký odpočinek):** léčení, nákupy, pryč s žetony Exhausted.
-- **Další Scene:** Scene 2 má o 1 Encounter víc, Scene 3 o 2 víc. Nejdřív sekundární (těžší) podle úrovně Dragonfire, zbytek primární.
-- **Kampaň:** po Adventure získáváš XP (zkušenosti), i za neúspěšné Adventure něco. Za XP lepíš nálepky Feature (schopnosti) na Character screen. Za splněné Adventure magické předměty (limit na rubu Character screen).
+- **Stun (omráčení) a Unconscious:** ❓ Když životy klesnou na nulu, hrdina je Stunned (omráčený), další zásah ho pošle do Unconscious. Postup a tresty (žeton Exhausted, vyčerpání) jsou na Character screen a v pravidlech **\[ověřit\]**.
+- **Lokace:** Hrdina, který je v lokaci, tam má svůj ukazatel třídy. Karty se nehrají mezi hrdiny v různých lokacích (kromě některých pomocných karet). Lokace musí mít na konci tahu aspoň jednoho hrdinu.
+- **Skill Check (zkouška):** Otoč vrchní kartu svého balíčku. Když má tvoji barvu, zkouška je úspěšná. Karta jde potom dospod balíčku.
+- **Konec Scene:** Na konci Scene jde aktivní karta Dragonfire dospod balíčku, takže úroveň Dragonfire neroste. Následuje **Short Rest (krátký odpočinek):** léčení, nákupy a odhození žetonů Exhausted.
+- **Další Scene:** Scene 2 má o 1 Encounter víc, Scene 3 o 2 víc. Nejdřív se vykládají sekundární (těžší) Encounters podle úrovně Dragonfire, zbytek jsou primární.
+- **Kampaň:** Po Adventure získáváš XP (zkušenosti), něco dostaneš i za neúspěšné Adventure. Za XP lepíš nálepky Feature (schopnosti) na Character screen. Za splněné Adventure dostáváš magické předměty (limit na rubu Character screen).
 
 **5. Shrnutí (20 s)**
 
-🗣️ „Karta Dragonfire, pak tah každého hrdiny: karty k Encounters, smaž úrovně správnou barvou, zbylá zraňují, dober a nakup. Tři Scenes a Adventure je hotové. Nezapomeň: bezbarvé zranění barevnou úroveň nesmaže, rozpracované zranění na konci tahu zmizí a bez nákupu musíš vyměnit kartu Market.“
+- **Shrnutí kola:** 🗣️ „Kolo začíná kartou Dragonfire, pak má tah každý hrdina: zahraj karty k Encounters, smaž úrovně správnou barvou, zbylá Encounters tě zraní, potom dober a nakup. Po třech Scenes je Adventure hotové. Nezapomeň: bezbarvé zranění barevnou úroveň nesmaže, rozpracované zranění na konci tahu zmizí a bez nákupu musíš vyměnit kartu Market.“
 
 **6. Až během hry**
 
-- Schopnosti Encounters: Surprise (překvapení), Tokens (žetony, poraz je dřív než Encounter), Vanquished (poražení), Tripwire (nastražená past), prahy Dragonfire.
-- Ikona „+“ musí být spárovaná se zraněním z jiné karty.
-- Save (záchrana) u Encounter: vrchní karta jeho balíčku, jeho barva = úspěch.
-- Lokace, která by rozdělila všechny hrdiny zvlášť, se vymění.
+- **Schopnosti Encounters:** Encounters mívají schopnosti Surprise (překvapení), Tokens (žetony, poraz je dřív než Encounter), Vanquished (poražení), Tripwire (nastražená past) a prahy Dragonfire.
+- **Ikona plus:** Ikona „+“ musí být spárovaná se zraněním z jiné karty.
+- **Save (záchrana):** Save u Encounter se vyhodnotí vrchní kartou jeho balíčku a jeho barva znamená úspěch.
+- **Rozdělující lokace:** Lokace, která by rozdělila všechny hrdiny zvlášť, se vymění.
 
 **Malý slovníček:** Encounter = setkání · Scene = scéna · Adventure = dobrodružství · Market = trh · Equipment Pack = základní karty · Class Type = třída · Party leader = vůdce družiny · Short Rest = krátký odpočinek · Stunned = omráčený · Unconscious = v bezvědomí · Exhausted = vyčerpání · Skill Check = zkouška · Save = záchrana · Feature = schopnost (nálepka) · XP = zkušenosti · Character Pack = balíček hrdinů · Adventure Pack = příběhová sada · Campaign Box = kampaňová krabice · Magic Item Deck = balíček magických předmětů · Character Class = povolání · Environment = prostředí · Archenemy = arcinepřítel (❓ pracovní překlad).
 
 ## Rozšíření
 
-Rozšíření nemění základní kolo ani tah, jednotlivá Adventure ale můžou přidat zvláštní pravidla. Přidávají karty, Character screens a Environments (prostředí). Pravidla pro jejich přimíchání jsou v knize pravidel (části Environments and Encounters, Building the Market a Character Class). 💡 Zapojuj je až po prvním Adventure, vždy jen jedno nové najednou, ať poznáš, co se změnilo.
+- **Rozšíření obecně:** Rozšíření nemění základní kolo ani tah, jednotlivá Adventure ale můžou přidat zvláštní pravidla. Rozšíření přidávají karty, Character screens a Environments (prostředí). Pravidla pro jejich přimíchání jsou v knize pravidel (části Environments and Encounters, Building the Market a Character Class).
+- **Kdy zapojit rozšíření:** 💡 Rozšíření zapojuj až po prvním Adventure, vždy jen jedno nové najednou, ať poznáš, co se změnilo.
 
 **Character Pack (balíček hrdinů)**
 
-- **Vyšly dva:** Heroes of the Sword Coast a Heroes of the Wild. Každý má 32 Character screens, archy nálepek Feature a nové karty Market (Sword Coast podle obchodu 27 karet Market, cena Wild 24,99 USD, vyšel na podzim 2018). **Heroes of the Underdark nevyšel:** je jen v seznamu ohlášených, ale nevydaných rozšíření (spolu s kampaní Waterdeep a Solo Adventuring). Tento balíček nemáš, nic z něj se ve výkladu nepoužívá.
-- **Heroes of the Sword Coast:** nová povolání Bard, Druid, Ranger a Warlock, nové rasy Rock Gnome, Tiefling, Lightfoot Halfling a Gold Dwarf. Má čtyři nová povolání, proto se nejvíc hodí, když chceš vyměnit celou základní družinu.
-- **Heroes of the Wild:** povolání Sorcerer a Barbarian, rasy Lizardfolk, Tabaxi, Kenku a Aasimar (podle ICv2; popis Golden Goblin Games uvádí místo Aasimar Githyanki, ❓ ověřit podle krabice). Navíc nové karty Market a Feature pro podtřídy (například Forge Domain, Cavalier, War Magic, Assassin). Barbarian jako povolání poprvé přinesla Moonshae Storms, Heroes of the Wild k němu přidává další Character screens, takže ho máš i bez kampaňové krabice.
-- **Která povolání patří do které třídy (Class Type):** ❓ [ověřit na Character screens]. Zdroje to nepíšou. Podle barvy na štítku zjistíš, za koho ho dosadíš (Fighter černá, Wizard modrá, Cleric zelená, Rogue červená).
-- **Co přidá obecně:** nové Character screens, tedy nové Character Classes (povolání) a rasy, k nim nálepky Feature a nové karty Market. Každá nová Character Class patří do jednoho ze čtyř Class Types, takže barvy platí dál a družina má mít pořád všechny čtyři Class Types.
-- **Jak se zapojí:** hrdinu vybereš při přípravě místo základního. Některé nové Character screens mají na konci řádku Equipment Pack navíc běžnou kartu Market nebo zvláštní Basic kartu (například Color Spray nebo Tinker): vezmeš běžné Basic karty (základní karty) a uvedenou kartu k nim přidáš. Kromě obecných Feature bez požadavků smíš brát jen Feature pro svou Character Class a svou rasu.
-- **Kdy:** kdykoli skládáš družinu, třeba pro novou kampaň nebo když chceš hrát jinou Character Class než základní čtyři.
-- **Jen s Character Packs (bez Adventure Packs):** postup je jednoduchý. Při přípravě vyber hrdiny (jeden za každý Class Type), vezmi jejich Equipment Pack a nálepky Feature jen pro jejich povolání a rasu. Encounter Decky zůstanou základní. Character Packs ale přidávají i karty Market, a ty se míchají stejně jako u Adventure Packs: základních 60 karet zůstává, celkem nejvýš 80, každý hráč přidá nejvýš 6 karet jen ze své Character Class a karty s požadavkem Requires X Class jen tehdy, když takový hrdina ve družině je (podrobně v odstavci Market u Adventure Pack níže). 💡 Pro první hru s novými hrdiny vezmi známou základní družinu a vyměň jen jednoho hrdinu za hrdinu z Packu.
+- **Vydané Character Packs:** Vyšly dva Character Packs: Heroes of the Sword Coast a Heroes of the Wild. Každý má 32 Character screens, archy nálepek Feature a nové karty Market (Sword Coast má podle obchodu 27 karet Market, cena Wild je 24,99 USD a vyšel na podzim 2018). **Heroes of the Underdark nevyšel:** je jen v seznamu ohlášených, ale nevydaných rozšíření (spolu s kampaní Waterdeep a Solo Adventuring). Výklad proto Heroes of the Underdark nepoužívá.
+- **Heroes of the Sword Coast:** Tento Character Pack přidává nová povolání Bard, Druid, Ranger a Warlock a nové rasy Rock Gnome, Tiefling, Lightfoot Halfling a Gold Dwarf. Protože má čtyři nová povolání, nejvíc se hodí, když chceš vyměnit celou základní družinu.
+- **Heroes of the Wild:** Tento Character Pack přidává povolání Sorcerer a Barbarian a rasy Lizardfolk, Tabaxi, Kenku a Aasimar (podle ICv2; popis Golden Goblin Games uvádí místo Aasimar Githyanki, ❓ ověřit podle krabice). Navíc přidává nové karty Market a Feature pro podtřídy (například Forge Domain, Cavalier, War Magic, Assassin). Barbarian jako povolání poprvé přinesla Moonshae Storms, Heroes of the Wild k němu přidává další Character screens, takže Barbariana můžeš hrát i bez kampaňové krabice.
+- **Která povolání patří do které třídy (Class Type):** ❓ [ověřit na Character screens]. Zdroje nepíšou, která povolání patří do které třídy. Podle barvy na štítku zjistíš, za koho hrdinu dosadíš (Fighter černá, Wizard modrá, Cleric zelená, Rogue červená).
+- **Obsah Character Packu:** Character Pack obecně přidá nové Character screens, tedy nové Character Classes (povolání) a rasy, k nim nálepky Feature a nové karty Market. Každá nová Character Class patří do jednoho ze čtyř Class Types, takže barvy platí dál a družina má mít pořád všechny čtyři Class Types.
+- **Zapojení Character Packu:** Hrdinu z Character Packu vybereš při přípravě místo základního. Některé nové Character screens mají na konci řádku Equipment Pack navíc běžnou kartu Market nebo zvláštní Basic kartu (například Color Spray nebo Tinker): vezmeš běžné Basic karty (základní karty) a uvedenou kartu k nim přidáš. Kromě obecných Feature bez požadavků smíš brát jen Feature pro svou Character Class a svou rasu.
+- **Kdy použít Character Pack:** Hrdiny z Character Packu můžeš použít, kdykoli skládáš družinu, třeba pro novou kampaň nebo když chceš hrát jinou Character Class než základní čtyři.
+- **Jen s Character Packs (bez Adventure Packs):** S Character Packs bez Adventure Packs je postup jednoduchý. Při přípravě vyber hrdiny (jeden za každý Class Type), vezmi jejich Equipment Pack a nálepky Feature jen pro jejich povolání a rasu. Encounter Decky zůstanou základní. Character Packs ale přidávají i karty Market, a ty se míchají stejně jako u Adventure Packs: základních 60 karet zůstává, celkem nejvýš 80, každý hráč přidá nejvýš 6 karet jen ze své Character Class a karty s požadavkem Requires X Class jen tehdy, když takový hrdina ve družině je (podrobně v pravidle o Market s Adventure Packem). 💡 Pro první hru s novými hrdiny vezmi známou základní družinu a vyměň jen jednoho hrdinu za hrdinu z Character Packu.
 
 **Adventure Pack (příběhová sada, řada Dragonfire Adventures)**
 
-- **Co přidá:** nové Encounters, Market cards, Magic Items (magické předměty) a často i nové Environment (například Coastal v Sea of Swords, kde jsou navíc 2 Character screens a 18 nálepek). Přidává také nové Adventure s vlastní přípravou. ❓ \[ověřit podle pravidlového listu v krabici\]: zvláštní pravidla každé sady (například první Encounter s Difficulty (obtížností) 4, demilich, v Sword Mountains Crypt, výroba jedů v A Corruption in Calimshan).
-- **Jak se zapojí:** Encounters zařaď do příslušného Encounter Decku (balíčku setkání) podle ikony a podle počtu ikon (Difficulty). Každý Encounter Deck má mít 20 až 40 karet. Encounters z rozšíření přidáváš všechny, nebo žádné. Když nějaké vyřadíš, vyřaď i všechny k nim patřící. Sea of Swords má podle popisu 30 Encounters ve dvou nových balíčcích, takže spodní hranici 20 karet nemůžou splnit oba. ❓ \[ověřit podle pravidlového listu v krabici, jak se to řeší\].
-- **Market:** původních 60 karet základu nikdy neodebírej a celkem nesmí být víc než 80 karet. Basic karty do Market nepatří. Nejdřív vyber Character screens, potom přidávej. Karta s požadavkem Requires X Class nebo Must Include X Class (například Flame Blade vyžaduje Druid) se přidá jen tehdy, když takový hrdina ve družině je. Každý hráč přidá nejvýš 6 karet, a to jen ze své Character Class. ❓ \[ověřit\]: kniha pravidel neříká, jak se tento limit počítá v sólu s více hrdiny. 💡 Ber ho na hrdinu a hlídej strop 80 karet.
-- **Kdy:** Adventure z rozšíření hraj podle Party Level (úroveň družiny). Vyšší Adventure Level (úroveň dobrodružství) jde zkusit, ale často končí porážkou. Adventure s nižší úrovní, než je Party Level, musíš upravit podle části Modifying Adventure Levels. Konkrétní Adventure může tato pravidla výslovně změnit, pak platí jeho text.
+- **Obsah Adventure Packu:** Adventure Pack přidá nové Encounters, Market cards, Magic Items (magické předměty) a často i nové Environment (například Coastal v Sea of Swords, kde jsou navíc 2 Character screens a 18 nálepek). Přidává také nové Adventure s vlastní přípravou. ❓ \[ověřit podle pravidlového listu v krabici\]: každá sada má zvláštní pravidla (například první Encounter s Difficulty (obtížností) 4, demilich, v Sword Mountains Crypt, výroba jedů v A Corruption in Calimshan).
+- **Encounters z rozšíření:** Encounters z Adventure Packu zařaď do příslušného Encounter Decku (balíčku setkání) podle ikony a podle počtu ikon (Difficulty). Každý Encounter Deck má mít 20 až 40 karet. Encounters z rozšíření přidáváš všechny, nebo žádné. Když nějaké vyřadíš, vyřaď i všechny, které k nim patří. Sea of Swords má podle popisu 30 Encounters ve dvou nových balíčcích, takže spodní hranici 20 karet nemůžou splnit oba. ❓ \[ověřit podle pravidlového listu v krabici, jak se to řeší\].
+- **Market s rozšířením:** Z Market nikdy neodebírej původních 60 karet základu a celkem v něm nesmí být víc než 80 karet. Basic karty do Market nepatří. Nejdřív vyber Character screens, potom přidávej karty. Karta s požadavkem Requires X Class nebo Must Include X Class (například Flame Blade vyžaduje Druid) se přidá jen tehdy, když takový hrdina ve družině je. Každý hráč přidá nejvýš 6 karet, a to jen ze své Character Class. ❓ \[ověřit\]: kniha pravidel neříká, jak se tento limit počítá v sólu s více hrdiny. 💡 Ber tento limit na hrdinu a hlídej strop 80 karet.
+- **Úroveň dobrodružství:** Adventure z rozšíření hraj podle Party Level (úroveň družiny). Vyšší Adventure Level (úroveň dobrodružství) jde zkusit, ale často končí porážkou. Adventure s nižší úrovní, než je Party Level, musíš upravit podle části Modifying Adventure Levels. Konkrétní Adventure může tato pravidla výslovně změnit, pak platí jeho text.
 
 **Campaign Box (kampaňová krabice)**
 
-- Obsahuje nové Environment, Encounters, Market cards, Magic Items a Character screens. Moonshae Storms navazuje na kampaň ze základní hry (An Ancient Evil Arises), přidává Environment Mountain, Character screens včetně Barbarian a lidské rasy Ffolk a Northlanders. ❓ \[ověřit počet Adventure v krabici\].
-- Zapoj ji, až dohraješ základní kampaň nebo když chceš nové Environment.
+- **Obsah Campaign Boxu:** Campaign Box (kampaňová krabice) obsahuje nové Environment, Encounters, Market cards, Magic Items a Character screens. Moonshae Storms navazuje na kampaň ze základní hry (An Ancient Evil Arises), přidává Environment Mountain, Character screens včetně Barbarian a lidské rasy Ffolk a Northlanders. ❓ \[ověřit počet Adventure v krabici\].
+- **Kdy zapojit Campaign Box:** Campaign Box zapoj, až dohraješ základní kampaň nebo když chceš nové Environment.
 
 **Magic Item Deck (balíček magických předmětů)**
 
-- Přidává další Magic Items (Wondrous Treasures, ❓ Hidden Treasures). Používá se po Adventure při Long Rest (dlouhém odpočinku). Kniha pravidel radí dávat si do Equipment Pack jen 2 až 4 předměty, je to ale jen vodítko. S příliš mnoha předměty se k nejlepším kartám dostaneš později. Limity na rubu Character screen platí dál.
+- **Magic Item Deck:** Magic Item Deck (balíček magických předmětů) přidává další Magic Items (Wondrous Treasures, ❓ Hidden Treasures). Používá se po Adventure při Long Rest (dlouhém odpočinku). Kniha pravidel radí dávat si do Equipment Pack jen 2 až 4 předměty, je to ale jen vodítko. S příliš mnoha předměty se k nejlepším kartám dostaneš později. Limity na rubu Character screen platí dál.
 
 **Vydané tituly** ❓ \[ověřit, které jsou v krabici\]
 
@@ -317,4 +321,4 @@ Rozšíření nemění základní kolo ani tah, jednotlivá Adventure ale můžo
 
 [[obrázek dragonfire-2: tah v krocích, Stun a konec Scene]]
 
-Karty mažou Encounters, Encounters dávají zlato, za zlato lepší karty. Co nesmažeš, to zraní hrdinu, proti kterému Encounter stojí.
+- **Koloběh hry:** Karty mažou Encounters, Encounters dávají zlato a za zlato získáš lepší karty. Encounter, které nesmažeš, zraní hrdinu, proti kterému stojí.

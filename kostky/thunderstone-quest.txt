@@ -1,0 +1,69 @@
+# Thunderstone Quest: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+P = Příprava hry
+V = Tah ve Village
+D = Tah v Dungeonu
+S = Souboj
+T = Konec tahu a útok monster
+K = Konec hry
+
+## Čím: Co řeším
+K = Karty a balíček
+H = Hrdinové a povolání
+M = Monstra a místnosti
+L = Light a výbava
+Z = Zlato a XP
+W = Zranění a životy
+G = Guardian
+B = Barricades a Village
+- = Průběh hry
+
+## Kdo: Kdo hraje | Kdo
+H = Hráč
+G = Guardian a monstra
+
+## Rozšíření
+BA = Barricades
+RT = Ripples in Time
+FT = Frozen in Time
+SO = Sólo
+
+## Pravidla
+Úvod: V D K | K H M Z | H
+Body: K | K Z | H
+Přehled tahu: V D K | G - | H
+Hromádky a trh: P | K H | H
+Stavba Dungeonu: P | M | G
+Příprava Guardian Keys: P | G M | G
+Výbava hráče: P | K L | H
+Iron Rations na začátku: P | L | H
+Tah ve Village: V | K H Z W | H
+Tah v Dungeonu: D | L H M | H
+Ceny výbavy: V | L Z | H
+Souboj: S | M W | H G
+Výhra v souboji: S | M Z K G | H
+Životy: T | W K | H
+Konec: K | G | H G
+Remíza na konci: K | W K | H
+Questy: P | K M G | H G
+Obsah Barricades: P | B - | H | BA
+Stavba Barricade: V | B Z | H | BA
+Kostky Guardiana: T | G M B | G | BA
+Zničení místa: T | B M | G | BA
+Prohra s Barricades: K | B | H G | BA
+Výhra s Barricades: K | G | H | BA
+Povolání v Barricades: S | H Z | H | BA
+Kolo v Barricades: V D T | B G M K | H G | BA
+Ripples in Time (Quest 5): P | K H G M | H G | RT
+Frostbite (omrzliny) ve Frozen in Time: T V | W | H | FT
+Povolání ve Frozen in Time: P | H | H | FT
+Legendární hrdinové: P V | H Z | H | FT
+Novinky ve Frozen in Time: P | M G K | H G | FT
+Kde je sólo: P | - | H | SO
+Sólo hrdina: V D | H M B | H | BA SO
+Cíl sóla: K | G B | H G | BA SO
+XP v sólu: S | H Z | H | BA SO
+Zapomenuté Barricades: V | B Z | H | BA SO
+Sólo úpravy v přípravě: P | K H | H | BA SO

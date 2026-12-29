@@ -1,0 +1,61 @@
+# Wonderland's War: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra
+Cíl a průběh kola: –
+
+## Čajový dýchánek
+Tah na dýchánku: Cíl a průběh kola
+Přívrženci: Tah na dýchánku
+Spojenec: Tah na dýchánku
+Hrad: Tah na dýchánku
+Síla velitele: Tah na dýchánku
+Obyvatel Říše divů: Tah na dýchánku
+Úkol: Tah na dýchánku
+Čelo stolu: Tah na dýchánku
+Odchod od stolu: Tah na dýchánku
+Konec dýchánku: Čelo stolu
+
+## Fáze války
+Počáteční síla: Síla velitele, Obyvatel Říše divů, Hrad
+Pořadí bitev: Odchod od stolu
+Tah žetonů: Počáteční síla
+Žeton šílenství: Tah žetonů, Přívrženci
+Přestřelení a zastavení: Žeton šílenství
+Konec bitvy: Přestřelení a zastavení
+Přívrženci nejsou síla: Žeton šílenství
+Brzké zastavení: Přestřelení a zastavení
+Zásoba na riskování: Žeton šílenství
+
+## Odměny za bitvu
+Vítěz: Konec bitvy
+Druhý: Vítěz
+Shoda na prvním místě: Vítěz
+Kovárna (Forge): Konec bitvy
+Sázky: Vítěz
+
+## Konec hry
+Konec hry: Cíl a průběh kola
+Závěrečné bodování: Vítěz, Úkol
+Shoda na konci: Závěrečné bodování
+Úlomky jsou dluh: Závěrečné bodování, Konec dýchánku
+
+## Hra ve dvou
+Oblasti ve dvou: Cíl a průběh kola
+Příprava ve dvou: Oblasti ve dvou
+Hrad ve dvou: Vítěz, Hrad
+Hnutí odporu: Počáteční síla
+
+## Úlomky šílenství
+Noví obyvatelé = 24 nových obyvatel Říše divů: Obyvatel Říše divů, Žeton šílenství
+Nové úkoly = 10 úkolů: Úkol
+Odměna za první bitvu: Vítěz
+Modul Čaj a sušenky: Obyvatel Říše divů
+Zkažená kovárna: Kovárna (Forge)
+Žetony za 10 úlomků = 8 žetonů úlomků s hodnotou 10: Čelo stolu
+Příprava Úlomků šílenství: Noví obyvatelé, Nové úkoly, Zkažená kovárna, Odměna za první bitvu
+Kombinování částí: Příprava Úlomků šílenství
+Kdy přidat Úlomky šílenství: Modul Čaj a sušenky
+Rozdávání úlomků: Noví obyvatelé, Konec dýchánku

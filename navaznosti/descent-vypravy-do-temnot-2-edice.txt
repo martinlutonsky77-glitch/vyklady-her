@@ -1,0 +1,52 @@
+# Descent: Výpravy do temnot (2. edice): která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+Úvod: –
+Pořadí a 2 akce: Úvod
+Pořadí útoku: Úvod
+
+## Příprava
+Hráči: Úvod
+Mapa: Úvod
+Příprava hrdiny: Hráči
+Příprava Pána záhub: Hráči
+Velikost skupin nestvůr: Hráči
+
+## Tah hrdiny
+Akce hrdiny: Pořadí a 2 akce
+Pohyb: Akce hrdiny
+Únava (fatigue): Pohyb
+Hledání: Akce hrdiny
+
+## Útok
+Zbraň a cíl: Akce hrdiny, Pořadí útoku
+Hod: Zbraň a cíl
+Dostup: Hod
+Náboje (surge ✦): Hod, Únava (fatigue)
+Zranění: Hod
+Stavy: Zranění
+Zkouška vlastnosti: Příprava hrdiny
+
+## Pán záhub a vyřazení
+Tah Pána záhub: Příprava Pána záhub
+Akce nestvůry: Tah Pána záhub, Zbraň a cíl
+Vyřazený hrdina: Zranění, Tah Pána záhub
+Vstát: Vyřazený hrdina
+2 hrdinové ve hře: Hráči, Pořadí a 2 akce
+
+## Road to Legend
+Aplikace Road to Legend: Úvod
+Střídání tahů: Aplikace Road to Legend, Pořadí a 2 akce
+Co dělá aplikace: Aplikace Road to Legend
+Kampaně v aplikaci: Aplikace Road to Legend
+Sólo s aplikací: Aplikace Road to Legend, Hráči
+Karty Pána záhub: Co dělá aplikace, Příprava Pána záhub
+
+## Rozšíření v krabicích
+Obsah rozšíření: Úvod
+Velké krabice: Obsah rozšíření
+Malé krabice: Obsah rozšíření
+Míchání rozšíření: Velké krabice, Malé krabice

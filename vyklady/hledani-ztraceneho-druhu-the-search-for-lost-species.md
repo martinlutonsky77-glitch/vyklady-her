@@ -185,60 +185,60 @@ Výklad na 10 minut. Styl: cíl a body, pak ostrov a logická pravidla zvířat,
 
 🔧 **0. Příprava stolu**
 
-- Plán stranou s vybraným ostrovem (užší ostrov je o něco snazší). Vyber kartu ztraceného druhu, ostatní do krabice.
-- Zamíchej karty výpomoci, 4 odkryj. Žetony hor na pohoří. Žetony fází do pořadače ve tvaru lodi. Vedoucí expedice na první světlé pole (s číslem 1).
-- Každý: 2 vědci (jeden na start počítadla času v náhodném pořadí), poznámkový list, zástěna, fotopast, žeton městečka, destička hejna loriů a 10 žetonů pozorování.
-- **Aplikace:** jedna hra, kód pro další zařízení. Strana plánu a obtížnost (na první hru **Začátečník**). Zapište si startovní informace a témata bádání a konference; druhého vědce položte, kam řekne aplikace.
+- **Ostrov a karta druhu:** Plán otoč stranou s vybraným ostrovem (užší ostrov je o něco snazší). Vyber kartu ztraceného druhu, ostatní vrať do krabice.
+- **Žetony a vedoucí:** Zamíchej karty výpomoci, 4 odkryj. Žetony hor patří na pohoří a žetony fází do pořadače ve tvaru lodi. Vedoucí expedice jde na první světlé pole (s číslem 1).
+- **Výbava hráče:** Každý hráč dostane tyto věci: 2 vědci (jeden na start počítadla času v náhodném pořadí), poznámkový list, zástěna, fotopast, žeton městečka, destička hejna loriů a 10 žetonů pozorování.
+- **Aplikace:** V aplikaci běží jedna hra a přes kód se připojí další zařízení. Nastaví se strana plánu a obtížnost (na první hru **Začátečník**). Zapište si startovní informace a témata bádání a konference; druhého vědce položte, kam řekne aplikace.
 
 **1. Úvod**
 
-🗣️ „Jste vědci na ostrově, kde se má skrývat dávno ztracený druh. Každé území ostrova skrývá jedno zvíře nebo nic. Průzkumy vám řeknou jen počty – zbytek musíte vyvodit z pravidel. Kdo najde ztracený druh, ukončí hru; vítězí ale ten, kdo má nejvíc bodů.“
+- **Úvod:** 🗣️ „Jste vědci na ostrově, kde se má skrývat dávno ztracený druh. Každé území ostrova skrývá jedno zvíře nebo nic. Průzkumy vám řeknou jen počty – zbytek musíte vyvodit z pravidel. Kdo najde ztracený druh, ukončí hru; vítězí ale ten, kdo má nejvíc bodů.“
 
 **2. Cíl a ostrov (blok 1)**
 
-- Ostrov má **16 území**, každé je deštný prales, bažina nebo kopce. Území u vody jsou pobřežní. Hory území oddělují – přes horu nejsou sousední.
-- V každém území je jedno zvíře nebo nic (5 území je opravdu prázdných):
-  - **4 lori** tvoří kosočtverec (i přes hory),
-  - **3 vačnatci** jsou od sebe na 1–2 kroky,
-  - **2 ropuchy** sousedí aspoň se 2 prázdnými územími,
-  - **1 krajta** nesousedí s vačnatcem,
-  - **1 ztracený druh** – jeho pravidlo je na kartě a zjistíte ho postupně.
-- Body: správná pozorování (lori 2, vačnatec 3, ropucha 4, krajta 5), bonus prvního pozorovatele (1 bod za území), karty výpomoci a nalezení ztraceného druhu (12 pro prvního).
-- 🔴 **Častá chyba:** ztracený druh se v průzkumu i ve fotopasti tváří jako prázdno.
+- **Ostrov:** Ostrov má **16 území**, každé je deštný prales, bažina nebo kopce. Území u vody jsou pobřežní. Hory území oddělují, takže území přes horu nejsou sousední.
+- **Zvířata v území:** V každém území je jedno zvíře nebo nic (5 území je opravdu prázdných).
+  - **Lori:** 4 lori tvoří kosočtverec (i přes hory).
+  - **Vačnatci:** 3 vačnatci jsou od sebe na 1–2 kroky.
+  - **Ropuchy:** 2 ropuchy sousedí aspoň se 2 prázdnými územími.
+  - **Krajta:** 1 krajta nesousedí s vačnatcem.
+  - **Ztracený druh:** Na ostrově je **1 ztracený druh** a jeho pravidlo je na kartě; zjistíte ho postupně.
+- **Body:** Body přinášejí správná pozorování (lori 2, vačnatec 3, ropucha 4, krajta 5), bonus prvního pozorovatele (1 bod za území), karty výpomoci a nalezení ztraceného druhu (12 pro prvního).
+- **Falešné prázdno:** 🔴 **Častá chyba:** ztracený druh se v průzkumu i ve fotopasti tváří jako prázdno.
 
 ⏸️ *Pauza na otázky.*
 
 **3. Počítadlo času a akce (blok 2)**
 
-- Hraje vždy ten, kdo je na **počítadle času nejvíc vzadu**. Na stejném poli jde nově příchozí dopředu (hraje později).
-- Akce a jejich čas:
-  - **Návštěva městečka (1):** pohyb až 3, končíš v městečku a položíš tam svůj žeton; vezmi kartu výpomoci a zeptej se aplikace na 1 téma bádání (soukromé pravidlo).
-  - **Průzkum na člunu (2):** 4–6 kroků jen po pobřeží, aspoň 4 různá území; aplikace řekne počet jednoho druhu zvířete.
-  - **Pěší průzkum (3):** 1–3 kroky po sousedních územích, ne přes hory; počet jednoho druhu (nebo prázdných).
-  - **Fotopast (4):** pohyb až 3, fotopast do cílového území; aplikace řekne přesně, co tam je.
-  - **Najdi ztracený druh (5):** odkudkoli; určíš území a obsah dvou sousedních. Aplikace řekne jen ano/ne.
-- Po akci posuň vědce o čas akce.
+- **Pořadí na počítadle:** Hraje vždy ten, kdo je na **počítadle času nejvíc vzadu**. Na stejném poli jde nově příchozí dopředu (hraje později).
+- **Akce a jejich čas:** Akce jsou tyto (číslo udává čas): návštěva městečka (1), průzkum na člunu (2), pěší průzkum (3), fotopast (4) a najdi ztracený druh (5).
+  - **Návštěva městečka (1):** Máš pohyb až 3, končíš v městečku a položíš tam svůj žeton; vezmi kartu výpomoci a zeptej se aplikace na 1 téma bádání (soukromé pravidlo).
+  - **Průzkum na člunu (2):** Urazíš 4–6 kroků jen po pobřeží přes aspoň 4 různá území; aplikace řekne počet jednoho druhu zvířete.
+  - **Pěší průzkum (3):** Urazíš 1–3 kroky po sousedních územích, ne přes hory; aplikace řekne počet jednoho druhu (nebo prázdných).
+  - **Fotopast (4):** Máš pohyb až 3 a dáš fotopast do cílového území; aplikace řekne přesně, co tam je.
+  - **Najdi ztracený druh (5):** Tuto akci můžeš udělat odkudkoli; určíš území a obsah dvou sousedních. Aplikace řekne jen ano/ne.
+- **Posun vědce:** Po akci posuň vědce o čas akce.
 
 ⏸️ *Pauza na otázky.*
 
 **4. Vedoucí expedice a pozorování (blok 3)**
 
-- Když je nejvíc vzadu **vedoucí expedice**, vyhodnoť jeho pole a posuň ho na další:
-  - **Městečka:** žetony městeček zpět majitelům.
-  - **Fotopast:** fotopasti zpět.
-  - **Konference:** všichni dostanou stejnou novou stopu o ztraceném druhu.
-  - **Pozorování:** každý tajně nahlásí 0–2 žetony pozorování lícem dolů na území, kde očekává dané zvíře. Nové hromady dostanou žeton fáze.
-- **Potvrzení:** hromady s odpovídajícím žetonem fáze se odhalí a ověří v aplikaci. Správné zůstávají, první správný získá bonus prvního pozorovatele. **Špatné = posun o 1 políčko na počítadle za každé.**
-- 🔴 **Častá chyba:** hlásit pozorování do už potvrzeného území. To nejde.
+- **Vedoucí expedice:** Když je nejvíc vzadu **vedoucí expedice**, vyhodnoť jeho pole a posuň ho na další pole.
+  - **Pole městeček:** Na poli městeček jdou žetony městeček zpět majitelům.
+  - **Pole fotopasti:** Na poli fotopasti jdou fotopasti zpět.
+  - **Konference:** Na poli konference dostanou všichni stejnou novou stopu o ztraceném druhu.
+  - **Pole pozorování:** Na poli pozorování každý tajně nahlásí 0–2 žetony pozorování lícem dolů na území, kde očekává dané zvíře. Nové hromady dostanou žeton fáze.
+- **Potvrzení pozorování:** Hromady s odpovídajícím žetonem fáze se odhalí a ověří v aplikaci. Správné zůstávají, první správný získá bonus prvního pozorovatele. **Špatné pozorování znamená posun o 1 políčko na počítadle za každé.**
+- **Potvrzené území:** 🔴 **Častá chyba:** hlásit pozorování do už potvrzeného území. To nejde.
 
 ⏸️ *Pauza na otázky.*
 
 **5. Konec hry (blok 4)**
 
-- Kdo správně najde ztracený druh, posune se o 5 a hra končí. Místo neprozradí.
-- Každý, kdo je aspoň o pole vzadu, má poslední šanci: 1–3 pole vzadu = 1 pozorování, 4–5 polí = až 2, nebo pokus najít ztracený druh (za 1 pole odstupu 4 body, 2 pole 6, 3 pole 8, 4 pole 10, 5 polí 12).
-- Aplikace odhalí vše, zbývající pozorování se ověří. Sečtěte body.
-- Remíza: body za ztracený druh, pak bonusy prvního pozorovatele, pak sdílené vítězství.
+- **Nalezení druhu:** Kdo správně najde ztracený druh, posune se o 5 a hra končí. Místo nálezu neprozradí.
+- **Poslední šance:** Každý, kdo je aspoň o pole vzadu, má poslední šanci: 1–3 pole vzadu = 1 pozorování, 4–5 polí = až 2, nebo pokus najít ztracený druh (za 1 pole odstupu 4 body, 2 pole 6, 3 pole 8, 4 pole 10, 5 polí 12).
+- **Závěrečné sčítání:** Aplikace odhalí vše, zbývající pozorování se ověří. Sečtěte body.
+- **Remíza:** Rozhodují body za ztracený druh, pak bonusy prvního pozorovatele, pak je sdílené vítězství.
 
 ⏸️ *Pauza na otázky.*
 
@@ -248,22 +248,22 @@ Výklad na 10 minut. Styl: cíl a body, pak ostrov a logická pravidla zvířat,
 
 **Shrnutí (20 s)**
 
-🗣️ „Hraje ten, kdo je na počítadle času vzadu. Akce stojí čas: městečko 1, člun 2, pěšky 3, fotopast 4, nalezení 5. Z odpovědí a pravidel vyvozujete, kde co je, a hlásíte pozorování za body. Nezapomeňte: ztracený druh vypadá jako prázdno, špatné pozorování stojí čas a nevstupujte na místo ztraceného druhu dřív, než ho ohlásíte. Otázky?“
+- **Shrnutí tahu:** 🗣️ „Hraje ten, kdo je na počítadle času vzadu. Akce stojí čas: městečko 1, člun 2, pěšky 3, fotopast 4, nalezení 5. Z odpovědí a pravidel vyvozujete, kde co je, a hlásíte pozorování za body. Nezapomeňte: ztracený druh vypadá jako prázdno, špatné pozorování stojí čas a nevstupujte na místo ztraceného druhu dřív, než ho ohlásíte. Otázky?“
 
 **Až během hry**
 
-- Karty výpomoci: „Na konci hry“ a „Neustále“ si nech, „1×“ použij a odhoď, „Ihned“ vyhodnoť hned.
-- Průzkum může začít v městečku; první zkoumané území je to, kam vstoupíš.
-- Člun nesmí vynechat pobřežní území; městečko po cestě se nepočítá.
+- **Karty výpomoci:** Karty „Na konci hry“ a „Neustále“ si nech, kartu „1×“ použij a odhoď, kartu „Ihned“ vyhodnoť hned.
+- **Začátek v městečku:** Průzkum může začít v městečku; první zkoumané území je to, kam vstoupíš.
+- **Člun a pobřeží:** Člun nesmí vynechat pobřežní území; městečko po cestě se nepočítá.
 
 **Sólo**
 
-Hraješ proti soupeřce Tini, za kterou hraje aplikace ([sólová pravidla](https://gamers-hq.de/media/pdf/fd/b3/a9/TSFLS_SoloRules_digital_v2.pdf)).
+- **Soupeřka Tini:** V sólu hraješ proti soupeřce Tini, za kterou hraje aplikace ([sólová pravidla](https://gamers-hq.de/media/pdf/fd/b3/a9/TSFLS_SoloRules_digital_v2.pdf)).
 
-- **Příprava:** kroky 1–10 jako obvykle. Figurku Tini postav na start počítadla před svou (začínáš ty) a jejích 10 žetonů pozorování dej lícem vzhůru vedle plánu. V aplikaci po nastavení hráče zvol sólovou hru s Tini.
+- **Příprava sóla:** Přípravu udělej jako obvykle. Figurku Tini postav na start počítadla před svou (začínáš ty) a jejích 10 žetonů pozorování dej lícem vzhůru vedle plánu. V aplikaci po nastavení hráče zvol sólovou hru s Tini.
 - **Tah Tini:** je-li vzadu, stiskni „Tini's Turn“ a posuň její figurky podle aplikace. Po návštěvě městečka odeber kartu, kterou aplikace určí.
-- **Pozorování:** nejdřív hlásíš ty, pak Tini; hlásí jen to, co ví správně. Při kontrole vyber v aplikaci u jejích žetonů ikonu Tini.
-- **Konec:** body se sčítají obvykle, jen za každou svou kartu výpomoci dostane Tini 2 body bez ohledu na to, co na kartě je.
+- **Pozorování v sólu:** Nejdřív hlásíš pozorování ty, pak Tini; Tini hlásí jen to, co ví správně. Při kontrole vyber v aplikaci u jejích žetonů ikonu Tini.
+- **Konec sóla:** Body se sčítají obvykle, jen za každou svou kartu výpomoci dostane Tini 2 body bez ohledu na to, co na kartě je.
 
 **Malý slovníček:**
 
@@ -276,4 +276,4 @@ Hraješ proti soupeřce Tini, za kterou hraje aplikace ([sólová pravidla](http
 
 [[obrázek hledani-ztraceneho-druhu-the-search-for-lost-species-2: počítadlo času, cena akcí, vedoucí expedice a body]]
 
-Měnou je čas: každá informace vás posune dopředu a soupeře nechá hrát častěji. Body nesou pozorování – rychlá a správná.
+- **Čas jako měna:** Měnou je čas: každá informace vás posune dopředu a soupeře nechá hrát častěji. Body nesou pozorování – rychlá a správná.

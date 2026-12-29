@@ -1,0 +1,61 @@
+# Hledání ztraceného druhu: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra hry
+Úvod: –
+Ostrov: Úvod
+Body: Úvod
+Pořadí na počítadle: Úvod
+Čas jako měna: Pořadí na počítadle, Body
+Shrnutí tahu: Čas jako měna
+
+## Ostrov a zvířata
+Zvířata v území: Ostrov
+Lori: Zvířata v území
+Vačnatci: Zvířata v území
+Ropuchy: Zvířata v území
+Krajta: Zvířata v území, Vačnatci
+Ztracený druh: Zvířata v území
+Falešné prázdno: Ztracený druh
+
+## Příprava
+Ostrov a karta druhu: Ostrov, Ztracený druh
+Žetony a vedoucí: Ostrov a karta druhu
+Výbava hráče: Úvod
+Aplikace: Úvod
+
+## Akce
+Akce a jejich čas: Pořadí na počítadle
+Posun vědce: Akce a jejich čas
+Návštěva městečka (1): Akce a jejich čas, Aplikace
+Průzkum na člunu (2): Akce a jejich čas, Ostrov
+Pěší průzkum (3): Akce a jejich čas, Ostrov
+Fotopast (4): Akce a jejich čas, Falešné prázdno
+Najdi ztracený druh (5): Akce a jejich čas, Ztracený druh
+Karty výpomoci: Návštěva městečka (1)
+Začátek v městečku: Pěší průzkum (3), Návštěva městečka (1)
+Člun a pobřeží: Průzkum na člunu (2)
+
+## Vedoucí expedice a pozorování
+Vedoucí expedice: Pořadí na počítadle, Žetony a vedoucí
+Pole městeček: Vedoucí expedice, Návštěva městečka (1)
+Pole fotopasti: Vedoucí expedice, Fotopast (4)
+Konference: Vedoucí expedice, Ztracený druh
+Pole pozorování: Vedoucí expedice, Zvířata v území
+Potvrzení pozorování: Pole pozorování, Body
+Potvrzené území: Potvrzení pozorování
+
+## Konec hry
+Nalezení druhu: Najdi ztracený druh (5)
+Poslední šance: Nalezení druhu, Pole pozorování
+Závěrečné sčítání: Poslední šance, Body
+Remíza: Závěrečné sčítání
+
+## Sólo
+Soupeřka Tini: Úvod, Aplikace
+Příprava sóla: Soupeřka Tini, Žetony a vedoucí
+Tah Tini: Příprava sóla, Pořadí na počítadle
+Pozorování v sólu: Tah Tini, Pole pozorování
+Konec sóla: Soupeřka Tini, Závěrečné sčítání

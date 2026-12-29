@@ -1,0 +1,84 @@
+# Dragonfire: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+C = 1 · Karta Dragonfire
+T = 2 · Tah hrdiny
+S = 3 · Konec Scene
+K = Po Adventure
+
+## Čím: Co řeším
+K = Karty a Market
+E = Encounters a lokace
+Z = Zranění a životy
+D = Dragonfire
+H = Hrdinové a třídy
+M = Adventure a Scenes
+U = XP a předměty
+
+## Kdo: Kdo hraje | Kdo
+H = Hrdina
+L = Party Leader
+T = Družina
+
+## Rozšíření
+SO = Sólo
+CP = Character Pack
+AP = Adventure Pack
+CB = Campaign Box
+MI = Magic Item Deck
+
+
+## Pravidla
+Téma hry: 0 | M | T
+Příběh: 0 | M | T
+Výhra: T S K | M E | T
+Prohra: T | Z H | T
+Kolo: C T | D | L T
+Shrnutí kola: C T | D E Z K | T
+Hrdinové: 0 | H | H
+Balíček: 0 | K H Z | H
+Market na stole: 0 | K | T
+Encounters (setkání): 0 | E M | T
+Party Leader (vůdce družiny): 0 C | D | L
+Úroveň Dragonfire: C S | D E | T
+Začátek tahu: T | D E | H
+Hrát karty: T | K E | H
+Zranění: T | E Z | H T
+Bezbarvé a dělené zranění: T | Z K E | H
+Zásah: T | E Z | H
+Dobrat: T | K | H
+Nákup na Market: T | K | H
+Konec tahu: T | E M | T
+Ukázkový tah: T | K E Z H | H
+Schopnosti Encounters: T C | E D | H
+Ikona plus: T | K Z | H
+Save (záchrana): T | E K | H
+Stun a Unconscious: T | Z H | H
+Lokace: T | E K | H
+Rozdělující lokace: T | E | T
+Skill Check (zkouška): T | K E | H
+Konec Scene: S | D M Z K | T
+Další Scene: S | E M D | T
+Kampaň: K | U M | H
+Koloběh hry: T | K E Z | H T
+Sólo: 0 | H | H | SO
+Dva nebo tři hrdinové: 0 | H K D | H T
+Rozšíření obecně: 0 | M E H | T
+Kdy zapojit rozšíření: 0 | M | T
+Vydané Character Packs: 0 | H K | T | CP
+Heroes of the Sword Coast: 0 | H | H | CP
+Heroes of the Wild: 0 | H K U | H | CP
+Obsah Character Packu: 0 | H K U | H T | CP
+Povolání a třídy: 0 | H | H | CP
+Zapojení Character Packu: 0 | H K U | H | CP
+Kdy použít Character Pack: 0 | H M | T | CP
+Jen Character Packs: 0 | H K E | H T | CP
+Obsah Adventure Packu: 0 | E M K H | T | AP
+Encounters z rozšíření: 0 | E | T | AP
+Market s rozšířením: 0 | K H | H T | AP
+Úroveň dobrodružství: 0 | M | T | AP
+Obsah Campaign Boxu: 0 | M E H K U | T | CB
+Kdy zapojit Campaign Box: 0 | M | T | CB
+Magic Item Deck: K | U K | H | MI

@@ -1,0 +1,72 @@
+# Wonderland's War: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+D = 1 · Čajový dýchánek
+B = 2 · Fáze války
+O = 3 · Odměny za bitvu
+K = Konec hry
+
+## Čím: Co řeším
+K = Karty a odměny
+J = Velitel a jednotky
+Z = Žetony a sáček
+U = Úlomky a šílenství
+H = Oblasti a hrady
+V = VB a úkoly
+
+## Kdo: Kdo hraje | Kdo
+H = Hráč
+S = Všichni společně
+P = Hnutí odporu | D2
+
+## Rozšíření
+UL = Úlomky šílenství
+D2 = Hra ve dvou
+
+
+## Pravidla
+Cíl a průběh kola: D B K | K Z V H | S
+Tah na dýchánku: D | K J | H
+Přívrženci: D B | K J | H
+Spojenec: D | K Z | H
+Hrad: D B | K H | H
+Síla velitele: D | K J | H
+Obyvatel Říše divů: D | K J | H
+Úkol: D | K V | H
+Čelo stolu: D | U K | H
+Odchod od stolu: D | K J H | H
+Konec dýchánku: D | U Z | S
+Počáteční síla: B | J H | H
+Pořadí bitev: B | H J | S
+Tah žetonů: B | Z | S
+Žeton šílenství: B | Z U J | H
+Přestřelení a zastavení: B | J Z | H
+Konec bitvy: B | J Z | S
+Přívrženci nejsou síla: B | J | H
+Brzké zastavení: B | Z | H
+Zásoba na riskování: B | J H | H
+Vítěz: O | V H | H
+Druhý: O | V | H
+Shoda na prvním místě: O | V H | H
+Kovárna (Forge): O | Z | H
+Sázky: B O | K U H | H
+Konec hry: K | V | S
+Závěrečné bodování: K | V H U | H
+Shoda na konci: K | V U J | H
+Úlomky jsou dluh: D K | U V | H
+Oblasti ve dvou: 0 | H V | S | D2
+Příprava ve dvou: 0 D | K Z J | S | D2
+Hrad ve dvou: O | H | H | D2
+Hnutí odporu: B | J H | H P | D2
+Noví obyvatelé: 0 B | K U | H | UL
+Nové úkoly: 0 K | V J | H | UL
+Odměna za první bitvu: O | K H | H | UL
+Modul Čaj a sušenky: 0 | K J | H | UL
+Zkažená kovárna: O | Z U | H | UL
+Žetony za 10 úlomků: 0 | U | S | UL
+Příprava Úlomků šílenství: 0 | K V Z | S | UL
+Kombinování částí: 0 | K | S | UL
+Kdy přidat Úlomky šílenství: 0 | K | S | UL
+Rozdávání úlomků: D B | U | H | UL

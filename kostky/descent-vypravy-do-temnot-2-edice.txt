@@ -1,0 +1,62 @@
+# Descent: Výpravy do temnot (2. edice): štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+P = Příprava hry
+H = Tah hrdiny
+U = Útok
+Z = Tah Pána záhub
+K = Cíl a kampaň
+
+## Čím: Co řeším
+A = Akce a pohyb
+D = Kostky a útok
+U = Únava a zranění
+K = Karty
+M = Mapa a úkol
+N = Nestvůry
+I = Aplikace
+
+## Kdo: Strana | Kdo
+H = Hrdinové
+P = Pán záhub
+
+## Rozšíření
+RL = Road to Legend a sólo
+RZ = Rozšíření v krabicích
+
+## Pravidla
+Úvod: H Z K | M | H P
+Pořadí a 2 akce: H | A | H
+Pořadí útoku: U | D | H P
+Hráči: P | M | H P
+Mapa: P | M | H P
+Příprava hrdiny: P | K | H
+Příprava Pána záhub: P | K N | P
+Velikost skupin nestvůr: P | N | P
+Akce hrdiny: H | A | H
+Pohyb: H | A | H
+Únava (fatigue): H | A U | H
+Hledání: H | A K | H
+Zbraň a cíl: U | D | H P
+Hod: U | D | H P
+Dostup: U | D | H P
+Náboje (surge ✦): U | D U | H P
+Zranění: U | D U | H P
+Stavy: U | U | H P
+Zkouška vlastnosti: H Z | D | H P
+Tah Pána záhub: Z | K N | P
+Akce nestvůry: Z | N A | P
+Vyřazený hrdina: Z | U K | H P
+Vstát: H | A U D | H
+2 hrdinové ve hře: H | A U | H
+Aplikace Road to Legend: P | I | H P | RL
+Střídání tahů: H Z | I N | H P | RL
+Co dělá aplikace: H Z | I N M D | H | RL
+Kampaně v aplikaci: P K | I M | H | RL
+Sólo s aplikací: P | I | H | RL
+Karty Pána záhub: Z | K I | P | RL
+Obsah rozšíření: P | M N | H P | RZ
+Velké krabice: P K | M N | H P | RZ
+Malé krabice: P K | M N | H P | RZ
+Míchání rozšíření: P K | N M | H P | RZ

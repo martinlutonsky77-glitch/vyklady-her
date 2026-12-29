@@ -135,46 +135,46 @@ Výklad na 15 minut. Styl: hrdinové proti Pánu záhub (overlordovi) → tah hr
 
 🔧 **0. Příprava stolu**
 
-- Hráči: **1 Pán záhub (overlord)** proti **1–4 hráčům za hrdiny**. Jediný hráč za hrdiny vede 2 hrdiny.
-- Mapa „Setkání 1“ (Encounter 1) podle knihy úkolů (Quest Guide).
-- **Hrdina:** karta hrdiny, povolání (class), startovní dovednosti a výbava.
-- **Pán záhub:** karty nestvůr, příprava úkolu, základní balíček 15 karet Pána záhub; lízne 1 kartu za každého hrdinu.
-- Velikost skupin nestvůr podle počtu hrdinů.
+- **Hráči:** Hraje **1 Pán záhub (overlord)** proti **1–4 hráčům za hrdiny**. Jediný hráč za hrdiny vede 2 hrdiny.
+- **Mapa:** Mapa „Setkání 1“ (Encounter 1) se skládá podle knihy úkolů (Quest Guide).
+- **Příprava hrdiny:** Hrdina má tyto věci: karta hrdiny, povolání (class), startovní dovednosti a výbava.
+- **Příprava Pána záhub:** Pro Pána záhub se chystají: karty nestvůr, příprava úkolu a základní balíček 15 karet Pána záhub; lízne 1 kartu za každého hrdinu.
+- **Velikost skupin nestvůr:** Velikost skupin nestvůr se řídí podle počtu hrdinů.
 
 **1. Úvod**
 
-🗣️ „Hrdinové spolupracují, jeden hráč je Pán záhub a hraje proti nim. Každý úkol má vlastní cíle pro obě strany – vyhraje, kdo svůj splní dřív. Nejdřív hrají všichni hrdinové, pak Pán záhub.“
+- **Úvod:** 🗣️ „Hrdinové spolupracují, jeden hráč je Pán záhub a hraje proti nim. Každý úkol má vlastní cíle pro obě strany – vyhraje, kdo svůj splní dřív. Nejdřív hrají všichni hrdinové, pak Pán záhub.“
 
 **2. Tah hrdiny (blok 1)**
 
-- Hrdinové hrají **po jednom v pořadí, na kterém se dohodnou**. Každý má **2 akce**, i stejné dvakrát.
-- **Akce:** pohyb, útok, použití dovednosti (➜), odpočinek, hledání, vstát, oživit hrdinu, otevřít/zavřít dveře, zvláštní akce.
-- **Pohyb:** body pohybu = rychlost (Speed); voda stojí 2. Diagonálně i přes spojence. Pohyb jde přerušit jinou akcí.
-- **Únava (fatigue):** za každý vzatý žeton únavy +1 bod pohybu, až do výdrže (Stamina). **Odpočinek** smaže všechnu únavu na konci tahu.
-- **Hledání:** stojíš na žetonu hledání nebo vedle něj → lízni kartu hledání.
+- **Pořadí a 2 akce:** Hrdinové hrají **po jednom v pořadí, na kterém se dohodnou**. Každý hrdina má **2 akce**, i stejné dvakrát.
+- **Akce hrdiny:** Na výběr je: pohyb, útok, použití dovednosti (➜), odpočinek, hledání, vstát, oživit hrdinu, otevřít/zavřít dveře, zvláštní akce.
+- **Pohyb:** Body pohybu se rovnají rychlosti (Speed); voda stojí 2. Pohybovat se smíš diagonálně i přes spojence. Pohyb jde přerušit jinou akcí.
+- **Únava (fatigue):** Za každý vzatý žeton únavy máš +1 bod pohybu, až do výdrže (Stamina). **Odpočinek** smaže všechnu únavu na konci tahu.
+- **Hledání:** Když stojíš na žetonu hledání nebo vedle něj, lízni kartu hledání.
 
 ⏸️ *Pauza na otázky.*
 
 **3. Útok (blok 2)**
 
-1. **Zbraň a cíl:** na blízko sousední pole (se schopností Reach až 2 pole), na dálku cokoli v přímé viditelnosti.
-2. **Hod:** útočník hází útočné kostky, obránce obranné. **X na modré kostce = minutí.**
-3. **Dostup:** součet čísel dostupu musí být aspoň vzdálenost k cíli.
-4. **Náboje (surge ✦):** každý ✦ jednou na schopnost; nevyužitý ✦ smaže hrdinovi 1 únavu.
-5. **Zranění:** každý štít 🛡 ruší jedno srdce ♥; zbytek jsou žetony zranění.
+1. **Zbraň a cíl:** Na blízko útočíš na sousední pole (se schopností Reach až 2 pole), na dálku na cokoli v přímé viditelnosti.
+2. **Hod:** Útočník hází útočné kostky, obránce obranné. **X na modré kostce znamená minutí.**
+3. **Dostup:** Součet čísel dostupu musí být aspoň vzdálenost k cíli.
+4. **Náboje (surge ✦):** Každý ✦ použiješ jednou na schopnost; nevyužitý ✦ smaže hrdinovi 1 únavu.
+5. **Zranění:** Každý štít 🛡 ruší jedno srdce ♥; zbytek jsou žetony zranění.
 
-- **Stavy** (otrávení, nemoc, znehybnění, omráčení) platí, jen když po obraně zbude aspoň 1 ♥.
-- **Zkouška vlastnosti** (síla, znalost, vůle, vnímání): hoď šedou a černou obrannou kostkou; počet 🛡 ≤ hodnota vlastnosti = úspěch.
+- **Stavy:** Stavy (otrávení, nemoc, znehybnění, omráčení) platí, jen když po obraně zbude aspoň 1 ♥.
+- **Zkouška vlastnosti:** Při zkoušce vlastnosti (síla, znalost, vůle, vnímání) hoď šedou a černou obrannou kostkou; počet 🛡 ≤ hodnota vlastnosti = úspěch.
 
 ⏸️ *Pauza na otázky.*
 
 **4. Pán záhub a vyřazení (blok 3)**
 
-- **Tah Pána záhub:** lízne 1 kartu, zahraje karty „na začátku tahu“, aktivuje **každou** skupinu nestvůr.
-- Nestvůra: **až 2 akce, ale jen 1 útok** za aktivaci.
-- **Vyřazený hrdina:** únava na maximum, figurka pryč, na její místo žeton hrdiny; Pán záhub lízne kartu.
-- **Vstát:** celý tah – hod 2 červenými kostkami, vyléčíš tolik zranění, kolik padne ♥, a tolik únavy, kolik padne ✦. Spoluhráč ho může **oživit** akcí ze sousedního pole.
-- **2 hrdinové ve hře:** každý má za tah 1 útok zdarma, nebo vyléčí 2 ♥.
+- **Tah Pána záhub:** Pán záhub lízne 1 kartu, zahraje karty „na začátku tahu“ a aktivuje **každou** skupinu nestvůr.
+- **Akce nestvůry:** Nestvůra má **až 2 akce, ale jen 1 útok** za aktivaci.
+- **Vyřazený hrdina:** Vyřazenému hrdinovi jde únava na maximum, figurka pryč a na její místo žeton hrdiny; Pán záhub lízne kartu.
+- **Vstát:** Vstát stojí celý tah a je k tomu hod 2 červenými kostkami: vyléčíš tolik zranění, kolik padne ♥, a tolik únavy, kolik padne ✦. Spoluhráč může vyřazeného hrdinu **oživit** akcí ze sousedního pole.
+- **2 hrdinové ve hře:** Když jsou ve hře 2 hrdinové, má každý za tah 1 útok zdarma, nebo vyléčí 2 ♥.
 
 ⏸️ *Pauza na otázky.*
 
@@ -195,21 +195,21 @@ Výklad na 15 minut. Styl: hrdinové proti Pánu záhub (overlordovi) → tah hr
 
 [[obrázek descent-vypravy-do-temnot-2-edice-2: Útok krok za krokem · dvě kontroly, pak náboje a štíty]]
 
-Nejdřív dvě kontroly, které útok shodí na nulu; teprve pak náboje a štíty proti srdcím.
+- **Pořadí útoku:** Nejdřív se udělají dvě kontroly, které mohou útok shodit na nulu; teprve pak se řeší náboje a štíty proti srdcím.
 
 ## Rozšíření
 
-🔧 Základ máš česky, rozšíření anglicky nebo počeštěná. Hlavní pravidla tahu a útoku se nemění; rozšíření přinášejí hrdiny, povolání, nestvůry, mapy a kampaně.
+- **Obsah rozšíření:** Hlavní pravidla tahu a útoku se nemění; rozšíření přinášejí hrdiny, povolání, nestvůry, mapy a kampaně.
 
-- **Velké krabice** (např. Labyrinth of Ruin, Shadow of Nerekhall, Mists of Bilehall): nová kampaň, hrdinové, nestvůry, díly mapy, někdy nová pravidla. ❓ Které máš a jejich zvláštní pravidla ověř v krabicích **\[ověřit\]**.
-- **Malé krabice** (např. Lair of the Wyrm, Manor of Ravens, The Trollfens, The Chains That Rust): kratší kampaň nebo úkoly, pár hrdinů a nestvůr. ❓ Ověř obsah **\[ověřit\]**.
-- 💡 Napovídej: hrdiny a nestvůry z rozšíření můžete míchat do jakékoli kampaně; kampaň hrajte celou z jedné krabice.
+- **Velké krabice:** Velké krabice (např. Labyrinth of Ruin, Shadow of Nerekhall, Mists of Bilehall) obsahují: nová kampaň, hrdinové, nestvůry, díly mapy, někdy nová pravidla. ❓ Zvláštní pravidla ověř v krabicích **\[ověřit\]**.
+- **Malé krabice:** Malé krabice (např. Lair of the Wyrm, Manor of Ravens, The Trollfens, The Chains That Rust) obsahují: kratší kampaň nebo úkoly, pár hrdinů a nestvůr. ❓ Ověř obsah **\[ověřit\]**.
+- **Míchání rozšíření:** 💡 Napovídej: hrdiny a nestvůry z rozšíření můžete míchat do jakékoli kampaně; kampaň hrajte celou z jedné krabice.
 
 ## Sólo a kooperace: Road to Legend
 
-- **Road to Legend** je bezplatná aplikace, která **nahradí Pána záhub** – všichni hrají za hrdiny, sólo i ve více lidech.
-- **Hlavní změna:** tahy se **střídají** – hrdina, skupina nestvůr, další hrdina… (ve standardní hře hrají nejdřív všichni hrdinové).
-- Aplikace odkrývá mapu, řídí nestvůry a hlídá cíle; ty házíš kostkami a hraješ hrdiny.
+- **Aplikace Road to Legend:** **Road to Legend** je bezplatná aplikace, která **nahradí Pána záhub** – všichni hrají za hrdiny, sólo i ve více lidech.
+- **Střídání tahů:** Hlavní změna s aplikací Road to Legend: tahy se **střídají** – hrdina, skupina nestvůr, další hrdina… (ve standardní hře hrají nejdřív všichni hrdinové).
+- **Co dělá aplikace:** Aplikace odkrývá mapu, řídí nestvůry a hlídá cíle; ty házíš kostkami a hraješ hrdiny.
 - **Kampaně v aplikaci:** Rise of All Goblins (úvodní, 4 úkoly), Kindred Fire, Nerekhall: Seeds of Corruption, Embers of Dread, krátké Trials of Frostgate a náhodné The Delve (asi 2 hodiny).
-- Sólo: veď aspoň 2 hrdiny. ❓ Minimální počet hrdinů a podporovaná rozšíření ověř v aplikaci **\[ověřit\]**.
-- 🔴 **Častá chyba:** hrát s aplikací karty Pána záhub – jeho balíček se nepoužívá.
+- **Sólo s aplikací:** Když hraješ sólo, veď aspoň 2 hrdiny. ❓ Minimální počet hrdinů a podporovaná rozšíření ověř v aplikaci **\[ověřit\]**.
+- **Karty Pána záhub:** 🔴 **Častá chyba:** hrát s aplikací karty Pána záhub – jeho balíček se nepoužívá.

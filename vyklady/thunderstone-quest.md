@@ -150,37 +150,38 @@ Výklad na 10–12 minut. Styl: cíl (body z karet a XP, tj. zkušeností) → t
 
 🔧 **0. Příprava stolu**
 
-- Podle dobrodružství z Knihy questů: 4 hromádky hrdinů (klerik, bojovník, zloděj, čaroděj; úroveň 1 navrch), Marketplace – trh (2 hromádky předmětů, kouzel a zbraní + 2 „libovolné“).
-- **Dungeon:** 7 místností – po 2 na úrovních 1–3 a Wilderness (divočina). 3 skupiny monster po 10 kartách, do každé místnosti 2 náhodná monstra.
-- **Guardian Keys (klíče strážce):** Guardian Keys s 1, 2 a 3 klíči zamíchej do tří balíčků monster. Guardian lícem dolů do Wilderness.
-- Každý: 6 karet Adventurer (dobrodruh), 2 lucerny, 2 Thunderstone Shards (úlomky Hromokamu), 2 dýky; 6 karet do ruky. Iron Rations (železné dávky): 1. hráč 0, 2. hráč 1, 3. hráč 2, 4. hráč 3.
+- **Hromádky a trh:** Podle dobrodružství z Knihy questů připravte 4 hromádky hrdinů (klerik, bojovník, zloděj, čaroděj; úroveň 1 navrch) a Marketplace – trh (2 hromádky předmětů, kouzel a zbraní + 2 „libovolné“).
+- **Stavba Dungeonu:** Dungeon má 7 místností – po 2 na úrovních 1–3 a Wilderness (divočina). Použijte 3 skupiny monster po 10 kartách a do každé místnosti dejte 2 náhodná monstra.
+- **Příprava Guardian Keys:** Guardian Keys (klíče strážce) s 1, 2 a 3 klíči zamíchej do tří balíčků monster. Guardian patří lícem dolů do Wilderness.
+- **Výbava hráče:** Každý hráč dostane 6 karet Adventurer (dobrodruh), 2 lucerny, 2 Thunderstone Shards (úlomky Hromokamu) a 2 dýky a lízne si 6 karet do ruky.
+- **Iron Rations na začátku:** Iron Rations (železné dávky) dostane 1. hráč 0, 2. hráč 1, 3. hráč 2 a 4. hráč 3.
 
 **1. Úvod**
 
-🗣️ „Každý má svůj balíček a hrdinu-figurku. Ve Village (vesnici) kupujete hrdiny, zbraně a kouzla, v Dungeonu (kobce) s nimi bojujete proti monstrům. Kdo nasbírá nejvíc bodů z karet a XP (zkušeností), vyhrává.“
+- **Úvod:** 🗣️ „Každý má svůj balíček a hrdinu-figurku. Ve Village (vesnici) kupujete hrdiny, zbraně a kouzla, v Dungeonu (kobce) s nimi bojujete proti monstrům. Kdo nasbírá nejvíc bodů z karet a XP (zkušeností), vyhrává.“
 
 **2. Cíl a konec (blok 1)**
 
 - **Body:** body na kartách v balíčku (poražená monstra, poklady) + splněné Side Quests (vedlejší úkoly) + **1 bod za každé XP**.
 - **Konec:** najdou se **4 Guardian Keys** → Guardian se vyvolá. Pak každý lízne 6 karet, 4 odhodí a má poslední tah (za souboj s Guardianem získá XP ve výši poloviny svého útoku).
-- Remíza: víc Wounds, pak víc pokladů a legendárních karet.
+- **Remíza na konci:** Při remíze vyhrává ten, kdo má víc Wounds (opravdu víc zranění, žetony i karty dohromady), potom ten, kdo má v balíčku víc pokladů a legendárních karet. Když je shoda i tam, o vítězství se dělíte.
 
 ⏸️ *Pauza na otázky.*
 
 **3. Tah: Village, nebo Dungeon (blok 2)**
 
-- **Village:** odhal ruku → schopnosti Village a výbavy → sečti zlato a **kup 1 kartu** → vyléč 1 Wound, tj. zranění (Chrám +1) → za XP vylepši 1 hrdinu (cena = úroveň + 2).
-- **Dungeon:** odhal ruku → schopnosti Dungeonu, zbraně hrdinům, žetony výbavy → **Light a pohyb** (potřeby Light všech místností, do kterých vstoupíš, se sčítají) → **souboj** s monstrem v cílové místnosti → odměny.
+- **Tah ve Village:** odhal ruku → schopnosti Village a výbavy → sečti zlato a **kup 1 kartu** → vyléč 1 Wound, tj. zranění (v Chrámu, The Temple, o 1 navíc) → za XP vylepši 1 hrdinu (cena = úroveň + 2).
+- **Tah v Dungeonu:** odhal ruku → schopnosti Dungeonu, zbraně hrdinům, žetony výbavy → **Light a pohyb** (potřeby Light všech místností, do kterých vstoupíš, se sčítají) → **souboj** s monstrem v cílové místnosti → odměny.
 - **Konec tahu:** odhoď ruku a lízni tolik karet, **kolik máš životů**. Neutracené zlato propadá.
 
 ⏸️ *Pauza na otázky.*
 
 **4. Souboj a zranění (blok 3)**
 
-- **Souboj:** schopnosti „před bitvou“ → zbroj a magická odolnost → tvůj útok proti životům monstra. **Remíza = vyhráváš.** Pak Wounds a schopnosti „po bitvě“.
-- **Výhra:** XP a odměny, monstrum jde do tvého balíčku (body), místnost se doplní. Za tah jen **1 Guardian Key**.
-- **Životy:** 6, každý Wound −1 → méně karet do ruky.
-- **Výbava:** Iron Rations 2 zlata, lucerna 3, lektvar 4. Poklad v Obchodě tajemných divů za 10 zlata.
+- **Souboj:** schopnosti „před bitvou“ → zbroj a magická odolnost → tvůj útok proti životům monstra. **Remíza = vyhráváš.** Potom se vyřeší Wounds a schopnosti „po bitvě“.
+- **Výhra v souboji:** Získáš XP a odměny, monstrum jde do tvého balíčku (body) a místnost se doplní. Za jeden tah lze získat jen **1 Guardian Key**.
+- **Životy:** Máš 6 životů. Každý Wound ubere 1 život, takže lízneš méně karet do ruky.
+- **Ceny výbavy:** Iron Rations stojí 2 zlata, lucerna 3 a lektvar 4. Poklad v Obchodě tajemných divů stojí 10 zlata.
 
 ⏸️ *Pauza na otázky.*
 
@@ -203,38 +204,39 @@ Výklad na 10–12 minut. Styl: cíl (body z karet a XP, tj. zkušeností) → t
 
 [[obrázek thunderstone-quest-2: Tah: Village nebo Dungeon · konec hry]]
 
-Každý tah jedna volba; po čtvrtém Guardian Key přijde Guardian a konec.
+- **Přehled tahu:** V každém tahu si zvolíš jednu ze dvou možností, Village, nebo Dungeon; po čtvrtém Guardian Key přijde Guardian a konec hry.
 
 ## Rozšíření
 
-🔧 Questy přinášejí nové karty do trhu, monstra, místnosti a Guardiany – vždy podle dobrodružství v Knize questů. Základní pravidla tahu se nemění.
+- **Questy:** 🔧 Questy přinášejí nové karty do trhu, monstra, místnosti a Guardiany – vždy podle dobrodružství v Knize questů. Základní pravidla tahu se nemění.
 
 **Barricades (Barikády)**
 
-- **Kooperativní a sólový režim** + desky a startovní balíčky pro 5. a 6. hráče. Potřebuje základní hru.
-- Na každé z 5 míst Village může stát **Barricade** (za 10 zlata, zelená strana = aktivní); vydrží jeden útok.
-- Na začátku tahu se hází **kostkami Guardiana** (jejich počet roste, později až 7) – určují, kolik monster útočí na Village a kdy Guardian použije schopnosti.
-- Zasáhne-li monstrum místo ve Village, dostane místo žeton zničení. **Prohra:** Village zničena.
-- **Výhra:** porazit Guardiana několikrát (např. 3×; podle počtu hráčů a Guardiana).
-- **Prestižní povolání:** deska vedle hráče; XP dej buď do povolání, nebo do hrdiny.
-- **Postup kola:** všichni hrají současně. 1. Příprava: hod kostkami Guardiana, domluva a rozmístění figurek. 2. Kdo chce, odehraje fázi Village. 3. Kdo chce, odehraje fázi Dungeon (v jednom kole tedy smíš obojí). 4. Monstra útočí na Village, dohrají se efekty, odhodí se a líznou nové ruce, žeton hrozby postoupí o 1 a až teď se doplní monstra v Dungeonu.
+- **Obsah Barricades:** Barricades (Barikády) přidávají **kooperativní a sólový režim** a také desky a startovní balíčky pro 5. a 6. hráče. Potřebují základní hru.
+- **Stavba Barricade:** Na každé z 5 míst Village může stát **Barricade** (za 10 zlata, zelená strana = aktivní); Barricade vydrží jeden útok.
+- **Kostky Guardiana:** V Barricades se na začátku tahu hází **kostkami Guardiana** (jejich počet roste, později až 7) – určují, kolik monster útočí na Village a kdy Guardian použije schopnosti.
+- **Zničení místa:** Zasáhne-li monstrum místo ve Village, dostane místo žeton zničení.
+- **Prohra s Barricades:** **Prohra** nastane, když je Village zničena.
+- **Výhra s Barricades:** K výhře je potřeba porazit Guardiana několikrát (např. 3×; podle počtu hráčů a Guardiana).
+- **Povolání v Barricades:** Prestižní povolání je deska vedle hráče; XP dej buď do povolání, nebo do hrdiny.
+- **Kolo v Barricades:** V Barricades všichni hrají současně. 1. Příprava: hod kostkami Guardiana, domluva a rozmístění figurek. 2. Kdo chce, odehraje fázi Village. 3. Kdo chce, odehraje fázi Dungeon (v jednom kole tedy smíš obojí). 4. Monstra útočí na Village, dohrají se efekty, odhodí se a líznou nové ruce, žeton hrozby postoupí o 1 a až teď se doplní monstra v Dungeonu.
 
 **Ripples in Time (Quest 5)**
 
-- Epilog příběhu z Knihy questů: noví hrdinové, předměty, kouzla, zbraně, monstra, Guardian, místnosti a 2 poklady. Z nových komponent brožura popisuje jen desky prestižních povolání, legendární hrdiny a Guardiana; žádné nové klíčové slovo v nich nezavádí.
+- **Ripples in Time (Quest 5):** Ripples in Time je epilog příběhu z Knihy questů. Obsahuje tyto komponenty: noví hrdinové, předměty, kouzla, zbraně, monstra, Guardian, místnosti a 2 poklady. Z nových komponent brožura popisuje jen desky prestižních povolání, legendární hrdiny a Guardiana; žádné nové klíčové slovo v nich nezavádí.
 
 **Frozen in Time (Quest 7)**
 
-- **Frostbite (omrzliny):** modré žetony Wound, které snižují životy jako běžné Wounds, ale vyléčit je jde jen za surovinu (i ve Village).
-- **Prestižní povolání** (např. Lovec pokladů): stupně postupně, každý za cenu; v kompetitivní hře se vybírá v kroku přípravy 11b.
-- **Legendární hrdinové:** silnější verze, na spodek hromádek; vylepšení obvykle za úroveň + 2.
-- Nové skupiny monster, 6 místností, Side Quests a Guardian **Orgrum Coldthunder** pro Barricades.
+- **Frostbite (omrzliny) ve Frozen in Time:** Frostbite jsou modré žetony Wound, které snižují životy jako běžné Wounds, ale vyléčit je jde jen za surovinu (i ve Village).
+- **Povolání ve Frozen in Time:** Prestižní povolání (např. Lovec pokladů) mají stupně, které se získávají postupně, každý za cenu; v kompetitivní hře se povolání vybírá při přípravě hry.
+- **Legendární hrdinové:** Legendární hrdinové jsou silnější verze hrdinů a dávají se na spodek hromádek; vylepšení je obvykle za úroveň + 2.
+- **Novinky ve Frozen in Time:** Frozen in Time přináší: nové skupiny monster, 6 místností, Side Quests a Guardian **Orgrum Coldthunder** pro Barricades.
 
 ## Sólo hra
 
-- Základní hra je pro **2–4 hráče** a sólo nemá. Sólo i kooperace jsou v **Barricades**.
-- Sólo = jeden hrdina brání Village: vyrážíš do Dungeonu, abys monstra porazil dřív, než dorazí k Village, a stavíš Barricades.
-- Cíl: porazit Guardiana tolikrát, kolik určí pravidla (v recenzi sólo 3×), než padne Village.
-- 💡 Napovídej: XP nedávej jen do hrdinů – prestižní povolání v sólu hodně pomáhá.
-- 🔴 **Častá chyba:** zapomenout na Barricades – 10 zlata za Barricade se často vyplatí víc než další karta.
+- **Kde je sólo:** Základní hra je pro **2–4 hráče** a sólo nemá. Sólo i kooperace jsou v **Barricades**.
+- **Sólo hrdina:** Sólo znamená, že jeden hrdina brání Village: vyrážíš do Dungeonu, abys monstra porazil dřív, než dorazí k Village, a stavíš Barricades.
+- **Cíl sóla:** porazit Guardiana tolikrát, kolik určí pravidla (např. 3×), než padne Village.
+- **XP v sólu:** 💡 Napovídej: XP nedávej jen do hrdinů – prestižní povolání v sólu hodně pomáhá.
+- **Zapomenuté Barricades:** 🔴 **Častá chyba:** zapomenout na Barricades – 10 zlata za Barricade se často vyplatí víc než další karta.
 - **Sólo úpravy v přípravě:** ve Village jen 2 hromádky hrdinů a 4 hromádky trhu. Side Quests (vedlejší úkoly) se v Barricades nepoužívají, Guild Sponsorships (podpora cechu) jsou volitelné a hru usnadní.

@@ -1,0 +1,70 @@
+# Hledání ztraceného druhu: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+P = Příprava hry
+A = Tah a akce
+V = Vedoucí expedice
+K = Konec hry
+
+## Čím: Co řeším
+C = Počítadlo času
+O = Ostrov a zvířata
+D = Ztracený druh
+A = Akce a průzkumy
+Z = Pozorování
+M = Karty a městečko
+B = Body
+
+## Kdo: Kdo hraje | Kdo
+H = Hráč
+A = Aplikace
+T = Soupeřka Tini
+
+## Rozšíření
+SO = Sólo
+
+## Pravidla
+Úvod: A K | O D B | H
+Ostrov: P A | O | H
+Body: K | B Z D | H
+Pořadí na počítadle: A | C | H
+Čas jako měna: A | C Z B | H
+Shrnutí tahu: A V | C A Z D | H
+Zvířata v území: A | O | H
+Lori: A | O | H
+Vačnatci: A | O | H
+Ropuchy: A | O | H
+Krajta: A | O | H
+Ztracený druh: A | O D | H
+Falešné prázdno: A | D A | H A
+Ostrov a karta druhu: P | O D | H
+Žetony a vedoucí: P | C M | H
+Výbava hráče: P | C Z M | H
+Aplikace: P | A | H A
+Akce a jejich čas: A | A C | H
+Posun vědce: A | C | H
+Návštěva městečka (1): A | A M C | H A
+Průzkum na člunu (2): A | A O | H A
+Pěší průzkum (3): A | A O | H A
+Fotopast (4): A | A O | H A
+Najdi ztracený druh (5): A | A D | H A
+Karty výpomoci: A K | M | H
+Začátek v městečku: A | A M | H
+Člun a pobřeží: A | A O | H
+Vedoucí expedice: V | C | H
+Pole městeček: V | M | H
+Pole fotopasti: V | A | H
+Konference: V | D | H A
+Pole pozorování: V | Z O | H
+Potvrzení pozorování: V | Z B C | H A
+Potvrzené území: V | Z | H
+Nalezení druhu: K | D C | H
+Poslední šance: K | Z D B | H
+Závěrečné sčítání: K | B Z | H A
+Remíza: K | B D | H
+Soupeřka Tini: P A | A | T A | SO
+Příprava sóla: P | C Z | H T A | SO
+Tah Tini: A | C M | T A | SO
+Pozorování v sólu: V | Z | H T A | SO
+Konec sóla: K | B M | T | SO

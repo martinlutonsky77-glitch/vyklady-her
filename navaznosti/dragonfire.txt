@@ -1,0 +1,73 @@
+# Dragonfire: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra
+Téma hry: –
+Příběh: –
+Výhra: Téma hry
+Prohra: Výhra
+Kolo: Výhra
+Shrnutí kola: Kolo
+
+## Příprava
+Hrdinové: –
+Balíček: Hrdinové
+Market na stole = Market (trh): –
+Encounters (setkání): Hrdinové, Výhra
+Party Leader (vůdce družiny): Kolo
+Úroveň Dragonfire: Kolo
+
+## Tah hrdiny
+Začátek tahu: Kolo
+Hrát karty: Začátek tahu, Encounters (setkání)
+Zranění: Hrát karty
+Bezbarvé a dělené zranění: Zranění
+Zásah: Zranění
+Dobrat: Hrát karty
+Nákup na Market: Market na stole, Zranění
+Konec tahu: Zranění
+Ukázkový tah: Zranění, Zásah
+Schopnosti Encounters: Zranění
+Ikona plus: Zranění
+Save (záchrana): Encounters (setkání)
+
+## Zranění a Scenes
+Stun a Unconscious = Stun (omráčení) a Unconscious: Zásah, Prohra
+Lokace: Hrát karty
+Rozdělující lokace: Lokace
+Skill Check (zkouška): Hrát karty
+Konec Scene: Konec tahu
+Další Scene: Konec Scene, Úroveň Dragonfire
+Kampaň: Výhra
+Koloběh hry: Zranění, Nákup na Market
+
+## Sólo
+Sólo: Hrdinové
+Dva nebo tři hrdinové: Hrdinové, Úroveň Dragonfire
+
+## Rozšíření obecně
+Rozšíření obecně: Kolo
+Kdy zapojit rozšíření: Rozšíření obecně
+
+## Character Pack
+Vydané Character Packs: Rozšíření obecně
+Heroes of the Sword Coast: Vydané Character Packs
+Heroes of the Wild: Vydané Character Packs
+Obsah Character Packu: Rozšíření obecně, Hrdinové
+Povolání a třídy = Která povolání patří do které třídy (Class Type): Obsah Character Packu
+Zapojení Character Packu: Obsah Character Packu, Balíček
+Kdy použít Character Pack: Zapojení Character Packu
+Jen Character Packs = Jen s Character Packs (bez Adventure Packs): Zapojení Character Packu, Market na stole
+
+## Adventure Pack
+Obsah Adventure Packu: Rozšíření obecně
+Encounters z rozšíření: Obsah Adventure Packu, Encounters (setkání)
+Market s rozšířením: Obsah Adventure Packu, Market na stole
+Úroveň dobrodružství: Obsah Adventure Packu, Kampaň
+
+## Campaign Box a předměty
+Obsah Campaign Boxu: Rozšíření obecně, Kampaň
+Kdy zapojit Campaign Box: Obsah Campaign Boxu
+Magic Item Deck: Kampaň

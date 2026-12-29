@@ -159,50 +159,52 @@ Oct 28, 2026 · @Promens
 
 ### 1. O čem hra je
 
-🗣️ „Jste velitelé frakcí Říše divů. Na **čajovém dýchánku** (Tea Party) sbíráte karty: přívržence, spojence a hrady. Pak ve **fázi války** bojujete v 5 oblastech tahem žetonů ze sáčku. Hrajete 3 kola, vyhrává, kdo má nejvíc vítězných bodů (VB).“
+- **Cíl a průběh kola:** 🗣️ „Jste velitelé frakcí Říše divů. Na **čajovém dýchánku** (Tea Party) sbíráte karty: přívržence, spojence a hrady. Pak ve **fázi války** bojujete v 5 oblastech tahem žetonů ze sáčku. Hrajete 3 kola, vyhrává, kdo má nejvíc vítězných bodů (VB).“
 
 ### 2. Čajový dýchánek
 
-- Na tahu posunete velitele po směru hodin na volnou židli s kartou a vezmete její odměny. Získané přívržence dáte do jedné oblasti.
-- Kdo projde **čelem stolu**, zastaví se, hodí kostkou úlomků, vezme si tolik úlomků šílenství, kolik padlo, a doplní prázdná místa karet.
-- Se **4 kartami** (ve 2 hráčích 5) odcházíte: velitele postavíte do jedné z 5 oblastí.
-- Konec dýchánku: každý dostane 1 žeton šílenství do sáčku. Kdo má **nejvíc úlomků**, dostane ještě 1 a polovinu úlomků odhodí.
+- **Tah na dýchánku:** Na svém tahu na čajovém dýchánku posunete velitele po směru hodin na volnou židli s kartou a vezmete odměny té karty. Získané přívržence dáte do jedné oblasti.
+- **Čelo stolu:** Kdo projde **čelem stolu**, zastaví se, hodí kostkou úlomků, vezme si tolik úlomků šílenství, kolik padlo, a doplní karty na prázdná místa.
+- **Odchod od stolu:** Jakmile máte **4 karty** (ve 2 hráčích 5), odcházíte od stolu: velitele postavíte do jedné z 5 oblastí.
+- **Konec dýchánku:** Na konci čajového dýchánku každý dostane 1 žeton šílenství do sáčku. Kdo má **nejvíc úlomků**, dostane ještě 1 žeton šílenství a polovinu úlomků odhodí.
 
 | Odměna karty | Co dá |
 | --- | --- |
-| Přívrženci (Supporters) | figurky do oblasti; dávají životy, ne sílu |
-| Spojenec (Ally chip) | nový žeton do sáčku |
-| Hrad (Castle) | do oblasti bez vašeho hradu; +2 síla v bitvě |
-| Síla velitele | +1, max. 6 |
-| Obyvatel Říše divů | figurka do oblasti, nebo 2 žetony předmětů |
-| Úkol (Quest) | táhnete 1, nebo 2 a 1 odhodíte |
+| **Přívrženci** (Supporters) | figurky do oblasti; přívrženci dávají životy, ne sílu |
+| **Spojenec** (Ally chip) | nový žeton do sáčku |
+| **Hrad** (Castle) | postavíte ho do oblasti bez vašeho hradu; v bitvě za něj máte +2 síla |
+| **Síla velitele** | síla velitele se zvýší o 1 (+1, max. 6) |
+| **Obyvatel Říše divů** | dostanete figurku do oblasti, nebo 2 žetony předmětů |
+| **Úkol** (Quest) | táhnete 1 úkol, nebo táhnete 2 a 1 odhodíte |
 
 ### 3. Fáze války
 
-1. **Počáteční síla:** síla velitele + obyvatelé v oblasti + 2 za váš hrad tam.
-2. Oblasti se vyhodnocují po směru hodin od figurky první bitvy. Bojuje každý, kdo tam má aspoň 1 jednotku.
-3. Všichni zároveň tahají žetony ze sáčku: síla žetonu posune ukazatel na bojové stupnici.
-4. **Žeton šílenství** nepřidá nic, jde na stupnici šílenství a ztrácíte tolik jednotek, kolik ukazuje.
-5. Bez jednotek = **přestřelení** (bust): síla 0, konec. Od druhého tahu se můžete **zastavit**.
-6. Bitva končí, když všichni přestřelili nebo skončili, někdo dosáhl 25, nebo zbývá jediný aktivní hráč a je ve vedení.
+1. **Počáteční síla:** Do bitvy v oblasti začínáte se silou velitele, k ní přičtete obyvatele v té oblasti a 2 za váš hrad tam.
+2. **Pořadí bitev:** Oblasti se vyhodnocují po směru hodin od figurky první bitvy. Bojuje každý, kdo tam má aspoň 1 jednotku.
+3. **Tah žetonů:** Všichni bojující zároveň tahají žetony ze sáčku: síla žetonu posune ukazatel na bojové stupnici.
+4. **Žeton šílenství:** Vytažený žeton šílenství nepřidá nic, jde na stupnici šílenství a ztrácíte tolik jednotek, kolik ukazuje.
+5. **Přestřelení a zastavení:** Když vám nezbude žádná jednotka, nastává **přestřelení** (bust): vaše síla je 0 a v bitvě je pro vás konec. Od druhého tahu se můžete **zastavit**.
+6. **Konec bitvy:** Bitva končí, když všichni přestřelili nebo skončili, někdo dosáhl 25, nebo zbývá jediný aktivní hráč a je ve vedení.
 
-🔴 **Častá chyba:** počítat přívržence do síly. Jsou to jen „životy“, které šílenství ubírá.
+- **Přívrženci nejsou síla:** 🔴 **Častá chyba:** počítat přívržence do síly. Přívrženci jsou jen „životy“, které šílenství ubírá.
 
-🔴 **Častá chyba:** zastavit se hned po prvním žetonu. Zastavit jde až od druhého tahu.
+- **Brzké zastavení:** 🔴 **Častá chyba:** chtít se zastavit hned po prvním žetonu. Zastavit se jde až od druhého tahu.
 
 ### 4. Odměny za bitvu
 
-- **Vítěz:** VB oblasti pro aktuální kolo + hrad, pokud tam ještě není.
-- **Druhý:** polovina VB.
-- Shoda na 1. místě: každý si vybere VB, nebo hrad; druhý nedostane nic.
-- **Kovárna (Forge):** vylepšíte sáček jednou za každý aktivní žeton kovárny + jednou, končíte-li na symbolu kovárny.
-- **Sázky** (od 3 hráčů): kdo v oblasti nebojuje, může vsadit na vítěze. Správně = slabý spojenec, špatně = 1 úlomek.
+- **Vítěz:** Vítěz bitvy získá VB oblasti pro aktuální kolo a k tomu v oblasti hrad, pokud tam jeho hrad ještě není.
+- **Druhý:** Druhému v bitvě patří polovina VB oblasti.
+- **Shoda na prvním místě:** Při shodě na 1. místě v bitvě si každý z nich vybere VB, nebo hrad; druhý nedostane nic.
+- **Kovárna (Forge):** V kovárně vylepšíte sáček jednou za každý aktivní žeton kovárny a ještě jednou, končíte-li na symbolu kovárny.
+- **Sázky:** Sázky se hrají od 3 hráčů. Kdo v oblasti nebojuje, může vsadit na vítěze. Správný tip znamená slabého spojence, špatný tip 1 úlomek.
 
 ### 5. Konec hry
 
-Hra končí po 3 kolech. Sečtěte VB ze stupnice + 3–6 VB za každý hrad (podle stupnice hradů) + úkoly (skutek 3, cíl 3, obojí bonus 3) **− 1 VB za každý úlomek**. Při shodě vyhrává, kdo má méně úlomků, pak kdo má víc jednotek.
+- **Konec hry:** Hra končí po 3 kolech.
+- **Závěrečné bodování:** Sečtěte VB ze stupnice, přičtěte 3–6 VB za každý hrad (podle stupnice hradů) a body za úkoly (skutek 3, cíl 3, obojí bonus 3) a odečtěte **1 VB za každý úlomek**.
+- **Shoda na konci:** Při shodě vyhrává, kdo má méně úlomků, pak kdo má víc jednotek.
 
-💡 Napovídej: „Úlomky jsou dluh: každý stojí na konci bod a na konci dýchánku může přinést šílenství.“
+- **Úlomky jsou dluh:** 💡 Napovídej: „Úlomky jsou dluh: každý stojí na konci bod a na konci dýchánku může přinést šílenství.“
 
 ⏸️ Pauza na otázky, pak první čajový dýchánek.
 
@@ -210,25 +212,28 @@ Hra končí po 3 kolech. Sečtěte VB ze stupnice + 3–6 VB za každý hrad (po
 
 [[obrázek wonderland-s-war-valka-v-risi-divu-2: bitva · tah žetonů ze sáčku]]
 
-Přívrženci sílu nepřidávají, ale chrání před přestřelením: čím víc jich v oblasti máte, tím déle můžete riskovat.
+- **Zásoba na riskování:** Přívrženci sílu nepřidávají, ale chrání před přestřelením: čím víc jich v oblasti máte, tím déle můžete riskovat.
 
 ## Úlomky šílenství (Shards of Madness)
 
 | Co přidává | Jak to hraje |
 | --- | --- |
-| 24 nových obyvatel Říše divů | silné efekty ve fázi války kolem získávání, rozdávání a odhazování úlomků, za cenu šílenství |
-| 10 úkolů | dva nové typy: skutek velitele (splníte ho v kterékoli oblasti, kde je na konci bitvy váš velitel) a úkol s dvojitým skutkem (dva skutky bez cílů, v libovolném pořadí; každý za 3 VB a za oba ještě 3 VB) |
-| Odměna za první bitvu | oboustranná karta: vítěz první bitvy v každém kole získá odměnu z horní strany; při remíze ani když všichni přestřelí ji nedostane nikdo |
-| Modul **Čaj a sušenky** (12 karet) | asymetrický začátek: každý začíná s jiným obyvatelem a bonusem |
-| Zkažená kovárna (Corrupted Forge) | nahradí kartu kovárny: při kování můžete získat 1 úlomek a ukovat vyčerpaný žeton místo aktivního (platí pro žetony kovárny i pro pole kovárny na bojové stupnici) |
-| 8 žetonů úlomků s hodnotou 10 | pro velké hromady úlomků |
+| **24 nových obyvatel Říše divů** | noví obyvatelé mají silné efekty ve fázi války kolem získávání, rozdávání a odhazování úlomků, za cenu šílenství |
+| **10 úkolů** | přibývají dva nové typy úkolů: skutek velitele (splníte ho v kterékoli oblasti, kde je na konci bitvy váš velitel) a úkol s dvojitým skutkem (dva skutky bez cílů, v libovolném pořadí; každý za 3 VB a za oba ještě 3 VB) |
+| **Odměna za první bitvu** | oboustranná karta: vítěz první bitvy v každém kole získá odměnu z horní strany; ani při remíze, ani když všichni přestřelí, ji nedostane nikdo |
+| **Modul Čaj a sušenky** (12 karet) | asymetrický začátek: každý začíná s jiným obyvatelem a bonusem |
+| **Zkažená kovárna** (Corrupted Forge) | nahradí kartu kovárny: při kování můžete získat 1 úlomek a ukovat vyčerpaný žeton místo aktivního (platí pro žetony kovárny i pro pole kovárny na bojové stupnici) |
+| **8 žetonů úlomků s hodnotou 10** | slouží pro velké hromady úlomků |
 
-- **Příprava:** nové karty obyvatel nahradí všechny původní (ve dvou odeberte Jednorožce a Hodinky Bílého králíka), 10 nových úkolů se zamíchá do balíčku úkolů, karta kovárny se vymění za zkaženou a karta odměny za první bitvu začíná stranou „Odolej šílenství“. Stranu pro další kolo pak volí nový začínající hráč.
-- Části rozšíření lze kombinovat libovolně; karty čaje a sušenek jdou použít i se samotnou základní hrou.
-- Do první hry rozšíření nepřidávejte. Od druhé hry začněte modulem Čaj a sušenky, je nejjednodušší.
+- **Příprava Úlomků šílenství:** S Úlomky šílenství nové karty obyvatel nahradí všechny původní (ve dvou odeberte Jednorožce a Hodinky Bílého králíka), 10 nových úkolů se zamíchá do balíčku úkolů, karta kovárny se vymění za zkaženou a karta odměny za první bitvu začíná stranou „Odolej šílenství“. Stranu pro další kolo pak volí nový začínající hráč.
+- **Kombinování částí:** Části rozšíření Úlomky šílenství lze kombinovat libovolně; karty čaje a sušenek jdou použít i se samotnou základní hrou.
+- **Kdy přidat Úlomky šílenství:** Do první hry rozšíření Úlomky šílenství nepřidávejte. Od druhé hry začněte modulem Čaj a sušenky, je nejjednodušší.
 
-💡 Napovídej: „S tímto rozšířením jde úlomky i rozdávat soupeřům. Hlídejte, kdo má na konci dýchánku nejvíc.“
+- **Rozdávání úlomků:** 💡 Napovídej: „S rozšířením Úlomky šílenství jde úlomky i rozdávat soupeřům. Hlídejte, kdo má na konci dýchánku nejvíc.“
 
 ## Hra ve dvou (pro přehled)
 
-Jedna oblast se odebere (určí ji náhodný úkol; úkoly z této oblasti jdou pryč), desky frakcí se otočí na stranu pro 2 hráče, každý bere na dýchánku 5 karet, má v sáčku 1 žeton kovárny navíc a sázky se nehrají. Z obyvatel se odstraní Amulet Vévodkyně a Zajíc Březňák. Hrad vyžaduje 2 vítězství v oblasti (po prvním leží naležato). V bitvě hraje proti vám místní hnutí odporu se silou 3, 5 a 7 v I., II. a III. kole: na 1. i 2. místo ho musíte aspoň dorovnat a bojuje se, i když má v oblasti jednotky jen jeden hráč.
+- **Oblasti ve dvou:** Ve dvou se jedna oblast odebere (určí ji náhodný úkol) a úkoly z této oblasti jdou pryč.
+- **Příprava ve dvou:** Ve dvou se desky frakcí otočí na stranu pro 2 hráče, každý bere na dýchánku 5 karet, má v sáčku 1 žeton kovárny navíc a sázky se nehrají. Z obyvatel se odstraní Amulet Vévodkyně a Zajíc Březňák.
+- **Hrad ve dvou:** Ve dvou vyžaduje hrad 2 vítězství v oblasti (po prvním leží naležato).
+- **Hnutí odporu:** Ve dvou hraje v bitvě proti vám místní hnutí odporu se silou 3, 5 a 7 v I., II. a III. kole: na 1. i 2. místo ho musíte aspoň dorovnat a bojuje se, i když má v oblasti jednotky jen jeden hráč.
