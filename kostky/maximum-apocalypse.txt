@@ -1,0 +1,77 @@
+# Maximum Apocalypse: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze tahu
+P = Příprava hry
+1 = 1 · Spawn
+2 = 2 · Líznutí karty
+3 = 3 · Akce
+4 = 4 · Útoky monster
+5 = 5 · Hunger
+K = Konec hry
+
+## Čím: Co řeším
+K = Karty a balíček
+M = Monstra
+D = Kostky
+P = Mapa a pohyb
+S = Scavenge a Gear
+H = Životy a Hunger
+C = Mise a cíle
+
+## Kdo: Kdo hraje | Kdo
+H = Přeživší
+T = Celý tým
+M = Monstra
+
+## Rozšíření
+VA = Varianty
+SO = Sólo
+GH = Gothic Horrors
+KR = Kaiju Rising
+JP = Jurassic Perils
+AR = Allies of the Rapture
+TT = Time Traveler
+
+## Pravidla
+Úvod: P K | C M H | T
+Výhra: K | C | T
+Vyřazení: K | H K | H
+Prohra týmu: K | M H | T
+
+Mise a mapa: P | C P | T
+Monstra v přípravě: P | M | H M
+Balíčky Scavenge: P | S K | T
+Výbava hráče: P | H K | H
+Začínající hráč: P | D | H
+
+Spawn: 1 | D M P | M
+Líznutí karty: 2 | K | H
+Akce: 3 | K S P | H
+Volné akce: 3 | K S C | H
+Útoky monster: 4 | M H | M
+Růst Hunger: 5 | H S | H
+
+Pohyb: 3 | P | H
+Vstup na díl: 3 | M D P | H M
+Range: 3 | P K M | H
+Gear a Storage: 3 | S K | H
+
+Veterán a pes: P 5 | H M | H | VA
+Multi-class: P 2 | K H | H | VA
+Balíček Spawn: 1 | K M D | M | VA
+Těžší varianta: K | H C | T | VA
+
+Long range v sólu: 3 | K P M | H | SO
+Storage v sólu: 3 | S K | H | SO
+Scavenge a limit ruky: 2 | S K | H | SO
+Varianta pro sólo: P | K H | H | SO
+Čas v sólu: 3 K | K H | H | SO
+
+Co přidávají rozšíření: P | M C | T
+Gothic Horrors: P | M C | T M | GH
+Postavy 2. vydání: P | H C | H | GH
+Kaiju Rising: P | M C | M | KR
+Jurassic Perils: P | M C | M | JP
+Spojenci: P 3 | K S M | H M | AR
+Time Traveler: P | C | T | TT

@@ -113,14 +113,14 @@ Výklad na 12–15 minut. Styl: životní cíle a konec hry → 3 akce v tahu �
 
 🔧 **0. Příprava stolu**
 
-- Odkryj **Life Goals (životní cíle)**: 3 / 4 / 5 pro 2 / 3 / 4 hráče. Každý si tajně vybere **2** a jejich značky schová do své Chest (truhly).
-- Každý: původ a talent lícem dolů, loď s hodnotami **Strength 3 (děla), Speed 3 (rychlost), Hull 3 (náklad)**, **300 zlata**.
-- Fortresses (pevnosti) lícem dolů na ostrovy, malé Merchants (obchodníky) na kotviště, velké Merchants do hromádky.
-- Začíná ten, kdo naposledy cestoval lodí.
+- **Výběr Life Goals:** Odkryj **Life Goals (životní cíle)**: 3 / 4 / 5 pro 2 / 3 / 4 hráče. Každý si tajně vybere **2** a jejich značky schová do své Chest (truhly).
+- **Loď a zlato:** Každý: původ a talent lícem dolů, loď s hodnotami **Strength 3 (děla), Speed 3 (rychlost), Hull 3 (náklad)**, **300 zlata**.
+- **Fortresses a Merchants:** Fortresses (pevnosti) lícem dolů na ostrovy, malé Merchants (obchodníky) na kotviště, velké Merchants do hromádky.
+- **Začínající hráč:** Začíná ten, kdo naposledy cestoval lodí.
 
 **1. Úvod**
 
-🗣️ „Jste kapitáni pirátských lodí v Karibiku. Každý má dva tajné Life Goals – bohatství, slávu, ztracenou rodinu, lásku. Obchodujete, hledáte poklady, plníte mise a bojujete s loděmi i příšerami. Body za všechno, co dokážete.“
+- **O čem hra je:** 🗣️ „Jste kapitáni pirátských lodí v Karibiku. Každý má dva tajné Life Goals – bohatství, slávu, ztracenou rodinu, lásku. Obchodujete, hledáte poklady, plníte mise a bojujete s loděmi i příšerami. Body za všechno, co dokážete.“
 
 **2. Cíle a konec (blok 1)**
 
@@ -132,7 +132,7 @@ Výklad na 12–15 minut. Styl: životní cíle a konec hry → 3 akce v tahu �
 
 **3. Tah: 3 akce (blok 2)**
 
-Akce se smějí opakovat.
+- **Tři akce:** Akce se smějí opakovat.
 
 - **Plavba:** pohyb = Speed + aktuální vítr. Nevyužitý pohyb propadá; Pirate hunter (lovec pirátů) stojí +2.
 - **Vylepšení lodi:** Strength, Speed nebo Hull o 1 (max. 7); cena 200–700 zlata podle cílové úrovně.
@@ -140,7 +140,7 @@ Akce se smějí opakovat.
 - **Crew / Rituals (posádka / rituály):** Crew v The Bay (Zátoka), Rituals na Isla Oscura; max. 3 od každého.
 - **Hledání pokladu:** průzkum (3 karty, 1 si necháš), pak postup po stopě.
 - **Mise:** v Port Royal, max. 3.
-- **Útok / přepadení Fortress**, **boj s monstrem**.
+- **Útok a monstra:** **Útok / přepadení Fortress**, **boj s monstrem**.
 - **Volné akce:** odhodit, schovat zlato/poklad do Chest, vybrat odměny.
 - **Konec kola:** doplnit Merchants, deaktivovat mor, odhalit nový vítr.
 
@@ -158,7 +158,7 @@ Akce se smějí opakovat.
 
 **Ukázkový tah:**
 
-🗣️ „První akce plavba: Speed 3 plus vítr 1, čtyři pole k ostrovu, který vyrábí rum. Druhá akce obchod: koupíte dva rumy po stovce. Třetí akce plavba do Port Royal – rum tam prodáte příště po třech stovkách.“ ❓ Konkrétní suroviny ostrovů ověř na mapě **\[ověřit\]**.
+- **Ukázka tří akcí:** 🗣️ „První akce plavba: Speed 3 plus vítr 1, čtyři pole k ostrovu, který vyrábí rum. Druhá akce obchod: koupíte dva rumy po stovce. Třetí akce plavba do Port Royal – rum tam prodáte příště po třech stovkách.“ ❓ Konkrétní suroviny ostrovů ověř na mapě **\[ověřit\]**.
 
 **Shrnutí (20 s)**
 
@@ -166,7 +166,7 @@ Akce se smějí opakovat.
 
 **Epický režim (volitelně)**
 
-- Otočená bodovací deska, všech 10 Life Goals, každý si vybere 3. Vlastnosti lodi začínají na 2 a každý dostane 3 vylepšení zdarma.
+- **Příprava epického režimu:** Otočená bodovací deska, všech 10 Life Goals, každý si vybere 3. Vlastnosti lodi začínají na 2 a každý dostane 3 vylepšení zdarma.
 
 **Malý slovníček:**
 
@@ -179,19 +179,19 @@ Akce se smějí opakovat.
 
 [[obrázek shiver-me-timbers-2: Kolo · souboje · body a konec hry]]
 
-Každý kapitán má tři akce, souboje jsou jednou z nich; na konci kola se mění vítr.
+- **Kostra kola:** Každý kapitán má tři akce, souboje jsou jednou z nich; na konci kola se mění vítr.
 
 ## Rozšíření: Fifth Player expansion
 
 - **Co přidá:** pátého hráče. V krabici je modulární miniatura lodi, dvě hráčské desky a dvě vylisované desky se značkami (podle popisu na BoardMatch, údaje přebírá z BoardGameGeek). Základní hra je potřeba, rozšíření samo nestačí.
 - **Jak mění pravidla:** hra je pro 2–5 hráčů místo 2–4. Jiné změny tahu, soubojů ani bodů popis doplňku neuvádí, oficiální pravidla doplňku se ale dohledat nepodařilo. ❓ Počet odkrytých Life Goals pro 5 hráčů: příprava v základních pravidlech udává 3 / 4 / 5 pro 2 / 3 / 4 hráče, oddíl o Life Goals ale mluví o rozsahu 3–6, což naznačuje 6 pro pět hráčů. ❓ Sea routes (námořní trasy): základ jich má podle počtu hráčů 7–9, takže ověř i mapu pro pět hráčů **\[ověřit podle krabice\]**.
 - **Kdy ho zapojit:** až když hrajete v pěti. První hru s nováčky raději nehrajte v pěti; počítejte s delším čekáním mezi tahy a vyšším tlakem na ostrovy a Merchants. Toto je doporučení, ne pravidlo.
-- 🔧 Při výkladu pro pět lidí ukaž pátou loď a desku. Další změny říkej, jen pokud je najdeš v krabici.
+- **Výklad v pěti:** 🔧 Při výkladu pro pět lidí ukaž pátou loď a desku. Další změny říkej, jen pokud je najdeš v krabici.
 
 ## Sólo hra
 
-- V tvém seznamu je hra vedená jako sólová, ale v základních pravidlech (RulesPal) sólo režim **není**. ❓ Sólo pravidla mohou být v samostatné brožuře (Kickstarter / Captain's edice) – podívej se do krabice **\[ověřit\]**. Po nahrání PDF se sekce doplní.
-- Do té doby: na naučení pravidel si zahraj **otevřenou hru za 2 kapitány** (3 Life Goals). Projdeš si plavbu, obchod, poklad i duel.
+- **Sólo pravidla:** V základních pravidlech (RulesPal) sólo režim **není**. ❓ Sólo pravidla mohou být v samostatné brožuře (Kickstarter / Captain's edice), podívej se do krabice **\[ověřit\]**.
+- **Učení za dva kapitány:** Na naučení pravidel si zahraj **otevřenou hru za 2 kapitány** (3 Life Goals). Projdeš si plavbu, obchod, poklad i duel.
 - 💡 Napovídej: duel si zkus aspoň jednou na zkušební abordáži – je to nejsložitější část pravidel a ke stolu ji ukážeš nejlépe příkladem.
 
 

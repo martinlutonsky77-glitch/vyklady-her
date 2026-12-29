@@ -1,0 +1,71 @@
+# West Story: A Town Building Game: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a kostra kola
+Cíl hry: –
+Tři zdroje: –
+Body během hry: Cíl hry
+Body na konci: Cíl hry
+Poloha na stezce: Body během hry
+Kolo: Cíl hry
+Příprava první hry: Kolo
+
+## Hometown Phase
+Hometown: Kolo
+Kostky: Hometown
+Aktivace karet = Aktivace: Kostky
+Combo: Aktivace karet
+Jedno Combo za kolo: Combo
+Production: Aktivace karet, Tři zdroje
+Anvils: Aktivace karet
+Zamknutí: Aktivace karet
+Padne zamčená karta: Zamknutí
+Plná řada: Zamknutí
+
+## Cowboy Phase
+Tah v Cowboy Phase: Kolo
+Cow za vynechání: Tah v Cowboy Phase, Tři zdroje
+Raid: Tah v Cowboy Phase, Tři zdroje, Zamknutí
+Behind Bars: Raid
+Business in Town: Tah v Cowboy Phase, Zamknutí
+Trading Post: Business in Town
+Robbery: Business in Town
+Market Swindle: Tah v Cowboy Phase
+Trh a rezervace: Market Swindle
+New License: Tah v Cowboy Phase, Poloha na stezce
+Nákup: Tah v Cowboy Phase, Body během hry
+Hats propadnou: Tři zdroje
+
+## Konec kola a konec hry
+Restoring Order Phase: Kolo
+Nový Sheriff: Restoring Order Phase
+Sheriff card a úklid: Nový Sheriff, Anvils
+Konec hry a shoda: Restoring Order Phase, Body na konci
+
+## Až během hry
+Whole Gang: Raid, Nový Sheriff
+Cows: Tři zdroje
+Joker: Combo, Poloha na stezce
+Aktivace v Cowboy Phase: Raid, Business in Town, Zamknutí
+Akce navíc: Tah v Cowboy Phase, Anvils
+Celé kolo po stezce: Poloha na stezce
+
+## Rozšíření Pioneers
+Moduly Pioneers: Kolo
+Raccoon: Moduly Pioneers
+Nové budovy: Moduly Pioneers
+Nové Sheriff cards: Moduly Pioneers, Sheriff card a úklid
+Asymmetric Start: Moduly Pioneers
+Gold Rush: Moduly Pioneers, Combo
+Kdy zapojit: Moduly Pioneers
+
+## Automa Tom
+Automa: Moduly Pioneers
+Příprava Toma: Automa
+Začátek s Tomem: Automa, Nový Sheriff
+Zdroje Toma: Automa, Tři zdroje
+Tah Toma: Automa, Kostky
+Tom jinak než ty: Tah Toma, Behind Bars
+License Toma: Tah Toma, New License

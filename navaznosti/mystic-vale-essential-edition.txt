@@ -1,0 +1,62 @@
+# Mystic Vale: Essential Edition: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a příprava
+Cíl hry: –
+Vylepšování místo kupování: Cíl hry
+Decay (hniloba): –
+Growth (růst): Decay (hniloba)
+Mana: Vylepšování místo kupování
+Spirit symbols (duchové): Cíl hry
+VP: Cíl hry
+Příprava stolu: Vylepšování místo kupování
+
+## Planting Phase
+Riskování v tahu: Cíl hry, Decay (hniloba)
+Pass nebo push: Riskování v tahu
+Push: Pass nebo push, Příprava stolu
+Zkontroluj Spoil: Push, Decay (hniloba), Growth (růst)
+Při Spoil: Zkontroluj Spoil
+Prázdný balíček: Push
+Karta na řadě: Zkontroluj Spoil
+
+## Harvest Phase
+Sklizeň ve zkratce: Pass nebo push, Zkontroluj Spoil
+Mana a duchové: Sklizeň ve zkratce, Mana, Spirit symbols (duchové)
+Schopnosti Harvest: Sklizeň ve zkratce
+Body (VP): Sklizeň ve zkratce, VP
+Vale cards: Mana a duchové
+Advancements: Mana a duchové, Vylepšování místo kupování
+Kam zasunout: Advancements
+
+## Konec tahu a hry
+Konec tahu: Advancements
+Discard Phase: Konec tahu, Kam zasunout
+Odhození pole: Discard Phase
+Prep Phase: Odhození pole, Zkontroluj Spoil
+Konec hry: Body (VP), Cíl hry
+Tip na hnilobu: Zkontroluj Spoil, Kam zasunout
+
+## Až během hry
+Zvláštní symboly: Spirit symbols (duchové)
+Abilities: Schopnosti Harvest, Push
+Fertile Soil: Advancements
+Přednost karty: Abilities
+
+## Rozšíření
+Pořadí zapojení: Příprava stolu
+Rozšíření Vale of Magic: Pořadí zapojení
+Rozšíření Vale of the Wild: Pořadí zapojení
+Leaders: Rozšíření Vale of the Wild, Sklizeň ve zkratce, Kam zasunout
+Eclipse advancements: Rozšíření Vale of the Wild, Kam zasunout
+Karta Centaur: Rozšíření Vale of the Wild, Při Spoil
+Rozšíření Mana Storm: Pořadí zapojení
+Amulets: Rozšíření Mana Storm, Při Spoil
+Společné použití: Leaders, Amulets
+Karta Argent Owl: Rozšíření Mana Storm, Při Spoil
+Záporné body: Amulets, VP
+Conclaves: Příprava stolu, Pořadí zapojení
+Kdy zapojit: Leaders, Amulets
+Nemesis (sólo hra): Cíl hry

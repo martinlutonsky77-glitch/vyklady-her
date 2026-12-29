@@ -1,0 +1,77 @@
+# Mystic Vale: Essential Edition: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze tahu
+0 = Příprava hry
+P = 1 · Planting Phase
+H = 2 · Harvest Phase
+D = 3 · Discard Phase
+R = 4 · Prep Phase
+K = Konec hry
+
+## Čím: Co řeším
+K = Karty a balíček
+S = Hniloba a Spoil
+M = Mana a vylepšení
+D = Duchové a vale cards
+V = Body (VP)
+A = Schopnosti, leaders a amulety
+
+## Kdo: Kdo hraje
+H = Hráč na tahu
+S = Společně u stolu
+
+## Rozšíření
+VM = Vale of Magic
+VW = Vale of the Wild
+MS = Mana Storm
+CO = Conclaves
+NE = Nemesis (sólo)
+
+## Pravidla
+Cíl hry: K | V | S
+Vylepšování místo kupování: H D | M K V | H
+Decay (hniloba): P R | S | H
+Growth (růst): P R | S | H
+Mana: H | M | H
+Spirit symbols (duchové): H | D | H
+VP: H K | V | H
+Příprava stolu: 0 | K M D V S | S
+Riskování v tahu: P | S K | H
+Pass nebo push: P | S K | H
+Push: P | K A | H
+Zkontroluj Spoil: P R | S | H
+Při Spoil: P H D | S M | H
+Prázdný balíček: P R | K | H
+Karta na řadě: P | S K | H
+Sklizeň ve zkratce: H | M D V A | H
+Mana a duchové: H | M D | H
+Schopnosti Harvest: H | A | H
+Body (VP): H | V | H
+Vale cards: H | D | H
+Advancements: H | M | H
+Kam zasunout: H D | M K | H
+Konec tahu: D R | K M S | H
+Discard Phase: D | K M | H
+Odhození pole: D | K M D | H S
+Prep Phase: R | K S | H
+Konec hry: K | V | S
+Tip na hnilobu: H D | S M | H
+Zvláštní symboly: H | D A | H
+Abilities: P H R | A | H
+Fertile Soil: H | M K | H
+Přednost karty: * | A K | S
+Pořadí zapojení: 0 | K | S
+Rozšíření Vale of Magic: 0 | M D | S | VM
+Rozšíření Vale of the Wild: 0 | M D A | S | VW
+Leaders: 0 H | A K M | H | VW
+Eclipse advancements: D K | M V | H | VW
+Karta Centaur: P R | S V A | H | VW
+Rozšíření Mana Storm: 0 | M D A | S | MS
+Amulets: 0 P R | A S V | H | MS
+Společné použití: 0 | A | S | MS
+Karta Argent Owl: P R | S K A | H | MS
+Záporné body: K | V A | H | MS
+Conclaves: 0 | K M D | S | CO
+Kdy zapojit: 0 | A K | S
+Nemesis (sólo hra): 0 | K | H | NE

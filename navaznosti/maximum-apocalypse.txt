@@ -1,0 +1,53 @@
+# Maximum Apocalypse: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl hry
+Úvod: –
+Výhra: Úvod
+Vyřazení: Úvod
+Prohra týmu: Vyřazení
+
+## Příprava
+Mise a mapa: Úvod
+Monstra v přípravě: Mise a mapa
+Balíčky Scavenge: Úvod
+Výbava hráče: Úvod
+Začínající hráč: Výbava hráče
+
+## Tah v pěti krocích
+Spawn = 1. Spawn: Mise a mapa, Začínající hráč
+Líznutí karty: Výbava hráče
+Akce = 3. Přesně 4 akce: Líznutí karty
+Volné akce = Volné akce (1× za tah): Akce
+Útoky monster = 4. Monstra: Spawn, Monstra v přípravě
+Růst Hunger: Výbava hráče
+
+## Pohyb, monstra a Gear
+Pohyb: Akce, Mise a mapa
+Vstup na díl: Pohyb, Útoky monster
+Range = Range (dosah): Pohyb
+Gear a Storage: Akce, Balíčky Scavenge
+
+## Varianty
+Veterán a pes: Růst Hunger, Útoky monster
+Multi-class = Multi-class (dvě povolání): Líznutí karty
+Balíček Spawn: Spawn
+Těžší varianta: Vyřazení
+
+## Sólo hra
+Long range v sólu: Range
+Storage v sólu: Gear a Storage
+Scavenge a limit ruky: Líznutí karty, Balíčky Scavenge
+Varianta pro sólo: Multi-class, Veterán a pes
+Čas v sólu: Vyřazení, Volné akce
+
+## Rozšíření
+Co přidávají rozšíření: Monstra v přípravě
+Gothic Horrors: Co přidávají rozšíření
+Postavy 2. vydání: Gothic Horrors
+Kaiju Rising: Co přidávají rozšíření
+Jurassic Perils: Co přidávají rozšíření
+Spojenci: Monstra v přípravě, Balíčky Scavenge, Vyřazení
+Time Traveler: Gothic Horrors

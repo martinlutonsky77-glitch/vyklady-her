@@ -1,0 +1,60 @@
+# Shiver Me Timbers: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Kdy během hry
+0 = Příprava hry
+T = Můj tah
+S = Souboj
+K = Konec kola
+E = Konec hry
+
+## Čím: Co řeším
+L = Loď a plavba
+Z = Zlato a obchod
+G = Life Goals a body
+P = Poklady a mise
+B = Boj
+R = Crew a Rituals
+
+## Kdo: Kdo hraje
+H = Kapitán
+A = Celý stůl
+
+## Rozšíření
+EP = Epický režim
+F5 = Fifth Player
+SO = Sólo
+
+## Pravidla
+O čem hra je: 0 | G Z P B | A
+Life Goal: T E | G | H
+Další body: E | G P Z | H
+Konec hry: E K | G | A
+Kostra kola: T K | L | A
+Výběr Life Goals: 0 | G | H A
+Loď a zlato: 0 | L Z B | H
+Fortresses a Merchants: 0 | Z B | A
+Začínající hráč: 0 | L | A
+Tři akce: T | L | H
+Plavba: T | L | H
+Vylepšení lodi: T | L Z B | H
+Obchod: T | Z | H
+Crew / Rituals: T | R | H
+Hledání pokladu: T | P | H
+Mise: T | P | H
+Útok a monstra: T S | B | H
+Volné akce: T | Z P G | H
+Konec kola: K | L Z | A
+Ukázka tří akcí: T | L Z | H
+Přestřelka: S | B L | H
+Abordáž a Fortresses: S | B | H
+Duel: S | B | H
+Vítěz duelu: S | B Z P | H
+Monstra: S | B R | H
+Příprava epického režimu: 0 | G L | A | EP
+Co přidá pátý hráč: 0 | L | A | F5
+Změny pravidel v pěti: 0 | G L | A | F5
+Kdy zapojit pátého: 0 | L Z | A | F5
+Výklad v pěti: 0 | L | A | F5
+Sólo pravidla: 0 | G | H | SO
+Učení za dva kapitány: 0 | G L P B | H | SO

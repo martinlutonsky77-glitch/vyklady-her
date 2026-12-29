@@ -1,0 +1,116 @@
+# Small World: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Kdy během hry
+0 = Příprava hry
+V = Výběr kombinace
+D = Dobývání
+P = Přeskupování
+M = Mince na konci tahu
+U = Úpadek
+X = V cizím tahu
+K = Konec hry
+
+## Čím: Co řeším
+Z = Žetony Rasy
+A = Mapa a území
+S = Rasy a Schopnosti
+$ = Vítězné Mince
+H = Kostka Posil
+U = Rasa v Úpadku
+
+## Kdo: Koho se týká | Kdo jsem
+H = Hráč na tahu
+N = Soupeř
+
+## Rozšíření
+CU = Cursed!
+GD = Grand Dames
+BN = Be Not Afraid
+RB = Royal Bonus
+SI = Sky Islands
+UG = Small World Underground
+
+## Pravidla
+Národy a Schopnosti: V | S | H
+Cíl hry: M K | $ | H N
+Herní kola: 0 K | $ | H N
+Vyčerpání Rasy: U | S U | H
+Příprava stolu: 0 | A S $ | H N
+Výběr kombinace: V | S $ Z | H
+První Dobytí: D | A | H
+Dobytí území: D | Z A | H
+Ztráty soupeře: D X | Z | N
+Ustupující žetony: D X | Z A | N
+Poslední pokus o dobytí: D | H Z | H
+Území před hodem: D | H A | H
+Přeskupování vojsk: P | Z A | H
+Získávání Vítězných Mincí: M | $ A | H
+Volba tahu: D U | S U | H
+Rozšířit říši: D P | Z A | H
+Vstup do Úpadku: U M | U Z $ | H
+Rasa v Úpadku: M U | U $ | H
+Úpadek bez dobývání: U | U | H
+Jen jedna Rasa v Úpadku: U | U Z | H
+Načasování Úpadku: U | U | H
+Konec hry: K | $ Z | H N
+Čtení schopností: V | S | H
+Hora bez žetonu: D M | A | H
+Dobytí vlastního Úpadku: D | U A | H
+Vstup nové Rasy: D | A U | H
+Ztráta všech území: X D | Z A | N
+Prázdná hromádka Schopností: V | S | H
+Rozměňování Mincí: M | $ | H N
+Balíček Cursed!: 0 V | S | H | CU
+Schopnost Cursed: V | S $ | H | CU
+Schopnost Were-: D | S Z | H | CU
+Schopnost Marauding: D | S Z | H | CU
+Schopnost Hordes of: D U | S Z | H | CU
+Rasa Kobolds: D U | S Z A | H | CU
+Balíček Grand Dames: 0 V | S | H | GD
+Rasa Gypsies / Nomads: P M | S $ A | H | GD
+Rasa Priestesses: U M | S U $ | H N | GD
+Rasa White Ladies: U X | S U | N | GD
+Balíček Be Not Afraid: 0 V | S | H | BN
+Rasa Barbarians: D P | S Z | H | BN
+Rasa Pixies: P | S Z | H | BN
+Rasa Homunculi: V | S Z $ | H | BN
+Rasa Pygmies: X | S Z H | H | BN
+Rasa Leprechauns: P M | S $ A | H N | BN
+Schopnost Catapult: D | S A Z | H | BN
+Schopnost Mercenary: D | S $ Z | H | BN
+Balíček Royal Bonus: 0 V | S | H | RB
+Schopnost Behemoth: D X | S Z | H N | RB
+Schopnost Fireball: P D | S Z A | H | RB
+Rasa Igors: X D | S Z | H | RB
+Rasa Fauns: P | S Z | H N | RB
+Příprava Sky Islands: 0 | A | H N | SI
+Přístupové body: 0 D | A | H | SI
+Délka hry se Sky Islands: 0 K | A | H N | SI
+Vstup na ostrovy: D | A S | H | SI
+Cloud bridges (mosty z mraků): D | A | H | SI
+Jezero na ostrově: D | A | H | SI
+Bonus za celý ostrov: M | $ A U | H | SI
+Schopnost Zeppelined: D | S H A | H N | SI
+Schopnost Airborne: V D | S Z | H | SI
+Schopnost Haggling: X | S $ | H N | SI
+Schopnost Gunner: D P | S A Z | H | SI
+Schopnost Exploring: M | S $ A | H | SI
+Schopnost Racketeering: V X U | S $ | H | SI
+Rasa Storm Giants: D | S A Z | H | SI
+Rasa Drakons: D | S Z | H | SI
+Rasa Wendigos: D X | S A Z | H N | SI
+Zbylé schopnosti ostrovů: M D | S U $ | H | SI
+Samostatná hra: 0 | A | H N | UG
+Co je stejné: * | Z A $ H U | H N | UG
+Mapa Underground: 0 | A | H N | UG
+Monsters místo Ztracených Kmenů: 0 D | A | H | UG
+Black Mountain: D | A Z | H | UG
+River: D M | A Z | H | UG
+Popular Places a Righteous Relics: D | A | H | UG
+Prázdné území: D | A Z | H | UG
+Přenos Ras a Schopností: 0 | S | H N | UG
+Moře a River: D | S A | H | UG
+Rovnocenná území: D | S A | H | UG
+Místa a relikvie v základní hře: 0 | A | H N | UG
+Sporné Rasy: 0 | S | H N | UG

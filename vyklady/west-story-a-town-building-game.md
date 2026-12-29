@@ -15,28 +15,28 @@
 
 **Vydání:** anglické (Smart Flamingo, autor Piotr Dachtera) + rozšíření **Pioneers**. Euro hra: stavíte si městečko z karet, kostky spouštějí jejich výnosy a kovboj na mapě podniká.
 
-🔧 **Příprava stolu** je krok za krokem v Učíme se hrát. Pro první hru zvol stranu A hlavní desky, Basic Variant (základní variantu) a sadu budov Settlers: Workshop, Bank, Trapper's Shack, Saloon, Ranch, Hotel.
+- **Příprava první hry:** 🔧 **Příprava stolu** je krok za krokem v Učíme se hrát. Pro první hru zvol stranu A hlavní desky, Basic Variant (základní variantu) a sadu budov Settlers: Workshop, Bank, Trapper's Shack, Saloon, Ranch, Hotel.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Každý z vás má malé městečko na Divokém západě a kovboje. Kartami z trhu městečko vylepšujete, ono vám dává peníze a pomocníky a kovboj s nimi na mapě chytá bandity a obchoduje. Po 8 kolech vyhrává ten, kdo má nejvíc bodů.“
+- **Cíl hry:** 🗣️ „Každý z vás má malé městečko na Divokém západě a kovboje. Kartami z trhu městečko vylepšujete, ono vám dává peníze a pomocníky a kovboj s nimi na mapě chytá bandity a obchoduje. Po 8 kolech vyhrává ten, kdo má nejvíc bodů.“
 
-Platí se třemi zdroji: **coins** (mince), **hats** (klobouky, tedy najatí pomocníci) a **cows** (krávy).
+- **Tři zdroje:** Platí se třemi zdroji: **coins** (mince), **hats** (klobouky, tedy najatí pomocníci) a **cows** (krávy).
 
 Z čeho jsou body (**Victory Points**, vítězné body, VP):
 
-- **Hned během hry** (zlatá hvězda): z koupených karet, z produkce, za bandity za mřížemi. Kovboj se o ně posune po bodovací stezce.
-- **Na konci hry** (stříbrná hvězda u ohniště): **Trading Posts** (obchodní stanice) ve městech, **License** (licence) na tvé desce a **animal cards** (karty zvířat).
+- **Body během hry:** **Hned během hry** (zlatá hvězda): z koupených karet, z produkce, za bandity za mřížemi. Kovboj se o ně posune po bodovací stezce.
+- **Body na konci:** **Na konci hry** (stříbrná hvězda u ohniště): **Trading Posts** (obchodní stanice) ve městech, **License** (licence) na tvé desce a **animal cards** (karty zvířat).
 
-🔧 Poloha kovboje na stezce určuje, ve které oblasti mapy je, a tedy co smí dělat. Zlaté body můžeš všechny nebo zčásti odmítnout, když chceš v oblasti zůstat. Jakmile se první kovboj zastaví v nové oblasti, otoč v ní všechny žetony banditů.
+- **Poloha na stezce:** 🔧 Poloha kovboje na stezce určuje, ve které oblasti mapy je, a tedy co smí dělat. Zlaté body můžeš všechny nebo zčásti odmítnout, když chceš v oblasti zůstat. Jakmile se první kovboj zastaví v nové oblasti, otoč v ní všechny žetony banditů.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Hometown Phase: kostky a karty
 
-🗣️ „Kolo má tři fáze. První je **Hometown Phase** (fáze domovského města), hrají ji všichni naráz. **Sheriff** (šerif, první hráč) hodí dvěma kostkami.“
+- **Kolo:** 🗣️ „Kolo má tři fáze. První je **Hometown Phase** (fáze domovského města), hrají ji všichni naráz. **Sheriff** (šerif, první hráč) hodí dvěma kostkami.“
 
-Tvoje **Hometown** (domovské město) je 12 karet na desce ve 2 řadách po 6.
+- **Hometown:** Tvoje **Hometown** (domovské město) je 12 karet na desce ve 2 řadách po 6.
 
 1. **Kostky:** číslo na kostce je sloupec. V Basic Variant platí žlutá pro horní řadu a zelená pro dolní. V Advanced Variant (pokročilé variantě) si kostky do řad rozdělíš sám, každou do jiné.
 2. **Aktivace:** na obě karty polož **Activation Marker** (aktivační kostku) doprostřed.
@@ -48,13 +48,13 @@ Tvoje **Hometown** (domovské město) je 12 karet na desce ve 2 řadách po 6.
 - **Padne zamčená karta:** aktivace se posune na nejbližší nezamčenou kartu vpravo v téže řadě (za sloupcem 6 je sloupec 1).
 - **Plná řada:** je-li na konci Hometown Phase zamčeno všech 6 karet v řadě, markery z ní sundáš.
 
-🔴 **Častá chyba:** dělat Combo v Cowboy Phase. Combo je jen v Hometown Phase a nejvýš jedno za kolo.
+- **Jedno Combo za kolo:** 🔴 **Častá chyba:** dělat Combo v Cowboy Phase. Combo je jen v Hometown Phase a nejvýš jedno za kolo.
 
 ### Blok 3 · Cowboy Phase: akce a nákup
 
-🗣️ „Teď jdeme popořadě od Sheriffa po směru hodin. Každý má jeden tah: až dvě **různé Main Actions** (hlavní akce) a potom nákup až dvou karet.“
+- **Tah v Cowboy Phase:** 🗣️ „Teď jdeme popořadě od Sheriffa po směru hodin. Každý má jeden tah: až dvě **různé Main Actions** (hlavní akce) a potom nákup až dvou karet.“
 
-Za každou akci nebo nákup, který vynecháš, smíš hned vzít **1 cow**.
+- **Cow za vynechání:** Za každou akci nebo nákup, který vynecháš, smíš hned vzít **1 cow**.
 
 | Main Action | Co uděláš | Podmínky a zisk |
 | --- | --- | --- |
@@ -66,21 +66,21 @@ Za každou akci nebo nákup, který vynecháš, smíš hned vzít **1 cow**.
 
 - **Trading Post:** zaplatíš cenu města, aktivuješ kartu, vezmeš bonus políčka a položíš **Business disc** (obchodní disk) vzorem nahoru. Na konci hry dává body.
 - **Robbery:** neplatíš nic, aktivuješ kartu, vezmeš bonus a položíš disk stranou s křížem. Body na konci nedává, v Advanced Variant za každou ztratíš 2 VP.
-- **Market Swindle:** z jedné řady trhu vyřaď, kolik karet chceš, a doplň ji. Rezervovat smíš jednu kartu z trhu: ležet může u tvé desky jen jedna a koupit ji můžeš jen ty.
+- **Trh a rezervace:** **Market Swindle:** z jedné řady trhu vyřaď, kolik karet chceš, a doplň ji. Rezervovat smíš jednu kartu z trhu: ležet může u tvé desky jen jedna a koupit ji můžeš jen ty.
 - **Nákup:** po jedné kartě zaplať, hned vezmi zlaté body (animal cards žádné nedávají) a polož kartu na libovolnou **nezamčenou** kartu. Trh se doplní až po tvém nákupu.
 
-💡 Napovídej: „Hats utrať v tomhle kole, na konci kola propadnou.“
+- **Hats propadnou:** 💡 Napovídej: „Hats utrať v tomhle kole, na konci kola propadnou.“
 
 ⏸️ Pauza na otázky.
 
 ### Blok 4 · Restoring Order Phase a konec hry
 
-**Restoring Order Phase** (fáze nastolení pořádku), ve všech kolech kromě posledního:
+- **Restoring Order Phase:** **Restoring Order Phase** (fáze nastolení pořádku), ve všech kolech kromě posledního:
 
 1. **Nový Sheriff:** kdo má nejvíc toho, co chce otočená Sheriff card (karta šerifa). Při shodě ten ze shodných, kdo sedí nejblíž po pravici dosavadního Sheriffa. Dostane odznak, 1 coin a je první hráč.
-2. Nový Sheriff otočí další Sheriff card a přečte ji nahlas. Všichni sundají zbylé kovadliny a vrátí hats na 0.
+2. **Sheriff card a úklid:** Nový Sheriff otočí další Sheriff card a přečte ji nahlas. Všichni sundají zbylé kovadliny a vrátí hats na 0.
 
-**Konec hry:** hraje se **8 kol**. Když se otočí karta „8“, následující kolo je poslední a Restoring Order Phase se v něm už nehraje. Přičtěte body za Trading Posts, viditelnou License a všechny animal cards (v Advanced Variant odečtěte Robberies). Shodu vyhrává Sheriff, jinak hráč nejblíž po jeho pravici.
+- **Konec hry a shoda:** hraje se **8 kol**. Když se otočí karta „8“, následující kolo je poslední a Restoring Order Phase se v něm už nehraje. Přičtěte body za Trading Posts, viditelnou License a všechny animal cards (v Advanced Variant odečtěte Robberies). Shodu vyhrává Sheriff, jinak hráč nejblíž po jeho pravici.
 
 ### Co vysvětlit až během hry
 
@@ -88,16 +88,16 @@ Za každou akci nebo nákup, který vynecháš, smíš hned vzít **1 cow**.
 - **Cows** nahradí při placení 1 hat nebo 1 coin. Nad 6 hats nebo 6 cows dostaneš místo dalšího kusu 1 VP.
 - **Joker** (žolík) na kartě nahradí jakýkoli Symbol. **Joker token** (žeton žolíka) leží na dvou hranicích oblastí, z každé získáš při přechodu jeden. Použiješ ho jednou, během hry nebo při závěrečném bodování.
 - **Aktivace v Cowboy Phase** (Raid, Business in Town): jen nezamčená karta. Vezmeš Production, označíš Skill, zamkneš; šestá zamčená karta řadu hned uvolní.
-- **Skills** a budovy: viz tabulka v Pomocné kartě. Akce navíc děláš před Main Actions, mezi nimi nebo po nich, vždy ale před nákupem. Na jednu Main Action použiješ nejvýš jedno vylepšení.
+- **Akce navíc:** **Skills** a budovy: viz tabulka v Pomocné kartě. Akce navíc děláš před Main Actions, mezi nimi nebo po nich, vždy ale před nákupem. Na jednu Main Action použiješ nejvýš jedno vylepšení.
 - **Celé kolo po stezce:** po 50 VP si k políčku 0 polož žeton 50/100.
 - **Animal cards:** viz Pomocná karta.
 
 ### Rozšíření Pioneers
 
-➕ Skládá se z nezávislých modulů, přidávej je po jednom. Pravidla jsou v pravidlech základní hry.
+- **Moduly Pioneers:** ➕ Skládá se z nezávislých modulů, přidávej je po jednom. Pravidla jsou v pravidlech základní hry.
 
 - **Raccoon** (mýval): nové zvíře, 3 karty do balíčku II.
-- **Church** a **Sheriff's Office:** dvě nové budovy do výběru, ze kterého skládáš 6 typů.
+- **Nové budovy:** **Church** a **Sheriff's Office:** dvě nové budovy do výběru, ze kterého skládáš 6 typů.
 - **Nové Sheriff cards:** do skupiny „5–7“. Zamíchej je s původními a do balíčku dej jen 3 náhodné.
 - **Asymmetric Start** (nesymetrický začátek): každý si na začátku vybere dvojici startovních karet.
 - **Gold Rush** (zlatá horečka): pátý Symbol Gold. Karta s ním se aktivuje hned po koupi (Combo tím nevznikne). Do balíčku I přidej 8 Gold karet, do II 3 Gold Seekers, do III Gold Mine jako sedmou budovu, k banditům 2 žetony s Gold, místo základních Business tokens (žetonů obchodu) použij ty se značkou Gold a přidej Sheriff card „nejvíc Gold“.
@@ -105,14 +105,14 @@ Za každou akci nebo nákup, který vynecháš, smíš hned vzít **1 cow**.
 
 🔧 **Tom ve zkratce** (celá pravidla jsou na stranách 24–27):
 
-- **Příprava:** stůl chystej pro počet hráčů včetně Toma, jen Joker tokens pro něj nepřidávej. Tom dostane desku, kovboje, 8 Business discs, 12 Activation Markers, 2 anvils, 5 coins a Automa cards. Čtyři Automa cards s prázdnou horní částí na začátku zamkni.
-- **Začátek:** v sólo hře jsi první Sheriff ty, ve více lidech Toma při volbě vynech.
-- **Zdroje:** Tom používá jen coins. Každý získaný hat nebo cow hned mění za 1 coin a místo hats platí coins. Má-li na konci svého tahu víc než 12 coins, přebytek mění 1 : 1 na VP.
-- **Tah:** kostky čte vždy podle Basic Variant. Provede akce horní karty a potom dolní, shora dolů. Po splněné akci pokračuje na téže kartě, jen když je u ní šipka; nesplněnou akci přeskočí.
-- **Jinak než ty:** koupené karty dává na hromádku vedle desky a neaktivuje je, za Raid má hned 4 VP a Behind Bars nedělá.
-- **License:** má-li na začátku tahu aspoň 5 coins v oblasti, kde se prodává, hned si ji koupí.
+- **Příprava Toma:** stůl chystej pro počet hráčů včetně Toma, jen Joker tokens pro něj nepřidávej. Tom dostane desku, kovboje, 8 Business discs, 12 Activation Markers, 2 anvils, 5 coins a Automa cards. Čtyři Automa cards s prázdnou horní částí na začátku zamkni.
+- **Začátek s Tomem:** v sólo hře jsi první Sheriff ty, ve více lidech Toma při volbě vynech.
+- **Zdroje Toma:** Tom používá jen coins. Každý získaný hat nebo cow hned mění za 1 coin a místo hats platí coins. Má-li na konci svého tahu víc než 12 coins, přebytek mění 1 : 1 na VP.
+- **Tah Toma:** kostky čte vždy podle Basic Variant. Provede akce horní karty a potom dolní, shora dolů. Po splněné akci pokračuje na téže kartě, jen když je u ní šipka; nesplněnou akci přeskočí.
+- **Tom jinak než ty:** koupené karty dává na hromádku vedle desky a neaktivuje je, za Raid má hned 4 VP a Behind Bars nedělá.
+- **License Toma:** má-li na začátku tahu aspoň 5 coins v oblasti, kde se prodává, hned si ji koupí.
 
-**Kdy zapojit:** Raccoon a nové budovy klidně brzy, Gold Rush a Asymmetric Start po 1–2 partiích.
+- **Kdy zapojit:** Raccoon a nové budovy klidně brzy, Gold Rush a Asymmetric Start po 1–2 partiích.
 
 ### Kolo v jednom obrázku
 

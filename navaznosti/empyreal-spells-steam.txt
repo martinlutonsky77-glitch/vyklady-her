@@ -1,0 +1,41 @@
+# Empyreal: Spells & Steam: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a pojmy
+O čem hra je: –
+Spellcars: O čem hra je
+Mana: O čem hra je
+Conductor: Spellcars
+End of the Line: Conductor
+Network: Spellcars
+Demand: O čem hra je
+Specialisté: O čem hra je
+
+## Tah
+Použití specialistů: Specialisté
+Administrate: Mana, Spellcars
+Move + Activate: Conductor, Mana, Spellcars
+Krok End of the Line: End of the Line, Move + Activate
+Dlouhá jízda: Move + Activate
+
+## Doručení, vylepšení a stavba
+Deliver: Krok End of the Line, Network, Demand
+Upgrade: Krok End of the Line, Mana, Specialisté
+Kam stavět: Network, Spellcars
+Transfers: Network, Mana
+
+## Body a konec
+Body jen za Deliver: Deliver, Administrate
+Konec hry: Demand, Spellcars, Deliver
+
+## Rozšíření
+As Above So Below = As Above, So Below: Transfers, Specialisté
+Far Corners: As Above So Below
+Deluxe Upgrade: O čem hra je
+Kdy přidat rozšíření: As Above So Below
+
+## Sólo
+Automat: As Above So Below
+Rozhodnutí automatu: Automat

@@ -149,15 +149,15 @@ Výklad na 10 minut. Styl: mise a prohra → tah v pěti krocích → monstra a 
 
 🔧 **0. Příprava stolu**
 
-- Vyber **misi**; její díly mapy zamíchej a polož lícem dolů (každý kolmo vedle jiného). **Van (dodávku)** na vnější okraj.
-- **Balíček monster** sestav ze sad, které mise uvádí. Každý hráč si lízne 1 monstrum, které je k němu „přilepené“.
-- Balíčky **Scavenge (sběr)**: Fuel – palivo (červený), Food – jídlo (zelený), Ammo & Gear – munice a výbava (modrý).
-- Každý: přeživší (karta, balíček, figurka), ukazatel životů na start, **kostka Hunger na 1**, 4 karty do ruky.
-- Začínající hráč dostane **Spawn dice (kostky výskytu)**.
+- **Mise a mapa:** Vyber **misi**; její díly mapy zamíchej a polož lícem dolů (každý kolmo vedle jiného). **Van (dodávku)** na vnější okraj.
+- **Monstra v přípravě:** **Balíček monster** sestav ze sad, které mise uvádí. Každý hráč si lízne 1 monstrum, které je k němu „přilepené“.
+- **Balíčky Scavenge:** Balíčky **Scavenge (sběr)**: Fuel – palivo (červený), Food – jídlo (zelený), Ammo & Gear – munice a výbava (modrý).
+- **Výbava hráče:** Každý: přeživší (karta, balíček, figurka), ukazatel životů na start, **kostka Hunger na 1**, 4 karty do ruky.
+- **Začínající hráč:** Začínající hráč dostane **Spawn dice (kostky výskytu)**.
 
 **1. Úvod**
 
-🗣️ „Jste přeživší po konci světa. Spolu plníte misi na mapce z dílků – hledáte Fuel, Food a zbraně, ale každý tah se rodí monstra a každý tah roste Hunger. Když dojdou karty v balíčku, je konec i s vámi.“
+- **Úvod:** 🗣️ „Jste přeživší po konci světa. Spolu plníte misi na mapce z dílků – hledáte Fuel, Food a zbraně, ale každý tah se rodí monstra a každý tah roste Hunger. Když dojdou karty v balíčku, je konec i s vámi.“
 
 **2. Mise a prohra (blok 1)**
 
@@ -170,20 +170,20 @@ Výklad na 10 minut. Styl: mise a prohra → tah v pěti krocích → monstra a 
 **3. Tah v pěti krocích (blok 2)**
 
 - **1. Spawn:** hod 2 Spawn dice – na každý odkrytý díl s tím číslem žeton monstra (max. 3 na dílu). Stojí-li tam hráč, lízne si místo toho monstrum. **7 = nic.**
-- **2. Líznout 1 kartu** (limit ruky 10).
+- **Líznutí karty:** **2. Líznout 1 kartu** (limit ruky 10).
 - **3. Přesně 4 akce:** pohyb, líznout, Scavenge (každý díl 1× za tah), zahrát kartu, použít akci karty.
 - **Volné akce (1× za tah):** odhodit 2 karty za 1 novou, vyměnit karty Scavenge s hráčem na stejném dílu, odevzdat karty úkolu.
 - **4. Monstra:** přilepená monstra útočí zleva doprava.
-- **5. Hunger +1.** Na 6 hladovíš a každý tah bereš zranění podle karty postavy. Food snižuje Hunger.
+- **Růst Hunger:** **5. Hunger +1.** Na 6 hladovíš a každý tah bereš zranění podle karty postavy. Food snižuje Hunger.
 
 ⏸️ *Pauza na otázky.*
 
 **4. Monstra, pohyb a Gear (blok 3)**
 
 - **Pohyb** stojí 1 akci, jen kolmo. Neodkrytý díl před vstupem nejdřív otoč.
-- Vstup na díl se žetony: máš-li přilepené monstrum, lízneš monstrum za každý žeton. Nemáš-li, můžeš zkusit **Stealth**: hod 2 kostkami proti svému Stealth (−1 za každý žeton).
+- **Vstup na díl:** Vstup na díl se žetony: máš-li přilepené monstrum, lízneš monstrum za každý žeton. Nemáš-li, můžeš zkusit **Stealth**: hod 2 kostkami proti svému Stealth (−1 za každý žeton).
 - **Range (dosah):** Short = tvůj díl · Mid = tvůj + kolmo sousední · Long = 1–2 díly daleko (ne tvůj).
-- **Gear: Storage (úložný prostor) 4; od každé karty Gear jen 1 kopie (kromě Fuel). Zbraň bez Ammo** nefunguje, ale zůstává.
+- **Gear a Storage:** Gear: Storage (úložný prostor) 4; od každé karty Gear jen 1 kopie (kromě Fuel). Zbraň bez Ammo nefunguje, ale zůstává.
 
 ⏸️ *Pauza na otázky.*
 
@@ -210,20 +210,20 @@ Každý tah přináší nová monstra a Hunger; tým vyhrává splněním mise.
 
 ## Rozšíření
 
-🔧 Rozšíření přidávají hlavně **nové sady monster, mise a postavy** – mise uvede, které sady monster použít. Základní pravidla tahu zůstávají.
+- **Co přidávají rozšíření:** 🔧 Rozšíření přidávají hlavně **nové sady monster, mise a postavy** – mise uvede, které sady monster použít. Základní pravidla tahu zůstávají.
 
 **Gothic Horrors**
 
-- V 1. vydání samostatné rozšíření s gotickými monstry; ve 2. vydání **samostatná hra**, která spojuje Gothic Horrors, Jurassic Perils, Allies of the Rapture a Kaiju Rising.
-- Postavy 2. vydání: kněz, ronin, hraničář, vědec, dobrodruh. **Tikající hodiny** spouštějí události a stavy **šílenství**. ❓ Které vydání máš, ověř na krabici **\[ověřit\]**.
+- **Gothic Horrors:** V 1. vydání samostatné rozšíření s gotickými monstry; ve 2. vydání **samostatná hra**, která spojuje Gothic Horrors, Jurassic Perils, Allies of the Rapture a Kaiju Rising.
+- **Postavy 2. vydání:** kněz, ronin, hraničář, vědec, dobrodruh. **Tikající hodiny** spouštějí události a stavy **šílenství**. ❓ Které vydání máš, ověř na krabici **\[ověřit\]**.
 
 **Kaiju Rising**
 
-- Obří monstra (kaiju) a mise s nimi. ❓ Zvláštní pravidla pro obry ověř v pravidlech rozšíření **\[ověřit\]**.
+- **Kaiju Rising:** Obří monstra (kaiju) a mise s nimi. ❓ Zvláštní pravidla pro obry ověř v pravidlech rozšíření **\[ověřit\]**.
 
 **Jurassic Perils**
 
-- Sada dinosaurů jako monster a související mise.
+- **Jurassic Perils:** Sada dinosaurů jako monster a související mise.
 
 **Allies of the Rapture**
 
@@ -231,20 +231,20 @@ Každý tah přináší nová monstra a Hunger; tým vyhrává splněním mise.
 
 **Time Traveler**
 
-- Samostatné rozšíření (není v Gothic Horrors 2. vyd.). ❓ Obsah ověř v krabici **\[ověřit\]**.
+- **Time Traveler:** Samostatné rozšíření (není v Gothic Horrors 2. vyd.). ❓ Obsah ověř v krabici **\[ověřit\]**.
 
 **Varianty ze základních pravidel**
 
 - **Veterán a pes:** jedna postava ze dvou figurek, sdílená kostka Hunger, monstra se dělí napůl.
 - **Multi-class (dvě povolání):** dva přeživší se sdíleným balíčkem, 8 karet do ruky, limit 20.
 - **Balíček Spawn** místo kostek – méně náhody.
-- Těžší varianta: hra končí vyřazením prvního přeživšího.
+- **Těžší varianta:** hra končí vyřazením prvního přeživšího.
 
 ## Sólo hra
 
 - Sólo má v pravidlech **úpravy**:
-  - karty se zraněním na **Long range** se počítají jako **Mid** a dávají **polovinu zranění** (zaokrouhlit nahoru);
-  - **Storage 6** místo 4;
-  - karty Scavenge se **nepočítají** do limitu ruky.
-- 💡 Napovídej: na první sólo zkus variantu **Multi-class** (dva přeživší se sdíleným balíčkem) nebo **veterána a psa** – víc možností na tah.
-- 🔴 **Častá chyba:** v sólu podceňovat balíček – čas neodměřuje Hunger, ale **počet karet**. Odhazování 2 za 1 balíček rychle vyčerpá.
+  - **Long range v sólu:** karty se zraněním na **Long range** se počítají jako **Mid** a dávají **polovinu zranění** (zaokrouhlit nahoru);
+  - **Storage v sólu:** Storage (úložný prostor) pro Gear je 6 místo 4.
+  - **Scavenge a limit ruky:** karty Scavenge se **nepočítají** do limitu ruky.
+- **Varianta pro sólo:** 💡 Napovídej: na první sólo zkus variantu **Multi-class** (dva přeživší se sdíleným balíčkem) nebo **veterána a psa** – víc možností na tah.
+- **Čas v sólu:** 🔴 **Častá chyba:** v sólu podceňovat balíček – čas neodměřuje Hunger, ale **počet karet**. Odhazování 2 za 1 balíček rychle vyčerpá.

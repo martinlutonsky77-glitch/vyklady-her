@@ -1,0 +1,90 @@
+# Dead Reckoning: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+0 = Příprava hry
+T = 1 · Hlavní fáze
+B = 2 · Bitva
+U = 3 · Úklid
+M = Mezi svými tahy
+K = Konec hry
+
+## Čím: Co řeším
+K = Karty a vylepšení
+S = Sails a loď
+I = Ostrovy a Influence
+B = Cannon a bitva
+N = Mince a náklad
+A = Achievements
+
+## Kdo: Kdo hraje
+H = Hráč na tahu
+P = Soupeři
+C = Wayward Covenant | SO
+
+## Rozšíření
+SO = Sólo
+DL = Sága 1: Deep Legends
+ST = Sága 2: Salt & Thunder
+FL = Flags of the Old World
+CT = Sága Changing Tides
+SD = Sea Dogs
+PC = Port of Call
+
+## Pravidla
+O čem hra je: 0 K | N K I B | H P
+Cíl: K | N | H P
+Konec hry: K | A | H P
+Deska a oceán: 0 | I S | H P
+Zásoby a Battle ship: 0 | K N I B | H P
+Výbava hráče: 0 | K S A N I | H P
+Startovní nastavení: 0 | N K | H P
+Karty Sailors: M | K | H
+Advancements: T U | K | H
+Ruka: U | K | H
+Hlavní fáze tahu: T | K | H
+Sails: T | S | H
+Symboly: T | B I N S | H
+Nákup: T | K | H
+Loď: T | N S | H
+Úklid: U | K S | H
+Ovládnutí ostrova: T | I | H
+Budovy: T | I B N | H P
+Bitva: B | B | H P
+Poražený a potopení: B | B N S | H P
+Ztráta při potopení: B | N S | H P
+Bitva proti budově: B | B I | H
+Režim Pirate: U | S B | H P
+Mince do součtu: K | N | H P
+Mince navíc: K | N A K S | H P
+Body za Influence: K | I N | H P
+Remíza na konci: K | B N | H P
+Wayward Covenant: 0 | K N | C | SO
+Tah Covenantu: T | K | C | SO
+Levá strana karty (mřížka): T | K I S B | C | SO
+Pravá strana: T | N I B | C | SO
+Suroviny Covenantu: U | N I | C | SO
+Bitvy Covenantu: B | B | C H | SO
+Útok Covenantu: T B | B | C H | SO
+Obtížnost: 0 | K | H C | SO
+Konec sóla: K | A B | H C | SO
+Achievements Covenantu: M K | A | H C | SO
+Dělení rozšíření: 0 | K | H P
+Sága Deep Legends: 0 | K | H P | DL
+Nové prvky Salt & Thunder: 0 T | S B | H | ST
+Další lodě: T | S K B | H | ST
+Lodě na stejném poli: T B U | S B | H | ST
+Potopená vedlejší loď: B | S N | H | ST
+Podmínky Salt & Thunder: 0 | K | H P | ST
+Flags of the Old World: 0 | K | H P | FL
+Favor: T B | N B K | H | FL
+Prime Cargo (vzácný náklad): T | N I | H | FL
+Kaperky: T M | K A | H P | FL
+Explorer: 0 | K | H P | FL
+Changing Tides: 0 | K | H P | FL CT
+Pátý Achievement: 0 K | A | H P | FL
+Sea Dogs: 0 K | K | H P | SD
+Balení Port of Call: 0 | K S I | H P | PC
+Výbušná děla: B | B | H P | PC
+Žetony Achievements: 0 K | A | H P | PC
+Nové ostrovy: 0 | I | H P | PC

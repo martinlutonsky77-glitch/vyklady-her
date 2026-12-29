@@ -158,14 +158,14 @@ Výklad na 12–15 minut. Styl: cíl (mince) a konec hry → karty v obálkách 
 
 🔧 **0. Příprava stolu**
 
-- Deska Harbor (přístav) a mřížka 3 × 4 oceánských desek: ostrovních 10 / 9 / 8 pro 4 / 3 / 2 hráče, zbytek otevřené moře. Odkryj jen 3 desky u Harboru.
-- 4 balíčky **Advancements (vylepšení)** podle řad, zásoba mincí, nákladu, vylepšení lodí a budov (Fort – pevnosti, Garrison – posádky, Outpost – základny), černé kostky, **Battle ship (bitevní loď, věž na kostky)** s bitevní deskou.
-- Každý hráč: 15 mincí v truhle, 30 kostek, 6 značek Achievements (úspěchy), deska lodi, molo, figurka lodi, pirátská vlajka a **12 karet Sailors (námořníci)** v obálkách.
-- Startovní náklad: 1. hráč 1, další 2, 3 a 2; čtvrtý hráč navíc vylepší jednu kartu v ruce.
+- **Deska a oceán:** Deska Harbor (přístav) a mřížka 3 × 4 oceánských desek: ostrovních 10 / 9 / 8 pro 4 / 3 / 2 hráče, zbytek otevřené moře. Odkryj jen 3 desky u Harboru.
+- **Zásoby a Battle ship:** 4 balíčky **Advancements (vylepšení)** podle řad, zásoba mincí, nákladu, vylepšení lodí a budov (Fort – pevnosti, Garrison – posádky, Outpost – základny), černé kostky, **Battle ship (bitevní loď, věž na kostky)** s bitevní deskou.
+- **Výbava hráče:** Každý hráč: 15 mincí v truhle, 30 kostek, 6 značek Achievements (úspěchy), deska lodi, molo, figurka lodi, pirátská vlajka a **12 karet Sailors (námořníci)** v obálkách.
+- **Startovní nastavení:** Startovní náklad: 1. hráč 1, další 2, 3 a 2; čtvrtý hráč navíc vylepší jednu kartu v ruce.
 
 **1. Úvod**
 
-🗣️ „Jste kapitáni pirátských lodí. Prozkoumáváte moře, ovládáte ostrovy, obchodujete a bojujete. Vyhrává nejvíc mincí. Vaše karty jsou v obálkách – kartu vylepšíte tak, že ji v obálce posunete na vyšší úroveň a přidáte k ní nové schopnosti.“
+- **O čem hra je:** 🗣️ „Jste kapitáni pirátských lodí. Prozkoumáváte moře, ovládáte ostrovy, obchodujete a bojujete. Vyhrává nejvíc mincí. Vaše karty jsou v obálkách – kartu vylepšíte tak, že ji v obálce posunete na vyšší úroveň a přidáte k ní nové schopnosti.“
 
 **2. Cíl a karty (blok 1)**
 
@@ -179,7 +179,7 @@ Výklad na 12–15 minut. Styl: cíl (mince) a konec hry → karty v obálkách 
 
 **3. Tah (blok 2)**
 
-- **Hlavní fáze** v libovolném pořadí: zahraj karty z ruky, použij jejich symboly (každou schopnost jednou za tah).
+- **Hlavní fáze tahu:** **Hlavní fáze** v libovolném pořadí: zahraj karty z ruky, použij jejich symboly (každou schopnost jednou za tah).
 - **Sails:** jednou za tah nastavíš Sails (max. 8) – součet symbolů Sails. Pohyb o 1 desku = 1 symbol Sails, jen kolmo. Prozkoumat smíš jen **1 novou desku za tah**.
 - **Symboly:** Cannon – dělo (1 kostka do bitvy), útočná vlajka (začít bitvu s lodí), Influence (kostky na ostrov), Produce – produkce (náklad/mince na ostrov), Build – stavba (budova na ovládaný ostrov), vylepšení lodi.
 - **Nákup:** až **2 Advancements nebo Encounters (setkání)** za tah.
@@ -193,7 +193,7 @@ Výklad na 12–15 minut. Styl: cíl (mince) a konec hry → karty v obálkách 
 - **Ovládnutí ostrova:** máš tam víc kostek než kdokoli jiný **a zároveň** víc, než je prázdných políček. Při každém získání kontroly přidej 1 **trvalou kostku**.
 - **Budovy:** Fort a Garrison blokují ostatní; Garrison dává 1 poškození projíždějícím lodím. Outpost přidá +1 nákladu a +1 minci při produkci a nejde napadnout.
 - **Bitva:** oba vezmou kostky (Cannon + karty + budovy; v Harboru bránící +4) a **vhodí je najednou do Battle ship**. Pak střídavě bitevní schopnosti, pak se vyhodnotí zóny: výbušné střely, Plunder (plenění), Damage (poškození), síla. Vyšší síla vyhrává, remíza = aktivní hráč.
-- **Poražený** bere 1 Damage; **5 Damage = potopení** (ztráta mincí, loď zpět do Harboru).
+- **Poražený a potopení:** **Poražený** bere 1 Damage; **5 Damage = potopení** (ztráta mincí, loď zpět do Harboru).
 
 ⏸️ *Pauza na otázky.*
 
@@ -203,10 +203,10 @@ Výklad na 12–15 minut. Styl: cíl (mince) a konec hry → karty v obálkách 
 
 **Konec hry a bodování**
 
-- Mince v truhle, na lodi a na ovládaných ostrovech.
-- Hodnoty Achievements; 1 mince za budovu na ovládaném ostrově; vylepšení lodi 1 (základní) / 2 (pokročilé); 1 mince za 2 Advancements.
-- Influence na ostrovech: nejvíc kostek bere vyšší hodnotu z ostrova, druhý nižší.
-- Remíza: rozhodne hod dělových kostek do Battle ship.
+- **Mince do součtu:** Mince v truhle, na lodi a na ovládaných ostrovech.
+- **Mince navíc:** Hodnoty Achievements; 1 mince za budovu na ovládaném ostrově; vylepšení lodi 1 (základní) / 2 (pokročilé); 1 mince za 2 Advancements.
+- **Body za Influence:** Influence na ostrovech: nejvíc kostek bere vyšší hodnotu z ostrova, druhý nižší.
+- **Remíza na konci:** Remíza: rozhodne hod dělových kostek do Battle ship.
 
 **Shrnutí (20 s)**
 
@@ -215,8 +215,8 @@ Výklad na 12–15 minut. Styl: cíl (mince) a konec hry → karty v obálkách 
 **Až během hry**
 
 - **Režim Pirate:** rozhoduje, co loď smí a jak s ní mohou ostatní bojovat; výchozí je Mercantile. ❓ Přesná pravidla obou režimů ověř v pravidlech **\[ověřit\]**.
-- Bitva loď proti budově: Fort 5 kostek, Garrison 2, obě 7; jen útočník má bitevní schopnosti.
-- Potopení: máš-li na lodi 5+ mincí, přijdeš o ně; jinak 5 z truhly. Dostane je ten, kdo tě potopil.
+- **Bitva proti budově:** Bitva loď proti budově: Fort 5 kostek, Garrison 2, obě 7; jen útočník má bitevní schopnosti.
+- **Ztráta při potopení:** Potopení: máš-li na lodi 5+ mincí, přijdeš o ně; jinak 5 z truhly. Dostane je ten, kdo tě potopil.
 
 **Malý slovníček:**
 
@@ -236,50 +236,50 @@ Karty dávají symboly, Sails pohyb, na místě se ovládá, obchoduje a bojuje;
 
 [[obrázek dead-reckoning-3: Rozšíření · tři ságy popořadě a dva doplňky]]
 
-🔧 První hru hraj jen se základem. Rozšíření se dělí na **ne-ságové části** (přidat kdykoli) a **ságy** – kampaňové balíčky se skrytým obsahem v obálkách, které se otevírají v průběhu her. Ságy jdou popořadě: 1 → 2 → 3.
+- **Dělení rozšíření:** 🔧 První hru hraj jen se základem. Rozšíření se dělí na **ne-ságové části** (přidat kdykoli) a **ságy** – kampaňové balíčky se skrytým obsahem v obálkách, které se otevírají v průběhu her. Ságy jdou popořadě: 1 → 2 → 3.
 
 **Sága 1: Deep Legends**
 
-- První sága, základ pro další dvě. Karty označené 1.00 se zamíchají do balíčků řad. ❓ Obsah a pravidla ověř v její knize setkání **\[ověřit\]**.
+- **Sága Deep Legends:** První sága, základ pro další dvě. Karty označené 1.00 se zamíchají do balíčků řad. ❓ Obsah a pravidla ověř v její knize setkání **\[ověřit\]**.
 
 **Sága 2: Salt & Thunder**
 
-- **Použitelné hned:** vylepšení lodi s útočnou vlajkou (1 útok za tah, jen když je dané podpalubí prázdné) a nová deska otevřeného moře.
+- **Nové prvky Salt & Thunder:** **Použitelné hned:** vylepšení lodi s útočnou vlajkou (1 útok za tah, jen když je dané podpalubí prázdné) a nová deska otevřeného moře.
 - **Další lodě:** získáš další figurku, kartu lodi a vylepšení do balíčku. Každý tah volíš jednu aktivní loď; karta spojená s další lodí dovolí hrát se dvěma. Sails a Cannon platí jen pro svou loď.
-- Lodě na stejném poli sdílejí Cannon a bitevní schopnosti; v režimu Pirate smí být na konci tahu jen jedna.
-- Potopená vedlejší loď je ze hry venku (bez pokuty 5 mincí).
-- Vyžaduje Ságu 1; karty 2.00 se přidávají postupně (5 na hru).
+- **Lodě na stejném poli:** Lodě na stejném poli sdílejí Cannon a bitevní schopnosti; v režimu Pirate smí být na konci tahu jen jedna.
+- **Potopená vedlejší loď:** Potopená vedlejší loď je ze hry venku (bez pokuty 5 mincí).
+- **Podmínky Salt & Thunder:** Vyžaduje Ságu 1; karty 2.00 se přidávají postupně (5 na hru).
 
 **Sága 3: Letters of Marque**
 
-- **Flags of the Old World (Vlajky Starého světa)** – jde přidat do jakékoli hry:
-  - 2 desky říší s ukazateli **Favor (přízeň)**; Favor získáš obchodem v Harboru, vylepšeními a bitvami s obchodními loděmi říší.
+- **Flags of the Old World:** **Flags of the Old World (Vlajky Starého světa)** – jde přidat do jakékoli hry:
+  - **Favor:** 2 desky říší s ukazateli **Favor (přízeň)**; Favor získáš obchodem v Harboru, vylepšeními a bitvami s obchodními loděmi říší.
   - **Prime Cargo (vzácný náklad):** žetony lícem dolů na moři a ostrovech; nejdřív je odkryješ, pak naložíš a použiješ nebo vyměníš za odměnu.
-  - **Letters of Marque (kaperky)** na vrcholu Favor dávají trvalé schopnosti a dají se přebrat. Achievement říše = 5 bodů.
-  - Nový Sailor **Explorer (průzkumník)** do každého balíčku.
-- **Sága Changing Tides** vyžaduje Flags of the Old World.
-- Volitelně: konec hry až při 5. Achievement.
+  - **Kaperky:** **Letters of Marque (kaperky)** na vrcholu Favor dávají trvalé schopnosti a dají se přebrat. Achievement říše = 5 bodů.
+  - **Explorer:** Nový Sailor **Explorer (průzkumník)** do každého balíčku.
+- **Changing Tides:** **Sága Changing Tides** vyžaduje Flags of the Old World.
+- **Pátý Achievement:** Volitelně: konec hry až při 5. Achievement.
 
 **Sea Dogs (Mořští vlci)**
 
-- Doplňkové karty ke kampani: po každé kampaňové hře dostane každý 3 karty (vítěz o 2 víc), jednu zasune k odpovídající kartě Sailor a nechá si ji po celou kampaň.
+- **Sea Dogs:** Doplňkové karty ke kampani: po každé kampaňové hře dostane každý 3 karty (vítěz o 2 víc), jednu zasune k odpovídající kartě Sailor a nechá si ji po celou kampaň.
 
 **Port of Call**
 
-- Nové karty Sailors (balíček buď celý nový, nebo celý původní), oboustranné desky lodí, 5 oceánských desek, 16 Advancements, 8 Encounters, 8 vylepšení lodí.
+- **Balení Port of Call:** Nové karty Sailors (balíček buď celý nový, nebo celý původní), oboustranné desky lodí, 5 oceánských desek, 16 Advancements, 8 Encounters, 8 vylepšení lodí.
 - **Výbušná děla:** bílé/šedé kostky; počítají se jako Cannon, a když padnou do zóny výbušné střely, vhodí se znovu (s možností přidat kostky).
 - **Žetony Achievements:** oboustranné, nahrazují Achievements na desce Harbor alternativami (např. Průkopník, Válečník, Pokladník).
-- Nové ostrovy: Ďábelův průliv, Vražedná skála, Zlaté břehy, Maják, Rychlé moře.
+- **Nové ostrovy:** Nové ostrovy: Ďábelův průliv, Vražedná skála, Zlaté břehy, Maják, Rychlé moře.
 
 ## Sólo hra
 
-- Soupeřem je umělá posádka **Wayward Covenant (Bloudicí Covenant)** – 18 karet v obálkách. Hra se staví jako pro 2, Covenant nemá desku lodi ani truhlu; jeho zásoba (start 15) je veřejná.
-- **Covenant hraje první.** Odkryje kartu; tahy 1–3 používají horní část (A), tahy 4–6 další (B) atd.
+- **Wayward Covenant:** Soupeřem je umělá posádka **Wayward Covenant (Bloudicí Covenant)** – 18 karet v obálkách. Hra se staví jako pro 2, Covenant nemá desku lodi ani truhlu; jeho zásoba (start 15) je veřejná.
+- **Tah Covenantu:** **Covenant hraje první.** Odkryje kartu; tahy 1–3 používají horní část (A), tahy 4–6 další (B) atd.
 - **Levá strana karty (mřížka):** vezme Advancement, položí Influence (po 2 kostkách), přesune loď na koncové pole, vyhodnotí podmínky (útok, když máš 3+ Cannon; Influence na tvůj nejsilnější ostrov).
 - **Pravá strana:** mince, stavby, produkce, opravy, útoky, poraz obchodní loď…
-- Na konci tahu si vezme suroviny z ovládaných ostrovů; 3 stejné se mění za 1 druhé.
+- **Suroviny Covenantu:** Na konci tahu si vezme suroviny z ovládaných ostrovů; 3 stejné se mění za 1 druhé.
 - **Bitvy:** remízu loď proti lodi vyhrává Covenant. Jeho Cannon = 1 + Cannon na vylepšeních lodi + 1 za budovu na poli (+4 v Harboru) + 1 za každé 2 Cannon/bitevní schopnosti na pirátských vylepšeních. Bitevní schopnosti nemá.
 - **Obtížnost:** Normální (modrá strana) · Těžká (napůl červená) · Expertní (červená) · Extrémní (+ bonusová karta každý 3. tah).
 - **Konec:** kdo první získá 4. Achievement, druhý má ještě jeden tah. V posledním tahu máš +2 kostky do bitev.
-- 🔴 **Častá chyba:** zapomenout, že Covenant útočí, jakmile má tvá loď **3 a víc Cannon** – i v Harboru.
-- 💡 Napovídej: Covenant může získávat jen některé Achievements (Mistr obchodník ne) – sleduj, které mu chybí, a závod o čtvrtý Achievement plánuj podle toho.
+- **Útok Covenantu:** 🔴 **Častá chyba:** zapomenout, že Covenant útočí, jakmile má tvá loď **3 a víc Cannon** – i v Harboru.
+- **Achievements Covenantu:** 💡 Napovídej: Covenant může získávat jen některé Achievements (Mistr obchodník ne) – sleduj, které mu chybí, a závod o čtvrtý Achievement plánuj podle toho.

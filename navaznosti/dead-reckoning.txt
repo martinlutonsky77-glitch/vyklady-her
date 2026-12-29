@@ -1,0 +1,74 @@
+# Dead Reckoning: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## Cíl a příprava
+O čem hra je: –
+Cíl: O čem hra je
+Konec hry: Cíl
+Deska a oceán: O čem hra je
+Zásoby a Battle ship: Deska a oceán
+Výbava hráče: Deska a oceán
+Startovní nastavení: Výbava hráče
+
+## Karty
+Karty Sailors: Výbava hráče
+Advancements: Karty Sailors
+Ruka: Karty Sailors
+
+## Tah
+Hlavní fáze tahu: Ruka
+Sails: Hlavní fáze tahu
+Symboly: Hlavní fáze tahu
+Nákup: Hlavní fáze tahu, Advancements
+Loď: Sails, Symboly
+Úklid: Nákup, Ruka, Advancements
+
+## Ostrovy a bitvy
+Ovládnutí ostrova: Symboly
+Budovy: Ovládnutí ostrova
+Bitva: Symboly, Zásoby a Battle ship
+Poražený a potopení: Bitva
+Ztráta při potopení: Poražený a potopení
+Bitva proti budově: Bitva, Budovy
+Režim Pirate: Úklid, Bitva
+
+## Konec a bodování
+Mince do součtu: Konec hry, Ovládnutí ostrova
+Mince navíc: Mince do součtu, Budovy, Advancements
+Body za Influence: Mince do součtu, Ovládnutí ostrova
+Remíza na konci: Mince do součtu, Bitva
+
+## Sólo
+Wayward Covenant: Výbava hráče
+Tah Covenantu: Wayward Covenant
+Levá strana karty (mřížka): Tah Covenantu, Advancements, Ovládnutí ostrova
+Pravá strana: Tah Covenantu, Budovy, Bitva
+Suroviny Covenantu: Tah Covenantu, Ovládnutí ostrova
+Bitvy Covenantu = Bitvy: Wayward Covenant, Bitva
+Útok Covenantu: Bitvy Covenantu, Levá strana karty (mřížka)
+Obtížnost: Wayward Covenant
+Konec sóla = Konec: Konec hry, Wayward Covenant
+Achievements Covenantu: Konec sóla
+
+## Rozšíření
+Dělení rozšíření: O čem hra je
+Sága Deep Legends: Dělení rozšíření
+Nové prvky Salt & Thunder: Sága Deep Legends, Bitva
+Další lodě: Nové prvky Salt & Thunder, Sails
+Lodě na stejném poli: Další lodě, Režim Pirate
+Potopená vedlejší loď: Další lodě, Ztráta při potopení
+Podmínky Salt & Thunder: Sága Deep Legends
+Flags of the Old World: Dělení rozšíření
+Favor: Flags of the Old World, Bitva
+Prime Cargo (vzácný náklad): Flags of the Old World, Loď
+Kaperky: Favor
+Explorer: Flags of the Old World, Karty Sailors
+Changing Tides: Flags of the Old World
+Pátý Achievement: Konec hry, Flags of the Old World
+Sea Dogs: Karty Sailors, Dělení rozšíření
+Balení Port of Call: Karty Sailors, Dělení rozšíření
+Výbušná děla: Balení Port of Call, Bitva
+Žetony Achievements: Balení Port of Call, Konec hry
+Nové ostrovy: Balení Port of Call, Ovládnutí ostrova

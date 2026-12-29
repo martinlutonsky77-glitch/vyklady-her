@@ -1,0 +1,50 @@
+# Shiver Me Timbers: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## O co jde
+O čem hra je: –
+Life Goal: O čem hra je
+Další body: O čem hra je
+Konec hry: Life Goal
+Kostra kola: O čem hra je
+
+## Příprava
+Výběr Life Goals: Life Goal
+Loď a zlato: O čem hra je
+Fortresses a Merchants: O čem hra je
+Začínající hráč: –
+
+## Tah
+Tři akce: Kostra kola
+Plavba: Tři akce, Loď a zlato
+Vylepšení lodi: Tři akce, Loď a zlato
+Obchod: Plavba
+Crew / Rituals = Crew / Rituals (posádka / rituály): Plavba
+Hledání pokladu: Plavba
+Mise: Plavba
+Útok a monstra: Plavba
+Volné akce: Tři akce, Loď a zlato
+Konec kola: Kostra kola, Plavba, Fortresses a Merchants
+Ukázka tří akcí: Obchod
+
+## Souboje
+Přestřelka: Útok a monstra, Plavba
+Abordáž a Fortresses: Útok a monstra, Loď a zlato
+Duel: Abordáž a Fortresses
+Vítěz duelu: Duel, Další body
+Monstra: Útok a monstra, Crew / Rituals
+
+## Epický režim
+Příprava epického režimu: Výběr Life Goals, Loď a zlato
+
+## Pátý hráč
+Co přidá pátý hráč = Co přidá: Výběr Life Goals
+Změny pravidel v pěti = Jak mění pravidla: Co přidá pátý hráč
+Kdy zapojit pátého = Kdy ho zapojit: Co přidá pátý hráč
+Výklad v pěti: Co přidá pátý hráč
+
+## Sólo
+Sólo pravidla: O čem hra je
+Učení za dva kapitány: Sólo pravidla, Duel

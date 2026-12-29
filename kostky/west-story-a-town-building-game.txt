@@ -1,0 +1,89 @@
+# West Story: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze kola
+P = Příprava hry
+H = 1 · Hometown Phase
+C = 2 · Cowboy Phase
+R = 3 · Restoring Order Phase
+K = Konec hry
+
+## Čím: Co řeším
+D = Kostky a aktivace
+B = Karty a budovy
+Z = Coins, hats a cows
+A = Akce a dovednosti
+T = Trh a nákup
+S = Sheriff
+M = Body a License
+- = Průběh hry
+
+## Kdo: Kdo hraje | Kdo
+H = Hráč
+S = Sheriff
+T = Soupeř Tom | SO
+
+## Rozšíření
+PI = Pioneers
+SO = Automa Tom (sólo)
+
+## Pravidla
+Cíl hry: C K | M | H
+Tři zdroje: H C | Z | H
+Body během hry: H C | M | H
+Body na konci: K | M | H
+Poloha na stezce: C | M A | H
+Kolo: H C R | - D | H S
+Příprava první hry: P | B - | H
+
+Hometown: P H | B | H
+Kostky: H | D | H S
+Aktivace karet: H | D B | H
+Combo: H | D B Z | H
+Jedno Combo za kolo: H C | D | H
+Production: H | B Z | H
+Anvils: H | B A | H
+Zamknutí: H C | D B | H
+Padne zamčená karta: H | D B | H
+Plná řada: H C | D B | H
+
+Tah v Cowboy Phase: C | A T | H S
+Cow za vynechání: C | Z A T | H
+Raid: C | A Z | H
+Behind Bars: C | A M Z | H
+Business in Town: C | A | H
+Trading Post: C K | A M Z | H
+Robbery: C K | A M | H
+Market Swindle: C | A T | H
+Trh a rezervace: C | T | H
+New License: C | A M Z | H
+Nákup: C | T Z M B | H
+Hats propadnou: C R | Z | H
+
+Restoring Order Phase: R | - S | H S
+Nový Sheriff: R | S Z | H S
+Sheriff card a úklid: R | S Z A | S
+Konec hry a shoda: K | M S - | H S
+
+Whole Gang: C | A D | S
+Cows: C | Z M | H
+Joker: C K | D B | H
+Aktivace v Cowboy Phase: C | D B | H
+Akce navíc: C | A B | H
+Celé kolo po stezce: H C | M | H
+
+Moduly Pioneers: P | - | H | PI
+Raccoon: P | B | H | PI
+Nové budovy: P | B | H | PI
+Nové Sheriff cards: P R | S | S | PI
+Asymmetric Start: P | B | H | PI
+Gold Rush: P H C | B D T | H | PI
+Kdy zapojit: P | - | H | PI
+
+Automa: P | - | T | SO
+Příprava Toma: P | - D Z | T | SO
+Začátek s Tomem: P R | S | H T | SO
+Zdroje Toma: C | Z M | T | SO
+Tah Toma: C | D A | T | SO
+Tom jinak než ty: C | T A M | T | SO
+License Toma: C | M A Z | T | SO

@@ -159,7 +159,7 @@ Oct 28, 2026 · @Promens
 
 ### 1. O čem hra je (30 s)
 
-🗣️ „Každý vede kouzelnou železniční společnost. Stavíte koleje po mapě a Spellcars (kouzelné vagony), které máte v railyard (depu), dávají akce. Conductor (průvodčí) jede po trati nad railyardem a kde zastaví, ten sloupec Spellcars se spustí. Když dojede na End of the Line (konečnou), doručíte zboží do města a vylepšíte se. Body jsou za zboží a za Demand (poptávky) měst.“
+- **O čem hra je:** 🗣️ „Každý vede kouzelnou železniční společnost. Stavíte koleje po mapě a Spellcars (kouzelné vagony), které máte v railyard (depu), dávají akce. Conductor (průvodčí) jede po trati nad railyardem a kde zastaví, ten sloupec Spellcars se spustí. Když dojede na End of the Line (konečnou), doručíte zboží do města a vylepšíte se. Body jsou za zboží a za Demand (poptávky) měst.“
 
 ### 2. Pojmy na stole
 
@@ -169,33 +169,33 @@ Oct 28, 2026 · @Promens
 | **Spellcars** | Dílky v railyardu ve sloupcích. Dají stavbu kolejí, manu, pustiny… |
 | **Conductor** | Figurka na trati nad railyardem. Kde zastaví, ten sloupec se aktivuje. |
 | **End of the Line** | Konec trati: Deliver (doručení) + povinný Upgrade (vylepšení), pak Conductor zpět na start. |
-| **Network (síť**) | Hexy s vaším Spellcarem (v Network) a sousední hexy (u Network). Nemusí být souvislá. |
+| **Network** (síť) | Hexy s vaším Spellcarem (v Network) a sousední hexy (u Network). Nemusí být souvislá. |
 | **Specialisté** | Kapitán, Inženýr, Zeměměřič (1× za hru), Přednosta stanice (každý tah). |
 | **Demand** | Dílky ve městech: 2 / 3 / 4 kusy zboží najednou = 1 / 2 / 3 VB navíc. |
 
 ### 3. Tah
 
-1. **Specialisté** (nepovinné): použijte libovolné.
+1. **Použití specialistů:** **Specialisté** (nepovinné): použijte libovolné.
 2. **Hlavní akce** (jedna z těchto):
-   - **Administrat**e (administrativa): vraťte si všechnu manu, otočte kapitána a inženýra lícem nahoru, vezměte 1 Spellcar z trhu.
-   - **Move + Activate (jízda a aktivace): Conductor** o 1 / 2 / 3 / 4 pole za 0 / 1 / 3 / 6 many, pak spusťte Spellcars ve sloupci pod ním: 1 zdarma, 2 různé za 1, 3 různé za 3 many.
-3. **End of the Line (když na ni dojede): smíte doručit, musíte vylepšit, Conductor** zpět na start.
+   - **Administrate:** **Administrate** (administrativa): vraťte si všechnu manu, otočte kapitána a inženýra lícem nahoru, vezměte 1 Spellcar z trhu.
+   - **Move + Activate:** **Move + Activate** (jízda a aktivace): **Conductor** o 1 / 2 / 3 / 4 pole za 0 / 1 / 3 / 6 many, pak spusťte Spellcars ve sloupci pod ním: 1 zdarma, 2 různé za 1, 3 různé za 3 many.
+3. **Krok End of the Line:** **End of the Line** (když na ni dojede): smíte doručit, musíte vylepšit, **Conductor** zpět na start.
 
 ### 4. Deliver a Upgrade
 
 - **Deliver:** vyberte město u vaší Network a vezměte libovolné zboží jeho barvy z hexů v Network (nemusí být u města). 1 VB za kus + případná Demand.
-- **Upgrade (**1 ze 3): +mana a vrácení many / nový specialista jiného typu a otočení kapitána a inženýra / 2 Spellcars z trhu.
+- **Upgrade:** **Upgrade** (1 ze 3): +mana a vrácení many / nový specialista jiného typu a otočení kapitána a inženýra / 2 Spellcars z trhu.
 
 ### 5. Stavba kolejí
 
-- Spellcar na hex u Network s požadovaným terénem. Ne do města, max. 3 Spellcars na hex, nikdy 2 vaše na jednom.
-- **Transfers (přestupy**): přes město 3, přes pustinu 4, přes soupeře 2 many.
+- **Kam stavět:** Spellcar na hex u Network s požadovaným terénem. Ne do města, max. 3 Spellcars na hex, nikdy 2 vaše na jednom.
+- **Transfers:** **Transfers** (přestupy): přes město 3, přes pustinu 4, přes soupeře 2 many.
 
 ### 6. Konec hry
 
-Když je rozdáno dost Demand (6 / 5 / 4 pro 2–3 / 4 / 5+ hráčů) nebo někomu dojdou Spellcars, dohraje se kolo až k začínajícímu hráči. Pak každý v obráceném pořadí ještě jednou doručí. Body: zboží + Demand (+ ocenění v pokročilé hře).
+- **Konec hry:** Když je rozdáno dost Demand (6 / 5 / 4 pro 2–3 / 4 / 5+ hráčů) nebo někomu dojdou Spellcars, dohraje se kolo až k začínajícímu hráči. Pak každý v obráceném pořadí ještě jednou doručí. Body: zboží + Demand (+ ocenění v pokročilé hře).
 
-💡 Napovídej: „Dlouhá jízda je drahá. Často je lepší jet o 1 nebo 2 pole a hlídat si sloupce.“
+- **Dlouhá jízda:** 💡 Napovídej: „Dlouhá jízda je drahá. Často je lepší jet o 1 nebo 2 pole a hlídat si sloupce.“
 
 ⏸️ Pauza na otázky, pak vyberte společnosti a kapitány.
 
@@ -203,19 +203,19 @@ Když je rozdáno dost Demand (6 / 5 / 4 pro 2–3 / 4 / 5+ hráčů) nebo něko
 
 [[obrázek empyreal-spells-steam-2: tah · administrativa, nebo jízda až na konečnou]]
 
-Body přináší jen Deliver na End of the Line. Administrate nic nevydělá, ale bez ní dojde mana.
+- **Body jen za Deliver:** Body přináší jen Deliver na End of the Line. Administrate nic nevydělá, ale bez ní dojde mana.
 
 ## Rozšíření a sólo
 
 | Rozšíření | Co přináší |
 | --- | --- |
-| **As Above, So Below** | 2 nové společnosti (Starchaser Rails: rychlá, teleport na okraj mapy; Underland Dispatch: Transfers zdarma, přesuny mezi pustinami), noví kapitáni pro 6 základních společností, specialisté, Spellcars a ocenění. Modul **Metro**s (metropole): divoká města uprostřed mapy, berou zboží všech barev a dávají bonusy. **Advisors (rádci**): nový typ specialisty. Dlaždice pro 7–8 hráčů. **Sólo balíček** (automat). |
+| **As Above, So Below** | 2 nové společnosti (Starchaser Rails: rychlá, teleport na okraj mapy; Underland Dispatch: Transfers zdarma, přesuny mezi pustinami), noví kapitáni pro 6 základních společností, specialisté, Spellcars a ocenění. Modul **Metros** (metropole): divoká města uprostřed mapy, berou zboží všech barev a dávají bonusy. **Advisors (rádci**): nový typ specialisty. Dlaždice pro 7–8 hráčů. **Sólo balíček** (automat). |
 | **Far Corners** | Malé rozšíření: 4 nové Metros, 3 specialisté. |
 | **Deluxe Upgrade** | Lepší komponenty, pravidla nemění. ❓ **\[ověřit\]** obsah v krabici. |
 
-- Metros a Advisors přidejte až po první hře, nové společnosti klidně hned.
+- **Kdy přidat rozšíření:** Metros a Advisors přidejte až po první hře, nové společnosti klidně hned.
 
 ### Sólo
 
-- Sólo hrajete proti **automatu** ze sólo balíčku z As Above, So Below. Automat jde přidat i do hry více hráčů.
-- ❓ **\[ověřit\]** přesný tah automatu a jeho bodování v pravidlech rozšíření. Recenze upozorňuje na nejednoznačná rozhodnutí automatu: domluvte si předem, jak je řešit.
+- **Automat:** Sólo hrajete proti **automatu** ze sólo balíčku z As Above, So Below. Automat jde přidat i do hry více hráčů.
+- **Rozhodnutí automatu:** ❓ **\[ověřit\]** přesný tah automatu a jeho bodování v pravidlech rozšíření. Recenze upozorňuje na nejednoznačná rozhodnutí automatu: domluvte si předem, jak je řešit.

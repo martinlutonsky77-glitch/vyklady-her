@@ -1,0 +1,62 @@
+# Empyreal: Spells & Steam: štítky pro záložku „Kostka pravidel“. Názvy pravidel jsou z navaznosti/<slug>.txt a musí tu být všechna.
+#   Pravidlo: kdy | čím | kdo | rozšíření (nepovinné; pravidlo platí, jen když jsou zapnutá všechna uvedená); * = všechny položky strany
+
+## Kdy: Fáze hry
+P = Příprava hry
+S = 1 · Specialisté
+A = 2 · Administrate
+J = 2 · Move + Activate
+E = 3 · End of the Line
+K = Konec hry
+
+## Čím: Co řeším
+M = Mana
+C = Spellcars
+P = Conductor
+N = Network a stavba
+D = Doručení a Demand
+S = Specialisté
+B = Body
+
+## Kdo: Kdo hraje | Kdo
+H = Hráč
+V = Všichni
+A = Automat | SO
+
+## Rozšíření
+AS = As Above, So Below
+FC = Far Corners
+DU = Deluxe Upgrade
+SO = Sólo
+
+## Pravidla
+O čem hra je: P K | C P D B | V
+Spellcars: A J | C | H
+Mana: A J E | M | H
+Conductor: J | P C | H
+End of the Line: E | P D | H
+Network: J E | N C | H
+Demand: E K | D B | V
+Specialisté: S | S | H
+
+Použití specialistů: S | S | H
+Administrate: A | M S C | H
+Move + Activate: J | P M C | H
+Krok End of the Line: E | P D | H
+Dlouhá jízda: J | P M C | H
+
+Deliver: E K | D N B | H
+Upgrade: E | M S C | H
+Kam stavět: J | N C | H
+Transfers: J | N M | H
+
+Body jen za Deliver: A E | B D M | H
+Konec hry: K | D C B | V
+
+As Above So Below: P | C S N | V | AS
+Far Corners: P | S D | V | FC
+Deluxe Upgrade: P | C | V | DU
+Kdy přidat rozšíření: P | C S | V | AS
+
+Automat: P | C | A | AS SO
+Rozhodnutí automatu: P J | B | A | AS SO

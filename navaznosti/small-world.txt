@@ -1,0 +1,106 @@
+# Small World: která pravidla na sebe navazují. Z toho je na webu záložka „Krok za krokem“.
+#   Název: na čem stojí, …      (smí stát jen na pravidlech uvedených výš; – = na ničem)
+#   Název na webu = Název ve výkladu: …
+# Texty se berou ze záložky Výklad: oddíl ###, odrážka „- **Název:** …“, bod „1. **Název:** …“ nebo řádek tabulky „| **Název** … |“.
+
+## O co jde
+Národy a Schopnosti: –
+Cíl hry: –
+Herní kola: Cíl hry
+Vyčerpání Rasy: Národy a Schopnosti
+Příprava stolu: Národy a Schopnosti, Herní kola
+
+## První tah
+Výběr kombinace: Příprava stolu
+První Dobytí: Výběr kombinace
+Dobytí území: První Dobytí
+Ztráty soupeře: Dobytí území
+Ustupující žetony: Ztráty soupeře
+Poslední pokus o dobytí: Dobytí území
+Území před hodem: Poslední pokus o dobytí
+Přeskupování vojsk: Dobytí území
+Získávání Vítězných Mincí: Přeskupování vojsk, Cíl hry
+
+## Další tahy a Úpadek
+Volba tahu: Získávání Vítězných Mincí, Vyčerpání Rasy
+Rozšířit říši: Volba tahu
+Vstup do Úpadku: Volba tahu
+Rasa v Úpadku: Vstup do Úpadku
+Úpadek bez dobývání: Vstup do Úpadku
+Jen jedna Rasa v Úpadku: Rasa v Úpadku
+Načasování Úpadku: Rasa v Úpadku
+Konec hry: Herní kola, Získávání Vítězných Mincí
+
+## Drobnosti během hry
+Čtení schopností: Výběr kombinace
+Hora bez žetonu: Dobytí území
+Dobytí vlastního Úpadku: Rasa v Úpadku, Dobytí území
+Vstup nové Rasy: Rasa v Úpadku, První Dobytí
+Ztráta všech území: Ztráty soupeře, První Dobytí
+Prázdná hromádka Schopností: Výběr kombinace
+Rozměňování Mincí: Získávání Vítězných Mincí
+
+## Cursed!
+Balíček Cursed! = Cursed!: Čtení schopností
+Schopnost Cursed = Cursed: Balíček Cursed!, Výběr kombinace
+Schopnost Were- = Were-: Balíček Cursed!, Dobytí území
+Schopnost Marauding = Marauding: Balíček Cursed!, Poslední pokus o dobytí
+Schopnost Hordes of = Hordes of: Balíček Cursed!, Vstup do Úpadku
+Rasa Kobolds = Kobolds: Balíček Cursed!, Přeskupování vojsk
+
+## Grand Dames
+Balíček Grand Dames = Grand Dames of Small World: Čtení schopností
+Rasa Gypsies / Nomads = Gypsies / Nomads: Balíček Grand Dames, Rozšířit říši
+Rasa Priestesses = Priestesses: Balíček Grand Dames, Rasa v Úpadku
+Rasa White Ladies = White Ladies: Balíček Grand Dames, Rasa v Úpadku
+
+## Be Not Afraid
+Balíček Be Not Afraid = Be Not Afraid...: Čtení schopností
+Rasa Barbarians = Barbarians: Balíček Be Not Afraid, Poslední pokus o dobytí
+Rasa Pixies = Pixies: Balíček Be Not Afraid, Přeskupování vojsk
+Rasa Homunculi = Homunculi: Balíček Be Not Afraid, Výběr kombinace
+Rasa Pygmies = Pygmies: Balíček Be Not Afraid, Ztráty soupeře
+Rasa Leprechauns = Leprechauns: Balíček Be Not Afraid, Přeskupování vojsk
+Schopnost Catapult = Catapult: Balíček Be Not Afraid, Dobytí území
+Schopnost Mercenary = Mercenary: Balíček Be Not Afraid, Dobytí území
+
+## Royal Bonus
+Balíček Royal Bonus = Royal Bonus: Čtení schopností
+Schopnost Behemoth = Behemoth: Balíček Royal Bonus, Ztráty soupeře
+Schopnost Fireball = Fireball: Balíček Royal Bonus, Přeskupování vojsk
+Rasa Igors = Igors: Balíček Royal Bonus, Ztráty soupeře
+Rasa Fauns = Fauns: Balíček Royal Bonus, Přeskupování vojsk
+
+## Sky Islands
+Příprava Sky Islands = Příprava: Příprava stolu
+Přístupové body = Access points (přístupové body): Příprava Sky Islands
+Délka hry se Sky Islands = Délka hry: Příprava Sky Islands, Herní kola
+Vstup na ostrovy: Přístupové body, První Dobytí
+Cloud bridges (mosty z mraků): Vstup na ostrovy, Dobytí území
+Jezero na ostrově: Vstup na ostrovy
+Bonus za celý ostrov = Bonus: Vstup na ostrovy, Získávání Vítězných Mincí
+Schopnost Zeppelined = Zeppelined: Vstup na ostrovy, Poslední pokus o dobytí
+Schopnost Airborne = Airborne: Příprava Sky Islands, Dobytí území
+Schopnost Haggling = Haggling: Příprava Sky Islands, Ztráty soupeře
+Schopnost Gunner = Gunner: Příprava Sky Islands, Dobytí území
+Schopnost Exploring = Exploring: Vstup na ostrovy, Získávání Vítězných Mincí
+Schopnost Racketeering = Racketeering: Příprava Sky Islands, Výběr kombinace
+Rasa Storm Giants = Storm Giants: Vstup na ostrovy
+Rasa Drakons = Drakons: Příprava Sky Islands, Dobytí území
+Rasa Wendigos = Wendigos: Příprava Sky Islands, Ztráty soupeře
+Zbylé schopnosti ostrovů: Příprava Sky Islands, Rasa v Úpadku
+
+## Small World Underground
+Samostatná hra: Konec hry
+Co je stejné: Samostatná hra, Poslední pokus o dobytí
+Mapa Underground = Mapa: Samostatná hra
+Monsters místo Ztracených Kmenů: Mapa Underground
+Black Mountain: Mapa Underground, Dobytí území
+River: Mapa Underground, Dobytí území
+Popular Places a Righteous Relics: Monsters místo Ztracených Kmenů
+Prázdné území: Monsters místo Ztracených Kmenů
+Přenos Ras a Schopností: Samostatná hra, Čtení schopností
+Moře a River: Přenos Ras a Schopností, River
+Rovnocenná území: Přenos Ras a Schopností
+Místa a relikvie v základní hře: Popular Places a Righteous Relics
+Sporné Rasy: Přenos Ras a Schopností

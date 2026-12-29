@@ -211,68 +211,72 @@ Obsah obrázku, 6 panelů:
 
 **Vydání:** anglické, AEG, John D. Clair. Krabice obsahuje základní hru + Vale of Magic, Vale of the Wild a Mana Storm. Oficiální český překlad není, proto zásadní pojmy píšu anglicky (poprvé s pracovním překladem v závorce). První hru nebo dvě hraj jen se základní hrou.
 
-🔧 **Příprava stolu:** každý hráč 20 startovních karet v obalech (9 Cursed Land, 3 Fertile Soil, 8 prázdných) a mana token. Uprostřed **commons** (společná nabídka): 3 advancements z každého balíčku (level 1: 12/15/18 karet pro 2/3/4 hráče, level 2 a 3 všechny) + balíček Fertile Soil. 4 vale cards level 1 a 4 level 2 lícem nahoru. Pool VP tokens: 23/28/33 pro 2/3/4 hráče. Pole: na startu 2 Cursed Land v poli a třetí on-deck.
+- **Příprava stolu:** 🔧 každý hráč 20 startovních karet v obalech (9 Cursed Land, 3 Fertile Soil, 8 prázdných) a mana token. Uprostřed **commons** (společná nabídka): 3 advancements z každého balíčku (level 1: 12/15/18 karet pro 2/3/4 hráče, level 2 a 3 všechny) + balíček Fertile Soil. 4 vale cards level 1 a 4 level 2 lícem nahoru. Pool VP tokens: 23/28/33 pro 2/3/4 hráče. Pole: na startu 2 Cursed Land v poli a třetí on-deck.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
-🗣️ „Jste druidské klany, které čistí prokletou Valley of Life. Karty v balíčku jsou kousky údolí a každé vylepšení, které na ně zasunete, je nový život. Vyhrává ten, kdo má na konci nejvíc bodů. Body získáte z žetonů, z vylepšení a z údolí. Hra končí, když dojdou body tokens.“
+- **Cíl hry:** 🗣️ „Jste druidské klany, které čistí prokletou Valley of Life. Karty v balíčku jsou kousky údolí a každé vylepšení, které na ně zasunete, je nový život. Vyhrává ten, kdo má na konci nejvíc bodů. Body získáte z žetonů, z vylepšení a z údolí. Hra končí, když dojdou body tokens.“
 
-Základní myšlenka: **karty nekupujete, vylepšujete je**. Vylepšení je průhledná karta, která se zasune do obalu na jinou kartu a dává jí nové schopnosti, symboly a body.
+- **Vylepšování místo kupování:** Základní myšlenka: **karty nekupujete, vylepšujete je**. Vylepšení je průhledná karta, která se zasune do obalu na jinou kartu a dává jí nové schopnosti, symboly a body.
 
 Zvlášť zmiň tyto symboly na kartách:
 
-- **Decay (hniloba):** hrozí zkažením. **Growth (růst):** hnilobu ruší. **Mana:** kupuje vylepšení. **Spirit symbols (duchové):** Animal, Forest, Sky, Wild, kupují vale cards. **VP:** body.
+- **Decay (hniloba):** hrozí zkažením.
+- **Growth (růst):** hnilobu ruší.
+- **Mana:** kupuje vylepšení.
+- **Spirit symbols (duchové):** Animal, Forest, Sky, Wild, kupují vale cards.
+- **VP:** body.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 2 · Planting Phase
 
-🗣️ „Na začátku tahu se rozhodnete: pasujete, nebo riskujete. Riskujete tak, že on-deck card, tedy kartu na řadě, přesunete do pole vpravo a otočíte další. Můžete riskovat, kolikrát chcete, dokud se nezkazíte. Zkazíte se, když máte čtyři hniloby v poli a na řadě dohromady.“
+- **Riskování v tahu:** 🗣️ „Na začátku tahu se rozhodnete: pasujete, nebo riskujete. Riskujete tak, že on-deck card, tedy kartu na řadě, přesunete do pole vpravo a otočíte další. Můžete riskovat, kolikrát chcete, dokud se nezkazíte. Zkazíte se, když máte čtyři hniloby v poli a na řadě dohromady.“
 
 1. **Pass nebo push:** rozhodni se. Při pass jdi rovnou do Harvest Phase.
 2. **Push:** polož on-deck card do pole vpravo, vyřeš „When Played“, otoč další on-deck card.
 3. **Zkontroluj Spoil:** hniloby v poli a na řadě. Čtyři a víc = Spoil. Každý **growth** ruší jednu hnilobu.
 4. **Při Spoil:** přeskočíš Harvest Phase a jdeš rovnou do Discard Phase. Otoč mana token na active jako útěchu.
-5. Když dojde balíček, zamíchej odhazovací balíček, je to nový balíček. Jsou-li všechny karty v poli, musíš pasovat.
+5. **Prázdný balíček:** Když dojde balíček, zamíchej odhazovací balíček, je to nový balíček. Jsou-li všechny karty v poli, musíš pasovat.
 
-🔴 **Častá chyba:** počítat z on-deck card i jiné symboly. Z karty na řadě se počítá jen decay a growth.
+- **Karta na řadě:** 🔴 **Častá chyba:** počítat z on-deck card i jiné symboly. Z karty na řadě se počítá jen decay a growth.
 
 ⏸️ Pauza na otázky.
 
 ### Blok 3 · Harvest Phase
 
-🗣️ „Když pasujete a nezkazíte se, sklízíte. Spočítáte mana a duchy z karet v poli. Spustíte schopnosti Harvest. Vezmete si body z levé strany karet. Pak koupíte až dvě údolí za duchy a až dvě vylepšení za manu. Pořadí je volné.“
+- **Sklizeň ve zkratce:** 🗣️ „Když pasujete a nezkazíte se, sklízíte. Spočítáte mana a duchy z karet v poli. Spustíte schopnosti Harvest. Vezmete si body z levé strany karet. Pak koupíte až dvě údolí za duchy a až dvě vylepšení za manu. Pořadí je volné.“
 
 Doporučené pořadí z pravidel:
 
-1. **Spočítej mana a spirit symbols** z karet v poli (ne z on-deck card).
-2. **Harvest abilities** na kartách v poli (každá jednou za sklizeň, povinné, pokud nestojí „may“).
+1. **Mana a duchové:** **Spočítej mana a spirit symbols** z karet v poli (ne z on-deck card).
+2. **Schopnosti Harvest:** **Harvest abilities** na kartách v poli (každá jednou za sklizeň, povinné, pokud nestojí „may“).
 3. **Body (VP):** vezmi z poolu tolik, kolik ukazují symboly na levé straně karet v poli. Šedé body na pravé straně se nebodují teď, až na konci hry.
 4. **Vale cards:** až 2 za tah. Spirit symbol použitý na jednu kartu nelze použít na druhou. Wild spirit zaplatí jakýkoli symbol. Symbol libovolného ducha v ceně zaplatíš čímkoli. Koupené údolí polož lícem nahoru k sobě; jeho schopnost jde použít až od příštího tahu.
 5. **Advancements:** až 2 za tah (včetně Fertile Soil a 9 z commons). Cena je vpravo nahoře. U Fertile Soil si vybereš libovolné. **Aktivní mana token** můžeš otočit na used a dostaneš +1 mana. Nespotřebovaná mana propadá, neotočený aktivní token zůstává.
 
-🔴 **Častá chyba:** koupit vylepšení, které nemáš kam zasunout. Nesmí zakrýt jiné.
+- **Kam zasunout:** 🔴 **Častá chyba:** koupit vylepšení, které nemáš kam zasunout. Nesmí zakrýt jiné.
 
 ### Blok 4 · Discard, Prep a konec hry
 
-🗣️ „Na konci tahu zasunete koupená vylepšení do karet v poli. Pak celé pole odhodíte. Hned potom si připravíte nové pole, zatímco hraje soused: vykládáte, dokud nemáte tři hniloby.“
+- **Konec tahu:** 🗣️ „Na konci tahu zasunete koupená vylepšení do karet v poli. Pak celé pole odhodíte. Hned potom si připravíte nové pole, zatímco hraje soused: vykládáte, dokud nemáte tři hniloby.“
 
 1. **Discard Phase:** zasuň každé koupené vylepšení do karty v poli (ne on-deck). Nesmí zakrýt jiné vylepšení (výjimka: dlouhé svislé schopnosti a eclipse advancements). Zasunuté už se nepřesouvají.
-2. **Odhoď celé pole** do odhazovacího balíčku (on-deck card necháš). Doplň commons (stejného levelu; dojde-li level 1, dobírá se z level 2, dojde-li level 2, z level 3) a vale cards.
+2. **Odhození pole:** **Odhoď celé pole** do odhazovacího balíčku (on-deck card necháš). Doplň commons (stejného levelu; dojde-li level 1, dobírá se z level 2, dojde-li level 2, z level 3) a vale cards.
 3. **Prep Phase:** vykládej on-deck cards do pole (When Played se spouští), dokud nemáš 3 hniloby (pole + on-deck), obvykle 2 + 1. Máš-li 2 hniloby v poli a 2 a více na řadě, **zkazíš se** už teď: příští tah přeskočíš sklizeň, token otoč na active.
 4. **Konec hry:** když dojdou body tokens, dohraje se kolo, aby každý měl stejně tahů. Pak se sčítá: tokeny + šedé body na vylepšeních + šedé body na vale cards. Nejvíc vyhrává; remíza: víc advancements úrovně 3 a vale cards úrovně 2, pak sdílené vítězství.
 
-💡 Tip z pravidel: nedělej kartu se 2 a více hniloby.
+- **Tip na hnilobu:** 💡 Tip z pravidel: nedělej kartu se 2 a více hniloby.
 
 ### Co vysvětlit až během hry
 
-- **Wild spirit** a **Guardian symbol** (bez účinku, dokud ho nějaká karta nezmíní).
+- **Zvláštní symboly:** **Wild spirit** a **Guardian symbol** (bez účinku, dokud ho nějaká karta nezmíní).
 - **Abilities:** Harvest (v poli při sklizni), When Played (při vyložení), Ongoing (stále).
-- **Argent Owl** (Mana Storm): zůstane při Spoil v poli a bude první kartou příští přípravy.
-- **Centaur** (Vale of the Wild): je-li on-deck v okamžiku Spoil, dá 2 body a další tah (nejvýš jeden extra tah za kolo).
+- **Karta Argent Owl:** **Argent Owl** (Mana Storm): zůstane při Spoil v poli a bude první kartou příští přípravy.
+- **Karta Centaur:** **Centaur** (Vale of the Wild): je-li on-deck v okamžiku Spoil, dá 2 body a další tah (nejvýš jeden extra tah za kolo).
 - **Fertile Soil:** levné vylepšení, které si vybereš libovolné.
-- **Negativní VP (červené krystaly)** jsou jen u karet a amuletů z rozšíření.
-- U karet s výjimkami platí: karta má přednost před pravidly.
+- **Záporné body:** **Negativní VP (červené krystaly)** jsou jen u karet a amuletů z rozšíření.
+- **Přednost karty:** U karet s výjimkami platí: karta má přednost před pravidly.
 
 ### Tah v jednom obrázku
 
@@ -289,13 +293,16 @@ Obsah obrázku:
 
 ## Rozšíření (až od druhé hry)
 
-Rozšíření jsou v krabici jako samostatné balíčky. Pravidla radí první hru nebo dvě hrát bez nich. Zapojuj postupně:
+- **Pořadí zapojení:** Rozšíření jsou v krabici jako samostatné balíčky. Pravidla radí první hru nebo dvě hrát bez nich. Zapojuj postupně:
 
-- **Vale of Magic** (s. 12): jen nové advancements (54) a vale cards (18). Žádná nová pravidla: zamíchej je do příslušných balíčků a hraj podle běžné přípravy (počty podle seznamu karet na s. 25).
-- **Vale of the Wild** (s. 12–13): nové advancements (54), vale cards (18), 8 **leaders** (vůdců). Hra s leaders je volitelná, dohodněte se před začátkem. Leader je karta s vlastní schopností, kterou zasuneš do obalu k jedné z 8 prázdných karet (startovní stranou nahoru) a zamícháš do balíčku. Když je leader v poli, můžeš v Harvest Phase zaplatit cenu vpravo nahoře a otočit ho na silnější (zlatou) stranu. Zlepšení leaderu je jedna ze dvou koupí vylepšení za tah; vylepšené schopnosti jdou použít až od příštího tahu. Nelze na něj zasunovat vylepšení. Přidává také **eclipse advancements**: smí být zakryté jiným vylepšením (ale samy nesmí nic zakrýt); zakryté eclipse vylepšení nedává body na konci hry.
-- **Mana Storm** (s. 13): nové advancements (48), vale cards (18), 8 leaders a 8 **amulets** (amuletů). Amulet nahrazuje běžný mana token: začíná na used straně, při Spoil se otočí na active a pak ho můžeš **Evoke** (použít) pro jeho schopnost. Amulety mohou dávat body nebo záporné body.
-- **Leaders a amulety společně (oficiální doporučení, s. 13):** začínajícího hráče určí běžné mana tokens; začínající si svůj nechá jen jako připomínku, ostatní jdou do krabice. Vylosuj o jednoho víc leaders a amuletů, než je hráčů. Od začínajícího po směru hodin si každý vezme jeden leader, nebo jeden amulet. Pak od posledního hráče proti směru hodin si každý vezme to druhé, takže má jeden leader a jeden amulet. Kdo není s amuletem spokojený, smí ho vyměnit za běžný mana token. Amulety začínají na used straně. Pravidla připouštějí i volný výběr, losování nebo rozdání dvou leaders a dvou amuletů každému, ze kterých si vybere.
-- **Conclaves (konkláve, 14 karet, s. 12):** přizpůsobí obsah balíčků nabídky. Na začátku přípravy commons vyber 6 conclaves (náhodně nebo podle chuti), vezmi všechny advancements a vale cards, které jsou na nich uvedené, zamíchej je do balíčků podle levelu a dál postupuj podle běžné přípravy (z level 1 jen 12/15/18 karet, otoč po 3 kartách). Sestavu si po hře můžeš uschovat pomocí rozdělovačů (dividers). Doporučení: zařaď aspoň 2 z těchto: Early Harvest, Eternal Dawn, Homeland, Open the Gateway, Natures Vitality, Mythic Beasts, Nesting Peaks, Staying Power, Taming the Wild.
+- **Rozšíření Vale of Magic:** **Vale of Magic** (s. 12): jen nové advancements (54) a vale cards (18). Žádná nová pravidla: zamíchej je do příslušných balíčků a hraj podle běžné přípravy (počty podle seznamu karet na s. 25).
+- **Rozšíření Vale of the Wild:** **Vale of the Wild** (s. 12–13): nové advancements (54), vale cards (18), 8 **leaders** (vůdců).
+- **Leaders:** Hra s leaders je volitelná, dohodněte se před začátkem. Leader je karta s vlastní schopností, kterou zasuneš do obalu k jedné z 8 prázdných karet (startovní stranou nahoru) a zamícháš do balíčku. Když je leader v poli, můžeš v Harvest Phase zaplatit cenu vpravo nahoře a otočit ho na silnější (zlatou) stranu. Zlepšení leaderu je jedna ze dvou koupí vylepšení za tah; vylepšené schopnosti jdou použít až od příštího tahu. Nelze na něj zasunovat vylepšení.
+- **Eclipse advancements:** Vale of the Wild přidává také **eclipse advancements**: smí být zakryté jiným vylepšením (ale samy nesmí nic zakrýt); zakryté eclipse vylepšení nedává body na konci hry.
+- **Rozšíření Mana Storm:** **Mana Storm** (s. 13): nové advancements (48), vale cards (18), 8 leaders a 8 **amulets** (amuletů).
+- **Amulets:** Amulet nahrazuje běžný mana token: začíná na used straně, při Spoil se otočí na active a pak ho můžeš **Evoke** (použít) pro jeho schopnost. Amulety mohou dávat body nebo záporné body.
+- **Společné použití:** **Leaders a amulety společně (oficiální doporučení, s. 13):** začínajícího hráče určí běžné mana tokens; začínající si svůj nechá jen jako připomínku, ostatní jdou do krabice. Vylosuj o jednoho víc leaders a amuletů, než je hráčů. Od začínajícího po směru hodin si každý vezme jeden leader, nebo jeden amulet. Pak od posledního hráče proti směru hodin si každý vezme to druhé, takže má jeden leader a jeden amulet. Kdo není s amuletem spokojený, smí ho vyměnit za běžný mana token. Amulety začínají na used straně. Pravidla připouštějí i volný výběr, losování nebo rozdání dvou leaders a dvou amuletů každému, ze kterých si vybere.
+- **Conclaves:** **Conclaves (konkláve, 14 karet, s. 12):** přizpůsobí obsah balíčků nabídky. Na začátku přípravy commons vyber 6 conclaves (náhodně nebo podle chuti), vezmi všechny advancements a vale cards, které jsou na nich uvedené, zamíchej je do balíčků podle levelu a dál postupuj podle běžné přípravy (z level 1 jen 12/15/18 karet, otoč po 3 kartách). Sestavu si po hře můžeš uschovat pomocí rozdělovačů (dividers). Doporučení: zařaď aspoň 2 z těchto: Early Harvest, Eternal Dawn, Homeland, Open the Gateway, Natures Vitality, Mythic Beasts, Nesting Peaks, Staying Power, Taming the Wild.
 - **Nemesis (sólo hra):** v krabici není, je to samostatné rozšíření (viz Příprava).
 
-💡 Kdy zapojit: nejdřív Vale of Magic (bez nových pravidel), pak leaders z Vale of the Wild, nakonec amulety z Mana Storm.
+- **Kdy zapojit:** 💡 Kdy zapojit: nejdřív Vale of Magic (bez nových pravidel), pak leaders z Vale of the Wild, nakonec amulety z Mana Storm.
