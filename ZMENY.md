@@ -77,3 +77,5 @@
 | 29. 12. 2026 | 0071169 | Vydání č. 65: Krok za krokem a Kostka pravidel u dalších 7 her (viz řádek výše), celkem je má 29 her. |
 | 29. 12. 2026 | 809a119 | Krok za krokem a Kostka pravidel u Teotihuacanu; Dead Reckoning: jak se získá Achievement říše a jeho hodnota podle pravidel Letters of Marque; West Story: volba nového Sheriffa místo nevysvětleného „Sheriff contest“. |
 | 29. 12. 2026 | 312882e | Vydání č. 66: Teotihuacan s Krok za krokem a Kostkou pravidel, opravy Dead Reckoning a West Story (viz řádek výše), celkem je má 30 her. |
+| 29. 12. 2026 | ab0a906 | Ikona webu (červená kostka na zeleném suknu) na kartě prohlížeče, v záložkách a na ploše telefonu. |
+| 29. 12. 2026 | 73a6872 | Krok za krokem a Kostka pravidel u dalších 5 her (Too Many Bones, Massive Darkness, Fallout, SETI, HEXplore It: The Domain of Mirza Noctis), drobné upřesnění textů. |
