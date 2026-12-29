@@ -44,3 +44,6 @@ test('krokZaKrokem: nadpis nese, na čem pravidlo stojí', () => {
   assert.equal(html.match(/<h2>/g).length, 2);
   assert.match(html, /<h3 data-potrebuje="Cíl\|Mapa">Orli<\/h3>/);
 });
+
+test('krokZaKrokem: ohlásí nadpis uvnitř pravidla, i ten ze samostatného tučného řádku', () =>
+  assert.throws(() => krokZaKrokem('Kolo: –', '- **Kolo:** **Akce → Události.**', {}), /„Kolo“ je nadpis/));

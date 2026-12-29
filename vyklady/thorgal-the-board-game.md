@@ -196,7 +196,7 @@ Výklad na 10–12 minut. Styl: dobrodružství a jeho cíl, kolo ve dvou fází
 
 - **Výhra:** splňte cíle dobrodružství. Poslední přečtený Entry (odstavec) řekne, jak dobře jste dopadli.
 - **Prohra:** zemře kterákoli postava, nebo dojdou kola. Některá dobrodružství přidávají další podmínky.
-- **Kolo:** **Fáze akcí → Fáze událostí.**
+- **Kolo:** má dvě fáze: **Fáze akcí → Fáze událostí.**
 - **Samostatná dobrodružství:** Dobrodružství jsou samostatná, nic se nepřenáší.
 
 ⏸️ *Pauza na otázky.*

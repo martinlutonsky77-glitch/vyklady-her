@@ -46,7 +46,9 @@ export function krokZaKrokem(txt, vykladMd, obrazky) {
   let skupina = '';
   const html = rozeberNavaznosti(txt).map(p => {
     const nadpis = p.skupina === skupina ? '' : `<h2>${esc(skupina = p.skupina)}</h2>\n`;
-    return `${nadpis}<h3 data-potrebuje="${esc(p.potrebuje.join('|'))}">${esc(p.nazev)}</h3>\n${naHtml(textPravidla(vykladMd, p.zdroj), obrazky)}`;
+    const text = naHtml(textPravidla(vykladMd, p.zdroj), obrazky);
+    if (/<h[1-3]/.test(text)) throw new Error(`v textu pravidla „${p.nazev}“ je nadpis (i samostatný tučný řádek se jím stane), stránka by se rozbila.`);
+    return `${nadpis}<h3 data-potrebuje="${esc(p.potrebuje.join('|'))}">${esc(p.nazev)}</h3>\n${text}`;
   }).join('\n');
   return { nazev: 'Krok za krokem', html };
 }
