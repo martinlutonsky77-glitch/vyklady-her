@@ -12,7 +12,7 @@ Tato záložka je pro tebe, když se hru učíš sám a ještě ji nikomu nevysv
 ## 1 · Než začneš
 
 - **Přečti pravidla Mindoku** (24 stran, PDF je v Přípravě → Zdroje). Pro první hru stačí strany 3–17 a poslední strana (Schopnosti a definované pojmy). Odemykatelný obsah, Vzestup, Denní výzvu a Věž IV si nech na později.
-- **Video:** pravidla odkazují na video pravidel od vydavatele Contention Games (anglicky). Odkaz je v záhlaví pravidel; do Přípravy jsem ho nezapsal, protože jsem ho neotevřel. ❓ **\[ověřit\]**
+- **Video:** česká pravidla mají na první straně odkaz na anglické video pravidel. Video jsem neviděl, proto ho nehodnotím.
 - **Vyber si hrdinu:** pro první partii Železňáka nebo Neslyšnou (pravidla je nazývají snadnějšími). Defekt je těžší, Spravedlnost nejtěžší.
 - **Čas:** 60–90 minut na jednu Věž, na první hru počítej s víc. Po Věži můžeš skončit nebo hru uložit.
 - **Karty s pečetí zámku** (odemykatelné) a karty Vzestupu zatím nepoužívej, jsou ve zvláštních balíčcích. Pravidla říkají: karty Vzestupu jsou zprvu uzamčené.
@@ -164,7 +164,7 @@ Pracovní záložka pro toho, kdo hru vysvětluje: odkud je výklad, jak byla hr
 
 ## Pozor na (z pravidel, BGG nedostupné)
 
-Diskuse na BGG jsem nemohl číst (403), proto je seznam z českých pravidel (oddíly Opomíjená pravidla a Interakce specifických karet), která sama vyjmenovávají časté dotazy. ❓ **\[ověřit\]** na BGG, zda přibývají další.
+Seznam vychází z českých pravidel (oddíly Opomíjená pravidla a Interakce specifických karet), která sama vyjmenovávají časté dotazy. Diskuse na BGG jsem nečetl.
 
 1. **Obrana a ztráta životů.** Obrana odvrací jen zranění. Efekty, které říkají „ztráta životů“, obrana nezastaví. Jed neuštědřuje zranění, ale rovnou strhává životy.
 2. **Zranitelnost a slabost u vícenásobných zásahů.** Platí na každý zásah, odhazuje se jeden žeton po celém útoku. Slabý na zranitelného se vyruší.
@@ -174,7 +174,7 @@ Diskuse na BGG jsem nemohl číst (403), proto je seznam z českých pravidel (o
 6. **Vyvolané efekty a pořadí.** Schopnosti a efekty vyvolané kartou se provedou až po celém vyhodnocení karty (např. Záchvat vzteku a Není nač čekat).
 7. **Odměny.** Hráč vidí všechny možnosti před rozhodnutím, předávat se dají jen lektvary mimo souboj a zlaťáky lze použít na platbu za spoluhráče.
 
-**Rozdíl mezi českými a anglickými pravidly:** v českých pravidlech chybí volitelná varianta Sequential Turns z anglických pravidel (Kickstarter edice). Vyznamenání za výhru jednotlivých hrdinů (Rubín, Smaragd, Safír, Ametyst) jsou v českých pravidlech na str. 21 opravdu „Vyhrajte sólo ve Věži III jako …“, anglická pravidla slovo „solo“ nemají. ❓ **\[ověřit\]** které platí v krabici.
+**Rozdíl mezi českými a anglickými pravidly:** anglická pravidla z edice pro Kickstarter mají volitelnou variantu Sequential Turns, v českých pravidlech Mindoku tato varianta není. Vyznamenání za výhru jednotlivých hrdinů (Rubín, Smaragd, Safír, Ametyst) znějí v českých pravidlech na str. 21 „Vyhrajte sólo ve Věži III jako …“, anglická pravidla z edice pro Kickstarter slovo „sólo“ nemají. Při hře podle českého vydání se řiďte českým zněním.
 
 ## Jádro hry (sedm otázek)
 
@@ -182,7 +182,7 @@ Diskuse na BGG jsem nemohl číst (403), proto je seznam z českých pravidel (o
 2. **Jak se vyhrává:** body nejsou. Porazíte finálního bosse. Prohráváte, když zahyne kterýkoli hrdina.
 3. **Kostra hry:** mapa s místnostmi nahoru k bossovi; v souboji kola s tahem hráčů (všichni najednou) a tahem nepřátel; až 3 Věže (4 po odemknutí).
 4. **Co dělám ve svém tahu:** hraju karty za energii, využívám lektvary a schopnosti, dýky, zázraky nebo orby.
-5. **Dilema:** energie je jen 3, ruka má 5 karet; musíš volit mezi útokem a obranou, a při odměnách mezi plněním balíčku a jeho udržením štíhlým (karet můžeš i vyřazovat). Co je pro balíček nejlepší, pravidla neříkají. ❓ **\[ověřit\]** v diskusích.
+5. **Dilema:** energie je jen 3, ruka má 5 karet; musíš volit mezi útokem a obranou, a při odměnách mezi plněním balíčku a jeho udržením štíhlým (karet můžeš i vyřazovat). Co je pro balíček nejlepší, pravidla neříkají.
 6. **Kdy a jak hra končí:** porazíte finálního bosse (vítězství), nebo kterýkoli hrdina zahyne (prohra). Po konci hru vynulujete.
 7. **Výjimky a okrajová pravidla:** viz Co vysvětlit až během hry v záložce Výklad.
 
@@ -204,19 +204,17 @@ Diskuse na BGG jsem nemohl číst (403), proto je seznam z českých pravidel (o
 - [Slay the Spire (CZ): The Board Game (hras.cz)](https://www.hras.cz/kooperativni-hry/slay-the-spire--deskova-hra)
 - [Rulebook (anglicky, Contention Games, Kickstarter edice)](https://www.contentiongames.com/_images/STS_KS_Rulebook.pdf)
 - [Downfall: zpráva Thinky Games](https://thinkygames.com/news/the-first-expansion-to-the-slay-the-spire-boardgame-is-live-on-kickstarter-now-downfall-lets-you-play-as-4-new-characters-including-iconic-bosses/)
+- [Recenze s údaji o Sběratelské edici a Downfallu (Deskovehry.com)](https://deskovehry.com/clanek/slay-the-spire-deskova-hra-vez-za-tri-tisice-na-kterou-se-leze-ve-dvou/)
+- [Doprovodná aplikace a historie verzí (App Store)](https://apps.apple.com/us/app/slay-the-spire-tbg-companion/id6498383481)
+- [Downfall: české vydání v databázi (Zestolu.cz)](https://www.zestolu.cz/hra/slay-the-spire-the-board-game-downfall-15059/verze)
 - [Downfall: zpráva Wargamer](https://www.wargamer.com/slay-the-spire/board-game-downfall)
 - [Downfall: Zatu Games](https://zatu.com/blogs/news/slay-the-spire-returns-to-kickstarter-with-downfall-expansion)
 
 ## K ověření
 
-- ❓ Zda existuje české vydání Downfallu (dotaz na info@mindok.cz).
-- ❓ Co přesně obsahuje Sběratelská edice kromě kovových mincí a neoprenových podložek.
+- Otevřené zůstávají tři body, které jsou označené v záložce Výklad: české vydání Downfallu, oprava karty Štěpení v nových nákladech a dva hráči se stejným hrdinou.
 - Vyřešeno při kontrole: sólista získává kromě Cinknuté kostky 2 zlaťáky (krok 12 přípravy, obrázek na str. 5).
-- ❓ Rozdíl mezi českými a anglickými pravidly u vyznamenání (sólo) a varianta Sequential Turns.
 - Vyřešeno při kontrole: ceny u obchodníka (str. 9) jsou běžná karta 2, neobvyklá 3, vzácná 6 zlaťáků, vyřazení karty 3 (ve Vzestupu 8 za 4); relikvie vlevo nahoře je o 1 zlaťák levnější.
-- ❓ Video pravidel (anglicky): odkaz nemám, je v záhlaví pravidel.
-- ❓ Diskuse na BGG nebyly čitelné (403).
-- ❓ Zda je doprovodná aplikace česká.
 
 
 ---
@@ -348,16 +346,16 @@ Tady je rozdělené, co je **česky doložené** (nalezeno na stránkách Mindok
 ### Česky doložené
 
 - **Slay the Spire: Desková hra (základní hra).** MINDOK, rok vydání 2025, 1–4 hráči, věk 12+ a doba hraní 90 minut podle Mindoku (pravidla uvádějí 60–90 minut na Věž). Cena 3 299 Kč. Obsah včetně všeho, co se odemyká: Neslyšná, Železňák, Defekt a Spravedlnost, Bezbarvé karty, Věž IV a Vzestup. To jsou **odemykatelné části základní krabice, ne rozšíření**.
-- **Slay the Spire: Sběratelská edice.** MINDOK, 4 999 Kč. Je to totéž, co základní hra, ve větší (silnější) krabici. Navíc: luxusní kovové mince v plátěném sáčku, neoprenová podložka na karty nepřátel a pět dalších neoprenových podložek (čtyři pro jednotlivé hrdiny: Železňák, Neslyšná, Defekt, Spravedlnost) a prostor v krabici pro další obsah (vejde se do Kallaxu). Na stránce Sběratelské edice jsou odkazy ke stažení stejné jako u základní hry. ❓ **\[ověřit podle české krabice\]** zda sběratelská edice přidává nějaké herní karty nebo jen příslušenství. Mindok uvádí jen kovové mince a podložky.
+- **Slay the Spire: Sběratelská edice.** MINDOK, 4 999 Kč. Je to totéž, co základní hra, ve větší (silnější) krabici. Navíc: luxusní kovové mince v plátěném sáčku, neoprenová podložka na karty nepřátel a pět dalších neoprenových podložek (čtyři pro jednotlivé hrdiny: Železňák, Neslyšná, Defekt, Spravedlnost) a prostor v krabici pro další obsah (vejde se do Kallaxu). Na stránce Sběratelské edice jsou odkazy ke stažení stejné jako u základní hry. Podle recenze na Deskovehry.com přidává mince, podložky a hlubší krabici a hraje se úplně stejně jako základní hra.
 - **Oprava karty Štěpení (Defekt).** Mindok vydal v prosinci 2025 PDF s opravou textu karty Štěpení a vylepšené Štěpení+. Opravená karta stojí 0 energie, je Trik a zní: odhoď (u vylepšené: vrhni) všechny své orby, za každý z nich získáš energii a dobereš si 1 kartu, kartu vyčerpej. Oprava je ke stažení na stránce hry u Mindoku. ❓ **\[ověřit\]** zda je již v nových nákladech krabice (starší tisky mohou mít starý text).
-- **Doprovodná aplikace.** Pravidla zmiňují bezplatnou doprovodnou appku (pravidla s vyhledáváním, soundtrack, přehled karet, vyznamenání). Ke hře není nutná. ❓ **\[ověřit\]** zda je appka i česky.
+- **Doprovodná aplikace.** Pravidla zmiňují bezplatnou doprovodnou appku (pravidla s vyhledáváním, soundtrack, přehled karet, vyznamenání). Ke hře není nutná. Appku lze přepnout do češtiny, historie verzí v App Store to uvádí od března 2025.
 
 ### Česky nedoložené
 
-- **Downfall (první rozšíření).** Vydavatel Contention Games, angličtina. Podle zpráv šlo v březnu 2026 na Kickstarter a přidává nové hratelné postavy včetně bossů (zdroje se liší: jedna zpráva píše o čtyřech nových postavách včetně ikonických bossů, jiná o sedmi bossech z prvního a druhého patra a postavě Gunslinger). Zatrolené hry ho vedou jako rozšíření k české hře s rokem 2026, bez popisu a bez údaje o jazyce. **České vydání Downfallu jsem nenašel**, na webu Mindoku jsou jen základní hra a Sběratelská edice. ❓ **\[ověřit u Mindoku, info@mindok.cz\]** zda a kdy Downfall česky vyjde, co přesně obsahuje a jak se zapojuje. Do té doby výklad Downfallu nepopisuji, protože pravidla rozšíření nejsou k dispozici.
+- **Downfall (první rozšíření).** Vydavatel Contention Games, angličtina. Podle zpráv šlo v březnu 2026 na Kickstarter a přidává nové hratelné postavy včetně bossů (zdroje se liší: jedna zpráva píše o čtyřech nových postavách včetně ikonických bossů, jiná o sedmi bossech z prvního a druhého patra a postavě Gunslinger). Zatrolené hry ho vedou jako rozšíření k české hře s rokem 2026, bez popisu a bez údaje o jazyce. **České vydání Downfallu ohlášené není** (uvádí to recenze na Deskovehry.com z podzimu 2026) a na webu Mindoku jsou jen základní hra a Sběratelská edice. Databáze Zestolu.cz sice u české verze uvádí duben 2027, ale bez vydavatele. ❓ **\[ověřit u Mindoku, info@mindok.cz\]** zda a kdy Downfall česky vyjde, co přesně obsahuje a jak se zapojuje. Do té doby výklad Downfallu nepopisuji, protože pravidla rozšíření nejsou k dispozici.
 - **Jiné rozšíření, promo karty a další edice** (cokoli mimo základní hru, Sběratelskou edici a Downfall) jsem v českých zdrojích nenašel. Mindok vedl i nabídku poškozené krabice základní hry (vyprodáno): není to samostatné vydání.
 
-**Kdy co zapojit:** Sběratelskou edici nijak zapojovat nemusíte, hraje se stejně, jen máte podložky na pohodlné rozložení karet. Pro první partii nic dalšího nepotřebujete. Downfall by se zapojoval až po několika dohraných Věžích (a až po vydání pravidel), proto ho tady popisuji jen jako ❓.
+**Kdy co zapojit:** Sběratelskou edici nijak zapojovat nemusíte, hraje se stejně, jen máte podložky na pohodlné rozložení karet. Pro první partii nic dalšího nepotřebujete. Downfall by se zapojoval až po několika dohraných Věžích (a až po vydání pravidel), proto ho tady nepopisuji.
 
 ## Režimy hry
 
@@ -369,7 +367,7 @@ Hra nemá samostatné „úrovně“. Je to jeden příběh, který hrajete v n�
 
 - Počet hráčů mění počet nepřátel (jeden na hráče), počet životů bossů (deska životů) a počet relikvií bossů (hráčů + 1).
 - Mezi hráči se předávají jen lektvary (mimo souboj). Zlaťáky smíte používat na platbu i za spoluhráče.
-- Hrají-li dva a více hráčů, každý si vybere svého hrdinu. ❓ **\[ověřit podle krabice\]** zda smí mít dva hráči téhož hrdinu, pravidla to výslovně neříkají.
+- Hrají-li dva a více hráčů, každý si vybere svého hrdinu. ❓ **\[ověřit podle krabice\]** zda smí mít dva hráči téhož hrdinu. Pravidla to výslovně neříkají. Krabice má od každého hrdiny jen jednu figurku a jednu osobní desku, z čehož vyplývá, že s jednou krabicí to nejde.
 
 ### Sólo
 
@@ -378,7 +376,7 @@ Hra nemá samostatné „úrovně“. Je to jeden příběh, který hrajete v n�
 - Při přípravě získáte kromě Cinknuté kostky ještě 2 zlaťáky (krok 12 přípravy, ověřeno podle obrázku v pravidlech).
 - **Cinknutá kostka** (sólová relikvie): padne-li číslo uvedené na ní, můžete vyhodnotit efekt této karty, nebo efekt libovolné jiné relikvie využívající kostku.
 - Po porážce bosse se pro Vzestup počítá **Věž III** (ne Věž II jako při více hráčích). Relikvie bossů vykládáte 3 (nikoli hráčů + 1).
-- Vyznamenání za výhru za jednotlivé hrdiny jsou v pravidlech psaná jako „vyhrajte sólo ve Věži III“. ❓ **\[ověřit\]** anglická pravidla říkají jen „beat Act III“ bez slova sólo.
+- Vyznamenání za výhru za jednotlivé hrdiny jsou v pravidlech psaná jako „vyhrajte sólo ve Věži III“. Anglická pravidla z edice pro Kickstarter říkají jen „Beat Act III“ bez slova sólo. Při hře podle českého vydání platí české znění.
 
 ### Vzestup (tj. vyšší obtížnost)
 
@@ -414,7 +412,7 @@ Chcete-li začít ve Věži II a později, použijte tabulku v pravidlech a odm�
 
 - **Do posledního muže:** když hrdina zahyne při souboji s bossem, ostatní mohou pokračovat. Nepřátelé z řady mrtvého cílí na nejbližší nižší řadu s hrdinou (není-li, tak vyšší). Přežije-li aspoň jeden, Věž je vyhraná, ale pokud někdo zemřel, do další Věže nepokračujete.
 - **Výběr relikvií:** když družina získá relikvii z elitního nepřítele nebo pokladu, otočí se tolik relikvií, kolik je hráčů, a každý si vybere jednu.
-- ❓ **\[ověřit\]** anglická pravidla od Contention Games mají ještě variantu Sequential Turns (hráči hrají tah postupně). V českých pravidlech Mindoku jsem ji nenašel.
+- **Sequential Turns** (postupné tahy) je volitelná varianta z anglických pravidel edice pro Kickstarter, ve které hráči hrají své tahy jeden po druhém. V českých pravidlech Mindoku není.
 
 ### Konec a vynulování hry
 

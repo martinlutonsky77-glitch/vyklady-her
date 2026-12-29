@@ -6,12 +6,12 @@
 
 ## Vydání a zdroje
 
-- **Hra:** Zkáza na orbitě (Stationfall), autor **Matt Eklund** (ne Ivan Kuzmin; autora potvrzuje stránka vydavatele Fox in the Box i Tlama Games). Původní vydavatel Ion Game Design (2023), české vydání **Fox in the Box**, distribuce Tlama Games. ❓ **\[ověřit\]** přesný rok českého vydání (stránka vydavatele ho neuvádí, zadání říká 2024/2025).
+- **Hra:** Zkáza na orbitě (Stationfall), autor **Matt Eklund** (ne Ivan Kuzmin; autora potvrzuje stránka vydavatele Fox in the Box i Tlama Games). Původní vydavatel Ion Game Design (2023), české vydání **Fox in the Box**, distribuce Tlama Games. Přesný rok českého vydání stránka vydavatele neuvádí a Tlama Games píše 2023, tedy rok původní hry ❓ **\[ověřit podle české krabice\]**.
 - **Pro koho:** 1–9 hráčů, 90–120 minut, věk 14+ podle vydavatele (Tlama Games uvádí 12+) ❓ **\[ověřit podle české krabice\]**. Hra se skrytými identitami a vyjednáváním, složitost vyšší (Tlama Games 4 z 5).
 - **Obsah krabice (podle Fox in the Box):** herní plán, sešit Pravidla pro rychlý start, složka postav, 2 referenční příručky, 35 karet postav a Projektů X, 55 karet identit a skriptů, 29 dřevěných figurek, 126 hráčských komponent v 9 barvách, žetony (stavové, plánové, data, speciální předměty, zdraví, kompromaty, úpravy mapy) a 1 šestistěnná kostka.
-- **Rozšíření:** žádné herní. Doplňky jsou jen sada miniatur (28 postav), sada kartonových postav (28 postav, krysa a 7 kusů Projektu X), neoprenová mapa a insert; hru nijak nemění.
-- **Česká pravidla:** jsou oficiálně ke stažení (odkazy v oddílu Zdroje). Výklad vychází z **Pravidel pro rychlý start** (28 stran: přehled komponent, příprava, ukázková partie minutu po minutě, Pád stanice, Automatická stanice). Při kontrole 18. 11. 2026 jsem ověřil podle české **Referenční příručky** (RP, 20 stran; čísla v závorkách jsou její odstavce) a podle **Přípravy hry pro postavy** pojmy, vinu, kompromat, průběh tahu, vstup do atmosféry, Pád stanice a bodování. Složky postav (schopnosti jednotlivých postav) jsem nečetl, podrobnosti postav proto zůstávají označené ❓.
-- **Pojmy:** přebírám z českých pravidel. Co v nich nebylo vidět, je pracovní překlad s ❓ **\[ověřit podle české krabice\]**.
+- **Rozšíření:** žádné herní. Doplňky jsou jen sada miniatur (28 postav), sada kartonových postav (28 postav, krysa a 7 kusů Projektu X), neoprenová mapa a insert; hru nijak nemění. Obchody prodávají pod názvem Projekt X také 60mm miniaturu tajemné nestvůry, která nahrazuje dřevěnou figurku.
+- **Česká pravidla:** jsou oficiálně ke stažení (odkazy v oddílu Zdroje). Výklad vychází z **Pravidel pro rychlý start** (28 stran: přehled komponent, příprava, ukázková partie minutu po minutě, Pád stanice, Automatická stanice). Při kontrole 18. 11. 2026 jsem ověřil podle české **Referenční příručky** (RP, 20 stran; čísla v závorkách jsou její odstavce) a podle **Přípravy hry pro postavy** pojmy, vinu, kompromat, průběh tahu, vstup do atmosféry, Pád stanice a bodování. Složky postav (schopnosti jednotlivých postav) jsem nečetl, podrobnosti postav proto výklad nepopisuje.
+- **Pojmy:** přebírám z českých pravidel. Anglické názvy ve slovníčku jsou z anglické Referenční příručky (verze 2.25-01).
 - **BGG:** diskuse na BoardGameGeek jsem nečetl (nejdřív jsem využil oficiální české PDF), seznam „Pozor na“ proto vychází z pravidel, ne z vláken.
 - **NotebookLM:** sešit k této hře není ověřený. Návrh: nahrát všech 6 PDF z oddílu Zdroje, první zpráva „Odpovídej česky, jen z nahraných zdrojů, a u každého tvrzení uveď místo v pravidlech.“ a pak sada 12 otázek ze skillu.
 
@@ -46,7 +46,7 @@
 
 ## První hra a příprava
 
-- **Video předem:** stránka Fox in the Box uvádí video tutoriál a rozbalení, odkaz jsem nenašel ❓ **\[ověřit\]**. Najdi je na stránce hry.
+- **Video předem:** na Zatrolených hrách je [videonávod od Pizina pro Tabletop Simulator](https://www.zatrolene-hry.cz/video/zkaza-na-orbite-videonavod-na-tts-688/) z 29. 10. 2024.
 - **Přečti dvakrát:** Pravidla pro rychlý start, strany 2–6 (přehled, příprava, kostra minuty) a 17 (Pád stanice). Zbytek se čte až při hře.
 - **Zkušebně sám:** ukázková partie sama, krok za krokem (hraje ji průvodce s odkrytými kartami za „Lindsey“). Pro 1–2 hráče se hraje za nadbytečné postavy s odkrytými kartami.
 - **Pro skupinu:** první hra jen 12 postav z ukázky, odhalení až po zhruba 9 minutách před pádem (první partie), druhá ukázková partie končí 7 minut před pádem. Cílem je, aby každý poznal, jak se dá konspirátor získat.
@@ -60,7 +60,8 @@
 - [Přehled postav, PDF](https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_Stationfall_postavy.pdf) (nečetl)
 - [Přehled pravidel (cheatsheet), PDF](https://foxinthebox.cz/image/catalog/ke-stazeni/Stationfall_CZ_cheatsheet.pdf) · [Příprava postav, PDF](https://foxinthebox.cz/image/catalog/ke-stazeni/Stationfall_CZ-characters-setup.pdf) (přečtena při kontrole) · [Akce postav, PDF](https://foxinthebox.cz/image/catalog/ke-stazeni/Stationfall_CZ-characters-sheet.pdf)
 - [Tlama Games: Zkáza na orbitě CZ](https://tlamagames.com/en/board-games/zkaza-na-orbite-cz) · [Sada miniatur](https://www.tlamagames.com/en/board-games/zkaza-na-orbite--sada-miniatur/) · [Sada kartonových postav](https://www.tlamagames.com/en/board-games/zkaza-na-orbite--sada-kartonovych-postav/)
-- [RulesPal: anglická pravidla Stationfall](https://rulespal.com/stationfall/rulebook) (jen doplněk)
+- [Anglická Referenční příručka 2.25-01, PDF na RulesPal](https://www.rulespal.com/rulebooks/stationfall--2.pdf) (anglické názvy pojmů)
+- [Projekt X, miniatura (Cech hráčů)](https://www.cechhracu.cz/spolecenske-hry/zkaza-na-orbite--projekt-x/) · [Videonávod od Pizina (Zatrolené hry)](https://www.zatrolene-hry.cz/video/zkaza-na-orbite-videonavod-na-tts-688/)
 
 
 ---
@@ -110,18 +111,18 @@
 | kostky vlivu | Influence cubes |
 | aktivační disk | Activation disc |
 | konspirátor | Conspirator |
-| skrytá identita · bonusová postava (BP) · hráčova postava (HP) · cizí postava (CP) | Secret Identity · Bonus Character · Player Character · Non-Player Character ❓ |
-| úkoly · limit vlivu | Agenda ❓ · Influence Limit |
+| skrytá identita · bonusová postava (BP) · hráčova postava (HP) · cizí postava (CP) | Secret Identity · Bonus Character · Player Character · Non-Player Character |
+| úkoly · limit vlivu | Agenda · Influence Limit |
 | kompromat · úplatek | Kompromat · Bribe |
-| Odhalení · Ovlivnění · Aktivace · Vyjednávání · Vyhodnocení | Reveal · Influence · Activation · Renegotiate · Resolve ❓ |
-| vyčerpaná postava · volná akce | exhausted · free action ❓ |
-| žeton času · ukazatel minut | time marker · Minute marker ❓ |
-| únikový modul · mezosféra | Pod · Mesosphere ❓ |
+| Odhalení · Ovlivnění · Aktivace · Vyjednávání · Vyhodnocení | Reveal · Influence · Activation · Renegotiate · Resolve |
+| vyčerpaná postava · volná akce | Exhausted · Free Action |
+| žeton času · ukazatel minut | time marker · Minute marker |
+| únikový modul · mezosféra | Pod · Mesosphere |
 | Projekt X | Project X |
-| žeton viny · Nevinen · Podezřelý · Vinen | Guilt marker · Innocent · Suspicious · Guilty ❓ |
-| pole zrady | Betrayal space ❓ |
-| vyřazená · zachráněná · anihilovaná | knocked out · saved · annihilated ❓ |
-| vstup do atmosféry | Reentry ❓ |
+| žeton viny · Nevinen · Podezřelý · Vinen | Guilt marker · Innocent · Suspect · Guilty |
+| pole zrady | Betrayal box |
+| vyřazená · zachráněná · anihilovaná | Down · Escaped · Annihilated |
+| vstup do atmosféry | Reentry |
 
 
 ---
@@ -143,7 +144,7 @@ Nauč se hru z **Pravidel pro rychlý start**. Je v nich ukázková partie, kde 
 - Ukazatel minut na „13“ (pro 4 hráče v ukázce), žeton viny každého na „Nevinen“, 3 žetony vstupu do atmosféry lícem dolů, jeden z nich na „0“ na stupnici minut, ukazatel evakuace na „Evakuace“, ukazatel kamer a rušiček na „Zapnuto“, ukazatel úrovně energie na „Běžná úroveň“.
 - Zbylých 10 karet identity zamíchej a dej 2 lícem dolů každému hráči. Ze dvou si vyber jednu jako skrytou identitu, druhou otoč o 180° jako bonusovou postavu (BP). Lindsey hraje odkrytě za Inženýra a Velitelku stanice.
 - 🔧 Hlavní myšlenka: postavy nejsou „tvoje“. Tvůj tah dělají jen ty postavy, kde máš nejvíc (nebo stejně) kostek vlivu.
-- Mimo ukázku dáš ukazatel minut na pozici stupnice, která odpovídá počtu hráčů (RP 2.3.1); hra trvá 10–15 minut podle počtu hráčů, ve hře 2 hráčů se začíná na „12“ (RP 15.1, 17.2.2.2). Počet postav a karet identity určuje tabulka v RP 2.1: 2–4 hráči 12 postav, 5 hráčů 14, 6 hráčů 15, 7 hráčů 17, 8 hráčů 19, 9 hráčů 20; karty identity 3 při 2–3 hráčích, jinak 2. ❓ **\[ověřit na plánu\]** počáteční pozice pro 3–9 hráčů (vyznačené na stupnici minut, RP je neuvádí).
+- Mimo ukázku dáš ukazatel minut na pozici stupnice, která odpovídá počtu hráčů (RP 2.3.1); hra trvá 10–15 minut podle počtu hráčů, ve hře 2 hráčů se začíná na „12“ (RP 15.1, 17.2.2.2). Počet postav a karet identity určuje tabulka v RP 2.1: 2–4 hráči 12 postav, 5 hráčů 14, 6 hráčů 15, 7 hráčů 17, 8 hráčů 19, 9 hráčů 20; karty identity 3 při 2–3 hráčích, jinak 2. Konkrétní čísla pro 3–9 hráčů pravidla nevypisují, najdeš je jen na herním plánu ❓ **\[ověřit na plánu\]**.
 
 ## Komiks
 
@@ -283,9 +284,8 @@ Pád stanice: hráči se odhalí, poskytnou data a spočítají body. Vyhrává 
 🗣️ (sobě) „Hraju s boty. Použiju Automatickou stanici, která řídí další postavy místo živých hráčů.“
 
 - Pro sólo, kooperativní režim, týmovou hru i zvýšení počtu hráčů až na 9 slouží **Automatická stanice** (Pravidla pro rychlý start, strana 18). Boti mají na rubu karet postav a vlastní karty skriptů; k jejich chování slouží i šestistěnná kostka.
-- ❓ **\[ověřit\]** podrobnosti pravidel Automatické stanice (nečetl jsem je celé).
+- Podrobný postup pro boty tento výklad nepopisuje. Před sólovou hrou si ho přečti v Pravidlech pro rychlý start od strany 18.
 
 ### Rozšíření
 
-- Žádné herní rozšíření k české hře nevyšlo (nenalezeno u Fox in the Box ani Tlama Games). Existují jen doplňky: sada miniatur (28 postav), sada kartonových postav (28 postav, krysa, 7 kusů Projektu X, 36 stojánků), neoprenová mapa a insert. Hru nijak nemění, jen nahrazují dřevěné figurky a plán.
-- ❓ **\[ověřit\]** produkt „Projekt X Zkáza na orbitě“ na hras.cz se nepodařilo otevřít.
+- Žádné herní rozšíření k české hře nevyšlo (nenalezeno u Fox in the Box ani Tlama Games). Existují jen doplňky: sada miniatur (28 postav), sada kartonových postav (28 postav, krysa, 7 kusů Projektu X, 36 stojánků), neoprenová mapa, insert a 60mm miniatura Projektu X. Hru nijak nemění, jen nahrazují dřevěné figurky a plán.

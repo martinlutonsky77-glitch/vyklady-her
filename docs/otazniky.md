@@ -118,6 +118,16 @@ U každé hry z výběru:
 | iss-vanguard | 23 → 6 | 29. 12. 2026 | FAQ 1.6 a errata, Deadly Space, malá rozšíření |
 | hexplore-it-the-mountains-of-godai | 23 → 8 | 29. 12. 2026 | Final Moments, ceny staveb, odměna za Explore |
 | the-witcher-old-world-zaklinac-stary-svet | 21 → 4 | 29. 12. 2026 | anglická pravidla a oficiální FAQ; ruka ve Fázi III, sólo kostka, Trophy |
+| dragonfire | 19 → 2 | 29. 12. 2026 | anglická kniha pravidel a quick-start: Stunned a Unconscious, Short Rest, kdy se Adventure nesplní; třídy povolání |
+| the-initiative-iniciativa | 19 → 7 | 29. 12. 2026 | sólo s jednou postavou, české názvy akcí a schopnosti postav podle recenze na Zatrolených hrách; nápisy v obou obrázcích opravené |
+| cyclades | 18 → 4 | 29. 12. 2026 | FAQ 1.6 k Hades (Manticore, Hecate), C3K pro 2–5; zbývají 2× efekty bytostí z příručky v krabici |
+| slay-the-spire-deskova-hra | 18 → 3 | 29. 12. 2026 | rozdíly českých a anglických pravidel, aplikace umí česky, obsah Sběratelské edice |
+| zkaza-na-orbite-stationfall | 18 → 3 | 29. 12. 2026 | anglické názvy podle Referenční příručky 2.25-01 |
+| agemonia | 17 → 4 | 29. 12. 2026 | oficiální Rules Reference: plná oblast, Hindered, Wounded, Focus, pořadí barev; sólo aspoň dva Heroes |
+| coloma | 17 → 6 | 29. 12. 2026 | pravidla retail vydání: Signpost, Hotel, varianta Mule Duel pro dva; zbývají hodnoty vytištěné na dlaždicích |
+| mechs-vs-minions | 17 → 4 | 29. 12. 2026 | rejstřík pravidel Riotu, nejvýš dvě Schematics na misi, část českých pojmů podle Riotu |
+| dice-throne-marvel-dice-throne | 16 → 5 | 29. 12. 2026 | hrdinové X-Men Box 1, co vyšlo jen anglicky |
+| dragon-eclipse | 16 → 4 | 29. 12. 2026 | obsah české krabice podle Albi, konec ověření, anglické pojmy |
 
 Výběr k obrázkům (FRONTA) je projitý celý; Poslední holka a Břink! V katakombách se hledaly už při doplňování rozšíření.
 

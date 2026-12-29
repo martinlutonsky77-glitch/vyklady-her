@@ -9,7 +9,7 @@
 
 **Hráči:** 2–4
 
-🔧 Herní pojmy jsou anglicky jako na kartách. České názvy v závorkách jsou pracovní překlady ❓ \[ověřit podle lokalizace\]. Celý seznam je ve slovníčku v záložce Příprava.
+🔧 Herní pojmy jsou anglicky jako na kartách. České názvy v závorkách jsou jen pomůcka a většina z nich nemusí odpovídat české lokalizaci. Celý seznam je ve slovníčku v záložce Příprava.
 
 ## Česká pomocná karta
 
@@ -17,11 +17,11 @@
 | --- | --- |
 | **Cíl** | Splnit cíl dané mise. Prohra nastává podle podmínky mise. Mech (mechanický oblek) nikdy nezemře. |
 | **1 Draft (výběr karet)** | First Player (první hráč) rozdá 5 Command Cards (příkazové karty) lícem nahoru. Po směru hodin se vybírají, dokud nejsou vzaty 4 karty. Zbytek se odhodí. |
-| **2 Program (naprogramování)** | Všichni naráz. Vložit všechny karty do Slotů (Slot, pozice) své Command Line (příkazová řada). Vloženou kartu už nehýbat. |
+| **2 Program (naprogramování)** | Všichni naráz. Vložit všechny karty do Slotů (Slot, pozice) své Command Line (příkazový řádek). Vloženou kartu už nehýbat. |
 | **3 Execute (provedení)** | Od First Playera Sloty 1 až 6. Prázdné se přeskočí, ostatní se plní celé. |
 | **4 Minion Movement (pohyb minionů)** | Podle pravidel mise. Nikdy ne na obsazené pole ani z desky. Mecha nepostrčí. |
 | **5 Spawn (příchod nových minionů)** | Jen na prázdná pole, často na Rune Spaces (runová pole). Podle mise. |
-| **6 Minions Attack (útok minionů)** | Každý Minion (přisluhovač) vedle Mecha (ne úhlopříčně) způsobí 1 Damage (poškození). Lízat po jedné Damage Card (karta poškození) od First Playera. |
+| **6 Minions Attack (útok minionů)** | Každý Minion (poskok) vedle Mecha (ne úhlopříčně) způsobí 1 Damage (poškození). Lízat po jedné Damage Card (karta poškození) od First Playera. |
 | **Danger Phase (fáze nebezpečí)** | Jen některé mise. Podle Dossier (složka mise). |
 | **Nové kolo** | First Player se posune o jednoho po směru hodin. |
 
@@ -32,7 +32,7 @@
 | Damage | Glitch (porucha) = hned a pryč. System (systémové poškození) = leží vedle Command Line. Slot Damage (poškození pozice) = hoď Number Die (číselná kostka) a polož na Slot, platí jako Command Card. |
 | Team Gears a Schematics | Každých 5 zabitých Minionů = 1 Team Gear (týmové kolečko). Každá mise začíná od nuly. Schematics (schémata) se aktivují podle počtu Team Gears. Při 15 Team Gears Overdrive (přetížení). |
 
-🔴 **Pozor:** nech na Command Line místo na příští kola · vložené karty na Scrap nejdou · každá karta se provádí celá (i otočení) · Minioni útočí jen ze stran Mecha, ne úhlopříčně · Zhonya's Minuteglass (přesýpací hodiny) měří jen Draft (poprvé během Mise 1).
+🔴 **Pozor:** nech na Command Line místo na příští kola · vložené karty na Scrap nejdou · každá karta se provádí celá (i otočení) · Minioni útočí jen ze stran Mecha, ne úhlopříčně · Zhonya's Minuteglass (Zhonyina minutka) měří jen Draft (poprvé během Mise 1).
 
 ## Připomenutí na 2 minuty
 
@@ -64,17 +64,17 @@
 
 ## Vydání a zdroje
 
-- **Vydání:** anglické vydání s českou lokalizací. Zásadní herní pojmy zůstávají anglicky, české názvy v závorkách jsou pracovní překlady ❓ \[ověřit podle lokalizace\], protože soubory s českou lokalizací od Riotu se nepodařilo získat. Poznámka: podle [icv2](https://icv2.com/print/article/63680) mají v roce 2027 vyjít oficiální lokalizovaná vydání nových edic, pro češtinu přes Old Dawg a Xzone.
-- **Hra:** Mechs vs. Minions (Riot Games, 2016), BGG č. 134 ❓ \[ověřit\]. Dotisk k 10. výročí (Classic Edition) a Bandle City Edition oznámila podle icv2 firma Incredible Dream Studios ❓ \[ověřit vydavatele\].
-- **Oficiální pravidla:** jednotné PDF s pravidly se nepodařilo stáhnout. Hledal jsem na [stránce Riot ke hře](https://na.leagueoflegends.com/en/featured/mechs-vs-minions) (odkazy na ZIP Rules Reference a na český balíček Dossiers\_CZ.zip vracejí chybu „Invalid URL“, naposledy ověřeno 1. 11. 2026), v popisech nových vydání a ve vyhledávání „rules pdf“ i „pravidla pdf“. Oficiální tutoriál (Mise 0, součást pravidel od Riot) jsem přečetl celý. Zbytek vychází z přepisu pravidel na RulesPal, oficiálního FAQ Riot a neoficiálního FAQ. Výklad je tedy z části oficiální a z části ne zcela ověřený.
-- **NotebookLM:** sešit ke hře neznám ❓. Do něj by šlo nahrát tutoriál, FAQ a přepis pravidel ze seznamu zdrojů níže.
+- **Vydání:** anglické vydání s českou lokalizací. Zásadní herní pojmy zůstávají anglicky. České názvy v závorkách vycházejí zčásti z [české stránky Riotu ke hře](https://eune.leagueoflegends.com/cs/featured/mechs-vs-minions), ostatní jsou pracovní překlady, protože české soubory s lokalizací se nepodařilo stáhnout. Poznámka: podle [icv2](https://icv2.com/print/article/63680) mají v roce 2027 vyjít oficiální lokalizovaná vydání nových edic, pro češtinu přes Old Dawg a Xzone.
+- **Hra:** Mechs vs. Minions (Riot Games, 2016), [BGG číslo 209010](https://boardgamearchive.com/games/mechs-vs-minions/). Dotisk k 10. výročí (Classic Edition) a Bandle City Edition vydává [Incredible Dream Studios](https://kinfirechronicles.com/pages/mvmbce) v licenci od Riot Games.
+- **Oficiální pravidla:** anglický rejstřík pravidel Master Mech-anic od Riot Games je dostupný jako [PDF na bghub.org](https://bghub.org/r/mechs-vs-minions.pdf) a oficiální tutoriál (Mise 0) na cs.uwaterloo.ca. Doplňkem jsou přepis na RulesPal, oficiální FAQ Riot a neoficiální FAQ. Archivy od Riotu, včetně českých Dossierů, se stáhnout nedají. Česká pravidla jsou na Zatrolených hrách jen pro přihlášené.
+- **NotebookLM:** do sešitu ke hře se hodí rejstřík pravidel, tutoriál, FAQ a přepis pravidel ze seznamu zdrojů níže.
 
 ## Rozbor hry a zvolený styl výkladu
 
 **Styl výkladu: výuka po fázích a mapa kola předem, bez bodování.** Tah je krátký, ale hra je kampaň a skoro vše z ní (cíle, terén, nepřátelé) vysvětlí až obálka dané mise. Výklad proto vysvětluje jen opakující se kostru: Draft (výběr karet), Program (naprogramování), Execute (provedení), Minion Phase (fáze minionů) a Damage (poškození).
 
 - **Těžiště hry:** kostra kola a pravidlo, že vložená karta zůstává. Tutoriál (Mise 0) je zároveň první hra a vede po fázích: karty, Damage, Minioni, Scrap (šrotování).
-- **Ekonomika:** zničení Minioni (Minion, přisluhovač) dávají Team Gears (týmová kolečka, každých 5 Minionů dá 1), Team Gears aktivují Schematics (schémata). Damage je opačný tok: kazí Sloty (Slot, pozice) na Command Line (příkazová řada).
+- **Ekonomika:** zničení Minioni (Minion, poskok) dávají Team Gears (týmová kolečka, každých 5 Minionů dá 1), Team Gears aktivují Schematics (schémata). Damage je opačný tok: kazí Sloty (Slot, pozice) na Command Line (příkazový řádek).
 - **Bodování:** žádné. Hra je čistě kooperativní, takže výklad cíl a prohru popisuje obecně.
 - **Dilema:** plnit Sloty tak, aby karty fungovaly i za tři kola, a zároveň hrát pod časovým tlakem a s Damage, které plán kazí.
 - **Mapa předem a bloky:** ano. Obrázek kola je na konci výkladu, výklad má šest bloků po nejvýše čtyřech nových pojmech s pauzou na otázky.
@@ -90,8 +90,8 @@ Seznam vychází z oficiálního tutoriálu, z FAQ od Riot a z neoficiálního F
 2. **Damage se vyhodnocuje po jednom hráči.** Podle neoficiálního FAQ nejdřív spočítáš sousední Miniony, potom případně použiješ karty, které Damage ruší nebo snižují, a pak lížeš zbylý počet Damage Cards (karty poškození) a provádíš je v pořadí lízání.
 3. **Minioni se netlačí navzájem a netlačí Mechy.** Mechy (Mech, mechanický oblek) naopak jiné Mechy posunou (Push, postrčení), pokud je za nimi místo (tutoriál, neoficiální FAQ).
 4. **Minion Movement v misi:** každá mise má vlastní pravidlo v Dossier (složka mise). Spory o pohyb řeší FAQ Riot, ale otevři ho až při problému v dané misi, protože obsahuje spoilery.
-5. **Zhonya's Minuteglass (přesýpací hodiny) měří jen výběr karty při Draftu.** Program a Scrap se neměří. Kartu přidělenou náhodně po vypršení času můžeš také použít na Scrap (neoficiální FAQ). Při dvou nebo třech hráčích si ten, kdo má dvě karty, volí pořadí vkládání (FAQ Riot).
-6. **Překlep v Dossier Mise 1:** text slibuje díly, které v obálce nenajdeš. Nic ti nechybí (neoficiální FAQ). ❓ \[ověřit, jestli je opraveno v nových vydáních\]
+5. **Zhonya's Minuteglass (Zhonyina minutka) měří jen výběr karty při Draftu.** Program a Scrap se neměří. Kartu přidělenou náhodně po vypršení času můžeš také použít na Scrap (neoficiální FAQ). Při dvou nebo třech hráčích si ten, kdo má dvě karty, volí pořadí vkládání (FAQ Riot).
+6. **Překlep v Dossier Mise 1:** text slibuje díly, které v obálce nenajdeš. Nic ti nechybí (neoficiální FAQ). ❓ \[zdroje neuvádějí, jestli je překlep v nových vydáních opravený\]
 7. **Spoilery v internetových zdrojích:** FAQ Riot i přepis pravidel popisují konkrétní mise. Čti je až při problému v dané misi.
 
 ## Jádro hry
@@ -110,18 +110,18 @@ Seznam vychází z oficiálního tutoriálu, z FAQ od Riot a z neoficiálního F
 - **Co koucovat:** v prvních kolách ukazuj, že karta vložená na Command Line zůstává a že je dobré nechat místo. Pak připomeň Scrap a Damage.
 - **Zkouška před hrou:** projdi tutoriál jednou sám. Naučíš se z něj Stack (stoh), Override (přepsání), Damage i Scrap. Obálky dalších misí neotvírej.
 - **Co si přečíst dvakrát:** tutoriál (Mise 0) celý. Další fáze a pravidla se objevují postupně v obálkách.
-- **Co do NotebookLM:** tutoriál Mise 0, oficiální FAQ Riot, neoficiální FAQ, přepis na RulesPal a odkaz na Watch It Played (viz Zdroje). Pozor, FAQ a RulesPal obsahují spoilery misí.
-- **Kontrola v NotebookLM:** až bude sešit hotový, polož mu otázku: „Je v tomto výkladu něco v rozporu s pravidly, nebo chybí něco podstatného?“ ❓ \[nebylo provedeno\].
+- **Co do NotebookLM:** rejstřík pravidel, tutoriál Mise 0, oficiální FAQ Riot, neoficiální FAQ, přepis na RulesPal a odkaz na Watch It Played (viz Zdroje). Pozor, FAQ a RulesPal obsahují spoilery misí.
+- **Kontrola v NotebookLM:** v sešitu se pak můžeš zeptat: „Je v tomto výkladu něco v rozporu s pravidly, nebo chybí něco podstatného?“
 
 ## Slovníček pojmů
 
-Ve výkladu se používají anglické pojmy z karet a pravidel. České názvy jsou pracovní překlady ❓ \[ověřit podle lokalizace\].
+Ve výkladu se používají anglické pojmy z karet a pravidel. Česká [stránka Riotu](https://eune.leagueoflegends.com/cs/featured/mechs-vs-minions) používá slova mech, yordl, poskok, příkazový řádek, karta poškození, schéma a Zhonyina minutka. Ostatní české názvy jsou pracovní překlady. ❓ \[ověřit podle české krabice\]
 
-| Anglicky | Česky (pracovně) | Co to je |
+| Anglicky | Česky | Co to je |
 | --- | --- | --- |
 | Mech | mech, mechanický oblek | Mechanický oblek, který pilotuje Yordle |
 | Yordle | yordl | Hratelná postava (Tristana, Corki, Heimerdinger, Ziggs) |
-| Command Line | příkazová řada | Deska hráče se šesti Sloty |
+| Command Line | příkazový řádek | Deska hráče se šesti Sloty |
 | Slot | pozice | Jedno z šesti míst na Command Line |
 | Command Card, Command Card Deck | příkazová karta, balíček příkazových karet | Karta s pohybem, otočením nebo útokem |
 | Fire, Electric, Metal, Computery | oheň, elektřina, kov, počítač | Čtyři živly (barvy) Command Cards |
@@ -134,7 +134,7 @@ Ve výkladu se používají anglické pojmy z karet a pravidel. České názvy j
 | Repair, Reprogram | oprava, přeprogramování | Efekty Scrapu: zahodit Damage Card, prohodit dva Sloty |
 | Damage, Damage Card, Damage Deck | poškození, karta poškození, balíček poškození | Zásah a karty, které ho představují |
 | Glitch, System, Slot Damage | porucha, systémové poškození, poškození pozice | Tři druhy Damage Cards |
-| Minion | přisluhovač | Nepřítel, zemře po 1 Damage |
+| Minion | poskok | Nepřítel, zemře po 1 Damage |
 | Player Phase, Minion Phase, Danger Phase | fáze hráčů, fáze minionů, fáze nebezpečí | Části kola |
 | Minion Movement, Spawn, Minions Attack | pohyb minionů, příchod nových, útok minionů | Tři kroky Minion Phase |
 | First Player | první hráč | Hraje jako první, střídá se |
@@ -144,7 +144,7 @@ Ve výkladu se používají anglické pojmy z karet a pravidel. České názvy j
 | Map Tile, Rune Space | dílek mapy, runové pole | Díl herní desky a pole na něm |
 | Crystal Compass | krystalový kompas | Určuje směry podle barev run |
 | Rune Die, Number Die | runová kostka, číselná kostka | Dvě kostky ve hře |
-| Zhonya's Minuteglass | přesýpací hodiny | Hodiny na Draft a značka First Playera |
+| Zhonya's Minuteglass | Zhonyina minutka | Hodiny na Draft a značka First Playera |
 | Team Gear | týmové kolečko | Získává se za každých 5 zabitých Minionů, každá mise začíná od nuly |
 | Schematic | schéma | Karta vylepšení, kterou aktivují Team Gears |
 | Overdrive | přetížení | Schopnost Mecha při 15 Team Gears |
@@ -155,13 +155,18 @@ Ve výkladu se používají anglické pojmy z karet a pravidel. České názvy j
 
 ## Zdroje
 
+- [Rejstřík pravidel Master Mech-anic, Riot Games (PDF na bghub.org)](https://bghub.org/r/mechs-vs-minions.pdf)
+- [Česká stránka Riotu ke hře](https://eune.leagueoflegends.com/cs/featured/mechs-vs-minions): české názvy části pojmů.
 - [Mission 0 (tutoriál) – oficiální text Riot, kopie na cs.uwaterloo.ca](https://cs.uwaterloo.ca/~dtompkin/archive/dtlib/expansions/Mechs%20vs%20Minions%20~%20Mission%2000.pdf): tutoriál přečten celý.
 - [Stránka Riot ke hře a oficiální FAQ](https://na.leagueoflegends.com/en/featured/mechs-vs-minions): FAQ, počet hráčů, délka mise, seznam jazyků.
 - [RulesPal: přepis pravidel (neoficiální web)](https://rulespal.com/mechs-vs-minions/rulebook): glosář Master Mech-anic a mise, obsahuje spoilery.
 - [Neoficiální FAQ v1.2 (Rodney Smith)](https://www.tesera.ru/images/items/940338/Mechs_vs_Minions_-_Unofficial_FAQ_v1.2.pdf)
 - [icv2: nová vydání a distributoři, včetně českých](https://icv2.com/print/article/63680)
 - [GeekDad: představení Classic a Bandle City Edition](https://geekdad.com/2026/10/mechs-vs-minions-is-making-a-comeback/)
-- [Watch It Played: playlist videí (How To Play)](https://www.youtube.com/playlist?list=PLHvfN_pNBj_G5a9t_RRtMPxdfr4H1klxL) ❓ \[videa jsem neotevíral\]
+- [Watch It Played: playlist videí (How To Play)](https://www.youtube.com/playlist?list=PLHvfN_pNBj_G5a9t_RRtMPxdfr4H1klxL): videa při psaní výkladu nikdo nezhlédl.
+- [inHobby: obsah nových edic a sady nenatřených figurek](https://www.inhobby.gg/boardgame/news/mechs-vs-minions-devir-2027/)
+- [Kinfire Chronicles: Bandle City Edition](https://kinfirechronicles.com/pages/mvmbce)
+- [Board Game Archive: číslo na BGG a sólo hlavolamy](https://boardgamearchive.com/games/mechs-vs-minions/)
 - BoardGameGeek (FAQ wiki a fórum pravidel): odmítl přístup (403), nepoužito.
 - Neověřené a nepoužité: článek Meeple Mountain „Top 6 Tips“ popisuje jinou hru, stránky Sports History Weekly rovněž.
 
@@ -174,7 +179,7 @@ Ve výkladu se používají anglické pojmy z karet a pravidel. České názvy j
 
 **Značky:** 🗣️ říkáš nahlas · 🔴 pozor, tady se chybuje · 💡 napovídej · 🔧 jen pro tebe · ⏸️ pauza na otázky · ❓ ověřit v krabici
 
-🔧 Herní pojmy jsou anglicky jako na kartách. České názvy v závorkách jsou pracovní překlady ❓ \[ověřit podle lokalizace\]. Celý seznam najdeš ve slovníčku v záložce Příprava.
+🔧 Herní pojmy jsou anglicky jako na kartách. České názvy v závorkách jsou jen pomůcka a většina z nich nemusí odpovídat české lokalizaci. Celý seznam najdeš ve slovníčku v záložce Příprava.
 
 ## Než začneš
 
@@ -182,9 +187,9 @@ Nauč se hru na tutoriálu (Mise 0). Jde to i sám: vezmi si dvě nebo tři post
 
 - Doprostřed polož předepsaný Map Tile (dílek mapy) a Crystal Compass (krystalový kompas) natoč přesně podle obrázku v tutoriálu (je to důležité).
 - Na Map Tile polož School (škola) a do ní čtyři Crystal Shards (krystalové střepy).
-- Každému Yordlovi dej jeho Mecha (Mech, mechanický oblek) a Command Line (příkazová řada) o šesti Slotech (Slot, pozice). Mechy postav na startovní pole, natočené jak chceš.
-- Zamíchej Command Card Deck (balíček příkazových karet). Rune Die (runová kostka), Number Die (číselná kostka) a Zhonya's Minuteglass (přesýpací hodiny) dej k ruce.
-- Damage Deck (balíček poškození) a figurky nepřátel, kterým se říká Minion (přisluhovač), zatím nech v krabici. Potřebuješ je až po prvním výbuchu.
+- Každému Yordlovi dej jeho Mecha (Mech, mechanický oblek) a Command Line (příkazový řádek) o šesti Slotech (Slot, pozice). Mechy postav na startovní pole, natočené jak chceš.
+- Zamíchej Command Card Deck (balíček příkazových karet). Rune Die (runová kostka), Number Die (číselná kostka) a Zhonya's Minuteglass (Zhonyina minutka) dej k ruce.
+- Damage Deck (balíček poškození) a figurky nepřátel, kterým se říká Minion (poskok), zatím nech v krabici. Potřebuješ je až po prvním výbuchu.
 - Co tutoriál nezmiňuje, odlož stranou a ignoruj.
 - 🔧 Hlavní myšlenka: co vložíš do Command Line, tam zůstane. Command Line se díky tomu kolo za kolem plní a Mech dělá stále složitější věci.
 
@@ -244,11 +249,11 @@ Nov 1, 2026 · @Promens
 
 ## Tahák na stůl
 
-**Vydání:** anglické vydání s českou lokalizací. Zásadní herní pojmy proto zůstávají anglicky jako na kartách. V závorce je při prvním výskytu v záložce pracovní český překlad ❓ \[ověřit podle lokalizace\], protože soubory s českou lokalizací od Riotu se nepodařilo získat. Výklad vychází z oficiálního tutoriálu (Mise 0) a z rejstříku pravidel Master Mech-anic. Platí pro původní vydání, Classic Edition (dotisk k 10. výročí) i Bandle City Edition: hraje se stejně, liší se jen provedení.
+**Vydání:** anglické vydání s českou lokalizací. Zásadní herní pojmy proto zůstávají anglicky jako na kartách. V závorce je při prvním výskytu v záložce český název, u většiny pojmů jen pracovní překlad. Výklad vychází z oficiálního tutoriálu (Mise 0) a z rejstříku pravidel Master Mech-anic. Platí pro původní vydání, Classic Edition (dotisk k 10. výročí) i Bandle City Edition: hraje se stejně, liší se provedení a nová vydání přidávají sólo hlavolamy.
 
 🔧 **Pozor na spoilery:** výklad popisuje jen základ hry a tutoriál. Co přinášejí mise 1 až 10 (cíle, terén, nepřátelé, Schematics neboli schémata), tady nenajdeš. Nové věci vždy vysvětlí obálka dané mise, takže ji čti až ve chvíli, kdy ji otevíráš.
 
-🔧 **Příprava stolu (tutoriál, Mise 0):** každý hráč si vybere jednu postavu, Yordle (yordl): Tristana, Corki, Heimerdinger nebo Ziggs. Vezme si jejího Mecha (Mech, mechanický oblek) a její Command Line (příkazová řada). Doprostřed patří předepsaný Map Tile (dílek mapy) s Crystal Compass (krystalový kompas) natočeným přesně podle obrázku, na něj School (škola) a v ní čtyři Crystal Shards (krystalové střepy). Mechy stojí na startovních polích, natočené libovolně. Zamíchaný Command Card Deck (balíček příkazových karet), Rune Die (runová kostka), Number Die (číselná kostka) a Zhonya's Minuteglass (přesýpací hodiny) leží stranou. Cokoli, co tutoriál nezmiňuje, zůstane v krabici.
+🔧 **Příprava stolu (tutoriál, Mise 0):** každý hráč si vybere jednu postavu, Yordle (yordl): Tristana, Corki, Heimerdinger nebo Ziggs. Vezme si jejího Mecha (Mech, mechanický oblek) a její Command Line (příkazový řádek). Doprostřed patří předepsaný Map Tile (dílek mapy) s Crystal Compass (krystalový kompas) natočeným přesně podle obrázku, na něj School (škola) a v ní čtyři Crystal Shards (krystalové střepy). Mechy stojí na startovních polích, natočené libovolně. Zamíchaný Command Card Deck (balíček příkazových karet), Rune Die (runová kostka), Number Die (číselná kostka) a Zhonya's Minuteglass (Zhonyina minutka) leží stranou. Cokoli, co tutoriál nezmiňuje, zůstane v krabici.
 
 ### Blok 1 · O čem to je a jak se vyhrává
 
@@ -258,7 +263,7 @@ Nov 1, 2026 · @Promens
 
 - Body nejsou. Vyhrajete splněním cíle mise, prohrajete splněním podmínky prohry. Cíl i prohra jsou v každé misi jiné.
 - Mech nikdy nezemře. Damage (poškození) mu jen kazí program, takže se hůř ovládá.
-- V tutoriálu je cíl nejdřív rozbít čtyři Crystal Shards a potom vyhubit všechny nepřátele, kterým se říká Minion (přisluhovač).
+- V tutoriálu je cíl nejdřív rozbít čtyři Crystal Shards a potom vyhubit všechny nepřátele, kterým se říká Minion (poskok).
 
 ⏸️ Pauza na otázky.
 
@@ -326,7 +331,7 @@ Nov 1, 2026 · @Promens
 
 🗣️ „Co zničíte, to se počítá. Každých pět zabitých Minionů vám dá jeden Team Gear (týmové kolečko). Team Gears aktivují Schematics: vylepšení pro Mechy. Team Gears se neutrácejí, jen se počítají.“
 
-- Schematics jsou karty, které se aktivují, jakmile tým dosáhne počtu Team Gears uvedeného na jejich rubu. Jednorázové se po použití zahodí, ostatní působí dál.
+- Na začátku mise si každý hráč vybere nejvýš dvě odemčená Schematics svého Yordla. Schematics jsou karty, které se aktivují, jakmile tým dosáhne počtu Team Gears uvedeného na jejich rubu. Jednorázové se po použití zahodí, ostatní působí dál.
 - Team Gears začínají v každé misi od nuly. Odemčené Schematics vám zůstanou, ale v každé misi je znovu aktivujete sběrem Team Gears.
 - Při 15 Team Gears se odemkne Overdrive (přetížení) každého Mecha. Je vytištěný dole na jeho Command Line.
 - Mise jdou po sobě. Každá je v obálce s Dossier (složka mise), přípravou a novými díly. Po dokončení mise se odemknou nové schopnosti.
@@ -336,7 +341,7 @@ Nov 1, 2026 · @Promens
 
 ### Co vysvětlit až během hry
 
-- **Zhonya's Minuteglass:** jako časovač se poprvé zapojí během Mise 1, přesný okamžik řekne Dossier. First Player hodiny převrátí, jakmile rozdá karty. Měří se jen výběr karty při Draftu, ne Program ani Scrap. Pokud čas vyprší, zbylé karty se přidělí náhodně. Písek běží asi 40 sekund (přepis pravidel na RulesPal).
+- **Zhonya's Minuteglass:** jako časovač se poprvé zapojí během Mise 1, přesný okamžik řekne Dossier. First Player hodiny převrátí, jakmile rozdá karty. Měří se jen výběr karty při Draftu, ne Program ani Scrap. Pokud čas vyprší, zbylé karty se přidělí náhodně. Písek běží asi 40 sekund (rejstřík pravidel Master Mech-anic).
 - **Double Draft (dvojitý výběr):** platí pro první Draft každé mise po tutoriálu. First Player rozdá deset karet místo pěti a každý hráč si vezme dvě, ať hraje kolik hraje hráčů. Zbytek se odhodí (RulesPal, neoficiální FAQ).
 - **Minion Movement v misích:** každá mise má vlastní pravidlo a přesně ho popíše Dossier.
 - **Dva až tři hráči:** hrají se stejná pravidla, jen si při běžném Draftu někdo vezme víc karet. Pokud Rune Die ukáže barvu bez hráče, hodí se znovu.
@@ -351,27 +356,27 @@ Hra má jeden základní způsob hraní (kooperativní kampaň) a kolem něj ně
 | --- | --- | --- | --- |
 | Tutoriál (Mise 0) | Úplně první partie, 2 až 4 hráči | Cílem je rozbít čtyři Crystal Shards a pak vyhubit všechny Miniony. Pravidla se přidávají postupně: nejdřív karty, pak Damage, nakonec Minioni a Scrap. | Oficiální tutoriál |
 | Kampaň (Mise 1 až 10) | Hlavní způsob hraní, 2 až 4 hráči, jedna mise trvá asi 60 až 90 minut | Každá mise má vlastní cíl, podmínku prohry a pravidla v obálce. Obálky se otevírají popořadě a po splnění mise se odemknou nové schopnosti a Schematics. | Oficiální FAQ Riot, tutoriál |
-| EZ-MODE (lehký režim) | Pro mladší hráče nebo nováčky v deskovkách (uvedeno u Mise 1) | Mise po tutoriálu mají poznámku s lehčí variantou ❓ \[Mise 10 v přepisu chybí\]. Přesné hodnoty jsou v Dossier dané mise, tady je nespoiluji. | RulesPal (přepis pravidel) |
+| EZ-MODE (lehký režim) | Pro mladší hráče nebo nováčky v deskovkách (uvedeno u Mise 1) | Mise po tutoriálu mají podle přepisu poznámku s lehčí variantou. ❓ \[u Mise 10 ji přepis neuvádí, ověřit v obálce\] Přesné hodnoty jsou v Dossier dané mise, tady je nespoiluji. | RulesPal (přepis pravidel) |
 | Méně než čtyři hráči | Dva nebo tři hráči | Stejná pravidla jako ve čtyřech. Při běžném Draftu si někteří hráči vezmou víc karet, Double Draft ale dá každému dvě. Při určení hráče Rune Die se výsledek bez hráče hází znovu. | Oficiální tutoriál, RulesPal, neoficiální FAQ |
-| Sólo hlavolamy ❓ | Jeden hráč, mimo kampaň | Nová vydání (Classic i Bandle City) podle GeekDad přidávají 10 sólo hlavolamů. Jejich pravidla jsem nenašel ❓ \[ověřit v krabici, jestli je obsahuje\]. | Popis vydání (GeekDad) |
+| Sólo hlavolamy | Jeden hráč, mimo kampaň | Nová vydání (Classic i Bandle City) přidávají 10 sólo hlavolamů. ❓ \[pravidla se online nepodařilo najít, ověřit v krabici nového vydání\] | GeekDad, inHobby |
 | Opakování kampaně | Druhé a další projití | Odemčené věci zůstávají, kampaň se nemusí resetovat. Team Gears ale začínají každou misi od nuly. Schematics mají na sobě číslo mise, aby šla hra vrátit do původního stavu. | Neoficiální FAQ, RulesPal |
 | Alternativní vzhled (skiny) | Kdykoli | Karty s jiným obrázkem postav, bez vlivu na hru. | Popis vydání (GeekDad) |
 
 💡 Pro první večer stačí tutoriál a potom Mise 1 v běžném režimu. EZ-MODE zapni jen tehdy, když ho tým chce.
 
-🔴 **Pozor:** samostatná pravidla pro hru jednoho hráče v kampani jsem nenašel. Oficiální FAQ uvádí 2 až 4 hráče ❓ \[ověřit v krabici\].
+🔴 **Pozor:** kampaň je podle Riotu pro 2 až 4 hráče. Sólo hlavolamy v nových vydáních jsou oddělené a z kampaně hru pro jednoho nedělají.
 
 ## Edice a rozšíření
 
-Oficiální rozšíření (nové mise, postavy, karty) jsem nenašel žádné. Existují jen dvě nová vydání základní hry a pomocný set figurek. Pravidla hry jsou ve všech stejná.
+Oficiální rozšíření (nové mise, postavy, karty) jsem nenašel žádné. Existují jen dvě nová vydání základní hry a pomocný set figurek. Pravidla kampaně jsou ve všech stejná.
 
 | Co | Co přidává | Kdy to zapojit |
 | --- | --- | --- |
 | Classic Edition (dotisk k 10. výročí) | Přesný dotisk hry z roku 2016 s novým obalem: velké natřené figurky Mechů, 100 Minionů, velké Zhonya's Minuteglass, kovové díly a mince. | Hraje se od tutoriálu jako originál. |
 | Bandle City Edition | Menší krabice, Mechy jako akrylové stojánky a kartonové žetony místo většiny dílů (včetně Minionů). Team Gears jsou dřevěné. Hratelnost stejná. | Hraje se stejně jako Classic, jen jinými komponentami. |
-| 10 sólo hlavolamů (v obou nových vydáních) | Nový obsah pro jednoho hráče, oddělený od kampaně. | Kdykoli mimo kampaň ❓ \[pravidla jsem nenašel\]. |
+| 10 sólo hlavolamů (v obou nových vydáních) | Nový obsah pro jednoho hráče, oddělený od kampaně. | Kdykoli mimo kampaň. |
 | Karty s alternativním vzhledem (v obou nových vydáních) | Jiné obrázky postav, bez vlivu na hru. | Kdykoli, když se vám líbí. |
-| Unpainted Miniatures Set | Samostatný doplněk s nenatřenými figurkami, ne rozšíření pravidel. | Jen pro někoho, kdo si figurky chce natřít sám ❓ \[obsah ověřit\]. |
+| Unpainted Miniatures Set | Samostatný doplněk se čtyřmi nenatřenými figurkami Mechů (bez Minionů), ne rozšíření pravidel. | Jen pro někoho, kdo si figurky chce natřít sám. |
 
 🔧 **Poznámka k lokalizacím:** tento výklad je pro anglické vydání s českou lokalizací. Podle icv2 mají navíc v roce 2027 vyjít oficiální lokalizovaná vydání nových edic, pro češtinu přes Old Dawg a Xzone. Anglické vydání nových edic se v USA prodává od listopadu 2026, v Evropě od prosince 2026.
 

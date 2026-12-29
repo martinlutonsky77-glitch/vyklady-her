@@ -7,7 +7,7 @@
 
 # Pro hráče
 
-**Hráči:** 2–4 · ➕ se Sadou 2 2–6 ❓
+**Hráči:** 2–4 s jednou sadou · ➕ až 6 s oběma sadami (REXhry uvádí u české hry 2–6 hráčů)
 
 Pomocná karta se hodí k tisku na jednu stranu A5 pro každého hráče, připomenutí je pro ty, kdo už hráli.
 
@@ -181,7 +181,14 @@ Výklad je psaný podle oficiálních PDF pravidel: českých pro Marvel Dice Th
 - [TLAMA: Season One Rerolled, Monk vs. Paladin](https://www.tlamagames.com/en/family-games/dice-throne--season-one-rerolled-monk-vs--paladin/)
 - [TLAMA: Hero Pack Druid](https://www.tlamagames.com/en/board-games/dice-throne--hero-pack-druid/)
 - [TLAMA: Marvel X-Men Dice Throne Box 2 - EN](https://www.tlamagames.com/en/board-games/marvel-x-men-dice-throne-box-2-en/)
+- [REXhry: Marvel Dice Throne Sada 1](https://www.rexhry.cz/produkt/marvel-dice-throne-sada-1)
 - [REXhry: Marvel Dice Throne Sada 2](https://www.rexhry.cz/produkt/marvel-dice-throne-sada-2)
+- [TLAMA: Marvel Dice Throne Deadpool - EN](https://www.tlamagames.com/en/board-games/marvel-dice-throne--deadpool--deluxe--expansion-en/)
+- [TLAMA: Marvel X-Men Dice Throne Box 1 - EN](https://www.tlamagames.com/en/board-games/marvel-x-men-dice-throne-box-1-en/)
+- [TLAMA: Dice Throne Adventures](https://www.tlamagames.com/en/board-games/dice-throne-adventures/)
+- [Zestolu: Marvel Dice Throne Missions, verze](https://www.zestolu.cz/hra/marvel-dice-throne-missions-10594/verze)
+- [Asmodee UK: Season Two, Seraph vs Vampire Lord](https://asmodee.co.uk/products/rox605-dice-throne-season-two-box-4-seraph-vs-vampire-lord)
+- [Fyft: bundle Sada 1 + Sada 2 + promo](https://www.fyft.cz/marvel-dice-throne-bundle-promo-cz-rexhry/)
 - [Zatrolené hry: Marvel Dice Throne](https://www.zatrolene-hry.cz/spolecenska-hra/marvel-dice-throne-13606/)
 - [Zatrolené hry: recenze Sady 2](https://www.zatrolene-hry.cz/spolecenska-hra/marvel-dice-throne-cz-sada-2-16582/recenze/14626/)
 - [Zestůlu: Marvel Dice Throne](https://www.zestolu.cz/hra/marvel-dice-throne-7625)
@@ -191,11 +198,8 @@ Výklad je psaný podle oficiálních PDF pravidel: českých pro Marvel Dice Th
 
 ## Co se nepodařilo ověřit
 
-- ❓ Zda Deadpool, Missions, Adventures a X-Men Box 1 vyšly česky, a které hrdiny obsahuje X-Men Box 1.
-- ❓ Obsah a jazyk promo karet v bundlu Sada 1 + Sada 2. Existenci bundlu u TLAMA znám jen z výsledků vyhledávání, stránka se neotevřela.
-- ❓ Čtvrtá dvojice v Season Two (Seraph a Vampire Lord) je jen z výsledků hledání u prodejců, stránka s výčtem se neotevřela.
-- ❓ Zda je v aktuální české krabici pravidlo ve verzi 1.1, nebo novější.
-- ❓ Zda REXhry vydá česká pravidla s novými pravidly platnými od 1. 1. 2027.
+- ❓ Zda jsou promo karty v bundlu Sada 1 + Sada 2 v češtině a co přesně na nich je. Fyft u bundlu uvádí 24 promo karet zdarma, jejich jazyk ani obsah nepopisuje.
+- ❓ Jakou verzi má leták pravidel v české krabici. Web REXhry nabízí ke stažení verzi 1.1 z roku 2022, která ještě nemá nová pravidla platná od 1. 1. 2027.
 
 
 ---
@@ -383,20 +387,20 @@ Kooperativní režimy Dice Throne Adventures a Marvel Dice Throne: Missions nejs
 
 ## Rozšíření a hrdinové
 
-Česky je doložené jen Marvel Dice Throne od REXhry ve dvou krabicích po čtyřech hrdinech. U ostatních produktů tabulka rozlišuje, zda jsou doložené anglicky, nebo se česká verze jen nenašla (❓). TLAMA games Dice Throne nevydává, jen ho prodává: u české Sady 1 uvádí jako značku REXhry a u anglických krabic píše, že hra i pravidla jsou anglicky.
+Česky je doložené jen Marvel Dice Throne od REXhry ve dvou krabicích po čtyřech hrdinech. Ostatní produkty z tabulky se prodávají anglicky a REXhry je v nabídce nemá. TLAMA games Dice Throne nevydává, jen ho prodává: u české Sady 1 uvádí jako značku REXhry a u anglických krabic píše, že hra i pravidla jsou anglicky.
 
 | Produkt | Hrdinové | Česky? | Co o tom víme |
 | --- | --- | --- | --- |
 | Marvel Dice Throne CZ: Sada 1 | Scarlet Witch, Thor, Loki, Spider-Man (Miles Morales) | ano, hra i pravidla | TLAMA uvádí jako jazyk hry i pravidel češtinu a jako značku REXhry. Hrdinové odpovídají anglické 4-Hero Box. |
 | Marvel Dice Throne CZ: Sada 2 | Captain Marvel, Black Panther, Doctor Strange, Black Widow | ano | REXhry ji má na svém webu i s českými pravidly ke stažení. Hrdinové odpovídají dvěma anglickým 2-Hero Box (Captain Marvel + Black Panther, Black Widow + Doctor Strange). |
-| Bundle Sada 1 + Sada 2 + promo karty CZ | všech 8 hrdinů | ano, u promo karet ❓ | Fyft uvádí bundle s balíčkem 24 promo karet zdarma, TLAMA ho podle výsledků vyhledávání má v nabídce také. ❓ \[ověřit, co přesně promo karty jsou a zda jsou česky\] |
-| Marvel Dice Throne: Deadpool | Deadpool | ❓ česká verze nenalezena | Nalezeno jen anglicky. K hraní potřebuje dalšího hrdinu. |
-| Marvel Dice Throne: Missions | kooperativní mise pro 1 až 4 hráče proti základním Marvel zlosynům (Magneto, Ultron, Thanos a další) | ❓ česká verze nenalezena | Vyšlo 2024, pravidla jsem nenašel. |
-| Marvel X-Men Dice Throne (Box 1 a Box 2) | v Box 2 Cyclops, Gambit, Rogue, Jean Grey; Box 1 ❓ nezjištěno | ne, anglicky | TLAMA: hra i pravidla v angličtině. |
+| Bundle Sada 1 + Sada 2 + promo karty CZ | všech 8 hrdinů | ano, jazyk promo karet ❓ | Fyft uvádí bundle s balíčkem 24 promo karet zdarma, TLAMA ho podle výsledků vyhledávání má v nabídce také. ❓ Obchody nepopisují, co na promo kartách je, ani v jakém jsou jazyce. |
+| Marvel Dice Throne: Deadpool | Deadpool | ne, anglicky | TLAMA: hra i pravidla anglicky. K hraní potřebuje dalšího hrdinu. |
+| Marvel Dice Throne: Missions | kooperativní mise pro 1 až 4 hráče proti základním Marvel zlosynům (Magneto, Ultron, Thanos a další) | ne, české vydání není uvedené | Vyšlo 2024 u Roxley. Server Zestolu u něj neuvádí žádného českého vydavatele. |
+| Marvel X-Men Dice Throne (Box 1 a Box 2) | Box 1: Iceman, Psylocke, Storm, Wolverine; Box 2: Cyclops, Gambit, Rogue, Jean Grey | ne, anglicky | TLAMA: hra i pravidla v angličtině. |
 | Dice Throne od Roxley, Season One ReRolled | Monk a Paladin, Barbarian a Moon Elf, Pyromancer a Shadow Thief, Treant a Ninja | ne, anglicky | TLAMA: hra i pravidla anglicky. Popisek Monk vs. Paladin je na webu česky, hra ne. Svět Her: „Hra neobsahuje česká pravidla.“ |
-| Dice Throne od Roxley, Season Two | Gunslinger a Samurai, Tactician a Huntress, Cursed Pirate a Artificer, Seraph a Vampire Lord ❓ \[čtvrtá dvojice je jen z výsledků hledání u prodejců\] | ne, anglicky | Battle Chest Season One i Two má TLAMA v nabídce anglicky. |
+| Dice Throne od Roxley, Season Two | Gunslinger a Samurai, Tactician a Huntress, Cursed Pirate a Artificer, Seraph a Vampire Lord | ne, anglicky | Battle Chest Season One i Two má TLAMA v nabídce anglicky. |
 | Dice Throne Hero Packs a Accessory Packs | jednotliví hrdinové, např. Druid, Forgemaster, Sun Elf, Shadow Thief, Duellist, Raveness, Headless Horseman | ne, anglicky | Jeden hrdina na balíček. České obchody je prodávají jako „Anglická verze“. |
-| Dice Throne Adventures | kooperativní režimy Portal Crawl a Boss Battle, kampaň z 8 scénářů, 1 až 4 hrdinové | ❓ česká verze nenalezena | Nalezeno jen anglicky, pravidla jsou v online příručce Rulepop. |
+| Dice Throne Adventures | kooperativní režimy Portal Crawl a Boss Battle, kampaň z 8 scénářů, 1 až 4 hrdinové | ne, anglicky | TLAMA: hra i pravidla anglicky. Pravidla jsou v online příručce Rulepop. |
 
 Další anglické sady jsou Santa v. Krampus a Outcasts. Wikipedia uvádí 45 hrdinů k červenci 2026 a ohlášenou další sadu Nexus se čtyřmi hrdiny.
 
@@ -407,7 +411,7 @@ Další anglické sady jsou Santa v. Krampus a Outcasts. Wikipedia uvádí 45 hr
 - Každý hráč hraje za jednoho hrdinu. Počet hráčů určuje režim výše.
 - Pravidla tahu jsou pro všechny stejná, jednotlivé hrdiny od sebe liší jen jejich schopnosti, kostky a stavy. Anglický hrdina má karty a přehled anglicky, takže hráč za něj čte anglický text. Výrazy najdeš ve slovníčku v záložce Příprava.
 - Složitost hrdiny je na jeho přehledu (1 až 6). Podle recenze na Zatrolených hrách mají Captain Marvel a Black Panther složitost 2, Black Widow 4 a Doctor Strange 5. Pro první hru proto vol hrdiny se složitostí 2.
-- Kooperativní krabice (Adventures, Missions) mají vlastní pravidla a potřebují hrdiny ze základní hry. Česká pravidla pro ně jsem nenašel ❓ \[ověřit, jestli Missions vyšly česky\].
+- Kooperativní krabice (Adventures, Missions) mají vlastní pravidla a potřebují hrdiny ze základní hry. Česká pravidla pro ně nejsou k nalezení a české vydání Missions není nikde uvedené.
 
 ## Tah v jednom obrázku
 

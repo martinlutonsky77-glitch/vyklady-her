@@ -12,10 +12,10 @@ Tady je to, co potřebuje vědět ten, kdo hru vysvětluje, před hrou: z čeho 
 ## Vydání a zdroje
 
 - **Vydání:** anglické, původní edice **Cyclades** (Matagot, 2009; anglicky vydává Asmodee). Není to Legendary Edition (2025). Hra pro 2–5 hráčů, podle Matagotu kolem 60 minut (jiné zdroje uvádějí až 90).
-- **Pravidla:** oficiální PDF Matagotu v angličtině, 8 stran, přeložil Eric Harlaux, revize Eric a Stephanie Franklinovi. Našel jsem ho na webu 1jour-1jeu. Předpokládám, že odpovídá pravidlům v krabici. ❓ \[ověřit, že v krabici je stejná verze\]
-- **Matagot uvádí i novou edici z roku 2020** (kód MATCYC001976), která vyšla v řadě jazyků. ❓ \[ověřit, zda se pravidla liší od PDF z roku 2009\]
-- **Nenalezeno:** 4stránková příručka Creatures z krabice. Efekty bytostí jsou proto z neoficiálního souhrnu a jsou označené ❓.
-- **NotebookLM:** neznámý. Do sešitu nahrajte PDF základních pravidel a PDF Hades, Titans a Monuments (odkazy dole) a příručku Creatures z krabice.
+- **Pravidla:** oficiální PDF Matagotu v angličtině, 8 stran, přeložil Eric Harlaux, revize Eric a Stephanie Franklinovi. Našel jsem ho na webu 1jour-1jeu. Dokument nese copyright Matagotu z roku 2009.
+- **Matagot uvádí i novou edici z roku 2020** (kód MATCYC001976), která vyšla v řadě jazyků. ❓ \[ověřit v krabici, zda se její pravidla neliší od PDF z roku 2009\]
+- **Nenalezeno:** 4stránková příručka Creatures z krabice. Efekty bytostí jsou proto z neoficiálního souhrnu a v záložce Pro hráče čekají na ověření podle příručky.
+- **NotebookLM:** do sešitu nahrajte PDF základních pravidel, PDF Hades, Titans a Monuments, francouzskou FAQ k Hades (odkazy dole) a příručku Creatures z krabice.
 - **Poznámka k BGG:** BoardGameGeek vracel 403 a nebyl otevřen. Fakta jsou z oficiálních PDF, ne z diskusí.
 
 ## Rozbor hry a zvolený styl výkladu
@@ -36,7 +36,7 @@ Zdroj každého bodu je oficiální pravidlo, pokud není uvedeno jinak.
 1. **Přebitý hráč jde hned na jiného boha**, a řetěz přebití se dořeší, než nabízí další v pořadí (pravidla, Offerings).
 2. **Platí se až po aukci** a nikdo nesmí nabídnout víc, než má. Priests snižují nabídku, ale nejméně 1 GP se platí vždy. Jen Apollo je zdarma.
 3. **Poslední Isle soupeře** nesmí napadnout nikdo, kdo by jejím dobytím nevyhrál (pravidla, Move Troops).
-4. **Rozpor zdrojů o pořadí akcí:** neoficiální souhrn Universal Head říká, že akce zdarma se má provést první. Oficiální pravidla výslovně říkají „in the order of his choice“ a příklad střídání (recruit, build, recruit). Platila by oficiální pravidla. ❓ \[ověřit v oficiální FAQ\]
+4. **Rozpor zdrojů o pořadí akcí:** neoficiální souhrn Universal Head říká, že akce zdarma se musí provést jako první. Oficiální pravidla naopak říkají, že akce můžete provést v libovolném pořadí, a jako příklad uvádějí verbování, stavbu a další verbování. Podle výsledků vyhledávání tvrdí totéž co Universal Head i komunitní FAQ na BGG, kterou zkontroloval autor hry, ale stránku se mi nepodařilo otevřít. ❓ \[ověřit v FAQ na BGG; do té doby platí oficiální pravidla\]
 5. **Move Troops** potřebuje řetěz vašich Fleets. Prázdná Isle se obsadí bez boje i s Fortress. Když z Isle odejde poslední Troop, nechá tam hráč Territory marker.
 6. **Creatures:** efekt se použije hned. Nové karty se doplňují jen na začátku Cycle. V prvních dvou Cycle platí zvláštní postup.
 7. **Metropolis:** není-li pro ni volné políčko, musí hráč zničit vlastní budovy. Ve dvou hráčích se hraje na tři.
@@ -53,7 +53,7 @@ Zdroj každého bodu je oficiální pravidlo, pokud není uvedeno jinak.
 
 ## První hra a Příprava vysvětlovače
 
-- **Příprava:** přečtěte pravidla dvakrát a odehrajte 2 až 3 kola sami za tři hráče (viz záložka Učíme se hrát). Video k pravidlům jsem neověřoval ❓. Vyhledejte „Cyclades how to play“ a vyberte krátký výklad od známého kanálu.
+- **Příprava:** přečtěte pravidla dvakrát a odehrajte 2 až 3 kola sami za tři hráče (viz záložka Učíme se hrát). Žádné konkrétní video k pravidlům nedoporučuji, protože jsem ho neviděl. Vyhledejte „Cyclades how to play“ a vyberte krátký výklad od známého kanálu.
 - **První hra:** jen základní hra, tři až pět hráčů. Rozložte plán podle počtu hráčů.
 - **Co koučovat v prvních kolech:** přebití v aukci a že za bohy se platí až po aukci. Pak Move Troops: bez řetězu Fleets se na jinou Isle nedostanete.
 - **Dejte pozor na dvě věci: Apollo je levný, ale hraje poslední, a každá budova** stojí 2 GP.
@@ -75,10 +75,15 @@ Otevřeno a pročteno:
 - [RulesPal: Cyclades rulebook (souhrn, jen doplněk)](https://rulespal.com/cyclades/rulebook)
 - [Ancient Ruins, anglický list pravidel (PDF, gamers-hq.de)](https://gamers-hq.de/media/pdf/da/78/40/Monuments_ruines_rules_EN.pdf)
 - [Matagot: Cyclades Promo Kits Hecate](https://www.matagot.com/en/accessories/112-cyclades-promo-kits-hecate.html)
+- [Francouzská pravidla s FAQ 1.6 k Hades od Matagotu (PDF, escaleajeux.fr)](https://regle.escaleajeux.fr/cycla_rg.pdf)
+- [RulesPal: C3K (přepis pravidel)](https://rulespal.com/c3k-creatures-crossover-cyclades-kemet/rulebook)
+- [1jour-1jeu: C3K, počet hráčů a rok](https://en.1jour-1jeu.com/table-game/2013-c3k-creatures-crossover-cyclades-kemet)
+- [boardgame.de: Cyclades Titans, rok vydání](https://boardgame.de/reviews/cyctita.htm)
+- [ICv2: oznámení Cyclades Monuments (srpen 2016)](https://icv2.com/articles/news/view/35374/bring-grandeur-ancient-greece-cyclades-monuments)
 
-Neotevřeno (jen z výsledků hledání, proto ❓): [BGG: Cyclades Hecate](https://boardgamegeek.com/wiki/page/thing:111771), [BGG: Cyclades Ancient Ruins](https://boardgamegeek.com/boardgame/211115/cyclades-ancient-ruins). BoardGameGeek vrátil 403, takže už jsem ho nezkoušel.
+Neotevřeno, známé jen z výsledků hledání: [BGG: Cyclades Hecate](https://boardgamegeek.com/wiki/page/thing:111771), [BGG: Cyclades Ancient Ruins](https://boardgamegeek.com/boardgame/211115/cyclades-ancient-ruins), [BGG: Cyclades FAQ zkontrolovaná autorem](https://boardgamegeek.com/thread/522878/cyclades-faq-reviewed-by-the-designer).
 
-**Kde jsem hledal oficiální PDF:** web Matagotu (bez odkazu ke stažení), 1jour-1jeu (nalezeno), fgbradleys.com (403), výsledky hledání „Cyclades rulebook pdf“. Při kontrole se našel anglický list pravidel Ancient Ruins (gamers-hq.de) a stránka Hecate u Matagotu. List pravidel Hecate ani efekt karty Manticore jsem nenašel.
+**Kde jsem hledal oficiální PDF:** web Matagotu (bez odkazu ke stažení), 1jour-1jeu (nalezeno), fgbradleys.com (403), výsledky hledání „Cyclades rulebook pdf“. Při kontrole se našel anglický list pravidel Ancient Ruins (gamers-hq.de) a stránka Hecate u Matagotu. Samostatný list pravidel Hecate jsem nenašel. Hecate i kartu Manticore ale popisuje francouzská FAQ 1.6 k Hades.
 
 
 ---
@@ -97,7 +102,7 @@ Cyclades se dá naučit samostatně přibližně za hodinu. Nejrychlejší cesta
 4. Přečtěte si čtyřstránkovou příručku **Mythological Creatures** (mytických bytostí) v krabici. Zatím stačí vědět, že bytost je jednorázový efekt, který si koupíte a hned použijete.
 5. Vytiskněte si pomocnou kartu ze záložky Pro hráče.
 
-Cyclades nemají oficiální sólo variantu (v pravidlech není). Hrajte tedy kolo 1 sami za tyto tři hráče a střídejte role. ❓ \[ověřit, že není vydáno samostatně\]
+Základní pravidla Cyclades jsou pro 2 až 5 hráčů a sólovou variantu neobsahují. Hrajte tedy kolo 1 sami za tyto tři hráče a střídejte role.
 
 ## 2 · První kolo v komiksu
 
@@ -225,7 +230,7 @@ Dvě strany k tisku: pomocná karta pro každého hráče a připomenutí pro ty
 | Medusa | figurka: Troops na Isle nesmějí pohnout, vstoupit na ni lze |
 | Minotaur | figurka: počítá se jako 2 Troops pro obranu Isle a neustupuje |
 | Polyphemus | figurka: Fleets vedle Isle odsune o jedno pole, nikdo na ni nevstoupí lodí |
-| Kraken | figurka: polož na mořské pole, Fleets tam zničí, za každý GP zaplacený navíc se hne o další pole a zničí Fleets po cestě |
+| Kraken | figurka: polož na mořské pole, Fleets tam zničí, za každý GP zaplacený navíc se hne o další pole a zničí Fleets po cestě. Na konci pohybu zůstane stát a na jeho pole nesmí žádné Fleets, dokud se znovu nepohne |
 
 Figurky (kromě Krakena) působí na Isle do začátku tvého příštího tahu. Dvě figurky na jedné Isle se zničí navzájem.
 
@@ -429,11 +434,11 @@ Všechna rozšíření potřebují základní hru. První partii hrajte jen se z
 | Rozšíření | Hráči | Co přidává | Kdy zapojit |
 | --- | --- | --- | --- |
 | **Hades** (2011) | 2–5 | čtyři samostatné moduly: Free positioning, Hades & his Undead, Heroes & Creatures, Divine Favors | od druhé partie, moduly po jednom v tomto pořadí |
-| **Hecate** (2011, malý doplněk) | 2–5 | jedna Divine Favor Hecate, dva sloupy, karta Manticore ❓ | až s Hades a Divine Favors |
+| **Hecate** (2011, malý doplněk) | 2–5 | jedna Divine Favor Hecate, dva sloupy, karta Manticore | až s Hades a Divine Favors |
 | **Titans** | 3–6 | nový plán s velkými ostrovy, bůh Kronos, Titans, Divine Artifacts, Special Metropolises, týmová hra | když už hru znáte a chcete větší, delší partii |
 | **Monuments** (2016) | 2–5 | 10 pomníků za dvě budovy | kdykoli od druhé partie, je to nejlehčí doplněk |
 | **Ancient Ruins** (promo 2016) | 2–5 | dva žetony Ruins a dvě odpovídající dlaždice | jen s Monuments |
-| **C3K** (crossover s Kemet) | ❓ | Egyptian reinforcements | ❓ \[ověřit podle oficiálního pravidla\] |
+| **C3K** (crossover s Kemet) | 2–5 | Egyptian reinforcements (figurky ze hry Kemet) | až když hráči znají základ a máte i Kemet |
 
 ### Hades (modul po modulu)
 
@@ -448,7 +453,7 @@ Kdy zapojit: modul 1 je nejjednodušší a vyřeší otázku „kde začít“, 
 
 ### Titans (3–6 hráčů)
 
-Zdroj: oficiální pravidla Titans (Matagot). Rok vydání ❓ \[ověřit, zdroje uvádějí 2014 i 2017\]. Moduly jsou navrženy, aby se hrály spolu.
+Zdroj: oficiální pravidla Titans (Matagot). Rozšíření vyšlo v roce 2014. Moduly jsou navrženy, aby se hrály spolu.
 
 - **Nový plán** nahradí plán ze základní hry. Ostrovy jsou větší a rozděleny na **territories** (území). Území jsou obdoba Isles ze základní hry a bytosti působí na území. Na plánu už jsou na stavebních polích rozloženy čtyři budovy (po jedné od každého druhu), takže hra začíná se čtyřmi budovami na plánu.
 - **Kronos** je pátý bůh (nová Offerings board). Za 2 GP koupí **Titan** (jednou za tah, nejvýš 3 Titans na hráče). Zdarma dostane budovu podle bohů nad ním (vybere si z jejich budov). Je-li první, dostane zdarma Titana.
@@ -462,7 +467,7 @@ Kdy zapojit: až znáte základ i boj. Je to největší změna hry, nejdřív j
 
 ### Monuments (2–5 hráčů)
 
-Zdroj: oficiální pravidla Monuments (Matagot). Vydání 2016 podle TLAMA games ❓ \[ověřit\].
+Zdroj: oficiální pravidla Monuments (Matagot). Rozšíření vyšlo v roce 2016.
 
 - Na začátku náhodně vylosujte tolik karet **Monuments** (pomníků), kolik je hráčů. Jen ty lze ve hře postavit.
 - Jakmile ovládáte dvě budovy zobrazené na kartě, postavíte pomník: figurku položíte na své území (Isle) a vezmete si kartu. Obě budovy, ze kterých pomník vznikl, zůstávají na plánu. Každý pomník lze postavit jen jednou za hru. Staví se při akci vašeho boha, ne na Apollovi.
@@ -485,17 +490,17 @@ Kdy zapojit: od druhé partie, když hráči zvládnou základ. Stavba pomníků
 
 ### Hecate a Ancient Ruins (malé promo doplňky)
 
-Ancient Ruins jsou podle anglického listu pravidel (PDF Matagotu, hostuje ho obchod gamers-hq.de). Hecate popisuje stránka produktu Matagotu; samostatný list pravidel Hecate jsem nenašel, proto u ní ❓ \[ověřit podle pravidel v krabici\].
+Ancient Ruins jsou podle anglického listu pravidel (PDF Matagotu, hostuje ho obchod gamers-hq.de). Hecate popisuje stránka produktu Matagotu a francouzská FAQ 1.6 k Hades, ze které je i efekt karty Manticore.
 
-- **Hecate** (Matagot, 2011): kit k Hades. Obsahuje Divine Favor Hecate, dva šedé sloupy, kartu Manticore a šest látkových váčků. Hecate dává Priestess zdarma. Jednou za tah za 2 GP položíte sloupy na dvě různé Isles, ať patří komukoli, a ty se spojí podzemním průchodem: Troops jím přejdou bez Fleets. Když Hecate přijde znovu, smíte za 2 GP přesunout jeden nebo oba sloupy. Manticore je bonusová karta k Hades; Matagot její efekt nepopisuje, podle obchodních popisů odstraní hrdinu protivníka ❓. Používá se jen s Divine Favors.
+- **Hecate** (Matagot, 2011): kit k Hades. Obsahuje Divine Favor Hecate, dva šedé sloupy, kartu Manticore a šest látkových váčků. Hecate dává Priestess zdarma. Jednou za tah za 2 GP položíte sloupy na dvě různé Isles, ať patří komukoli, a ty se spojí podzemním průchodem: Troops jím přejdou bez Fleets. Když Hecate přijde znovu, smíte za 2 GP přesunout jeden nebo oba sloupy. Sada se používá jen s Divine Favors. Manticore je bonusová karta k Hades, která zabije jednoho Hero na plánu: figurka se odstraní a karta se vyřadí ze hry. Když na plánu žádný Hero není, nestane se nic. Když tam nějaký je, musíte efekt použít. Hero na území s novým Chironem z Hades je před Manticore chráněný.
 - **Ancient Ruins** (promo k Monuments z Essenu 2016): dva žetony Ruins a dvě odpovídající dlaždice. Na konci první aukce, před akcemi, dá hráč na Apollovi po jednom žetonu na dvě různé Isles, které nikdo neovládá (je-li na Apollovi víc hráčů, rozhoduje ten, kdo dostal Prosperity marker). Kdo takovou Isle ovládne, vylosuje kartu z nepoužitých Monuments a jen on ho smí postavit, a to jen na té Isle. Kdo Isle dobude, vezme si i kartu. Po postavení se žeton i dlaždice odstraní.
-- **C3K** (crossover Cyclades a Kemet) přidává Egyptian reinforcements (slon, mumie, fénix, skarab, štír, had, sfinga), které se zamíchají do balíčku bytostí a berou se jako elitní Troops. Zdroj: neoficiální souhrn Universal Head ❓.
+- **C3K** (crossover Cyclades a Kemet) přidává Egyptian reinforcements (slon, mumie, fénix, skarab, štír, had, sfinga), které se zamíchají do balíčku bytostí a berou se jako elitní Troops. Karty se do balíčku bytostí zamíchají na začátku hry. Zdroj: přepis pravidel na RulesPal a neoficiální souhrn Universal Head.
 
 ### Co jde kombinovat
 
 - **Hades + Monuments** funguje. Theater z Hades se k pomníkům nepočítá. Odstranění Troops nebo Fleets Temple of Ares/Poseidon přidá 1 GP na Necropolis. Great Lighthouse of Poseidon, když Fleet zachrání, GP na Necropolis nepřidá.
 - **Titans + Monuments** funguje. S Free positioning může hráč začít se dvěma budovami, takže pomník lze postavit hned. Efekt Special Metropolis a pomníku lze současně používat.
-- **Titans + Hades:** Titans pravidla výslovně povolují přidat jeden nebo víc modulů Hades („odysea, ze které se nemusíte vrátit“). Oba mají Free positioning, použijte verzi z Titans. Podrobné vzájemné vztahy (např. Hades vs. týmy) pravidla neuvádějí ❓.
+- **Titans + Hades:** Titans pravidla výslovně povolují přidat jeden nebo víc modulů Hades („odysea, ze které se nemusíte vrátit“). Oba mají Free positioning, použijte verzi z Titans. Vzájemné vztahy, například Hades v týmové hře, pravidla podrobně neřeší.
 - **Hecate** potřebuje Hades (Divine Favors). **Ancient Ruins** potřebuje Monuments.
 - **Doporučené pořadí zavádění:** základ → Free positioning → Monuments → Heroes & Creatures → Hades & his Undead → Divine Favors → Titans. Je to návrh, ne pravidlo.
 

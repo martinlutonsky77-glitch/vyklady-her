@@ -8,17 +8,17 @@
 
 ## Vydání a zdroje
 
-- **Hra:** Dragon Eclipse, české vydání. Originál vydal Awaken Realms (autoři Andrzej Betkiewicz, Kamil „Sanex“ Cieśla, Wojciech Frelich), česky ho vydal **Albi** (překlad Jan Dvořák, produkce David Rozsíval). Albi ji vydalo v roce 2026 (předobjednávky na webu Albi udávaly 28. 5. 2026) ❓ **\[ověřit\]** přesné datum vydání.
+- **Hra:** Dragon Eclipse, české vydání. Originál vydal Awaken Realms (autoři Andrzej Betkiewicz, Kamil „Sanex“ Cieśla, Wojciech Frelich), česky ho vydal **Albi** (překlad Jan Dvořák, produkce David Rozsíval). Albi ji vydalo v roce 2026 (předobjednávky na webu Albi udávaly 28. 5. 2026).
 - **Styl výkladu:** podle českých pravidel Albi. Pojmy v textu jsou české z krabice; anglické názvy jsou jen ve slovníčku v záložce Pro hráče.
-- **Základní hra (Albi, kód 50893):** kooperativní příběhová kampaň pro **1–2 hráče**, od 14 let, scénář trvá 2–2,5 hodiny. Je to retailová verze: **kartonové figurky** (32 figurek + 5 stojánků). Albi v odpovědi na webu uvádí, že žetony jsou kartonové (ne akrylové) a že Encyklopedie mystlingů není součástí ❓ **\[ověřit\]** (pravidla ale karty encyklopedie používají). Obsah: pravidla, Průvodce první hrou, kniha dobrodružství, kniha lokací, kniha arén, záznamový arch, 10 obálek boosterů, 528 + 130 karet běžné velikosti a 209 malých karet (karty mystlingů, akční karty, předměty, vybavení, tajemství, karty mapy světa, karty úrovně, karty artefaktů a neznáma pro rogue-lite), 42 oddělovačů, pouzdro na karty mapy světa, přehled statusů, žetony a 20 krystalů energie. Počty jsou z webu Albi. ❓ **\[ověřit\]** podle své krabice.
-- **Speciální edice:** pravidla ji zmiňují (foilové boostery zatavené ve folii, plastové figurky, pořadač na encyklopedii). Albi ji v běžné nabídce neuvádí; e-shop nabízí „rozšířenou verzi“ (základ + Výprava do říše stínů, bonusová figurka a příběh z kampaně). ❓ **\[ověřit\]** jestli česká Speciální edice vyšla.
+- **Základní hra (Albi, kód 50893):** kooperativní příběhová kampaň pro **1–2 hráče**, od 14 let, scénář trvá 2–2,5 hodiny. České retailové vydání obsahuje **figurky** (přes 30 nenabarvených miniatur bez stínování) a zabalené boostery s foilovými kartami. Žetony živlu jsou kartonové, ne akrylové, a pořadač Encyklopedie mystlingů v krabici není, i když karty encyklopedie pravidla používají. Obsah podle Albi: pravidla, Průvodce první hrou, kniha dobrodružství, kniha lokací, kniha arén, listina s přehledem statusů, 10 obálek boosterů, 528 karet běžné velikosti a dalších 130 v boosterech, 209 malých karet, 42 oddělovačů, krabička mystlingů, pouzdro na karty mapy světa, 60 žetonů živlů, přes 90 dalších žetonů a 20 žetonů energie.
+- **Speciální edice:** pravidla ji zmiňují (plastové figurky, akrylové kameny živlu, pořadač na encyklopedii, foilové boostery). Český retail podle Albi z této edice vychází, má tedy figurky i nabalené boostery, ale bez akrylových žetonů a bez pořadače encyklopedie. Verzi s kartonovými figurkami Albi nevydává.
 - **Co česky vyšlo (podle nabídky Albi):**
   - **Výprava do říše stínů:** příběhové rozšíření s novou kampaní po dohrání základní hry; 1–2 hráči; vyžaduje základní hru. Samostatná pravidla (4 strany) jsou v PDF.
-  - **Zrádné vody:** rozšíření se dvěma novými scénáři a 7 mystlingy (přístavní město Drosibay, mlžné moře a Bouřlivé ostrovy); 1–2 hráči; vyžaduje základní hru. Pravidla ke stažení Albi nenabízí. ❓ **\[ověřit\]** mechaniky a kdy ho do kampaně zapojit; domnívám se, že je to anglické „Perilous Seas“ (Stretch Goals box).
+  - **Zrádné vody:** rozšíření se dvěma novými scénáři a 7 mystlingy (přístavní město Drosibay, mlžné moře a Bouřlivé ostrovy); 1–2 hráči; vyžaduje základní hru. Pravidla ke stažení Albi nenabízí, v krabici je vlastní deník výpravy. Je to anglický Stretch Goals box, kterému FAQ Awaken Realms říká „Perilous Seas“. ❓ Kdy přesně ho do kampaně zapojit, popisuje deník výpravy v krabici.
   - **Aréna nezkrocených:** rozšíření pro hru hráč proti hráči až pro **4 hráče**: Souboj týmů (4), Zápas (3), Nespoutaný režim (2); 215 akčních karet navíc, velký herní plán arény, karty strategie. Vyžaduje základní hru.
   - **Akademie mystlingů:** samostatná dvoučlenná soubojová hra (30+ minut) se dvěma mystlingy, **Arboro** a **Peare**; jde použít i jako rozšíření základní hry.
   - **Doplňky bez nových pravidel:** Terrain Miniature Pack, Arena Playmats Set, Playmat Aréna nezkrotnosti, Combat Deck Box, Artbook; sety **Výhodné balení All-in** a **Gameplay All-in**.
-  - Errata Albi zmiňuje také sadu „#Myslingyneopustíme“ (mystling Aquakin), kterou jsem v nabídce Albi nenašel. ❓ **\[ověřit\]**
+  - **#Myslingyneopustíme** (mystling Aquakin, opravuje ho česká errata) je podle Albi součást balení All-in, které Albi nabízí.
 - **BGG:** [Dragon Eclipse](https://boardgamegeek.com/boardgame/381247/dragon-eclipse) (BGG vrací 403, obsah jsem nečetl).
 - **NotebookLM:** sešit k této hře není ověřený. Návrh, co nahrát: český sešit pravidel, Průvodce první hrou, pravidla rozšíření (Výprava do říše stínů), průvodce Arénou nezkrocených a Akademií mystlingů, errata Albi v1.1, oficiální FAQ/errata Awaken Realms v1.1 (anglicky), vlákna z Zatrolených her. První zpráva: „Odpovídej česky, jen z nahraných zdrojů, a u každého tvrzení uveď místo v pravidlech.“ Pak sada 12 otázek ze skillu.
 
@@ -38,14 +38,14 @@ Errata mají přednost před pravidly. Zdroje jsou dva:
 
 **2) Oficiální FAQ/errata Awaken Realms v1.1 (únor 2025, anglicky, platí pro originál).** Co z ní plyne pro výklad a co česká errata nezmiňují:
 
-- **Pokročilý balíček B** se zpřístupní po dokončení scénáře E nebo F, ale v knize dobrodružství chybí pokyn (scéna Z50 v erratě). ❓ **\[ověřit\]** jestli je v české knize už opraveno.
+- **Pokročilý balíček B** se zpřístupní po dokončení scénáře E nebo F, ale v knize dobrodružství chybí pokyn (scéna Z50 v erratě). Česká errata tuto scénu neuvádí. ❓ Zkontroluj ve své knize, jestli scéna Z50 pokyn obsahuje.
 - **„Vyléčí se na polovinu (zaokrouhleno dolů) svého zdraví“:** vydělíš maximální zdraví dvěma a léčíš jen do této hodnoty (zdraví 14 a utržených 8 zranění: vyléčíš 1, zbude 7 zranění).
 - **Číslování karet** má záměrné mezery (rezerva pro rozšíření): to není chybějící komponenta.
 - **Ohnivá bariéra** (akční karta): nápor a ústup se tu počítají jako pohyb; nepřítel v dosahu 1, který by dělal nápor, se nehýbe, takže efekt se neuplatní.
 - **Ušlechtilé (Exalt) verze** goloma a bolba nejsou slabší: golomo má víc živlů, ale limit žetonů jen 4; bolb má víc a ztratí vodní podtyp.
 - **Akční karty z Arény nezkrocených** se nepoužívají v kampani základní hry.
 - **Mladá luminesca** má místo stavu bojový úkol (nebereš si stav).
-- Další opravy karet a scén jen anglicky (karty úrovně mladého shadeclawa a icelinga nemají oddíl „Zkrocený“, seznam booster 3, scény E100, F37, F85, G65, Z44): ❓ **\[ověřit\]** jestli je Albi v českém vydání už opravilo; viz [PDF](https://awakenrealms.com/images/download/Dragon%20Eclipse/ENG/DE_Others_FAQ_297x210mm_bleed3mm.pdf).
+- Další opravy karet a scén jen anglicky (karty úrovně mladého shadeclawa a icelinga nemají oddíl „Zkrocený“, seznam booster 3, scény E100, F37, F85, G65, Z44). Česká errata je neuvádí. ❓ Zkontroluj je ve svých kartách a knize; přesné znění oprav je v [PDF](https://awakenrealms.com/images/download/Dragon%20Eclipse/ENG/DE_Others_FAQ_297x210mm_bleed3mm.pdf).
 
 ## Rozbor a styl
 
@@ -66,7 +66,7 @@ Errata mají přednost před pravidly. Zdroje jsou dva:
 6. **Ověření používá balíček předmětů**, ne předměty, které vlastníš. Vlastní předměty jen modifikují výsledek (časování „Ověření“).
 7. **Errata:** Ohnivé kopí (vzduch), Vogandr (5 vody), Průvodce první hrou krok 29 (23 karet předmětů); viz Errata a FAQ.
 
-❓ **\[ověřit\]** Pravidla jsem četl z českého PDF; texty ikon (zranění, energie, štít) se v PDF neextrahují, významy jsem odvodil z kontextu a z Průvodce. Čísla na kartách si ověř v krabici.
+Významy ikon zranění, energie a štítu odpovídají českým pravidlům (s. 15 a 36).
 
 ## Jádro hry
 
@@ -80,7 +80,7 @@ Errata mají přednost před pravidly. Zdroje jsou dva:
 
 ## První hra a příprava
 
-- **Video předem:** Albi uvádí u Akademie mystlingů videonávod; k základní hře jsem videa ověřovaných kanálů nehledal. ❓ **\[ověřit\]** video k Dragon Eclipse v češtině.
+- **Video předem:** Albi má na stránce hry [Dragon Eclipse – videonávod](https://albi.cz/dragon-eclipse/) (asi 35 minut) a uvádí videonávod i u Akademie mystlingů.
 - **Přečti dvakrát:** Pravidla s. 8–13 (dobrodružství) a s. 14–25 (boj); pak ve hře Průvodce první hrou.
 - **Příprava:** vybalení krabice podle Průvodce (kroky 1–32) zabere až 1 hodinu; pak 120–150 minut prvního scénáře. Nic nemíchej mimo pokyny (karty mystlingů, tajemství mají pevné pořadí; balíček tajemství **nikdy nemíchat**).
 - **Pro dvojici:** každý má vlastního mystlinga (jiný živel), společně vlastní stříbrňáky, esence, předměty a vybavení; při neshodě rozhodne žeton rozhodnutí.
@@ -99,6 +99,8 @@ Errata mají přednost před pravidly. Zdroje jsou dva:
 - [Oficiální FAQ/errata Awaken Realms v1.1 (anglicky, PDF)](https://awakenrealms.com/images/download/Dragon%20Eclipse/ENG/DE_Others_FAQ_297x210mm_bleed3mm.pdf) · [BGG: FAQ is here (official)](https://boardgamegeek.com/thread/3450582/faq-is-here-official) (nečteno, 403)
 - [Zatrolené hry: diskuse k českému vydání](https://www.zatrolene-hry.cz/spolecenska-hra/dragon-eclipse-14384/diskuse/vydani-v-cestine-2026-39357/) · [neoficiální český překlad pravidel](https://www.zatrolene-hry.cz/spolecenska-hra/dragon-eclipse-14384/k-stazeni/pravidla-18396/)
 - [Hrajeme.cz: recenze](https://www.hrajeme.cz/recenze-hry-dragon-eclipse/)
+- [TLAMA: Zrádné vody, anglická verze jako Stretch Goals box](https://www.tlamagames.com/en/board-games/dragon-eclipse--stretch-goals-box--standee-edition-en/)
+- [RulesPal: přepis anglických pravidel (anglické pojmy)](https://rulespal.com/dragon-eclipse/rulebook)
 
 
 ---
@@ -146,12 +148,12 @@ Errata mají přednost před pravidly. Zdroje jsou dva:
 
 | Česky (z pravidel Albi) | Anglicky |
 | --- | --- |
-| mystling · krotitel | mystling (Mystling) · tamer ❓ |
-| akční karta · akční pozice | action card · action position ❓ |
+| mystling · krotitel | mystling (Mystling) · tamer |
+| akční karta · akční pozice | action card · action slot |
 | karta vlastností · karta schopností | stat card · ability card |
 | karta nepřítele (útočná karta) | enemy attack card |
-| zdraví · síla · obrana · rychlost · síla vůle | health · strength/damage · defense · speed · willpower ❓ |
-| zranění · energie | damage · energy |
+| zdraví · síla · obrana · rychlost · síla vůle | health · strength/attack · defense · swiftness · willpower |
+| zranění · energie | damage · power |
 | nápor · ústup | rush · retreat |
 | zkaženost · hluboká zkaženost | corruption · major corruption |
 | karta úrovně | tier card |
@@ -166,7 +168,7 @@ Errata mají přednost před pravidly. Zdroje jsou dva:
 | žeton živlu | elemental token |
 | výhoda (symbol) | advantage |
 
-❓ **\[ověřit\]** Anglické názvy jsou z oficiálního anglického FAQ; sloupec bez FAQ je můj odhad.
+Anglické názvy jsou z oficiálního anglického FAQ a z přepisu anglických pravidel na RulesPal.
 
 
 ---
@@ -282,7 +284,7 @@ Obrázek má dvě části. Horní řada ukazuje tři fáze scénáře: před hra
 3. Až skončíš: sečti hodnoty, použij modifikátory „Na konci ověření“, odlož karty a vyhodnoť výsledek z tabulky ve scéně. Zelené výsledky jsou dobré, červenému se vyhni.
 4. Svými předměty můžeš výsledek upravit (časování „Ověření“), např. odhodit právě tažený.
 
-❓ **\[ověřit\]** Co přesně nastane, když souhrnná hodnota dosáhne poslední úrovně tabulky (strana 11 je v PDF nepřehledná).
+Jakmile souhrnná hodnota dosáhne poslední úrovně ověřovací tabulky a ty nemáš žádný způsob, jak výsledek upravit, ověření ihned končí a vyhodnotíš ho (pravidla s. 11).
 
 🔴 **Častá chyba:** hrát ověření svými předměty. Táhneš **z balíčku**, ne z toho, co vlastníš.
 
@@ -363,7 +365,7 @@ Doporučeno až po kampani. Probojováváš se **mapou** (3 etapy, každá konč
 ## Rozšíření
 
 - **Výprava do říše stínů** (1–2 hráči): nová kampaň, navazuje na základ a bere v úvahu tvá zásadní rozhodnutí. **Hraj ji až po dohrání základní kampaně.** Nahrazuje balíček tajemství, předmětů, únavy, knihy, mapu světa. Pravidla: **nepoužíváš stříbrňáky**, esence se používá jinak, mystlingy **krotíš jen v boji**, vždy máš **jediný** zpřístupněný scénář. Nové je **Toxin** (varianta karty únavy: utržíš 2 zranění a získáš 2 energie, při zisku v boji jde navrch **balíčku**, ne odhazovací hromádky). 4 boostery, 6 mystlingů, nové karty pro rogue-lite.
-- **Zrádné vody** (1–2 hráči): dva nové scénáře a 7 mystlingů v přístavu Drosibay a na mlžném moři. ❓ **\[ověřit\]** pravidla a kdy začít (pravidla ke stažení Albi nemá).
+- **Zrádné vody** (1–2 hráči): dva nové scénáře, nová příběhová kapitola a 7 mystlingů v přístavu Drosibay a na mlžném moři. Hraje se se základní hrou. ❓ Kdy přesně začít, popisuje deník výpravy v krabici.
 - **Aréna nezkrocených** (PvP až 4): nové režimy pro hráče proti hráči (viz níže), 215 akčních karet navíc, karty strategie. V kampani se nepoužívá.
   - **Souboj týmů (4):** 2 × 2, každý tým 3 mystlingové (z toho jeden v záloze). Vyhráváš, když porazíš dva mystlingy soupeřova týmu. Karty strategie přidají obranu nebo energii spoluhráči.
   - **Zápas (3):** každý za sebe, hraje se do zbývajícího jediného mystlinga.

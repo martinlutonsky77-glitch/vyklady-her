@@ -3,7 +3,7 @@
   "styl": "špionážní devadesátky, teplá oranžová, tmavě modrá a béžová, komiksový styl",
   "rekvizity": "dívka s kudrnatými hnědými vlasy v džínové bundě (vždy stejná) a její kamarád v zeleném svetru (vždy stejný); herní plán s místnostmi; karty s číslem; malé čtvercové žetony; přístroj s řadou okének",
   "povolene": "čísla 1, 4 a 6 jen na kartách a písmena Q a A jen na žetonech a v okénkách tam, kde to panel popisuje",
-  "alt": "Komiks Iniciativa – ruka, Zjišťování, odhalení žetonů, Sběr, okénka a doplnění ruky",
+  "alt": "Komiks Iniciativa – ruka, Rozvědka, odhalení žetonů, Sběr, okénka a doplnění ruky",
   "komiks": [
     {
       "nadpis": "Ruka",
@@ -11,14 +11,14 @@
       "veta": "Máš 4 karty. V tahu uděláš 1 nebo 2 akce."
     },
     {
-      "nadpis": "Zjišťování",
+      "nadpis": "Rozvědka",
       "videt": "Dívka pokládá kartu s číslem 6 na hromádku, kde je navrchu karta s číslem 4.",
       "veta": "Zahraj vyšší kartu, než leží na hromádce."
     },
     {
       "nadpis": "Odhalení",
       "videt": "V jedné místnosti plánu leží přesně dva otočené žetony, na jednom je písmeno Q a na druhém písmeno A.",
-      "veta": "Zjišťování odhalí až 2 žetony v jedné místnosti."
+      "veta": "Rozvědka odhalí až 2 žetony v jedné místnosti."
     },
     {
       "nadpis": "Sběr",

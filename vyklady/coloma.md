@@ -11,11 +11,11 @@
 
 ## Vydání a zdroje
 
-- **Vydání:** anglické, Final Frontier Games (Jonny Pac, 2019, 1 až 6 hráčů, 60 až 90 minut). Verze krabice: retail. Moduly (Hotel Module, Pioneer Specialities) jsou součástí pravidel, ne samostatná rozšíření.
-- **Pravidla:** oficiální PDF vydavatele na webu je starší verze 0.92. Oproti krabici se liší: kolo se tam jmenuje Chapter, stany Camps, body za budovy dostaneš hned při stavbě, Hotely jsou základ a ne modul, místo Pioneer Specialities je Characters Module. Krabicové detaily jsem bral ze stručných pravidel Erica Postpischila v1.2 (neoficiální, s přispěním designéra). Oficiální krabicový rulebook (a booklet *A Guide to Abilities & Effects*) jsem nenašel. ❓ **\[ověřit podle pravidel v krabici\]**
-- **Hledání oficiálního PDF:** web vydavatele (cesta /coloma/Coloma\_Rulebook\_V.092\_web.pdf a stránka hry), vyhledávání „Coloma rules pdf“, BGG file page (403), Kickstarter update (403), kopie na desktopgames.com.ua (certifikát serveru není platný, neotevíral jsem). Výklad je tedy psaný částečně z neoficiálních zdrojů. Při kontrole jsem znovu prošel média webu vydavatele (žádné PDF ke hře Coloma), stránku hry (odkazuje jen na 0.92) a vyhledávání. Krabicový rulebook tam není.
+- **Vydání:** anglické, Final Frontier Games (Jonny Pac, 2019, 1 až 6 hráčů, 60 až 90 minut). Verze krabice: retail. Moduly Hotel Module a Pioneer Specialities i varianta Mule Duel pro dva hráče jsou součástí pravidel, nejsou to samostatná rozšíření.
+- **Pravidla:** výklad se řídí anglickými pravidly retail vydání ([PDF, 24 stran](https://cdn.1j1ju.com/medias/e3/65/0e-coloma-rulebook.pdf), kopie na cizím serveru). Web vydavatele nabízí jen starší verzi 0.92, která se liší: kolo se tam jmenuje Chapter, stany Camps, body za budovy dostaneš hned při stavbě, Hotely jsou základ a ne modul a místo Pioneer Specialities je Characters Module. Stručná pravidla Erica Postpischila v1.2 (neoficiální) doplňují errata a ceny Hotelů. Booklet *A Guide to Abilities & Effects* online není.
+- **Co online chybí:** booklet *A Guide to Abilities & Effects* s popisem karet a mostů a krabicová pravidla sóla. Sólo je proto popsané podle verze 0.92.
 - **NotebookLM:** neznámý odkaz. Z evidence Herní Kallax ani od uživatele nic nemám.
-- **BGG:** výpis fóra jsem nemohl otevřít (403), proto v „Pozor na“ nejsou vlákna z fóra.
+- **BGG:** fórum nebylo dostupné, proto v „Pozor na“ nejsou vlákna z fóra.
 
 ## Rozbor a styl
 
@@ -30,17 +30,17 @@
 
 ## Pozor na
 
-1. **Dvě verze pravidel.** PDF 0.92 a krabicová pravidla se liší (Hotely, body za budovy, přejmenování, moduly, body za Tents: 0.92 má 3/6/10/15/21). Hraj podle pravidel z krabice. [Postpischilova stručná pravidla v1.2](https://edp.org/Games/Coloma.pdf), [PDF 0.92](https://finalfrontiergames.com/coloma/Coloma_Rulebook_V.092_web.pdf).
-2. **Signpost.** Původní pravidla jsou nejasná: Signpost dává akci místa, na které ukazuje, a s ní i schopnosti budov pro to místo. Designér preferuje tento výklad. Barrel s akcí Signpostu funguje, jen když Signpost není zakrytý Bustem. (Postpischil, pozn. 1 a 2)
+1. **Dvě verze pravidel.** PDF 0.92 a krabicová pravidla se liší (Hotely, body za budovy, přejmenování, moduly, body za Tents: 0.92 má 3/6/10/15/21). Hraj podle pravidel z krabice. [Pravidla retail vydání](https://cdn.1j1ju.com/medias/e3/65/0e-coloma-rulebook.pdf), [PDF 0.92](https://finalfrontiergames.com/coloma/Coloma_Rulebook_V.092_web.pdf).
+2. **Signpost.** Signpost kopíruje Boom sousedního místa proti směru hodin. Schopnosti Town Buildings toho sousedního místa podle [oficiálních pravidel](https://cdn.1j1ju.com/medias/e3/65/0e-coloma-rulebook.pdf) (s. 13) nepoužiješ. Designér podle [Postpischila](https://edp.org/Games/Coloma.pdf) (pozn. 2) dává přednost variantě, ve které je použít smíš, takže se před hrou domluvte. Barrel s akcí Signpostu funguje, jen když Signpost nezakrývá Bust (pozn. 1).
 3. **Erratum k Bridge za Rivers.** Bridge za Rivers dává 4 VP za River, max. 16, ne 3 a 12 jako v booklet *A Guide to Abilities & Effects*. (Postpischil)
 4. **Erratum k Barrelu.** Když zahazuješ Barrel, smíš zahodit použitý i nepoužitý. (Postpischil)
 5. **Nová budova hned nefunguje.** Town Building nesmíš použít v tahu, kdy jsi ji postavil. (PDF 0.92)
 6. **Barker blokuje místo.** Kdo vybere místo, kde stojí Barker, hraje akce Barkeru. Volíte tedy mezi pěti místy, z nichž jedno má jiný obsah. (PDF 0.92, Postpischil tomu odpovídá)
 7. **Řada Shootoutu se plní celá.** Na Site 5 musíš zaplňovat celou řadu, nikdy jen část, a jen jednu řadu za tah. (PDF 0.92, recenze Tao Gaming)
 
-❓ **\[ověřit\]** Výše uvedené nejsou výpis z BGG. Fórum pravidel jsem neotevřel (403), odpovědi designera mimo Postpischilovy poznámky tedy neznám.
+Tento seznam vychází z pravidel a z Postpischilových poznámek, ne z fóra BoardGameGeek.
 
-❓ **\[ověřit\]** Tabulky odměn a trestů na dlaždicích Shootout, hodnoty hřbitových políček a bonusy řek na deskách A a B nejsou v žádném zdroji, který jsem našel. Přečti je z desky a dlaždic.
+Tabulky odměn a trestů na dlaždicích Shootout, hodnoty hřbitových políček a bonusy řek na deskách A a B pravidla textem neuvádějí. ❓ **\[přečti je z desky a dlaždic\]**
 
 ## Jádro hry
 
@@ -58,19 +58,21 @@
 - **Co koučovat v prvních kolách:** po prvním kole zkontroluj, že všichni vědí, že Bust ruší jen Boom a Common zůstává. Připomeň, že Dudes pro Shootout se posílají z Lodge a Lodge potřebuješ i na stavbu.
 - **Zkušenosti ze zdrojů:** recenze popisují, že u velkého počtu hráčů může vzniknout fronta na stejných místech a hra se může zdržet (Tao Gaming). Zvaž hru pro 3 až 4.
 - **Příprava vysvětlovatele:** přečti pravidla dvakrát (Postpischilova stručná pravidla se čtou za deset minut), pak odehraj 2 až 3 zkušební kola s Busterem sám.
-- **Co nahrát do NotebookLM:** pravidla z krabice (až je budeš mít), Postpischilova pravidla v1.2, PDF 0.92 pro 2 hráče a sólo, oficiální booklet *A Guide to Abilities & Effects*, odkazy na videa.
+- **Co nahrát do NotebookLM:** pravidla retail vydání, Postpischilova pravidla v1.2, PDF 0.92 kvůli sólu, booklet *A Guide to Abilities & Effects* z krabice a odkazy na videa.
 
 ## Zdroje
 
-- [Oficiální pravidla vydavatele, verze 0.92 (PDF)](https://finalfrontiergames.com/coloma/Coloma_Rulebook_V.092_web.pdf), přečteno celé
+- [Pravidla retail vydání (PDF, 24 stran, kopie na 1j1ju.com)](https://cdn.1j1ju.com/medias/e3/65/0e-coloma-rulebook.pdf)
+- [Oficiální pravidla vydavatele, starší verze 0.92 (PDF)](https://finalfrontiergames.com/coloma/Coloma_Rulebook_V.092_web.pdf)
+- [Ultra BoardGames, sólo proti Shade (podle verze 0.92)](https://ultraboardgames.com/coloma/solo.php)
 - [Stránka hry na webu Final Frontier Games](https://finalfrontiergames.com/coloma-game/)
 - [Stručná pravidla pro 3 až 6 hráčů, Eric Postpischil, v1.2 z 30. 6. 2024 (PDF, neoficiální)](https://edp.org/Games/Coloma.pdf), přečteno celé
 - [RulesPal, shrnutí pravidel](https://rulespal.com/coloma/rulebook), doplňkově (odpovídá verzi 0.92)
 - [Ultra BoardGames, pravidla](https://ultraboardgames.com/coloma/game-rules.php), doplňkově (odpovídá verzi 0.92)
 - [Tao Gaming, recenze](https://taogaming.wordpress.com/2021/12/27/coloma-review/)
 - [Tlama Games, retail verze](https://www.tlamagames.com/en/board-games/coloma/)
-- Nedostupné: [BGG, soubor s pravidly](https://boardgamegeek.com/filepage/189722/coloma-main-rulebook) (403), [Kickstarter update](https://www.kickstarter.com/projects/512772051/coloma/posts/2652255) (403), [kopie PDF na desktopgames.com.ua](https://m.desktopgames.com.ua/games/4537/COLOMA_RULEBOOK_ENG.pdf) (neplatný certifikát)
-- Videa (jen z výsledků hledání, neotevřeno): [BGG video](https://boardgamegeek.com/video/209366/coloma/coloma-board-game-how-to-play-a-kickstarter-previe), [YouTube](https://www.youtube.com/watch?v=3pr_MKw3dRo) ❓ **\[ověřit\]**
+- Nedostupné: [BGG, soubor s pravidly](https://boardgamegeek.com/filepage/189722/coloma-main-rulebook), [Kickstarter update](https://www.kickstarter.com/projects/512772051/coloma/posts/2652255)
+- Videa, která při psaní nikdo nezhlédl: [BGG video](https://boardgamegeek.com/video/209366/coloma/coloma-board-game-how-to-play-a-kickstarter-previe), [YouTube](https://www.youtube.com/watch?v=3pr_MKw3dRo)
 
 
 ---
@@ -85,9 +87,9 @@
 
 Nauč se hru sám, bez dalších lidí. Na první hru si vyhraď asi dvě hodiny i s přípravou (odhad). Vaše vydání je anglické, proto pojmy nepřekládáme. Při prvním použití je uvádím v závorce česky.
 
-- Přečti pravidla jednou celá a pak podruhé s hrou na stole. Použij pravidla z krabice. Oficiální PDF na webu vydavatele je starší verze 0.92 a v několika místech se liší (hotely, body za stavby, názvy). ❓ **\[ověřit podle pravidel v krabici\]**
+- Přečti pravidla jednou celá a pak podruhé s hrou na stole. Použij pravidla z krabice. Oficiální PDF na webu vydavatele je starší verze 0.92 a v několika místech se liší (hotely, body za stavby, názvy).
 - Nejsnazší je hrát sám za oba hráče ve hře pro dva: rozlož hru pro 2 hráče a dělej tahy za oba, třetího přidá Buster (neutrální figurka) podle karet (viz Režimy hry a moduly v záložce Výklad). Projdeš tak všechny kroky a nemusíš nikoho přemlouvat.
-- Sheriff badge (šerifský odznak) určuje prvního hráče. Po Shootoutu (přestřelce) ho dostane ten, kdo má nejvíc Gunmen (střelců), kromě roku 1850. ❓ **\[ověřit\]**
+- Sheriff badge (šerifský odznak) určuje prvního hráče. Po Shootoutu (přestřelce) ho dostane ten, kdo má nejvíc Gunmen (střelců), kromě roku 1850.
 - Balíček karet Town Building (městské budovy) zamíchej jen při přípravě. V průběhu hry se už nemíchá a odhozené karty se dávají nahoru nebo dolů balíčku.
 - Hotel Module a Pioneer Specialities nech na druhý pokus. Na první hru jsou navíc.
 - 💡 Komiks níže ukáže první tah roku 1848 z pohledu hráče. Přečti si ho před rozložením hry.
@@ -123,7 +125,7 @@ Rok 1848 má pět kol. V každém kole se Barker posune o jedno místo a přijde
 
 🔴 **Častá chyba:** nezapočítat do plánu, že Barker v každém kole zablokuje jedno místo. Vybíráš vlastně mezi pěti místy, z nichž jedno už má jiný obsah.
 
-⏸️ Pauza: po prvním roce se zastav a zkontroluj, jestli rozumíš Shootoutu, Graves (hrobům) a tabulce odměn. ❓ **\[ověřit\]** Hodnoty tabulky odměn na dlaždicích Shootout nemám, tak si je přečti z desky.
+⏸️ Pauza: po prvním roce se zastav a zkontroluj, jestli rozumíš Shootoutu, Graves (hrobům) a tabulce odměn. ❓ Hodnoty odměn na dlaždicích Shootout pravidla textem neuvádějí, přečti si je z dlaždic.
 
 ## Co dál
 
@@ -152,7 +154,7 @@ Rok 1848 má pět kol. V každém kole se Barker posune o jedno místo a přijde
 | Site 2 | Survey River (prozkoumat řeku): Hammer (kladivo) 2 Dudes (chlapíci) + 2 Bucks (dolary), Saw (pila) 2 Dudes + 1 Gold. Bridge (most): Hammer 3 Dudes + 4 Bucks, Saw 3 Dudes + 2 Gold. |
 | Site 3 | Town Building: Hammer 2 Dudes + 2 Bucks, Saw 2 Dudes + 1 Gold. Hotel Module: Hammer 1 Horse + 4 Bucks, Saw 1 Horse + 2 Gold. |
 | Site 4 | Wagon (povoz): tolik políček, kolik máš Horses (koní) před Lodge (ubytovnou). Common i Boom jsou stejné. |
-| Site 5 | Common: Dudes do jedné celé řady Shootoutu a/nebo Tents (stany). Boom: 1 Tent. |
+| Site 5 | Common: Dudes do jedné celé řady Shootoutu a/nebo Tents (stany). Boom: 1 Tent. Hotel Module: při Common i Dudes do Hotelů, hned 2 VP za místo. |
 | Barker | Common: Tent za 2 Bucks, Horse za 1 Gold. Boom: Barrel (sud) ze Stash (zásoby sudů), u odkrytého přidej Outlaws (psance). |
 | Events | 1: 2 Dudes. 2: 1 Gold. 3: 2 karty. 4: 2 Bucks. 5: 1 Gold za 3 VP. S Tentem na Eventu dvakrát. |
 | Gold | Platí místo Bucks, nikdy naopak. Hodnota je podle nejnižšího neplného řádku tabulky. Přeplatek se nevrací. |
@@ -233,7 +235,7 @@ Nov 1, 2026 · @Promens
 
 ## Tahák na stůl
 
-**Vydání:** anglické (Final Frontier Games, retail). Je tu rozdíl mezi zdroji: oficiální PDF vydavatele je starší verze 0.92 (používá Chapter, Camp a body za stavby hned při stavbě), krabicová pravidla jsou novější (Year, Round, Tent, body za stavby na konci). Tahák píšu podle krabicové verze z Postpischilových stručných pravidel v1.2 (neoficiální, s přispěním designéra) a doplňuji z PDF 0.92. ❓ **\[ověřit podle pravidel v krabici\]**
+**Vydání:** anglické (Final Frontier Games, retail). Tahák se řídí pravidly retail vydání (Year, Round, Tent, body za stavby na konci). Starší PDF 0.92 na webu vydavatele se liší (Chapter, Camp a body za stavby hned při stavbě).
 
 🔧 **Příprava stolu:** Do středu deska. Větší rotující dlaždici Barker (vyvolávač) dej na Site 5, menší Bust (krach) na část Barkeru zvanou Signpost (rozcestník). Značku roku na 1848. Sheriff badge (šerifský odznak, první hráč) dostane ten, kdo naposledy viděl western. Čtyři Barrels (sudy) lícem nahoru na místa na desce, zbytek rubem nahoru vedle nich. Dohromady je to Stash (zásoba sudů). Mine cart (důlní vozík) dej k desce a River tiles (řeky) na desku. Do Gold table (zlatá tabulka) dej Gold Nuggets (zlaté nugety) podle počtu hráčů. Vyber 6 druhů Bridges (mosty) a dej jich 1/2/2/3/3 od druhu pro 2/3/4/5/6 hráčů. Dvě dlaždice tabulky Shootout (přestřelka) polož na sebe. Každý hráč: hráčskou desku (nováčci stranou A), 1 Gold (zlato), 2 Bucks (dolary), 6 Horses (koně), a v barvě: dial (číselník), Pioneer (průkopník), značku bodů, Wagon (povoz) na Coloma, 12 Dudes (chlapíci), 8 Tents (stany) a balíček karet Town Building (městské budovy). Do Lodge (ubytovny na desce) 2 Dudes a 1 Tent, 1 Horse před Lodge, zbytek stranou jako zásoba. Zamíchej svoje karty Town Building, vezmi 6, 2 vrať nahoru nebo dolů balíčku. Balíček už nikdy nemícháš. U dvou hráčů viz Režimy hry a moduly.
 
@@ -246,7 +248,7 @@ Nov 1, 2026 · @Promens
 Z čeho jsou body:
 
 - **Town Building**: 6 VP za každou, počítá se na konci hry. Dává i schopnosti.
-- **River**: body podle hráčské desky, na konci hry. ❓ hodnoty na desce
+- **River**: body podle hráčské desky, na konci hry. ❓ Hodnoty jsou vytištěné na hráčské desce.
 - **Bridge**: body na konci, podle svého cíle (např. za Barrels, za Town Buildings, za Rivers).
 - **Tents na Frontier Lands** (okolní území): 3 / 7 / 12 / 18 / 25 VP za 1 / 2 / 3 / 4 / 5 stanů.
 - **Hotel** (jen s Hotel Module): 8 VP za každý.
@@ -283,9 +285,9 @@ Z čeho jsou body:
 
 🔴 **Častá chyba:** zapomenout, že Bust nikdy neruší Common. I při Bustu máš vždy aspoň Common.
 
-🗣️ „Na místě, kde stojí Bust, smíš použít schopnosti budov s ikonou Bust. A na Barkeru je ještě Signpost. Bust ho na začátku kola zakrývá. Když se Bust přesune na některé místo, Signpost se odkryje. Místo, na kterém leží, pak místo svého Boomu používá Boom sousedního místa proti směru hodin, na které Signpost ukazuje. Když ukazuje na Bust, platí schopnosti Bust.“
+🗣️ „Na místě, kde stojí Bust, smíš použít schopnosti budov s ikonou Bust. A na Barkeru je ještě Signpost. Bust ho na začátku kola zakrývá. Když se Bust přesune na některé místo, Signpost se odkryje. Místo, na kterém leží, pak místo svého Boomu používá Boom sousedního místa proti směru hodin, na které Signpost ukazuje. Kopíruje se jen akce, budovy toho sousedního místa nepoužiješ. Když Signpost ukazuje na Bust, mají Bust obě místa.“
 
-❓ **\[ověřit\]** Přesné znění Signpostu se ve zdrojích liší, viz Příprava, Pozor na, bod 2.
+💡 Schopnosti budov s ikonou Bust smíš použít jen u místa, na kterém stojí tvůj Pioneer. Variantu, které dává přednost designér, najdeš v záložce Příprava, Pozor na, bod 2.
 
 💡 Na místě, které kryje Barker, stojíš na Barkeru a děláš jeho akce. Barker nabízí Common: koupit Tents za 2 Bucks a Horses za 1 Gold (max. 8 Tents a 6 Horses) a Boom: vzít si Barrel ze Stash, odkrytý nebo z balíčku (když vezmeš odkrytý, doplň jeho místo a přidej Outlaws, které ukazuje).
 
@@ -316,7 +318,7 @@ Z čeho jsou body:
 - Outlaws: 2 v roce 1848, 4 v roce 1849, 6 v roce 1850. Další přibývají, když někdo vezme Barrel přes Barker.
 - Při shodě v počtu Gunmen vyhrává ten, jehož Gunmen stojí v řadě blíž k Outlaws.
 - Nejlepší odměna zahrnuje Sheriff badge (kromě roku 1850). Padlí Dudes se berou nejdřív ze zásoby, potom z Lodge.
-- Na konci roku se Gold table doplní z mine cart, Outlaws i Gunmen se vrátí do zásob a posune se značka roku. ❓ **\[ověřit hodnoty na dlaždicích Shootout: odměny a tresty jsem nenašel\]**
+- Na konci roku se Gold table doplní z mine cart, Outlaws i Gunmen se vrátí do zásob a posune se značka roku. ❓ Odměny a tresty jsou vytištěné na dlaždicích Shootout.
 
 🗣️ „Po třetím Shootoutu hra končí. Přičteme body za budovy, hotely, řeky, mosty a stany na mapě a odečteme hroby. Kdo má nejvíc, vyhrál. Při shodě rozhoduje víc Gold a potom součet zbylých Bucks, Dudes, Tents a Horses.“
 
@@ -324,18 +326,18 @@ Z čeho jsou body:
 
 ### Co vysvětlit až během hry
 
-- Barrels: sud můžeš použít kdykoli ve svém tahu, i v tom, kdy jsi ho získal. Nepoužitý leží lícem nahoru, použitý lícem dolů. Efekty: 1 Horse, 2 Gold, 3 Bucks, 3 karty, stavba Town Building, River nebo Bridge za cenu Saw, pohyb Wagonu, Tent a jeho položení, 2 Dudes a jejich položení na Shootout, nebo akce, na kterou ukazuje Signpost.
+- Barrels: sud můžeš použít kdykoli ve svém tahu, i v tom, kdy jsi ho získal. Nepoužitý leží lícem nahoru, použitý lícem dolů. Efekty: 1 Horse, 2 Gold, 3 Bucks, 3 karty, stavba Town Building, River nebo Bridge za cenu Saw, pohyb Wagonu, Tent a jeho položení, 2 Dudes a jejich položení na Shootout, nebo akce, na kterou ukazuje Signpost, pokud ho nezakrývá Bust.
 - Karty Town Building: vlevo nahoře je cena (stejná na všech kartách), vpravo nahoře 6 VP, uprostřed vlevo číslo Site (nebo šipka Barkeru), dole dva řádky schopností. Ikona vlevo říká, zda schopnost spouští akce Common, Boom nebo Bust. Karty pro Site 4 nemají schopnost Boom, jen Common a Bust.
 - Pioneer Specialities: speciální schopnost každého hráče (viz Režimy hry).
 - Prázdný balíček: za každou kartu, kterou nemáš odkud vzít, 1 VP.
 - Dudes zůstávají ve hře: zaplacení Dudes se vracejí do tvojí zásoby a lze je získat znovu.
 - Omezené zásoby: Dudes (12), Tents (8) a Horses (6) jsou omezené. Co by přišlo nad zásobu, propadá.
 
-**Cíle Bridges:** PDF 0.92 uvádí 3 VP za Barrel (max. 15), 3 VP za Town Building (max. 15), 3 VP za River (max. 12, podle Postpischilova errata 4 VP, max. 16), 3 VP za Tent na Eventu (max. 15), 3 VP za 2 Bucks (max. 15) a 3 VP za Horse (max. 12). ❓ **\[ověřit\]** V krabici se z více druhů vybírá 6, přesné cíle proto přečti z dlaždic.
+**Cíle Bridges:** PDF 0.92 uvádí 3 VP za Barrel (max. 15), 3 VP za Town Building (max. 15), 3 VP za River (max. 12, podle Postpischilova errata 4 VP, max. 16), 3 VP za Tent na Eventu (max. 15), 3 VP za 2 Bucks (max. 15) a 3 VP za Horse (max. 12). V krabici se z více druhů vybírá 6. ❓ Přesné cíle přečti z dlaždic a z bookletu, protože se mohou od verze 0.92 lišit.
 
 ## Režimy hry a moduly
 
-Základní hra jde pro 1 až 6 hráčů. Další rozšíření v krabici nejsou, ale pravidla nabízejí dva volitelné moduly a zvláštní režimy pro dva hráče a pro sólo. ❓ **\[ověřit podle pravidel v krabici\]** U režimů pro 2 hráče a sólo mám jen starší oficiální PDF 0.92.
+Základní hra jde pro 1 až 6 hráčů. Další rozšíření v krabici nejsou, ale pravidla nabízejí dva volitelné moduly, dva způsoby hry ve dvou (Buster a Mule Duel) a sólo.
 
 ### Hra pro 3 až 6 hráčů
 
@@ -354,7 +356,15 @@ Základní hra jde pro 1 až 6 hráčů. Další rozšíření v krabici nejsou,
 - Po odhalení dialů odkryjte další kartu a postavte Bustera na místo, které ukazuje. Bust se potom vyhodnotí jako se třemi hráči.
 - Po tazích obou hráčů sundejte Bustera z desky a odkryté karty zamíchejte zpět do balíčku. Takto každé kolo.
 
-❓ **\[ověřit\]** Pravidla Bustera jsou z PDF 0.92, kde se kolo jmenuje Chapter. V krabici to bude pravděpodobně Round.
+💡 Tři neutrální Gunmen se počítají do přestřelky a obsazují pořadí jako třetí hráč, ale nedostávají odměny ani Sheriff badge.
+
+### Hra pro 2 hráče: Mule Duel (varianta)
+
+🗣️ „Místo Bustera může mít každý z nás svého mezka. Event nepřijde sám od Barkeru, musíme si pro něj mezka poslat.“
+
+- Připravte hru pro dva, ale bez Bustera. Každý dostane navíc druhý dial, 1 mezka a 5 mrkví, po jedné na každý Event.
+- Při tajné volbě nastavíte i druhý dial, pro mezka. Mezek se při Bustu počítá jako Pioneer, ale akce místa nedělá.
+- Když mezek dojde na místo, na jehož Eventu leží tvoje mrkev, dostaneš odměnu Eventu (s Tentem dvojnásobnou) a mrkev odstraníš. Na konci roku doplníte chybějící mrkve.
 
 ### Sólo: Shade
 
@@ -367,18 +377,18 @@ Základní hra jde pro 1 až 6 hráčů. Další rozšíření v krabici nejsou,
 - Na konci počítá Hotely (1 VP za Dude, max. 6 na Hotel) a Tents na mapě.
 - **Gold Rush** (těžší varianta): Shade má Tent na Eventu 2 a z Eventu 2 bere 2 Gold.
 
-❓ **\[ověřit\]** Sólo je z PDF 0.92, kapitola Solo Mode. Je tam celý seznam akcí Shade i čtyři karty pro pohyb jeho Wagonu. Krabice se může lišit.
+Sólo je popsané podle PDF 0.92, kapitoly Solo Mode. Je tam celý seznam akcí Shade i čtyři karty pro pohyb jeho Wagonu. ❓ **\[porovnej s pravidly sóla v krabici\]**
 
 ### Hotel Module (volitelný)
 
 🗣️ „Když chcete, dáme do hry Hotely. Místo Town Building můžeš na Site 3 postavit Hotel a na Site 5 do něj dát Dudes.“
 
 - Při přípravě: 2 Hotely na hráče vedle desky.
-- Stavba na Site 3: Hammer za 1 Horse a 4 Bucks, nebo Saw za 1 Horse a 2 Gold. Hotely se mohou překrývat.
-- Na Site 5 můžeš navíc dát libovolný počet Dudes do volných míst Hotelu. Na konci roku se vrátí do zásoby (ne do Lodge).
+- Stavba na Site 3: Hammer za 1 Horse a 4 Bucks, nebo Saw za 1 Horse a 2 Gold. Hotely se mohou vrstvit na sebe.
+- Když na Site 5 hraješ Common, můžeš navíc dát Dudes z Lodge na volná místa svých Hotelů (nejvýš 2 na každou kartu Hotelu). Za každé zaplněné místo dostaneš hned 2 VP. Na konci roku se Dudes vrátí do zásoby, ne do Lodge.
 - Na konci hry 8 VP za každý postavený Hotel.
 
-❓ **\[ověřit\]** Pozor: PDF 0.92 popisuje Hotel jinak (překryje Town Building a vypne jeho schopnosti; skóruje 1 VP za každého Dude v Lodge, max. 6, a Hotely tam nejsou volitelné). Počítej s verzí z krabice.
+🔧 PDF 0.92 popisuje Hotel jinak (překryje Town Building a vypne jeho schopnosti a Hotely tam nejsou volitelné). Hraj podle pravidel z krabice.
 
 ### Pioneer Specialities (volitelný)
 
@@ -393,7 +403,7 @@ Základní hra jde pro 1 až 6 hráčů. Další rozšíření v krabici nejsou,
 | Modrá | Entertainer | Vzdej se 1 akce Wagon a získej 1 Barrel (s Outlaws jako obvykle). |
 | Fialová | Madame | Zaplať 1 Dude a získej 1 Buck. |
 
-Karty patří k barvě hráče a každá má doporučenou desku: Barmaid B6, Brave B5, Frontiersman B4, Prospector B3, Entertainer B1, Madame B2. ❓ **\[ověřit\]** PDF 0.92 má místo toho Characters Module s jinými postavami (Prospector, Woodsman, Banjo Man, Dancer, Homesteader).
+Karty patří k barvě hráče a každá má doporučenou desku: Barmaid B6, Brave B5, Frontiersman B4, Prospector B3, Entertainer B1, Madame B2. Schopnosti v tabulce jsou podle Postpischilových pravidel. Starší PDF 0.92 má místo toho Characters Module s jinými postavami (Prospector, Woodsman, Banjo Man, Dancer, Homesteader).
 
 ### Strana desky A a B
 
