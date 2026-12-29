@@ -87,3 +87,4 @@
 | 29. 12. 2026 | 2bfebb1 | Srozumitelné věty ve výkladech 40 her: doplněné úlomky a věty vytržené ze souvislosti. |
 | 29. 12. 2026 | 60597e3 | Vydání č. 69: 5 nových her s Krok za krokem a Kostkou a srozumitelnější věty (viz řádky výše), celkem je má 45 her. |
 | 29. 12. 2026 | 8c2ebdd | Otazníky u dalších 10 her (1 669 → 1 536): Dragonfire, Iniciativa, Cyclades, Slay the Spire, Zkáza na orbitě, Agemonia, Coloma, Mechs vs. Minions, Marvel Dice Throne, Dragon Eclipse; opravené nápisy v obrázcích Iniciativy. |
+| 29. 12. 2026 | 5520079 | Vydání č. 70: otazníky u 10 her (viz řádek výše). |
